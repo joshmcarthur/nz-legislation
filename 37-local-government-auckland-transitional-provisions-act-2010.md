@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 27 November 2010
 
 **Assent:** 14 June 2010
 
@@ -195,7 +195,7 @@ The October 2013 triennial general elections for the Auckland Council must be he
   - (i) from the Council to one of its council-controlled organisations or a subsidiary of one of its council-controlled organisations; or
   - (ii) from a council-controlled organisation of the Council or a subsidiary of a council-controlled organisation of the Council to the Council; or
   - (iii) from a council-controlled organisation of the Council or a subsidiary of a council-controlled organisation of the Council to a council-controlled organisation of the Council or a subsidiary of a council-controlled organisation of the Council; or
-- (b) the disposal of the property was contemplated in the current long-term council community plan of an existing local authority; or
+- (b) the disposal of the property was contemplated in the current long-term plan of an existing local authority; or
 - (c) the disposal of the property is—
   - (i) part of a property development; and
   - (ii) contemplated by the statement of intent of a council-controlled organisation of an existing local authority; or
@@ -213,6 +213,12 @@ The October 2013 triennial general elections for the Auckland Council must be he
 - (b) a subsidiary of a council-controlled organisation of the Auckland Council
 
 **moratorium** means the period beginning on 1 November 2010 and ending at the close of 30 July 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 ### Existing directors and board members of council-controlled organisations and council organisations
 
@@ -673,7 +679,7 @@ In sections 41 to 43,—
 
 #### 41 Council may have rates transition management policy for 3-year period commencing 1 July 2012
 
-(1) The Council may include in its long-term council community plan for the period commencing 1 July 2012 a rates transition management policy.
+(1) The Council may include in its long-term plan for the period commencing 1 July 2012 a rates transition management policy.
 
 (2) The policy must identify the change limit for each rating year, being the maximum change in rating liability permitted under the policy in relation to an unchanged rating unit in a rating year.
 
@@ -690,7 +696,17 @@ In sections 41 to 43,—
 - (b) the proportion of rating units for which the policy will result in an increase in rates liability, and the expected range of increases; and
 - (c) the expected net impact of the policy on the Council's rates revenue.
 
-(6) [Section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies to the policy as if it were a policy listed in subsection (5) of that section.
+(5A) [Sections 84(4)](../2002/84-local-government-act-2002.md#DLM172331) and [94](../2002/84-local-government-act-2002.md#DLM172346) of the Local Government Act 2002 do not apply to an amendment to the policy.
+
+(6) [Section 102](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies to the policy as if it were a policy listed in subsection (3) of that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 41(5A): inserted, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 41(6): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016715"></a>
 
@@ -735,26 +751,46 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 45 Planning document treated as satisfying sections 93 and 95 of Local Government Act 2002
 
-(1) The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must be treated as the Council's long-term council community plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2012.
+(1) The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must be treated as the Council's long-term plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2012.
 
 (2) The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must also be treated as the Council's annual plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2011.
+
+(2A) Subsections (1) and (2) do not apply to the following policies included in the planning document:
+
+- (a) remission and postponement of rates on Māori freehold land under [section 108](../2002/84-local-government-act-2002.md#DLM172370) of the Local Government Act 2002:
+- (b) rates remission under [section 109](../2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002:
+- (c) rates postponement under [section 110](../2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002.
 
 (3) Despite subsections (1) and (2), [Parts 1](../2002/84-local-government-act-2002.md#DLM176046) and [2](../2002/84-local-government-act-2002.md#DLM176046) of Schedule 10 of the Local Government Act 2002 do not apply to the planning document.
 
 (4) The Council may amend the planning document—
 
-- (a) in accordance with the requirements for amending a long-term council community plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but
+- (a) in accordance with the requirements for amending a long-term plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but
 - (b) any amendment must not be inconsistent with any provision of this Part.
 
 (5) Without limiting subsection (1), the initial allocation of decision-making responsibility for the non-regulatory activities of the Council between the Council's governing body and its local boards included in the planning document must be treated as satisfying [section 18(1) and (2)](../2009/32-local-government-auckland-council-act-2009.md#DLM2322324) of the Local Government (Auckland Council) Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 45(2A): inserted, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 45(4)(a): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016721"></a>
 
 #### 46 Policies included in planning document treated as policies of Council
 
-(1) On and from 1 November 2010, the policies referred to in clause 4 of Schedule 2 of the Reorganisation Act, included in the planning document prepared by the Transition Agency under section 19A of that Act, must be treated as the policies of the Auckland Council, and [section 102(6)](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 applies as if the policies had been adopted under that section.
+(1) On and from 1 November 2010, the policies referred to in clause 4 of Schedule 2 of the Reorganisation Act, included in the planning document prepared by the Transition Agency under section 19A of that Act, must be treated as the policies of the Auckland Council, and may be amended in accordance with [section 93](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
 
 (2) However, the development contributions policies referred to in clause 4(3)(a) of that schedule must be amended in accordance with [section 54](#DLM3016735) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016722"></a>
 
@@ -778,17 +814,32 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 - (b) the policies of the existing local authorities in relation to rates remission under [section 109](../2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002:
 - (c) the policies of the existing local authorities in relation to rates postponement under [section 110](../2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002.
 
+(5A) The Auckland Council must use the special consultative procedure in adopting the single integrated policy described in subsection (5).
+
 (6) A single integrated policy formulated under subsection (4) or (5) may contain different conditions and criteria to be met based on the former districts of the existing local authorities.
 
 (7) Subsection (6) is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(5A): inserted, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016723"></a>
 
 #### 48 Allocation in planning document of decision-making responsibility for non-regulatory activities of Council
 
-(1) The initial allocation of decision-making responsibility for the non-regulatory activities of the Council between the Council's governing body and its local boards included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act must be treated as the baseline allocation by the governing body of those responsibilities under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009 until the Council adopts its long-term council community plan for the period beginning 1 July 2012.
+(1) The initial allocation of decision-making responsibility for the non-regulatory activities of the Council between the Council's governing body and its local boards included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act must be treated as the baseline allocation by the governing body of those responsibilities under [section 17](../2009/32-local-government-auckland-council-act-2009.md#DLM2322323) of the Local Government (Auckland Council) Act 2009 until the Council adopts its long-term plan for the period beginning 1 July 2012.
 
-(2) To avoid doubt, the governing body of the Council may, before adopting its long-term council community plan for the period beginning 1 July 2012, make further allocations of decision-making responsibility in favour of 1 or more local boards, but otherwise must not remove or alter any allocation to which subsection (1) applies.
+(2) To avoid doubt, the governing body of the Council may, before adopting its long-term plan for the period beginning 1 July 2012, make further allocations of decision-making responsibility in favour of 1 or more local boards, but otherwise must not remove or alter any allocation to which subsection (1) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 48(2): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 ### First local board plans and agreements
 
@@ -858,10 +909,17 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 (2) Each policy must be amended to remove any power of the Auckland Council to require a development contribution for water supply or wastewater services infrastructure, in accordance with the following procedure:
 
 - (a) the amendment must be made by resolution of the governing body of the Auckland Council:
-- (b) the amendment is not required to be made as described in [section 102(6)](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002:
+- (b) the amendment is not required to be made as described in [section 106(6)](../2002/84-local-government-act-2002.md#DLM172364) of the Local Government Act 2002:
 - (c) the amendment must have effect from 1 July 2011.
 
-(3) Each policy may be amended by the Auckland Council under [section 102(6)](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 at any time.
+(3) Each policy may be amended by the Auckland Council under [section 106(6)](../2002/84-local-government-act-2002.md#DLM172364) of the Local Government Act 2002 at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2)(b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 54(3): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016736"></a>
 
@@ -1617,17 +1675,29 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 <a id="DLM3016824"></a>
 
-#### 89 Long-term council community plans
+#### 89 Long-term plans
 
-(1) Without further authority than this section, until 30 June 2012, the long-term council community plans of the Hauraki District Council and the Waikato District Council consist of—
+(1) Without further authority than this section, until 30 June 2012, the long-term plans of the Hauraki District Council and the Waikato District Council consist of—
 
-- (a) the 2009/2019 long-term council community plan adopted by the local authority; and
-- (b) the 2009/2019 long-term council community plan adopted by the Franklin District Council, so far as that plan applies to the part of the former Franklin District that, as a result of the boundary adjustment Order, is now part of the local authority's district.
+- (a) the 2009/2019 long-term plan adopted by the local authority; and
+- (b) the 2009/2019 long-term plan adopted by the Franklin District Council, so far as that plan applies to the part of the former Franklin District that, as a result of the boundary adjustment Order, is now part of the local authority's district.
 
-(2) Without further authority than this section, until 30 June 2012, the long-term council community plan of the Waikato Regional Council consists of—
+(2) Without further authority than this section, until 30 June 2012, the long-term plan of the Waikato Regional Council consists of—
 
-- (a) the 2009/2019 long-term council community plan adopted by the Council; and
-- (b) the 2009/2019 long-term council community plan adopted by the Auckland Regional Council, so far as that plan applies to the part of the former Auckland Region that, as a result of the boundary adjustment Order, is now part of the Waikato Region.
+- (a) the 2009/2019 long-term plan adopted by the Council; and
+- (b) the 2009/2019 long-term plan adopted by the Auckland Regional Council, so far as that plan applies to the part of the former Auckland Region that, as a result of the boundary adjustment Order, is now part of the Waikato Region.
+
+<details><summary>Amendment history</summary>
+
+- Section 89 heading: amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(1): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(1)(a): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(1)(b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(2): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(2)(a): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 89(2)(b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016825"></a>
 
@@ -1720,7 +1790,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 **development contributions policy** means the policy on development contributions—
 
 - (a) adopted by the Franklin District Council under [section 102(4)(d)](../2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002; and
-- (b) included in its current long-term council community plan as at 1 July 2010
+- (b) included in its current long-term plan as at 1 July 2010
 
 **the territory of its district gained from the former Franklin** **District** means the territory gained by the Hauraki District or the Waikato District, as the case may be, in accordance with the boundary adjustment Order.
 
@@ -1729,6 +1799,12 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 2012-07-01
 
 [Local Government (Auckland Transitional Provisions) Act 2010](#DLM3016606)
+
+<details><summary>Amendment history</summary>
+
+- Section 96(5) **development contributions policy** paragraph (b): amended, on 27 November 2010, by [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM3016841"></a>
 
@@ -3805,7 +3881,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3845,6 +3921,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) (SR 2010/359)
 
