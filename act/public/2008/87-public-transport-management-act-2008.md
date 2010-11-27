@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Public Transport Management Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/87-public-transport-management-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/87-public-transport-management-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/87/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 27 November 2010
 
 **Assent:** 25 September 2008
 
@@ -732,7 +732,7 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 (8) In Auckland, Auckland Transport may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with—
 
 - (a) Auckland Transport's consultation on its regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
-- (b) the Auckland  Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+- (b) the Auckland  Council’s consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
@@ -742,6 +742,7 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 - Section 20(7): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 20(8): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 20(8)(a): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(8)(b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -753,7 +754,7 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 (1) A regional public transport plan adopted under [section 9](#DLM1180039)—
 
 - (a) must, at all times, be kept current for a period of not less than 3 years in advance, but not more than 10 years in advance; and
-- (b) may be reviewed by the regional council from time to time, but must be reviewed and, if necessary, renewed or varied at the same time as, or as soon as practicable after, a GPS, relevant regional land transport strategy, regional land transport programme, or long-term council community plan is prepared and issued, approved, adopted, varied, or amended (as appropriate).
+- (b) may be reviewed by the regional council from time to time, but must be reviewed and, if necessary, renewed or varied at the same time as, or as soon as practicable after, a GPS, relevant regional land transport strategy, regional land transport programme, or long-term plan is prepared and issued, approved, adopted, varied, or amended (as appropriate).
 
 (2) The purpose of a review of a regional public transport plan is to consider whether the plan will continue to give effect to the public transport service components of the relevant regional land transport strategy, properly takes into account the GPS and the public transport funding likely to be available, and meets the needs of the community.
 
@@ -778,6 +779,12 @@ A regional council must, when preparing a statement of proposal to adopt a regio
 - (c) alter the policy that the regional council applies in determining whether a proposed variation to a regional public transport plan is significant.
 
 (8) A regional council may, by resolution publicly notified, correct minor errors in a regional public transport plan but only if the correction does not affect an existing right, interest, or duty of any person or organisation that is affected by or has an interest in the regional public transport plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM1465954"></a>
 
@@ -1927,7 +1934,7 @@ Definition of **registered service** in Part 2: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Public Transport Management Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Transport Management Act 2008. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1967,5 +1974,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
