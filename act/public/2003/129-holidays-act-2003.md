@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 27 November 2010
 
 **Assent:** 17 December 2003
 
@@ -312,7 +312,15 @@ where—
   - (ii) the employer’s rosters or other similar systems:
   - (iii) the reasonable expectations of the employer and the employee that the employee would work on the day concerned.
 
+(3A) If the public holiday, alternative holiday, or day on which the employee was on sick leave or bereavement leave falls during a closedown period, the factors listed in subsection (3) must be taken into account as if the closedown period were not in effect.
+
 (4) For the purposes of public holidays, if an employee would otherwise work any amount of time on a public holiday, that day must be treated as a day that would otherwise be a working day for the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3A): inserted, on 27 November 2010, by [section 7(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172331) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM236865"></a>
 
@@ -605,10 +613,17 @@ To avoid doubt,—
 
 #### 29 Meaning of closedown period
 
-In this section and [sections 30 to 35](#DLM236899), **closedown period** means a period during which an employer customarily—
+In this section and [sections 12(3A)](#DLM236864) and [30 to 35](#DLM236899), **closedown period** means a period during which an employer customarily—
 
 - (a) closes the employer’s operations or discontinues the work of 1 or more employees; and
-- (b) requires his or her employees to take all or some of their annual holidays.
+- (b) requires the employer's employees to take all or some of their annual holidays.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 27 November 2010, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 29(b): amended, on 27 November 2010, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM236899"></a>
 
@@ -1867,9 +1882,9 @@ Any holiday to which an employee had, before the commencement of this section, b
 
 ### 1 General
 
-This is a reprint of the Holidays Act 2003. The reprint incorporates all the amendments to the Act as at 30 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Holidays Act 2003. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1879,7 +1894,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1907,6 +1922,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Holidays Amendment Act 2010](../2010/126-holidays-amendment-act-2010.md#DLM3172302) (2010 No 126)
 
 [Holidays (Transfer of Public Holidays) Amendment Act 2008](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242400) (2008 No 103)
 
