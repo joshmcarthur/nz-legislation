@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 27 November 2010
 
 **Assent:** 12 November 2003
 
@@ -878,13 +878,13 @@ Auckland Transport must, in preparing an Auckland regional land transport progra
 - (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
 - (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
 
-(2) A regional transport committee complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+(2) A regional transport committee complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the relevant regional council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
-(3) Auckland Transport complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the Auckland Council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+(3) Auckland Transport complies with subsection (1) if the required consultation on the regional land transport programme is carried out in conjunction with the Auckland Council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
 (4) Auckland Transport is not required to consult, under section 18 and this section, any organisation or person referred to in section 18 if the Auckland Council has already consulted the organisation or person—
 
-- (a) in the course of preparing the Council's current long-term council community plan or annual plan; and
+- (a) in the course of preparing the Council's current long-term plan or annual plan; and
 - (b) in accordance with the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
@@ -892,8 +892,11 @@ Auckland Transport must, in preparing an Auckland regional land transport progra
 - Section 18A: inserted, on 1 August 2008, by [section 16](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313400) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 18A(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 18A(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(3): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(4): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 18A(4)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -2664,12 +2667,13 @@ When preparing a proposed regional fuel tax scheme, a regional transport committ
 
 (2) A regional transport committee complies with subsection (1) if the required consultation on its proposed regional fuel tax scheme is carried out in conjunction with—
 
-- (a) the relevant regional council’s consultation on its long-term council community plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
+- (a) the relevant regional council’s consultation on its long-term plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
 - (b) any other consultation under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 65I: inserted, on 1 August 2008, by [section 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313479) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65I(2)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -3520,9 +3524,9 @@ A regional land transport strategy must contain the following matters:
 - (a) act in accordance with the consultation principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
 - (b) use the special consultative procedure under [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87(2)(a)](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002.
 
-(3) A regional transport committee complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the relevant regional council’s consultation on its long-term council community plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+(3) A regional transport committee complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the relevant regional council’s consultation on its long-term plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(3A) The Auckland Council complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Council's consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+(3A) The Auckland Council complies with subsection (2) if the required consultation on the regional land transport strategy is carried out in conjunction with the Council's consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
 (4) When a regional transport committee or the Auckland Council is preparing a regional land transport strategy, an approved organisation and the Agency must assist the committee or the Council by giving it any reasonably requested information that it needs in order to prepare its strategy.
 
@@ -3533,7 +3537,9 @@ A regional land transport strategy must contain the following matters:
 - Section 78: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 78(1): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 78(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78(3): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 78(3A): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 78(3A): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 78(4): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -5218,7 +5224,7 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5230,7 +5236,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5258,6 +5264,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
