@@ -9,9 +9,15 @@ assent: "2006-06-27"
 
 # Local Government Act 2002 Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/26/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/26-local-government-act-2002-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/26/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2010
 
 **Assent:** 27 June 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -439,9 +445,7 @@ Section [293](../2002/84-local-government-act-2002.md#DLM174223) is amended by a
 
 .
 
-<a id="DLM373969"></a>
-
-## Part Consequential amendment to Local Government Act 1974
+### Consequential amendment to Local Government Act 1974
 
 <a id="DLM373970"></a>
 
@@ -455,29 +459,38 @@ The following section is inserted before section [684](../1974/66-local-governme
 >
 > (2) This section does not limit any other provisions of that Act that apply to a bylaw made under this Act.
 
-<a id="DLM373972"></a>
+### Transitional provision
 
-## Part Transitional provision
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 27 November 2010, pursuant to [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
 
 <a id="DLM373973"></a>
 
 #### 31 Transitional provision for long-term council community plans for period beginning on 1 July 2006
 
-Any amendments made by this Act that have the effect of requiring an amendment to a long-term council community plan (to ensure that it complies with the requirements of the principal Act, as amended by this Act)
+<details><summary>Amendment history</summary>
 
-- (a) do not apply to a long-term council community plan to which section [280](../2002/84-local-government-act-2002.md#DLM174208) of the principal Act applies, whether it is adopted before or after the commencement of this Act; but
-- (b) do apply to any amendment made to a long-term council community plan to which section [280](../2002/84-local-government-act-2002.md#DLM174208) of the principal Act applies that is adopted after the commencement of this Act.
+- Section 31: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
-**Legislative history**
+</details>
 
-29 March 2006 Introduction (Bill 32-1)
+*\[Repealed\]*
 
-5 April 2006 First reading and referral to Local Government and Environment Committee
+**Notes**
 
-12 June 2006 Reported from Local Government and Environment Committee (Bill 32-2)
+### 1 General
 
-15 June 2006 Majority amendments not agreed, second reading (Bill 32-3)
+This is an eprint of the Local Government Act 2002 Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 27 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-21 June 2006 Divided from Local Government Law Reform Bill (Bill 32-3) as Bill 32-4D
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-22 June 2006 Third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
