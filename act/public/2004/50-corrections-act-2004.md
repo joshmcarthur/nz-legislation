@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2009-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 3 June 2004
 
@@ -203,7 +203,7 @@ This Act is the Corrections Act 2004.
 - (b) includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court; but
 - (c) does not include—
   - (i) a person who is under control or supervision by reason only that the person is in custody awaiting trial; or
-  - (ii) a person who is detained solely as a consequence of a warrant or other order issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+  - (ii) a person who is detained solely as a consequence of a warrant or other order issued under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
 **officer**—
 
@@ -379,6 +379,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **legal adviser** paragraph (a): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) **legal adviser** paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **monitor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) **offender** paragraph (c)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(vi): added, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -1720,12 +1721,12 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 #### 66 Work and earnings
 
-(1) Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)) may, while in custody,—
+(1) Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)) may, while in custody,—
 
 - (a) be employed in any work that is directed or provided by the prison manager; and
 - (b) be employed in that work outside the prison in which he or she is detained.
 
-(2) A prisoner who is detained only because he or she is awaiting trial or on remand or who is detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) may be employed under this section if he or she asks to be employed.
+(2) A prisoner who is detained only because he or she is awaiting trial or on remand or who is detained under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) may be employed under this section if he or she asks to be employed.
 
 (3) Earnings at a rate or rates approved by the Minister may be—
 
@@ -1748,6 +1749,13 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 (7) Any work in which a prisoner is employed under this section must be carried out in accordance with any prescribed requirements.
 
 1954 No 51 s 20
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 66(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM295486"></a>
 
@@ -4377,31 +4385,35 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 #### 181 Offender information may be disclosed for immigration purposes
 
-(1) The purpose of this section is to facilitate the disclosure of information by the department to the Department of Labour, for the purpose of assisting—
+(1) The purpose of this section is to facilitate the disclosure of information by the department to the department of State for the time being responsible for the administration of the Immigration Act 2009 (the **responsible department**), for the purpose of assisting the Minister of Immigration or an immigration officer to exercise any power conferred by that Act to determine whether a person is liable for deportation or to deport any person.
 
-- (a) the Minister of Immigration to exercise any power conferred by the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to deport any person; or
-- (b) the Chief Executive of the Department of Labour or an immigration officer to exercise any powers conferred by that Act to revoke a permit or visa or to make or execute a removal order.
+(2) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements in writing made from time to time between the chief executive and the Chief Executive of the responsible department,—
 
-(2) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements in writing made from time to time between the chief executive and the Chief Executive of the Department of Labour,—
-
-- (a) supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have been sentenced to imprisonment:
-- (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
-- (b) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a community-based sentence.
+- (a) supply to the Chief Executive of the responsible department the information specified in subsection (3) in respect of persons who have been sentenced to imprisonment:
+- (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the responsible department the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
+- (b) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the responsible department the information specified in subsection (3) in respect of persons who have received a community-based sentence.
 
 (3) The information referred to in subsection (2) is as follows:
 
 - (a) identifying information about the person:
 - (b) details of the person's offence and sentence (including relevant dates such as the date on which the person is eligible or entitled to be released).
 
-(4) The chief executive may supply the information specified in subsection (3) to any immigration officer or other officer or employee of the Department of Labour who is authorised in that behalf by the Chief Executive of the Department of Labour.
+(4) The chief executive may supply the information specified in subsection (3) to any immigration officer or other officer or employee of the responsible department who is authorised in that behalf by the Chief Executive of the responsible department.
 
-(5) Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the Chief Executive of the Department of Labour and the chief executive.
+(5) Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the Chief Executive of the responsible department and the chief executive.
 
 (6) In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, location, citizenship, unique identifying number used by the department, and any known alias.
 
 <details><summary>Amendment history</summary>
 
+- Section 181(1): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(2)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(2)(ab): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 181(2)(ab): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(2)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -5437,7 +5449,7 @@ Regulations made under section 200(1)(c) may include (without limitation) provis
 
 Regulations made under [section 200(1)(d)](#DLM297121) may include (without limitation) provisions—
 
-- (a) requiring different regimes for different classes of prisoners (for example, provisions designed to ensure the safety and welfare of young persons in prisons or persons detained solely as a consequence of a warrant or other order issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)):
+- (a) requiring different regimes for different classes of prisoners (for example, provisions designed to ensure the safety and welfare of young persons in prisons or persons detained solely as a consequence of a warrant or other order issued under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)):
 - (b) requiring persons detained solely as a consequence of a warrant or other order issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be treated as a prisoner on remand for the purposes of any specified provision:
 - (c) regulating the period during which the babies of female prisoners may be allowed to remain with their mothers in prison, and prescribing conditions relating to their care:
 - (d) regulating the appearance of prisoners (including the clothing to be worn by prisoners and the cutting of prisoners' hair):
@@ -5446,6 +5458,12 @@ Regulations made under [section 200(1)(d)](#DLM297121) may include (without limi
 - (g) authorising prisoners to communicate using any specified device or medium of communication, and regulating that communication.
 
 1954 No 51 s 45(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 203(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Amendment to Immigration Act 1987
 
@@ -5807,7 +5825,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 <a id="DLM297178"></a>
 
-## Schedule 1 Substantive amendments to [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Privacy Act 1993
+## Schedule 1 Substantive amendments to Schedule 5 of Privacy Act 1993
 
 [s 205](#DLM297131)
 
@@ -6373,9 +6391,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -6385,7 +6403,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6418,6 +6436,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 [Corrections (Contract Management of Prisons) Amendment Act 2009](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888300) (2009 No 59)
 
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
+
 [Corrections Amendment Act 2009](../2009/3-corrections-amendment-act-2009.md#DLM1098300) (2009 No 3)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -6439,6 +6459,8 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-a
 [Corrections Amendment Act 2005](../2005/97-corrections-amendment-act-2005.md#DLM361172) (2005 No 97)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+[Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867)
 
