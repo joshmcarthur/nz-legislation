@@ -9,11 +9,23 @@ assent: "2006-04-09"
 
 # Immigration Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/9-immigration-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/9-immigration-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/9-immigration-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/9-immigration-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/9-immigration-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/9-immigration-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/9/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 **Assent:** 9 April 2006
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Immigration Amendment Act 2006: repealed, at 2 am on 29 November 2010, pursuant to [section 404](../2009/51-immigration-act-2009.md#DLM1441345) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -128,16 +140,18 @@ The following sections are inserted after section [141AC](https://github.com/jos
 >
 > **specified fines defaulter** has the meaning given to it by section 280F of the Customs and Excise Act 1996.
 
-**Legislative history**
+**Notes**
 
-14 May 2003 Introduction (Bill 41-1)
+### 1 General
 
-19 June 2003 First reading and referral to Law and Order Committee
+This is an eprint of the Immigration Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 2 am on 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-26 July 2004 Reported from Law and Order Committee (Bill 41-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-14 June 2005, 23 June 2005, 22 March 2006, 28 March 2006 Committee of the whole House
+### 2 About this eprint
 
-28 March 2006 Divided from the Courts and Criminal Matters Bill (Bill 41-2) as Bill 41-3D
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
-30 March 2006 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 404](../2009/51-immigration-act-2009.md#DLM1441345)
