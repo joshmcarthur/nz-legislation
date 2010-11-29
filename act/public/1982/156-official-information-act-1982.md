@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 November 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 17 December 1982
 
@@ -112,9 +112,9 @@ An Act to make official information more freely available, to provide for proper
 
 - (a) resides in New Zealand; and
 - (b) is not—
-  - (i) a person to whom [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 applies; or
-  - (ii) a person obliged, by or pursuant to that Act, to leave New Zealand immediately or within a specified time; or
-  - (iii) deemed for the purposes of that Act to be in New Zealand unlawfully
+  - (i) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies (except if the person has been granted a visa or entry permission in accordance with [section 17](../2009/51-immigration-act-2009.md#DLM1440600) of that Act); or
+  - (ii) a person obliged by or under that Act to leave New Zealand immediately or within a specified time; or
+  - (iii) treated for the purposes of that Act as being unlawfully in New Zealand
 
 **person** includes a corporation sole, and also a body of persons, whether corporate or unincorporate
 
@@ -195,7 +195,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 July 2000, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
-- Section 2(1) **permanent resident of New Zealand** paragraph (b): substituted, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
+- Section 2(1) **permanent resident of New Zealand**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **prohibited immigrant**: repealed, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
 - Section 2(1) **State enterprise**: inserted, on 10 April 1992, by section 2(1) of the Official Information Amendment Act 1992 (1992 No 24).
 - Section 2(1) **subsidiary**: repealed, on 1 April 1987, by section 2(5) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -1842,7 +1842,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 23 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1886,6 +1886,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md)
 
 Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5): [section 16](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
