@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 6 September 2006
 
@@ -362,7 +362,7 @@ This Act is the KiwiSaver Act 2006.
   - (i) serving outside New Zealand; and
   - (ii) employed on New Zealand terms and conditions; and
   - (iii) serving in a jurisdiction where offers of KiwiSaver scheme membership are lawful; and
-- (b) is a New Zealand citizen or is entitled, in terms of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely.
+- (b) is a New Zealand citizen or is entitled, in terms of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely.
 
 (2) This Act applies to an employer only if—
 
@@ -379,6 +379,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 6(1)(a)(i): added, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)(a)(ii): added, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)(a)(iii): added, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 6(2)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(2)(b): amended, on 1 April 2008, by [section 29(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 6(2)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -5549,7 +5550,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 7 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5591,6 +5592,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440), [189(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967)
 
