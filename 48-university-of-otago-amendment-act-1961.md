@@ -9,9 +9,17 @@ assent: "1961-11-08"
 
 # University of Otago Amendment Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/48-university-of-otago-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/48/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 **Assent:** 8 November 1961
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Education.
 
 An Act to amend the [University of Otago Ordinance 1869](#DLM334425)
 
@@ -82,17 +90,11 @@ In this Act and in the principal Ordinance, unless the context otherwise require
 
 </details>
 
-**Foreign student** means a person who is not a New Zealand citizen, and is—
+**foreign student** means a person who is not a New Zealand citizen and is—
 
-- (a) A person to whom section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies; or
-- (b) A person obliged by or pursuant to that Act or any other enactment to leave New Zealand immediately or within a specified time; or
-- (c) Deemed for the purposes of that Act to be in New Zealand illegally:
-
-<details><summary>Amendment history</summary>
-
-- Assisted student, Domestic student, Exempt student and Foreign student: these definitions were inserted, as from 1 January 1990, by section [47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
-
-</details>
+- (a) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
+- (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
+- (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
 **General course of study**
 
@@ -170,6 +172,7 @@ In this Act and in the principal Ordinance, unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **foreign student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Subsection (2) was inserted by section [47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156) and repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 
 </details>
@@ -846,3 +849,19 @@ A University shall be established at Dunedin aforesaid and when duly constituted
 ## Schedule Degrees and other academic qualifications
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the University of Otago Amendment Act 1961. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
