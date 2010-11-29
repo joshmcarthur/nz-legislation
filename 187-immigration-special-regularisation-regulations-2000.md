@@ -10,9 +10,9 @@ gazetted: "2000-09-21"
 
 # Immigration (Special Regularisation) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/187/en/2000-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/187/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 September 2000
+**Version as at:** 29 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Immigration (Special Regularisation) Regulations 2000: revoked, at 2 am on 29 November 2010, by [section 405(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -241,9 +247,9 @@ Date of notification in *Gazette*: 21 September 2000.
 
 ### 1 General
 
-This is a reprint of the Immigration (Special Regularisation) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 22 September 2000, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Special Regularisation) Regulations 2000. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -281,3 +287,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 405(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346)
