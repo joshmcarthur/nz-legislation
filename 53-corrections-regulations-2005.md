@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2010-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2010
+**Version as at:** 29 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -1565,9 +1565,15 @@ SR 2000/81 r 55
 
 (5) Subclauses (2) and (3) are subject to subclause (4).
 
-(6) This regulation applies to prisoners detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), but does not apply to accused prisoners.
+(6) This regulation applies to prisoners detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300), but does not apply to accused prisoners.
 
 SR 2000/81 r 57
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70(6): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Health care
 
@@ -3383,9 +3389,16 @@ SR 2000/81 r 135
 
 <a id="DLM317068"></a>
 
-#### 184 Immigration Act 1987 detainees subject to same regime as accused prisoners
+#### 184 Immigration Act 2009 detainees subject to same regime as accused prisoners
 
-Prisoners who are detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) are subject to the same regime and have the same entitlements as accused prisoners except as provided under [regulation 70](#DLM316217) and [regulation 188](#DLM317072).
+Prisoners who are detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) are subject to the same regime and have the same entitlements as accused prisoners except as provided under [regulation 70](#DLM316217) and [regulation 188](#DLM317072).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 184 heading: amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 184: amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM317069"></a>
 
@@ -3430,9 +3443,15 @@ SR 2000/81 r 135
 
 (1) Unless a medical officer directs otherwise on the grounds of health, safety, or cleanliness, the hairstyle and facial hairstyle of a prisoner awaiting trial or during trial may be cut or shaved only to the extent necessary to preserve the appearance of that prisoner at the time of his or her reception to the prison.
 
-(2) This regulation does not apply to prisoners detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+(2) This regulation does not apply to prisoners detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
 
 SR 2000/81 r 136
+
+<details><summary>Amendment history</summary>
+
+- Regulation 188(2): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Prisoners detained for non-payment of money
 
@@ -3495,9 +3514,9 @@ The chief executive must, when considering the issuing of a direction for the tr
 
 - (a) any prisoner who is appealing or applying for leave to appeal against any conviction, order, or sentence; and
 - (b) any accused prisoner who is preparing his or her defence or plea in mitigation; and
-- (c) any prisoner detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) who is preparing for any process or proceeding under that Act.
+- (c) any prisoner detained under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) who is preparing for any process or proceeding under that Act.
 
-(2) When a prisoner to whom this regulation applies is preparing an appeal, application, defence, or plea, or preparing for any proceeding under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the manager of a prison must, as far as is reasonably practicable in the circumstances,—
+(2) When a prisoner to whom this regulation applies is preparing an appeal, application, defence, or plea, or preparing for any proceeding under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300), the manager of a prison must, as far as is reasonably practicable in the circumstances,—
 
 - (a) ensure that the prisoner is provided with adequate facilities to do so, to the extent that this is consistent with the maintenance of safety and security requirements; and
 - (b) facilitate contact between the prisoner and any adviser or assistant (other than another prisoner) helping the prisoner to do so.
@@ -3508,7 +3527,9 @@ SR 2000/81 r 137
 
 <details><summary>Amendment history</summary>
 
+- Regulation 193(1)(c): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Regulation 193(2): substituted, on 1 December 2008, by [regulation 12](../2008/371-corrections-amendment-regulations-2008.md#DLM1659015) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 193(2): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -5012,9 +5033,9 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5024,7 +5045,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5056,6 +5077,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59): [section 8(2)](../../../act/public/2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329)
 
 [Corrections Amendment Regulations 2009](../2009/374-corrections-amendment-regulations-2009.md#DLM2577700) (SR 2009/374)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
