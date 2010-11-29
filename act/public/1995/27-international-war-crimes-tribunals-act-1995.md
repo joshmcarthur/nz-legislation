@@ -9,9 +9,9 @@ assent: "1995-06-09"
 
 # International War Crimes Tribunals Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 9 June 1995
 
@@ -642,11 +642,17 @@ that person may be transported through New Zealand in the custody of another per
 
 the Attorney-General may direct that the person be transported in custody to the foreign country from which the person was first transported, and such a direction shall be sufficient authority for that person's removal from New Zealand by such means as the Attorney-General directs.
 
-(4) For the purposes of enabling the grant of a temporary permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to any person whom it is proposed to transport through New Zealand pursuant to this section, the Attorney-General may issue a certificate, in writing, that the person is to be transported through New Zealand pursuant to this section.
+(4) For the purposes of enabling the grant of a limited visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to any person whom it is proposed to transport through New Zealand pursuant to this section, the Attorney-General may issue a certificate, in writing, that the person is to be transported through New Zealand pursuant to this section.
 
 (5) The Attorney-General may, at any time by notice in writing, cancel any certificate issued under subsection (4) in respect of any person who is in New Zealand for the purposes of being transported through New Zealand pursuant to this section if the Attorney-General is satisfied that that person's presence in New Zealand is no longer necessary for that purpose.
 
 1992 No 86 [s 42(5), (6)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274453)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Assistance in serving documents
 
@@ -1768,7 +1774,7 @@ The President of the International Tribunal for Rwanda shall submit an annual re
 
 ### 1 General
 
-This is a reprint of the International War Crimes Tribunals Act 1995. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International War Crimes Tribunals Act 1995. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1807,7 +1813,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • running heads (the information that appears at the top of each page)
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-### 3 List of amendments incorporated in this reprint (most recent first)
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 203–205](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451451)
 
