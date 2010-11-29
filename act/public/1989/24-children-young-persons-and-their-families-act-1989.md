@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 27 May 1989
 
@@ -5677,9 +5677,15 @@ Nothing in [section 238](#DLM152948) limits the inherent jurisdiction of the Hig
 
 <a id="DLM152967"></a>
 
-#### 244 Immigration Act 1987 (other than sections 126(4) and 142) not affected
+#### 244 Immigration Act 2009 (other than sections 342 to 354) not affected
 
-Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) other than [sections 126(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) other than [sections 342 to 354](../2009/51-immigration-act-2009.md#DLM1441146) (offence provisions) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 244: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Prosecution of children and young persons
 
@@ -11404,7 +11410,7 @@ The Criminal Disclosure Act 2008.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11448,6 +11454,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Children, Young Persons, and Their Families Amendment Act 2010](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827300) (2010 No 102)
 
 [Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837916) (2010 No 2)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Children, Young Persons, and Their Families Amendment Act 2008](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301902) (2008 No 76)
 
