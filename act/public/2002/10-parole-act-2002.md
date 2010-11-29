@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2010-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 5 May 2002
 
@@ -1653,51 +1653,79 @@ If a victim requests information on an offender under [section 43(3)](#DLM138835
 
 <a id="DLM138868"></a>
 
-#### 55 Release for purpose of deportation
+#### 55 Offenders may be released early for deportation
 
-(1) The Minister of Immigration may, by notice in writing to the manager of a prison, order the release of an offender into the custody of any Police employee if—
+(1) The Minister of Immigration may, in the Minister's absolute discretion as defined in [section 11](../2009/51-immigration-act-2009.md#DLM1440590) of the Immigration Act 2009, give the manager of a prison a written notice ordering the release of an offender into the custody of a constable or immigration officer if subsections (3) to (7) apply to the offender.
 
-- (a) the offender is subject to a sentence of imprisonment, including a sentence of imprisonment imposed under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); and
-- (b) the offender has been ordered to be deported from New Zealand by the Governor-General under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, or by the Minister of Immigration under any of [sections 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act; and
-- (c) a copy of the order, or a notice of the making of the order, has been served on the offender; and
-- (d) one of the following applies:
-  - (i) the offender has no right of appeal under that Act against the making of that order:
-  - (ii) the time for bringing that appeal has expired and the offender has not brought an appeal:
-  - (iii) any such appeal has been determined and the order has not been quashed.
+(2) The chief executive may give the manager of a prison a written notice ordering the release of an offender into the custody of a constable or immigration officer at a time within 28 days preceding the offender's statutory release date if subsections (3) to (6) apply to the offender. This subsection does not limit subsection (1).
 
-(2) A notice issued under subsection (1) is sufficient authority for the manager to release the offender accordingly on request by any Police employee.
+(3) The offender must be serving a sentence of imprisonment in the prison.
 
-(3) When a ship or aircraft becomes available to take the offender from New Zealand, and it is practicable in all the circumstances for the offender to leave on that ship or aircraft, a Police employee may require the manager, in accordance with subsection (1), to deliver the offender into the custody of the Police employee; and the Police employee must escort the offender (or arrange for him or her to be escorted) to the seaport or airport and ensure that the offender is placed upon the ship or aircraft and detained there until the ship or aircraft leaves New Zealand.
+(4) The offender—
 
-(4) If for any reason that ship or aircraft is delayed in New Zealand for more than 24 hours, the offender must be returned to the custody of the manager, and, for that purpose, the warrant by which the offender was originally committed to the prison is deemed to be still in force.
+- (a) must have been sentenced to 2 years or less; or
+- (b) must have—
+  - (i) been sentenced to more than 2 years; and
+  - (ii) served either 2 years or one-third of the sentence, whichever is shorter; or
+- (c) must have—
+  - (i) received an indeterminate sentence; and
+  - (ii) served at least 2 years.
 
-(5) If an offender is returned to custody under subsection (4), the manager must, on request by any Police employee, release the offender into the custody of that Police employee for deportation, and the provisions of this section apply in respect of every request until the offender is finally deported.
+(5) The offender must be—
 
-(6) Despite subsection (1), in respect of any offender to whom paragraphs (a) to (d) of that subsection apply, the chief executive may, at any time within 28 days preceding the offender's statutory release date, by notice in writing to the manager of the prison in which the offender is detained, order the release of the offender into the custody of any Police employee in possession of the notice; and that notice is sufficient authority for the manager to release the offender accordingly.
+- (a) liable for deportation under [section 154](../2009/51-immigration-act-2009.md#DLM1440841) of the Immigration Act 2009; or
+- (b) the subject of a deportation order under [section 163](../2009/51-immigration-act-2009.md#DLM1440851) of the Immigration Act 2009; or
+- (c) the subject of a deportation liability notice under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
+- (d) the subject of a removal order under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
+- (e) the subject of a deportation order under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
-(7) If an offender is released into the custody of a Police employee under subsection (6), subsections (3) to (5) apply as if the release were ordered by the Minister of Immigration.
+(6) The offender must be described by one of the following:
 
-(8) If an offender is released and deported under this section, his or her sentence continues to run and, if the offender subsequently returns to New Zealand before the sentence expiry date, the offender is liable to resume serving it.
+- (a) he or she has no right of appeal against his or her liability for deportation:
+- (b) he or she has a right of appeal but has not made an appeal and the time for making an appeal has expired:
+- (c) he or she made an appeal that has been determined by the upholding of the liability for deportation.
 
-1985 No 120 [s 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+(7) The offender must not pose an undue risk to the safety of the community into which he or she is to be deported, as established to the Minister's satisfaction.
 
 <details><summary>Amendment history</summary>
 
-- Section 55(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(3): amended, on 1 October 2008, pursuant to [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(4): amended, on 1 June 2005, pursuant to [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(5): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(5): amended, on 1 October 2008, pursuant to [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 55(6): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 55(7): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 55: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+<a id="DLM3449300"></a>
+
+#### 55A Implementation of early release for deportation
+
+(1) A notice under [section 55(1) or (2)](#DLM138868) is sufficient authority for the manager,—
+
+- (a) if requested by an immigration officer, to release the offender and deliver him or her into the custody of an immigration officer for detention under [section 312](../2009/51-immigration-act-2009.md#DLM1441103) of the Immigration Act 2009; or
+- (b) if requested by a constable, to release the offender and deliver him or her into the custody of a constable for arrest and detention under [section 313](../2009/51-immigration-act-2009.md#DLM1441104) of the Immigration Act 2009.
+
+(2) The offender must be returned to the custody of the manager if the circumstances in [section 336(1)](../2009/51-immigration-act-2009.md#DLM1441137) of the Immigration Act 2009 arise.
+
+(3) The warrant by which an offender was originally committed to the prison is deemed to be still in force for the purpose of his or her return to custody under subsection (2).
+
+(4) This section applies to an offender returned to custody under subsection (2) until he or she is finally deported.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+<a id="DLM3449301"></a>
+
+#### 55B Offenders released early remain offenders under New Zealand law
+
+The following apply to an offender released and deported under [sections 55](#DLM138868) and [55A](#DLM3449300):
+
+- (a) his or her sentence continues to run; and
+- (b) he or she is liable to resume serving the sentence if he or she returns to New Zealand before the sentence expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Section 55B: inserted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -4118,7 +4146,7 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parole Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4160,6 +4188,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Sentencing and Parole Reform Act 2010 (2010 No 33) [sections 15–17(1)](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845346)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Parole (Extended Supervision Orders) Amendment Act 2009](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942800) (2009 No 6)
 
