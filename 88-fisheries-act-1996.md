@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 13 August 1996
 
@@ -2725,7 +2725,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 - (b) the individuals with control of the relevant overseas person collectively have business experience and acumen relevant to that overseas investment:
 - (c) the relevant overseas person has demonstrated financial commitment to the overseas investment:
 - (d) all the individuals with control of the relevant overseas person are of good character:
-- (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (which lists certain persons not eligible for exemptions or permits under that Act):
+- (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1441529) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 - (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
 - (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316).
 
@@ -2734,6 +2734,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 <details><summary>Amendment history</summary>
 
 - Section 57G: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57G(1)(e): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -2766,18 +2767,20 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 <a id="DLM396318"></a>
 
-#### 57I Applying good character and Immigration Act 1987 criteria
+#### 57I Applying good character and Immigration Act 2009 criteria
 
 (1) For the purposes of [section 57G(1)(d)](#DLM396314), the relevant Ministers must take the following factors into account (without limitation) in assessing whether or not a person (**A**) is of good character:
 
 - (a) offences or contraventions of the law by A, or by any person in which A has, or had at the time of the offence or contravention, a 25% or more ownership or control interest (whether convicted or not):
 - (b) any other matter that reflects adversely on the person's fitness to have the particular overseas investment.
 
-(2) For the purposes of [section 57G(1)(e)](#DLM396314), an individual is not an individual of the kind referred to in [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 if a special direction referred to in [section 7(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act has been made permitting a permit to be granted or an exemption to apply to that individual under that Act.
+(2) For the purposes of [section 57G(1)(e)](#DLM396314), an individual is not an individual of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 if a special direction referred to in [section 17(1)(a)](../2009/51-immigration-act-2009.md#DLM1440600)of that Act has been made permitting a visa and entry permission to be granted to that individual under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 57I: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57I heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 57I(2): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -4786,7 +4789,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 (5) If the chief executive consents under subsection (4) to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
 
-- (a) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a work permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) shall be deemed to be an employee:
+- (a) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a temporary entry class visa with conditions that allow the person to work under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) shall be deemed to be an employee:
 - (b) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) shall be deemed to be,—
   - (i) if the operator of the vessel is the employer or contractor of those persons, the operator:
   - (ii) in any other case, the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel:
@@ -4813,6 +4816,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 - Section 103(4): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 1 October 2001, by [section 38(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39956) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(5)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 103(5)(d): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(5)(g): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(6)(a): substituted, on 1 October 2001, by [section 12](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41095) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -18065,7 +18069,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18111,6 +18115,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): [section 6](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309)
 
 [Fisheries Amendment Act 2010](../2010/16-fisheries-amendment-act-2010.md#DLM2853221) (2010 No 16)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): [clause 8](../../../secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md#DLM2433303)
 
