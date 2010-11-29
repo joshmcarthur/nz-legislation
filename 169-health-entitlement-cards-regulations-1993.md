@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 29 November 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -100,13 +100,10 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
   - (i) offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of the term **life insurer** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); or
   - (ii) offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of [section YD 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007:
 
-**ordinarily resident in New Zealand**, in relation to any person, includes a person whom the Director-General is satisfied is in the process of claiming refugee status in New Zealand; but does not include any other person—
+**ordinarily resident in New Zealand**, in relation to any person, includes a person who the Director-General is satisfied is in the process of claiming recognition as a refugee or a protected person in New Zealand; but does not include any other person—
 
-- (a) unlawfully resident or present in New Zealand, or
-- (b) lawfully resident or present in New Zealand but only by virtue of—
-  - (i) a visitor's permit; or
-  - (ii) a temporary work permit; or
-  - (iii) a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other educational establishment:
+- (a) unlawfully resident or present in New Zealand; or
+- (b) lawfully resident or present in New Zealand only by virtue of holding a temporary entry class visa or transit visa
 
 **partner** means, in the phrase “spouse or partner” and in related contexts, a civil union partner.
 
@@ -186,6 +183,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **net income** paragraph (e): substituted, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **net income** paragraph (e)(i): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **net income** paragraph (e)(ii): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **ordinarily resident in New Zealand**: substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Regulation 2(1) **Part KD credit**: repealed, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -949,17 +947,19 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Health Entitlement Cards Regulations 1993. The eprint incorporates all the amendments to the regulations as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Health Entitlement Cards Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) (SR 2010/20)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Health Entitlement Cards Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/16-health-entitlement-cards-amendment-regulations-2009.md) (SR 2009/16)
 
