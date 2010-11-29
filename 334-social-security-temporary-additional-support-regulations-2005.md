@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 29 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -116,7 +116,7 @@ In these regulations, unless the context otherwise requires,—
 - (h) New Zealand superannuation; and
 - (i) a veteran’s pension
 
-**standard costs**, as defined by  [section 132AB(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and in relation to an applicant, means the appropriate amount set out in [Schedule 3](#DLM363607)
+**standard costs**, as defined by [section 132AB(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and in relation to an applicant, means the appropriate amount set out in [Schedule 3](#DLM363607)
 
 **standard tax** has the meaning given to it by [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001 or by [section 74C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, whichever is applicable
 
@@ -126,7 +126,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4 **ACC earner levies**: amended, on 3 March 2010, by [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010  (2010 No 1).
+- Regulation 4 **ACC earner levies**: amended, on 3 March 2010, by [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 4 **standard costs**: amended, on 1 April 2006, by[regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Regulation 4 **upper limit**: substituted, on 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
 
@@ -425,13 +425,13 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM363266"></a>
 
-#### 10A Variation of upper limit for persons awaiting decision on refugee status, refugees, and certain applicants for residence permits
+#### 10A Variation of upper limit for persons awaiting decision on refugee or protected person claims, refugees and protected persons, and certain applicants for residence class visas
 
 (1) Subclause (2) applies, instead of [regulation 10(3)](#DLM363262), when calculating under regulation 10(1) the amount of temporary additional support that may be granted per week to a person who the chief executive is satisfied is—
 
-- (a) a person of the kind referred to in [section 74A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person lawfully present in New Zealand awaiting the outcome of his or her application for refugee status in New Zealand); or
-- (b) a person referred to in [section 74A(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person who has refugee status in New Zealand); or
-- (c) a person referred to in [section 74A(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person applying for a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) who is compelled to remain in New Zealand through some unforeseen circumstances).
+- (a) a person of the kind referred to in [section 74A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person lawfully present in New Zealand awaiting the outcome of his or her claim for recognition as a refugee or a protected person in New Zealand); or
+- (b) a person referred to in [section 74A(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person who is recognised as a refugee or a protected person in New Zealand); or
+- (c) a person referred to in [section 74A(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (a person applying for a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) who is compelled to remain in New Zealand through some unforeseen circumstances).
 
 (2) The **upper limit** is the higher of—
 
@@ -440,7 +440,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10A: inserted, on 1 April 2006, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
+- Regulation 10A: substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -955,7 +955,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -967,7 +967,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1005,6 +1005,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../../../act/
 [Social Security (Temporary Additional Support) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/26-social-security-temporary-additional-support-amendment-regulations-2010.md) (SR 2010/26)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) (SR 2009/406)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/23-social-security-temporary-additional-support-amendment-regulations-2009.md) (SR 2009/23)
 
