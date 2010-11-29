@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 November 2010
 
 **Assent:** 17 October 2002
 
@@ -758,28 +758,42 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 <a id="DLM158532"></a>
 
-#### 39 Notice of proposal to consider making deportation order and of hearing of appeal against deportation order
+#### 39 Notice of proposal to cancel or suspend liability for deportation
 
-(1) If the Minister of Immigration proposes to consider making a deportation order under [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 in respect of an offender whose liability to deportation arises out of a conviction for a particular offence,—
+(1) The chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must perform the actions in subsection (2) if—
 
-- (a) the chief executive of the Department of Labour must advise each specified person (as defined in subsection (2)) that the Minister proposes to consider making an order of that kind; and
-- (b) that chief executive must ask each specified person to give the current address of a victim of the offence to that chief executive if that address—
-  - (i) has been given or forwarded to the specified person under [section 31](#DLM157897) or [section 33](#DLM158502); and
-  - (ii) has not been forwarded by the specified person under [section 33](#DLM158502); and
-- (c) each specified person must, as soon as practicable after receiving a request under paragraph (b), consider, respond to, and if possible comply with, that request.
+- (a) a person is liable for deportation under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) as a result of any criminal offending; and
+- (b) the Minister of Immigration is considering cancelling or suspending the person’s liability for deportation or the person appeals against his or her liability for deportation to the Immigration and Protection Tribunal.
 
-(2) For the purposes of subsection (1), each of the following persons is a specified person:
+(2) If subsection (1) applies, the chief executive must—
+
+- (a) advise each specified person (as defined in subsection (4)) that—
+  - (i) the Minister is considering suspending or cancelling the liability for deportation of the criminal offender; or
+  - (ii) the criminal offender has appealed against his or her liability for deportation to the Immigration and Protection Tribunal; and
+- (b) ask the specified person to provide the current address of the victim of the offence to the chief executive if that address—
+  - (i) has been given or forwarded to the specified person under [section 31](#DLM157897) or [33](#DLM158502); and
+  - (ii) has not been forwarded by the specified person under [section 33](#DLM158502).
+
+(3) Each specified person must, as soon as practicable after receiving a request under subsection (2)(b), consider, respond to, and, if possible, comply with that request.
+
+(4) For the purposes of subsection (2), each of the following persons is a specified person:
 
 - (a) the Commissioner of Police:
 - (b) the chief executive of the Department of Corrections:
 - (c) the Director-General of Health.
 
-(3) If a victim's address is given to the chief executive of the Department of Labour under subsection (1),—
+(5) If the victim’s address is given to the chief executive under subsection (2),—
 
-- (a) that chief executive must, if practicable, give the victim notice that the Minister proposes to consider making a deportation order in respect of the offender under [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987; and
-- (b) if an order of that kind is made and the offender concerned appeals against the order under [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, that chief executive must give the victim's address to the Deportation Review Tribunal referred to in [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, and that Tribunal must give the victim prior notice of the hearing of the appeal.
+- (a) the chief executive must, if practicable, give the victim notice that the Minister is considering cancelling or suspending the deportation liability of the offender under [section 172](../2009/51-immigration-act-2009.md#DLM1440865) of the Immigration Act 2009; and
+- (b) if a deportation liability notice has been served and the offender concerned appeals against that liability for deportation on humanitarian grounds under [section 206](../2009/51-immigration-act-2009.md#DLM1440920) of that Act, the chief executive must give the victim’s address to the Immigration and Protection Tribunal, and that Tribunal must give the victim prior notice of the hearing of the appeal.
 
-(4) Failure to comply with subsection (1) or subsection (3) does not invalidate an order of the kind referred to in subsection (3)(a) or a decision on an appeal of the kind referred to in subsection (3)(b).
+(6) Failure to comply with subsection (2) or (5) does not invalidate any decision of the kind referred to in subsection (5)(a) or a decision on an appeal of the kind referred to in subsection (5)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 39: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Representatives for notice
 
@@ -871,9 +885,15 @@ A victim to whom this section applies may participate in the process for making 
 
 <a id="DLM158548"></a>
 
-#### 48 Victim may make submissions on making of deportation order or offender's appeal against deportation order
+#### 48 Victim may make submission on consideration of cancellation or suspension of liability for deportation, or offender’s appeal against deportation
 
-A victim to whom this section applies may make submissions to the Minister of Immigration and to the Deportation Review Tribunal, in accordance with [sections 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [105A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
+A victim to whom this section applies may make submissions to the Minister of Immigration and to the Immigration and Protection Tribunal, in accordance with [sections 173](../2009/51-immigration-act-2009.md#DLM1440866) and [208](../2009/51-immigration-act-2009.md#DLM1440922) of the Immigration Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM158549"></a>
 
@@ -1025,9 +1045,9 @@ The Victims of Offences Act 1987 (1987 No 173) is repealed.
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Victims' Rights Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1037,7 +1057,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1065,6 +1085,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
