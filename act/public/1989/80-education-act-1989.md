@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 29 September 1989
 
@@ -61,10 +61,8 @@ An Act to reform the administration of education
 **domestic student**, at any time, means a person who is then—
 
 - (a) a New Zealand citizen; or
-- (b) the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
-- (c) by virtue of paragraph (a) or paragraph (b) or paragraph (f) of [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-- (d) exempted under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act from the requirement to hold a permit granted under that Act; or
-- (e) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+- (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
+- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
 **enrolment scheme** means a scheme adopted (and not since abandoned) under [section 11H](#DLM177827); and includes any amendments to the scheme that have been adopted under [section 11M](#DLM177846)
 
@@ -120,7 +118,7 @@ An Act to reform the administration of education
 
 is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
 
-(4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
+(4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
 (5) Regulations made under subsection (4),—
 
@@ -135,8 +133,7 @@ is, for the purposes of subsection (1), conclusive evidence of the matter certif
 - Section 2(1) **composite school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **correspondence school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **domestic student**: substituted, on 23 July 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) **domestic student** paragraph (b): substituted, on 1 January 2003, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **enrolment scheme**: substituted, on 19 December 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 2(1) **enrolment scheme**: amended, on 8 July 2000, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 2(1) **exempt student**: inserted, on 1 January 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
@@ -155,6 +152,7 @@ is, for the purposes of subsection (1), conclusive evidence of the matter certif
 - Section 2(3): added, on 1 January 1990, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(3)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(4): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(5): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(6): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
@@ -2680,7 +2678,11 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 - (a) is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
 - (b) is for the time being exempted under [section 4C](#DLM177455)
 
-**foreign student** has the same meaning as in [section 2(1)](#DLM175965)
+**foreign student** means a person who is not a New Zealand citizen and is—
+
+- (a) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
+- (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time; or
+- (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -2713,7 +2715,7 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 - Section 60 **domestic student**: substituted, on 20 May 2010, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 60 **exempt student**: inserted, on 1 January 1990, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 60 **exempt student** paragraph (b): amended, on 1 January 1992, by[section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 **foreign student**: substituted, on 20 May 2010, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 60 **foreign student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 60 **Minister**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **Ministry**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **national curriculum objective**: repealed, on 1 January 1992, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -5288,9 +5290,9 @@ are held in an election year before 1 May, no trustee shall go out of office und
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 - (de) is a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty imposed on the person; or
 - (e) is not a New Zealand citizen, and is—
-  - (i) a person to whom [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 applies; or
-  - (ii) a person obliged, by or pursuant to that Act or any other enactment, to leave New Zealand immediately or within a specified time (being a time that, when specified, was less than 12 months); or
-  - (iii) deemed for the purposes of that Act to be in New Zealand unlawfully,—
+  - (i) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
+  - (ii) a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time (being a time that, when specified, was less than 12 months); or
+  - (iii) treated for the purposes of that Act as being unlawfully in New Zealand—
 
 may not become an elected, appointed, or co-opted trustee.
 
@@ -5317,7 +5319,7 @@ may not become an elected, appointed, or co-opted trustee.
 - Section 103(1)(dc): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dd): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(de): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(e)(ii): amended, on 1 January 1992, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 103(1)(e): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 103(2): repealed, on 8 July 2000, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(2A): repealed, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(3): substituted, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -8914,10 +8916,8 @@ and in that case the Minister may refuse to consider whether or not to take the 
 **domestic student**, at any time, means a person who is then—
 
 - (a) a New Zealand citizen; or
-- (b) the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
-- (c) by virtue of paragraph (a), paragraph (b), or paragraph (f) of [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-- (d) exempted under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act from the requirement to hold a permit granted under that Act; or
-- (e) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+- (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
+- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
 **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
@@ -9037,7 +9037,7 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 (3) The definitions of the terms college of education, polytechnic, specialist college, university and wananga do not apply for the purposes of subsections (1), (2), and (4) of [section 162](#DLM183668).
 
-(4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
+(4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
 (5) Regulations made under subsection (4),—
 
@@ -9059,7 +9059,7 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **Commission**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **constitutents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **designated polytechnic**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 159(1) **domestic student** paragraph (b): substituted, on 1 January 2003, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) **funding approval**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **give public notice**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **government training establishment**: substituted, on 25 June 1993, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
@@ -9082,6 +9082,7 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(2)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 159(5): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(6): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
@@ -13949,13 +13950,14 @@ The Qualifications Authority shall not consider an application for the registrat
 
 #### 236B Establishment to notify immigration officer if student withdraws from course
 
-(1) A private training establishment shall ensure that, within 7 days of the withdrawal of any student from a course of study or training at the establishment, an immigration officer (within the meaning of paragraph (a) of the definition of that term in section 2(1) of the Immigration Act 1987) is given written notice of the name of the student and the course, and the day on which the student withdrew.
+(1) A private training establishment shall ensure that, within 7 days of the withdrawal of any student from a course of study or training at the establishment, an immigration officer (within the meaning of [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) is given written notice of the name of the student and the course, and the day on which the student withdrew.
 
 (2) Subsection (1) does not apply to a student if the establishment (or governing body) is satisfied on reasonable grounds that the student is a domestic student.
 
 <details><summary>Amendment history</summary>
 
 - Section 236B: inserted, on 1 January 1992, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236B(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -20989,7 +20991,7 @@ The validity of any action of the Authority must be determined as if at all mate
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 27 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -21035,6 +21037,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Education Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) (2010 No 25)
 
 [Education (Polytechnics) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) (2009 No 70)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Education (Extension of Application Period) Order 2009 (SR 2009/232): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md)
 
