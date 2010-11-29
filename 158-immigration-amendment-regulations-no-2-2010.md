@@ -10,7 +10,9 @@ gazetted: "2010-06-10"
 
 # Immigration Amendment Regulations (No 2) 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/158/en/2010-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/158/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 8th day of June 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Immigration Amendment Regulations (No 2) 2010: revoked, at 2 am on 29 November 2010, pursuant to [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -66,7 +80,7 @@ These regulations amend the [Immigration Regulations 1999](https://github.com/jo
 
 (2) [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 1 is amended by omitting “r 26(3)(a)” and substituting “r 26(2)(a)”.
 
-(3) [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) is amended by revoking Part 5 and substituting the Parts 5 and 6 set out in the [Schedule](#DLM3007009) of these regulations.
+(3) [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) is amended by revoking Part 5 and substituting the Parts 5 and 6 set out in the Schedule of these regulations.
 
 <a id="DLM3007009"></a>
 
@@ -115,8 +129,26 @@ The amendments will also allow the holder of any other temporary permit to under
 
 In addition, the amendments will allow the holder of a visitor's permit to undertake a single period of study in any of years 1 to 13 in a primary, intermediate, secondary, or composite school of not more than a total of 3 calendar months' duration. The period of study must be started and completed within a calendar year and must not be undertaken in term 1 if the person held a visitor's permit and undertook a period of study in term 4 of the immediately preceding year.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 June 2010.
 
-These regulations are administered by the Department of Labour.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Immigration Amendment Regulations (No 2) 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Immigration Act 2009 (2009 No 51): [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346)
