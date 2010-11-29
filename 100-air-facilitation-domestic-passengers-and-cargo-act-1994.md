@@ -9,11 +9,25 @@ assent: "1994-10-20"
 
 # Air Facilitation (Domestic Passengers and Cargo) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/100/en/1996-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/100-air-facilitation-domestic-passengers-and-cargo-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/100/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 **Assent:** 20 October 1994
 
 **Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Air Facilitation (Domestic Passengers and Cargo) Act 1994: repealed, at 2 am on 29 November 2010, by [section 406(3)(b)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 An Act to amend the Customs Act 1966 and the Immigration Act 1987
 
@@ -200,4 +214,18 @@ The principal Act is hereby amended by inserting, after [section 126A](https://g
 
 [Sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/6-air-facilitation-act-1993.md) of the Air Facilitation Act 1993 are hereby consequentially repealed.
 
-This Act is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is an eprint of the Air Facilitation (Domestic Passengers and Cargo) Act 1994. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(3)(b)](../2009/51-immigration-act-2009.md#DLM1441347)
