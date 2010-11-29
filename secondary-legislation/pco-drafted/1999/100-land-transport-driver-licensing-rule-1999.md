@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 29 November 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -419,7 +419,7 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
   - (ii) a certificate confirming New Zealand citizenship:
   - (iii) a certificate confirming registration of citizenship by descent; or
 - (e) a current certificate of identity issued under the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432); or
-- (f) a current certificate of identity, as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987; or
+- (f) a current certificate of identity, as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009; or
 - (g) *\[Revoked\]*
 - (h) a current refugee travel document issued by or on behalf of the Government of New Zealand; or
 - (i) a New Zealand Police or New Zealand Defence Force photo-identity card issued to non-civilian staff that is current or has expired within the 2 years immediately preceding the date of application; or
@@ -456,6 +456,7 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 - Clause 10(1)(b): substituted, on 1 June 2006, by [clause 7(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 10(1)(e): substituted, on 1 June 2006, by [clause 7(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 10(1)(f): substituted, on 1 June 2006, by [clause 7(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 10(1)(f): amended, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Clause 10(1)(g): revoked, on 1 June 2006, by [clause 7(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 10(1)(h): substituted, on 1 June 2006, by [clause 7(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 10(1)(k): revoked, on 1 June 2006, by [clause 7(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375692) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -782,7 +783,7 @@ The holder of a driving instructor endorsement must—
 
 - Clause 26(1)(b): revoked, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 26(2)(f): substituted, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 26(2)(f)(i): amended, on 1 October 2008, by [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 26(2)(f)(i): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 26(2)(g): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(2)(h): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(3): added, on 1 June 2006, by [clause 12(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -2515,7 +2516,7 @@ The Agency may approve the following courses:
 - (d) driving improvement courses for the purposes of [section 92(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (e) dangerous goods courses for the purposes of [section 92(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
 - (f) work time and fatigue management courses for the purposes of [Part 4B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434620) of the Act.
-- (f) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months:
+- (f) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months.
 
 <details><summary>Amendment history</summary>
 
@@ -3729,9 +3730,9 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3741,7 +3742,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3771,6 +3772,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Land Transport (Driver Licensing) Amendment Rule 2010](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740170) (SR 2010/51)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2008](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783600) (SR 2009/1)
 
