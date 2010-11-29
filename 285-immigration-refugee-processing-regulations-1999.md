@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration (Refugee Processing) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/285/en/1999-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/285/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 1999
+**Version as at:** 29 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Immigration (Refugee Processing) Regulations 1999: revoked, at 2 am on 29 November 2010, by [section 405(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 Pursuant to [section 129Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -54,7 +60,7 @@ In these regulations—
 
 - (a) the Refugee Convention has ceased to apply to a person who has previously been recognised as a refugee in terms of Article 1C of the Convention:
 - (b) recognition of a person as a refugee has been procured by fraud, forgery, false or misleading representation, or concealment of relevant information:
-- (c) a person already recognised as a refugee is excluded from the protection of the Refugee Convention, in any case where the matters dealt with in Articles 1D, 1E, and 1F of the Convention were not properly considered for any reason, including by reason of fraud, forgery, false or misleading representation, or concealment of relevant information:
+- (c) a person already recognised as a refugee is excluded from the protection of the Refugee Convention, in any case where the matters dealt with in Articles 1D, 1E, and 1F of the Convention were not properly considered for any reason, including by reason of fraud, forgery, false or misleading representation, or concealment of relevant information
 
 **officer** means a refugee status officer.
 
@@ -359,19 +365,19 @@ Unless otherwise specified in these regulations, any matter that is to be commun
 
 [Section 129H(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Immigration Act 1987
 
-**To** \[*Name or organisation*\]
+**To** \[*name or organisation*\]
 
-**Of** \[*Address*\]
+**Of** \[*address*\]
 
-Pursuant to [section 129H(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 I have good cause to suspect that you are in possession or control of a document, namely, \[*Specify document*\], which relates to \[*Name of claimant*\], who has claimed refugee status.
+Pursuant to [section 129H(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 I have good cause to suspect that you are in possession or control of a document, namely, \[*specify document*\], which relates to \[*name of claimant*\], who has claimed refugee status.
 
 If you are in possession of the above document, I require you to surrender it to me by either delivering it personally or posting it to the following address:
 
-\[*Office*\]
+Office:
 
-\[*Street and number or PO Box*\]
+Street and number or PO Box:
 
-\[*Town*\]
+Town:
 
 Signed:
 
@@ -383,7 +389,7 @@ Date:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM293244"></a>
+<a id="DLM3404100"></a>
 
 ## Explanatory note
 
@@ -403,9 +409,9 @@ Date of notification in *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is a reprint of the Immigration (Refugee Processing) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 27 August 1999, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration (Refugee Processing) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -415,7 +421,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -443,3 +449,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 405(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346)
