@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 29 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -559,22 +559,18 @@ SR 1991/295 rr 34, 36
 
 - (a) he or she—
   - (i) is a New Zealand citizen; or
-  - (ii) satisfies the chief executive that he or she—
-    - (A) is a citizen of a country whose citizens are exempt from the requirement under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to hold a permit in order to reside in New Zealand; and
-    - (B) is ordinarily resident in New Zealand; and
-    - (C) has resided in New Zealand for at least 2 years; or
-  - (iii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand for at least 2 years (other than as a consequence of being a citizen of a country to which paragraph (ii)(A) applies); or
-  - (iv) satisfies the chief executive that he or she is a refugee and is entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand; or
-  - (v) satisfies the chief executive that he or she is entitled under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
-    - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) as a refugee; and
-    - (B) held a residence permit issued under that Act; and
+  - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand for at least 2 years; or
+  - (iii) satisfies the chief executive that he or she is a refugee or a protected person and is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand; or
+  - (iv) satisfies the chief executive that he or she is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
+    - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee; and
+    - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
 - (b) makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) either—
   - (i) is enrolled in a full-time course at a tertiary provider or secondary school and meets the attendance and performance requirements of that provider or school for tuition; or
   - (ii) is approved to study overseas under [regulation 26](#DLM260367); or
   - (iii) is approved to study in a part-time course under subclause (2).
 
-(1A) Subclause (1)(a)(v) is subject to [regulation 47A(a)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+(1A) Subclause (1)(a)(iv) is subject to [regulation 47A(a)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
 
 (2) An allowance continued by [regulation 3(a) to (e)](#DLM259987) may be paid to every student enrolled, or intending to enrol, in a course that is less than a full-time course, who would otherwise be eligible for such allowance, if—
 
@@ -597,9 +593,11 @@ SR 1991/295 rr 9, 22(3)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1)(a)(iv): amended, on 1 October 2010, by [regulation 4(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 12(1)(a)(v): added, on 1 October 2010, by [regulation 4(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1)(a): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 12(1)(a)(iii): amended, immediately after 2 am on 29 November 2010, by [regulation 5(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1A): amended, immediately after 2 am on 29 November 2010, by [regulation 5(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 
@@ -1288,7 +1286,7 @@ SR 1991/295 r 51
 
 An application made on or after 1 October 2010 for an allowance in respect of a course of study commencing before 1 January 2011, despite any other provision of these regulations to the contrary,—
 
-- (a) is not subject to [regulation 12(1)(a)(v)](#DLM260337) but is subject to regulation 12(1)(a) as in force immediately before it was amended by [regulation 4](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010:
+- (a) is not subject to [regulation 12(1)(a)(iv)](#DLM260337) but is subject to regulation 12(1)(a) as in force immediately before it was amended by [regulation 4](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010:
 - (b) is not subject to [regulation 13(2)](#DLM260340) but is subject to regulation 13 as in force immediately before it was amended by [regulation 6](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010:
 - (c) is not subject to [regulation 20(1)](#DLM260357) to (7) but is subject to the regulation 20 revoked on 1 October 2010 by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010:
 - (d) is not subject to [regulation 21(1)](#DLM260358) and (2) but is subject to regulation 21 as in force immediately before it was amended by [regulation 9](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010:
@@ -1298,6 +1296,7 @@ An application made on or after 1 October 2010 for an allowance in respect of a 
 <details><summary>Amendment history</summary>
 
 - Regulation 47A: inserted, on 1 October 2010, by [regulation 13](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184417) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 47A(a): amended, immediately after 2 am on 29 November 2010, by [regulation 14](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184419) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 
 </details>
 
@@ -1648,7 +1647,7 @@ These regulations are the Student Allowances Amendment Regulations (No 2) 2008.
   - (i) is aged 24; or
   - (ii) is under the age of 24 and has a sibling aged 24 who is studying.
 
-(2) The allowances payable to a student who meets the criteria in subclause (1) must not be reduced as a result only of the amendments made by regulations [4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), and [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446).
+(2) The allowances payable to a student who meets the criteria in subclause (1) must not be reduced as a result only of the amendments made by [regulations 4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), and [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446).
 
 (3) Subclause (2) applies only until the first of the following occurs—
 
@@ -1664,7 +1663,7 @@ Date of notification in *Gazette*: 28 August 2008.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1712,6 +1711,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../../..
 [Student Allowances Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) (SR 2010/29)
 
 [Student Allowances Amendment Regulations (No 2) 2009](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170914) (SR 2009/191)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Student Allowances Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) (SR 2009/22)
 
