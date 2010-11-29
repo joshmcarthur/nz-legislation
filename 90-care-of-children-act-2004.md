@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 21 November 2004
 
@@ -2230,7 +2230,7 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 
 (2) In determining whether subsection (1)(e) applies in respect of an application made under [section 105(1)](#DLM317928) in respect of a child, the court may consider, among other things,—
 
-- (a) whether the return of the child would be inconsistent with any rights that the child, or any other person, has under the law of New Zealand relating to political refugees or political asylum:
+- (a) whether the return of the child would be inconsistent with any rights that the child, or any other person, has under the law of New Zealand relating to refugees or protected persons:
 - (b) whether the return of the child would be likely to result in discrimination against the child or any other person on any of the grounds on which discrimination is not permitted by the United Nations International Covenants on Human Rights.
 
 (3) On hearing an application made under [section 105(1)](#DLM317928) in respect of a child, a court must not refuse to make an order under section 105(2) in respect of the child just because there is in force or enforceable in New Zealand an order about the role of providing day-to-day care for that child, but the court may have regard to the reasons for the making of that order.
@@ -2241,6 +2241,7 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 
 - Section 106(1): amended, on 20 September 2007, by [section 5(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968107) of the Care of Children Amendment Act 2007 (2007 No 44).
 - Section 106(1)(d): amended, on 20 September 2007, by [section 5(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968107) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 106(2)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -3718,9 +3719,9 @@ The Ministry of Foreign Affairs of the Kingdom of the Netherlands shall notify t
 
 ### 1 General
 
-This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 18 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Care of Children Act 2004. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3730,7 +3731,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3758,6 +3759,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Care of Children Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) (2008 No 74)
 
