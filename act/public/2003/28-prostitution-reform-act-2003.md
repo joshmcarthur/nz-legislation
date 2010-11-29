@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 November 2010
 
 **Assent:** 27 June 2003
 
@@ -283,25 +283,31 @@ Without limiting [section 145](../2002/84-local-government-act-2002.md#DLM172978
 
 <a id="DLM197871"></a>
 
-#### 19 Application of Immigration Act 1987
+#### 19 Application of Immigration Act 2009
 
-(1) No permit may be granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to a person on the basis that the person—
+(1) No visa may be granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to a person on the basis that the person—
 
 - (a) has provided, or intends to provide, commercial sexual services; or
 - (b) has acted, or intends to act, as an operator of a business of prostitution; or
 - (c) has invested, or intends to invest, in a business of prostitution.
 
-(2) It is a condition of every temporary permit or limited purpose permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) that the holder of the permit may not, while in New Zealand,—
+(2) It is a condition of every temporary entry class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) that the holder of the visa may not, while in New Zealand,—
 
 - (a) provide commercial sexual services; or
 - (b) act as an operator of a New Zealand business of prostitution; or
 - (c) invest in a New Zealand business of prostitution.
 
-(3) A temporary permit or limited purpose permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) may be revoked if the holder does any of the things listed in subsection (2)(a) to (c).
+(3) It is sufficient reason for the Minister of Immigration or an immigration officer to determine that a temporary entry class visa holder is liable for deportation under [section 157](../2009/51-immigration-act-2009.md#DLM1440844) of the Immigration Act 2009 if the Minister or the officer believes, on reasonable grounds, that the holder is engaged in any of the things listed in subsection (2)(a) to (c) of this section.
 
-(4) If the holder of a residence permit is subject to a requirement under [section 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, the requirement is deemed not to have been met (for the purpose of revoking the permit under [section 20(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act) if the permit holder acts as an operator of, or invests in, a New Zealand business of prostitution.
+(4) Any conditions of a resident visa are deemed not to have been met and the resident is liable for deportation under [section 159](../2009/51-immigration-act-2009.md#DLM1440847) of the Immigration Act 2009 if the Minister of Immigration or an immigration officer determines that the holder of a resident visa acts as an operator of, or invests in, a New Zealand business of prostitution.
 
-(5) This section applies with respect to every permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), and to every requirement imposed under [section 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, whether granted or imposed before or after the commencement of this section.
+(5) This section applies to all visas and permits held and all requirements and conditions imposed under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), whether granted or imposed before or after the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Prohibitions on use in prostitution of persons under 18 years
 
@@ -869,9 +875,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ### 1 General
 
-This is a reprint of the Prostitution Reform Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prostitution Reform Act 2003. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -881,7 +887,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -909,6 +915,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2003 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
