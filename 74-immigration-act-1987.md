@@ -9,9 +9,9 @@ assent: "1987-04-21"
 
 # Immigration Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2010-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/74-immigration-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/74-immigration-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/74/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 21 April 1987
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour
+
+<details><summary>Amendment history</summary>
+
+- Immigration Act 1987: repealed, at 2 am on 29 November 2010, by [section 404](../2009/51-immigration-act-2009.md#DLM1441345) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 An Act generally to reform the law relating to immigration, and in particular to remove the need for persons who are in New Zealand unlawfully to be dealt with by way of criminal prosecution
 
@@ -9264,17 +9270,17 @@ A copy of the present Protocol, of which the Chinese, English, French, Russian a
 
 ### 1 General
 
-This is an eprint of the Immigration Act 1987. It incorporates all the amendments to the Act as at 2 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Immigration Act 1987. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Immigration Act 2009 (2009 No 51): [sections 476–478](../2009/51-immigration-act-2009.md#DLM2393704)
+Immigration Act 2009 (2009 No 51): [sections 404](../2009/51-immigration-act-2009.md#DLM1441345), [476–478](../2009/51-immigration-act-2009.md#DLM2393704)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
