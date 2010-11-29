@@ -9,9 +9,9 @@ assent: "2002-12-18"
 
 # Pitcairn Trials Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/83-pitcairn-trials-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/83/en/2005-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/83-pitcairn-trials-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/83/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2005
+**Version as at:** 29 November 2010
 
 **Assent:** 24 December 2002
 
@@ -220,28 +220,28 @@ If the Agreement or this Act confers a power, or imposes a duty or function, on 
 
 <a id="DLM170232"></a>
 
-#### 10 Limited purpose visas or limited purpose permits under Immigration Act 1987 for certain participants in trials
+#### 10 Limited visas under Immigration Act 2009 for certain participants in trials
 
-(1) If this section applies to a person,—
-
-- (a) the Minister (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) or a visa officer may, if he or she thinks fit, issue a limited purpose visa to the person under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (b) the Minister (as so defined) or appropriate immigration officer may, if he or she thinks fit, grant a limited purpose permit (or a further limited purpose permit) to the person under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+(1) If this section applies to a person, the Minister (as defined in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) or an immigration officer may, if he or she thinks fit, grant a limited visa (or a further limited visa, if appropriate) and entry permission to the person under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
 (2) This section applies to a person only if—
 
 - (a) the person is a person specified in [section 11](#DLM170233); and
 - (b) the person is coming to, or is in, New Zealand; and
-- (c) the person is not a New Zealand citizen, a person exempt under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) from the requirement to hold a permit, or a person who already holds a permit granted under that Act (other than a permit granted in accordance with subsection (1)(b)); and
-- (d) the person's presence in New Zealand is or will be necessary or desirable in connection with a purpose specified in [section 12](#DLM170234).
+- (c) the person is not a New Zealand citizen or a person who already holds a visa (other than a transit visa) granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
+- (d) the person’s presence in New Zealand is or will be necessary or desirable in connection with a purpose specified in [section 12](#DLM170234).
 
-(3) This section applies whether or not the person concerned applies for, or consents to the issuing or granting of, the visa or permit, and despite anything to the contrary in any provision of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) that relates to—
+(3) This section applies whether or not the person concerned applies for, or consents to the granting of, the visa or entry permission, and despite anything to the contrary in any provision of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) that relates to the granting of limited visas.
 
-- (a) the issuing of limited purpose visas; or
-- (b) the granting of limited purpose permits.
-
-(4) The issue of a visa, or grant of a permit, under this section and the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) does not affect the application of that Act to the person concerned.
+(4) The grant of a visa or entry permission under this section and the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) does not affect the application of that Act to the person concerned.
 
 (5) Subsection (4) is subject to subsection (3) and [section 13](#DLM170235).
+
+<details><summary>Amendment history</summary>
+
+- Section 10: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM170233"></a>
 
@@ -268,19 +268,22 @@ The purposes referred to in [section 10(2)(d)](#DLM170232) are—
 
 <a id="DLM170235"></a>
 
-#### 13 Expiry or revocation of limited purpose permits may be effective immediately upon giving or service of notice
+#### 13 Expiry of limited visa and liability for deportation may be effective immediately upon giving or service of notice
 
-(1) This section applies to the holder of a limited purpose permit (or further limited purpose permit) granted in accordance with [section 10](#DLM170232) if—
+(1) This section applies to the holder of a limited visa (or further limited visa) granted in accordance with [section 10](#DLM170232) if—
 
-- (a) an immigration officer is, under [section 34C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as applied by [section 10](#DLM170232) of this Act), to give the holder a notice specifying an expiry date for the permit that is a date earlier than the latest date on which the permit will expire; or
-- (b) the permit is to be revoked under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as applied by [section 34E(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act and by [section 10](#DLM170232) of this Act).
+- (a) an immigration officer is, under [section 84(2)](../2009/51-immigration-act-2009.md#DLM1440706) of the Immigration Act 2009 (as applied by [section 10](#DLM170232) of this Act), to give the holder a notice specifying an expiry date for the visa that is a date earlier than the latest date on which the visa will expire; or
+- (b) the holder of the visa is determined to be liable for deportation under [section 157(1)](../2009/51-immigration-act-2009.md#DLM1440844) of the Immigration Act 2009 (as applied by [section 10](#DLM170232) of this Act).
 
-(2) In the situation in subsection (1)(a), the notice specifying an earlier expiry date for the permit may, despite [section 34C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
+(2) In the situation in subsection (1)(a), the notice specifying an earlier expiry date for the visa may, despite [section 84(2)](../2009/51-immigration-act-2009.md#DLM1440706) of the Immigration Act 2009, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
 
-(3) In the situation in subsection (1)(b), the holder may be treated, for the purposes of [section 33(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, as if he or she were a person to whom section 33(4) of that Act applies and, if the holder is treated in that way,—
+(3) In the situation in subsection (1)(b), the deportation liability notice given under [section 170](../2009/51-immigration-act-2009.md#DLM1440862) of the Immigration Act 2009 must notify the holder that the holder is immediately liable for deportation.
 
-- (a) the notice of the revocation given under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act must notify the holder that the revocation is effective immediately upon service of the notice; and
-- (b) the revocation becomes effective immediately upon service of the notice under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
+<details><summary>Amendment history</summary>
+
+- Section 13: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Relationship with certain Acts
 
@@ -291,7 +294,7 @@ The purposes referred to in [section 10(2)(d)](#DLM170232) are—
 (1) Nothing in this Act limits or affects the general use or application of the following Acts:
 
 - (a) [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627):
-- (b) [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
+- (b) [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
 (2) However, the use or application of those Acts is in certain circumstances extended or affected by [sections 10 to 13](#DLM170232), [35](#DLM170266) and [36](#DLM170267), and [52 to 54](#DLM170292), and [Schedule 2](#DLM170853).
@@ -300,6 +303,12 @@ The purposes referred to in [section 10(2)(d)](#DLM170232) are—
 
 - (a) affects the use or application of [Part 3](../1999/55-extradition-act-1999.md#DLM26201) of the Extradition Act 1999 in relation to a surrender to which those provisions of this Act do not apply (for example, in relation to the surrender of a Pitcairn accused in respect of an offence to be tried by a Pitcairn Court in a Pitcairn trial outside New Zealand); or
 - (b) prevents the United Kingdom of Great Britain and Northern Ireland, or Pitcairn, or any other part or parts of the United Kingdom of Great Britain and Northern Ireland from being declared under that Act to be a designated country, or prevents [Part 4](../1999/55-extradition-act-1999.md#DLM26265) of that Act from being applied to any of those countries.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Regulations
 
@@ -1162,7 +1171,7 @@ If any of the following occurs, the Minister must immediately give notice to the
 (5) No person may be detained under an order made under this section for more than 28 days, but the person may be released before the expiry of 28 days if, upon release, the person is taken into the custody of—
 
 - (a) a member of the New Zealand Police or an **authorised person** (being a person who is authorised by the Governor to take custody of the person), for the purpose of removing the detained person from New Zealand; or
-- (b) a person who is exercising powers under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or any other enactment.
+- (b) a person who is exercising powers under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) or any other enactment.
 
 (6) An order under this section also authorises any member of the New Zealand Police or any authorised person to do all or any of the following in respect of a person who is subject to an order under this section:
 
@@ -1170,7 +1179,14 @@ If any of the following occurs, the Minister must immediately give notice to the
 - (b) hold the person in custody at the point of departure pending removal from New Zealand:
 - (c) escort the person out of New Zealand.
 
-(7) Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
+(7) Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(5)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 62(7): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Enforcing Pitcairn sentences and hospital orders
 
@@ -1257,9 +1273,16 @@ If any of the following occurs, the Minister must immediately give notice to the
 - (a) in the case of a person who was found by a Pitcairn Court to be unfit to plead, when the Attorney-General directs, under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, that the person either be brought before the appropriate court or be held as a patient, rather than as a special patient:
 - (b) in the case of a person who was acquitted on the grounds of insanity, when the person is discharged under [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or a direction is given under that section for the person to be held as a patient, rather than as a special patient.
 
-(4) The fact that a person is still subject to an enforcement order does not, of itself, give the person a right to remain in New Zealand, and the person may be required under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to leave New Zealand even if he or she is still subject to release conditions.
+(4) The fact that a person is still subject to an enforcement order does not, of itself, give the person a right to remain in New Zealand, and the person may be required under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to leave New Zealand even if he or she is still subject to release conditions.
 
-(5) If a person who is subject to an enforcement order is required under the Immigration Act 1987 to leave New Zealand, then, despite anything in this section, the enforcement order expires on the date that the person leaves the country as required under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+(5) If a person who is subject to an enforcement order is required under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) to leave New Zealand, then, despite anything in this section, the enforcement order expires on the date that the person leaves the country as required under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+
+<details><summary>Amendment history</summary>
+
+- Section 66(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 66(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM170816"></a>
 
@@ -1772,9 +1795,9 @@ Dated: \[*date*\].
 
 ### 1 General
 
-This is a reprint of the Pitcairn Trials Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Pitcairn Trials Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1784,7 +1807,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1812,6 +1835,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
