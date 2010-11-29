@@ -9,9 +9,9 @@ assent: "2001-05-25"
 
 # Habeas Corpus Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 25 May 2001
 
@@ -112,14 +112,16 @@ An application to challenge the legality of a person's detention may be made by 
 A defendant may be described in an application by reference only to the defendant's office if the defendant is—
 
 - (a) the prison manager of a prison in which the detained person is alleged to be illegally detained; or
-- (b) the Commissioner of Police, if the detained person is alleged to be illegally detained in Police custody except following the exercise of powers under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (c) the chief executive of the Department of Labour, if the detained person is alleged to be illegally detained in Police custody following the exercise of powers under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
+- (b) the Commissioner of Police, if the detained person is alleged to be illegally detained in Police custody except following the exercise of powers under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347); or
+- (c) the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347), if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
 - (d) the chief executive of the New Zealand Customs Service, if the detained person is alleged to be illegally detained in the custody of the New Zealand Customs Service; or
 - (e) any other office holder prescribed by rules made in accordance with [section 20](#DLM92206), and in the circumstances prescribed in those rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 8(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 8(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 8(c): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 8(d): amended, on 26 May 2001, pursuant to [section 294(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -401,9 +403,9 @@ Take notice that if you wilfully fail to comply with this writ of habeas corpus 
 
 ### 1 General
 
-This is a reprint of the Habeas Corpus Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Habeas Corpus Act 2001. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -442,9 +444,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
 Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
