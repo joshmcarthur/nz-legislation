@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 4 May 2007
 
@@ -91,16 +91,16 @@ In this Act, unless the context otherwise requires,—
 
 **immigration adviser** means a person who provides immigration advice
 
-**immigration application or request** means the putting forward of any application, request, claim, appeal, or other approach seeking to have the Minister, the Department, an appeals body, or a visa, immigration, or refugee status officer deal with an immigration matter
+**immigration application or request** means the putting forward of any application, request, claim, appeal, or other approach seeking to have the Minister, the Department, the Immigration and Protection Tribunal, or an immigration officer or a refugee and protection officer deal with an immigration matter
 
-**immigration matter** means any matter arising under or concerning the application of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (including any regulations or policy or instructions made under that Act); and includes—
+**immigration matter** means any matter arising under or concerning the application of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (including any regulations or instructions made under that Act); and includes—
 
-- (a) applications and potential applications for temporary entry or limited purpose entry to, or transit through or residence in, New Zealand:
-- (b) requests and potential requests for special directions:
-- (c) refugee status claims and appeals:
-- (d) immigration sponsorship:
-- (e) immigration obligations:
-- (f) appeals in relation to immigration matters
+- (a) an application or potential application for a residence class visa, temporary entry class visa, or transit visa:
+- (b) a request or potential request for a special direction:
+- (c) a claim for recognition as a refugee or a protected person, and any related appeal or matter:
+- (d) a matter relating to immigration sponsorship:
+- (e) a matter relating to an immigration obligation:
+- (f) an appeal in relation to an immigration matter
 
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
@@ -113,25 +113,33 @@ In this Act, unless the context otherwise requires,—
 - (a) has been lawfully present in New Zealand for more than 183 days in the immediately preceding 12-month period; and
 - (b) is not unlawfully in New Zealand
 
-**permit** means a permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
-
 **register** means the register of immigration advisers established and maintained under [section 77](#DLM407389)
 
 **Registrar** means the officer appointed under [section 34(2)(a)](#DLM407339)
 
-**settlement services** means all or any of a range of targeted support services provided for migrants, refugees, and their families, including services for the purposes of enabling migrants, refugees, and their families to settle into the community, learn the language, and find out how to access essential community services
+**settlement services** means all or any of a range of targeted support services provided for migrants, refugees, protected persons, and their families, including services for the purposes of enabling migrants, refugees, protected persons, and their families to settle into the community, learn the language, and find out how to access essential community services
 
 **Tribunal** means the Immigration Advisers Complaints and Disciplinary Tribunal established by [section 40](#DLM407346)
 
-**visa** means a visa issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+**visa** means a visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
 **working day** means any day other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
-### Immigration advisers to be licensed,  unless exempt
+<details><summary>Amendment history</summary>
+
+- Section 5 **immigration application or request**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **immigration matter**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **permit**: repealed, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **settlement services**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 5 **visa**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+### Immigration advisers to be licensed, unless exempt
 
 <a id="DLM407306"></a>
 
@@ -151,7 +159,7 @@ No person may provide immigration advice unless that person—
 - (a) means using, or purporting to use, knowledge of or experience in immigration to advise, direct, assist, or represent another person in regard to an immigration matter relating to New Zealand, whether directly or indirectly and whether or not for gain or reward; but
 - (b) does not include—
   - (i) providing information that is publicly available, or that is prepared or made available by the Department; or
-  - (ii) directing a person to the Minister or the Department, or to an immigration officer, a visa officer, or a refugee status officer (within the meaning of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)), or to a list of licensed immigration advisers; or
+  - (ii) directing a person to the Minister or the Department, or to an immigration officer or a refugee and protection officer (within the meaning of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)), or to a list of licensed immigration advisers; or
   - (iii) carrying out clerical work, translation or interpreting services, or settlement services.
 
 (2) To avoid doubt, a person is not considered to be providing immigration advice within the meaning of this Act if the person provides the advice in the course of acting under or pursuant to—
@@ -161,6 +169,7 @@ No person may provide immigration advice unless that person—
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(b)(ii): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 7(2): added, on 7 July 2010, by [section 4](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042305) of the Immigration Advisers Licensing Amendment Act 2010 (2010 No 67).
 
 </details>
@@ -184,9 +193,15 @@ No person may provide immigration advice unless that person—
 
 (1) No immigration application or request put forward on behalf of another person by an unlicensed immigration adviser may be accepted, unless the adviser is exempt from the requirement to be licensed under [section 11](#DLM407312).
 
-(2) The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) must so far as practicable ensure that immigration forms and information brochures prepared or provided by that department advise that, in accordance with subsection (1), immigration applications or requests provided or prepared on behalf of another person by persons who are neither licensed immigration advisers nor exempt from the requirement to be licensed will not be accepted.
+(2) The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must so far as practicable ensure that immigration forms and information brochures prepared or provided by that department advise that, in accordance with subsection (1), immigration applications or requests provided or prepared on behalf of another person by persons who are neither licensed immigration advisers nor exempt from the requirement to be licensed will not be accepted.
 
 (3) Where an immigration application or request on behalf of another person is not accepted by reason of contravening subsection (1), the relevant person or body must notify that person in writing of that fact, and advise the person as to how the application or request may be relodged or advanced in an acceptable manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM407311"></a>
 
@@ -214,8 +229,16 @@ The following persons are exempt from the requirement to be licensed:
   - (i) is on the employing body of the community law centre; or
   - (ii) is employed by or working as a volunteer for the community law centre in a supervisory capacity:
 - (g) persons employed by or working as volunteers for citizens advice bureaux:
-- (h) persons who provide immigration advice offshore in relation to applications or potential applications for student visas or student permits only, but subject to any regulations made under [section 12(1)(b)](#DLM407313):
+- (h) persons who provide—
+  - (i) immigration advice offshore; and
+  - (ii) advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
 - (i) persons exempted by regulations made under [section 12](#DLM407313).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(h): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM407313"></a>
 
@@ -286,14 +309,23 @@ The following persons are exempt from the requirement to be licensed:
 
 - (a) is an undischarged bankrupt; or
 - (b) is prohibited or disqualified under any of the provisions of [sections 382](../1993/105-companies-act-1993.md#DLM323249), [383](../1993/105-companies-act-1993.md#DLM323252), or [385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993 (or any corresponding provision of the Companies Act 1955) from managing a company; or
-- (c) has been convicted of an offence against the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the Immigration Act 1964; or
-- (d) has been removed or deported from New Zealand under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the Immigration Act 1964; or
+- (c) has been convicted of an offence against the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or the Immigration Act 1964; or
+- (d) has been removed or deported from New Zealand under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or the Immigration Act 1964; or
 - (e) is unlawfully in New Zealand.
 
 (2) Persons who hold or have held any of the following offices or employment are prohibited from being licensed while holding the office or employment or at any time within 12 months after leaving the office or employment:
 
 - (a) Ministers of Immigration and Associate Ministers of Immigration in the New Zealand Government:
-- (b) any immigration officer, visa officer, or refugee status officer (as defined in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)).
+- (b) any immigration officer, visa officer, or refugee status officer (as defined in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)):
+- (c) any immigration officer or refugee and protection officer (as defined in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(c): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 15(1)(d): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 15(2)(c): added, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM407317"></a>
 
@@ -639,7 +671,7 @@ If no application for the renewal of a licence is made on or before the date on 
 
 The code of conduct and competency standards, and any amendment, revocation, or replacement of the code or standards, are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-### Immigration Advisers Complaints and  Disciplinary Tribunal
+### Immigration Advisers Complaints and Disciplinary Tribunal
 
 <a id="DLM407346"></a>
 
@@ -1159,7 +1191,7 @@ A person may be charged with an offence under any of [sections 63 to 70](#DLM407
 
 ## Part 2 Miscellaneous provisions
 
-### Independence of persons carrying out  functions under Act
+### Independence of persons carrying out functions under Act
 
 <a id="DLM407387"></a>
 
@@ -1235,7 +1267,7 @@ The Registrar may at any time make any amendments to the register that are neces
 - (a) make the register available for public inspection, without fee, at reasonable hours at the head office of the Authority; and
 - (b) supply to any person, on request and on payment of a reasonable charge, a copy of the register or any extract from it.
 
-### Appeals against decisions of Registrar  and Tribunal
+### Appeals against decisions of Registrar and Tribunal
 
 <a id="DLM407394"></a>
 
@@ -1360,7 +1392,13 @@ The Registrar may, under [section 41](https://github.com/joshmcarthur/nz-legisla
 
 #### 91 Waiver of further immigration fees in certain cases
 
-The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) may, in whole or in part, waive any fee payable on a further immigration application or request by a person whose earlier application or request has not been accepted because it contravened [section 9](#DLM407310).
+The chief executive of the department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) may, in whole or in part, waive any fee payable on a further immigration application or request by a person whose earlier application or request has not been accepted because it contravened [section 9](#DLM407310).
+
+<details><summary>Amendment history</summary>
+
+- Section 91: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM407606"></a>
 
@@ -1628,7 +1666,7 @@ The Tribunal must have a seal, which must be judicially noticed in all courts an
 
 ### 1 General
 
-This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1670,3 +1708,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Immigration Advisers Licensing Amendment Act 2010](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042300) (2010 No 67)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
