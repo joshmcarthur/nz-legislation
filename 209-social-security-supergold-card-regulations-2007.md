@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Social Security (SuperGold Card) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/209/en/2007-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/209/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2007
+**Version as at:** 29 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Social Security (SuperGold Card) Regulations 2007 are administered by the Ministry of Social Development.
+These regulations are administered by the Ministry of Social Development.
 
 Pursuant to [section 132A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -159,9 +159,13 @@ A person is eligible for a SuperGold Card if (and only if) he or she—
 For the purposes of [regulation 8(a)](#DLM443930), a person is residentially qualified for a SuperGold Card if (and only if) he or she is ordinarily resident in New Zealand, and—
 
 - (a) is a New Zealand citizen; or
-- (b) is—
-  - (i) the holder of a residence permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-  - (ii) exempt under that Act from the requirement to hold a residence permit.
+- (b) is the holder of a residence class visa granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(b): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM443932"></a>
 
@@ -276,25 +280,6 @@ For the purposes of [regulation 8(a)](#DLM443930), a person is residentially qua
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1296610"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 2 August 2007, provide for the issue of entitlement cards (to be called SuperGold Cards) to, and use of those cards by, eligible people.
-
-People over 65 are eligible if they are ordinarily resident in New Zealand, and—
-
-- are New Zealand citizens; or
-- either hold, or are exempt from the requirement to hold, a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
-
-People under 65 are eligible if they are—
-
-- receiving New Zealand superannuation pursuant to an election made by their spouse or partner; or
-- receiving a veteran's pension pursuant to an election made by their spouse or partner; or
-- receiving a veteran's pension for which they are eligible by virtue of section [70(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 July 2007.
@@ -303,9 +288,9 @@ Date of notification in *Gazette*: 26 July 2007.
 
 ### 1 General
 
-This is a reprint of the Social Security (SuperGold Card) Regulations 2007. The reprint incorporates all the amendments to the Social Security (SuperGold Card) Regulations 2007 as at 27 July 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (SuperGold Card) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -315,7 +300,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -343,3 +328,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
