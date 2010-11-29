@@ -9,9 +9,9 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2010-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 14 October 2000
 
@@ -277,10 +277,11 @@ Legal aid may be granted in respect of the following criminal matters:
 - (g) proceedings before the Social Security Appeal Authority:
 - (h) proceedings before the Tenancy Tribunal:
 - (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
-- (j) proceedings before the Refugee Status Appeals Authority (whether as established by the Government of New Zealand or as continued under [section 129N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) in respect of any claim for refugee status made before 1 April 1999 (being the date on which the [Immigration Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) received the Royal assent), or any other matter relating to refugee status that arose before that date:
-- (k) the processing, under [Part 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, of any claim for refugee status first made on or after 1 April 1999 (including proceedings on any appeal in relation to such a claim), and the processing of any other matter arising under [section 129L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [section 129R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 that first arose on or after that date (including proceedings on any appeal in relation to such a matter):
-- (l) any judicial review proceedings (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) in respect of proceedings or matters to which paragraph (j) or paragraph (k) applies:
-- (m) any application under [section 114I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 for a review by the Inspector-General of Intelligence and Security of a decision of the Director of Security to make a security risk certificate:
+- (j) proceedings before the Immigration and Protection Tribunal, as established by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in [sections 194(1)](../2009/51-immigration-act-2009.md#DLM1440904) and [195](../2009/51-immigration-act-2009.md#DLM1440906) of that Act, or against liability for deportation arising under [section 162](../2009/51-immigration-act-2009.md#DLM1440850) of that Act:
+- (k) the processing, under [Part 5](../2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009, of any claim for recognition as a refugee or a protected person:
+- (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
+- (m) any appeal or review proceedings (as defined in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) in respect of proceedings or matters to which paragraph (j) or (k) applies:
+- (ma) any proceedings or application under or in relation to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of this subsection as in force before their repeal by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (n) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
 - (o) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 - (p) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529):
@@ -305,8 +306,8 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) petitions for inquiry under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
 - (d) proceedings incidental to any proceedings mentioned in any of paragraphs (a) to (c):
 - (e) proceedings under [section 37](../1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980 (which relates to dissolutions of marriage), or appeals in proceedings under that section:
-- (f) any appeal to the Residence Review Board under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987:
-- (g) any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987:
+- (f) any appeal to the Immigration and Protection Tribunal against a decision concerning a residence class visa under [section 187](../2009/51-immigration-act-2009.md#DLM1440895) of the Immigration Act 2009 (or any appeal to the Residence Appeal Authority under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
+- (g) any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under [section 154](../2009/51-immigration-act-2009.md#DLM1440841) of the Immigration Act 2009 (or any appeal to the Removal Review Authority under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987):
 - (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
 1991 No 71 s 19
@@ -315,13 +316,19 @@ Legal aid may be granted in respect of the following criminal matters:
 
 - Section 7(1)(b): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 7(1)(i): amended, on 1 July 2006, by [section 5(2)(e)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 7(1)(j): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(k): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(l): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(m): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(ma): inserted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 7(1)(p): added, on 27 November 2002, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
 - Section 7(1)(p): amended, on 1 April 2007, by [section 127(4)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 7(1)(p): amended, on 1 April 2007, by [section 127(4)(c)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 7(1)(q): added, on 4 June 2005, by [section 67](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351712) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 - Section 7(1A): inserted, on 17 February 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/69-legal-services-amendment-act-2009.md) of the Legal Services Amendment Act 2009 (2009 No 69).
 - Section 7(4)(c): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
-- Section 7(4)(f): amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
+- Section 7(4)(f): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 7(4)(g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 7(4)(h): added, on 1 March 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
 
 </details>
@@ -441,18 +448,22 @@ Legal aid may be granted in respect of the following criminal matters:
 
 #### 10 Other situations where legal aid refused or limited: civil matters
 
-(1) Subject to subsection (2), the Agency may not grant legal aid in respect of proceedings involving a decision or matter under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to a person who—
+(1) Subject to subsection (2), the Agency may not grant legal aid in respect of—
 
-- (a) is unlawfully in New Zealand in terms of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (b) is lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purpose permit; or
-- (c) is not in New Zealand and—
-  - (i) is not a New Zealand citizen; or
-  - (ii) does not hold a current returning resident's visa under [section 14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987.
+- (a) proceedings involving a decision under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) in relation to a person who—
+  - (i) is unlawfully in New Zealand in terms of that Act; or
+  - (ii) is lawfully in New Zealand only by being the holder of a temporary entry class visa granted under that Act; or
+  - (iii) is not in New Zealand and—
+    - (A) is not a New Zealand citizen; or
+    - (B) does not hold a residence class visa granted under that Act:
+- (b) proceedings involving a decision or matter under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) in relation to a person who—
+  - (i) was unlawfully in New Zealand in terms of that Act; or
+  - (ii) not having been granted legal aid for the purpose of any particular proceedings in New Zealand before the person arrived in New Zealand, was lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purposes permit.
 
 (2) Subsection (1) does not apply in respect of—
 
-- (a) proceedings referred to in that subsection for which a person was granted legal aid before 1 October 1999; or
-- (b) proceedings specified in [section 7(1)(j) to (m)](#DLM71928).
+- (a) proceedings referred to in subsection (1)(b) for which a person was granted legal aid before the date fixed under [section 2(1)](../2009/51-immigration-act-2009.md#DLM1440307) of the Immigration Act 2009 for the coming into force of that Act; or
+- (b) proceedings specified in [section 7(1)(j) to (ma)](#DLM71928) of this Act.
 
 (3) The Agency must refuse to grant legal aid to an applicant who applies for legal aid in connection with a civil proceeding in which he or she is concerned in a representative, fiduciary, or official capacity, unless it appears to the Agency that,—
 
@@ -472,10 +483,8 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1)(b): substituted, on 1 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(1)(b): amended, on 20 September 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
-- Section 10(1)(c): added, on 1 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(2): substituted, on 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 10(1): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 10(2): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -3475,9 +3484,9 @@ This Act comes into force on the date immediately after the expiry of the period
 
 ### 1 General
 
-This is a reprint of the Legal Services Act 2000. The reprint incorporates all the amendments to the Act as at 17 February 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services Act 2000. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -3487,7 +3496,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3517,6 +3526,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Legal Services Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/69-legal-services-amendment-act-2009.md) (2009 No 69)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 209](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451460), [210](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451461)
 
