@@ -10,9 +10,9 @@ gazetted: "2007-11-22"
 
 # United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/356/en/2008-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/356/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2008
+**Version as at:** 29 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007 are administered by the Ministry of Foreign Affairs and Trade.
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
 Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
 
@@ -224,11 +224,18 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) No person who is a specified entity may enter New Zealand, or transit through New Zealand, if the entry or transit would be contrary to a determination of the Security Council made under Article 41 of the Charter of the United Nations.
 
-(2) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a person who is a specified entity only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause (1).
+(2) A visa may be granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to a person who is a specified entity only on the advice of the Secretary of Foreign Affairs and Trade that the visa is consistent with subclause (1).
 
-(3) This regulation operates in addition to the requirements of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and of any regulations made under that Act.
+(3) This regulation operates in addition to the requirements of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and any regulations made under that Act.
 
 SR 2001/26 [r 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/26-united-nations-sanctions-afghanistan-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 13(3): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -271,14 +278,6 @@ The [United Nations Sanctions (Afghanistan) Regulations 2001](https://github.com
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1350300"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 23 November 2007, are made under the United Nations Act 1946. They update and replace the United Nations Sanctions (Afghanistan) Regulations 2001. The measures in the relevant Security Council resolutions are directed not at designated Afghanistan entities, but instead at designated Al-Qaida and Taliban entities from a range of countries. These regulations implement the arms and travel-related sanctions. Other sanctions, relating to financial measures, are implemented through the Terrorism Suppression Act 2002.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 November 2007.
@@ -287,9 +286,9 @@ Date of notification in *Gazette*: 22 November 2007.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007. The reprint incorporates all the amendments to the United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007 as at 2 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -299,7 +298,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -327,3 +326,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
