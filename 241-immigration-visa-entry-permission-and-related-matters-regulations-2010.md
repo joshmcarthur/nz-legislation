@@ -10,7 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2010-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Labour.
 
 Pursuant to [sections 400 to 402](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) of the Immigration Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -40,51 +48,13 @@ These regulations come into force at 2 am on 29 November 2010.
 
 #### 3 Overview
 
-(1) These regulations prescribe matters for the purposes of various provisions of the Act.
+<details><summary>Amendment history</summary>
 
-(2) [Regulations 5 to 8](#DLM3148123) are for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. They prescribe the manner in which applications for residence class visas must be made.
+- Regulation 3: revoked, at 2 am on 29 November 2010, by [regulation 4](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317307) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
-(3) [Regulation 9](#DLM3148129) is for the purpose of [section 92(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440719) of the Act. It prescribes the manner in which a person who is of a class or category that, by virtue of immigration instructions, may only apply for a residence class visa by invitation must notify his or her interest in obtaining an invitation.
+</details>
 
-(4) [Regulations 10 to 13](#DLM3148131) are for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. They prescribe the manner in which applications for temporary entry class visas must be made.
-
-(5) [Regulation 14](#DLM3148135) is for the purposes of [section 185(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440890) of the Act. It prescribes the manner in which an application for a reconsideration of a decision to decline a temporary visa must be made.
-
-(6) [Regulation 15](#DLM3148137) is for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. It prescribes the manner in which applications for transit visas must be made.
-
-(7) [Regulation 16](#DLM3148138) is for the purposes of [section 86(2)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440709) of the Act. It sets out the classes of people to whom a transit visa waiver applies.
-
-(8) [Regulation 17](#DLM3148139) is for the purposes of [section 88(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440712) of the Act. It prescribes the period for which a person may be in New Zealand as the holder of a transit visa.
-
-(9) [Regulation 18](#DLM3148141) is for the purposes of [section 69(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440682) of the Act. It sets out the classes of people to whom the requirement to hold a visa permitting travel to New Zealand is waived and the conditions that must be satisfied for the waiver to apply.
-
-(10) [Regulation 19](#DLM3148142) is for the purposes of [section 401(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441234) of the Act. It prescribes the situations under which people are deemed to have been granted temporary entry class visas under the Act and the period for which the visas are deemed to be held.
-
-(11) [Regulation 20](#DLM3148143) is for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. It authorises certain visa applications to include family members of the applicant.
-
-(12) [Regulations 21](#DLM3148144) and [22](#DLM3148145) are for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. Regulation 21 prescribes the manner in which applications for a visa may be made without using an approved form. Regulation 22 sets out the consequences if an immigration officer refuses to process, or continue to process, the application.
-
-(13) [Regulation 23](#DLM3148146) is for the purposes of [section 57(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440666) of the Act. It provides a process by which an application for a visa may be made where the requirements to apply for the visa or circumstances in which the application for the visa is to be made are not provided for elsewhere in these regulations.
-
-(14) [Regulation 24](#DLM3148148) is for the purposes of [section 103(1)(d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440738) of the Act. It sets out the manner in which an application for entry permission must be made.
-
-(15) [Regulation 25](#DLM3148149) is for the purposes of [sections 103(1)(d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440738) and [402(j)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441235) of the Act. It exempts people arriving in New Zealand, in certain circumstances, from the requirement in section 103(1)(d) of the Act to apply for entry permission and deems entry permission to be granted to them.
-
-(16) [Regulations 26](#DLM3148151) and [27](#DLM3148152) are for the purposes of [section 399(3)(a) to (c) and (e)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act. They specify who is liable to pay a migrant levy, and prescribe the amount of the levy and the manner of its deposit.
-
-(17) [Regulation 28](#DLM3148153) is for the purposes of [section 399(3)(d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act. It specifies who is exempt from paying a migrant levy.
-
-(18) [Regulation 29](#DLM3148154) is for the purposes of [section 103(1)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440738) of the Act. It sets out the manner and time within which a person who arrives in New Zealand at a place other than an immigration control area must present himself or herself.
-
-(19) [Regulation 30](#DLM3148155) is for the purposes of [section 119(1)(c)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440767) of the Act. It prescribes the documentation that people leaving New Zealand must complete and specifies those people who are exempt from doing so.
-
-(20) [Regulation 31](#DLM3148156) is for the purposes of [section 119(1)(a)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440767) of the Act. It exempts certain people leaving New Zealand from the obligation to present themselves to an immigration officer.
-
-(21) [Regulation 32](#DLM3148157) is for the purposes of [section 62(3)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440674) of the Act. It sets out how a person may obtain an endorsement (to confirm his or her immigration status).
-
-(22) [Regulation 33](#DLM3148158) is for the purposes of [section 384(4)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441203) of the Act. It prescribes the manner in which and evidence required for a New Zealand citizen to obtain an endorsement in a non-New Zealand passport indicating that the person is a New Zealand citizen.
-
-(23) [Regulation 34](#DLM3148159) applies for the purposes of [section 378](../../../act/public/2009/51-immigration-act-2009.md#DLM1441195) of the Act. It sets out when the Minister may waive matters provided for by these regulations by special direction.
+*\[Revoked\]*
 
 <a id="DLM3148107"></a>
 
@@ -94,7 +64,11 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **Act** means the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)
 
-**approved form** means a form approved by the chief executive under [section 381(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441200) of the Act
+**approved form** means the relevant form approved by the chief executive under [section 381(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441200) of the Act
+
+**Armed Forces** has the meaning given in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**Civil Staff** has the meaning given in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **civilian component** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
@@ -107,11 +81,80 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **member of a visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
+**military craft**—
+
+- (a) means a craft (within the meaning of [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Act) that travels for a military purpose or as part of a military operation; and
+- (b) includes a commercial craft (within the meaning of [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Act) that is chartered for a military purpose or as part of a military operation
+
 **partner** means a civil union partner or a de facto partner
+
+**person who previously held a resident visa** means a person whose resident visa has expired because he or she has travelled in a way that does not meet the travel conditions of the visa
+
+**prescribed fee** has the meaning given in [regulation 4A](#DLM3463810)
 
 **visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004.
 
 (2) Words and expressions defined in the Act and used, but not defined, in these regulations have the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **approved form**: amended, at 2 am on 29 November 2010, by [regulation 5(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **Armed Forces**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **Civil Staff**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **prescribed fee**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463810"></a>
+
+#### 4A Meaning of prescribed fee
+
+(1) In these regulations, unless the context requires another meaning, **prescribed fee** means the fee described in the second column of [Schedule 4](#DLM3463818) and—
+
+- (a) the corresponding amount specified in the third column of that schedule, if the person to whom the fee applies is—
+  - (i) in New Zealand at the time the fee is payable; or
+  - (ii) is a New Zealand citizen:
+- (b) the corresponding amount specified in the fourth column of that schedule, if the person to whom the fee applies is a citizen of any of the following countries:
+  - (i) American Samoa:
+  - (ii) Cook Islands:
+  - (iii) Fiji:
+  - (iv) Kiribati:
+  - (v) Marshall Islands:
+  - (vi) Micronesia, Federated States of:
+  - (vii) Papua New Guinea:
+  - (viii) Pitcairn Islands:
+  - (ix) Samoa:
+  - (x) Solomon Island:
+  - (xi) Tonga:
+  - (xii) Tuvalu:
+  - (xiii) Vanuatu:
+- (c) the corresponding amount specified in the fifth column of that schedule, if the person to whom the fee applies is a citizen of any other country:
+- (d) the corresponding amount specified in the third, fourth, or fifth column of that schedule that reflects the country of citizenship stated for the matter to which the fee applies, if the person to whom the fee applies holds citizenship of more than 1 country:
+- (e) the corresponding amount specified in the third, fourth, or fifth column of that schedule that reflects the country in which the person resides, if the person to whom the fee applies is the holder of a Palestinian passport.
+
+(2) Despite subclause (1), the prescribed fee for a citizen of French Polynesia, New Caledonia, Palau, or Guam—
+
+- (a) for the following matters is the corresponding amount specified in the fourth column of Schedule 4:
+  - (i) an application for a residence class visa:
+  - (ii) an application to vary the travel conditions on a visa by a person holding a resident visa:
+  - (iii) a notification of an expression of interest in applying for a residence class visa:
+  - (iv) a request for a special direction; and
+- (b) for any other matter is the corresponding amount specified in the fifth column of that schedule.
+
+(3) Despite subclause (1), the prescribed fee for a citizen of Australia or Norfolk Island—
+
+- (a) for a notification of an expression of interest in applying for a residence class visa, a request for a special direction, or an application for a residence class visa is the corresponding amount specified in the third column of [Schedule 4](#DLM3463818), except if the visa application relates to either of the following:
+  - (i) an application for a permanent resident visa by a person holding a resident visa; or
+  - (ii) an application for a permanent resident visa by a person who previously held a resident visa; and
+- (b) for any other matter (including the exceptions described in paragraph (a)(i) and (ii)) is the corresponding amount specified in the fourth column of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, at 2 am on 29 November 2010, by [regulation 6](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317317) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148122"></a>
 
@@ -128,12 +171,13 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (2) An application must be—
 
-- (a) made on an approved form; and
+- (a) made on the approved form; and
 - (b) completed in English; and
 - (c) signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (d) given to an immigration officer together with the following material:
   - (i) the applicant's passport or certificate of identity or, if that is unavailable, his or her original full birth certificate (or a certified copy) or other identity document (or a certified copy); and
   - (ii) 2 passport-sized photographs of the applicant's head and shoulders; and
+  - (iia) the prescribed fee; and
   - (iii) the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories of immigration instructions under which the application is being made; and
   - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the immigration instructions; and
   - (v) if not supplied under subparagraph (i), the applicant's original full birth certificate (or a certified copy) or, if that is unobtainable, his or her original identity document (or a certified copy).
@@ -143,6 +187,13 @@ These regulations come into force at 2 am on 29 November 2010.
 - (a) be interviewed by an immigration officer:
 - (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
 - (c) undergo a medical examination or another medical examination, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, at 2 am on 29 November 2010, by [regulation 7(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317321) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 5(2)(d)(iia): inserted, at 2 am on 29 November 2010, by [regulation 7(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317321) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148124"></a>
 
@@ -157,13 +208,14 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (2) An application must be—
 
-- (a) made on an approved form; and
+- (a) made on the approved form; and
 - (b) completed in English; and
 - (c) signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (d) given to an immigration officer together with the following material:
   - (i) evidence of the applicant's current or previous resident visa or visas; and
   - (ii) the applicant's passport or certificate of identity or, if that is unavailable, his or her original full birth certificate (or a certified copy) or other identity document (or a certified copy); and
   - (iii) 2 passport-sized photographs of the applicant's head and shoulders; and
+  - (iiia) the prescribed fee; and
   - (iv) the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories of immigration instructions under which the application is being made; and
   - (v) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the immigration instructions.
 
@@ -172,25 +224,33 @@ These regulations come into force at 2 am on 29 November 2010.
 - (a) be interviewed by an immigration officer:
 - (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application.
 
-(4) In subclause (1), **person who previously held a resident visa** means a person whose resident visa has expired because he or she has travelled in a way that does not meet the travel conditions of the visa.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(a): amended, at 2 am on 29 November 2010, by [regulation 8(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 6(2)(d)(iiia): inserted, at 2 am on 29 November 2010, by [regulation 8(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 6(4): revoked, at 2 am on 29 November 2010, by [regulation 8(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148126"></a>
 
 #### 7 Applications at immigration control area for second or subsequent resident visa
 
-(1) In this section, **person who previously held a resident visa** has the same meaning as in [regulation 6(4)](#DLM3148124).
+(1) *\[Revoked\]*
 
 (2) An application for a resident visa by a person who previously held a resident visa may be made at an immigration control area.
 
 (3) An application must—
 
-- (a) be made on an approved form; and
+- (a) be made on the approved form; and
 - (b) relate to only 1 person; and
 - (c) be completed in English; and
 - (d) be signed by the applicant; and
 - (e) be given to an immigration officer together with the applicant's passport or certificate of identity.
 
-(4) Subclause (3)(d) applies unless the applicant is less than 18 years old, in which case—
+(4) Despite subclause (3)(d), if the applicant is less than 18 years old,—
 
 - (a) the application form must be signed by a parent or guardian of the applicant, if the applicant is accompanied by that person; or
 - (b) the application form is not required to be signed, if the applicant is not accompanied by a parent or guardian.
@@ -198,7 +258,16 @@ These regulations come into force at 2 am on 29 November 2010.
 (5) The immigration officer processing the application may require the applicant to do 1 or both of the following before determining the application:
 
 - (a) be interviewed by an immigration officer:
-- (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application, including information or evidence demonstrating that the applicant falls within the definition in subclause (1).
+- (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application, including information or evidence demonstrating that the applicant is a person who previously held a resident visa.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): revoked, at 2 am on 29 November 2010, by [regulation 9(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 7(3)(a): amended, at 2 am on 29 November 2010, by [regulation 9(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 7(4): amended, at 2 am on 29 November 2010, by [regulation 9(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 7(5)(b): amended, at 2 am on 29 November 2010, by [regulation 9(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324601) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148128"></a>
 
@@ -208,13 +277,15 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (2) An application must—
 
-- (a) be made on an approved form; and
+- (a) be made on the approved form; and
 - (b) relate to only 1 person; and
 - (c) be completed in English; and
 - (d) be signed by the applicant; and
-- (e) be given to an immigration officer together with the applicant's passport or certificate of identity.
+- (e) be given—
+  - (i) to an immigration officer together with the applicant's passport or certificate of identity; or
+  - (ii) to an automated electronic system together with the applicant's passport.
 
-(3) Subclause (2)(d) applies unless the applicant is less than 18 years old, in which case—
+(3) Despite subclause (2)(d), if the applicant is less than 18 years old,—
 
 - (a) the application form must be signed by a parent or guardian of the applicant, if the applicant is accompanied by that person; or
 - (b) the application form is not required to be signed, if the applicant is not accompanied by a parent or guardian.
@@ -225,6 +296,14 @@ These regulations come into force at 2 am on 29 November 2010.
 - (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application, including information or evidence demonstrating that the applicant is a person described in subclause (1):
 - (c) undergo a medical examination or another medical examination, as the case may be.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2)(a): amended, at 2 am on 29 November 2010, by [regulation 10(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 8(2)(e): substituted, at 2 am on 29 November 2010, by [regulation 10(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 8(3): amended, at 2 am on 29 November 2010, by [regulation 10(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148129"></a>
 
 #### 9 Notification of expression of interest in applying for residence class visa
@@ -232,7 +311,13 @@ These regulations come into force at 2 am on 29 November 2010.
 A person must notify his or her interest in obtaining an invitation to apply for a residence class visa by—
 
 - (a) completing the approved form (in English); and
-- (b) giving the form to an immigration officer (either physically or in an electronic form acceptable to the officer).
+- (b) giving the form and the prescribed fee to an immigration officer (either physically or in an electronic form acceptable to the officer).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(b): amended, at 2 am on 29 November 2010, by [regulation 11](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317324) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148130"></a>
 
@@ -249,13 +334,14 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 (2) An application must—
 
-- (a) be made on an approved form; and
+- (a) be made on the approved form; and
 - (b) relate to only 1 person (unless [regulation 20](#DLM3148143) applies); and
 - (c) be completed in English; and
 - (d) be signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (e) be given to an immigration officer together with the following material:
   - (i) the applicant's passport or certificate of identity or, if that is unavailable, his or her original full birth certificate (or a certified copy) or other identity document (or a certified copy); and
   - (ii) 2 passport-sized photographs of the applicant's head and shoulders; and
+  - (iia) the prescribed fee; and
   - (iii) the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories of immigration instructions under which the application is being made; and
   - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the relevant immigration instructions.
 
@@ -267,24 +353,33 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (d) produce travel tickets to a country that the person has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
 - (e) produce evidence of the applicant's funds for maintenance while in New Zealand or evidence of the applicant's sponsorship that the officer thinks necessary for him or her to determine the application.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2)(a): amended, at 2 am on 29 November 2010, by [regulation 12(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317325) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 10(2)(e)(iia): inserted, at 2 am on 29 November 2010, by [regulation 12(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317325) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148132"></a>
 
 #### 11 Application requirements at immigration control area
 
 (1) An application for a temporary entry class visa made at an immigration control area must—
 
-- (a) be made on an approved form; and
+- (a) be made on the approved form; and
 - (b) relate to only 1 person; and
 - (c) be completed in English; and
 - (d) be signed by the applicant; and
-- (e) be given to an immigration officer together with the applicant's passport or certificate of identity.
+- (e) be given—
+  - (i) to an immigration officer together with the applicant's passport or certificate of identity; or
+  - (ii) to an automated electronic system together with the applicant's passport.
 
-(2) Subclause (1)(d) applies unless the applicant is less than 18 years old, in which case—
+(2) Despite subclause (1)(d), if the applicant is less than 18 years old,—
 
 - (a) the application form must be signed by a parent or guardian of the applicant, if the applicant is accompanied by that person; or
 - (b) the application form is not required to be signed, if the applicant is not accompanied by a parent or guardian.
 
-(3) Subclause (1)(e) does not apply to a member of a visiting force (including a member of the civilian component of a visiting force) or a crew member of any craft used for transporting a visiting force if the person's presence in New Zealand is in the ordinary course of his or her duty or employment.
+(3) Despite subclause (1)(e), a member of a visiting force (including a member of the civilian component of a visiting force) who arrives on a commercial craft and whose presence in New Zealand is in the ordinary course of his or her duty or employment is only required to give an immigration officer the approved form.
 
 (4) The immigration officer processing an application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -293,6 +388,15 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (c) undergo a medical examination or another medical examination, as the case may be:
 - (d) produce travel tickets to a country that the person has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
 - (e) produce evidence of the applicant's funds for maintenance while in New Zealand or evidence of the applicant's sponsorship that the officer thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(a): amended, at 2 am on 29 November 2010, by [regulation 13(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 11(1)(e): substituted, at 2 am on 29 November 2010, by [regulation 13(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 11(2): amended, at 2 am on 29 November 2010, by [regulation 13(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 11(3): substituted, at 2 am on 29 November 2010, by [regulation 13(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317326) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148133"></a>
 
@@ -312,7 +416,8 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (c) state the details of his or her passport or other certificate of identity and, if applicable, confirm that he or she has the appropriate status for the visa category as specified in the second column of [Schedule 1](#DLM3148160); and
 - (d) produce the information and evidence required by the relevant working holiday scheme, or immigration instructions, to demonstrate that the applicant fits the category or categories under which the application is being made; and
 - (e) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
-- (f) agree that, if the applicant's circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances.
+- (f) agree that, if the applicant's circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances; and
+- (g) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application.
 
 (4) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -321,6 +426,13 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (c) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
 - (d) produce travel tickets to a country that the person has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
 - (e) produce evidence of the applicant's funds for maintenance while in New Zealand or evidence of the applicant's sponsorship that the officer thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3)(f): amended, at 2 am on 29 November 2010, by [regulation 14](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317327) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 12(3)(g): added, at 2 am on 29 November 2010, by [regulation 14](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317327) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148134"></a>
 
@@ -363,9 +475,17 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (b) signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (c) given to an immigration officer at an office of the Department together with the following material:
   - (i) the applicant's passport or certificate of identity; and
-  - (ii) a full explanation of the matters that the applicant wishes to be taken into consideration by the immigration officer (or the Minister, as the case may be) responsible for reconsidering the declined application to which this application relates.
+  - (ii) a full explanation of the matters that the applicant wishes to be taken into consideration by the immigration officer (or the Minister, as the case may be) responsible for reconsidering the declined application to which this application relates; and
+  - (iii) the prescribed fee for the application.
 
 (2) The immigration officer (or the Minister) responsible for reconsidering the declined application to which this application relates may, before determining the application, require the applicant to produce further information or evidence (including photographs) that the officer (or the Minister) thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(c)(ii): amended, at 2 am on 29 November 2010, by [regulation 15](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317328) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 14(1)(c)(iii): added, at 2 am on 29 November 2010, by [regulation 15](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317328) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148136"></a>
 
@@ -377,12 +497,13 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 (1) An application for a transit visa must be—
 
-- (a) made on an approved form; and
+- (a) made on the approved form; and
 - (b) completed in English; and
 - (c) signed by the applicant (unless the applicant is less than 18 years old, in which case it must be signed by a parent or guardian of the applicant); and
 - (d) given to an immigration officer together with the following material:
   - (i) the applicant's passport or certificate of identity; and
   - (ii) 2 passport-sized photographs of the applicant's head and shoulders; and
+  - (iia) the prescribed fee; and
   - (iii) the travel tickets to a country that the person has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application; and
   - (iv) a confirmed travel itinerary that includes arrival and departure times from New Zealand; and
   - (v) a statement of the purpose of the journey to the country of destination; and
@@ -392,6 +513,13 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 - (a) be interviewed by an immigration officer:
 - (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(a): amended, at 2 am on 29 November 2010, by [regulation 16(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317329) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 15(1)(d)(iia): inserted, at 2 am on 29 November 2010, by [regulation 16(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317329) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148138"></a>
 
@@ -426,7 +554,21 @@ The following people are not required to apply for or obtain a transit visa befo
   - (xxii) Tuvalu:
   - (xxiii) Vanuatu:
   - (xxiv) Venezuela:
-- (d) a person described in [Schedule 2](#DLM3148162).
+- (d) any of the following people:
+  - (i) citizens of Australia and people who hold a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
+  - (ii) British citizens and British passport holders who produce evidence of the right to reside permanently in the United Kingdom:
+  - (iii) members of, or any person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the Antarctica Act 1960) or any person to whom section 5 of that Act applies:
+  - (iv) members of a visiting force (including members of the civilian component of the visiting force) and crew members of any craft transporting a visiting force:
+  - (v) residents of Hong Kong travelling on Hong Kong Special Administrative Region or British National (Overseas) passports:
+  - (vi) permanent residents of Taiwan travelling on Taiwanese passports:
+  - (vii) people who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946 or the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947:
+  - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(d): substituted, at 2 am on 29 November 2010, by [regulation 17](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324704) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148139"></a>
 
@@ -458,12 +600,19 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 #### 19 People deemed to be granted temporary entry class visa
 
-(1) The people in the situations described in the first column of [Schedule 3](#DLM3148171) are deemed—
+(1) The people described in the first column of [Schedule 3](#DLM3148171) are deemed—
 
 - (a) to have been granted a visa of the type specified in the second column of [Schedule 3](#DLM3148171); and
 - (b) to hold the visa for the period of time specified in the third column of [Schedule 3](#DLM3148171).
 
-(2) [Regulations 25](#DLM3148149) and [31](#DLM3148156) set out exemptions that apply to those people.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, at 2 am on 29 November 2010, by [regulation 18(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324602) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 19(2): revoked, at 2 am on 29 November 2010, by [regulation 18(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324602) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148143"></a>
 
@@ -498,10 +647,19 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 - (a) each person included in the application is an applicant; and
 - (b) the applicant who is declared to be the principal applicant on the application form is deemed to be the principal applicant; and
-- (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that any applicant less than 18 years old is not required to sign the application; and
+- (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that—
+  - (i) any applicant less than 18 years old is not required to sign the application; and
+  - (ii) only 1 fee is required for the application; and
 - (d) evidence of the relationship of each applicant to the principal applicant must be given with the application.
 
-(6) To avoid doubt, except as provided in this regulation, a child (regardless of age or dependency), spouse, or partner of an applicant for a visa must make a separate application for the appropriate visa.
+(6) To avoid doubt, except as provided in this regulation, a child (regardless of age or dependency), spouse, or partner of an applicant for a visa must make a separate application for the appropriate visa and pay the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(5)(c): substituted, at 2 am on 29 November 2010, by [regulation 19(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317330) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 20(6): amended, at 2 am on 29 November 2010, by [regulation 19(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317330) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148144"></a>
 
@@ -509,8 +667,8 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 (1) This regulation applies to an application for a visa if—
 
-- (a) a person requests an immigration officer to consider his or her application for a visa without using the relevant approved form to do so, and the immigration officer agrees to the request; or
-- (b) a person on behalf of any other person (**agent**) requests an immigration officer to consider the person's application for a visa without using the relevant approved form to do so, and the immigration officer agrees to the request (in which case the references in this regulation to the applicant must be read, where appropriate, as references to the applicant's agent).
+- (a) a person requests an immigration officer to consider his or her application for a visa without using the approved form to do so, and the immigration officer agrees to the request; or
+- (b) a person on behalf of any other person (**agent**) requests an immigration officer to consider the person's application for a visa without using the approved form to do so, and the immigration officer agrees to the request (in which case the references in this regulation to the applicant must be read, where appropriate, as references to the applicant's agent).
 
 (2) The application may be made by the applicant supplying the following information in English and in any way appropriate to the circumstances:
 
@@ -526,6 +684,7 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 - (a) acknowledging that the details supplied in support of the application are true and correct to the best of his or her knowledge; and
 - (b) agreeing that, if his or her circumstances change before any visa is granted, he or she will notify an immigration officer of the change in circumstances; and
+- (ba) paying the prescribed fee or arranging for its payment in a manner acceptable to the immigration officer processing the application (unless the application is made at an immigration control area, in which case no fee is payable); and
 - (c) signing the application (except if the application is made in an electronic format).
 
 (4) If the applicant is less than 18 years old, subclause (3)(c) does not apply. Instead, the application must be signed by his or her parent or guardian, except if the application is made in an electronic format or at an immigration control area (in which case the form must be signed by the parent or guardian only if the applicant is accompanied by that person).
@@ -550,23 +709,44 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 - (a) each person included in the application is an applicant; and
 - (b) the applicant who is declared to be the principal applicant on the application form is deemed to be the principal applicant; and
-- (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that any applicant less than 18 years old is not required to sign the application; and
+- (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that—
+  - (i) any applicant less than 18 years old is not required to sign the application; and
+  - (ii) only 1 fee is required for the application; and
 - (d) evidence of the relationship of each applicant to the principal applicant must be given with the application.
 
 (8) Without limiting the way in which an applicant or an immigration officer may communicate or supply information for the purposes of this regulation, an applicant or officer may communicate or supply information in person, in writing, by telephone, or by fax or other electronic means.
 
 (9) This regulation is subject to [regulation 22](#DLM3148145).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(a): amended, at 2 am on 29 November 2010, by [regulation 20(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 21(1)(b): amended, at 2 am on 29 November 2010, by [regulation 20(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 21(3)(ba): inserted, at 2 am on 29 November 2010, by [regulation 20(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 21(7)(c): substituted, at 2 am on 29 November 2010, by [regulation 20(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148145"></a>
 
 #### 22 Immigration officer may refuse to consider or continue considering application made under regulation 21
 
-(1) Despite [regulation 21(1)](#DLM3148144) being satisfied in relation to an application for a visa, an immigration officer may, at any time before a visa is granted as a result of the application, refuse to consider the application, or continue to consider the application, and inform the applicant that if he or she wishes to pursue the application, he or she must do so using the relevant approved form.
+(1) Despite [regulation 21(1)](#DLM3148144) being satisfied in relation to an application for a visa, an immigration officer may, at any time before a visa is granted as a result of the application, refuse to consider the application, or continue to consider the application, and inform the applicant that if he or she wishes to pursue the application, he or she must do so using the approved form.
 
 (2) If subclause (1) applies,—
 
 - (a) the application made under [regulation 21](#DLM3148144) must be treated as not having been made; and
-- (b) the applicant must apply for the visa in the normal way in accordance with the other provisions of these regulations and using any relevant approved form.
+- (b) the applicant must apply for the visa in the normal way in accordance with the other provisions of these regulations and using the approved form; and
+- (c) any prescribed fee paid in relation to the application under regulation 21 must be refunded or applied towards any application made in accordance with paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, at 2 am on 29 November 2010, by [regulation 21(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 22(2)(b): amended, at 2 am on 29 November 2010, by [regulation 21(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 22(2)(b): amended, at 2 am on 29 November 2010, by [regulation 21(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 22(2)(c): added, at 2 am on 29 November 2010, by [regulation 21(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148146"></a>
 
@@ -591,20 +771,23 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 
 (2) An application must—
 
-- (a) be made on an approved form; and
+- (a) be made on the approved form; and
 - (b) relate to only 1 person; and
 - (c) be completed in English; and
 - (d) be signed by the applicant; and
-- (e) be given to an immigration officer together with the following material:
-  - (i) the applicant's passport or certificate of identity; and
-  - (ii) evidence of any visa that the applicant holds.
+- (e) be given—
+  - (i) to an immigration officer together with the applicant's passport or certificate of identity and evidence of any visa that the applicant holds; or
+  - (ii) to an automated electronic system together with the applicant's passport and evidence of any visa that the applicant holds.
 
-(3) Subclause (2)(d) applies unless the applicant is less than 18 years old, in which case—
+(3) Despite subclause (2)(d), if the applicant is less than 18 years old,—
 
 - (a) the application form must be signed by a parent or guardian of the applicant, if the applicant is accompanied by that person; or
 - (b) the application form is not required to be signed, if the applicant is not accompanied by a parent or guardian.
 
-(4) Subclause (2)(e)(i) does not apply to a member of a visiting force (including a member of the civilian component of a visiting force) or a crew member of any craft used for transporting a visiting force if the person's presence in New Zealand is in the ordinary course of his or her duty or employment.
+(4) Despite subclause (2)(e), the following people are only required to give an immigration officer the approved form:
+
+- (a) a member of the Armed Forces (including Civil Staff) who holds a residence class visa and who arrives in New Zealand on a commercial craft in the ordinary course of his or her duty or employment:
+- (b) a member of a visiting force (including a member of the civilian component of a visiting force), who arrives in New Zealand on a commercial craft and whose presence in New Zealand is in the ordinary course of his or her duty or employment.
 
 (5) The immigration officer processing an application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -612,43 +795,148 @@ A person who holds a transit visa may be in New Zealand for a period not exceedi
 - (b) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
 - (c) undergo a medical examination or another medical examination, as the case may be.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 24(2)(a): amended, at 2 am on 29 November 2010, by [regulation 22(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 24(2)(e): substituted, at 2 am on 29 November 2010, by [regulation 22(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 24(3): amended, at 2 am on 29 November 2010, by [regulation 22(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 24(4): substituted, at 2 am on 29 November 2010, by [regulation 22(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317333) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148149"></a>
 
-#### 25 People exempt from requirement to apply for entry permission
+#### 25 Exemptions from requirement to apply for entry permission
 
-The people in the situations described in the first column of [Schedule 3](#DLM3148171) are—
+The following people are exempt from the requirement to apply for entry permission and deemed to have been granted entry permission on their arrival in New Zealand:
 
-- (a) exempt from the requirement under [section 103(1)(d)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440738) of the Act to apply for entry permission; and
-- (b) deemed to have been granted entry permission on their arrival in New Zealand.
+- (a) the people described in the first column of Schedule 3; and
+- (b) a member of the Armed Forces (including Civil Staff) who holds a residence class visa and who, in the ordinary course of his or her duty or employment, is travelling to New Zealand on a military craft; and
+- (c) a crew member of a military craft who holds a residence class visa and who, in the ordinary course of his or her duty or employment, is transporting members of the Armed Forces to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: substituted, at 2 am on 29 November 2010, by [regulation 23](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324603) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148150"></a>
 
 ## Part 6 Miscellaneous matters
 
+<a id="DLM3463812"></a>
+
+#### 26AA Prescribed fees (not imposed elsewhere by these regulations)
+
+A prescribed fee is imposed for the following matters:
+
+- (a) a request for a special direction:
+- (b) the grant of a residence class or temporary entry class visa under section 61 of the Act:
+- (c) an application for variation of travel conditions on any type or class of visa for which travel conditions may be imposed by immigration instructions:
+- (d) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under Essential Skills Category immigration instructions:
+- (e) a request under immigration instructions for supplementary seasonal employment approval in principle:
+- (f) a call-out fee where an office of the Department is opened outside normal working hours in order to process an immigration matter:
+- (g) registration under the Refugee Family Support Category immigration instructions:
+- (h) an employer accreditation in respect of talent work immigration instructions:
+- (i) a reconsideration of an application from an employer for accreditation under Talent (Employer Accreditation) immigration instructions:
+- (j) a request for recognised seasonal employer status under Recognised Seasonal Employer work immigration instructions:
+- (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions:
+- (l) consideration of the first or any subsequent, or a change of, business plan in relation to a person within an investor category of immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26AA: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463813"></a>
+
+#### 26AAB Exemptions from or reductions in prescribed fees
+
+(1) Despite anything to the contrary in these regulations, a prescribed fee is not payable by—
+
+- (a) a citizen of any country with which New Zealand maintains a reciprocal fee-waiver agreement in respect of the prescribed fee; or
+- (b) a person described in [Schedule 5](#DLM3463820); or
+- (c) a person applying under the Special Category for Victims of People Trafficking immigration instructions for a residence class visa or a temporary entry class visa.
+
+(2) Despite anything to the contrary in these regulations, a prescribed fee is not payable by a Fijian citizen who applies for a transit visa.
+
+(3) Despite anything to the contrary in these regulations, a prescribed fee is not payable for—
+
+- (a) an application for a visa under work to residence Skilled Migrant Category immigration instructions; or
+- (b) an application for a visa that is associated with an application to which paragraph (a) applies.
+
+(4) The prescribed fee for the following applications for a residence class visa specified in [Schedule 4](#DLM3463818) is reduced by NZ$92:
+
+- (a) an application by a citizen of Samoa except if the application relates to the Samoan Quota scheme immigration instructions or a visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of the Act:
+- (b) an application associated with the Victims of Domestic Violence immigration instructions:
+- (c) an application by a person who, on a previous application, made on or after 1 July 2003, has already paid the fee specified in—
+  - (i) [Schedule 4](#DLM3463818) in respect of a temporary visa (Long-term Business); or
+  - (ii) [Schedule 4](#DLM3463818) in respect of a temporary visa (work visa under Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List) immigration instructions); or
+  - (iii) item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999.
+
+(5) The prescribed fee specified in [Schedule 4](#DLM3463818) for an application for a temporary visa (Long-term Business Visa) or a temporary work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)), is reduced by NZ$92 in the following cases:
+
+- (a) where the application is made by a person who, on a previous application, made on or after 1 July 2003, paid that fee or the fee specified in item 7(d)(i), (e)(i), or (h) of Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the Immigration Regulations 1999:
+- (b) where the application is made by a citizen of Samoa.
+
+(6) A person to whom subclause (4) or (5) applies and who satisfies more than 1 of the criteria for a reduction in the prescribed fee is only entitled to a single fee reduction of NZ$92.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463814"></a>
+
+#### 26AAC Cash payments of prescribed fees
+
+A prescribed fee may be paid in cash only at the offices of the Department situated in Beijing, Dubai, Jakarta, Moscow, and Shanghai. However, the Minister may, by special direction, accept payment of a prescribed fee in cash at any other office.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26AAC: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148151"></a>
 
 #### 26 Migrant levy
 
-(1) A migrant levy of NZ$300 is payable by every person who is granted a residence class visa—
+(1) A migrant levy of NZ$310 is payable by every person who is granted a residence class visa—
 
 - (a) at any time and place other than on arrival in New Zealand at an immigration control area; and
 - (b) in accordance with any category of immigration instructions; and
 - (c) whether the person was an applicant for the visa in his or her own right or included in another person's application.
 
-(2) However, for the following people, the migrant levy is NZ$150:
+(2) However, for the following people, the migrant levy is NZ$155:
 
 - (a) a person described in subclause (1) who is—
   - (i) granted a resident visa; and
   - (ii) less than 5 years old:
-- (b) a person described in subclause (1) who is granted a resident visa in accordance with the Pacific Access Category.
+- (b) a person described in subclause (1) who is granted a resident visa under the Pacific Access Category immigration instructions.
 
 (3) Despite subclauses (1) and (2), the maximum total migrant levy payable for a group of people who have been granted visas as a result of a single visa application is the sum of the amounts payable by the 4 oldest people included in the application.
 
 (4) To avoid doubt, the migrant levy payable in accordance with this regulation is in addition to any other amount payable for the application for the relevant visa (or visas), or the granting of the relevant visa (or visas), or both.
 
-(5) This regulation applies subject to any special direction given by the Minister under [section 378(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441195) of the Act that relates to the person.
+(5) This regulation applies to a person unless—
 
-(6) This regulation does not apply if a person is exempt under [regulation 28](#DLM3148153) from the requirement to pay the migrant levy.
+- (a) the Minister provides otherwise by way of special direction; or
+- (b) the person is exempt from the requirement to pay the levy under regulation 28.
+
+(6) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, at 2 am on 29 November 2010, by [regulation 25(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26(2): amended, at 2 am on 29 November 2010, by [regulation 25(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26(2)(b): amended, at 2 am on 29 November 2010, by [regulation 25(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26(5): substituted, at 2 am on 29 November 2010, by [regulation 25(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26(6): revoked, at 2 am on 29 November 2010, by [regulation 25(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148152"></a>
 
@@ -663,13 +951,75 @@ The migrant levy payable under [regulation 26](#DLM3148151) must be deposited wi
 The following people are exempt from paying the migrant levy imposed under [regulation 26](#DLM3148151):
 
 - (a) a person who has previously paid a migrant levy:
-- (b) a citizen of Samoa granted a residence class visa under any of the following categories:
+- (b) a citizen of Samoa granted a residence class visa under any of the following categories of immigration instructions:
   - (i) the Samoan Quota scheme:
   - (ii) the Special Quota Places Category:
-  - (iii) a family category of immigration instructions:
+  - (iii) a family category:
 - (c) a refugee or a protected person granted a residence class visa:
 - (d) a person granted a residence class visa on the basis of his or her relationship with a person described in paragraph (c):
-- (e) a person granted a residence class visa under the Special Category for Victims of Domestic Violence.
+- (e) a person granted a residence class visa under the Special Category for Victims of Domestic Violence:
+- (f) a person granted a residence class visa under the Special Category for Victims of People Trafficking immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(b): amended, at 2 am on 29 November 2010, by [regulation 26(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 28(b)(iii): amended, at 2 am on 29 November 2010, by [regulation 26(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 28(f): added, at 2 am on 29 November 2010, by [regulation 26(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463815"></a>
+
+#### 28A Prescribed fees and migrant levy inclusive of GST
+
+The prescribed fees and the migrant levy imposed by these regulations are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28A: inserted, at 2 am on 29 November 2010, by [regulation 27](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317341) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463816"></a>
+
+#### 28B Obligations of New Zealand citizens arriving in New Zealand at immigration control area
+
+(1) A New Zealand citizen who enters New Zealand as a New Zealand citizen at an immigration control area must have his or her New Zealand citizen status confirmed—
+
+- (a) by giving an immigration officer—
+  - (i) a New Zealand passport; or
+  - (ii) a foreign passport containing an endorsement of a type described in [section 384(1)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441203) of the Act; or
+  - (iii) a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987); or
+- (b) by giving an automated electronic system a New Zealand passport.
+
+(2) Despite subclause (1), a New Zealand citizen arriving on a commercial craft who enters New Zealand at an immigration control area as a New Zealand citizen acting in the ordinary course of his or her duty or employment with the Armed Forces (including Civil Staff) must have his or her New Zealand citizen status confirmed—
+
+- (a) by giving an immigration officer a passport described in subclause (1)(a) or his or her military orders or military identity card; or
+- (b) by giving an automated electronic system a New Zealand passport.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28B: inserted, at 2 am on 29 November 2010, by [regulation 27](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317341) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463817"></a>
+
+#### 28C Exemption from obligation to present to immigration officer when arriving in New Zealand at immigration control area
+
+The following people who arrive in New Zealand at an immigration control area are exempt from the requirement to present themselves to an immigration officer:
+
+- (a) the people described in the first column of [Schedule 3](#DLM3148171):
+- (b) members of the Armed Forces (including Civil Staff) acting in the ordinary course of their duty or employment who arrive on a military craft:
+- (c) crew members of a military craft carrying members of the Armed Forces (including Civil Staff):
+- (d) a person who complies with [regulation 8(2)(e)(ii)](#DLM3148128), [11(1)(e)(ii)](#DLM3148132), or [24(2)(e)(ii)](#DLM3148148), unless the automated electronic system indicates that the person must present himself or herself to an immigration officer.
+- (e) a New Zealand citizen who complies with [regulation 28B(1)(b) or (2)(b)](#DLM3463816), unless the automated electronic system indicates that the person must present himself or herself to an immigration officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28C: inserted, at 2 am on 29 November 2010, by [regulation 27](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317341) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148154"></a>
 
@@ -682,29 +1032,62 @@ The following people are exempt from paying the migrant levy imposed under [regu
 
 (2) The person must report to an immigration officer at an immigration control area no later than 72 hours after arriving in New Zealand and apply for a visa or entry permission, as the case may be, in accordance with the relevant provisions of these regulations.
 
-(3) This regulation does not apply to—
+(3) The following people are exempt from the requirements of this regulation:
 
-- (a) people in the situations described in the first column of [Schedule 3](#DLM3148171); or
-- (b) a person exempted by special direction from complying with this regulation.
+- (a) the people described in the first column of Schedule 3:
+- (b) members of the Armed Forces (including Civil Staff) acting in the ordinary course of their duty or employment who arrive on a military craft:
+- (c) crew members of a military craft carrying members of the Armed Forces (including Civil Staff):
+- (d) a person exempted by special direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(3): substituted, at 2 am on 29 November 2010, by [regulation 28](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324605) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148155"></a>
 
-#### 30 People leaving New Zealand must complete approved form
+#### 30 People leaving New Zealand who are exempt from presenting themselves to immigration officer
 
-(1) Each person leaving New Zealand must complete the relevant approved form.
+The following people are exempt from the requirement to present themselves to an immigration officer before leaving New Zealand:
 
-(2) The approved form must be given to an immigration officer together with the person's passport or certificate of identity.
+- (a) the people described in the first column of [Schedule 3](#DLM3148171):
+- (b) a member of the Armed Forces (including Civil Staff), if—
+  - (i) the person's departure from New Zealand is in the ordinary course of his or her duty or employment; and
+  - (ii) the person departs on a military craft:
+- (c) crew members of military craft carrying members of the Armed Forces (including Civil Staff).
 
-(3) This regulation does not apply to—
+<details><summary>Amendment history</summary>
 
-- (a) people in the situations described in the first column of [Schedule 3](#DLM3148171); or
-- (b) a person exempted by special direction from complying with this regulation.
+- Regulation 30: substituted, at 2 am on 29 November 2010, by [regulation 29](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324606) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148156"></a>
 
-#### 31 Certain people leaving New Zealand not required to present themselves to immigration officer
+#### 31 People leaving New Zealand must complete approved form
 
-The people in the situations described in the first column of [Schedule 3](#DLM3148171) are not required to present themselves to an immigration officer before leaving New Zealand.
+(1) Each person leaving New Zealand must complete the approved form.
+
+(2) The approved form must be given to an immigration officer together with—
+
+- (a) the person's passport or certificate of identity; or
+- (b) if the person is a member of the Armed Forces (including Civil Staff) acting in the ordinary course of his or her duty or employment who is departing on a commercial craft, the person's passport, certificate of identity, military orders, or military identity card.
+
+(3) Despite subclause (2), a member of a visiting force (including a member of the civilian component of the visiting force) departing on a commercial craft is only required to give an immigration officer the approved form.
+
+(4) The following people are exempt from the requirements of this regulation:
+
+- (a) the people described in the first column of [Schedule 3](#DLM3148171):
+- (b) members of the Armed Forces (including Civil Staff) acting in the ordinary course of their duty or employment who depart on a military craft:
+- (c) crew members of military craft carrying members of the Armed Forces (including Civil Staff):
+- (d) a person exempted by special direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: substituted, at 2 am on 29 November 2010, by [regulation 29](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3324606) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148157"></a>
 
@@ -721,9 +1104,17 @@ The people in the situations described in the first column of [Schedule 3](#DLM3
 
 - (a) the applicant's passport or certificate of identity; and
 - (b) if applicable, any previous or expired passport or certificate of identity; and
-- (c) evidence of the applicant's current visa.
+- (c) evidence of the applicant's current visa; and
+- (d) the prescribed fee.
 
 (4) The immigration officer processing the application may before determining the application require the applicant to produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3)(c): amended, at 2 am on 29 November 2010, by [regulation 30](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317348) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 32(3)(d): added, at 2 am on 29 November 2010, by [regulation 30](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317348) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148158"></a>
 
@@ -737,6 +1128,7 @@ The people in the situations described in the first column of [Schedule 3](#DLM3
 - (d) be signed by the applicant (unless the applicant is less than 18 years old, in which case the application form must be signed by a parent or guardian of the applicant); and
 - (e) be given to an immigration officer together with the following material:
   - (i) the applicant's passport that he or she wishes to be endorsed; and
+  - (ia) the prescribed fee; and
   - (ii) one of the following as evidence that he or she is a New Zealand citizen:
     - (A) an original or a certified copy of a New Zealand passport; or
     - (B) an original or a certified copy of a New Zealand birth certificate issued before 1 January 2006; or
@@ -753,7 +1145,15 @@ The people in the situations described in the first column of [Schedule 3](#DLM3
 - (d) be signed by the applicant (unless the applicant is less than 18 years old, in which case the application form must be signed by a parent or guardian of the applicant); and
 - (e) be given to an immigration officer together with the following material:
   - (i) the applicant's passport that he or she wishes to be endorsed; and
+  - (ia) the prescribed fee; and
   - (ii) a declaration that he or she has previously held a foreign passport with an endorsement confirming New Zealand citizenship.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1)(e)(ia): inserted, at 2 am on 29 November 2010, by [regulation 31(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317349) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 33(2)(e)(ia): inserted, at 2 am on 29 November 2010, by [regulation 31(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317349) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148159"></a>
 
@@ -773,7 +1173,13 @@ The people in the situations described in the first column of [Schedule 3](#DLM3
 - (a) a particular person; or
 - (b) 2 or more particular people where by reason of any specific event, occurrence, or unusual circumstances, there is a common link between those people.
 
-(3) To avoid doubt, subclause (1) is in addition to any express power in these regulations that authorises the Minister to give a special direction.
+(3) To avoid doubt, subclause (1) is in addition to any express power in the Act or these regulations that authorises the Minister to give a special direction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(3): amended, at 2 am on 29 November 2010, by [regulation 32](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317350) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148160"></a>
 
@@ -791,9 +1197,9 @@ The people in the situations described in the first column of [Schedule 3](#DLM3
 
 <a id="DLM3148162"></a>
 
-## Schedule 2 People to whom transit visa waiver and waiver to travel to New Zealand apply
+## Schedule 2 People to whom waiver to travel to New Zealand applies
 
-[rr 16(d)](#DLM3148138), [18(1)](#DLM3148141)
+[rr 16(d)(viii),](#DLM3148138) [18(1)](#DLM3148141)
 
 <a id="DLM3148163"></a>
 
@@ -823,11 +1229,11 @@ Members of, or any person associated with, a scientific programme or expedition 
 
 #### 4
 
-Each member of a visiting force (including each member of the civilian component of the visiting force) and each crew member of any craft transporting the visiting force, but only if—
+Each member of a visiting force (including a member of the civilian component of the visiting force), but only if—
 
-- (a) each person is travelling to New Zealand in the ordinary course of that person's duty or employment; and
-- (b) each person is seeking a temporary entry class visa; and
-- (c) the applications are made at an immigration control area.
+- (a) each person is travelling to New Zealand in the ordinary course of the person's duty or employment; and
+- (b) each person is seeking a temporary entry class visa at an immigration control area; and
+- (c) the craft transporting the visiting force is a commercial craft.
 
 <a id="DLM3148167"></a>
 
@@ -919,6 +1325,14 @@ Citizens of the following countries, but only if the person concerned is seeking
 - (53) Uruguay:
 - (54) Vatican City, State of the.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, at 2 am on 29 November 2010, by [regulation 33(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 2 heading: substituted, at 2 am on 29 November 2010, by [regulation 33(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 2 clause 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
 <a id="DLM3148171"></a>
 
 ## Schedule 3 People deemed to hold visa and have been granted entry permission
@@ -931,30 +1345,211 @@ Citizens of the following countries, but only if the person concerned is seeking
 | Passengers on a ship carrying passengers, cargo, or both (in the ordinary course of business of the ship) between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; or<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of subsection (6) of that section) | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
 | Aircraft crew on a commercial aircraft flying between any other country and New Zealand | Temporary visa | 7 days (the first day being the day on which the aircraft first arrives in New Zealand) |
-| Members of a visiting force (including members of the civilian component of the visiting force) and crew members of any craft transporting the visiting force—<br>- (a) travelling to New Zealand in the ordinary course of their duty or employment; and<br>- (b) arriving in New Zealand at a defence area (within the meaning of [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a member of the visiting force or a crew member of any craft transporting the visiting force; or<br>- (b) the day that the holder’s duties or employment in New Zealand finishes |
+| Members of a visiting force (including members of the civilian component of the visiting force) travelling to and arriving in New Zealand—<br>- (a) in the ordinary course of their duty or employment; and<br>- (b) on a military craft | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a member of the visiting force; or<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
+| Each crew member of a military craft who, in the ordinary course of his or her duty or employment, is transporting members of a visiting force (including members of the civilian component of the visiting force) to New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day that the holder ceases to be a crew member of a military craft transporting a visiting force; or<br>- (b) the day that the holder’s duty or employment in New Zealand finishes |
 | Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who have entered the Ross Dependency from a foreign country | Temporary visa | Duration of visit in Ross Dependency |
 | Members of, or any person associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093), or any person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, who—<br>- (a) have entered the Ross Dependency from a foreign country; and<br>- (b) subsequently travel to another area of New Zealand | Temporary visa | 3 months from the day of arrival in New Zealand territory other than the Ross Dependency |
 | Guests of the Government granted a visa waiver to travel to New Zealand by special direction | Temporary visa | 3 months (the first day being the day of the person's arrival in New Zealand) |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, at 2 am on 29 November 2010, by [regulation 34](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317353) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463818"></a>
+
+## Schedule 4 Fees
+
+[r 4A](#DLM3463810)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: added, at 2 am on 29 November 2010, by [regulation 35](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317355) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+| **Regulation under which fee prescribed** | **Matter for which fee prescribed** | **New Zealand** | **The Pacific** | **Fee (NZ$)**<br>**Country of citizenship, residence, etc (as determined in accordance with regulation 4A)** | <br>**Rest of**<br>**World** |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [5(1) and (2)(d)(iia)](#DLM3148123) | Residence class visa application—Skilled Migrant Category |  |  | 1,550 |  | 1,350 | 2,050 |
+|  | Residence class visa application—Investor Plus (Investor 1 Category) |  |  | 3,500 |  | 3,400 | 3,400 |
+|  | Residence class visa application—Investor (Investor 2 Category) |  |  | 3,500 |  | 3.400 | 3,400 |
+|  | Residence class visa application—Entrepreneur Plus Category |  |  | 2,800 |  | 2,800 | 2,800 |
+|  | Residence class visa application—Entrepreneur Category |  |  | 2,800 |  | 2,800 | 2,800 |
+|  | Residence class visa application—Family Category |  |  | 790 |  | 790 | 1,350 |
+|  | Residence class visa application—Samoan Quota scheme |  |  | 615 |  | 600 |  |
+|  | Residence class visa application—Pacific Access Category |  |  | 665 |  | 650 |  |
+|  | Residence class visa application—Refugee Family Support Category |  |  | 500 |  | 490 | 690 |
+|  | Residence class visa application—Residence from Work Category |  |  | 790 |  |  |  |
+|  | Residence class visa application—Parent Retirement Category |  |  | 2,800 |  | 2,800 | 2,800 |
+|  | Residence class visa application—any other residence category of immigration instruction |  |  | 790 |  | 790 | 1,350 |
+| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa |  |  | 160 |  | 160 | 160 |
+| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa |  |  | 160 |  | 160 | 160 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa |  |  | 160 |  | 160 | 160 |
+| [6(1)(d) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa |  |  | 160 |  | 160 | 160 |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (physical) |  |  | 560 |  | 560 | 560 |
+|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (electronic) |  |  | 440 |  | 440 | 440 |
+|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category |  |  | 510 |  | 510 | 510 |
+|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) |  |  | 60 |  | 60 |  |
+|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) |  |  | 25 |  | 25 |  |
+| [10(1) and (2)(e)(iia)](#DLM3148131) | Temporary visa application—visitor visa |  |  | 140 |  | 110 | 140 |
+|  | Temporary visa application—student visa |  |  | 220 |  | 170 | 230 |
+|  | Temporary entry class visa application—limited visa: limited student visa |  |  | 220 |  | 170 | 230 |
+|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer |  |  | 230 |  | 200 | 230 |
+|  | Temporary entry class visa application—limited visa: any other category |  |  | 140 |  | 110 | 140 |
+|  | Temporary visa application—student visa made online by education provider |  |  | 80 |  |  |  |
+|  | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) |  |  | 310 |  | 310 | 310 |
+|  | Temporary visa application—work visa under working holiday scheme |  |  | 140 |  |  | 140 |
+|  | Temporary visa application—work visa under working holidaymaker extension |  |  | 140 |  |  | 140 |
+|  | Temporary visa application—work visa under any other category of immigration instruction (physical) |  |  | 230 |  | 200 | 230 |
+|  | Temporary visa application—work visa under any other category of immigration instruction (electronic) |  |  | 200 |  | 200 | 200 |
+|  | Temporary visa application—Long-term Business Visa |  |  | 2,800 |  | 2,400 | 2,800 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): Beijing, Shanghai, Taipei |  |  |  |  |  | 70 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): Bangkok (Thai citizens only) |  |  |  |  |  | 70 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) |  |  |  |  |  | 45 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): other |  |  | 70 |  | 70 | 70 |
+|  | Temporary visa application—Retirement Category visitor visa |  |  | 2,800 |  | 2,800 | 2,800 |
+| [10(1)(a)](#DLM3148131), [12(1) and (3)(g)](#DLM3148133) | Temporary visa application—work visa under working holiday scheme described in Schedule 1 |  |  | 140 |  |  | 140 |
+| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa |  |  | 160 |  |  |  |
+| [15(1)(d)(iia)](#DLM3148137) | Transit visa application |  |  | 130 |  | 130 | 130 |
+|  | Transit visa application—group Chinese nationals per person |  |  | 70 |  |  | 70 |
+| [26AA(a)](#DLM3463812) | Request for special direction |  |  | 160 |  | 160 | 160 |
+| [26AA(b)](#DLM3463812) | Residence class visa granted under section 61 of Act |  |  | 715 |  |  |  |
+| [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act |  |  | 300 |  |  |  |
+| [26AA(c)](#DLM3463812) | Application for variation of travel conditions imposed by immigration instructions on temporary entry class visa |  |  | 140 |  |  |  |
+| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval to recruit overseas workers |  |  | 210 |  |  |  |
+| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle |  |  | 210 |  |  |  |
+| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter |  |  | 240 |  | 240 | 240 |
+| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category—tier 1 (queue registration) or tier 2 (ballot, first year’s registration) |  |  | 75 |  |  |  |
+|  | Registration under Refugee Family Support Category—tier 2 (ballot, subsequent registration) |  |  | 55 |  |  |  |
+| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation |  |  | 1,430 |  |  |  |
+|  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation |  |  | 410 |  |  |  |
+| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for accreditation |  |  | 160 |  |  |  |
+| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status |  |  | 715 |  |  |  |
+| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions |  |  | 190 |  |  |  |
+| [26AA(l)](#DLM3463812) | First or subsequent, or change of, business plan—investor category |  |  | 770 |  | 750 | 750 |
+| [32(1)(a)](#DLM3148157) | Confirmation of immigration status |  |  | 90 |  |  |  |
+| [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another |  |  | 90 |  | 90 | 90 |
+| [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport |  |  | 130 |  | 130 | 130 |
+| [33(2)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport |  |  | 80 |  | 80 | 80 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, at 2 am on 29 November 2010, by [regulation 4](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010 (SR 2010/429).
+
+</details>
+
+<a id="DLM3463820"></a>
+
+## Schedule 5 People not required to pay prescribed fee
+
+[r 26AAB(1)(b)](#DLM3463813)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: added, at 2 am on 29 November 2010, by [regulation 36](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317356) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
+
+<a id="DLM3463821"></a>
+
+#### 1
+
+People who, for the time being, are accorded privileges and immunities under—
+
+- (a) the Vienna Convention on Diplomatic Relations in accordance with the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495); or
+- (b) the Vienna Convention on Consular Relations in accordance with the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288).
+
+<a id="DLM3463822"></a>
+
+#### 2
+
+Officially recognised accompanying family of a person described in paragraph 1.
+
+<a id="DLM3463823"></a>
+
+#### 3
+
+Officials of government entities travelling to New Zealand to conduct business with New Zealand Ministers of the Crown.
+
+<a id="DLM3463824"></a>
+
+#### 4
+
+Officials of government entities travelling to New Zealand to conduct business with a Ministry or department of the New Zealand Government.
+
+<a id="DLM3463825"></a>
+
+#### 5
+
+Holders of diplomatic or other official passports entering or transiting through New Zealand en route to, or when returning from, a diplomatic posting in a country other than New Zealand.
+
+<a id="DLM3463826"></a>
+
+#### 6
+
+Officials of government entities entering or transiting through New Zealand en route to, or when returning from, a third country—
+
+- (a) where the purpose of the visit to the third country was or is to conduct official government-to-government business; and
+- (b) who are able to provide evidence to an immigration officer to support that purpose.
+
+<a id="DLM3463827"></a>
+
+#### 7
+
+A holder of a diplomatic or other official passport entering or transiting through New Zealand for the purpose of assisting with the operations of the embassy or consulate (in New Zealand or elsewhere) for which the person holds the passport and on which he or she is travelling.
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM3148174"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The regulations come into force at 2 am on 29 November 2010. The regulations prescribe rules relating to visas, entry permission, and related matters for the purposes of the [Immigration Act 2009](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093) (the **Act**), including—
-
-- the requirements for applications for all classes of visa that may be granted under the Act:
-- the requirements for applying for entry permission:
-- exemptions and deeming provisions in relation to visa and entry permission application requirements:
-- matters relating to the migrant levy imposed in accordance with [section 399](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act:
-- obligations and requirements (other than in respect of visas) for people entering and leaving New Zealand:
-- endorsements of passports.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-These regulations are administered by the Department of Labour.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2010](429-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM3369612) (SR 2010/429)
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317300) (SR 2010/382)
