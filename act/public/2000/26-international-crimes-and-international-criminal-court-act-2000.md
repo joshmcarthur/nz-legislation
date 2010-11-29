@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2009-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 6 September 2000
 
@@ -3037,11 +3037,18 @@ Statute art 111
 
 (2) The certificate is, while it remains in force, sufficient authority for the person named in the certificate to remain in New Zealand.
 
-(3) If the Minister issues a certificate, the Minister may refer the person’s case to the Minister of Immigration for consideration under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand.
+(3) If the Minister issues a certificate, the Minister may refer the person’s case to the Minister of Immigration for consideration under [section 61](../2009/51-immigration-act-2009.md#DLM1440673) of the Immigration Act 2009, and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a visa under that Act to be in New Zealand.
 
-(4) Except as provided in subsection (3), nothing in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies to the person named in the certificate while the certificate is in force.
+(4) Except as provided in subsection (3), nothing in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) applies to the person named in the certificate while the certificate is in force.
 
 1999 No 55 [s 94(1)–(4)](../1999/55-extradition-act-1999.md#DLM26783)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(3): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 150(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM64976"></a>
 
@@ -3050,11 +3057,17 @@ Statute art 111
 The Minister must cancel the certificate issued under [section 150](#DLM64975) and make a removal order under [section 153](#DLM64978) in respect of a person if,—
 
 - (a) where the Minister referred the person’s case to the Minister of Immigration under [section 150(3)](#DLM64975),—
-  - (i) the Minister of Immigration declines to grant a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); and
+  - (i) the Minister of Immigration declines to grant a visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
   - (ii) there do not appear to the Minister to be any other grounds on which the person should be permitted to remain in New Zealand:
 - (b) in any other case, there do not appear to the Minister to be any other grounds on which the person should be permitted to remain in New Zealand.
 
 1999 No 55 [s 94(5)](../1999/55-extradition-act-1999.md#DLM26783)
+
+<details><summary>Amendment history</summary>
+
+- Section 151(a)(i): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM64977"></a>
 
@@ -3127,9 +3140,16 @@ The Minister must cancel the certificate issued under [section 150](#DLM64975) a
 
 <a id="DLM64981"></a>
 
-#### 155 Immigration permit not required
+#### 155 Immigration visa not required
 
-A person to whom this Part applies is not required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) if, and for so long as, he or she is in New Zealand in accordance with this Part (whether or not he or she is in custody).
+A person to whom this Part applies is not required to hold a visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) if, and for so long as, he or she is in New Zealand in accordance with this Part (whether or not he or she is in custody).
+
+<details><summary>Amendment history</summary>
+
+- Section 155 heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 155: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM64982"></a>
 
@@ -5199,9 +5219,9 @@ DONE at Rome, this 17th day of July 1998.
 
 ### 1 General
 
-This is a reprint of the International Crimes and International Criminal Court Act 2000. The reprint incorporates all the amendments to the Act as at 1 December 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the International Crimes and International Criminal Court Act 2000. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -5211,7 +5231,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -5239,6 +5259,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 197–201](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451438)
 
