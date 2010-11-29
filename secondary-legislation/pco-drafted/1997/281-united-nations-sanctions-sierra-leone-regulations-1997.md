@@ -10,9 +10,9 @@ gazetted: "1997-11-06"
 
 # United Nations Sanctions (Sierra Leone) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/281/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/281-united-nations-sanctions-sierra-leone-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/281/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 29 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -252,16 +252,17 @@ If a Customs officer knows that there are on board a ship or aircraft goods inte
 
 (3) Subclause (1) does not apply to a person who is a New Zealand citizen.
 
-(3A) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause (1).
+(3A) A visa may be granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the visa is consistent with subclause (1).
 
-(4) Subclause (1) operates in addition to the requirements of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and of any regulations under that Act.
+(4) This regulation operates in addition to the requirements of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and any regulations made under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11 heading: substituted, on 20 November 2008, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) of the United Nations Sanctions (Sierra Leone) Amendment Regulations 2008 (SR 2008/396).
 - Regulation 11(1): substituted, on 20 November 2008, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) of the United Nations Sanctions (Sierra Leone) Amendment Regulations 2008 (SR 2008/396).
 - Regulation 11(2): substituted, on 20 November 2008, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) of the United Nations Sanctions (Sierra Leone) Amendment Regulations 2008 (SR 2008/396).
-- Regulation 11(3A): inserted, on 20 November 2008, by [regulation 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) of the United Nations Sanctions (Sierra Leone) Amendment Regulations 2008 (SR 2008/396).
+- Regulation 11(3A): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 11(4): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -299,7 +300,7 @@ Date of notification in *Gazette*: 6 November 1997.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Sierra Leone) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 20 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Sierra Leone) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -339,5 +340,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [United Nations Sanctions (Sierra Leone) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) (SR 2008/396)
