@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2010-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 July 2010
+**Version as at:** 29 November 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Immigration Regulations 1999: revoked, at 2 am on 29 November 2010, by [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 Pursuant to [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -1240,7 +1246,6 @@ Despite the revocation by [regulation 49](#DLM292474) of these regulations of th
 - Schedule 1 clause B.1(b)(ii): amended, on 30 July 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) of the Immigration Amendment Regulations (No 2) 2007 (SR 2007/169).
 - Schedule 1 clause B.1(b)(ii): amended, on 8 July 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) of the Immigration Amendment Regulations (No 3) 2005 (SR 2005/204).
 - Schedule 1 clause B.1(b)(ii): amended, on 1 April 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) of the Immigration Amendment Regulations 2005 (SR 2005/63).
-- Schedule 1 clause B.1(b)(ii): amended, on 30 July 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) of the Immigration Amendment Regulations (No 2) 2004 (SR 2004/223).
 - Schedule 1 clause B.1(b)(ii): amended, on 8 December 2003, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) of the Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 - Schedule 1 clause B.1(b)(ii): amended, on 21 February 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) of the Immigration Amendment Regulations 2003 (SR 2003/13).
 - Schedule 1 clause B.1(b)(ii): amended, on 1 January 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) of the Immigration Amendment Regulations (No 2) 2002 (SR 2002/417).
@@ -1766,7 +1771,7 @@ You have the right to ask a lawyer or other adviser (or, in the case of children
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: substituted, on 28 July 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
+- Schedule 3: substituted, on 28 July 2008 (except items 6 and 10 brought into force on 1 October 2008), by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) of the Immigration Amendment Regulations (No 2) 2008 (SR 2008/173).
 
 </details>
 
@@ -1962,7 +1967,7 @@ Date of notification in the *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is a reprint of the Immigration Regulations 1999. The reprint incorporates all the amendments to the regulations as at 26 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Regulations 1999. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1974,7 +1979,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2008,6 +2013,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Immigration Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) (SR 2010/30)
 
 [Immigration Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) (SR 2009/363)
+
+Immigration Act 2009 (2009 No 51): [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346)
 
 [Immigration Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) (SR 2009/179)
 
