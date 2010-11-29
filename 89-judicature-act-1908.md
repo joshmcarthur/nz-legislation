@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 4 August 1908
 
@@ -2235,13 +2235,13 @@ any constable or officer of the court, with or without the assistance of any oth
 
 #### 56CA Judicial review of decisions under Immigration Act 1987
 
-The provisions of this Act are to be read subject to [section 146A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999) in relation to any proceedings reviewing a statutory power of decision arising out of or under that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 56CA: inserted, on 1 April 1999, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md) of the Immigration Amendment Act 1999 (1999 No 16).
+- Section 56CA: repealed, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM146686"></a>
 
@@ -27899,7 +27899,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 24 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -27945,6 +27945,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) (2010 No 7)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [High Court Amendment Rules (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486529) (SR 2009/334)
 
