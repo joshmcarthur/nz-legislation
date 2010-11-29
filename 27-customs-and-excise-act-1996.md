@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 4 June 1996
 
@@ -1164,22 +1164,22 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 <a id="DLM378225"></a>
 
-#### 32B Completion of processing under Immigration Act 1987 and Biosecurity Act 1993
+#### 32B Completion of processing under Immigration Act 2009 and Biosecurity Act 1993
 
 (1) This section applies to a person in a designated place who has arrived in New Zealand or who departs, or attempts to depart, from New Zealand.
 
-(2) The person must remain in the designated place until the processing, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and, if applicable, the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), in respect of the person's arrival in, or departure from, New Zealand, is completed.
+(2) The person must remain in the designated place until the processing, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) and, if applicable, the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), in respect of the person's arrival in, or departure from, New Zealand, is completed.
 
 (3) A Customs officer may direct the person to comply with the person's obligation under subsection (2).
 
 (4) For the purposes of subsection (2), the processing referred to in that subsection is completed when—
 
-- (a) the person has complied with all obligations imposed on the person, in respect of the person's arrival in, or departure from, New Zealand, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and, if applicable, the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); and
+- (a) the person has complied with all obligations imposed on the person, in respect of the person's arrival in, or departure from, New Zealand, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) and, if applicable, the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); and
 - (b) the powers and duties under those Acts that are, in relation to the person, required to be exercised or performed in the designated place have, so far as practicable, been exercised or performed in that place.
 
 (5) In this section,—
 
-**authorised officer** means an officer authorised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
+**authorised officer** means an officer authorised under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
 **designated place** means—
 
@@ -1192,9 +1192,9 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 **processing** includes—
 
-- (a) consideration by any authorised officer as to the applicability of powers and duties under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) to the person; and
-- (b) reconsideration by any authorised officer, in the light of any new information, of a previous exercise or performance of a power or duty under the Immigration Act 1987 or the Biosecurity Act 1993; and
-- (c) any reasonable time following a request by a Customs officer that an authorised officer who is not present at the designated place consider, exercise, or perform a particular power or duty under the Immigration Act 1987 or the Biosecurity Act 1993 that—
+- (a) consideration by any authorised officer as to the applicability of powers and duties under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) to the person; and
+- (b) reconsideration by any authorised officer, in the light of any new information, of a previous exercise or performance of a power or duty under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) or the Biosecurity Act 1993; and
+- (c) any reasonable time following a request by a Customs officer that an authorised officer who is not present at the designated place consider, exercise, or perform a particular power or duty under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) or the Biosecurity Act 1993 that—
   - (i) may, in the opinion of the Customs officer, be applicable to the person; and
   - (ii) may not be exercised or performed by any authorised officer present at the designated place at the time of the request; but
   - (iii) may be exercised or performed by the authorised officer to whom that request is made.
@@ -1202,6 +1202,13 @@ A person preparing to board a craft for departure from New Zealand must comply w
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 6 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 32B heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(4)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(5) **authorised officer**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(5) **processing** paragraph (a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(5) **processing** paragraph (b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 32B(5) **processing** paragraph (c): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -6142,7 +6149,7 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
   - (i) [section 130](../1999/93-animal-products-act-1999.md#DLM35740) of the Animal Products Act 1999:
   - (ii) [section 98C](../1961/43-crimes-act-1961.md#DLM328720) of the Crimes Act 1961:
   - (iii) [section 232](88-fisheries-act-1996.md#DLM398680) or [233](88-fisheries-act-1996.md#DLM398681) of the Fisheries Act 1996:
-  - (iv) [section 126(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [142(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987:
+  - (iv) [section 342(1)(c)](../2009/51-immigration-act-2009.md#DLM1441146) or [345(1)](../2009/51-immigration-act-2009.md#DLM2391042) of the Immigration Act 2009:
   - (v) [section 37](../1981/118-medicines-act-1981.md#DLM55445) or [43](../1981/118-medicines-act-1981.md#DLM55462) of the Medicines Act 1981:
   - (vi) [section 29A](../1992/92-passports-act-1992.md#DLM278086), [30](../1992/92-passports-act-1992.md#DLM278094), or [31](../1992/92-passports-act-1992.md#DLM278099) of the Passports Act 1992.
 
@@ -6160,6 +6167,7 @@ Neither the Crown nor a Customs officer, constable, a member of the Armed Forces
 <details><summary>Amendment history</summary>
 
 - Section 175C: inserted, on 6 March 2007, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C(1)(b)(iv): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 175C(4)(a): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -8311,7 +8319,10 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 
 (3) For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the chief executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
 
-(4) Nothing in subsection (3) applies in respect of persons who are exempted, by regulations made under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or by virtue of any special direction under that Act, from the requirement to surrender an arrival card pursuant to [section 126(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, or, as the case may be, a departure card pursuant to section 126(2) of that Act.
+(4) Nothing in subsection (3) applies in respect of persons who are exempted by regulations or a special direction made under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) from, as the case may require, the requirement to—
+
+- (a) apply for a visa or entry permission in the prescribed manner under [section 103(1)(b), (c), and (d)](../2009/51-immigration-act-2009.md#DLM1440738) of that Act; or
+- (b) complete documentation on departure from New Zealand under [section 119(1)(c)](../2009/51-immigration-act-2009.md#DLM1440767) of that Act.
 
 (5) The information referred to in subsection (3) is as follows:
 
@@ -8335,6 +8346,7 @@ The Customs may, for the purposes of monitoring the movement of craft and person
 - Section 280(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 280(1)(c): added, on 6 March 2007, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 280(2): substituted, on 9 April 2008, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
+- Section 280(4): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -11084,7 +11096,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11132,6 +11144,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
 [Customs and Excise Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) (2009 No 61)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
