@@ -10,9 +10,9 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/465/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 29 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -324,13 +324,15 @@ SR 2001/26 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Subclause (1) does not apply to a designated person who is a New Zealand citizen.
 
-(4) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause (1).
+(4) A visa may be granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the visa is consistent with subclause (1).
 
-(5) This regulation operates in addition to the requirements of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and of any regulations made under that Act.
+(5) This regulation operates in addition to the requirements of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and any regulations made under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12D: inserted, on 20 November 2008, by [regulation 9](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688418) of the United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008 (SR 2008/391).
+- Regulation 12D(4): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 12D(5): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -384,9 +386,9 @@ Date of notification in *Gazette*: 23 December 2004.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 20 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -396,7 +398,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -424,5 +426,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [United Nations Sanctions (Democratic Republic of the Congo) Amendment Regulations 2008](../2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md#DLM1688400) (SR 2008/391)
