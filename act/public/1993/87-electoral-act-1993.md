@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 17 August 1993
 
@@ -2346,11 +2346,18 @@ For the purposes of this Act, a person is a **permanent resident of New Zealand*
 
 - (a) resides in New Zealand; and
 - (b) is not—
-  - (i) a person to whom [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 applies; or
-  - (ii) a person obliged, by or pursuant to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to leave New Zealand immediately or within a specified time; or
-  - (iii) deemed for the purposes of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand unlawfully.
+  - (i) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
+  - (ii) a person obliged by or under that Act to leave New Zealand immediately or within a specified time; or
+  - (iii) treated for the purposes of that Act as being unlawfully in New Zealand.
 
 1956 No 107 s 38; 1980 No 29 s 10(1); 1987 No 74 [s 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(a): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 73(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Qualification of electors
 
@@ -10014,41 +10021,45 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 #### 263A Disclosure of immigration information for matching purposes
 
-(1) In this section, **immigration information**, in relation to any person, means—
+(1) In this section,—
+
+**immigration information**, in relation to any person, means—
 
 - (a) information concerning—
-  - (i) any person whom the Secretary of Labour believes is in New Zealand unlawfully; or
-  - (ii) any person who is in New Zealand lawfully but only by virtue of being the holder of a temporary permit of whatever type; and
-- (b) information that, in relation to any person described in paragraph (a)(i) or paragraph (a)(ii), is as follows:
+  - (i) any person who the chief executive of the responsible department believes is unlawfully in New Zealand; or
+  - (ii) any person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type; and
+- (b) information that, in relation to any person described in paragraph (a)(i) or (ii), is as follows:
   - (i) the person’s full name:
   - (ii) any aliases known to be used by that person:
   - (iii) the person’s date of birth:
   - (iv) the person’s address (if known):
-  - (v) the expiry date of any permit granted to the person.
+  - (v) the expiry date of any visa held by the person
 
-(2) The purpose of this section is to facilitate the disclosure of information from the Department of Labour to the Chief Registrar for the purposes of—
+**responsible department** means the department of State that is, with the authority of the Prime Minister, responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+
+(2) The purpose of this section is to facilitate the disclosure of information from the responsible department to the Chief Registrar for the purposes of—
 
 - (a) verifying, for the purposes of this Act, that any person registered as an elector of an electoral district is qualified to be registered as an elector of that electoral district:
-- (b) verifying that a person registered as an elector is a person whom the Secretary of Labour believes to be either—
-  - (i) a person who is in New Zealand unlawfully; or
-  - (ii) a person who is in New Zealand lawfully but only by virtue of being the holder of a temporary permit of whatever type.
+- (b) verifying that a person registered as an elector is a person who the chief executive of the responsible department believes to be either—
+  - (i) a person who is unlawfully in New Zealand; or
+  - (ii) a person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type.
 
-(3) For the purposes of this section, any officer or employee or agent of the Department of Labour authorised in that behalf by the Secretary of Labour may from time to time, at the request of the Chief Registrar, supply to the Chief Registrar any immigration information held by that department.
+(3) For the purposes of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may, at the request of the Chief Registrar, supply to the Chief Registrar any immigration information held by that department.
 
-(4) Where, in relation to any person, immigration information is supplied to the Chief Registrar pursuant to subsection (3), the Chief Registrar may cause a comparison of that information to be made with any information which is held by the Chief Registrar and which relates to that person.
+(4) If, in relation to any person, immigration information is supplied to the Chief Registrar pursuant to subsection (3), the Chief Registrar may cause a comparison of that information to be made with any information that is held by the Chief Registrar and that relates to that person.
 
-(5) Where the result of a comparison carried out pursuant to subsection (4) indicates that any person on the electoral roll is—
+(5) If the result of a comparison carried out pursuant to subsection (4) indicates that any person on the electoral roll is—
 
-- (a) a person whom the Secretary of Labour believes is in New Zealand unlawfully; or
-- (b) a person who is in New Zealand lawfully but only by virtue of being the holder of a temporary permit of whatever type,—
+- (a) a person who the chief executive of the responsible department believes is unlawfully in New Zealand; or
+- (b) a person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type,—
 
-the Chief Registrar shall advise the Registrar of the electoral district in which that person is registered as an elector accordingly.
+the Chief Registrar must advise the Registrar of the electoral district in which that person is registered as an elector accordingly.
 
-(6) Where any Registrar receives advice from the Chief Registrar under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar shall, under [section 96](#DLM309117), object to the name of that person being on the roll for the district.
+(6) Where any Registrar receives advice from the Chief Registrar under subsection (5) that, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Registrar must, under [section 96](#DLM309117), object to the name of that person being on the roll for the district.
 
 <details><summary>Amendment history</summary>
 
-- Section 263A: inserted, on 6 December 1995, by [section 86](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371016) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 263A: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -11583,7 +11594,7 @@ The appointment of the existing Chief Electoral Officer is revoked.
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11627,6 +11638,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Electoral Amendment Act 2010](../2010/63-electoral-amendment-act-2010.md#DLM3041900) (2010 No 63)
 
 [Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700) (2010 No 26)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Electoral Amendment Act 2009](../2009/1-electoral-amendment-act-2009.md#DLM1833600) (2009 No 1)
 
