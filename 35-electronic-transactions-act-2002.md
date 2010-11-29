@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 17 October 2002
 
@@ -680,7 +680,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (11) *\[Repealed\]*
 - (12) Land Valuation Tribunals established under the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212):
 - (13) Motor Vehicle Disputes Tribunals established under the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103):
-- (14) the Refugee Status Appeals Authority and the Removal Review Authority continued by, and the Residence Review Board established under, the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
+- (14) the Refugee Status Appeals Authority, the Removal Review Authority, and the Residence Review Board continued by, and the Immigration and Protection Tribunal established under, the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (15) the Social Security Appeal Authority and the Benefits Review Committees established under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and any Appeal Board appointed under [section 53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (16) the Student Allowance Appeal Authority established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 - (17) *\[Repealed\]*
@@ -706,7 +706,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - Schedule Part 4 item (8A): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Schedule Part 4 item (11): repealed, on 21 November 2003, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 4 item (13): substituted, on 6 June 2008, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
-- Schedule Part 4 item (14): amended, on 9 September 2003, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/47-immigration-amendment-act-no-2-2003.md) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+- Schedule Part 4 item (14): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule Part 4 item (17): repealed, on 21 November 2003, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 - Schedule Part 4 item (21): substituted, on 6 June 2008, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 - Schedule Part 4 item (22): repealed, on 6 June 2008, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
@@ -724,9 +724,9 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 ### 1 General
 
-This is a reprint of the Electronic Transactions Act 2002. The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electronic Transactions Act 2002. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -736,7 +736,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -765,6 +765,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
+
 [Electronic Transactions (Amendments to Schedule) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) (SR 2008/113)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
@@ -782,5 +784,3 @@ Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcar
 [Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) (SR 2003/290)
 
 [Electronic Transactions Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/289-electronic-transactions-act-commencement-order-2003.md) (SR 2003/289)
-
-Immigration Amendment Act (No 2) 2003 (2003 No 47): [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/47-immigration-amendment-act-no-2-2003.md)
