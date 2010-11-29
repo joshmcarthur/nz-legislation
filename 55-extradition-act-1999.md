@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 20 May 1999
 
@@ -2138,16 +2138,24 @@ the Minister must make a removal order under [section 96](#DLM26786).
 
 <a id="DLM26780"></a>
 
-#### 91 Immigration permit not required
+#### 91 Immigration visa not required
 
 (1) If a person is—
 
 - (a) surrendered or temporarily surrendered to New Zealand in relation to an extradition offence; or
 - (b) a person to whom [section 90](#DLM26779) applies,—
 
-that person is not required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) if, and for so long as, the person is in New Zealand in accordance with the provisions of this Act.
+that person is not required to hold a visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) if, and for so long as, the person is in New Zealand in accordance with the provisions of this Act.
 
-(2) If a person is returned to New Zealand to continue serving a sentence of imprisonment after being temporarily surrendered to an extradition country under [Part 3](#DLM26201) or [Part 4](#DLM26265), the status of the person for the purposes of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) is not affected by the fact that the person was temporarily surrendered.
+(2) If a person is returned to New Zealand to continue serving a sentence of imprisonment after being temporarily surrendered to an extradition country under [Part 3](#DLM26201) or [Part 4](#DLM26265), the status of the person for the purposes of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) is not affected by the fact that the person was temporarily surrendered.
+
+<details><summary>Amendment history</summary>
+
+- Section 91 heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 91(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 91(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM26781"></a>
 
@@ -2179,16 +2187,24 @@ that person is not required to hold a permit under the [Immigration Act 1987](ht
 
 (2) The certificate is, while it remains in force, sufficient authority for the person named in the certificate to remain in New Zealand.
 
-(3) If the Minister issues a certificate, the Minister may, if the Minister thinks fit, refer the person's case to the Minister of Immigration for consideration under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987, and in that case that section applies for the purposes of this section as if the person were a person required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand.
+(3) If the Minister issues a certificate, the Minister may, if he or she thinks fit, refer the person’s case to the Minister of Immigration for consideration under [section 61](../2009/51-immigration-act-2009.md#DLM1440673) of the Immigration Act 2009, and in that case that section applies for the purposes of this section as if the person were a person required to hold a visa under that Act to be in New Zealand.
 
-(4) Except as provided in subsection (3), nothing in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies to the person named in the certificate while the certificate is in force.
+(4) Except as provided in subsection (3), nothing in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) applies to the person named in the certificate while the certificate is in force.
 
 (5) If,—
 
-- (a) where the Minister referred the person's case to the Minister of Immigration under subsection (3), the Minister of Immigration declines to grant a permit; and
+- (a) where the Minister referred the person's case to the Minister of Immigration under subsection (3), the Minister of Immigration declines to grant a visa; and
 - (b) there do not appear to the Minister to be any other grounds on which the person should remain in New Zealand,—
 
 the Minister must cancel the certificate issued under this section, and must make a removal order under [section 96](#DLM26786) in respect of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 94(3): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 94(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 94(5)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM26784"></a>
 
@@ -2242,7 +2258,7 @@ the Minister must cancel the certificate issued under this section, and must mak
 
 (7) A removal order made under this section continues in force until it is executed or is cancelled.
 
-(8) Nothing in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies to the person named in the removal order while the order is in force.
+(8) Nothing in the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) applies to the person named in the removal order while the order is in force.
 
 <details><summary>Amendment history</summary>
 
@@ -2251,6 +2267,7 @@ the Minister must cancel the certificate issued under this section, and must mak
 - Section 96(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 96(3)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 96(6): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 96(8): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -2487,9 +2504,16 @@ Rules regulating the practice and procedure in appeals to the High Court under t
 
 <a id="DLM27324"></a>
 
-#### 107 Immigration Act 1987 not affected
+#### 107 Immigration Act 2009 not affected
 
-Except as provided in [Part 11](#DLM26778), this Act does not limit or affect the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
+Except as provided in [Part 11](#DLM26778), this Act does not limit or affect the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+
+<details><summary>Amendment history</summary>
+
+- Section 107 heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 107: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM27325"></a>
 
@@ -2949,9 +2973,9 @@ The Acts specified in [Schedule 3](#DLM27379) are amended in the manner indicate
 
 ### 1 General
 
-This is a reprint of the Extradition Act 1999. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Extradition Act 1999. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2961,7 +2985,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2989,6 +3013,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iv)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
