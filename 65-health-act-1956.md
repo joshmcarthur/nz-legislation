@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2009-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2009
+**Version as at:** 29 November 2010
 
 **Assent:** 25 October 1956
 
@@ -5382,7 +5382,7 @@ Every person who fails or refuses to comply with any of sections [97A(1)](#DLM30
 (1) Subject to the provisions of any regulations made under this Act, while any ship is liable to quarantine it shall not be lawful, except in the case of urgent necessity due to a marine casualty or other like emergency, or except with the authority of the Medical Officer of Health or Health Protection Officer,—
 
 - (a) For the master, pilot, or other officer in charge of the navigation of that ship to bring that ship or allow that ship to be brought to any wharf or other landing place; or
-- (b) For any person to go on board that ship, except the Medical Officer of Health or Health Protection Officer, and the assistants of any such officer, or a pilot, or an officer of Customs, or a member of the Police, or an officer appointed or authorised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), or an Inspector appointed under section 6 of the Ministry of Agriculture and Fisheries Act 1953; or
+- (b) For any person to go on board that ship, except the Medical Officer of Health or Health Protection Officer, and the assistants of any such officer, or a pilot, or an officer of Customs, or a member of the Police, or an officer appointed or authorised under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), or an Inspector appointed under section 6 of the Ministry of Agriculture and Fisheries Act 1953; or
 - (c) For any person to leave that ship, except the persons specified in paragraph [(b)](#DLM307482) of this subsection; or
 - (d) For any goods, mails, or other articles whatsoever to be landed or transhipped from that ship; or
 - (e) For any boat, launch, or vessel, other than one in the service of the Police or the Ministry of Health, to be brought within 50 metres of that ship.
@@ -5394,6 +5394,7 @@ Every person who fails or refuses to comply with any of sections [97A(1)](#DLM30
 <details><summary>Amendment history</summary>
 
 - Subsections (1) and (2) were amended, as from 26 November 1982, by section 4(2) Health Amendment Act 1982 (1982 No 34), by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
+- Section 99(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Paragraphs (1)(b) and (e) were amended, as from 1 December 1958, by section [66(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) Police Act 1958 (1958 No 109), by substituting a reference to the “Police Force” for a reference to the “Police”.
 - Paragraph (1)(b) was amended, as from 1 January 1964, by the Immigration Act 1964 (1964 No 43) by substituting the “Immigration Act 1964” for the “Immigration Restriction Act 1908”.
 - Paragraph (1)(b) was amended, by the Ministry of Agriculture and Fisheries Amendment Act 1972, by substituting the words “Ministry of Agriculture and Fisheries” for the words “Department of Agriculture” in the reference to the Ministry of Agriculture and Fisheries Act 1953.
@@ -7931,13 +7932,17 @@ This Act is the Human Tissue Act 2008.
 
 ### 1 General
 
-This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 26 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Act 1956. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) (SR 2009/176)
 
