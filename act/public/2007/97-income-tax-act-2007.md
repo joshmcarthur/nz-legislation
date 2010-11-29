@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 November 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 1 November 2007
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered by the Inland Revenue Department
+This Act is administered by the Inland Revenue Department.
 
 <a id="DLM1512304"></a>
 
@@ -7931,13 +7931,19 @@ amount , company , employer , exempt income , income , New Zealand , non-residen
 - (a) is a crew member of a pleasure craft; and
 - (b) is a non-resident, a matter determined without applying [section YD 1(3)](#DLM1523134) (Residence of natural persons); and
 - (c) is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
-- (d) is not in New Zealand unlawfully under the Immigration Act 2007
+- (d) is not in New Zealand unlawfully under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
 **pleasure craft** is defined in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
 amount , controlled foreign company , exempt income , income , New Zealand , non-resident , non-resident crew member , pleasure craft , resident in New Zealand , year
 
 2004 No 35 s [CW 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 21(2) **non-resident crew member**: amended, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM1513200"></a>
 
@@ -61186,10 +61192,7 @@ In subparts MB to MF and MZ,—
 
 - (a) means ordinarily resident; and
 - (b) does not include being unlawfully resident in New Zealand; and
-- (c) does not include being lawfully resident in New Zealand only through having—
-  - (i) a visitor’s permit; or
-  - (ii) a temporary work permit; or
-  - (iii) a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other tertiary educational establishment
+- (c) does not include being lawfully resident in New Zealand only because of holding a temporary entry class visa
 
 **parental tax credit** means the component of the abating WFF tax credit calculated using the formula in [section MD 12](#DLM1518546)
 
@@ -61222,6 +61225,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **in-work tax credit**: inserted, on 1 April 2008, by [section 455(1)(h)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **minimum family tax credit**: inserted, on 1 April 2008, by [section 455(1)(i)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **net family scheme income**: repealed, on 1 April 2008, by [section 455(1)(j)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **New Zealand resident**: substituted, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 **parental tax credit**: amended, on 1 April 2008, by [section 455(1)(k)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **WFF tax credit**: added, on 1 April 2008, by [section 455(1)(l)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -111580,7 +111584,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 23 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -111605,6 +111609,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-acc
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [sections 4–72](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226514), [74–76](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260), [78(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203), [80(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586205), [83–117](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516263), [118(2)–(20), (22)-(29), (31)–(34), (36)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592), [120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733), [121](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629), [122(1),(2), (4)-(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630), [123–126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633)
 
 Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 4–594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114)
 
