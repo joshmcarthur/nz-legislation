@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Diplomatic Privileges (EC) Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/56/en/2004-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/56/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2004
+**Version as at:** 29 November 2010
 
 Silvia Cartwright, Governor-General
 
@@ -74,15 +74,10 @@ This order comes into force on 19 March 2004.
 
 **New Zealand national** means a person who is—
 
-- (a) a New Zealand citizen or permanent resident; and
+- (a) a New Zealand citizen or the holder of a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
 - (b) ordinarily resident in New Zealand at the time of appointment
 
 **ordinarily resident in New Zealand** has the meaning given to it in subclause (2)
-
-**permanent resident** means a person—
-
-- (a) who is, or who is deemed to be, the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (b) who, under [section 12(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, has been exempted from the requirement to hold a permit by regulations made under [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act or by a special direction (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act)
 
 **specified organisations** means the following organisations:
 
@@ -103,6 +98,13 @@ This order comes into force on 19 March 2004.
 - (a) the person's home is in New Zealand; or
 - (b) the person is residing in New Zealand with the intention of residing in New Zealand indefinitely; or
 - (c) having resided in New Zealand with the intention of establishing his or her home in New Zealand, or with the intention of residing in New Zealand indefinitely, the person is outside New Zealand but has an intention to return to establish his or her home in New Zealand or to reside in New Zealand indefinitely.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **New Zealand national** paragraph (a): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Clause 3(1) **permanent resident**: revoked, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 ### Declaration as to specified organisations
 
@@ -267,25 +269,6 @@ This order is not in force in Tokelau.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM249116"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order relates to 3 organisations (the **specified organisations**):
-
-- the European Commission or the Commission of the European Communities (**EC**); and
-- these 2 organisations (called the **European Communities**):
-  - the European Atomic Energy Community (Euratom):
-  - the European Community.
-
-The order, which comes into force on 19 March 2004 and is not in force in Tokelau,—
-
-- declares each of the specified organisations to be an organisation of which the Governments of 2 or more States are members; and
-- provides that each of the specified organisations has the legal capacities of a body corporate; and
-- confers certain privileges and immunities on EC, on certain high officers of EC, and on members, and private servants of members, of EC delegations.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in Gazette: 18 March 2004.
@@ -294,9 +277,9 @@ Date of notification in Gazette: 18 March 2004.
 
 ### 1 General
 
-This is a reprint of the Diplomatic Privileges (EC) Order 2004. The reprint incorporates all the amendments to the order as at 19 March 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Diplomatic Privileges (EC) Order 2004. The reprint incorporates all the amendments to the order as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -306,7 +289,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -334,3 +317,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
