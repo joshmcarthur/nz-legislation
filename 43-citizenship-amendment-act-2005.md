@@ -9,9 +9,17 @@ assent: "2005-04-20"
 
 # Citizenship Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/43-citizenship-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/43-citizenship-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/43-citizenship-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/43/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/43-citizenship-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/43-citizenship-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/43-citizenship-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/43/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 **Assent:** 20 April 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -314,14 +322,14 @@ The principal Act is amended by repealing section [27](../1977/61-citizenship-ac
 
 <a id="DLM346763"></a>
 
-#### 15 Schedule [4](../1977/61-citizenship-act-1977.md#DLM444045) amended
+#### 15 Schedule 4 amended
 
-Schedule [4](../1977/61-citizenship-act-1977.md#DLM444045) of the principal Act is amended by inserting, after the item relating to the Department of Internal Affairs, the following item:
+[Schedule 4](../1977/61-citizenship-act-1977.md#DLM444045) of the principal Act is amended by inserting, after the item relating to the Department of Internal Affairs, the following item:
 
 |  |  |
 | --- | --- |
 | **Specified agency** | **Purpose** |
-| Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
+| Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
 
 <a id="DLM346765"></a>
 
@@ -337,33 +345,40 @@ The Acts set out in the Schedule are amended in the manner indicated in that sch
 
 #### 17 Transitional provisions in relation to applications for citizenship
 
-(1) Nothing in new sections [8](../1977/61-citizenship-act-1977.md#DLM443855), [9](../1977/61-citizenship-act-1977.md#DLM443867), [9A](../1977/61-citizenship-act-1977.md#DLM443872), and [9B](../1977/61-citizenship-act-1977.md#DLM443874) of the principal Act applies in relation to any application for a grant of citizenship made before the date of commencement of this Act, and any such application must be determined in accordance with the former sections [8](../1977/61-citizenship-act-1977.md#DLM443855), [8A](../1977/61-citizenship-act-1977.md#DLM443861), and [9](../1977/61-citizenship-act-1977.md#DLM443867) of the principal Act.
+(1) Nothing in new [sections 8](../1977/61-citizenship-act-1977.md#DLM443855), [9](../1977/61-citizenship-act-1977.md#DLM443867), [9A](../1977/61-citizenship-act-1977.md#DLM443872), and [9B](../1977/61-citizenship-act-1977.md#DLM443874) of the principal Act applies in relation to any application for a grant of citizenship made before the date of commencement of this Act, and any such application must be determined in accordance with the former [sections 8](../1977/61-citizenship-act-1977.md#DLM443855), [8A](../1977/61-citizenship-act-1977.md#DLM443861), and [9](../1977/61-citizenship-act-1977.md#DLM443867) of the principal Act.
 
-(2) An application for a grant of citizenship made during the 5-year period commencing with the date of commencement of this Act by a person of a kind described in subsection [(3)](#DLM346767) must be determined in accordance with the new sections [8](../1977/61-citizenship-act-1977.md#DLM443855), [9](../1977/61-citizenship-act-1977.md#DLM443867), [9A](../1977/61-citizenship-act-1977.md#DLM443872), and [9B](../1977/61-citizenship-act-1977.md#DLM443874) of the principal Act as if—
+(2) An application for a grant of citizenship made during the 5-year period commencing with the date of commencement of this Act by a person of a kind described in subsection (3) must be determined in accordance with the new [sections 8](../1977/61-citizenship-act-1977.md#DLM443855), [9](../1977/61-citizenship-act-1977.md#DLM443867), [9A](../1977/61-citizenship-act-1977.md#DLM443872), and [9B](../1977/61-citizenship-act-1977.md#DLM443874) of the principal Act as if—
 
-- (a) subsections [(2)(b)](../1977/61-citizenship-act-1977.md#DLM443855), [(4)(b)](../1977/61-citizenship-act-1977.md#DLM443855) and [(7)](../1977/61-citizenship-act-1977.md#DLM443855) of the new section 8 (which set minimum presence requirements for the period of 5 years preceding the date of application for citizenship) did not apply; and
-- (b) there were substituted for those provisions subsections [(2)(a)](../1977/61-citizenship-act-1977.md#DLM443855), and [(4)](../1977/61-citizenship-act-1977.md#DLM443855) of the former section 8 (which set residence requirements for the period of 3 years preceding the date of application for citizenship) of the principal Act; and
-- (c) subsections [(5)](../1977/61-citizenship-act-1977.md#DLM443855) and [(6)](../1977/61-citizenship-act-1977.md#DLM443855) of the new section 8 applied for the purposes of the former section [8(2)(a)](../1977/61-citizenship-act-1977.md#DLM443855) as if they referred to a period of 3 years rather than a period of 5 years; and
-- (d) for the purposes of the former section [8(2)(a)](../1977/61-citizenship-act-1977.md#DLM443855) and [(4)](../1977/61-citizenship-act-1977.md#DLM443855), the time during which a person is **ordinarily resident in New Zealand—**
-  - (i) includes time spent in New Zealand while holding a valid immigration permit or being exempt from the requirement to hold a permit; but
+- (a) subsections (2)(b), (4)(b) and (7) of the new section 8 (which set minimum presence requirements for the period of 5 years preceding the date of application for citizenship) did not apply; and
+- (b) there were substituted for those provisions subsections (2)(a), and (4) of the former section 8 (which set residence requirements for the period of 3 years preceding the date of application for citizenship) of the principal Act; and
+- (c) subsections (5) and (6) of the new section 8 applied for the purposes of the former [section 8(2)(a)](../1977/61-citizenship-act-1977.md#DLM443855) as if they referred to a period of 3 years rather than a period of 5 years; and
+- (d) for the purposes of the former [section 8(2)(a)](../1977/61-citizenship-act-1977.md#DLM443855) and [(4)](../1977/61-citizenship-act-1977.md#DLM443855), the time during which a person is **ordinarily resident in New Zealand—**
+  - (i) includes time spent in New Zealand before the commencement of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) while holding a valid immigration permit or being exempt from the requirement to hold a permit, and time spent in New Zealand after the commencement of that Act while holding a valid visa; but
   - (ii) does not include any time during which the person was unlawfully in New Zealand.
 
 (3) Subsection [(2)](#DLM346767) applies in respect of any person who—
 
 - (a) before the date of commencement of this Act was entitled in terms of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand indefinitely, or was entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau; or
-- (b) became so entitled on or after the date of commencement of this Act pursuant to an application made before that date.
+- (b) became so entitled on or after the date of commencement of this Act pursuant to an application made under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
 (4) In this section,—
 
 **former**, in relation to any section or provision, means the relevant section or provision of the principal Act as in force before the commencement of this Act
 
-**new**, in relation to any section or provision, means the relevant section or provision of the principal Act as substituted by section [7](#DLM346747) of this Act.
+**new**, in relation to any section or provision, means the relevant section or provision of the principal Act as substituted by [section 7](#DLM346747) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(d)(i): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(3)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM346773"></a>
 
 ## Schedule Amendments to other Acts
 
-s [16](#DLM346765)
+[s 16](#DLM346765)
 
 <a id="DLM346774"></a>
 
@@ -371,7 +386,7 @@ s [16](#DLM346765)
 
 Insert in the Title, after the expression “births,”, the words “citizenship by birth,”.
 
-Repeal section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and substitute:
+Repeal [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and substitute:
 
 > (1) subject to subsection (2), every guardian of a child born in New Zealand must, as soon as reasonably practicable after the birth,—
 >
@@ -382,9 +397,9 @@ Repeal section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 Insert in section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), after the words “prescribed form”, the words “(and subject to section 12A)”.
 
-Insert in section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), after the words “subject to sections”, the expression “12A”.
+Insert in [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), after the words “subject to sections”, the expression “12A”.
 
-Insert after section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) the following:
+Insert after [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) the following:
 
 > #### 12A Record of citizenship
 >
@@ -403,7 +418,7 @@ Insert after section [12](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 ###### [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (1987 No 74)
 
-Insert after section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the following section:
+Insert after [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the following section:
 
 > #### 4A Immigration status of persons born in New Zealand on or after 1 January 2006
 >
@@ -449,12 +464,24 @@ Insert after paragraph (gc) of the definition of **specified agency** in section
 
 ###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
 
-Insert in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, in the appropriate columns and the appropriate alphabetical order, the following item:
+Insert in [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, in the appropriate columns and the appropriate alphabetical order, the following item:
 
 |  |  |  |
 | --- | --- | --- |
 | The [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | 27(1), (2) | Offences as to citizenship matters and documents |
 
-**Legislative history**
+**Notes**
 
-12 April 2005 Divided from Identity (Citizenship and Travel Documents) Bill (Bill 148-2), third reading
+### 1 General
+
+This is an eprint of the Citizenship Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
