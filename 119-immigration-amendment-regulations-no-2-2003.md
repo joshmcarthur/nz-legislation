@@ -2,6 +2,7 @@
 title: "Immigration Amendment Regulations (No 2) 2003"
 work: "secondary-legislation/pco-drafted/2003/119"
 number: "SR 2003/119"
+made: "2003-05-26"
 gazetted: "2003-05-29"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2003-05-29"
 
 # Immigration Amendment Regulations (No 2) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/119/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/119/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Immigration Amendment Regulations (No 2) 2003: revoked, at 2 am on 29 November 2010, pursuant to [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 Pursuant to section [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -33,7 +46,7 @@ These regulations come into force on 1 July 2003.
 
 #### 3 Fees
 
-Regulation [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the principal regulations is amended by revoking subclauses [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), and substituting the following subclause:
+Regulation [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the principal regulations is amended by revoking subclauses (4) and (5), and substituting the following subclause:
 
 > (4) The fees set out in column C of Part 1 of Schedule 3 are payable in respect of applications, appeals, and other matters (not being applications, appeals, or other matters to which subclause (2) applies) for which the designated receiving office is located in any location other than those referred to in subclause (3).
 
@@ -47,7 +60,7 @@ Regulation [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 <a id="DLM191057"></a>
 
-#### 5 New regulation [43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) inserted
+#### 5 New regulation 43A inserted
 
 The principal regulations are amended by inserting, after regulation [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), the following regulation:
 
@@ -70,7 +83,7 @@ The principal regulations are amended by inserting, after regulation [43](https:
 
 #### 6 Settlement information fee
 
-(1) Regulation [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the principal regulations is amended by inserting, before subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), the following subclause:
+(1) Regulation [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the principal regulations is amended by inserting, before subclause (1), the following subclause:
 
 > (A1) Nothing in this regulation applies to a person who is issued with a residence visa or granted a resident permit in response to an application for the relevant visa or permit that is made on or after 1 July 2003.
 
@@ -78,13 +91,13 @@ The principal regulations are amended by inserting, after regulation [43](https:
 
 <a id="DLM191060"></a>
 
-#### 7 New Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) substituted in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md)
+#### 7 New Part 1 substituted in Schedule 3
 
 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of the principal regulations is amended by revoking Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), and substituting the Part 1 set out in the [Schedule](#DLM191061) of these regulations.
 
 <a id="DLM191061"></a>
 
-## Schedule New Part [1](#DLM191062) substituted in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of principal regulations
+## Schedule New Part 1 substituted in Schedule 3 of principal regulations
 
 r [6](#DLM191059)
 
@@ -180,3 +193,19 @@ citizens of Pacific Island countries transiting through Auckland on their way to
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 May 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Immigration Amendment Regulations (No 2) 2003. The eprint incorporates all the amendments to the regulations as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2010.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 405(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441346)
