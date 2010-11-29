@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 29 November 2010
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -864,10 +864,8 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - (a) has New Zealand as his or her permanent place of residence, whether or not he or she also has a place of residence outside New Zealand; and
 - (b) is in one of the following categories:
   - (i) a New Zealand citizen:
-  - (ii) a holder of a residence permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-  - (iii) a holder of a returning resident's visa or residence visa issued under the Immigration Act 1987 allowing the person to lawfully return to New Zealand or come to New Zealand for the purposes of residence:
-  - (iv) a person who is exempt from any requirement to hold a permit under the Immigration Act 1987:
-  - (v) a person who is a spouse or partner, child, or other dependant of any person referred to in any of subparagraphs (i) to (iv), and who generally accompanies the person referred to in the subparagraph.
+  - (ii) a holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+  - (iii) a person who is a spouse or a partner, child, or other dependant of any person referred to in subparagraph (i) or (ii), and who generally accompanies the person referred to in the subparagraph.
 
 (2) A person does not have a permanent place of residence in New Zealand if he or she has been and remains absent from New Zealand for more than 6 months or intends to be absent from New Zealand for more than 6 months. This subsection overrides subsection (3) but is subject to subsection (4).
 
@@ -875,13 +873,14 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (4) A person does not cease to have a permanent place of residence in New Zealand because he or she is absent from New Zealand primarily in connection with the duties of his or her employment, the remuneration for which is treated as income derived in New Zealand for New Zealand income tax purposes, or for 6 months following the completion of the period of employment outside New Zealand, so long as he or she intends to resume a place of residence in New Zealand.
 
-(5) A person is not ordinarily resident in New Zealand if he or she is in New Zealand unlawfully within the meaning of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md). Any period during which a person is in New Zealand unlawfully is not counted as time spent in New Zealand for the purposes of subsection (3).
+(5) A person is not ordinarily resident in New Zealand if he or she is in New Zealand unlawfully within the meaning of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300). Any period during which a person is in New Zealand unlawfully is not counted as time spent in New Zealand for the purposes of subsection (3).
 
 1998 No 114 s 24
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(b)(v): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Section 17(1)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -3346,7 +3345,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - (a) had earnings while absent from New Zealand before suffering the personal injury; or
 - (b) had earnings within the period of 6 months immediately before leaving New Zealand.
 
-(2) The Corporation must not pay weekly compensation to a claimant outside New Zealand if his or her entitlement to it is based on earnings in employment in New Zealand that, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), he or she was not lawfully entitled to undertake.
+(2) The Corporation must not pay weekly compensation to a claimant outside New Zealand if his or her entitlement to it is based on earnings in employment in New Zealand that, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), he or she was not lawfully entitled to undertake.
 
 (3) The Corporation must not pay any weekly compensation or lump sum compensation to a claimant outside New Zealand unless his or her condition has been assessed for the purposes of this Act by a person approved for the purpose by the Corporation.
 
@@ -3360,6 +3359,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 <details><summary>Amendment history</summary>
 
 - Section 127(1): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 127(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 127(2): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 127(3): amended, on 11 May 2005, by [section 60(6)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 127(4): amended, on 1 July 2005, by [section 60(7)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -6879,7 +6879,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - (d) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
 - (e) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
 - (f) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
-- (g) [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
+- (g) [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (h) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
 - (i) [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
 - (j) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
@@ -6889,6 +6889,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 286: substituted, on 1 July 2005, by [section 49](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347239) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 286(5)(g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -12754,7 +12755,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12798,6 +12799,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Accident Compensation Amendment Act 2010](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417500) (2010 No 1)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
