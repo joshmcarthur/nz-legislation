@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 8 August 1990
 
@@ -3187,7 +3187,7 @@ Every person who, without reasonable excuse, acts in contravention of or fails t
 (1) This section applies to—
 
 - (a) any aircraft that is registered or required to be registered in New Zealand under this Act:
-- (b) any other aircraft operated by a person who is a permanent resident of New Zealand or whose principal place of business is in New Zealand.
+- (b) any other aircraft operated by a person who is a normally resident in New Zealand or whose principal place of business is in New Zealand.
 
 (2) Every person commits an offence who, being the operator or pilot-in-command of an aircraft to which this section applies that is being flown over a foreign country or territory, knowingly allows that aircraft to be used for a purpose that is prejudicial to the security of, public order or public health of, or the safety of air navigation in relation to, that country or territory.
 
@@ -3214,6 +3214,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 53A(1)(b): amended, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -12428,14 +12429,16 @@ Despite section 9 of this Act, which substitutes a new incorporation by referenc
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) (2010 No 42)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Civil Aviation Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) (2007 No 89)
