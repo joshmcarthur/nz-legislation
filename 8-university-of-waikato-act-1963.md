@@ -9,13 +9,21 @@ assent: "1963-09-25"
 
 # University of Waikato Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/8-university-of-waikato-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/8-university-of-waikato-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/8-university-of-waikato-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/8/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/8-university-of-waikato-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/8-university-of-waikato-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/8-university-of-waikato-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/8/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2010
 
 **Assent:** 25 September 1963
 
-An Act to establish a University in the South Auckland Land District
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Education.
+
+An Act to establish a university in the South Auckland Land District
 
 <a id="DLM347779"></a>
 
@@ -23,214 +31,96 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the University of Waikato Act 1963.
 
-(2) This Act shall come into force on the 1st day of January 1964:
+(2) This Act shall come into force on 1 January 1964:
 
-Provided that subsection [(4)](#DLM348122) of section 28 of this Act shall come into force on the passing of this Act.
+provided that subsection (4) of [section 28](#DLM348122) shall come into force on the passing of this Act.
 
 <a id="DLM347780"></a>
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
-**Academic Board**
+**assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
 
-<details><summary>Amendment history</summary>
+**the Council** means the Council of the University of Waikato constituted in accordance with [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-- Academic Board: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
+**domestic student** means a person who is not a foreign student
 
-</details>
+**exempt student** means a foreign student who—
 
-**Academic staff**
+- (a) is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
+- (b) is for the time being exempted under [section 47B(2)](#DLM348179)
 
-<details><summary>Amendment history</summary>
+**foreign student** means a person who is not a New Zealand citizen and is—
 
-- Academic Staff: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
+- (a) a person to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
+- (b) a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
+- (c) treated for the purposes of that Act as being unlawfully in New Zealand
 
-</details>
-
-**Assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
-
-<details><summary>Amendment history</summary>
-
-- Assisted student: this definition was inserted by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156.
-
-</details>
-
-**Board of Studies**
-
-<details><summary>Amendment history</summary>
-
-- Board of Studies: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
-
-</details>
-
-**The Chancellor**
-
-<details><summary>Amendment history</summary>
-
-- The Chancellor: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
-
-</details>
-
-**The Council** means the Council of the University of Waikato constituted in accordance with Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- The Council: this definition was amended by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60) by inserting the words “constituted in accordance with Part 15 of the Education Act 1989”.
-
-</details>
-
-**Dean**
-
-<details><summary>Amendment history</summary>
-
-- Dean: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
-
-</details>
-
-**Domestic student** means a person who is not a foreign student
-
-<details><summary>Amendment history</summary>
-
-- Domestic student: this definition was inserted by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156.
-
-</details>
-
-**Exempt student** means a foreign student who—
-
-- (a) Is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
-- (b) Is for the time being exempted under section [47B(2)](#DLM348179) of this Act:
-
-<details><summary>Amendment history</summary>
-
-- Exempt student: this definition was inserted by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156.
-
-</details>
-
-**Financial year**
-
-<details><summary>Amendment history</summary>
-
-- Financial year: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
-
-</details>
-
-**Foreign student** means a person who is not a New Zealand citizen, and is—
-
-- (a) A person to whom section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 applies; or
-- (b) A person obliged by or pursuant to that Act or any other enactment to leave New Zealand immediately or within a specified time; or
-- (c) Deemed for the purposes of that Act to be in New Zealand illegally:
-
-<details><summary>Amendment history</summary>
-
-- Foreign student: this definition was inserted by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156.
-
-</details>
-
-**General course of study**
-
-<details><summary>Amendment history</summary>
-
-- General course of study: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of Education Amendment Act 1990 (No 60).
-
-</details>
-
-**Lecturer** means a member of the staff of the University of Waikato who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the University; and includes such other persons and classes of persons as the Council from time to time determines
+**lecturer** means a member of the staff of the University of Waikato who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the university; and includes such other persons and classes of persons as the Council from time to time determines
 
 **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
-<details><summary>Amendment history</summary>
+**professor** means a professor of the University of Waikato; but does not include an associate professor
 
-- Minister: this definition was inserted, as from 1 January 1990, by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of Education Amendment Act 1989 (1989 No 156).
-
-</details>
-
-**Personal course of study**
-
-<details><summary>Amendment history</summary>
-
-- Personal course of study: this definition was repealed, as from 1 January 1991, section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-**The Pro-Chancellor**
-
-<details><summary>Amendment history</summary>
-
-- The Pro-Chancellor: this definition was repealed, as from 1 January 1991, section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-**Professor** means a professor of the University of Waikato; but does not include an associate professor
-
-**The Professorial Board**
-
-<details><summary>Amendment history</summary>
-
-- The Professorial Board: this definition was repealed by section 2(1) of the University of Waikato Amendment Act 1977.
-
-</details>
-
-**The Registrar** means the Registrar of the University of Waikato
-
-**School of Studies**
-
-<details><summary>Amendment history</summary>
-
-- School of Studies: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
+**the Registrar** means the Registrar of the University of Waikato
 
 **Secretary** means the chief executive of the Ministry of Education
 
-<details><summary>Amendment history</summary>
+**the university** means the University of Waikato constituted under this Act.
 
-- Secretary: this definition was inserted, as from 1 January 1990, by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+(2) In the absence of proof to the contrary,—
 
-</details>
+- (a) a certificate signed by the chief executive of the Ministry of Foreign Affairs and Trade that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an assistance programme administered by the New Zealand Government; or
+- (b) a certificate signed by the Secretary that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an exchange programme approved by the New Zealand Government,—
 
-**Sub-professorial staff**
+is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
 
-<details><summary>Amendment history</summary>
-
-- Sub-professorial staff: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-**The University** means the University of Waikato constituted under this Act
-
-**The Vice Chancellor**
+1961 No 50 [s 2](../1961/50-university-of-auckland-act-1961.md#DLM334961)
 
 <details><summary>Amendment history</summary>
 
-- The Vice-Chancellor: this definition was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-[1961 No 50](../1961/50-university-of-auckland-act-1961.md#DLM334955) s [2](../1961/50-university-of-auckland-act-1961.md#DLM334961)
-
-<details><summary>Amendment history</summary>
-
-- Subsection (2) was inserted, as from 1 January 1990, by section [31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156), and repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **Academic Board**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **academic staff**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **assisted student**: inserted, on 1 January 1990, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **Board of Studies**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **the Chancellor**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **the Council**: amended, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **Dean**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **domestic student**: inserted, on 1 January 1990, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **exempt student**: inserted, on 1 January 1990, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **financial year**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **foreign student**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) **general course of study**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **Minister**: inserted, on 1 January 1990, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **personal course of study**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **the Pro-Chancellor**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **the Professorial Board**: repealed, on 12 October 1977, by section 2(1) of the University of Waikato Amendment Act 1977 (1977 No 37).
+- Section 2(1) **School of Studies**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **Secretary**: inserted, on 1 January 1990, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **sub-professorial staff**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) **the Vice-Chancellor**: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(2): inserted, on 1 January 1990, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(2)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 
 </details>
 
 <a id="DLM347950"></a>
 
-#### 3 Constitution of the University
+#### 3 Constitution of the university
 
-(1) For the advancement of knowledge and the dissemination and maintenance thereof by teaching and research there shall be a University to be called the University of Waikato.
+(1) For the advancement of knowledge and the dissemination and maintenance thereof by teaching and research there shall be a university to be called the University of Waikato.
 
-(2) The University shall consist of the Council, the professors emeriti, the professors, lecturers, Registrar, and librarian of the University for the time being in office, the graduates and undergraduates of the University, the persons whose names are for the time being on the register of the Court of Convocation of the University, and such other persons and classes of persons as the Council may from time to time determine.
+(2) The university shall consist of the Council, the professors emeriti, the professors, lecturers, Registrar, and librarian of the university for the time being in office, the graduates and undergraduates of the university, the persons whose names are for the time being on the register of the Court of Convocation of the university, and such other persons and classes of persons as the Council may from time to time determine.
 
-(3) The University shall be a body corporate with perpetual succession and a common seal, and may hold real and personal property, and sue and be sued, and do and suffer all that bodies corporate may do and suffer.
+(3) The university shall be a body corporate with perpetual succession and a common seal, and may hold real and personal property, and sue and be sued, and do and suffer all that bodies corporate may do and suffer.
 
-[1961 No 50](../1961/50-university-of-auckland-act-1961.md#DLM334955) s [3](../1961/50-university-of-auckland-act-1961.md#DLM335217)
+1961 No 50 [s 3](../1961/50-university-of-auckland-act-1961.md#DLM335217)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60) by omitting the words “in the South Auckland Land District”.
+- Section 3(1): amended, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -242,29 +132,37 @@ In this Act, unless the context otherwise requires,—
 
 (2) The said Court of Convocation shall consist of the persons whose names are enrolled on a register to be kept by the Registrar.
 
-(3) The power of the Council under section [194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) to make statutes extends to making statutes for the keeping of the register of the Court of Convocation, which statutes may include provisions prescribing the persons and classes of persons who are eligible for membership of the said Court of Convocation, the circumstances in which, and the conditions (whether as to payment of fee or otherwise) on which, persons are entitled to have their names enrolled on the register of the said Court; and, subject to this Act and to the said statutes, if any, the said Court shall have power to make such rules for the conduct of its business as it thinks fit, and until rules governing its meetings are so made shall meet at such times and places as the Council may determine.
+(3) The power of the Council under [section 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 to make statutes extends to making statutes for the keeping of the register of the Court of Convocation, which statutes may include provisions prescribing the persons and classes of persons who are eligible for membership of the said Court of Convocation, the circumstances in which, and the conditions (whether as to payment of fee or otherwise) on which, persons are entitled to have their names enrolled on the register of the said court; and, subject to this Act and to the said statutes, if any, the said court shall have power to make such rules for the conduct of its business as it thinks fit, and until rules governing its meetings are so made shall meet at such times and places as the Council may determine.
 
-(4) The said Court may make representations to the Council on any matter concerning the interests of the University.
+(4) The said court may make representations to the Council on any matter concerning the interests of the university.
 
-[1961 No 49](../1961/49-university-of-canterbury-act-1961.md#DLM334447) s [4](../1961/49-university-of-canterbury-act-1961.md#DLM334809)
+1961 No 49 [s 4](../1961/49-university-of-canterbury-act-1961.md#DLM334809)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of 1990 No 60 by omitting the words “or regulations”.
+- Section 4(3): amended, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 <a id="DLM347954"></a>
 
-#### 5 Visitor of the University
+#### 5 Visitor of the university
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 5: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
+
+### The Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM347956"></a>
 
@@ -272,10 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 12 October 1977, by section 3 University of Waikato Amendment Act 1977.
-- Subsection (2A) was inserted, as from 12 October 1977, by section 3 University of Waikato Amendment Act 1977.
-- In subsection (3) the words “having fewer then 100 pupils shall have one vote, and the governing body of each other school” were inserted by section 2 of the University of Waikato Amendment Act 1966.
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 6: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -287,7 +182,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 7: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -299,13 +194,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 12 October 1977, by section 4(1) University of Waikato Amendment Act 1977.
-- Subsection (1A) was inserted, as from 12 October 1977, by section 4(1) University of Waikato Amendment Act 1977.
-- In subsection (2) the words “Subject to subsection (3A) of this section, the election” were substituted for the words “The election”, as from 12 October 1977, by section 4(2) of the University of Waikato Amendment Act 1977.
-- In subsection (3) the words “Subject to subsection (3A) of this section, except” were substituted for the word “Except”, and a proviso was repealed, as from 12 October 1977, by section 4(3)(a) and (b) University of Waikato Amendment Act 1977.
-- Subsection (3A) was inserted, as from 12 October 1977, by section 4(4) of the University of Waikato Amendment Act 1977.
-- In subsection (5) the words “section 6(2)(n)” and “section 6(2)(n)” were substituted, in each case, for the words “paragraph (h) of subsection (2) of section 6”, as from 12 October 1977, by section 4(5) University of Waikato Amendment Act 1977.
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 8: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -317,8 +206,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 9 (as amended by section 3 of the University of Waikato Amendment Act 1966, section [9(1)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390059) of the Local Authorities (members' Interests) Act 1968, and, as from 12 October 1977, by section 8(2) of the University of Albany Amendment Act 1973) was substituted by section 5(1) of the University of Waikato Amendment Act 1977.
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 9: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -330,8 +218,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- In paragraph (a) the reference to a mentally disordered person within the meaning of the Mental Health Act 1969 was substituted for a reference to a mentally defective person within the meaning of the Mental Health Act 1911 by section 129(4) of the Mental Health Act 1969.
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 10: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -343,13 +230,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the words “Subject to subsections (1A) and (1B) of this section,” were inserted, as from 27 November 1970, by section 2(4) of the University of Auckland Amendment Act 1970 (1970 No 105).
-- In subsection (1)(e) the reference to a mentally disordered person within the meaning of the Mental Health Act 1969 was substituted for a reference to a mentally defective person within the meaning of the Mental Health Act 1911 by section 129(4) of the Mental Health Act 1969.
-- Subsection (1)(g) was substituted, as from 27 November 1970, by section 2(1) University of Auckland Amendment Act 1970 (1970 No 105).
-- Subsection (1)(h) was inserted, as from 27 November 1970, by section 2(1) University of Auckland Amendment Act 1970 (1970 No 105).
-- Subsections (1A) and (1B) were inserted, as from 27 November 1970, by section 2(2) of the University of Auckland Amendment Act 1970 (1970 No 105).
-- In subsection (3) the words “, in place of the vacating member,” were inserted, as from 27 November 1970, by section 2(3) of the University of Auckland Amendment Act 1970 (1970 No 105).
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 11: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -361,7 +242,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 12: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -369,12 +250,11 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM347987"></a>
 
-#### 13 Election of members
+#### 13 Election of Council members
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the words “and determined” were inserted, as from 2 September 1966, by section 4 of The University of Auckland Amendment Act 1966 (1966 No 11), as from the commencement of this Act.
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 13: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -386,7 +266,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 14: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -398,7 +278,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 15: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -410,23 +290,21 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 16: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM347996"></a>
-
-## Part Powers of the Council
+### Powers of the Council
 
 <a id="DLM347997"></a>
 
-#### 17 Council to be governing body of University
+#### 17 Council to be governing body of university
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 17: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -438,8 +316,19 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) (as amended by section 6(4)(b) of the University of Auckland Amendment Act 1966) was substituted , as from 12 October 1977, by section 5 of the University of Auckland Amendment Act 1977 (1977 No 36).
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 18: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4248503"></a>
+
+#### 18A Council to consult staff organisation about conditions of employment of academic staff
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: repealed, on 19 December 1989, by section 30(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -451,7 +340,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Sections (5)-(19) were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 19: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -463,15 +352,15 @@ In this Act, unless the context otherwise requires,—
 
 The Council shall have power, under such conditions as it thinks fit, to award certificates, fellowships, scholarships, bursaries, and prizes, and to make other awards.
 
-[1961 No 50](../1961/50-university-of-auckland-act-1961.md#DLM334955) s [20](../1961/50-university-of-auckland-act-1961.md#DLM335278)
+1961 No 50 [s 20](../1961/50-university-of-auckland-act-1961.md#DLM335278)
 
 <a id="DLM348105"></a>
 
 #### 21 Lectures to members of the public
 
-The Council shall have power to provide such lectures and instruction for any persons, whether or not they are members of the University, as it thinks fit, and on such conditions as it thinks fit, and may award certificates to any of them.
+The Council shall have power to provide such lectures and instruction for any persons, whether or not they are members of the university, as it thinks fit, and on such conditions as it thinks fit, and may award certificates to any of them.
 
-[1961 No 50](../1961/50-university-of-auckland-act-1961.md#DLM334955) s [21](../1961/50-university-of-auckland-act-1961.md#DLM335279)
+1961 No 50 [s 21](../1961/50-university-of-auckland-act-1961.md#DLM335279)
 
 <a id="DLM348106"></a>
 
@@ -479,7 +368,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 22: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -487,11 +376,11 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <a id="DLM348108"></a>
 
-#### 23 Seal of the University
+#### 23 Seal of the university
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 23: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -503,17 +392,19 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(f) was substituted, as from 12 October 1977, by section 4(1) of the Massey University Amendment Act 1977.
-- In subsection (4) the words “, department, class, or course of the University shall be deemed to exist, and the maximum number of students who may be admitted to any faculty, department, course, or class” were substituted for the former words, as from 12 October 1977, by section 4(2) of the Waikato University Amendment Act 1977. Effect has been given as far as possible to this amendment the wording of which appears to be erroneous. *See* section 6(2) of the University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 24: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM348114"></a>
+### The Chancellor and Pro-Chancellor
 
-## Part The Chancellor and Pro-Chancellor
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM348115"></a>
 
@@ -521,7 +412,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 25: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -533,7 +424,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 26: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -545,15 +436,19 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 27: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM348121"></a>
+### The Vice-Chancellor and Acting Vice-Chancellor
 
-## Part The Vice-Chancellor and Acting Vice-Chancellor
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM348122"></a>
 
@@ -561,7 +456,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 28: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -573,15 +468,19 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 29: repealed, on 19 December 1989, by section 30(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM348126"></a>
+### The Academic Board
 
-## Part The Academic Board
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM348127"></a>
 
@@ -589,8 +488,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was substituted, as from 12 October 1977, by section 7 University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 30: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -602,8 +500,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A and 30B were inserted, as from 12 October 1977, by section 7 University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 30A: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -615,8 +512,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A and 30B were inserted, as from 12 October 1977, by section 7 University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 30B: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -628,7 +524,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 31: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -640,7 +536,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 32: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -648,11 +544,11 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <a id="DLM348140"></a>
 
-#### 33 Proceedings of Academic Board not affected by vacancies, etc.
+#### 33 Proceedings of Academic Board not affected by vacancies, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 33: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -664,7 +560,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 34: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -676,7 +572,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 35: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -688,20 +584,17 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 36: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM348148"></a>
-
-## Part Schools of Studies
+### Schools of Studies
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 12 October 1977, by section 8 University of Waikato Amendment Act 1977.
-- This heading was repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -711,16 +604,19 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Section 36A was inserted, as from 12 October 1977, by section 8 University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 36A: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM348154"></a>
+### Financial provisions
 
-## Part Financial provisions
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM348155"></a>
 
@@ -728,7 +624,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 37: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -736,12 +632,11 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <a id="DLM348157"></a>
 
-#### 38 Application of income and capital of University
+#### 38 Bulk funding
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was added by section 7 of the University of Auckland Amendment Act 1966.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 38: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -753,8 +648,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the sum of $20 was substituted for £10, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 39: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -766,8 +660,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the sum of $20 was substituted for £10, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 40: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -779,7 +672,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 41: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -791,7 +684,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 42: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -803,7 +696,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 43: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -815,7 +708,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 44: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -827,7 +720,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 45: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -839,8 +732,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- The sum of $1,000 was substituted for £500, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 46: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -852,7 +744,31 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 47: repealed, on 1 January 1990, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4249908"></a>
+
+#### 47A Fees for domestic students
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4249909"></a>
+
+#### 47B Fees for foreign students
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -864,7 +780,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 48: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -876,7 +792,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 49: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -888,9 +804,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(d) the words in square brackets were inserted, as from 27 November 1970, by section 3 of the Massey University Amendment Act 1970.
-- In subsection (2), the proviso was added by section [28(2)](../1969/141-public-bodies-leases-act-1969.md#DLM395424) of the Public Bodies Leases Act 1969.
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 50: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -902,7 +816,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 51: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -910,15 +824,23 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <a id="DLM348191"></a>
 
-#### 52 Annual report and statements of accounts
+#### 52 Annual report and statement of accounts
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 52: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
+
+### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1991, pursuant to [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM348193"></a>
 
@@ -926,7 +848,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 53: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -938,7 +860,7 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 54: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -946,11 +868,11 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <a id="DLM348197"></a>
 
-#### 55 Saving of certain statutes, regulations, etc.
+#### 55 Saving of certain statutes, regulations, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 55: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -962,9 +884,65 @@ The Council shall have power to provide such lectures and instruction for any pe
 
 <details><summary>Amendment history</summary>
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section [50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Subs 1 was repealed by section [9(1)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390059) of the Local Authorities (Members' Interests) Act 1968.
+- Section 56: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the University of Waikato Act 1963. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
+
+Foreign Affairs Amendment Act 1993 (1993 No 48): [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528)
+
+Education Amendment Act 1990 (1990 No 60): [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
+
+Education Amendment Act 1989 (1989 No 156): [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md)
+
+State Sector Amendment Act (No 2) 1989 (1989 No 136): section 30(1)
+
+University of Waikato Amendment Act 1977 (1977 No 37)
