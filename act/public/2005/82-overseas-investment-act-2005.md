@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 November 2010
 
 **Assent:** 21 June 2005
 
@@ -262,7 +262,7 @@ but any reference to land **adjoining the foreshore** is to land that adjoins th
 
 (2) In this Act, a person is **ordinarily resident in New Zealand** if the person—
 
-- (a) holds a residence permit granted under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (or is exempt under that Act from holding that permit); and
+- (a) holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
 - (b) is in one of the following categories:
   - (i) is domiciled in New Zealand; or
   - (ii) is residing in New Zealand with the intention of residing there indefinitely, and has done for the immediately preceding 12 months (*see* subsection (3)).
@@ -282,6 +282,12 @@ but any reference to land **adjoining the foreshore** is to land that adjoins th
 - (c) A is in a position to exercise, or control the exercise of, 25% or more of the voting power at a meeting of B.
 
 (6) [Section 7](../1993/105-companies-act-1993.md#DLM320102) of the Companies Act 1993 applies for the purposes of determining under this Act whether a person controls the composition of the governing body of another person as if references in that section to a company, a board, and directors were to a person, a governing body, and members of the governing body, respectively.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(a): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM357794"></a>
 
@@ -446,7 +452,7 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 - (a) the relevant overseas person has, or (if that person is not an individual) the individuals with control of the relevant overseas person collectively have, business experience and acumen relevant to that overseas investment:
 - (b) the relevant overseas person has demonstrated financial commitment to the overseas investment:
 - (c) the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, of good character:
-- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of the kind referred to in [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (which lists certain persons not eligible for exemptions or permits under that Act):
+- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act):
 - (e) either subparagraph (i) is met or subparagraph (ii) and (if applicable) subparagraph (iii) are met:
   - (i) the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, New Zealand citizens, ordinarily resident in New Zealand, or intending to reside in New Zealand indefinitely:
   - (ii) the overseas investment will, or is likely to, benefit New Zealand (or any part of it or group of New Zealanders), as determined by the relevant Ministers under [section 17](#DLM358028):
@@ -454,6 +460,12 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 - (f) if the relevant land is or includes farm land, either that farm land or the securities to which the overseas investment relates have been offered for acquisition on the open market to persons who are not overseas persons in accordance with the procedure set out in regulations (unless the overseas investment is exempt from this criterion under [section 20](#DLM358031)).
 
 (2) *See* [section 19](#DLM358030) in relation to subsection (1)(c) and (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(d): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM358028"></a>
 
@@ -498,20 +510,33 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 - (a) the relevant overseas person has, or (if that person is not an individual) the individuals with control of the relevant overseas person collectively have, business experience and acumen relevant to that overseas investment:
 - (b) the relevant overseas person has demonstrated financial commitment to the overseas investment:
 - (c) the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, of good character:
-- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of the kind referred to in [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (which lists certain persons not eligible for exemptions or permits under that Act).
+- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act).
 
 (2) *See* [section 19](#DLM358030) in relation to subsection (1)(c) and (d).
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(d): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
 <a id="DLM358030"></a>
 
-#### 19 Applying good character and Immigration Act 1987 criteria
+#### 19 Applying good character and Immigration Act 2009 criteria
 
 (1) For the purposes of [sections 16(1)(c)](#DLM358027) and [18(1)(c)](#DLM358029), the relevant Minister or Ministers must take the following factors into account (without limitation) in assessing whether or not a person (**A**) is of good character:
 
 - (a) offences or contraventions of the law by A, or by any person in which A has, or had at the time of the offence or contravention, a 25% or more ownership or control interest (whether convicted or not):
 - (b) any other matter that reflects adversely on the person's fitness to have the particular overseas investment.
 
-(2) For the purposes of [sections 16(1)(d)](#DLM358027) and [18(1)(d)](#DLM358029), an individual is not an individual of the kind referred to in [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 if a special direction referred to in [section 7(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act has been made permitting a permit to be granted or an exemption to apply to that individual under that Act.
+(2) For the purposes of [sections 16(1)(d)](#DLM358027) and [18(1)(d)](#DLM358029), an individual is not an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 if a special direction referred to in [section 17(1)(a)](../2009/51-immigration-act-2009.md#DLM1440600) of that Act has been made permitting a visa or entry permission to be granted to that individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 19(2): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM358031"></a>
 
@@ -1349,7 +1374,7 @@ Land is **sensitive** under this Act if—
 
 ##### Table 2
 
-| **Land A is sensitive if it adjoins land of this type** | **... and land A exceeds this area threshold (if any)** |
+| **Land A is sensitive if it adjoins land of this type** | **… and land A exceeds this area threshold (if any)** |
 | --- | --- |
 | foreshore | 0.2 hectares |
 | bed of a lake | 0.4 hectares |
@@ -1481,9 +1506,9 @@ Whanganui Island
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Act 2005. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Act 2005. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1493,7 +1518,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1521,6 +1546,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
