@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 29 November 2010
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -364,7 +364,7 @@ Any person may notify to the Registrar-General, and the Registrar-General may ca
 (1) Both parents of a child born in New Zealand must, as soon as is reasonably practicable after the birth,—
 
 - (a) jointly notify a Registrar of the birth in accordance with this Act; and
-- (b) in the case of a child born on or after 1 January 2006, inform the Registrar whether or not, to the best of their knowledge, either or both of the child's parents are New Zealand citizens or persons entitled, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely.
+- (b) in the case of a child born on or after 1 January 2006, inform the Registrar whether or not, to the best of their knowledge, either or both of the child's parents are New Zealand citizens or persons entitled, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely.
 
 (2) However, a Registrar may accept the form signed by only 1 parent if he or she is satisfied that—
 
@@ -385,6 +385,7 @@ Any person may notify to the Registrar-General, and the Registrar-General may ca
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 24 January 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 9(2)(ba): inserted, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 
 </details>
@@ -705,7 +706,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 **eligible person** means a person—
 
 - (a) whose birth is registered; or
-- (b) who is a New Zealand citizen or is entitled, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely
+- (b) who is a New Zealand citizen or is entitled, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely
 
 **guardian** means—
 
@@ -717,6 +718,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 24 January 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21 **eligible person** paragraph (b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -917,7 +919,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 - (a) who is any of the following:
   - (i) a person whose birth is registered:
   - (ii) a person whose birth is registrable under this Act but is not yet registered:
-  - (iii) a person who is a New Zealand citizen or is entitled, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely; and
+  - (iii) a person who is a New Zealand citizen or is entitled, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely; and
 - (b) who—
   - (i) is 18 years of age or older; or
   - (ii) is younger than 18 years of age but who is or has been in a marriage, in a civil union, or in a de facto relationship
@@ -927,7 +929,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 - (a) who is any of the following:
   - (i) a person whose birth is registered:
   - (ii) a person whose birth is registrable under this Act but is not yet registered:
-  - (iii) a person who is a New Zealand citizen or is entitled, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely; and
+  - (iii) a person who is a New Zealand citizen or is entitled, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely; and
 - (b) who—
   - (i) has not attained the age of 18 years; and
   - (ii) has never been in a marriage, in a civil union, or in a de facto relationship.
@@ -935,6 +937,8 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 <details><summary>Amendment history</summary>
 
 - Section 27A: inserted, on 24 January 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 27A **eligible adult** paragraph (a)(iii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 27A **eligible child** paragraph (a)(iii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -2452,11 +2456,12 @@ The Registrar-General may publish or otherwise disclose statistical information 
 (4) The Registrar-General may obtain, hold, and use information from a foreign registration authority relating to a name change or death of a person in the State in which the foreign registration authority has jurisdiction—
 
 - (a) whose birth is registered; or
-- (b) who is a New Zealand citizen or is entitled, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to be in New Zealand indefinitely.
+- (b) who is a New Zealand citizen or is entitled, under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely.
 
 <details><summary>Amendment history</summary>
 
 - Section 78D: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78D(4)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -3116,7 +3121,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 | Department of Internal Affairs | Birth information, marriage information, civil union information, name change information, and death information | To verify whether a person is eligible—<br>- (a) to hold a New Zealand passport:<br>- (b) for New Zealand citizenship |
 | Department of Labour | Birth information and name change information | To—<br>- (a) verify a person's citizenship status:<br>- (b) verify a person's entitlement to reside in New Zealand:<br>- (c) update and verify immigration records |
 |  | Marriage information and civil union information | To verify the marriage or civil union of a person to a New Zealand citizen |
-|  | Death information | To identify deceased holders of limited term permits or visas |
+|  | Death information | To identify deceased holders of temporary entry class visas |
 | Government Superannuation Fund Authority | Birth information, marriage information, civil union information, name change information, and death information | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Inland Revenue Department | Birth information, marriage information, civil union information, and name change information | To verify the identity of a person to establish—<br>- (a) the tax file number of the person:<br>- (b) the details of an applicant for child support |
 |  | Death information | To identify deceased taxpayers and verify their details |
@@ -3133,7 +3138,8 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: amended, pursuant to 24 January 2009, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1A: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Schedule 1A: amended, on 24 January 2009, pursuant to [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -3327,7 +3333,7 @@ Applications under the Births, Deaths, and Marriages Registration Act 1995 made 
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3369,6 +3375,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) (2010 No 49)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102349)
 
