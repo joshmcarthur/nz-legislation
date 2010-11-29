@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2010
+**Version as at:** 29 November 2010
 
 **Assent:** 24 October 1957
 
@@ -8789,9 +8789,6 @@ Section [6](#DLM311147)
 |  | 461D | Fraudulently carrying on business, obtaining credit, or transferring property. |
 | The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) | 304(6) | Claims by unsecured creditors |
 |  | 305(11) | Rights and duties of secured creditors |
-|  | 377 | False statements |
-|  | 378 | Fraudulent use or destruction of property |
-|  | 379 | Falsification of records |
 |  | 380 | Carrying on business fraudulently |
 |  | 382(4) | Persons prohibited from managing companies |
 |  | 383(6) | Court may disqualify directors |
@@ -8862,14 +8859,12 @@ Section [6](#DLM311147)
 |  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule [1](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319832) |
 | The Hauraki Plains Act 1926 |  |  |
 | The Hospitals Act 1957 |  |  |
-| The [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) | 39A(1) | Exploitation of people not legally entitled to work |
-|  | 142(1)(c) | Using false or misleading document or information |
-|  | 142(1)(d) | Using travel document that relates to another person, or is forged or fraudulently obtained |
-|  | 142(1)(e) | Disposing of travel document |
-|  | 142(1)(ea) | Assisting person to remain in New Zealand unlawfully, or breach permit conditions |
-|  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
-|  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
-|  | 142(2) | Modifying form after completion and signing |
+| [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) | [342(1)(b)](../2009/51-immigration-act-2009.md#DLM1441146) | Using false or misleading document or information |
+|  | [343(1)(a)](../2009/51-immigration-act-2009.md#DLM1441147) | Assisting person to be or remain unlawfully in New Zealand, or breach visa conditions |
+|  | [343(1)(b)](../2009/51-immigration-act-2009.md#DLM1441147) | Assisting person to unlawfully enter New Zealand |
+|  | [343(1)(c)](../2009/51-immigration-act-2009.md#DLM1441147) | Assisting completion of arrival document in false or misleading manner |
+|  | [345](../2009/51-immigration-act-2009.md#DLM2391042) | Improper use of document relating to another person or forged or fraudulently obtained |
+|  | [348](../2009/51-immigration-act-2009.md#DLM1441155) | Modifying form after completion and signing |
 | The Industrial and Provident Societies Act 1908 | [15(c)(iii)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144633) | False declaration |
 | Immigration Advisers Licensing Act 2007 | [63(1)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407372) | Provision of immigration advice unless licensed or exempt |
 | [64(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407373) | Holding out as immigration adviser unless licensed or exempt |  |
@@ -8992,6 +8987,7 @@ Section [6](#DLM311147)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 1 Part 2: amended, on 7 July 2010, by [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722) of the Animal Welfare Amendment Act 2010 (2010 No 93).
 - Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Schedule 1 Part 2: amended, on 1 December 2009, by [section 214(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
@@ -9628,7 +9624,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 30 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9643,6 +9639,8 @@ This eprint has not been officialised. For more information about eprints and of
 Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722)
 
 [Summary Proceedings Amendment Act 2010](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044500) (2010 No 87)
+
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
