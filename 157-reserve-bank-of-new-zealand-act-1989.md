@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2010
+**Version as at:** 1 December 2010
 
 **Assent:** 20 December 1989
 
@@ -5910,7 +5910,7 @@ This Part, in so far as it applies to trust deeds, applies to every trust deed w
 - (a) a requirement that the deposit taker have a minimum capital ratio:
 - (b) a requirement that the deposit taker have a specified minimum level of capital:
 - (c) a requirement that the deposit taker comply with specified liquidity requirements:
-- (d) a requirement that the deposit taker disclose that it does not have a rating of its creditworthiness under section 157I, and the form and content of that disclosure:
+- (d) a requirement that the deposit taker disclose that it does not have a rating of its creditworthiness under [section 157I](#DLM2778800), and the form and content of that disclosure:
 - (e) a prohibition or restriction on disclosure by the deposit taker of any rating of creditworthiness or financial condition that is not from an approved rating agency:
 - (f) a maximum limit on exposures to related parties:
 - (g) a requirement that the deposit taker comply with specified requirements in relation to the governance of the deposit taker:
@@ -6010,6 +6010,37 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 <details><summary>Amendment history</summary>
 
 - Section 157K: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+### Governance requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2010, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM3413683"></a>
+
+#### 157L Governance requirements
+
+(1) If a deposit taker is a company or a building society,—
+
+- (a) the governing body of the deposit taker must include at least 2 independent directors; and
+- (b) the chairperson of the governing body of the deposit taker may not be an employee of either the deposit taker or a related party.
+
+(2) If a deposit taker is a subsidiary, the constitution of the deposit taker must not include any provision under which directors of the deposit taker may act otherwise than in the best interests of the deposit taker.
+
+(3) For the purposes of this section, **independent director** means a director that—
+
+- (a) is not an employee of either the deposit taker or a related party; and
+- (b) is not a director of a related party; and
+- (c) does not, directly or indirectly, have a qualifying interest in more than 10% of the voting securities of the deposit taker or a related party.
+
+<details><summary>Amendment history</summary>
+
+- Section 157L: inserted, on 1 December 2010, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -8228,9 +8259,9 @@ An application for registration as a registered bank under the principal Act tha
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 8 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -8240,7 +8271,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
