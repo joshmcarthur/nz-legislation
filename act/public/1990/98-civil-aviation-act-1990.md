@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 December 2010
 
 **Assent:** 8 August 1990
 
@@ -9544,21 +9544,36 @@ HAVE AGREED AS FOLLOWS:
 
 ##### **Article 21—Compensation in Case of Death or Injury of Passengers**
 
-- 1. For damages arising under paragraph 1 of Article 17 not exceeding 100 000 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
-- 2. The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 100000 Special Drawing Rights if the carrier proves that:
+- 1. For damages arising under paragraph 1 of Article 17 not exceeding 113 000 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- 2. The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 113 000 Special Drawing Rights if the carrier proves that:
   - (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
   - (b) such damage was solely due to the negligence or other wrongful act or omission of a third party.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Chapter III Article 21 paragraph (1): amended, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Chapter III Article 21 paragraph (2): amended, on 1 December 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+
+</details>
 
 <a id="DLM2794937"></a>
 
 ##### **Article 22—Limits of Liability in Relation to Delay, Baggage and Cargo**
 
-- 1. In the case of damage caused by delay as specified in [Article 19](#DLM219666) in the carriage of persons, the liability of the carrier for each passenger is limited to 4150 Special Drawing Rights.
-- 2. In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1000 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
-- 3. In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
+- 1. In the case of damage caused by delay as specified in [Article 19](#DLM219666) in the carriage of persons, the liability of the carrier for each passenger is limited to 4 694 Special Drawing Rights.
+- 2. In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 131 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
+- 3. In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 19 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 - 4. In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
 - 5. The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
 - 6. The limits prescribed in [Article 21](#DLM219668) and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Chapter III Article 22 paragraph (1): amended, on 1 December 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Chapter III Article 22 paragraph (2): amended, on 1 December 2010, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Chapter III Article 22 paragraph (3): amended, on 1 December 2010, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+
+</details>
 
 <a id="DLM2794938"></a>
 
@@ -12429,13 +12444,17 @@ Despite section 9 of this Act, which substitutes a new incorporation by referenc
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Act 1990. The eprint incorporates all the amendments to the Act as at 1 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation (Montreal Convention) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) (SR 2010/367)
 
 [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) (2010 No 42)
 
