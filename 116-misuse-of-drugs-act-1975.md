@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 December 2010
 
 **Assent:** 10 October 1975
 
@@ -2535,6 +2535,8 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 
 **Glutethimide** (2-ethyl-2-phenylglutarimide)
 
+**Ketamine** (2-(2-chlorophenyl)-2-(methylamino)-cyclohexanone)
+
 **Nealbarbitone** (5-allyl-5-neopentylbarbituric acid)
 
 **Pentobarbital** (5-ethyl-5-(1-methylbutyl) barbituric acid)
@@ -2550,6 +2552,7 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 - Schedule 3 Part 4 clause 1 **Allobarbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 3 Part 4 clause 1 **Buprenorphine**: substituted, on 26 April 1984, by [clause 2](../../../secondary-legislation/pco-drafted/1984/101-misuse-of-drugs-order-1984.md#DLM95633) of the Misuse of Drugs Order 1984 (SR 1984/101).
 - Schedule 3 Part 4 clause 1 **Butalbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 3 Part 4 clause 1 **Ketamine**: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
 - Schedule 3 Part 4 clause 1 **Secbutabarbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 3 Part 4 clause 1 **Vinylbital**: added, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
@@ -3020,6 +3023,7 @@ The salts of the substances listed in [clause 1](#DLM436782) whenever the existe
 | Morphine | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine | half a gram, whether or not contained in a substance, preparation, or mixture |
 | Heroin | half a gram, whether or not contained in a substance, preparation, or mixture |
+| Ketamine (2-(2-chlorophenyl)-2-(methylamino)-cyclohexanone) | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Lysergide | two and a half milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | DOB (2-amino-1-(4-bromo-2,5-dimethoxyphenyl)propane) (also known as bromo-DMA) | 100 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | MDMA (2-methylamino-1-(3,4-methylenedioxyphenyl)propane) | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
@@ -3040,6 +3044,7 @@ The salts of the substances listed in [clause 1](#DLM436782) whenever the existe
 
 - Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 - Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
 - Schedule 5 clause 1 TFMPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 pFPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 MeOPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
@@ -5503,7 +5508,7 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5543,6 +5548,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270010) (SR 2009/256)
+
+[Misuse of Drugs (Classification of Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/255-misuse-of-drugs-classification-of-ketamine-order-2009.md#DLM2267867) (SR 2009/255)
 
 [Misuse of Drugs Amendment Act 2010](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042900) (2010 No 72)
 
