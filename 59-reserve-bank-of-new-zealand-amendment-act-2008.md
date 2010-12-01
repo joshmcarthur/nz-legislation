@@ -9,11 +9,19 @@ assent: "2008-09-09"
 
 # Reserve Bank of New Zealand Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/59/en/2008-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/59/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2010
 
 **Assent:** 9 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Reserve Bank of New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,6 +42,12 @@ This Act is the Reserve Bank of New Zealand Amendment Act 2008.
 (3) Section 157L of the principal Act (as inserted by section 17 of this Act) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): section 157L brought into force, on 1 December 2010, by the [Reserve Bank of New Zealand Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/168-reserve-bank-of-new-zealand-amendment-act-2008-commencement-order-2010.md#DLM3031700) (SR 2010/168)
+
+</details>
 
 <a id="DLM1106235"></a>
 
@@ -90,8 +104,6 @@ The following section is inserted after [section 1](../1989/157-reserve-bank-of-
 The definition of **operating expenses** in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) is amended by adding “; or” and also by adding the following subparagraph:
 
 > - (iii) any expenses agreed by the Minister and the Bank not to be operating expenses
-
-.
 
 <a id="DLM1106240"></a>
 
@@ -165,8 +177,6 @@ The definition of **operating expenses** in [section 2(1)](../1989/157-reserve-b
 >   - (ii) its functions relating to promoting the maintenance of a sound and efficient financial system; and
 >   - (iii) its other functions under this Act or any other enactment:
 
-.
-
 (2) [Section 53(3)(f)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200051) is amended by inserting “or a deposit taker as defined in section 157C” after “a registered bank”.
 
 <a id="DLM1106246"></a>
@@ -195,8 +205,6 @@ The following section is inserted after [section 68A](../1989/157-reserve-bank-o
 > (6) A direction may be amended, revoked, or replaced in the same way as it may be given.
 >
 > 2004 No 115 ss 104(1), 113(1)(b), 114, 115(2)
-
-.
 
 <a id="DLM1411007"></a>
 
@@ -958,8 +966,6 @@ The [Part 6](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202067) head
 
 > ## Part 6 Financial and accountability matters
 
-.
-
 <a id="DLM1106343"></a>
 
 #### 22 New heading and sections 162AA and 162AB inserted
@@ -1023,8 +1029,6 @@ The following heading is inserted above [section 162A](../1989/157-reserve-bank-
 > - (d) how the Bank intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
 > - (da) if a direction has been given under section 68B, how the Bank has had regard to the direction:
 
-.
-
 (2) [Section 162B(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202083) is amended by adding the following paragraphs:
 
 > - (g) a statement of the principles in accordance with which the Bank must determine the amount it recommends to the Minister as appropriately payable by the Bank to the Crown as an annual dividend:
@@ -1055,8 +1059,6 @@ The following heading is inserted above [section 163](../1989/157-reserve-bank-o
 [Section 163(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202091) is amended by inserting the following paragraph before paragraph (a):
 
 > - (aaa) an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year; and
-
-.
 
 <a id="DLM1106352"></a>
 
@@ -1096,7 +1098,7 @@ The Schedules 3 and 4 set out in the [Schedule](#DLM1106357) of this Act are add
 
 ## Schedule New Schedules 3 and 4 added
 
-s [21](#DLM1106341)
+[s 30](#DLM1106356)
 
 > ## Schedule 3 General provisions relating to material incorporated by reference
 >
@@ -1359,20 +1361,49 @@ s [21](#DLM1106341)
 > - (a) endanger the safety of any person; or
 > - (b) prejudice ongoing investigations under Part 5D or the exercise of entry and search powers on subsequent occasions.
 
-**Legislative history**
+**Notes**
 
-2007-11-21 Introduction (Bill 174–1)
+### 1 General
 
-2007-12-11 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Reserve Bank of New Zealand Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
-2008-07-04 Reported from Finance and Expenditure Committee (Bill 174–2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2008-09-02 Second reading
+### 2 Status of reprints
 
-2008-09-02 Reported from committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-09-02 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-09-09 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Treasury.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Reserve Bank of New Zealand Amendment Act 2008 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/168-reserve-bank-of-new-zealand-amendment-act-2008-commencement-order-2010.md#DLM3031700) (SR 2010/168)
