@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2010-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2010
+**Version as at:** 1 December 2010
 
 **Assent:** 29 September 2008
 
@@ -42,7 +42,8 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Part 2 (except subpart 1) and section 48 brought into force, on 16 August 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 2(1)(a): Part 2 (except subpart 1) and section 48 brought into force, on 16 August 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 2(1)(b): subpart 1 of Part 2 brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 2(1): substituted, on 1 July 2010, by [section 5](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053609) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -85,9 +86,9 @@ In this Act, unless the context otherwise requires,—
 
 **approved dispute resolution scheme** has the meaning given by [section 50](#DLM1109558)
 
-**broker** has the meaning given by section 77A of the Financial Advisers Act 2008
+**broker** has the meaning given by [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
-**broking service** has the meaning given by section 77B of the Financial Advisers Act 2008
+**broking service** has the meaning given by [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
@@ -181,7 +182,7 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
 
-**real estate agent** means a person who is a licensee under the Real Estate Agents Act 2008
+**real estate agent** means a person who is a licensee under the [Real Estate Agents Act 2008](66-real-estate-agents-act-2008.md#DLM1151900)
 
 **register** means the register of financial service providers established and maintained under [section 24](#DLM1109527)
 
@@ -229,7 +230,7 @@ In this Act, **financial service** means any of the following financial services
 
 - (a) a financial adviser service:
 - (ab) a broking service:
-- (b) acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
+- (b) acting as a deposit taker as defined in the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
 - (c) being a registered bank:
 - (d) keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
 - (e) providing credit under a credit contract:
@@ -346,6 +347,12 @@ The purpose of this Part is to—
 
 ### Subpart 1 No holding out or being in business of providing financial service unless registered
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+
+</details>
+
 <a id="DLM1109507"></a>
 
 #### 11 No being in business of providing financial service unless registered
@@ -359,6 +366,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 11: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11(1): amended, on 1 July 2010, by [section 11](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053644) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -379,6 +387,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 12: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12(1): substituted, on 1 July 2010, by [section 12](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053645) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -418,7 +427,7 @@ A person is qualified to be registered as a financial service provider if—
 - (b) a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the Companies Act 1993, the Securities Act 1978, the Securities Markets Act 1988, or the Takeovers Act 1993:
 - (c) a person subject to a management banning order under the Securities Act 1978, the Securities Markets Act 1988, the Takeovers Act 1993, or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
 - (d) a person who has been convicted of an offence against [section 11](#DLM1109507), [12](#DLM1109508), or [41](#DLM1109550) within the past 5 years:
-- (e) a person who has been convicted of an offence under [sections 217](../1961/43-crimes-act-1961.md#DLM329886) to 266 of the Crimes Act 1961 within the past 5 years:
+- (e) a person who has been convicted of an offence under [sections 217 to 266](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961 within the past 5 years:
 - (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism:
 - (g) a person who is subject to a confiscation order under the Proceeds of Crime Act 1991.
 
@@ -515,7 +524,7 @@ A person is qualified to be registered as a financial service provider if—
 
 (2) The Registrar must deregister a financial service provider if the provider so requests in writing, with effect from any future date requested. The Registrar must notify any relevant licensing authority of this deregistration.
 
-(3) For the purposes of this section and [sections 19](#DLM1109519) and [20](#DLM1109520), **notice period** means 20 working days from the date of the Registrar’s notification under [section 19](#DLM1109519).
+(3) For the purposes of this section and [sections 19](#DLM1109519) and [20](#DLM1109520), **notice period** means 20 working days from the date of the Registrar’s notification under section 19.
 
 <details><summary>Amendment history</summary>
 
@@ -717,7 +726,7 @@ The Registrar may refuse to accept a document received by the Registrar under th
 
 #### 31 Searches of register
 
-The register may be searched only by reference to the criteria specified in [section 27(a)](#DLM1109530) to (d) and any other criteria prescribed in regulations.
+The register may be searched only by reference to the criteria specified in [section 27(a) to (d)](#DLM1109530) and any other criteria prescribed in regulations.
 
 <a id="DLM1109536"></a>
 
@@ -952,7 +961,7 @@ Unless the High Court orders otherwise, a decision appealed against under [secti
   - (v) fees that may be payable in order to search the register:
 - (d) prescribing either of the following types of agency:
   - (i) an agency that carries out supervisory or enforcement functions relating to money laundering or terrorist financing for the purposes of [section 34](#DLM1109539); or
-  - (ii) an overseas agency that is the equivalent of the Registrar or of a body referred to in section 34(4)(a) to (c) for the purposes of section 34:
+  - (ii) an overseas agency that is the equivalent of the Registrar or of a body referred to in [section 34(4)(a) to (c)](#DLM1109539) for the purposes of section 34:
 - (e) prescribing fees payable to the Registrar in respect of any matter under this Act or the manner in which fees may be calculated:
 - (f) providing for any other matters contemplated by [Part 1](#DLM1109432) or by this Part, necessary for its administration, or necessary for giving it full effect.
 
@@ -1314,11 +1323,11 @@ An applicant whose application has been rejected may at any time reapply under [
 - (g) the person responsible for the scheme has not complied with [section 67](#DLM1585429):
 - (h) the scheme no longer satisfies the principles in [section 52(2)](#DLM1109563).
 
-(2) When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in [section 52(1)(a)](#DLM1109563) to (g) in light of the principles listed in [section 52(2)](#DLM1109563).
+(2) When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in [section 52(1)(a) to (g)](#DLM1109563) in light of the principles listed in section 52(2).
 
 (3) The Minister must withdraw the approval of an approved dispute resolution scheme if the person responsible for the scheme so requests, with effect from any future date requested.
 
-(4) For the purposes of this section and [sections 57](#DLM1109570) and [58](#DLM1109571), **notice period** means 20 working days from the date of the Minister’s notification under [section 57(1)](#DLM1109570).
+(4) For the purposes of this section and [sections 57](#DLM1109570) and [58](#DLM1109571), **notice period** means 20 working days from the date of the Minister’s notification under section 57(1).
 
 <a id="DLM1109570"></a>
 
@@ -1329,7 +1338,7 @@ An applicant whose application has been rejected may at any time reapply under [
 (2) The Minister’s notice must set out—
 
 - (a) that the Minister intends to withdraw the scheme’s approval for any or all of the grounds described in [section 56(1)](#DLM1109568) (stating which apply); and
-- (b) the reasons why the Minister considers any or all of the grounds described in section 56(1) apply; and
+- (b) the reasons why the Minister considers any or all of the grounds described in [section 56(1)](#DLM1109568) apply; and
 - (c) that there is a notice period before the withdrawal of the scheme’s approval during which the person responsible for the scheme may object, under [section 58](#DLM1109571), to the intended withdrawal.
 
 (3) The Minister's notice may require the person responsible for the scheme to—
@@ -1871,8 +1880,8 @@ This schedule identifies—
 |  |  |  |
 | --- | --- | --- |
 | **Licensing authority** | **Licensed provider** | **Enactment** |
-| Securities Commission | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
-| Reserve Bank of New Zealand | Registered banks | Reserve Bank of New Zealand Act 1989 |
+| Securities Commission | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
+| Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
 
 <details><summary>Amendment history</summary>
 
@@ -1884,7 +1893,7 @@ This schedule identifies—
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 16 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1925,6 +1934,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231): [clause 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927)
+Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231): [clauses 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927), [3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928)
 
 [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053600) (2010 No 41)
