@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2010-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2010
+**Version as at:** 1 December 2010
 
 **Assent:** 27 September 2008
 
@@ -47,8 +47,9 @@ Sections 116 & 161A still to be brought into force by OIC.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
-- Section 2: sections 16, 20D–20F, Part 3 (except sections 59–62 and 75D–77), sections 77A–77C, 103–113, 136, 137K, 137L, and Part 5 (except sections 152–155, 161, 163(1)–(6), 164–166, and 167) brought into force, on 16 August 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
+- Section 2(2): Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
+- Section 2(2): sections 16, 20D–20F, Part 3 (except sections 59–62 and 75D–77), sections 77A–77C, 103–113, 136, 137K, 137L, and Part 5 (except sections 152–155, 161, 163(1)–(6), 164–166, and 167) brought into force, on 16 August 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
+- Section 2(2): sections 20A, 20C, 32–35, 37, 45–49, 59–62, 75D–77, 77J–77M, 77P–77V, 96–102, and those sections of subpart 3 of Part 4 not already in force (except sections 114, 117, 120, 121, and 134B), and those sections of subpart 4 of Part 4 not already in force (except sections 137C–137E, and 137M–137S) brought into force, on 1 December 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
 - Section 2(3): added, on 1 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 </details>
@@ -3978,7 +3979,7 @@ A person who fails to comply with a direction of the Commission given under [sec
 - (a) omitting to do an act; or
 - (b) making it known that an act will or will not be done.
 
-1988 No 234 ss [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3994,7 +3995,7 @@ A person who fails to comply with a direction of the Commission given under [sec
 
 (2) However, in determining the Commission's application for the grant of an interim injunction, the court must not take into account that the Commission is not required to give an undertaking as to damages.
 
-1988 No 234 s [42M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4017,7 +4018,7 @@ The High Court may, on application by the Commission, make an order (a **banning
 - (d) the person has persistently contravened this Act or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
 - (e) the person has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 137D](#DLM3083899).
 
-1988 No 234 s [43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4035,7 +4036,7 @@ A banning order may prohibit or restrict the person against whom it is made from
 - (b) being a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, any incorporated or unincorporated body that provides financial adviser services or broking services (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
 - (c) contributing, as employee or agent, to the provision of financial adviser services or broking services.
 
-1988 No 234 s [43L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4052,7 +4053,7 @@ A person who acts in contravention of a banning order commits an offence and is 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
-1988 No 234 ss [43E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [ss 43E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4089,7 +4090,7 @@ A person who acts in contravention of a banning order commits an offence and is 
 
 **relevant person** means a person referred to in subsection (1).
 
-1988 No 234 s [43P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4122,7 +4123,7 @@ A person who acts in contravention of a banning order commits an offence and is 
 
 (3) An order may be expressed to operate for a specified period or until the order is discharged by a further order under this section.
 
-1988 No 234 s [43Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4140,7 +4141,7 @@ A person who acts in contravention of a banning order commits an offence and is 
 
 (3) In determining an application for the grant of an interim order, the court must not take into account that the applicant is not required to give an undertaking as to damages.
 
-1988 No 234 s [43R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4156,7 +4157,7 @@ A person who acts in contravention of a banning order commits an offence and is 
 
 (2) This section has effect subject to the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298).
 
-1988 No 234 s [43S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4173,7 +4174,7 @@ A person commits an offence who contravenes an order by the court under [section
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
-1988 No 234 s [43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4269,7 +4270,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 - (b) being a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, any incorporated or unincorporated body that provides financial adviser services or broking services (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
 - (c) contributing, as employee or agent, to the provision of financial adviser services or broking services.
 
-1988 No 234 s [42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4301,7 +4302,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 (2) However, the Commission may shorten these steps in accordance with [section 137P](#DLM3084424) in the circumstances specified in that section.
 
-1988 No 234 s [42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4320,7 +4321,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 (2) However, the Commission must include in the notice under [section 137O](#DLM3084423) the reasons for acting urgently and must otherwise comply with the steps set out in that section.
 
-1988 No 234 s [42G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4341,7 +4342,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 (2) The Commission must also, as soon as practicable after making the temporary banning order, give notice on an Internet site maintained by or on behalf of the Commission (and may give public notice by any other means also) of the name of the person against whom the order is made and the period or dates for which the ban applies.
 
-1988 No 234 s [42H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4361,7 +4362,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 
 (4) A temporary banning order is subject to appeal only in accordance with [section 69P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
-1988 No 234 s [42I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4381,7 +4382,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 - (b) the contravention was in respect of matters that, in the court's opinion, were immaterial; or
 - (c) the court thinks that the contravention, in the circumstances of the case, ought reasonably to be excused.
 
-1988 No 234 s [42J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+1988 No 234 [s 42J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -5102,7 +5103,7 @@ OIC SR 2010/232 2011-07-01
 
 ### 1 General
 
-This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 16 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
