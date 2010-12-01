@@ -10,7 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers and Financial Advisers Transitional Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2010-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2010
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 154(1)(r) and (s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consultation with the Securities Commission and in accordance with section 154(6) of that Act, makes the following regulations.
 
@@ -46,16 +54,17 @@ In these regulations, unless the context requires otherwise, **FAA** means the [
 
 #### 4 Periods of authorisation and grant of QFE status not to commence before 1 December 2010
 
-(1) The Commission must not specify—
-
-- (a) a period of authorisation under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA that commences before 1 December 2010; or
-- (b) a period for which QFE status is granted under [sections 67 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA that commences before 1 December 2010.
-
-(2) This regulation expires on 1 December 2010.
-
 2010-12-01
 
 [Financial Service Providers and Financial Advisers Transitional Regulations 2010](#DLM3145310)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: expired, on 1 December 2010, by regulation 4(2).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM3145333"></a>
 
@@ -71,35 +80,53 @@ In these regulations, unless the context requires otherwise, **FAA** means the [
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3145335"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 16 August 2010, do the following 2 things to enable the orderly implementation of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **FSP Act**) and the [Financial Advisers Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **FAA**):
-
-- provide that a period of authorisation of a financial adviser or a period of grant of QFE status under the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) must not commence before 1 December 2010 (on which date the key related provisions under the FAA come into force). Under the FAA, persons may apply to be authorised financial advisers or for a grant of QFE status and those applications may be processed and decided on. However, this regulation ensures that authorisations and grants of QFE status do not take effect in this implementation period:
-- provide that [section 20D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be read as if sections 17 to 20 of that Act were in force. [Sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA, in effect, require persons who provide financial adviser services to be registered under the FSP Act (even if they are only employees or agents and do not carry on the business). Section 20D of the FAA ensures that the [FSP](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) Act can apply to all these financial advisers. However, because these persons will seek to be registered before being required to do so, this regulation is needed to ensure section 20D is technically effective in the implementation period.
-
-The transitional scheme for financial service providers and financial advisers under these regulations, when taken together with the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 and the Financial Advisers Act Commencement Order 2010, is as follows:
-
-- (a) on and from 16 August 2010—
-  - (i) the register opens under the [FSP Act](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and persons may register under that Act, but are not required to do so:
-  - (ii) applications for approval as an authorised financial adviser or for QFE status may be made, and decided on, under the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md). However, no period of authorisation or grant of QFE status can commence before 1 December 2010 (*see [regulation 4](#DLM3145310)*):
-  - (iii) the disciplinary committee may be established under the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
-  - (iv) all interpretative and other provisions of the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) relevant to this preliminary implementation stage come into force (including the offence relating to the applications to the Commission and court powers for contraventions of the wholesale certification requirements). However, no conduct obligations for financial advisers, brokers, QFEs, or members of QFE groups come into force at this stage:
-- (b) on and from 1 December 2010,—
-  - (i) it becomes mandatory for providers of financial services (other than financial adviser services) to be registered under the FSP Act:
-  - (ii) the holding-out protections for the terms of authorised financial advisers and QFEs come into force (because periods of authorisation and periods of grants of QFE status may commence from this time):
-  - (iii) most of the conduct obligations under the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) for financial advisers, brokers, QFEs, and members of QFE groups, and the related enforcement provisions, come into force:
-- (c) on and from 1 April 2011, it becomes mandatory for financial advisers to be registered under the [FSP Act](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400). Accordingly, any person seeking to rely on a grant of QFE status to avoid the need to register its employees and nominated representatives must have that status granted by this date. At this time, the FSP Act is fully in force:
-- (d) on 1 July 2011, all remaining provisions of the [FAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) come into force. In particular,—
-  - (i) the restrictions on who is permitted to provide financial adviser services ([sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA) and the prohibition on holding out as a financial planner or investment planner ([section 20B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA) come into force:
-  - (ii) the disclosure obligations for financial advisers and brokers replace those set out in the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) for investment advisers and brokers.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Financial Service Providers and Financial Advisers Transitional Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Service Providers and Financial Advisers Transitional Regulations 2010 (SR 2010/233): [clause 4(2)](#DLM3145310)
