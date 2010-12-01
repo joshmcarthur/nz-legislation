@@ -10,9 +10,9 @@ gazetted: "2010-03-11"
 
 # Deposit Takers (Funding Conduits) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2010-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/53/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2010
+**Version as at:** 1 December 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -61,6 +61,8 @@ Except as provided in [clause 10A(2)](#DLM3250704) or [clause 11(2)](#DLM3122507
 
 **Act** means the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
+**allot** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
 **advertisement** has the same meaning as in [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **credit rating** means a rating of creditworthiness that—
@@ -76,33 +78,122 @@ Except as provided in [clause 10A(2)](#DLM3250704) or [clause 11(2)](#DLM3122507
 
 **specified funding conduit** means a person whose name appears in the first column of the [Schedule](#DLM2797305)
 
-**specified parent**, in relation to a specified funding conduit, means the person whose name appears in the second column of the [Schedule](#DLM2797305) opposite the specified funding conduit's name.
+**specified parent**, in relation to a specified funding conduit, means the person whose name appears in the second column of the [Schedule](#DLM2797305) opposite the specified funding conduit's name
 
-(2) In this notice, a reference to a debt security issued by a specified funding conduit is a reference to a debt security issued by the specified funding conduit following an offer of debt securities to the public.
+**subscriber** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+
+(2) In this notice, a reference to a debt security is a reference to a debt security allotted by the specified funding conduit following an offer of debt securities to the public.
 
 (3) Any term or expression that is defined in the [Act](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this notice has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **allot**: inserted, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+- Clause 4(1) **subscriber**: added, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+- Clause 4(2): amended, on 1 December 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
 
 <a id="DLM2795899"></a>
 
 #### 5 Exemption from requirement to have current credit rating
 
-Every specified funding conduit is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act.
+A specified funding conduit is exempted from [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: amended, on 1 December 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
+
+<a id="DLM3433439"></a>
+
+#### 5A Exemption from governance requirements
+
+A specified funding conduit is exempted from [section 157L](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM3413683) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5A: inserted, on 1 December 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
 
 <a id="DLM2797300"></a>
 
 #### 6 Exemption from requirement to have risk management programme
 
-Every specified funding conduit is exempted from [section 157M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059) of the Act.
+A specified funding conduit is exempted from [section 157M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 1 December 2010, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
+
+<a id="DLM3433294"></a>
+
+#### 6A Exemption from capital ratio requirements
+
+(1) A specified funding conduit is exempted from [sections 157T](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607370) and [157U](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607371) of the Act.
+
+(2) The trustee in respect of the debt securities of a specified funding conduit is exempted from [section 157T](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607370) of the Act in respect of those securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 1 December 2010, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
+
+<a id="DLM3433295"></a>
+
+#### 6B Exemption from related party exposures requirements
+
+(1) A specified funding conduit is exempted from [sections 157X](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607375) and [157Y](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607376) of the Act.
+
+(2) The trustee in respect of the debt securities of a specified funding conduit is exempted from [section 157X](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607375) of the Act in respect of those securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6B: inserted, on 1 December 2010, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
+
+<a id="DLM3433296"></a>
+
+#### 6C Exemption from liquidity requirements
+
+(1) A specified funding conduit is exempted from [sections 157ZA](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607379) and [157ZB](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607380) of the Act.
+
+(2) The trustee in respect of the debt securities of a specified funding conduit is exempted from [section 157ZA](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607379) of the Act in respect of those securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6C: inserted, on 1 December 2010, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
 
 <a id="DLM2797301"></a>
 
-#### 7 Conditions of exemptions in clauses 5 and 6
+#### 7 Conditions of exemptions in clauses 5 to 6C
 
-The exemptions in [clauses 5](#DLM2795899) and [6](#DLM2797300) are subject to the conditions that—
+The exemptions in [clauses 5 to 6C](#DLM2795899) are subject to the conditions that—
 
 - (a) the specified funding conduit must at all times be a wholly owned subsidiary of its specified parent; and
 - (b) the specified funding conduit must at all times use at least 95% of the subscriptions raised from the issue of debt securities to lend funds to, or to subscribe for or purchase securities in, its specified parent or any member of its group; and
-- (c) the specified funding conduit's specified parent must at all times be liable to repay the money owing in respect of every debt security issued by the specified funding conduit, either unconditionally or subject only to the condition that the specified funding conduit or another person has failed to do so.
+- (c) the specified funding conduit's specified parent must at all times be liable to repay the money owing in respect of every debt security allotted by the specified funding conduit, either unconditionally or subject only to the condition that the specified funding conduit or another person has failed to do so; and
+- (d) the specified funding conduit must not allot any debt security on or after 1 February 2011 unless the subscriber has, before subscription, received written notification that the specified funding conduit is exempted, until 1 September 2014, from—
+  - (i) the requirement in [section 157I](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2778800) of the Act to have a credit rating; and
+  - (ii) the governance requirements in [section 157L](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM3413683) of the Act; and
+  - (iii) the risk management programme requirements in [section 157M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059) of the Act; and
+  - (iv) the capital ratio requirements in [sections 157T](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607370) and [157U](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607371) of the Act; and
+  - (v) the related party exposures requirements in [sections 157X](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607375) and [157Y](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607376) of the Act; and
+  - (vi) the liquidity requirements in [sections 157ZA](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607379) and [157ZB](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607380) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: substituted, on 1 December 2010, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
+
+</details>
 
 <a id="DLM2797302"></a>
 
@@ -180,7 +271,6 @@ see cl 11(2) above and also 10A(2)
 
 | **Specified funding conduit** | **Specified parent** |
 | --- | --- |
-| Fletcher Building Finance Limited | Fletcher Building Limited |
 | GPG Finance plc, a company incorporated in England and Wales | Guinness Peat Group plc, a company incorporated in England and Wales |
 | TCNZ Finance Limited | Telecom Corporation of New Zealand Limited |
 | Transpower Finance Limited | Transpower New Zealand Limited |
@@ -188,6 +278,7 @@ see cl 11(2) above and also 10A(2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 December 2010, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010 (SR 2010/435).
 - Schedule: amended, on 23 July 2010, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) of the Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010 (SR 2010/200).
 
 </details>
@@ -202,6 +293,7 @@ Grant Spencer,<br>Deputy Governor.
 
 **Note: The following statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md)**
 
@@ -219,6 +311,7 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement of reasons appended to the:**
 
+- **Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md)**
 - **[Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md)**
 
@@ -230,7 +323,7 @@ Date of notification in *Gazette*: 11 March 2010.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 17 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Funding Conduits) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -270,6 +363,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) (SR 2010/435)
 
 [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) (SR 2010/313)
 
