@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 2 December 2010
 
 **Assent:** 4 August 1908
 
@@ -5914,7 +5914,8 @@ In this rule and [rules 4.58 to 4.64](#DLM1818694), unless the context otherwise
 - (d) despite paragraphs (a) to (c), the court at Wellington in the case of proceedings that consist of or include 1 or more of the following kinds of action or application:
   - (i) an application for judicial review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (ii) an application for, or in the nature of, an extraordinary remedy under [Part 30](#DLM1819999) of these rules that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
-  - (iii) an application under [section 35](../2002/34-terrorism-suppression-act-2002.md#DLM152772), [47E](../2002/34-terrorism-suppression-act-2002.md#DLM153309), or [55](../2002/34-terrorism-suppression-act-2002.md#DLM153324) of the Terrorism Suppression Act 2002.
+  - (iii) an application under [section 35](../2002/34-terrorism-suppression-act-2002.md#DLM152772), [47E](../2002/34-terrorism-suppression-act-2002.md#DLM153309), or [55](../2002/34-terrorism-suppression-act-2002.md#DLM153324) of the Terrorism Suppression Act 2002:
+- (e) despite paragraphs (a) to (c), the court at Wellington or the court at Auckland in the case of applications under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) in proceedings involving classified information.
 
 (2) Despite subclause (1)(a), if the place where the cause of action sued on, or some material part of it, arose is nearer to the place where the plaintiff or the plaintiff first-named in the statement of claim resides than to the place where the defendant resides, the proper registry of the court for the purposes of subclause (1) is, at the option of the plaintiff or the plaintiff first-named, as the case may be, the registry nearest to the residence of the plaintiff or the plaintiff first-named, as the case may be.
 
@@ -5925,6 +5926,12 @@ In this rule and [rules 4.58 to 4.64](#DLM1818694), unless the context otherwise
 (5) If it appears to a Judge, on application made, that a different registry of the court would be more convenient to the parties, he or she may direct that the statement of claim or all documents be transferred to that registry and that registry becomes the proper registry.
 
 1908 No 89 Schedule 2 r 107
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.1(1)(e): added, on 2 December 2010, by [rule 21](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329046) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1818704"></a>
 
@@ -27899,7 +27906,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 2 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -27939,6 +27946,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016) (SR 2010/394)
 
 [High Court Amendment Rules 2010](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907100) (SR 2010/88)
 
