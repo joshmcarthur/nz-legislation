@@ -10,7 +10,7 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-12-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 2 December 2010
 
@@ -531,11 +531,7 @@ The allocation factor for electricity used to determine—
 | Production of caustic soda |  | High |  | 1.606 |
 | Production of cementitious products |  | High |  | Product A:<br>0.9392<br>Product B:<br>0.02266 |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A:<br>0.2249<br>Product B:<br>0.8784<br>Product C:<br>0.2209 |
-| Production of cut roses |  | High |  | 0.000935 |
 | Production of ethanol |  | Moderate |  | 1.465 |
-| Production of fresh capsicums |  | Moderate |  | 3.5240 |
-| Production of fresh cucumbers |  | Moderate |  | 3.2880 |
-| Production of fresh tomatoes |  | Moderate |  | 2.4260 |
 | Production of gelatine |  | Moderate |  | 6.413 |
 | Production of glass containers |  | Moderate |  | 0.5884 |
 | Production of hydrogen peroxide |  | High |  | 1.381 |
