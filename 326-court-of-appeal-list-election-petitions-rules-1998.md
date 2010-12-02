@@ -10,9 +10,9 @@ gazetted: "1998-10-22"
 
 # Court of Appeal (List Election Petitions) Rules 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/326/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 2 December 2010
 
 Michael Hardie Boys, Governor-General
 
@@ -77,24 +77,29 @@ These rules apply to the determination, under [sections 258 to 262](../../../act
 
 #### 4 Application of High Court Rules and practice of court
 
-(1) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (except the rules referred to in subclause (2)), and the general practice of the court, apply where these rules apply except so far as those rules and that practice are modified by or inconsistent with the Act or these rules.
+(1) The High Court Rules (except the rules referred to in subclause (2)), and the general practice of the court, apply when these rules apply unless those rules or that practice is modified by or inconsistent with the Act or these rules.
 
-(2) The following High Court Rules do not apply where these rules apply:
+(2) The following High Court rules do not apply when these rules apply:
 
-- (a) [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (how security to be given):
-- (b) [rule 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (power to make order for security for costs):
-- (c) [rule 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (proceeding commenced by filing statement of claim):
-- (d) [rule 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (proper office of the court):
-- (e) [rule 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (notice of proceeding to be filed with statement of claim):
-- (f) [rule 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (requirements as to notice of proceeding):
-- (g) [rule 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (place and time for filing statement of defence):
-- (h) [rule 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (place of trial):
-- (i) [rule 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (filing and service of statement of defence):
-- (j) [rule 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (requirements as to statement of defence):
-- (k) [rules 135 to 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (summary judgment procedure):
-- (l) [rules 426 to 436](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (setting down and fixtures for trial):
-- (m) [rule 474](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (discontinuance of cause of action):
-- (n) [rule 481](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (mode of trial).
+- (a) [rule 1.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (security):
+- (b) [rule 5.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (identification of proper registry):
+- (c) [rule 5.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (notice of proceeding to be filed with statement of claim):
+- (d) [rule 5.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (requirements as to notice of proceeding):
+- (e) [rule 5.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (proceeding commenced by filing statement of claim):
+- (f) [rule 5.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (order for security of costs):
+- (g) [rule 5.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (filing and service of statement of defence):
+- (h) [rule 5.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (requirements of statement of defence):
+- (i) [rules 7.12 to 7.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (allocation of hearing dates and setting down dates):
+- (j) [rule 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (venue and changing it):
+- (k) [rule 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (method of trial):
+- (l) [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (summary judgment):
+- (m) [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), subpart 4 (discontinuance).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4: substituted, on 2 December 2010, by [rule 4](../2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md#DLM3329214) of the Court of Appeal (List Election Petitions) Amendment Rules 2010 (SR 2010/393).
+
+</details>
 
 ### Petitions
 
@@ -505,7 +510,7 @@ Date of notification in *Gazette*: 22 October 1998.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (List Election Petitions) Rules 1998. The reprint incorporates all the amendments to the rules as at 2 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -545,5 +550,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (List Election Petitions) Amendment Rules 2010](../2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md#DLM3329207) (SR 2010/393)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(1)(c), (2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
