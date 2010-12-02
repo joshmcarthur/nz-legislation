@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2010
+**Version as at:** 2 December 2010
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -495,6 +495,25 @@ The allocation factor for electricity used to determine—
 
 </details>
 
+<a id="DLM3480104"></a>
+
+#### 25 Production of protein meal
+
+(1) The production of protein meal is an eligible industrial activity.
+
+(2) The product produced by the production of protein meal that must be used as the basis of allocation is the total tonnes of protein meal that is—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the Schedule, **production of protein meal** means the physical and chemical transformation of raw livestock-derived animal material to produce protein meal (for example, meat and bone meal, dried blood, and feather meal), where the output of the activity is protein meal that has a moisture content that does not exceed 10%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: added, on 2 December 2010, by [regulation 5(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+
+</details>
+
 <a id="DLM3075143"></a>
 
 ## Schedule Prescribed emissions intensity and allocative baselines
@@ -512,7 +531,11 @@ The allocation factor for electricity used to determine—
 | Production of caustic soda |  | High |  | 1.606 |
 | Production of cementitious products |  | High |  | Product A:<br>0.9392<br>Product B:<br>0.02266 |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A:<br>0.2249<br>Product B:<br>0.8784<br>Product C:<br>0.2209 |
+| Production of cut roses |  | High |  | 0.000935 |
 | Production of ethanol |  | Moderate |  | 1.465 |
+| Production of fresh capsicums |  | Moderate |  | 3.5240 |
+| Production of fresh cucumbers |  | Moderate |  | 3.2880 |
+| Production of fresh tomatoes |  | Moderate |  | 2.4260 |
 | Production of gelatine |  | Moderate |  | 6.413 |
 | Production of glass containers |  | Moderate |  | 0.5884 |
 | Production of hydrogen peroxide |  | High |  | 1.381 |
@@ -520,10 +543,12 @@ The allocation factor for electricity used to determine—
 | Production of methanol |  | High |  | 0.7847 |
 | Production of newsprint |  | High |  | Product A:<br>0.4911<br>Product B:<br>1.323 |
 | Production of packaging and industrial paper |  | High |  | Product A:<br>0.4558<br>Product B: <br>0.5100<br>Product C:<br>0.09337 |
+| Production of protein meal |  | Moderate |  | 0.9183 |
 | Production of tissue paper |  | Moderate |  | Product A:<br>1.197<br>Product B:<br>0.7646 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 2 December 2010, by [regulation 6(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 23 September 2010, by [regulation 6](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
 - Schedule: amended, on 12 August 2010, by [regulation 5](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
 
@@ -539,7 +564,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 23 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 2 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -579,6 +604,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357700) (SR 2010/448)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228611) (SR 2010/327)
 
