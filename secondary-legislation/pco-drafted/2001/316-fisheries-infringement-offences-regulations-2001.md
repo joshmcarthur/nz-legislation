@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 16 December 2010
 
 Silvia Cartwright, Governor-General
 
@@ -234,6 +234,7 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 3A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing more than 2 times the daily limit of scallops, but not more than 3 times that limit | 500 |
 | [r 3A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing scallops contrary to the regulations | 250 |
 | [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using or possessing a net with undersized mesh | 250 |
+| [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Taking or possessing a sand flounder that is less than 25 cm in length in the Challenger Fishery Management Area | 250 |
 | [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Finfishing at Double Cove contrary to the regulations | 250 |
 | [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Set netting contrary to the regulations | 250 |
 | [r 4AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) | Using a set net in the waters described in [r 4AC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), other than a flatfish set net during the period commencing on 1 April in each year and ending on 30 September in that year | 500 |
@@ -242,6 +243,7 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 16 December 2010, by [regulation 4](../2010/404-fisheries-infringement-offences-amendment-regulations-no-2-2010.md#DLM3346407) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2010 (SR 2010/404).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(1)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(2)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
 - Schedule 1 Fisheries (Challenger Area Amateur Fishing) Regulations 1986: amended, on 1 October 2008, by [regulation 4(3)](../2008/273-fisheries-infringement-offences-amendment-regulations-no-2-2008.md#DLM1563253) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2008 (SR 2008/273).
@@ -635,7 +637,7 @@ Date of notification in *Gazette*: 18 October 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Infringement Offences) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Infringement Offences) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 16 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -675,6 +677,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2010](../2010/404-fisheries-infringement-offences-amendment-regulations-no-2-2010.md#DLM3346400) (SR 2010/404)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2010](../2010/295-fisheries-infringement-offences-amendment-regulations-2010.md#DLM3188415) (SR 2010/295)
 
