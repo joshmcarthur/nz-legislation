@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 16 December 2010
 
 **Assent:** 17 August 1993
 
@@ -2519,13 +2519,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
   - (ii) the person has been found by a court, on conviction of any offence, to be mentally impaired, and is detained under an order made under [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, and has been so detained for a period exceeding 3 years:
   - (iii) the person is subject to, and has for a period exceeding 3 years been subject to, a compulsory treatment order made following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or a compulsory care order made following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
   - (iv) the person is detained under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992, and is a person to whom paragraph (d) would otherwise apply:
-- (d) a person who, under—
-  - (i) a sentence of imprisonment for life; or
-  - (ii) a sentence of preventive detention; or
-  - (iii) a sentence of imprisonment for a term of 3 years or more,—
-
-  is being detained in a prison:
-
+- (d) a person who is detained in a prison pursuant to a sentence of imprisonment imposed after the commencement of the [Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700):
 - (e) a person whose name is on the Corrupt Practices List made out for any district.
 
 (2) The Registrar of the court in which any compulsory treatment order or any order under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is made or any person is convicted of a corrupt practice shall, not later than the fifth day of the month next succeeding the date of the order or conviction, forward to the Registrar of Electors of the electoral district in which the patient or offender was residing a certificate showing the name, place of abode, and description of the patient or offender and particulars of the order or conviction.
@@ -2545,7 +2539,7 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 <details><summary>Amendment history</summary>
 
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 80(1)(d): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 80(1)(d): substituted, on 16 December 2010, by [section 4](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240201) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 - Section 80(2): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(3)(a)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Section 80(3)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -2554,24 +2548,30 @@ Except as provided in [sections 76 to 78](#DLM308829),—
 
 <a id="DLM308846"></a>
 
-#### 81 Detention in prison pursuant to conviction
+#### 81 Detention in prison pursuant to sentence of imprisonment
 
 (1) Where a person who has been sentenced to imprisonment is received into a prison in which that person is to serve the whole or part of the sentence, the prison manager of that prison shall, not later than the seventh day after the day on which the prisoner is received into the prison, forward to the Chief Registrar of Electors a notice—
 
 - (a) showing the name, previous residential address, and date of birth of that person; and
-- (b) showing the name and address of the prison; and
-- (c) indicating whether the provisions of [section 80(1)(d)](#DLM308839) apply to that person.
+- (b) showing the name and address of the prison.
+- (c) *\[Repealed\]*
 
 (2) The Chief Registrar of Electors shall, on receiving a notice under subsection (1), forward a copy of that notice to the appropriate Registrar of Electors.
+
+(3) In subsection (1), **prison manager** has the meaning given to it by [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
 
 1956 No 107 s 42A; 1990 No 1 s 10
 
 <details><summary>Amendment history</summary>
 
+- Section 81 heading: amended, on 16 December 2010, by [section 5(1)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 - Section 81 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 81(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 81(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 81(1)(b): amended, on 16 December 2010, by [section 5(2)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 - Section 81(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 81(1)(c): repealed, on 16 December 2010, by [section 5(3)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
+- Section 81(3): added, on 16 December 2010, by [section 5(4)](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010 (2010 No 128).
 
 </details>
 
@@ -11590,11 +11590,39 @@ The appointment of the existing Chief Electoral Officer is revoked.
 
 (3) For the purposes of subsection (1), section 45J(1) of the Public Finance Act 1989 does not apply to the existing Electoral Commission in respect of the period commencing 1 July 2010 and ending on 30 September 2010.
 
+**Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010**
+
+2010-12-15
+
+see section 2
+
+<a id="DLM3483908"></a>
+
+#### 1 Title
+
+This Act is the [Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700).
+
+<a id="DLM3483909"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM3483910"></a>
+
+#### 6 Existing status under section 80(1)(d) of principal Act not affected
+
+To avoid doubt,—
+
+- (a) a person who is disqualified for registration as an elector by section 80(1)(d) of the principal Act immediately before the commencement of this Act continues to be disqualified for registration as an elector as if this Act had not been enacted; and
+- (b) a person who is not disqualified for registration as an elector by section 80(1)(d) of the principal Act immediately before the commencement of this Act is not disqualified for registration as an elector by that section (as substituted) immediately after the commencement of this Act on the ground of an existing sentence of imprisonment; and
+- (c) section 4 of this Act does not override section 17 of the Interpretation Act 1999.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11634,6 +11662,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700) (2010 No 128)
 
 [Electoral Amendment Act 2010](../2010/63-electoral-amendment-act-2010.md#DLM3041900) (2010 No 63)
 
