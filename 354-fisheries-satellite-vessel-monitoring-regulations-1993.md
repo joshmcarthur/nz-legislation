@@ -10,9 +10,9 @@ gazetted: "1993-10-29"
 
 # Fisheries (Satellite Vessel Monitoring) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/354/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/354/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2007
+**Version as at:** 16 December 2010
 
 Catherine A Tizard, Governor-General
 
@@ -56,14 +56,13 @@ In these regulations, unless the context otherwise requires,—
 
 **foreign licensed fishing vessel** means a foreign fishing vessel licensed under [section 83](../../../act/public/1996/88-fisheries-act-1996.md#DLM396597) of the Act
 
-**New Zealand fishing vessel** means any fishing vessel registered under [section 103](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of the Act
-
-**type approval** means an approval given by the chief executive under [regulation 5](#DLM183856).
+**New Zealand fishing vessel** means any fishing vessel registered under [section 103](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 2 **benthic protection area**: inserted, on 15 November 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2007 (SR 2007/309).
+- Regulation 2 **type approval**: revoked, on 16 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010 (SR 2010/407).
 
 </details>
 
@@ -128,45 +127,19 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Type approvals may be granted in individual cases
 
-(1) On payment of the prescribed fee (if any), any person may apply to the chief executive for a type approval in respect of any automatic location communicator.
-
-(2) If the automatic location communicator submitted for approval complies with the appropriate standards and requirements specified under [regulation 4(1)](#DLM183853), the chief executive may grant a full type approval in respect of that device.
-
-(3) If the automatic location communicator submitted for approval does not comply in all respects, but complies in some respects, with the appropriate standards and requirements specified under [regulation 4(1)](#DLM183853), the chief executive may grant a provisional type approval in respect of that device.
-
-(4) A provisional type approval shall have effect for such period as the chief executive may specify in the approval and the chief executive may at any time, by notice in writing to the holder, increase or reduce any specified period.
-
-(5) Where the chief executive grants a provisional type approval, he or she may, but is not required to, do either or both of the following:
-
-- (a) specify the reasons for granting that kind of approval:
-- (b) specify a period within which the device must comply with the appropriate standards and requirements specified under [regulation 4(1)](#DLM183853), before a full type approval may be issued in respect of the device.
-
-(6) Any automatic location communicator of the same type as one approved under subclause (2) or subclause (3) shall be regarded as complying with the relevant standards and requirements specified under [regulation 4(1)](#DLM183853).
-
-(7) The chief executive shall, by notice in the *Gazette*, notify every type approval granted under subclause (2) or subclause (3).
-
-(8) The chief executive may, by notice in the *Gazette*, revoke or amend any type approval granted under subclause (2) or subclause (3).
-
-(9) The chief executive shall cause all type approvals to be recorded in a register. The register shall be open to the public at such times and places as the chief executive shall appoint and any person may, on payment of the prescribed fee (if any), obtain an extract from the register.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(2): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(3): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(4): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(5): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(7): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(8): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
-- Regulation 5(9): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
+- Regulation 5: revoked, on 16 December 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010 (SR 2010/407).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM183858"></a>
 
 #### 6 Registration of automatic location communicators
 
-(1) The chief executive shall, on an application made in writing on an approved form, register an automatic location communicator if the chief executive is satisfied that the device is of the same type as a type approved under [regulation 5](#DLM183856).
+(1) The chief executive shall, on an application made in writing on an approved form, register an automatic location communicator if the chief executive is satisfied that the device complies with the standards and requirements specified under [regulation 4(1)](#DLM183853).
 
 (2) Every application for registration shall be accompanied by the prescribed fee (if any) and be supported by—
 
@@ -177,6 +150,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 16 December 2010, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010 (SR 2010/407).
 - Regulation 6(1): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 6(2)(b): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 6(3): amended, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
@@ -216,7 +190,7 @@ The operator and the master of any vessel required by these regulations to carry
 
 - (a) without the approval of the chief executive, removes from a fishing vessel any automatic location communicator that is required to be carried and operated on board the vessel; or
 - (b) interferes with any automatic location communicator to such an extent that the device—
-  - (i) no longer complies with the type approval granted in respect of the device; or
+  - (i) no longer complies with the standards and requirements specified by circular issued under [regulation 4(1)](#DLM183853); or
   - (ii) no longer operates in accordance with the manufacturer's specifications; or
 - (c) fails to notify the chief executive of any matter required by or under these regulations to be notified to the chief executive; or
 - (d) supplies false or misleading information to the chief executive for the purposes of these regulations; or
@@ -227,6 +201,7 @@ The operator and the master of any vessel required by these regulations to carry
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1)(a): amended, on 1 October 2001, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
+- Regulation 8(1)(b)(i): amended, on 16 December 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010 (SR 2010/407).
 - Regulation 8(1)(c): amended, on 1 October 2001, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 8(1)(d): amended, on 1 October 2001, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
 - Regulation 8(2): amended, on 1 October 2001, by [regulation 7(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/260-fisheries-satellite-vessel-monitoring-amendment-regulations-2001.md) of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2001 (SR 2001/260).
@@ -267,7 +242,7 @@ Date of notification in *Gazette*: 29 October 1993.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Satellite Vessel Monitoring) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 15 November 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Satellite Vessel Monitoring) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 16 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -307,6 +282,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/407-fisheries-satellite-vessel-monitoring-amendment-regulations-2010.md) (SR 2010/407)
 
 [Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) (SR 2007/309)
 
