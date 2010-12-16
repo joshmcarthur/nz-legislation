@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 16 December 2010
 
 **Assent:** 13 August 1996
 
@@ -15801,6 +15801,7 @@ White warehou (*Seriolella caerulea*)
 | Freshwater eel (*Anguilla australis*, *Anguilla dieffenbachii*, and *Anguilla reinhardtii)* | All New Zealand fisheries waters | A commercial fisher may return any freshwater eel of legal size to the waters from which it is taken if—<br>- (a) that eel is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the eel is taken. |
 | Green-lipped mussel (*Perna canaliculus*) | Quota management areas GLM1, GLM2, GLM3, GLM7A, GLM7B, GLM8, and GLM10 | A commercial fisher may return any green-lipped mussel to the sea if that green-lipped mussel is likely to survive on return. |
 | Green-lipped mussel (*Perna canaliculus*) | Quota management area GLM9 | A commercial fisher may return any green-lipped mussel to the sea. |
+| Kina (*Evechinus chloroticus*) | All New Zealand fisheries waters | A commercial fisher may return kina to the waters from which it was taken if the kina—<br>- (a) is taken by hand-gathering; and<br>- (b) is likely to survive on return. |
 | Kingfish (*Seriola lalandi*) | All New Zealand fisheries waters | A commercial fisher may return a kingfish of legal size to the waters from which it was taken if that fish—<br>- (a) is not taken by the method of set netting; and<br>- (b) is likely to survive; and<br>- (c) is returned to the same waters from which it was taken; and<br>- (d) is returned as soon as practicable; and<br>- (e) is recorded and reported on catch effort landing returns using an appropriate code. |
 | Knobbed whelk (*Austrofusus glans*) | Quota management areas KWH1, KWH2, KWH3, KWH4, KWH5, KWH6, KWH7A, KWH7B, KWH8, and KWH9 | A commercial fisher may return any knobbed whelk to the waters from which it was taken if—<br>- (a) the knobbed whelk is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the knobbed whelk is taken. |
 | Mako shark (*Isurus oxyrinchus*) | All New Zealand fisheries waters | A commercial fisher may return any mako shark to the waters from which it was taken if—<br>- (a) that mako shark is likely to survive on return; and<br>- (b) the return takes place as soon as practicable after the mako shark is taken. |
@@ -15826,6 +15827,7 @@ White warehou (*Seriolella caerulea*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346806) of the Fisheries (Schedule 6) Order 2010 (SR 2010/408).
 - Schedule 6: amended, on 1 October 2010, by [clause 5](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188906) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 6: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/275-fisheries-schedule-6-order-no-2-2008.md#DLM1503403) of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
 - Schedule 6: amended, on 1 April 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md#DLM1151306) of the Fisheries (Schedule 6) Order 2008 (SR 2008/33).
@@ -18069,7 +18071,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18110,7 +18112,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297)](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188912)
+[Fisheries (Schedule 6) Order 2010](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346800) (SR 2010/408)
+
+[Fisheries (Schedules 5, 5A, and 6) Order 2010](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188912) (SR 2010/297)
 
 Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): [section 6](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309)
 
