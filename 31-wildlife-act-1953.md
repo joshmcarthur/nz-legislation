@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2010-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2010
+**Version as at:** 16 December 2010
 
 **Assent:** 31 October 1953
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Department of Conservation.
+This Act is administered by the Department of Conservation.
 
 An Act to consolidate and amend the law relating to the protection and control of wild animals and birds, the regulation of game shooting seasons, and the constitution and powers of acclimatisation societies
 
@@ -3524,6 +3524,7 @@ Hydrozoa (hydra-like animals)—
 Chondrichthyes (cartilaginous fishes)—
 
 - Lamniformes (mackerel sharks)—
+  - Basking shark (*Cetorhinus maximus*)
   - Deepwater nurse shark (*Odontaspis ferox*)
   - White pointer shark (*Carcharodon carcharias*)
 - Orectolobiformes (carpet sharks)—
@@ -3540,6 +3541,7 @@ Osteichthyes (bony fishes)—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7A: amended, on 16 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011) of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
 - Schedule 7A: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 
 </details>
@@ -3634,7 +3636,7 @@ Section [73](#DLM278542)
 
 ### 1 General
 
-This is an eprint of the Wildlife Act 1953. The eprint incorporates all the amendments to the Act as at 8 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is an eprint of the Wildlife Act 1953. The eprint incorporates all the amendments to the Act as at 16 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3643,6 +3645,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wildlife (Basking Shark) Order 2010 (SR 2010/411): [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011)
 
 Wildlife Order 2010 (SR 2010/159): [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913)
 
