@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaws) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/389/en/2006-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/389-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/389/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 October 2006
+**Version as at:** 16 December 2010
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaws) Regulations 2004: revoked, on 16 December 2010, by regulation 6 of the Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaw 2010) Regulations 2010 (SR 2010/417).
+
+</details>
 
 Pursuant to [section 699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the Local Government Act 1974, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -266,5 +272,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaw 2010) Regulations 2010 (SR 2010/417): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/417-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md)
 
 [Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaws) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/257-local-government-infringement-fees-for-offences-manawatu-river-and-tributaries.md) (SR 2006/257).
