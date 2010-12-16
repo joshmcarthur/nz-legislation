@@ -10,9 +10,17 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 16 December 2010
+
+Paul Reeves, Governor-General
+
+**Order in Council**
+
+At Wellington this 2nd day of September 1986
+
+Present:<br>The Right Hon G W R Palmer presiding in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +28,9 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 These regulations are administered in the Ministry of Fisheries.
 
-PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM115284"></a>
 
@@ -38,7 +48,7 @@ These regulations apply in respect of all persons taking or possessing any fish 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 was substituted, as from 15 July 1999, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
+- Regulation 2: substituted, on 15 July 1999, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
 
 </details>
 
@@ -50,17 +60,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-<details><summary>Amendment history</summary>
+**blue cod** means a fish of the species *Parapercis colias*
 
-- Act: this definition was inserted, as from 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
+**blue moki** means a fish of the species *Latridopsis ciliaris*
 
-</details>
-
-**Blue cod** means a fish of the species *Parapercis colias*
-
-**Blue moki** means a fish of the species *Latridopsis ciliaris*
-
-**Butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
+**butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
 
 **Challenger (East) Area**—
 
@@ -85,36 +89,30 @@ In these regulations, unless the context otherwise requires,—
 - (g) then proceeds west along the 42°10.00′S line of latitude to the mean high-water mark of the South Island near Clarence Point (longitude 173°56.50′E); and
 - (h) then proceeds along the mean high-water mark of the South Island in a generally northerly, westerly, and south-westerly direction to the point of commencement
 
-**Dredge oyster** means a mollusc known as *Tiostrea chilensis* (formerly known as *Ostrea lutaria*)
+**dredge oyster** means a mollusc known as *Tiostrea chilensis* (formerly known as *Ostrea lutaria*)
 
-<details><summary>Amendment history</summary>
+**elephant fish** means a fish of the species *Callorhynchus milii*
 
-- Challenger Fisheries Management Area and Dredge Oyster: these definitions were inserted, as from 30 November 1995, by regulation 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
+**flatfish** means a fish of the species—
 
-</details>
-
-**Elephant fish** means a fish of the species *Callorhynchus milii*
-
-**Flatfish** means a fish of the species—
-
-- (a) Sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
-- (b) Lemon sole (*Pelotretis flavilatus*); or
+- (a) sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
+- (b) lemon sole (*Pelotretis flavilatus*); or
 - (c) New Zealand sole (*Peltorhampus novazeelandiae*); or
-- (d) Flounder (yellow belly) (*Rhombosolea leporina*); or
-- (e) Black flounder (*Rhombosolea retiaria*); or
-- (f) Greenback flounder (*Rhombosolea tapirina*); or
-- (g) Brill (*Colistium guntheri*); or
-- (h) Turbot (*Colistium nudipinnis*):
+- (d) flounder (yellow belly) (*Rhombosolea leporina*); or
+- (e) black flounder (*Rhombosolea retiaria*); or
+- (f) greenback flounder (*Rhombosolea tapirina*); or
+- (g) brill (*Colistium guntheri*); or
+- (h) turbot (*Colistium nudipinnis*)
 
-**Grey mullet** means a fish of the species *Mugil cephalus*
+**grey mullet** means a fish of the species *Mugil cephalus*
 
-**Hapuku bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
+**hapuku bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
-**John dory** means a fish of the species *Zeus faber*
+**john dory** means a fish of the species *Zeus faber*
 
-**Kahawai** means a fish of the species *Arripis trutta*
+**kahawai** means a fish of the species *Arripis trutta*
 
-**Kingfish** means a fish of the species *Seriola lalandi*
+**kingfish** means a fish of the species *Seriola lalandi*
 
 **Marlborough Sounds Area** means all that area of New Zealand fisheries waters enclosed by a line that—
 
@@ -129,42 +127,38 @@ In these regulations, unless the context otherwise requires,—
 - (i) then proceeds in a straight line to Channel Point Lighthouse (at 40°55.50′S and 173°50.10′E); and
 - (j) then proceeds along the mean high-water mark of the South Island in a generally easterly direction to the point of commencement
 
-**Pacific oyster** means the mollusc *Crassostrea gigas*
+**pacific oyster** means the mollusc *Crassostrea gigas*
+
+**red cod** means a fish of the species *Pseudophycis bacchus*
+
+**red gurnard** means a fish of the species *Chelidonichthys kumu*
+
+**red moki** means a fish of the species *Chelidonichthys spectabilis*
+
+**rig** means a fish of the species *Mustelus lenticulatus*
+
+**school shark** means a fish of the species *Galeorhinus australis*
+
+**set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
+
+**snapper** means a fish of the species *Chrysophrys auratus*
+
+**tarakihi** means a fish of the species *Nemadactylus macropterus*
+
+**trevally** means a fish of the species *Caranx georgianus*.
 
 <details><summary>Amendment history</summary>
 
-- Pacific Oyster: this definition was inserted, as from 1 October 1994, by regulation 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-
-</details>
-
-**Red cod** means a fish of the species *Pseudophycis bacchus*
-
-**Red gurnard** means a fish of the species *Chelidonichthys kumu*
-
-**Red moki** means a fish of the species *Chelidonichthys spectabilis*
-
-**Rig** means a fish of the species *Mustelus lenticulatus*
-
-**School shark** means a fish of the species *Galeorhinus australis*
-
-**Set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
-
-**Snapper** means a fish of the species *Chrysophrys auratus*
-
-**Tarakihi** means a fish of the species *Nemadactylus macropterus*
-
-**Trevally** means a fish of the species *Caranx georgianus*.
-
-<details><summary>Amendment history</summary>
-
-- Regulations 2A, 2B, and 3B were inserted by regulations 2 and 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 2A: inserted by regulations 2 and 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 2A **Act**: inserted, on 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
 - Regulation 2A **Challenger (East) Area**: substituted, on 1 October 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 2A **Challenger (East) Area** paragraph (a)(ii): amended, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
-- Challenger (East) Area: this definition was inserted, as from 14 December 2000, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/244-fisheries-challenger-area-amateur-fishing-amendment-regulations-2000.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/244).
+- Regulation 2A **Challenger (East) Area**: inserted, on 14 December 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/244-fisheries-challenger-area-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/244).
 - Regulation 2A **Challenger Fisheries Management Area**: substituted, on 1 October 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Challenger Fisheries Management Area and Dredge Oyster: these definitions were inserted, as from 30 November 1995, by regulation 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
+- Regulation 2A **Challenger Fisheries Management Area and Dredge Oyster**: inserted, on 30 November 1995, by regulation 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
 - Regulation 2A **Marlborough Sounds Area**: substituted, on 1 October 2008, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Marlborough Sounds Area: this definition was substituted, as from 1 October 1994, by regulation 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 2A **Marlborough Sounds Area**: substituted, on 1 October 1994, by regulation 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 2A **pacific oyster**: inserted, on 1 October 1994, by regulation 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
 
 </details>
 
@@ -172,7 +166,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 2B Maximum daily number of fish
 
-(1) Subclause [(2)](#DLM115545) applies to fish of the following species:
+(1) Subclause (2) applies to fish of the following species:
 
 |  |  |
 | --- | --- |
@@ -187,9 +181,9 @@ In these regulations, unless the context otherwise requires,—
 
 (2) No person may, on any day,—
 
-- (a) Take from within the Challenger Fishery Management Area more than 20 fish to which this subclause applies; or
-- (b) Possess more than 20 such fish in that area; or
-- (c) Possess more than 20 such fish taken from within that area.
+- (a) take from within the Challenger Fishery Management Area more than 20 fish to which this subclause applies; or
+- (b) possess more than 20 such fish in that area; or
+- (c) possess more than 20 such fish taken from within that area.
 
 (3) No person may, on any day,—
 
@@ -201,27 +195,27 @@ In these regulations, unless the context otherwise requires,—
 
 (4) No person may, on any day,—
 
-- (a) Take from within the Challenger Fishery Management Area more than 10 snapper; or
-- (b) Possess more than 10 snapper in that area; or
-- (c) Possess more than 10 snapper taken from within that area.
+- (a) take from within the Challenger Fishery Management Area more than 10 snapper; or
+- (b) possess more than 10 snapper in that area; or
+- (c) possess more than 10 snapper taken from within that area.
 
 (5) No person may, on any day,—
 
-- (a) Take from within the Marlborough Sounds Area more than 3 snapper; or
-- (b) Possess more than 3 snapper in that area; or
-- (c) Possess more than 3 snapper taken from within that area.
+- (a) take from within the Marlborough Sounds Area more than 3 snapper; or
+- (b) possess more than 3 snapper in that area; or
+- (c) possess more than 3 snapper taken from within that area.
 
 (6) No person may, on any day,—
 
-- (a) Take from within the Challenger Fishery Management Area a total quantity of hapuku/bass and kingfish exceeding 5; or
-- (b) Possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
-- (c) Possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
+- (a) take from within the Challenger Fishery Management Area a total quantity of hapuku/bass and kingfish exceeding 5; or
+- (b) possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
+- (c) possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
 
 (7) No person may, on any day,—
 
-- (a) Take from within the Challenger Fishery Management Area more than 3 kingfish; or
-- (b) Possess more than 3 kingfish in that area; or
-- (c) Possess more than 3 kingfish taken from within that area.
+- (a) take from within the Challenger Fishery Management Area more than 3 kingfish; or
+- (b) possess more than 3 kingfish in that area; or
+- (c) possess more than 3 kingfish taken from within that area.
 
 (8) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish (as specified in this regulation), but not more than 3 times the daily limit.
 
@@ -229,17 +223,16 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 2A and 2B were inserted by regulations 2 and 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
-- Regulation 2B was substituted and regulation 2C was inserted, as from 1 October 1994, by regulation 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-- Subclause 3(b) was amended, as from 7 November 1996, by clause 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312) by substituting the expression “3” for the expression “6”.
-- Regulation 2B was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
-- Subclause (3) was amended, as from 1 October 2003, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228) by substituting the expression “3” for the expression “6” in each place where it occurs.
-- Subclause (3) was substituted, as from 21 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
-- Subclause (3) was substituted, as from 1 October 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/194-fisheries-challenger-area-amateur-fishing-amendment-regulations-2005.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2005 (SR 2005/194).
-- Subclause (3A) was inserted, as from 14 December 2000, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/244-fisheries-challenger-area-amateur-fishing-amendment-regulations-2000.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2000 (SR 2000/244).
-- Subclause (3A) was amended, as from 1 October 2003, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228) by substituting the expression “3” for the expression “10” in each place where it occurs.
-- Subclause (3A) was revoked, as from 21 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
-- Subclauses (8) and (9) were inserted, as from 1 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 2B: inserted by regulations 2 and 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 2B: substituted, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 2B(3)(b): amended, on 7 November 1996, by clause 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
+- Regulation 2B: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
+- Regulation 2B(3): amended, on 1 October 2003, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
+- Regulation 2B(3): substituted, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
+- Regulation 2B(3): substituted, on 1 October 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/194-fisheries-challenger-area-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2005 (SR 2005/194).
+- Regulation 2B(3A): revoked, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
+- Regulation 2B(8): inserted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 2B(9): inserted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
 
 </details>
 
@@ -247,12 +240,12 @@ In these regulations, unless the context otherwise requires,—
 
 #### 2C Minimum size for blue cod in Marlborough Sounds Area
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person shall take from or possess in the Marlborough Sounds Area any blue cod that is less than 30 cm in length.
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person shall take from or possess in the Marlborough Sounds Area any blue cod that is less than 30 cm in length.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2C was inserted, as from 1 October 1994, by regulation 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-- Regulation 2C was amended, as from 1 October 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228) by substituting the expression “30” for the expression “28”.
+- Regulation 2C: inserted, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 2C: amended, on 1 October 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
 
 </details>
 
@@ -260,11 +253,11 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 2D Minimum size for blue cod in Challenger (East) Area
 
-Despite regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person may take from or possess in the Challenger (East) Area any blue cod that is less than 30 cm in length.
+Despite [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person may take from or possess in the Challenger (East) Area any blue cod that is less than 30 cm in length.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2D was inserted, as from 1 October 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
+- Regulation 2D: inserted, on 1 October 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
 
 </details>
 
@@ -282,11 +275,11 @@ All blue cod landed within the Marlborough Sounds Area must be landed in a whole
 
 <a id="DLM115563"></a>
 
-#### 3
+#### 3 Maximum daily blue cod limit in Marlborough Sounds area
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 was revoked by regulation 2(2) Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 3: revoked by regulation 2(2) of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
 
 </details>
 
@@ -296,25 +289,26 @@ All blue cod landed within the Marlborough Sounds Area must be landed in a whole
 
 #### 3A Scallops
 
-(1) Notwithstanding regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) relating to maximum daily catches, any person may take on any one day up to 50 scallops (Pecten novaezelandiae) from the Challenger Fisheries Management Area.
+(1) Notwithstanding [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) relating to maximum daily catches, any person may take on any one day up to 50 scallops (Pecten novaezelandiae) from the Challenger Fisheries Management Area.
 
-(1A) A person contravenes this subclause if the person, on any day, takes or possesses more than the number of scallops permitted under subclause [(1)](#DLM115565), but not more than 3 times that number.
+(1A) A person contravenes this subclause if the person, on any day, takes or possesses more than the number of scallops permitted under subclause (1), but not more than 3 times that number.
 
-(1B) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the number of scallops permitted under subclause [(1)](#DLM115565).
+(1B) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the number of scallops permitted under subclause (1).
 
 (2) No person shall—
 
-- (a) Take from the Challenger Fisheries Management Area any scallop whose shell, whether entire, chipped, or broken, is less than 90 mm in length; or
-- (b) Be in possession of any scallop taken from the Challenger Fisheries Management Area whose shell, whether entire, chipped, or broken, is less than 90 mm in length.
+- (a) take from the Challenger Fisheries Management Area any scallop whose shell, whether entire, chipped, or broken, is less than 90 mm in length; or
+- (b) be in possession of any scallop taken from the Challenger Fisheries Management Area whose shell, whether entire, chipped, or broken, is less than 90 mm in length.
 
-(3) For the purposes of subclause [(1)](#DLM115565) of this regulation, the length of the shell of a scallop is its greatest diameter.
+(3) For the purposes of subclause (1) of this regulation, the length of the shell of a scallop is its greatest diameter.
 
 <details><summary>Amendment history</summary>
 
-- The original regulation 3A was inserted by regulation 2 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1987/233).
-- Regulation 3A was substituted, as from 30 November 1995, by regulation 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
-- Subclause (1) was amended, as from 1 October 2001, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267), by inserting the words “or the Fisheries Act 1996” after the words “Fisheries Act 1983”.
-- Subclauses (1A) and (1B) were inserted, as from 1 October 2001, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Original regulation 3A: inserted by regulation 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1987/233).
+- Regulation 3A: substituted, on 30 November 1995, by regulation 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
+- Regulation 3A(1): amended, on 1 October 2001, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 3A(1A): inserted, on 1 October 2001, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 3A(1B): inserted, on 1 October 2001, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
 
 </details>
 
@@ -322,11 +316,11 @@ All blue cod landed within the Marlborough Sounds Area must be landed in a whole
 
 #### 3B Minimum net mesh size
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), the mesh size of any set net used or possessed by any person in the Challenger Fishery Management Area shall not be less than the appropriate size specified in the following table:
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, the mesh size of any set net used or possessed by any person in the Challenger Fishery Management Area shall not be less than the appropriate size specified in the following table:
 
 |  |  |
 | --- | --- |
-| *Species of fish* | *Minimum Set Net Mesh Size (mm)* |
+| **Species of fish** | **Minimum Set Net Mesh Size (mm)** |
 | Blue moki | 114 |
 | Bluenose | 160 |
 | Butterfish | 100 |
@@ -338,7 +332,7 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Regulations 2A, 2B, and 3B were inserted by regulations 2 and 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 3B; inserted by regulations 2 and 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
 - Regulation 3B table Butterfish: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/242).
 - Regulation 3B table Red moki: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/242).
 
@@ -373,33 +367,34 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 #### 4A Set net prohibition
 
-(1) Except as provided for in subclause [(2)](#DLM115574) of this regulation, no person shall use or possess a set net having a mesh size of or greater than 100 mm in the following waters:
+(1) Except as provided for in subclause (2) of this regulation, no person shall use or possess a set net having a mesh size of or greater than 100 mm in the following waters:
 
 - (a) *Pelorus Sound*: the waters inside a line running from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E) to Sheep Point (at 41°01.07′S and 173°48.84′E) and inside a line running from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-aputa Point (at 41°04.70′S and 173°58.50′E):
 - (b) *Croisilles Harbour*: the waters inside a line running from Cape Soucis (at 41°03.20′S and 173°35.60′E) to the outermost point of Motuanauru Island (at 41°02.50′S and 173°38.40′E) to the outermost point of Otuhaereroa Island (at 41°02.30′S and 173°39.60′E) to Kokaho Point (at 41°02.30′S and 173°40.30′E).
 - (c) *\[Revoked\]*
 
-(2) Nothing in subclause [(1)](#DLM115574) of this regulation applies to any set net having—
+(2) Nothing in subclause (1) of this regulation applies to any set net having—
 
-- (a) A mesh size not less than 100 mm; and
-- (b) A total height not exceeding 9 meshes; and
-- (c) Its entire length in direct contact with the seabed.
+- (a) a mesh size not less than 100 mm; and
+- (b) a total height not exceeding 9 meshes; and
+- (c) its entire length in direct contact with the seabed.
 
-(3) Without limiting subclause [(1)](#DLM115574) of this regulation, no person shall use or possess a set net in the waters of Keneperu Sound—
+(3) Without limiting subclause (1) of this regulation, no person shall use or possess a set net in the waters of Keneperu Sound—
 
-- (a) During the period commencing on the day on which this subclause comes into force and ending with the close of the 31st day of March 1997; or
-- (b) During any period, after the 31st day of March 1997, commencing on the first day of October in any year and ending with the close of the 31st day of March in the next year.
+- (a) during the period commencing on the day on which this subclause comes into force and ending with the close of the 31st day of March 1997; or
+- (b) during any period, after the 31st day of March 1997, commencing on the first day of October in any year and ending with the close of the 31st day of March in the next year.
 
-(4) For the purposes of subclause [(3)](#DLM115574) of this regulation, the waters of Keneperu Sound are the waters lying in a straight line running from Koutuwai Point (at 41°12.53′S and 173°52.38′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.30′S and 173°51.70′E).
+(4) For the purposes of subclause (3) of this regulation, the waters of Keneperu Sound are the waters lying in a straight line running from Koutuwai Point (at 41°12.53′S and 173°52.38′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.30′S and 173°51.70′E).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4A and 4B were inserted, as from 30 September 1993, by regulation 4 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 4A: inserted, on 30 September 1993, by regulation 4 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
 - Regulation 4A(1)(a): substituted, on 1 October 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 4A(1)(b): substituted, on 1 October 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Subclause (1)(b) was amended, as from 7 November 1996, by clause 3(1) Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312) by omitting the word “Inner”.
+- Regulation 4A(1)(b): amended, on 7 November 1996, by clause 3(1) of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
 - Regulation 4A(1)(c): revoked, on 1 October 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Subclauses (3) and (4) were inserted, as from 7 November 1996, by clause 3(1) Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
+- Regulation 4A(3): inserted, on 7 November 1996, by clause 3(1) of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
+- Regulation 4A(4): inserted, on 7 November 1996, by clause 3(1) of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
 - Regulation 4A(4): amended, on 1 October 2008, by [regulation 7(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 4A(4): amended, on 1 October 2008, by [regulation 7(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 
@@ -515,9 +510,7 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4A and 4B were inserted by regulation 4 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
-- Regulation 4B was revoked, as from 1 October 1994, by regulation 4 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-- Regulations 4A and 4B were inserted, as from 30 September 1993, by regulation 4 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 4B: revoked, on 1 October 1994, by regulation 4 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
 
 </details>
 
@@ -527,11 +520,11 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 #### 4C Pacific Oyster
 
-Notwithstanding anything in regulation [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) or regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), any person may take pacific oysters from the waters of the Challenger Fishery Management Area at any time on any day.
+Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) or [regulation 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, any person may take pacific oysters from the waters of the Challenger Fishery Management Area at any time on any day.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4C was inserted, as from 1 October 1994, by regulation 5 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 4C: inserted, on 1 October 1994, by regulation 5 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
 
 </details>
 
@@ -539,11 +532,11 @@ Notwithstanding anything in regulation [19(1)](https://github.com/joshmcarthur/n
 
 #### 4D Dredge oysters
 
-Regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) shall not apply to prohibit the taking of dredge oysters from the Challenger Fisheries Management Area.
+[Regulation 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 shall not apply to prohibit the taking of dredge oysters from the Challenger Fisheries Management Area.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4D was inserted, as from 30 November 1995, by regulation 4 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
+- Regulation 4D: inserted, on 30 November 1995, by regulation 4 of theFisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1995/235).
 
 </details>
 
@@ -557,7 +550,7 @@ Regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4E was inserted, as from 7 November 1996, by clause 3(1) Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
+- Regulation 4E: inserted, on 7 November 1996, by clause 3(1) of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
 - Regulation 4E(2): amended, on 1 October 2008, by [regulation 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 4E(2): amended, on 1 October 2008, by [regulation 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 
@@ -594,7 +587,7 @@ Regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 5 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [2B(8)](#DLM115545), [2C to 2E](#DLM115558), [3A(1A)](#DLM115565), [(2)(a)](#DLM115565) and [(b)](#DLM115565), [3B](#DLM115570), [4](#DLM115573), [4A](#DLM115574), [4E](#DLM115586), or [4F(2)](#DLM1657442).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2C to 2E](#DLM115558), [3A(1A)](#DLM115565), [(2)(a)](#DLM115565) and [(b)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4E](#DLM115586), or [4F(2)](#DLM1657442).
 
 (2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 2B(9)](#DLM115545), [3A(1B)](#DLM115565), [4AB](#DLM1657432), [4AD](#DLM1657435), and [4F(3)](#DLM1657442).
 
@@ -602,13 +595,15 @@ Regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- The original subclauses (2) and (3) were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
-- Regulation 5 was substituted, as from 1 October 2001, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 5: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 5(1): amended, on 16 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/402-fisheries-challenger-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/402).
 - Regulation 5(1): amended, on 20 November 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
 - Regulation 5(1): amended, on 1 October 2008, by [regulation 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 5(1): amended, on 1 October 2008, by [regulation 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
-- Subclause (1) was amended, as from 11 July 2002, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/162-fisheries-challenger-area-amateur-fishing-amendment-regulations-2002.md) Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/162) by inserting the expression “(2)(a) and (b),” after the expression “3A(1A),”.
+- Regulation 5(1): amended, on 11 July 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/162-fisheries-challenger-area-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/162).
 - Regulation 5(2): amended, on 1 October 2008, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
+- Regulation 5(2): inserted, on 15 July 1999, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
+- Regulation 5(3): inserted, on 15 July 1999, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
 
 </details>
 
@@ -618,14 +613,12 @@ Regulation [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 The following notices are hereby revoked:
 
-- (a) The Fisheries (Double Cove Prohibition) Notice 1983 (SR 1983/299):
-- (b) The Fisheries (Nelson Amateur Fishing) Notice 1984 (SR 1984/209).
+- (a) the Fisheries (Double Cove Prohibition) Notice 1983 (SR 1983/299):
+- (b) the Fisheries (Nelson Amateur Fishing) Notice 1984 (SR 1984/209).
 
-P G MILLEN,
+P G Millen,<br>Clerk of the Executive Council.
 
-Clerk of the Executive Council.
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -633,15 +626,17 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The eprint incorporates all the amendments to the regulations as at 16 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/402-fisheries-challenger-area-amateur-fishing-amendment-regulations-2010.md) (SR 2010/402)
 
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) (SR 2009/242)
 
