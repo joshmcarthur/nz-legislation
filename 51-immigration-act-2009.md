@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 20 December 2010
 
 **Assent:** 16 November 2009
 
@@ -45,6 +45,7 @@ This Act is the Immigration Act 2009.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): sections 30, 31, and 149(1)(e) brought into force, on 20 December 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345705) of the Immigration Act 2009 Commencement Order (No 2) 2010 (SR 2010/410).
 - Section 2(1): remaining sections not in force immediately before 2 am on 29 November 2010 (except sections 30, 31, 60, 100, 104, 111, 120, 149(1)(e), 278, 283–291, 312, and 400(l)) brought into force, at 2 am on 29 November 2010, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(3): section 477 brought into force, on 2 August 2010, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
@@ -11657,7 +11658,7 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 
 ### 1 General
 
-This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Act 2009. The reprint incorporates all the amendments to the Act as at 20 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11697,6 +11698,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Immigration Act 2009 Commencement Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md#DLM3345700) (SR 2010/410)
 
 [Immigration Act 2009 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052000) (SR 2010/185)
 
