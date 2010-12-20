@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Electricity (Levy of Industry Participants) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/72/en/2008-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/72/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2008
+**Version as at:** 20 December 2010
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Electricity (Levy of Industry Participants) Regulations 2005: revoked, on 20 December 2010, by [regulation 14](../2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md#DLM3421006) of the  Electricity Industry (Levy of Industry Participants) Regulations 2010 (SR 2010/457).
+
+</details>
 
 Pursuant to [sections 172ZC](../../../act/public/1992/122-electricity-act-1992.md#DLM284059) and [172ZE](../../../act/public/1992/122-electricity-act-1992.md#DLM284075) of the Electricity Act 1992, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy, makes the following regulations.
 
@@ -424,9 +430,9 @@ Date of notification in *Gazette*: 24 March 2005.
 
 ### 1 General
 
-This is a reprint of the Electricity (Levy of Industry Participants) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Levy of Industry Participants) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 20 December 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -436,7 +442,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -464,5 +470,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electricity Industry (Levy of Industry Participants) Regulations 2010 (SR 2010/457): [regulation 14](../2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md#DLM3421006)
 
 [Electricity (Levy of Industry Participants) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/71-electricity-levy-of-industry-participants-amendment-regulations-2008.md) (SR 2008/71)
