@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 20 December 1994
 
@@ -106,7 +106,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (d) an assessment of a refund due under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (e) an amendment by the Commissioner of an assessment
 
-**Authorised officer**—
+**authorised officer**—
 
 - (a) is defined in [section 82(9)](#DLM352455) for the purposes of that section:
 - (b) is defined in [section 83(7)](#DLM352494) for the purposes of that section:
@@ -115,9 +115,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **authorised savings institution**, in [section 56](#DLM351588) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-**Award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
+**award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
 
-**Bank** is defined in section 157(10) for the purposes of that section
+**bank** is defined in section 157(10) for the purposes of that section
 
 **base amount** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -197,11 +197,6 @@ as the context requires
 
 **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under [section 89M(8)](#DLM353308) or [section 89M(11)](#DLM353308)
 
-**company**—
-
-- (a) in [sections 26](#DLM350752) and [172](#DLM357918) of this Act, has the same meaning as in paragraph (b)(ii) of the definition of that term in section OB 1 of the Income Tax Act 1994:
-- (b) in [sections 22](#DLM350462), [29](#DLM350771), [30](#DLM350780), [67 to 74](#DLM351841), [77](#DLM352106), [94](#DLM354445), [97](#DLM354481), [101 to 104](#DLM354627), [120M](#DLM355320), [140B](#DLM356183), [140C](#DLM356188), [143B(3)](#DLM356698), [180](#DLM358382), and [181](#DLM358388) of this Act, has the same meaning as in paragraph (b)(iii) of the definition of that term in section OB 1 of the Income Tax Act 1994
-
 **competent authority** is defined in [section 173B](#DLM357927)
 
 **competent objection**, for the purposes of [Part 8](#DLM355624) and in relation to a person, being a taxpayer, and to any assessment, means an objection made by the person, to the assessment, in accordance with [section 126](#DLM355655); but does not include any non-qualifying objection
@@ -236,7 +231,7 @@ as the context requires
 
   - (vii) where, and to the extent that, an objection is allowed by the Commissioner, the day on which the notice of that allowance (to that extent) is given to the taxpayer by the Commissioner:
 - (b) for the purposes of [Part 8A](#DLM355922), means—
-  - (i) the day on which the Commissioner is notified in writing by the disputant that the disputant is discontinuing a challenge:
+  - (i) the day on which the Commissioner is notified by the disputant that the disputant is discontinuing a challenge:
   - (ii) the day on which a Taxation Review Authority, in its small claims jurisdiction, determines a challenge:
   - (iii) if a challenge is determined by a Taxation Review Authority in its general jurisdiction, and not by a court, the day on which the Authority determines the challenge:
   - (iv) if a challenge is determined by a court, whether or not by way of appeal, the day on which the challenge is finally determined, whether in those proceedings or in a subsequent appeal:
@@ -246,7 +241,7 @@ as the context requires
 
 **debtor information** is defined in section 85(6) for the purposes of that section
 
-**decision**, for the purposes of the definition of **disputable decision**, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
+**decision**, for the purposes of the definition of disputable decision, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
 
 **deferrable tax** means—
 
@@ -255,15 +250,15 @@ as the context requires
 
 in relation to which the taxpayer makes a competent objection under [Part 8](#DLM355624), or that the disputant challenges as payable under [Part 8A](#DLM355922)
 
-**Department** means the Inland Revenue Department
+**department** means the Inland Revenue Department
 
-**disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under [section89M](#DLM353308)
+**disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under [section 89M](#DLM353308)
 
 **discovery obligation** means an order of a court or Taxation Review Authority, or notice of discovery in proceedings before a court or Authority, requiring the disclosure of information to the Commissioner in relation to proceedings before the court or Authority
 
 **discretion** is defined in section 91B for the purposes of [Part 5A](#DLM353678)
 
-**disposition**, in [section 65](#DLM351823), has a meaning corresponding to paragraph (e) of the definition of **dispose** in section YA 1 of the Income Tax Act 2007
+**disposition**, in [section 65](#DLM351823), has a meaning corresponding to paragraph (e) of the definition of dispose in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **disputable decision** means—
 
@@ -271,14 +266,14 @@ in relation to which the taxpayer makes a competent objection under [Part 8](#DL
 - (b) a decision of the Commissioner under a tax law, except for a decision—
   - (i) to decline to issue a binding ruling under [Part 5A](#DLM353678); or
   - (ii) that cannot be the subject of an objection under [Part 8](#DLM355624); or
-  - (iii) that cannot be challenged under [Part 8A](#DLM355922); or:
+  - (iii) that cannot be challenged under [Part 8A](#DLM355922); or
   - (iv) that is left to the Commissioner's discretion under [sections 89K](#DLM353191), [89L](#DLM353304), [89M(8)](#DLM353308) and [(10)](#DLM353308) and [89N(3)](#DLM353314)
 
 **disputant** means a person—
 
 - (a) who may issue a notice of proposed adjustment to the Commissioner; or
 - (b) to whom the Commissioner issues a notice of proposed adjustment or an assessment; or
-- (c) who may challenge a disputable decision,—
+- (c) who may challenge a disputable decision—
 
 under a tax law
 
@@ -295,7 +290,7 @@ under a tax law
 - (a) to pay tax; or
 - (b) to provide a tax return; or
 - (c) to provide a tax form; or
-- (d) to do any other thing under a tax law,—
+- (d) to do any other thing under a tax law—
 
 before being liable to pay a penalty or (in the case of paragraph (a)) interest under [Part 7](#DLM354985)
 
@@ -350,7 +345,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **GST** means goods and services tax
 
-**GST payable** has the meaning given to **tax payable** by [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
+**GST payable** has the meaning given to tax payable by [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
 **GST ratio** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -371,7 +366,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **initial late payment penalty** means a late payment penalty imposed under [section 139B(2)(a)](#DLM356138)
 
-**Inland Revenue Acts** means the Acts specified in the [Schedule](#DLM359333) to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
+**Inland Revenue Acts** means the Acts specified in the [Schedule](#DLM359333) of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
 
 **instalment date**, in [sections 120KB to 120KE](#DLM355312) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -392,14 +387,11 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **late payment penalty** means—
 
 - (a) a civil penalty imposed under [section 139B](#DLM356138) for not paying a tax calculated or assessed as payable under a tax law on time; and
-- (b) for [sections 157](#DLM358330), [183A](#DLM358729),, and [183D](#DLM358762) includes:
+- (b) for [sections 157](#DLM358330), [183A](#DLM358729),  and [183D](#DLM358762) includes:
   - (i) additional tax imposed on unpaid tax under [section 139](#DLM356112):
   - (ii) additional tax imposed on any tax remaining unpaid under [section 41](../1985/141-goods-and-services-tax-act-1985.md#DLM84517) of the Goods and Services Tax Act 1985 for supplies made in taxable periods:
   - (iii) interest on gift duty imposed under [section 84](../1968/35-estate-and-gift-duties-act-1968.md#DLM387380) of the Estate and Gift Duties Act 1968 for gifts made:
-  - (iv) a penalty imposed for unpaid stamp duty under [section 58](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400602) of the  or any interest imposed under [section 86E](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400836) on unpaid credit card duty for—
-    - (A) an instrument of conveyance executed; and
-    - (B) a bill of exchange made, drawn, or prepaid under [sections 81 to 83](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698) of that Act; and
-    - (C) a liable transaction entered into:
+  - (iv) *\[Repealed\]*
   - (v) interest on unpaid totalisator duty under [section 8](../1971/34-gaming-duties-act-1971.md#DLM399016) of the Gaming Duties Act 1971 for all betting profits that must be calculated under [section 4](../1971/34-gaming-duties-act-1971.md#DLM398784) of that Act:
   - (vi) interest on unpaid racing duty under [section 12](../1971/34-gaming-duties-act-1971.md#DLM399023) of the Gaming Duties Act 1971 for lotteries drawn:
   - (vii) interest on unpaid gaming machine duty under [section 12F](../1971/34-gaming-duties-act-1971.md#DLM399064) of the Gaming Duties Act 1971 for dutiable games played by means of gaming machines:
@@ -432,13 +424,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (a) issued by the Commissioner to a disputant under [section 89B](#DLM353143); or
 - (b) issued by a disputant to the Commissioner under either [section 89D](#DLM353160) or [section 89DA](#DLM353169)
 
-**Officer**, in for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of **taxpayer** in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
+**officer**, in for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of taxpayer in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
 
 - (a) a director or secretary or other statutory officer of the corporate body:
 - (b) a receiver or a manager of any property of the corporate body, or a person having powers or responsibilities, similar to those of such a receiver or manager, in relation to the corporate body:
 - (c) a liquidator of the corporate body
 
-**Officer of the Department** includes any person employed in the service of the Department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the Department
+**officer of the department** includes any person employed in the service of the department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the department
 
 **offshore payment** is defined in section 21(8) for the purposes of that section
 
@@ -451,7 +443,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **PAYE period** means **first payment period** or **second payment period**, as applicable
 
-**payment**, in [sections 67](#DLM351841) and [section 120U](#DLM355395) of this Act, has a corresponding meaning to paragraph (a) of the definition of **pay** in section YA 1 of the Income Tax Act 2007
+**payment**, in [sections 67](#DLM351841) and [120U](#DLM355395) of this Act, has a corresponding meaning to paragraph (a) of the definition of pay in section YA 1 of the Income Tax Act 2007
 
 **period of deferral**, in respect of deferrable tax, means the period that starts on the later of—
 
@@ -482,6 +474,8 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 - (b) the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
 - (c) the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
+**private dwelling** is defined in section 16(7) for the purposes of that section
+
 **proceedings** means proceedings commenced before a hearing authority under [Part 8](#DLM355624) or [Part 8A](#DLM355922); and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
 **promoter** is defined in [section 141EC](#DLM356481)
@@ -508,8 +502,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-**private dwelling** is defined in section 16(7) for the purposes of that section
-
 **qualifying person** is defined in [sections 83(7)](#DLM352608), [84(6)](#DLM352639), and [85G(6)](#DLM352853) for the purposes of those sections
 
 **qualifying resident foreign trustee** means a person who is a resident foreign trustee and who,—
@@ -532,7 +524,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **registered person** is defined in [section 36(4)](#DLM351127) for the purposes of that section
 
-**Registration Act** is defined in [section 169(11)](#DLM357493) for the purposes of that section
+**registration Act** is defined in [section 169(11)](#DLM357493) for the purposes of that section
 
 **reject**, for the purposes of [Parts 4A](#DLM353135) and [8A](#DLM355922), means to reject something in whole or in part
 
@@ -557,7 +549,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (a) in relation to a benefit that is not a student allowance, the department for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (b) in relation to a student allowance, the department for the time being responsible for administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**restricted information**, in [sections 87](#DLM353116) and [205](#DLM359057), means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
+**restricted information**, in [sections 87](#DLM353116) and [205](#DLM359057), means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
 **return period** means—
 
@@ -617,11 +609,10 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vi) interest imposed under [Part 7](#DLM354985):
   - (vii) subject to paragraph (b), a civil penalty:
   - (viii) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
-  - (viii) *\[Repealed\]*
   - (ix) financial support (as defined in section 2(1) of the Child Support Act 1991):
   - (x) a repayment obligation (as defined in section 2 of the Student Loan Scheme Act 1992):
   - (xi) a tax credit under [section 41A](#DLM351302):
-  - (xii) is a tax prescribed in [section173D](#DLM357939):
+  - (xii) is a tax prescribed in [section 173D](#DLM357939):
   - (xiii) the amount of a subsidy payable under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary:
 - (ab) for the purposes of the application of this Act in relation to a regulation made under section CV 8 of the Income Tax Act 2007, includes an Australian wine producer rebate:
 - (b) for the purposes of [section 4A](#DLM350116) and [Parts 7](#DLM354985), [8](#DLM355624), [8A](#DLM355922), [9](#DLM356110), [10](#DLM356976), and [11](#DLM358317), also includes a civil penalty:
@@ -680,9 +671,11 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (a) a provision of the Inland Revenue Acts or an Act that an Inland Revenue Act replaces:
 - (b) an Order in Council or a regulation made under another tax law:
 - (c) a non-disputable decision:
-- (d) in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act
+- (d) in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act
 
 **tax paid** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
+
+**tax payable** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
 **tax position** means a position or approach with regard to tax under 1 or more tax laws, including without limitation a position or approach with regard to—
 
@@ -701,8 +694,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (m) the application of [section 33A(1)](#DLM351039):
 - (n) a right to a tax credit:
 - (o) the amount of a subsidy claimed under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary
-
-**tax payable** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
 **tax recovery agreement** is defined in [section 173B](#DLM357927)
 
@@ -926,9 +917,10 @@ under the tax law
 - Section 3(1) **judicial officer**: amended, on 18 December 2006, by [section 169(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **late filing penalty**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **late payment penalty**: substituted, on 1 April 1997, by [section 68(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 3(1) **late payment penalty**: substituted, on ???, by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **late payment penalty**: substituted, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **late payment penalty**: inserted, on 1 April 1997, by [section 3(33)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **late payment penalty** paragraph (b): amended, on 1 April 2002, by [section 44(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 3(1) **late payment penalty** paragraph (b)(iv): repealed, on 21 December 2010, by [section 143(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **life insurer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1068,6 +1060,7 @@ under the tax law
 - Section 3(1) **tax contextual information**: inserted, on 21 June 2005, by [section 120(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax form**: inserted, on 1 April 1997, by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **tax law** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **tax law** paragraph (d): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 3(1) **tax law**: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) **tax law**: inserted, on 1 April 1997, by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1077,7 +1070,7 @@ under the tax law
 - Section 3(1) **tax position**: inserted, on 1 April 1997, by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax position**: amended, on 26 March 2003, by [section 82(9)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **tax position**: amended, on 26 March 2003, by [section 82(9)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) **tax position:** paragraph (f): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) **tax position** paragraph (f): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax position** paragraph (f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **tax position** paragraph (g): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) **tax position** paragraph (g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1173,7 +1166,7 @@ for example, a reference to paragraph (f) is to be construed as a reference to p
 (3) References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
 
 - (a) deductions of premiums payable under the Accident Rehabilitation and Compensation Insurance Act 1992 or regulations made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act; or
-- (aa) deductions of levies under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act; or
+- (aa) deductions of levies under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act; or
 - (b) deductions under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (bb) deductions under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
 - (bc) amounts of compulsory employer contributions that must be paid under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act; or
@@ -1219,6 +1212,7 @@ the relevant provision is to be read as if it referred with respect to both obje
 - Section 4A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(3)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 4A(3)(aa): inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 4A(3)(aa): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)(bb): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)(bc): inserted, on 1 April 2008, by [section 16](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107179) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4A(4): substituted, on 1 April 1997, by [section 69(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412688) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -1250,13 +1244,13 @@ the relevant provision is to be read as if it referred with respect to both obje
 
 <a id="DLM350132"></a>
 
-## Part 2 Commissioner and Department
+## Part 2 Commissioner and department
 
 <a id="DLM350133"></a>
 
 #### 5 Inland Revenue Department
 
-There shall continue to be a Department of State, to be known as the Inland Revenue Department, which shall be the same Department as the Inland Revenue Department continued under the Inland Revenue Department Act 1974.
+There shall continue to be a department of State, to be known as the Inland Revenue Department, which shall be the same department as the Inland Revenue Department continued under the Inland Revenue Department Act 1974.
 
 1974 No 133 s 3(1)
 
@@ -1287,7 +1281,7 @@ There shall continue to be a Department of State, to be known as the Inland Reve
 
 #### 6A Commissioner of Inland Revenue
 
-(1) The person appointed as chief executive of the Department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is designated the Commissioner of Inland Revenue.
+(1) The person appointed as chief executive of the department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is designated the Commissioner of Inland Revenue.
 
 (2) The Commissioner is charged with the care and management of the taxes covered by the Inland Revenue Acts and with such other functions as may be conferred on the Commissioner.
 
@@ -1328,7 +1322,7 @@ There shall continue to be a Department of State, to be known as the Inland Reve
 
 #### 7 Delegation of powers by Commissioner
 
-(1) The Commissioner may from time to time, either generally or particularly, by writing under the Commissioner's hand, delegate to such officer or officers of the Department as the Commissioner thinks fit all or any of the powers of the Commissioner, except this power of delegation.
+(1) The Commissioner may from time to time, either generally or particularly, by writing under the Commissioner's hand, delegate to such officer or officers of the department as the Commissioner thinks fit all or any of the powers of the Commissioner, except this power of delegation.
 
 (2) Subject to any general or special directions given or conditions imposed from time to time by the Commissioner, the officer to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on the officer directly by this section and not by delegation.
 
@@ -1441,11 +1435,11 @@ There shall continue to be a Department of State, to be known as the Inland Reve
 
 #### 13 Proof of signature of Commissioner
 
-(1) The stamped or printed signature of the Commissioner or an officer of the Department may be used on any certificate, notice, or other document in relation to the exercise of the Commissioner's or officer's powers, duties, and functions under this or any other Act.
+(1) The stamped or printed signature of the Commissioner or an officer of the department may be used on any certificate, notice, or other document in relation to the exercise of the Commissioner's or officer's powers, duties, and functions under this or any other Act.
 
-(2) Any certificate, notice, or other document purporting to bear the written, stamped, or printed signature of the Commissioner or an officer of the Department shall, until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
+(2) Any certificate, notice, or other document purporting to bear the written, stamped, or printed signature of the Commissioner or an officer of the department shall, until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
 
-(3) Judicial notice shall be taken of every such signature and of the fact that the person whose signature it purports to be holds or has held office as Commissioner or other relevant officer of the Department, as the case may require.
+(3) Judicial notice shall be taken of every such signature and of the fact that the person whose signature it purports to be holds or has held office as Commissioner or other relevant officer of the department, as the case may require.
 
 1974 No 133 s 21A
 
@@ -2118,7 +2112,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 #### 16 Commissioner may access premises to obtain information
 
-(1) Notwithstanding anything in any other Act, the Commissioner or any officer of the Department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all books and documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any books and documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such books or documents.
+(1) Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all books and documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any books and documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such books or documents.
 
 (2) The occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
 
@@ -2134,7 +2128,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 (5) Every warrant issued under subsection (4)—
 
 - (a) shall be in a form prescribed by regulations made under this Act; and
-- (b) shall specify an authorised officer of the Department, whether by name or in general, who may act under the warrant; and
+- (b) shall specify an authorised officer of the department, whether by name or in general, who may act under the warrant; and
 - (ba) shall specify whether other persons may accompany the officer acting under the warrant; and
 - (c) shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
 - (d) shall state its period of validity, or the date on which it expires.
@@ -2146,7 +2140,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (7) In this section—
 
-**judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the Department
+**judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the department
 
 **private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
 
@@ -2169,7 +2163,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 #### 16B Power to remove and copy documents
 
-(1) The Commissioner, or an officer of the Department authorised by the Commissioner, may remove books or documents accessed under [section 16](#DLM350182) to make copies.
+(1) The Commissioner, or an officer of the department authorised by the Commissioner, may remove books or documents accessed under [section 16](#DLM350182) to make copies.
 
 (2) Any copies of the books or documents removed must be made, and the books or documents returned, as soon as practicable.
 
@@ -2211,7 +2205,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (6) Books or documents retained under this section may be retained for so long as is necessary for a full and complete inspection.
 
-(7) The Commissioner or an officer of the Department authorised by the Commissioner may make copies of books or documents retained under this section, and a copy of a book or document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
+(7) The Commissioner or an officer of the department authorised by the Commissioner may make copies of books or documents retained under this section, and a copy of a book or document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
 
 (8) In this section, **judicial officer** means a judicial officer as defined in [section 16(7)](#DLM350182).
 
@@ -2225,7 +2219,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 #### 17 Information to be furnished on request of Commissioner
 
-(1) Every person (including any officer employed in or in connection with any Department of the Government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish in writing any information and produce for inspection any books and documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
+(1) Every person (including any officer employed in or in connection with any department of the Government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish in writing any information and produce for inspection any books and documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
 
 (1B) For the purpose of subsection (1), information or a book or document is treated as being in the knowledge, possession or control of a New Zealand resident if—
 
@@ -2237,7 +2231,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - (a) in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
 - (b) a law of a foreign country that relates to the secrecy of information must be ignored.
 
-(1D) If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the Department.
+(1D) If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the department.
 
 (2) Without limiting subsection (1), the information in writing which may be required under this section shall include lists of shareholders of companies, with the amount of capital contributed by and dividends paid to each shareholder, copies of balance sheets and of profit and loss accounts and other accounts, and statements of assets and liabilities.
 
@@ -2367,7 +2361,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 #### 19 Inquiry by Commissioner
 
-(1) The Commissioner may, for the purpose of obtaining any information with respect to the liability of any person for any tax or duty under any of the Inland Revenue Acts or any other information required for the purposes of the administration or enforcement of any of those Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, by notice , require any person to attend and give evidence before the Commissioner or before any officer of the Department authorised by the Commissioner in that behalf, and to produce all books and documents in the custody or under the control of that person which contain or which the Commissioner or the authorised officer considers likely to contain any such information.
+(1) The Commissioner may, for the purpose of obtaining any information with respect to the liability of any person for any tax or duty under any of the Inland Revenue Acts or any other information required for the purposes of the administration or enforcement of any of those Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, by notice , require any person to attend and give evidence before the Commissioner or before any officer of the department authorised by the Commissioner in that behalf, and to produce all books and documents in the custody or under the control of that person which contain or which the Commissioner or the authorised officer considers likely to contain any such information.
 
 (2) The Commissioner may require any such evidence to be given on oath and either orally or in writing, and for that purpose the Commissioner or the authorised officer may administer an oath.
 
@@ -2528,7 +2522,7 @@ whether made directly or indirectly through an agent of either; and
 (4) A claim that a book or document is a tax advice document for a person must be made—
 
 - (a) if the requirement to disclose information is under [section 16](#DLM350182) or under [section 16](#DLM350182) and either of [sections 16B](#DLM350193) and [16C](#DLM350195)—
-  - (i) on the day on which the Commissioner or an officer of the Department exercises the right of inspection or removal that leads to the claim:
+  - (i) on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
   - (ii) by a later date to which the Commissioner agrees:
 - (b) if the requirement to disclose information is under [section 17](#DLM350197), by the date that is the later of the following:
   - (i) the date that is given by the Commissioner in the request for disclosure of the information:
@@ -4317,12 +4311,18 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 32M Persons with approved issuer status
 
-(1) A person who borrows, or has borrowed, or will borrow money, may apply to the Commissioner to have approved issuer status for the purposes of the NRWT rules.
+(1) A person who borrows, has borrowed, or will borrow money is eligible to elect to pay approved issuer levy in relation to a security for the purposes of—
 
-(2) On making an application under subsection (1), the person is an approved issuer from the date of the application unless the Commissioner—
+- (a) the NRWT rules:
+- (b) an exemption under a double tax agreement.
 
-- (a) considers that they have been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to the date of application; and
-- (b) notifies the person within 20 working days after the date of receiving the application that the application is declined.
+(2) For the purposes of subsection (1), the person elects to pay approved issuer levy in relation to a security by—
+
+- (a) either being an approved issuer or becoming an approved issuer under subsection (2B); and
+- (b) applying under [section 86G](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400868) of the Stamp and Cheque Duties Act 1971 to register the security; and
+- (c) paying the amount of the levy for the security under [section 86I](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400872) of that Act.
+
+(2B) To become an approved issuer, the person must notify the Commissioner that they wish to have approved issuer status.
 
 (3) The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
@@ -4331,13 +4331,20 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (4) The Commissioner must notify the person of a revocation under subsection (3).
 
-(5) Despite subsection (3), the person continues to have approved issuer status for the purposes of the NRWT rules and [Part 6B](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400840) of the Stamp and Cheque Duties Act 1971 in relation to a payment of interest made after the date of revocation for money lent to the person under a registered security while the person was an approved issuer and before the date of the revocation.
+(4B) If the Commissioner revokes a person's approved issuer status under subsection (3) within 20 working days of having been notified under subsection (2B), the revocation applies from the date of notification.
+
+(5) Despite subsection (3), the person continues to have approved issuer status for the purposes of the NRWT rules, an exemption under a double tax agreement, and [Part 6B](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400840) of the Stamp and Cheque Duties Act 1971, as applicable in relation to a payment of interest made after the date of revocation for money lent to the person under a registered security while the person was an approved issuer and before the date of the revocation.
 
 2004 No 35 [ss NG 5–NG 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32M(1): substituted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2): substituted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by [section 145(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -4405,7 +4412,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (ii) interest or a dividend that is subject to the RWT rules; or
   - (iii) interest or a dividend that does not have a New Zealand source; or
   - (iiib) a taxable Maori authority distribution; or
-  - (iiic) a personal service rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+  - (iiic) a personal service rehabilitation payment for a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (iv) a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
   - (iv) *\[Repealed\]*
 - (b) derives a total of $200 or less of—
@@ -4436,31 +4443,33 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (viii) interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) for that tax year; and
   - (ix) salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code; and
   - (ixa) salary or wages from employment as a casual agricultural employee, if the employee has used the “CAE” tax code; and
-  - (ixb) salary or wages from employment as a non-resident seasonal worker if the employee has used the “NSW” tax code; and
-  - (ixc) salary or wages from employment as a non-resident seasonal worker; and
+  - (ixb) *\[Repealed\]*
+  - (ixc) *\[Repealed\]*
   - (x) interest or a dividend that—
     - (A) does not have a New Zealand source; and
     - (B) was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
-  - (xi) portfolio investor allocated income that is not excluded income; and
+  - (xi) attributed PIE income that is not excluded income; and
 - (c) does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under [section 24F](#DLM1253917); and
 - (d) is not issued a family notice of entitlement for any part of the tax year; and
 - (e) is not living in a marriage, civil union, or de facto relationship, with a person who is issued with a family notice of entitlement for any part of the tax year; and
 - (f) or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero; and
-- (g) is a person who has a nil IRD loan balance on the last day of the tax year
+- (g) is a person who has a nil IRD loan balance on the last day of the tax year.
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
-- (j) is a non-resident seasonal worker.
+- (j) *\[Repealed\]*
+
+(1B) A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person is a non-resident seasonal worker employed under the recognised seasonal employment scheme.
 
 (2) Subsection (1) does not apply to a natural person who, in the tax year—
 
-- (a) is a non-resident other than a non-resident seasonal worker employed under the recognised seasonal employment scheme; or
+- (a) is a non-resident; or
 - (b) is a provisional taxpayer; or
 - (c) is not a cash basis person; or
 - (cb) *\[Repealed\]*
 - (d) received total income of more than $200 that included—
   - (i) a schedular payment, if it is not—
     - (A) an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
-    - (B) income that is a personal service rehabilitation payment for a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+    - (B) income that is a personal service rehabilitation payment for a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
   - (ii) beneficiary income; or
 - (d) *\[Repealed\]*
 - (db) *\[Repealed\]*
@@ -4504,6 +4513,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(a)(iii): amended, on 17 October 2002, by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003, by [section 107(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)(a)(iiic): inserted, on 1 July 2008, by [section 197(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(1)(a)(iiic): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(a)(iv): added, on 17 October 2002 (with application as from the 2002–03 income year), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iv): amended, on 1 July 2008, by [section 197(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)(a)(iv): added, on 17 October 2002, by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002.
@@ -4563,11 +4573,12 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(viii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(viii): amended, on 26 March 2003, by [section 90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33A(1)(b)(ixa): inserted, on 10 October 2000, by [section 61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 33A(1)(b)(ixb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 619(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 33A(1)(b)(ixc): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 619(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(b)(x): repealed, on 20 May 1999, by [section 65(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28937) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(1)(b)(x)(B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(xi): added, on 1 October 2007, by [section 53](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408505) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 33A(1)(b)(xi): amended (with effect on 1 April 2010), on 21 December 2010 (applying for 2010–11 and later income years), by [section 146(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -4584,11 +4595,12 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(g): amended, on 7 March 2010, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(h): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(i): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 33A(1)(j): added, on 27 March 1998, by [section 42(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424936) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 33A(1)(j): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 619(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 619(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 619(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(c): substituted, on 20 May 1999, by [section 65(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28937) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - First section 33A(2)(d): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -4596,6 +4608,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Second section 33A(2)(d): repealed, on 25 November 2003, by [section 107(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(2)(d): substituted, on 17 October 2002, by [section 75(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(2)(d)(i): substituted, on 1 July 2008, by [section 197(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(2)(d)(i)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - First section 33A(2)(e): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Second section 33A(2)(e): repealed, on 25 November 2003, by [section 107(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -4644,7 +4657,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 33C Return not required for certain providers of personal services
 
-A natural person who derives income in an income year for providing personal services to a person who is a claimant under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is not required to furnish a return of income for the corresponding tax year if—
+A natural person who derives income in an income year for providing personal services to a person who is a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is not required to furnish a return of income for the corresponding tax year if—
 
 - (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
 - (b) the taxable income of the person does not exceed $14,000 for the tax year; and
@@ -4654,6 +4667,7 @@ A natural person who derives income in an income year for providing personal ser
 <details><summary>Amendment history</summary>
 
 - Section 33C: inserted, on 1 July 2008, by [section 198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33C: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33C(b): amended, on 1 July 2008, by [section 11(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33C(c): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 73(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 33C(c): amended, on 1 April 2009, by [section 11(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -4747,7 +4761,7 @@ A return purporting to be made by or on behalf of any person shall for all purpo
 
 #### 35 Power of Commissioner to prescribe forms
 
-(1) For the purposes of the Inland Revenue Acts and any other Acts administered by the Department, the Commissioner may from time to time prescribe any forms and any electronic formats that are not otherwise specifically prescribed.
+(1) For the purposes of the Inland Revenue Acts and any other Acts administered by the department, the Commissioner may from time to time prescribe any forms and any electronic formats that are not otherwise specifically prescribed.
 
 (2) *\[Repealed\]*
 
@@ -5085,6 +5099,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 39(4): amended, on 26 March 2003, by [section 94(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186708) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 39(4): amended, on 24 October 2001, by [section 194](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116779) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 147(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123567) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 39(6): added, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -5661,7 +5676,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 46A Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation
 
-(1) The purpose of this section is to facilitate the exchange of information between the Corporation and the Department for the purpose of verifying entitlement to the child tax credit.
+(1) The purpose of this section is to facilitate the exchange of information between the Corporation and the department for the purpose of verifying entitlement to the child tax credit.
 
 (2) For the purpose of this section, the Corporation or any authorised officer of the Corporation shall, on request, on notice, of the Commissioner, provide the following information:
 
@@ -8192,45 +8207,45 @@ tax credit + ((final instalment − parental tax credit) × 13/14).
 
 #### 81 Officers to maintain secrecy
 
-(1) Every officer of the Department—
+(1) Every officer of the department—
 
 - (a) shall maintain and aid in maintaining the secrecy of all matters relating to—
-  - (i) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department; and
+  - (i) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department; and
   - (ii) the Accident Compensation Act 1982 or Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998; and
-  - (iia) the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) where the Commissioner is acting as agent for the collection of levies under [section 219](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) and earner levies from employees under section 219 of that Act; and
+  - (iia) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) where the Commissioner is acting as agent for the collection of levies under [section 219](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) and earner levies from employees under section 219 of that Act; and
   - (iii) the New Zealand Superannuation Act 1974,—
 
-  which come to the officer's knowledge, and shall not, either while the officer is or after the officer ceases to be an officer of the Department, communicate any such matters to any person except for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) or any other enactment imposing taxes or duties payable to the Crown, or of carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974; and
+  which come to the officer's knowledge, and shall not, either while the officer is or after the officer ceases to be an officer of the department, communicate any such matters to any person except for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) or any other enactment imposing taxes or duties payable to the Crown, or of carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974; and
 
-- (b) shall, before the officer begins to perform any official duty as an officer of the Department, make a declaration of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which declaration may be made before the Commissioner, or an officer of the Department, or any other person authorised by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take statutory declarations.
+- (b) shall, before the officer begins to perform any official duty as an officer of the department, make a declaration of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which declaration may be made before the Commissioner, or an officer of the department, or any other person authorised by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take statutory declarations.
 
-(2) Where, before the commencement of this Act, any officer of the Department has made a declaration of fidelity or secrecy under subsection (1)(b) of section 13 of the Inland Revenue Department Act 1974, or was deemed by subsection (2) or subsection (2A) of that section to have made the declaration under that subsection (1)(b), that declaration shall, in either case, be deemed to be a declaration to maintain secrecy, as from the commencement of this Act, in accordance with this section.
+(2) Where, before the commencement of this Act, any officer of the department has made a declaration of fidelity or secrecy under subsection (1)(b) of section 13 of the Inland Revenue Department Act 1974, or was deemed by subsection (2) or subsection (2A) of that section to have made the declaration under that subsection (1)(b), that declaration shall, in either case, be deemed to be a declaration to maintain secrecy, as from the commencement of this Act, in accordance with this section.
 
-(3) Without limiting the generality of subsection (1), no officer of the Department shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the Department, except when it is necessary to do so for the purpose of—
+(3) Without limiting the generality of subsection (1), no officer of the department shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the department, except when it is necessary to do so for the purpose of—
 
 - (a) carrying into effect—
-  - (i) the Inland Revenue Acts, including all Acts, whether repealed or not, at any time administered by the Department; or
-  - (ii) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+  - (i) the Inland Revenue Acts, including all Acts, whether repealed or not, at any time administered by the department; or
+  - (ii) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (iii) any other enactment imposing taxes or duties payable to the Crown; or
 - (b) carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974.
 
 (4) Nothing in subsection (1) or subsection (3) shall be deemed to prohibit the Commissioner from—
 
-- (a) communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the Department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the Department:
+- (a) communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
 
   provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
 
 - (b) divulging or communicating any matter or thing or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and any such matter or thing shall be deemed to be divulged or communicated and any such book or document shall be deemed to be produced for the purpose of carrying into effect the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (c) divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
-- (d) communicating to any officer, being an employee of the Department of Statistics, any information, being information—
-  - (i) which that officer is authorised by that Department to receive; and
+- (d) communicating to any officer, being an employee of the department of Statistics, any information, being information—
+  - (i) which that officer is authorised by that department to receive; and
   - (ii) which the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that officer to carry out any official duty lawfully imposed on the officer by the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md):
 - (e) communicating to any officer, being an employee of the Treasury (as defined in section 2 of the Public Finance Act 1989), any information, being information—
   - (i) which that officer is authorised by the Secretary (as defined in section 2 of the Public Finance Act 1989) to receive; and
   - (ii) which the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on that officer relating to the preparation of taxation revenue forecasts:
 - (ea) *\[Blank\]*
-- (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
-  - (i) the person is authorised by the Department or Ministry to receive; and
+- (eb) communicating to a person who is an employee of the department of Internal Affairs or the Ministry of Health information that—
+  - (i) the person is authorised by the department or Ministry to receive; and
   - (ii) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
 - (f) communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
   - (i) which the person is authorised by the Director-General of Social Welfare or the Managing Director or Chief Executive of the Accident Compensation Corporation or or the chief executive of the Department for Courts to receive; and
@@ -8281,7 +8296,8 @@ tax credit + ((final instalment − parental tax credit) × 13/14).
 - (s) communicating to any person, being a member of the New Zealand Police, any information, being information—
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
-- (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007.
+- (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
+- (u) communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -8300,8 +8316,10 @@ tax credit + ((final instalment − parental tax credit) × 13/14).
 - Section 81(1)(a): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(1)(a)(iia): inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1)(a)(iia): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(1)(a)(iia): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 81(1)(b): amended, on 1 April 1995, by [section 44(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407427) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 81(3)(a)(ii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(3)(a)(ii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -8333,6 +8351,7 @@ tax credit + ((final instalment − parental tax credit) × 13/14).
 - Section 81(4)(s): added, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(u): added, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(7): added, on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 
 </details>
@@ -8433,7 +8452,7 @@ the Commissioner may take action under subsection (6).
 
 - (a) compensation payable under the accident Compensation Act 1982; and
 - (b) any compensation for loss of earnings payable under sections 38, 39, and 43 of the Accident Rehabilitation and Compensation Insurance Act 1992, and any vocational rehabilitation allowance payable under section 25 of that Act, and any compensation for loss of potential earning capacity payable under section 45 or section 46 of that Act, and any weekly compensation payable under section 58, section 59, or section 60 of that Act, and any payments continued to be paid under section 137, section 138, or section 145 of that Act (excluding any payments continued under section 143 of that Act in relation to section 68 of the Accident Compensation Act 1982):
-- (c) any weekly compensation payable under the Accident Insurance Act 1998 or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+- (c) any weekly compensation payable under the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 1974 No 133 s 13A
 
@@ -8463,6 +8482,7 @@ the Commissioner may take action under subsection (6).
 - Section 81(9) **benefit:** inserted, on 21 December 2004, by [section 92(6)(c)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(9) **earnings related compensation:** amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(9) **earnings related compensation** paragraph (c): added, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 82(9) **earnings related compensation** paragraph (c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -8840,7 +8860,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85E Disclosure of information for assessment of levies
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 (2) For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on request, by notice, from the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the Department:
 
@@ -8857,18 +8877,22 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 (3) In this section,—
 
-**earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by [section 6](#DLM350134) of the Injury Prevention, Compensation, and Rehabilitation Act 2001
+**earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by [section 6](#DLM350134) of the Accident Compensation Act 2001
 
-**earnings as a self-employed person** has the meaning given to it by [section 6](#DLM350134) of the Injury Prevention, Compensation, and Rehabilitation Act 2001
+**earnings as a self-employed person** has the meaning given to it by [section 6](#DLM350134) of the Accident Compensation Act 2001
 
-**earnings as a shareholder-employee** has the meaning given to it by [section 15](#DLM350168) of the Injury Prevention, Compensation, and Rehabilitation Act 2001.
+**earnings as a shareholder-employee** has the meaning given to it by [section 15](#DLM350168) of the Accident Compensation Act 2001.
 
 <details><summary>Amendment history</summary>
 
 - Section 85E: inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 85E(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 85E(2)(g): added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(2)(h): added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(3) **earnings as an employee, employer, private domestic worker**, and **self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) **earnings as a self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) **earnings as a shareholder-employee**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -8890,7 +8914,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 **Commission** means the New Zealand Film Commission established by [section 3](../1978/61-new-zealand-film-commission-act-1978.md#DLM22663) of the New Zealand Film Commission Act 1978
 
-**company** means a company to which the definition of large budget screen production grant in section YA 1 of the Income Tax Act 2007 refers.
+**company** means a company to which the definition of government screen production payment in section YA 1 of the Income Tax Act 2007 refers.
 
 (4) If any of the information specified in subsection (2) is not held by the Department, the Commissioner may use any of the Commissioner's powers that are contained in [Part 3](#DLM350180) of this Act to obtain information.
 
@@ -8901,10 +8925,10 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 - Section 85F(1): substituted, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(2): substituted, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 85F(3) **company**: amended (with effect on 6 October 2009), on 21 December 2010, by [section 151](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123570) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85F(3) **company**: amended, on 6 October 2009, by [section 639(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) **company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 85F(3) **large budget screen production grant**: repealed, on 6 October 2009, by [section 639(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(3) **large budget screen production grant**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -9141,12 +9165,12 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 (1) Every person to whom this section applies shall, before the person acquires or has access to or is given any of the information referred to in subsection (5), certify in the manner prescribed in subsection (3) that the person has been shown, has read, and has understood the provisions of this section, and after that shall be bound to maintain and aid in maintaining the secrecy of all matters relating to—
 
 - (a) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department; and
-- (b) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
+- (b) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
 - (c) the New Zealand Superannuation Act 1974—
 
-which come to the person's knowledge through the agency of the Commissioner, and shall not, either while the person is or after the person ceases to be a person to whom this section applies, communicate such matters to any other person except for the purpose of carrying into effect the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
+which come to the person's knowledge through the agency of the Commissioner, and shall not, either while the person is or after the person ceases to be a person to whom this section applies, communicate such matters to any other person except for the purpose of carrying into effect the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
 
-(2) Without limiting the generality of subsection (1), no person to whom this section applies shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing which the person may acquire or have access to or be given by way of information referred to in subsection (5), except when it is necessary to do so for the purpose of carrying into effect any provision of the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
+(2) Without limiting the generality of subsection (1), no person to whom this section applies shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing which the person may acquire or have access to or be given by way of information referred to in subsection (5), except when it is necessary to do so for the purpose of carrying into effect any provision of the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
 
 (3) The certificate referred to in subsection (1) shall be given in and form part of a bound register to be kept in a secure place as a permanent record, and shall include the full name, address, and signature of the person giving the certificate and the date on which the certificate is given, and, in other respects, shall be in such form as the Commissioner may prescribe.
 
@@ -9162,16 +9186,16 @@ provided that, when any such person, association, company, firm, body, or instit
 
 (5) In this section, **person to whom this section applies** means—
 
-- (a) a person who is or has been a member of, or who is or has been appointed or employed by, the Accident Compensation Corporation constituted under the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Corporation constituted under the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Compensation Corporation established under the Accident Insurance Act 1998 or continued by the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+- (a) a person who is or has been a member of, or who is or has been appointed or employed by, the Accident Compensation Corporation constituted under the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Corporation constituted under the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Compensation Corporation established under the Accident Insurance Act 1998 or continued by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
 - (aa) a person who is or has been appointed or employed by the Regulator under the Accident Insurance Act 1998; or
-- (b) a person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under section 18 of the Accident Compensation Act 1982 or clause 28 of Schedule 2 to the Accident Rehabilitation and Compensation Insurance Act 1992 or clause 25 of Schedule 6 of the Accident Insurance Act 1998 or [clause 25](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106197) of Schedule 5 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 and any officer, employee, or agent employed or appointed by that person, association, company, firm, body, or institution; or
+- (b) a person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under section 18 of the Accident Compensation Act 1982 or clause 28 of Schedule 2 to the Accident Rehabilitation and Compensation Insurance Act 1992 or clause 25 of Schedule 6 of the Accident Insurance Act 1998 or [clause 25](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106197) of Schedule 5 of the Accident Compensation Act 2001 and any officer, employee, or agent employed or appointed by that person, association, company, firm, body, or institution; or
 - (c) a person who is or has been a member of or who is or has been appointed or employed by the New Zealand Superannuation Corporation constituted under the New Zealand Superannuation Act 1974; or
 - (d) a person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under section 16 or section 17 of the New Zealand Superannuation Act 1974, and any officer, employee or agent employed or appointed by that person, association, company, firm, body, or institution,—
 
 and who by reason of that membership, appointment, or employment, or in the course of that membership, appointment, or employment, or by reason of, or in the course of carrying out, any powers, or functions under the delegation or subdelegation, as the case may be, may acquire or have access to or be given, through the agency of the Commissioner, any information which the Commissioner has obtained or which has been disclosed to the Commissioner under—
 
 - (e) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department; or
-- (f) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+- (f) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
 - (g) the New Zealand Superannuation Act 1974.
 
 (6) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
@@ -9180,20 +9204,26 @@ and who by reason of that membership, appointment, or employment, or in the cour
 
 <details><summary>Amendment history</summary>
 
+- Section 86(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86(1)(a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(1)(b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86(1)(b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 86(4)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 86(4)(aa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86(5)(a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(5)(a): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86(5)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 86(5)(aa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 86(5)(b): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86(5)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(5)(b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86(5)(f): added, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86(5)(f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 86(5)(f): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
 </details>
@@ -15402,7 +15432,7 @@ The purposes of this Part are—
 
 (1) This section applies to—
 
-- (a) an employer who must comply, in a prescribed electronic format, with [section RD 22(2)](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007; and
+- (a) an employer who must comply, in a prescribed electronic format, with [section RD 22(2) and (2B)](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007; and
 - (ab) a portfolio investment entity; and
 - (b) a PAYE intermediary.
 
@@ -15417,7 +15447,7 @@ The purposes of this Part are—
 - Section 139AA: inserted, on 7 October 1998 (applying to employer monthly schedules required to be furnished on and after 1 April 1999), by [section 33(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431983) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 139AA(1): substituted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 120(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 139AA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 139AA(1)(a): amended (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in the 2008–09 and later income years), by [section 671(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178954) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139AA(1)(a): amended (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 156(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123571) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139AA(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139AA(1)(ab): inserted, on 1 October 2007, by [section 199(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 139AA(2): substituted, on 1 October 2007, by [section 199(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -15431,10 +15461,10 @@ The purposes of this Part are—
 (1) This section applies to a taxpayer if and to the extent that the taxpayer does not pay by the due date (the **default date**) an amount of tax (the **unpaid tax**), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
 
 - (a) the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
-- (b) ignoring any failure to pay for which a penalty is remitted under [section 183AA](#DLM3272817), the taxpayer has failed to pay on time an amount of tax due for payment in the period—
+- (b) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817), the taxpayer has failed to pay on time an amount of tax due for payment in the period—
   - (i) beginning with the later of 1 April 2008 and the day 2 years before the default date; and
   - (ii) ending before the default date:
-- (c) ignoring any failure to pay for which a penalty is remitted under [section 183AA](#DLM3272817), the taxpayer has paid on time all amounts of tax due for payment in the period referred to in paragraph (b) and—
+- (c) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817), the taxpayer has paid on time all amounts of tax due for payment in the period referred to in paragraph (b) and—
   - (i) the Commissioner gives the taxpayer a notice setting a further date for payment of the unpaid tax; and
   - (ii) the taxpayer does not pay the unpaid tax before the date that is the earlier of the further date and the date that is 1 month after the date of the notice.
 
@@ -15486,7 +15516,9 @@ The purposes of this Part are—
 
 - Section 139B: substituted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1)(b): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(b): amended, on 1 October 2010, by [section 55(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(c): amended, on 1 October 2010, by [section 55(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(2): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -16495,7 +16527,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 141JAA Shortfall penalty for not taking reasonable care or for taking unacceptable tax position may not be more than $50,000
 
-(1) Despite [section 141J](#DLM356615), a shortfall penalty payable by a taxpayer for not taking reasonable care, or for taking an unacceptable tax position, may not be more than $50,000 if the taxpayer voluntarily discloses the shortfall, or the Commissioner determines the shortfall, no later than the date that is the later of—
+(1) Despite [section 141J](#DLM356615), a shortfall penalty payable by a taxpayer for not taking reasonable care, or for taking an unacceptable tax position, may not be more than $50,000 if the taxpayer voluntarily discloses the shortfall under [section 141G](#DLM356604), or the Commissioner determines the shortfall, no later than the date that is the later of—
 
 - (a) the date that is 3 months after the due date of the return to which the shortfall relates; and
 - (b) the date that follows the due date of the return to which the shortfall relates by the lesser of—
@@ -16507,6 +16539,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 <details><summary>Amendment history</summary>
 
 - Section 141JAA: inserted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by [section 133(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186778) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141JAA(1): amended, on 21 December 2010, by [section 159](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123572) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -16602,13 +16635,13 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 - (a) the terminal tax date for the tax year to which the annual tax return relates; or
 - (b) *\[Repealed\]*
-- (c) for the reconciliation statement that is required by regulation 3 of the Accident Rehabilitation and Compensation Corporation Insurance (Earnings Definitions) Regulations 1992or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the date by which the employer is required to furnish the reconciliation statement; or
+- (c) for the reconciliation statement that is required by regulation 3 of the Accident Rehabilitation and Compensation Corporation Insurance (Earnings Definitions) Regulations 1992or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the date by which the employer is required to furnish the reconciliation statement; or
 - (d) for an annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the date by which the company is required to furnish the annual ICA return.
 - (e) *\[Repealed\]*
 
 (1A) The due date for the payment of a late filing penalty in respect of an employer monthly schedule is—
 
-- (a) the 5th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(2)(b) of the Income Tax Act 2007 applies; and
+- (a) the 5th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which [section RD 22(2B)](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 applies; and
 - (b) the 20th day of the month next following the month in which the employer was required to furnish the employer monthly schedule for an employer to which section RD 22(3) or (4) of that Act applies.
 
 (1B) The due date for the payment of a late filing penalty for a return required by [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985 for a taxable period is—
@@ -16628,6 +16661,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - Section 142(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)(b): repealed, on 26 March 2003 (applying for the 2002–03 and subsequent income years), by [section 137(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186784) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 142(1)(c): substituted, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1)(c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 142(1)(c): amended (with effect on 1 April 2003), on 25 November 2003 , by [section 132](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 142(1)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 142(1)(d): inserted (with effect on 1 April 2003), on 25 November 2003, by [section 132](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232913) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -16635,6 +16669,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - Section 142(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1)(e): repealed, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by [section 34(1)(c)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 142(1A): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 34(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431985) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1A)(a): amended (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 160(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123573) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 142(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 142(1A)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 142(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -17543,7 +17578,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 - (b) if the penalty is a late filing penalty, for which the tax return is to be provided; or
 - (c) if the penalty is a non-electronic filing penalty, for which the return is provided.
 
-(2) A late filing penalty payable in respect of a reconciliation statement that is to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definition) Regulations 1992 (or any successor to that regulation) or under section 457(2) of the Accident Insurance Act 1998 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is deemed to be a tax in the nature of income tax for all purposes relating to the recovery of the penalty by the Commissioner.
+(2) A late filing penalty payable in respect of a reconciliation statement that is to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definition) Regulations 1992 (or any successor to that regulation) or under section 457(2) of the Accident Insurance Act 1998 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is deemed to be a tax in the nature of income tax for all purposes relating to the recovery of the penalty by the Commissioner.
 
 (3) Without limiting subsection (1), a civil penalty is recoverable from a taxpayer—
 
@@ -17558,6 +17593,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 - Section 156A(1)(a): substituted, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(1)(b): substituted, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(1)(c): added, on 6 October 2009, by [section 689](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178963) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 156A(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 156A(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 156A(4): added, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 139(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186786) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -17644,7 +17680,7 @@ but does not include money deposited in any account that is—
 **income tax** includes—
 
 - (a) income tax payable under the Income Tax Act 2007 and the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and the Income Tax Act 1994 and the Income Tax Act 1976:
-- (b) an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which [section NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
+- (b) an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which [section NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
 - (bb) amounts paid to an intermediary in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007 or [subpart MBA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
 - (c) an amount to which section RD 4(2)(a) of the Income Tax Act 2007 or [section NC 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or of the Income Tax Act 1994 applies or section 355(b) of the Income Tax Act 1976 applied:
 - (d) an amount which, under [section 168](#DLM357479) of this Act or section 366 of the Income Tax Act 1976, constitutes a debt payable to the Commissioner:
@@ -17658,6 +17694,13 @@ but does not include money deposited in any account that is—
 
 - (a) in relation to income tax within the meaning of paragraphs (b) and (d) of the definition of **income tax** in this subsection, includes an employer and a PAYE intermediary; and
 - (b) in relation to income tax within the meaning of paragraph (e) of the definition of **income tax** in this subsection, includes an employer.
+
+(11) For the purposes of the definition of **amount payable** in subsection (10), money that is on deposit or is deposited to the credit of a taxpayer includes money that—
+
+- (a) is held in a joint bank account in the name of the taxpayer and 1 or more other persons; and
+- (b) can be withdrawn from the account by or on behalf of the taxpayer without a signature or other authorisation being required at the time of the withdrawal from, or on behalf of, the other person or persons.
+
+(12) Subsection (11) does not apply when the joint bank account is an account of a partnership that files a return of income under [section 33(1)](#DLM351027).
 
 1976 No 65 s 400; 1994 No 76 s 72
 
@@ -17676,6 +17719,7 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (a): substituted (with effect on 1 April 1995), on 1 April 1995, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) **income tax** paragraph (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2001 (2001 No 130).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -17693,6 +17737,8 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (i): added, on 1 April 2008, by [section 22](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107185) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) **taxpayer**: substituted, on 26 March 2003 applies for pay periods beginning on and after 1 April 2004, by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 157(11): added, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 157(12): added, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -17923,9 +17969,9 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 #### 167 Recovery of tax and payments from employers or PAYE intermediaries
 
-(1) Every amount of tax or combined tax and earner-related payment withheld or deducted under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, shall be held in trust for the Crown, and any amount so held in trust shall not be property of the employer liable to execution, and, in the event of the bankruptcy or liquidation of the employer or of an assignment for the benefit of the employer's creditors, shall remain apart, and form no part of the estate in bankruptcy, liquidation, or assignment.
+(1) Every amount of tax or combined tax and earner-related payment withheld or deducted under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001, shall be held in trust for the Crown, and any amount so held in trust shall not be property of the employer liable to execution, and, in the event of the bankruptcy or liquidation of the employer or of an assignment for the benefit of the employer's creditors, shall remain apart, and form no part of the estate in bankruptcy, liquidation, or assignment.
 
-(2) When an amount of tax or combined tax and earner-related payment has been withheld or deducted under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, and the employer has failed to deal with the amount of the tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment for the time being unpaid to the Commissioner shall, in the application of the assets of the employer, rank as follows:
+(2) When an amount of tax or combined tax and earner-related payment has been withheld or deducted under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001, and the employer has failed to deal with the amount of the tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment for the time being unpaid to the Commissioner shall, in the application of the assets of the employer, rank as follows:
 
 - (a) where the employer is, or one of whom is, an individual, upon the employer's bankruptcy or upon the employer's making an assignment for the benefit of the employer's creditors, the amount of the tax or payment shall rank without limitation in amount, and notwithstanding anything in any other Act, in order of priority immediately after preferential claims for wages or other sums payable to or on account of any servant or worker or apprentice or articled clerk, and in priority to all other claims:
 - (b) where the employer is a company, upon the liquidation of the company, the amount of the tax or payment shall have the ranking provided for in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) to the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act); and
@@ -17956,9 +18002,11 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 - Section 167 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 142(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186792) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 167(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 167(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 167(1): amended, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
+- Section 167(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 167(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 167(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
@@ -17982,7 +18030,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 #### 168 Employer or PAYE intermediary failing to withhold or deduct tax or payments
 
-(1) Where an employer fails to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, the amount in respect of which default has been made shall constitute a debt payable by the employer to the Commissioner, and shall be deemed to have become due and payable to the Commissioner on the date on which under section RD 4 of the Income Tax Act 2007 the employer would have been required to pay to the Commissioner the tax or combined tax and earner-related payment.
+(1) Where an employer fails to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001, the amount in respect of which default has been made shall constitute a debt payable by the employer to the Commissioner, and shall be deemed to have become due and payable to the Commissioner on the date on which under section RD 4 of the Income Tax Act 2007 the employer would have been required to pay to the Commissioner the tax or combined tax and earner-related payment.
 
 (2) The right of the Commissioner to recover from the employer the amount in respect of which default has been made shall be in addition to any right of the Commissioner to recover that amount from the employee under the PAYE rules; and nothing in those rules shall be construed as preventing the Commissioner from taking such steps as the Commissioner thinks fit to recover that amount from the employer and from the employee concurrently, or from recovering that amount wholly from the employer or from the employee or partly from the employer and partly from the employee.
 
@@ -18001,6 +18049,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 - Section 168 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 168 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 143(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186793) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 168(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 168(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 168(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 168(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -18021,7 +18070,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 #### 169 Unpaid tax payments, etc, to constitute charge on employer's or PAYE intermediary's property
 
-(1) Where an employer fails wholly or in part to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or is liable to pay any sum to the Commissioner under the PAYE rules and, where applicable, that section 115 or that section 285 or that [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837), an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax, payment, or sum, (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that tax, payment, or sum, (including any costs, fees, or expenses included in the judgment or otherwise payable by the employer to the Commissioner in respect of the judgment) shall be a charge on all the real and personal property of the employer.
+(1) Where an employer fails wholly or in part to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837) of the Accident Compensation Act 2001, or is liable to pay any sum to the Commissioner under the PAYE rules and, where applicable, that section 115 or that section 285 or that [section 221](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837), an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax, payment, or sum, (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that tax, payment, or sum, (including any costs, fees, or expenses included in the judgment or otherwise payable by the employer to the Commissioner in respect of the judgment) shall be a charge on all the real and personal property of the employer.
 
 (1B) This section applies to a person instead of an employer if the person is acting as a PAYE intermediary for the employer in relation to an employee and a pay period, and the employer, for the pay period, has—
 
@@ -18061,6 +18110,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 - Section 169 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 169 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 144(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186794) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 169(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 169(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 169(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 169(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
@@ -22183,7 +22233,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -22192,6 +22242,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 143](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562), [145–147](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566), [150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569), [151](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123570), [156](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123571), [157](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832), [159–161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123572), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [section 126–131](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379), [134–172](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955216)
 
