@@ -9,21 +9,27 @@ assent: "1964-12-04"
 
 # Education Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 4 December 1964
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Education.
 
 An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the education of the people of New Zealand
 
-Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
+
+</details>
 
 <a id="DLM356736"></a>
 
@@ -33,149 +39,39 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) This Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Proclamation.
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, on 15 October 1965, by the [Education Act Commencement Order 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/174-education-act-commencement-order-1965.md) (SR 1965/174).
+
+</details>
+
 <a id="DLM356737"></a>
 
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Appointments Committee**
-
-<details><summary>Amendment history</summary>
-
-- Appointments committee: this definition was repealed, as from 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**Board** means a Board of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
-<details><summary>Amendment history</summary>
-
-- Board: this definition was inserted, and the definition Board or Education Board was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**Bylaws**
-
-<details><summary>Amendment history</summary>
-
-- Bylaws: this definition was repealed, as from 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**Central Advisory Committee**
-
-<details><summary>Amendment history</summary>
-
-- Central Advisory Committee: this definition was repealed, as from 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
+**board** means a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **Chief Review Officer** means the chief executive of the Education Review Office
 
-<details><summary>Amendment history</summary>
+**community college** means an educational institution established under [Part 3](#DLM357828) to provide continuing education and related advisory and guidance services, and other educational services designed to meet the particular circumstances of the local community
 
-- Chief Review Officer: definition inserted, as from 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+**composite school** means a State school that provides primary education and secondary education
 
-</details>
-
-**Committee** or **School Committee**
-
-<details><summary>Amendment history</summary>
-
-- Committee or School Committee: this definition was repealed, as from 18 May 1989, by section 24(1) of 1989 No 3.
-
-</details>
-
-**Community college** means an educational institution established under [Part 3](#DLM357828) to provide continuing education and related advisory and guidance services, and other educational services designed to meet the particular circumstances of the local community
-
-<details><summary>Amendment history</summary>
-
-- Community college: this definition was inserted by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974.
-
-</details>
-
-**Composite school** means a State school that provides primary education and secondary education
-
-<details><summary>Amendment history</summary>
-
-- Composite school: this definition was inserted by section 2(1) of 1976 No 42.
-
-</details>
-
-**continuation education**
-
-<details><summary>Amendment history</summary>
-
-- Continuation education: this definition was repealed by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974.
-
-</details>
-
-**continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a University or University College of Agriculture or college of education
-
-<details><summary>Amendment history</summary>
-
-- Continuing education: this definition was inserted by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974.
-
-</details>
+**continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a university or university college of agriculture or teachers college
 
 **contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
 
-**Correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
-
-<details><summary>Amendment history</summary>
-
-- Correspondence school or correspondence classes: this definition was amended by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of 1982 No 155.
-
-</details>
+**correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
 
 **Department** means the Ministry of Education
 
-<details><summary>Amendment history</summary>
-
-- Department: this definition was substituted, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
-
-</details>
-
 **Director-General** means the chief executive of the Ministry of Education
-
-<details><summary>Amendment history</summary>
-
-- Director-General: this definition was substituted, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
-
-</details>
 
 **Disciplinary Board** means the Teachers' Disciplinary Board established by [section 158A](#DLM358655)
 
-<details><summary>Amendment history</summary>
-
-- Disciplinary Board: this definition was inserted by section 26(1) of 1987 No 177 as follows after the definition of Director-General.
-
-</details>
-
 **disciplinary offence** means a disciplinary offence specified in [section 158(1)](#DLM358653)
-
-<details><summary>Amendment history</summary>
-
-- Disciplinary offence: this definition was inserted by section 26(1) of 1987 No 177 as follows after the definition of Director-General.
-
-</details>
-
-**district** or **education district**
-
-<details><summary>Amendment history</summary>
-
-- District or education district: this definition was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**district high school**
-
-<details><summary>Amendment history</summary>
-
-- District high school: this definition was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
 
 **domestic student**, at any time, means a person who is then—
 
@@ -183,66 +79,17 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 - (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
 - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
-**Education Authority** means a body that is an Education Board, the governing body of a secondary school, technical institute, or community college, a Secondary Schools Council, a college of education council, or a body declared to be an Education Authority by the Governor-General by Order in Council
-
-<details><summary>Amendment history</summary>
-
-- Education Authority: this definition was inserted by section 7(2) of 1981 No 124, sections 9(2) and section 26(1) of 1987 No 177.
-
-</details>
+**education authority** means a body that is an education board, the governing body of a secondary school, technical institute, or community college, a secondary schools council, a teachers college council, or a body declared to be an education authority by the Governor-General by Order in Council
 
 **education centre** means an education centre established under [section 107A(1)](#DLM358193)
 
-<details><summary>Amendment history</summary>
-
-- Education centre: this definition was inserted by section 7(2) of 1981 No 124, sections 9(2) and section 26(1) of 1987 No 177.
-
-</details>
-
 **education centre council** means an education centre council constituted under [section 107B(2)](#DLM358193)
 
-<details><summary>Amendment history</summary>
-
-- Education centre council: this definition was inserted by section 7(2) of 1981 No 124, sections 9(2) and section 26(1) of 1987 No 177.
-
-</details>
-
-**employing authority**, in relation to any teacher, means the Education Board, Board of Governors, or other body or person, that controls the kindergarten, school, institute, or college, in which the teacher is employed
-
-<details><summary>Amendment history</summary>
-
-- Employing authority: this definition was inserted by section 7(2) of 1981 No 124, sections 9(2) and section 26(1) of 1987 No 177.
-
-</details>
+**employing authority**, in relation to any teacher, means the education board, board of governors, or other body or person, that controls the kindergarten, school, institute, or college, in which the teacher is employed
 
 **foreign student**, at any time, means a person who is not then a domestic student
 
-<details><summary>Amendment history</summary>
-
-- Foreign student: this definition was inserted, as from 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Act 1989 (1989 No 156).
-- Foreign student: this definition was substituted, as from 23 July 1990, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Act 1990 (1990 No 60).
-
-</details>
-
 **former Education Act** means the Education Act 1914 and its amendments, or any Act thereby repealed, or any Act or Ordinance repealed by any such last-mentioned Act or by any former Education Act
-
-**former Teachers Register**
-
-**further education**
-
-<details><summary>Amendment history</summary>
-
-- Further education: this definition was repealed by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974.
-
-</details>
-
-**householder**
-
-<details><summary>Amendment history</summary>
-
-- Householder: this definition was repealed, as from 18 May 1989 by section 24(1) of 1989 No 3.
-
-</details>
 
 **intermediate department** means a department or division, attached to a secondary school or a district high school, to which are admitted, from 1 or more State primary schools, pupils who belong to the senior division
 
@@ -254,33 +101,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 **kindergarten trainee** means any person attending a kindergarten training centre for the purpose of being trained as a kindergarten teacher
 
-**Maori**
-
-<details><summary>Amendment history</summary>
-
-- Maori: this definition was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**Maori school**
-
-<details><summary>Amendment history</summary>
-
-- Maori school: this definition was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
 **Minister** means the Minister of Education
 
 **parent**, in relation to any child, includes the child's guardian, and the householder in whose family the child resides
 
 **playcentre** means a school or institution providing pre-school education and recognised as a playcentre in accordance with regulations made under this Act
-
-<details><summary>Amendment history</summary>
-
-- Playcentre: this definition was inserted by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974.
-
-</details>
 
 **pre-school education** means education for children under the age of 5 years
 
@@ -290,75 +115,25 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 **primary school** means a school providing a 6-year course, or an 8-year course, for pupils entering the school between the ages of 5 and 7 years; and includes such a school which in special circumstances approved by the Director-General also provides continuing education
 
-<details><summary>Amendment history</summary>
-
-- Primary school: this definition was substituted by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974.
-
-</details>
-
-**private school** means any private school where there are more than 8 children over 5 years of age receiving instruction
-
-**private primary school** means any private school where there are enrolled for the purpose of receiving primary education more than 8 children of school age
-
-**private secondary school** means any private school where more than 8 pupils are enrolled for the purpose of receiving secondary education
-
 **property** means real and personal property of every description
 
 **public conveyance** includes any transport approved by the Director-General, whether by railway, bus, ferry, or other means of conveyance, available to children for the purpose of attending school
 
 **public notice** means a notice published in some newspaper circulating in the district, and **publicly notified** means notified by means of a public notice
 
-**registered school** means a school established under [Part 3](#DLM357828) of this Act, or a school registered in accordance with [section 186](#DLM358887)
+**registered school** means a school established under [Part 3](#DLM357828), or a school registered in accordance with [section 186](#DLM358887)
 
 **review officer** means an employee of the Education Review Office, and includes the Chief Review Officer
 
-<details><summary>Amendment history</summary>
+**salary order** means any decision fixing any salary or salaries in the education service
 
-- Review officer: this definition was inserted by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156.
+**school age**, in relation to any child, means any age between the age of 5 years and the age of 15 years or any earlier age at which the child ceases to be required to have his name enrolled on the register of a school in accordance with [Part 4](#DLM358204); or, in the case of any child who is deemed by the Director-General (after special examination by a medical officer or other officer appointed for the purpose) to require special tuition, between such ages as the Director-General may from time to time determine, but in no case shall any person who has attained the age of 21 years be deemed to be of school age
 
-</details>
+**school year** means the period of 12 months ending with 27 January in any year
 
-**salary order** means any decision fixing any salary or salaries in the Education service
-
-<details><summary>Amendment history</summary>
-
-- Salary order: this definition was substituted, as from 1 April 1988 by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-
-</details>
-
-**school age**, in relation to any child, means any age between the age of 5 years and the age of 15 years or any earlier age at which the child ceases to be required to have his name enrolled on the register of a school in accordance with [Part 4](#DLM358204) of this Act; or, in the case of any child who is deemed by the Director-General (after special examination by a medical officer or other officer appointed for the purpose) to require special tuition, between such ages as the Director-General may from time to time determine, but in no case shall any person who has attained the age of 21 years be deemed to be of school age
-
-**school district**
-
-<details><summary>Amendment history</summary>
-
-- School district: this definition was repealed, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-**school year** means the period of 12 months ending with the 27th day of January in any year
-
-<details><summary>Amendment history</summary>
-
-- School year: this definition was amended, as from 6 December 1983, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) Education Amendment Act 1983 (1983 No 57) by substituting the expression “27th” for the expression “31st”.
-
-</details>
-
-**secondary education** means full-time education for pupils in a secondary school or department or in a private secondary school
-
-<details><summary>Amendment history</summary>
-
-- Secondary education: this definition was amended by section 2 Education Amendment Act 1967 by inserting the words “or in a private secondary school”.
-
-</details>
+**secondary education** means full-time education for pupils in a secondary school or department or in a secondary private school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **secondary school or department** means a school or department established, or deemed to have been established, as a secondary school under [Part 3](#DLM357828), and providing full-time and part-time courses beyond the primary school course, and also, in circumstances approved by the Director-General, continuing education and related guidance services
-
-<details><summary>Amendment history</summary>
-
-- Secondary school or department: this definition was substituted by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974.
-
-</details>
 
 **secondary teacher** means a teacher classified in accordance with regulations made under this Act as a secondary teacher
 
@@ -368,75 +143,22 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 **special education** means education for children who, because of physical or mental handicap or of some educational difficulty, require educational treatment beyond that normally obtained in an ordinary class in a school providing primary, secondary, or continuing education
 
-<details><summary>Amendment history</summary>
+**State primary school** means any school providing primary education established under [Part 3](#DLM357828) by an education board; and includes any intermediate school or district high school subject to the control and management of an education board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
 
-- Special education: this definition was amended by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974 by substituting the words “further education” for the words “continuing education”.
-
-</details>
-
-**State primary school** means any school providing primary education established under [Part 3](#DLM357828) by an Education Board; and includes any intermediate school or district high school subject to the control and management of an Education Board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
-
-<details><summary>Amendment history</summary>
-
-- State primary school: this definition was amended, as from 3 September 1979, by section 2(2)(b) of 1977 No 91.
-
-</details>
-
-**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a college of education, or in a secondary school, or technical institute, or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in [sections 157 to 161B](#DLM358650), includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a college of education
-
-<details><summary>Amendment history</summary>
-
-- Teacher: this definition was amended by [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974 by inserting the words “or community college”.
-- Teacher: this definition was further amended, as from 20 July 1987, by section 26(2) Education Amendment Act (No 2) 1987 (1987 No 177) by inserting the words “and, in sections 157 to 161B of this Act, includes a kindergarten teacher”.
-
-</details>
+**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a teachers college, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in [sections 157 to 161B](#DLM358650), includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a teachers college
 
 **teacher appointed by the Director-General** means a teacher placed under the control of the Director-General by an Order in Council made under [section 164](#DLM358682)
 
-<details><summary>Amendment history</summary>
-
-- Teacher appointed by the Director-General: this definition was substituted, as from 1 April 1988 by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of 1988 No 20.
-
-</details>
-
-**Teachers Register**
-
-<details><summary>Amendment history</summary>
-
-- Teachers Register: this definition was repealed by section 26(1) of 1987 No 177 and, as from 1 October 1989 by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Education Act 1989 (1989 No 80).
-
-</details>
-
-**technical education**
-
-<details><summary>Amendment history</summary>
-
-- Technical education: this definition was repealed by [section 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974.
-
-</details>
-
-**technical institute** means an educational institution established, or deemed to have been established, as a technical institute under [Part 3](#DLM357828), and providing continuing education and related advisory and guidance services; and includes any correspondence school so far as it is deemed to be a technical institute within the meaning of that Part of this Act
-
-<details><summary>Amendment history</summary>
-
-- Technical institute: this definition was substituted by [section 2(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974.
-
-</details>
+**technical institute** means an educational institution established, or deemed to have been established, as a technical institute under [Part 3](#DLM357828), and providing continuing education and related advisory and guidance services; and includes any correspondence school so far as it is deemed to be a technical institute within the meaning of that Part
 
 **working day** means a working day within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
-
-<details><summary>Amendment history</summary>
-
-- Working day: this definition was inserted by section 26(1) of 1987 No 177.
-
-</details>
 
 (1A) Except as provided in subsection (1), in this Act, unless the context otherwise requires, words and expressions defined in the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) shall have the meanings so defined.
 
 (2) Unless the context otherwise requires, every reference in any other enactment or document existing at the commencement of this Act to—
 
 - (a) the Director of Education shall be read as a reference to the Director-General of Education:
-- (b) a public school shall be read as a reference to a State primary school subject to the control and management of an Education Board:
+- (b) a public school shall be read as a reference to a State primary school subject to the control and management of an education board:
 - (c) a technical school, technical high school, or combined school shall be read as a reference to a secondary school:
 - (d) a teachers training college shall be read as a reference to a teachers college.
 
@@ -444,8 +166,56 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **appointments committee**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **board**: inserted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **board** or **education board**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **bylaws**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **Central Advisory Committee**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **Chief Review Officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **committee** or **school committee**: repealed, on 18 May 1989, by section 24(1) of the School Trustees Act 1989 (1989 No 3).
+- Section 2(1) **community college**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **composite school**: inserted, on 1 November 1976, by section 2(1) of the Education Amendment Act 1976 (1976 No 42).
+- Section 2(1) **continuation education**: repealed, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **continuing education**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **correspondence school** or **correspondence classes**: amended, on 16 December 1982, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of the Education Amendment Act (No 2) 1982 (1982 No 155).
+- Section 2(1) **Department**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **Director-General**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **Disciplinary Board**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **disciplinary offence**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **district** or **education district**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **district high school**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Subsection (1A) was inserted, as from 16/8/76, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975.
+- Section 2(1) **education authority**: inserted, on 23 October 1981, by section 7(2) of the Education Amendment Act 1981 (1981 No 124).
+- Section 2(1) **education centre**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **education centre council**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **employing authority**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **foreign student**: substituted, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **further education**: repealed, on 8 November 1974, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **householder**: repealed, on 18 May 1989, by section 24(1) of the School Trustees Act 1989 (1989 No 3).
+- Section 2(1) **Maori**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **Maori school**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **playcentre**: inserted, on 8 November 1974, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **primary school**: substituted, on 8 November 1974, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **private primary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **private school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **private secondary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **review officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **salary order**: substituted, on 1 April 1988, by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) **school district**: repealed, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 2(1) **school year**: amended, on 6 December 1983, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
+- Section 2(1) **secondary education**: amended, on 21 December 2010, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) **secondary education**: amended, on 24 November 1967, by section 2 of the Education Amendment Act 1967 (1967 No 136).
+- Section 2(1) **secondary school or department**: substituted, on 8 November 1974, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **special education**: amended, on 8 November 1974, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **State primary school**: amended, on 3 September 1979, by section 2(2)(b) of the Education Amendment Act 1977 (1977 No 91).
+- Section 2(1) **teacher**: amended, on 20 July 1987, by section 26(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **teacher**: amended, on 8 November 1974, by [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **teacher appointed by the Director-General**: substituted, on 1 April 1988, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) **Teachers Register**: repealed, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1) **technical education**: repealed, on 8 November 1974, by [section 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **technical institute**: substituted, on 8 November 1974, by [section 2(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **working day**: added, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 2(1A): inserted, on 16 August 1976, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
 
 </details>
 
@@ -455,11 +225,17 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Parts 1 and 2 (comprising sections 3 to 69B) were repealed, as from 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Part 1: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 ### Department of Education
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM357227"></a>
 
@@ -467,7 +243,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 3: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -479,7 +255,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 4: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -491,7 +267,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Parts 1 and 2 (comprising sections 3 to 69B) were repealed, as from 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 4A: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -503,7 +279,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 5: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -515,7 +291,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 6: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -527,7 +303,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 7: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -535,11 +311,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357241"></a>
 
-#### 8 Delegation of Director Generals powers
+#### 8 Delegation of Director-General's powers
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 8: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -551,7 +327,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Parts 1 and 2 (comprising sections 3 to 69B) were repealed, as from 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 8A: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -559,12 +335,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357246"></a>
 
-#### 9 Money to be appropriated by Parliament
+#### 9 Expenses of administration be appropriated by Parliament
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was repealed, as from 1 October 1989 by section [142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
-- Sections 9, 9AA, 9AB, and 9AC were to be inserted on a date to be appointed by Order in Council by section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) and were repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80). Note that section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) was formally repealed by section 142(3) but there has been no formal repeal of sections 9AA, 9AB and 9AC in the principal Act.
+- Section 9: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -576,46 +351,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 9A was inserted, as from 14 December 1979, by section 9(1) Education Amendment Act 1979 (1979 No 148), and repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM357251"></a>
-
-#### 9AA Grants to controlling authorities
-
-<details><summary>Amendment history</summary>
-
-- Sections 9AA, 9AB, and 9AC were to be inserted on a date to be appointed by Order in Council by section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) and were repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Note that section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) was formally repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) but there has been no formal repeal of sections 9AA, 9AB and 9AC in the principal Act.
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM357254"></a>
-
-#### 9AB Expenditure not otherwise authorised
-
-<details><summary>Amendment history</summary>
-
-- Sections 9AA, 9AB, and 9AC were to be inserted on a date to be appointed by Order in Council by section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) and were repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Note that section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) was formally repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) but there has been no formal repeal of sections 9AA, 9AB and 9AC in the principal Act.
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM357257"></a>
-
-#### 9AC Borrowing powers
-
-<details><summary>Amendment history</summary>
-
-- Sections 9AA, 9AB, and 9AC were to be inserted on a date to be appointed by Order in Council by section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) and were repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Note that section 2(1) Education Amendment Act (No 2) 1987 (1987 No 177) was formally repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) but there has been no formal repeal of sections 9AA, 9AB and 9AC in the principal Act.
+- Section 9A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -625,23 +361,27 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 ## Part 2 Local administration
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 ### Education districts
 
 <details><summary>Amendment history</summary>
 
-- Parts 1 and 2 (comprising sections 3 to 69B) were repealed, as from 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 <a id="DLM357263"></a>
 
-#### 10
+#### 10 Education districts
 
 <details><summary>Amendment history</summary>
 
-- Sections 10 to 19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 10: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -649,13 +389,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357267"></a>
 
-#### 11
+#### 11 Education Districts Boundaries Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 11: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -663,13 +401,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357271"></a>
 
-#### 12
+#### 12 Constitution of new education districts
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 12: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -677,13 +413,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357275"></a>
 
-#### 13
+#### 13 Alteration of boundaries of education districts
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 13: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -691,27 +425,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357279"></a>
 
-#### 14
+#### 14 Division of districts into wards
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 14: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357283"></a>
-
-#### 15
+### Education boards
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
+<a id="DLM357283"></a>
+
+#### 15 Constitution of education boards
+
+<details><summary>Amendment history</summary>
+
+- Section 15: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -719,13 +457,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357287"></a>
 
-#### 16
+#### 16 Appointment of Commission to act as education board of new district
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 16: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -733,13 +469,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357291"></a>
 
-#### 17
+#### 17 Qualification of members of board
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 17: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -747,13 +481,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357295"></a>
 
-#### 18
+#### 18 Disqualification of members of boards
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 18: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -761,13 +493,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357299"></a>
 
-#### 19
+#### 19 Extraordinary vacancies on boards
 
 <details><summary>Amendment history</summary>
 
-- Sections 10–19 were repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 19: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -775,11 +505,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357303"></a>
 
-#### 20 Acts of Board not to be Questioned for informality, etc.
+#### 20 Acts of board not to be questioned for informality, etc
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 20: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -787,13 +517,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357305"></a>
 
-#### 21
+#### 21 Boards incorporated
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80 and section 2(2)(a) of 1990 No 118.
-- New section 67SA REFER: section 17(1) of 1989 and section 50(4) of 1990 No 60. A new section 67SA was inserted by the former and repealed by the latter.
-- New section 67T REFER: section 9 of 1983 No 57 and section 2(2)(a) of 1990 No 118. A new section 67T was inserted by the former and repealed by the latter.
+- Section 21: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -801,11 +529,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357309"></a>
 
-#### 22 Board may appoint officers
+#### 22 Board employees
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was repealed, as from 23 October 1981, by section 7(3)(a) Education Amendment Act 1981 (1981 No 124).
+- Section 22: repealed, on 23 October 1981, by section 7(3)(a) of the Education Amendment Act 1981 (1981 No 124).
 
 </details>
 
@@ -813,11 +541,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357316"></a>
 
-#### 23
+#### 23 Meetings of boards
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 23: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -825,11 +553,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357318"></a>
 
-#### 24
+#### 24 Annual allowances to chairmen of education boards
 
 <details><summary>Amendment history</summary>
 
-- Section 24 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 24: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989. (1989 No 80).
 
 </details>
 
@@ -837,11 +565,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357320"></a>
 
-#### 25
+#### 25 Refund of members' travelling expenses
 
 <details><summary>Amendment history</summary>
 
-- Section 25 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 25: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -849,11 +577,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357322"></a>
 
-#### 26
+#### 26 General powers and duties of board
 
 <details><summary>Amendment history</summary>
 
-- Section 26 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 26: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -861,11 +589,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357324"></a>
 
-#### 27
+#### 27 Borrowing powers of education boards
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 27: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -873,11 +601,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357326"></a>
 
-#### 28
+#### 28 Board may insure members and pay subscriptions to Education Boards' Association
 
 <details><summary>Amendment history</summary>
 
-- Section 28 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 28: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -885,23 +613,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357328"></a>
 
-#### 29
+#### 29 Board may establish special committees
 
 <details><summary>Amendment history</summary>
 
-- Section 29 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 29: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357330"></a>
-
-#### 30
+### Accounts of boards
 
 <details><summary>Amendment history</summary>
 
-- Section 30 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
+<a id="DLM357330"></a>
+
+#### 30 Board fund
+
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -909,11 +645,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357332"></a>
 
-#### 31
+#### 31 Education Board Account
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 31: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -921,11 +657,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357334"></a>
 
-#### 32
+#### 32 Board may establish imprest accounts
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 32: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -933,11 +669,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357336"></a>
 
-#### 33
+#### 33 Procedure for payment by education boards of salaries and allowances to teachers
 
 <details><summary>Amendment history</summary>
 
-- Section 33 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 33: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -945,11 +681,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357338"></a>
 
-#### 34
+#### 34 Disposal of funds of board
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 34: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -957,11 +693,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357340"></a>
 
-#### 35
+#### 35 Accounts to be kept
 
 <details><summary>Amendment history</summary>
 
-- Section 35 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 35: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -969,11 +705,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357342"></a>
 
-#### 36
+#### 36 Board to forward annual report to Minister
 
 <details><summary>Amendment history</summary>
 
-- Section 36 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 36: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -981,23 +717,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357344"></a>
 
-#### 37
+#### 37 Unauthorised expenditure of education boards
 
 <details><summary>Amendment history</summary>
 
-- Section 37 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 37: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357346"></a>
-
-#### 38
+### School committees
 
 <details><summary>Amendment history</summary>
 
-- Section 38 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
+<a id="DLM357346"></a>
+
+#### 38 School districts
+
+<details><summary>Amendment history</summary>
+
+- Section 38: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1005,11 +749,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357348"></a>
 
-#### 39
+#### 39 School committees
 
 <details><summary>Amendment history</summary>
 
-- Section 39 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 39: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1017,11 +761,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357350"></a>
 
-#### 40
+#### 40 School committees of normal schools
 
 <details><summary>Amendment history</summary>
 
-- Section 40 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 40: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1029,11 +773,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357352"></a>
 
-#### 41
+#### 41 Committees for intermediate schools
 
 <details><summary>Amendment history</summary>
 
-- Section 41 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 41: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1041,11 +785,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357354"></a>
 
-#### 42
+#### 42 Qualification of members of school committees
 
 <details><summary>Amendment history</summary>
 
-- Section 42 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 42: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1053,11 +797,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357356"></a>
 
-#### 43
+#### 43 Meetings of committees
 
 <details><summary>Amendment history</summary>
 
-- Section 43 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 43: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1065,11 +809,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357358"></a>
 
-#### 44
+#### 44 Committee failing to meet to cease to exist
 
 <details><summary>Amendment history</summary>
 
-- Section 44 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 44: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1077,11 +821,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357360"></a>
 
-#### 45
+#### 45 Appearance in legal proceedings
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 45: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1089,11 +833,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357362"></a>
 
-#### 46
+#### 46 Committee to have management of schools, etc
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 46: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1101,11 +845,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357364"></a>
 
-#### 47
+#### 47 School fund and property
 
 <details><summary>Amendment history</summary>
 
-- Section 47 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 47: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1113,11 +857,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357366"></a>
 
-#### 48
+#### 48 Audit of committee's accounts
 
 <details><summary>Amendment history</summary>
 
-- Section 48 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 48: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1125,11 +869,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357368"></a>
 
-#### 49
+#### 49 Committee to forward annual report to board
 
 <details><summary>Amendment history</summary>
 
-- Section 49 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 49: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1137,23 +881,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357370"></a>
 
-#### 49A
+#### 49A Board of studies
 
 <details><summary>Amendment history</summary>
 
-- Section 49A was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 49A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357373"></a>
-
-#### 50
+### Governing bodies of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 50 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
+<a id="DLM357373"></a>
+
+#### 50 Governing bodies of certain secondary schools
+
+<details><summary>Amendment history</summary>
+
+- Section 50: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1161,11 +913,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357375"></a>
 
-#### 51
+#### 51 Governing bodies of other secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 51 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 51: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1173,11 +925,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357377"></a>
 
-#### 51A
+#### 51A Teachers' representatives on boards of governors
 
 <details><summary>Amendment history</summary>
 
-- Section 51A was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 51A: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1185,11 +937,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357380"></a>
 
-#### 51B
+#### 51B Representatives of proprietors of integrated schools on controlling authorities
 
 <details><summary>Amendment history</summary>
 
-- Section 51B was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 51B: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1197,11 +949,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357383"></a>
 
-#### 51C
+#### 51C Qualification of members of secondary school board
 
 <details><summary>Amendment history</summary>
 
-- Section 51C was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 51C: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1209,11 +961,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357386"></a>
 
-#### 52
+#### 52 Appointment and election of members
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 52: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1221,11 +973,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357388"></a>
 
-#### 53
+#### 53 Certain secondary schools not placed under separate boards of governors
 
 <details><summary>Amendment history</summary>
 
-- Section 53 was repealed by section [142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 53: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1233,11 +985,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357390"></a>
 
-#### 54
+#### 54 Change in control of secondary schools to provide separate boards of governors
 
 <details><summary>Amendment history</summary>
 
-- Section 54 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 54: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1245,11 +997,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357392"></a>
 
-#### 55
+#### 55 Vesting of assets on change in control
 
 <details><summary>Amendment history</summary>
 
-- Section 55 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 55: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1257,11 +1009,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357394"></a>
 
-#### 56
+#### 56 Governing bodies of secondary schools incorporated
 
 <details><summary>Amendment history</summary>
 
-- Section 56 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 56: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1269,11 +1021,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357396"></a>
 
-#### 57
+#### 57 Control of groups of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 57 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 57: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1281,11 +1033,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357398"></a>
 
-#### 57A
+#### 57A Minister may require secondary schools council to undertake control of secondary school
 
 <details><summary>Amendment history</summary>
 
-- Section 57A was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 57A: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1293,11 +1045,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357501"></a>
 
-#### 58
+#### 58 Control and management of district high schools
 
 <details><summary>Amendment history</summary>
 
-- Section 58 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 58: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -1305,11 +1057,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357503"></a>
 
-#### 59
+#### 59 Control of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 59 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 59: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1317,11 +1069,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357505"></a>
 
-#### 60
+#### 60 Insurance of members of governing body and refund of members' travelling expenses
 
 <details><summary>Amendment history</summary>
 
-- Section 60 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 60: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1329,11 +1081,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357507"></a>
 
-#### 60A
+#### 60A Remuneration and conditions of employment of staff of governing body
 
 <details><summary>Amendment history</summary>
 
-- Section 60A was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 60A: repealed, on 23 October 1981, by section 7(3)(a) of the Education Amendment Act 1981 (1981 No 124).
 
 </details>
 
@@ -1341,11 +1093,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357510"></a>
 
-#### 61
+#### 61 General powers of governing bodies of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 61 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 61: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1353,11 +1105,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357512"></a>
 
-#### 61A
+#### 61A Governing bodies of secondary schools may appoint special committees
 
 <details><summary>Amendment history</summary>
 
-- Section 61A was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 61A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1365,11 +1117,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357514"></a>
 
-#### 62
+#### 62 General borrowing powers of governing bodies of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 62 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 62: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1377,11 +1129,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357516"></a>
 
-#### 63
+#### 63 Accounts and audit
 
 <details><summary>Amendment history</summary>
 
-- Section 63 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 63: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1389,11 +1141,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357518"></a>
 
-#### 64
+#### 64 Annual reports as to secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 64 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 64: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1401,11 +1153,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357520"></a>
 
-#### 65
+#### 65 Grants to governing bodies of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 65 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 65: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1413,11 +1165,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357522"></a>
 
-#### 66
+#### 66 General expenses
 
 <details><summary>Amendment history</summary>
 
-- Section 66 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 66: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -1425,23 +1177,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357524"></a>
 
-#### 67
+#### 67 Unauthorised expenditure of governing bodies of secondary schools
 
 <details><summary>Amendment history</summary>
 
-- Section 67 was repealed by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 67: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357526"></a>
-
-#### 67A
+### Teachers college councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67A was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Heading: repealed, on 1 January 1991, pursuant to section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
+
+</details>
+
+<a id="DLM357526"></a>
+
+#### 67A Interpretation of term council
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1449,11 +1209,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357529"></a>
 
-#### 67B
+#### 67B Teachers colleges to be controlled by councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67B was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67B: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1461,11 +1221,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357532"></a>
 
-#### 67C
+#### 67C Councils to be bodies corporate
 
 <details><summary>Amendment history</summary>
 
-- Section 67C was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67C: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1473,11 +1233,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357535"></a>
 
-#### 67D
+#### 67D Transfer of control of teachers college from one council to another
 
 <details><summary>Amendment history</summary>
 
-- Section 67D was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67D: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1485,11 +1245,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357538"></a>
 
-#### 67E
+#### 67E Membership of teachers college councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67E was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67E: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1497,11 +1257,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357541"></a>
 
-#### 67F
+#### 67F Incapacity for appointment
 
 <details><summary>Amendment history</summary>
 
-- Section 67F was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67F: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1509,11 +1269,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357544"></a>
 
-#### 67G
+#### 67G Extraordinary vacancies on councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67G was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67G: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1521,11 +1281,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357547"></a>
 
-#### 67H
+#### 67H Terms of office of members
 
 <details><summary>Amendment history</summary>
 
-- Section 67H was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67H: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1533,11 +1293,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357550"></a>
 
-#### 67I
+#### 67I Power of councils unaffected
 
 <details><summary>Amendment history</summary>
 
-- Section 67I was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67I: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1545,11 +1305,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357553"></a>
 
-#### 67J
+#### 67J General powers of teachers college councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67J was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67J: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1557,11 +1317,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357556"></a>
 
-#### 67K
+#### 67K Certain councils may establish committees of members including representatives
 
 <details><summary>Amendment history</summary>
 
-- Section 67K was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67K: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1569,11 +1329,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357559"></a>
 
-#### 67L
+#### 67L Councils may establish special committees
 
 <details><summary>Amendment history</summary>
 
-- Section 67L was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67L: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1581,11 +1341,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357562"></a>
 
-#### 67M
+#### 67M General borrowing powers of councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67M was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67M: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1593,11 +1353,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357565"></a>
 
-#### 67N
+#### 67N Travelling allowances and expenses
 
 <details><summary>Amendment history</summary>
 
-- Section 67N was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67N: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1605,11 +1365,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357568"></a>
 
-#### 67O
+#### 67O Keeping and auditing accounts
 
 <details><summary>Amendment history</summary>
 
-- Section 67O was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67O: repealed, 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1617,11 +1377,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357571"></a>
 
-#### 67P
+#### 67P Grants to councils of teachers colleges
 
 <details><summary>Amendment history</summary>
 
-- Section 67P was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67P: repealed, on 1 January 1990, by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -1629,11 +1389,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357574"></a>
 
-#### 67Q
+#### 67Q Unauthorised expenditure of councils
 
 <details><summary>Amendment history</summary>
 
-- Section 67Q was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67Q: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1641,11 +1401,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357577"></a>
 
-#### 67R
+#### 67R Fees payable to associations of students
 
 <details><summary>Amendment history</summary>
 
-- Section 67R was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67R: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1653,11 +1413,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357580"></a>
 
-#### 67S
+#### 67S Regulations
 
 <details><summary>Amendment history</summary>
 
-- Section 67S was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67S: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1665,11 +1425,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357583"></a>
 
-#### 67SA
+#### 67SA Fees for domestic teachers college students
 
 <details><summary>Amendment history</summary>
 
-- Section 67SA was repealed by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990.
+- Section 67SA: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1677,23 +1437,31 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357586"></a>
 
-#### 67T
+#### 67T Appeals against selection in certain cases
 
 <details><summary>Amendment history</summary>
 
-- Section 67T was repealed by section 2(2)(a) Education Amendment Act (No 2) 1990.
+- Section 67T: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM357589"></a>
-
-#### 68
+### Governing bodies of technical institutes
 
 <details><summary>Amendment history</summary>
 
-- Section 68 was repealed by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Amendment Act (No 2) 1990.
+- Heading: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
+<a id="DLM357589"></a>
+
+#### 68 Governing bodies of certain technical institutes
+
+<details><summary>Amendment history</summary>
+
+- Section 68: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1701,23 +1469,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357591"></a>
 
-#### 69
+#### 69 Technical institutes and community colleges to be placed under boards of governors
 
 <details><summary>Amendment history</summary>
 
-- Section 69 was repealed by section 2(2)(a) of 1990 No 118.
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM357593"></a>
-
-#### 69A
-
-<details><summary>Amendment history</summary>
-
-- Section 69A was repealed by section 2(2)(a) of 1990 No 118.
+- Section 69: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1725,11 +1481,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357595"></a>
 
-#### 69AA Sections to apply to *polytechnics*
+#### 69AA Sections to apply to technical institutes and community colleges
 
 <details><summary>Amendment history</summary>
 
-- Note: the word “polytechnic” (indicated in italics) in the bold heading to section 69AA has been altered without specific authority. *See* [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of 1990 No 60 as to the establishment of tertiary institutions.
+- Section 69AA: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1741,7 +1497,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AB: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1753,7 +1509,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AC: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1765,7 +1521,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AD: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1777,7 +1533,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AE: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1789,7 +1545,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991, by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AF: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1801,7 +1557,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AG-69AH were repealed, as from 1 January 1989 by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 69AG: repealed, on 1 January 1990, by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -1813,7 +1569,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AG-69AH were repealed, as from 1 January 1989 by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 69AH: repealed, on 1 January 1990, by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -1825,7 +1581,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AI: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1837,7 +1593,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AJ: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1849,7 +1605,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AK: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1861,7 +1617,19 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 69AA-69AL were inserted, as from 20 July 1987 by section 7(1) Education Amendment Act (No 2) 1987 (1987 No 177), and repealed, as from 1 January 1991 by section 2(2)(i) Education Amendment Act (No 2) 1990.
+- Section 69AL: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM357593"></a>
+
+#### 69A Fees payable to associations of students
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: repealed, on 1 January 1991, by section 2(2)(a) of the Education Amendment Act (No 2) 1990 (1990 No 118).
 
 </details>
 
@@ -1873,7 +1641,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Parts 1 and 2 (comprising sections 3 to 69B) were repealed, as from 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 69B: repealed, on 17 May 2006, by [section 61(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -1885,13 +1653,19 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 ### Pre-school education
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 May 2006, pursuant to [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 <a id="DLM357830"></a>
 
 #### 70 Provision of pre-school education
 
 <details><summary>Amendment history</summary>
 
-- Section 70 was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 70: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -1903,7 +1677,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 70A was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 70A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1915,7 +1689,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 70B was inserted, as from 23 October 1981 by section 4 Education Amendment Act 1981 (1981 No 124), and repealed, as from 1 February 1991 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 70B: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1927,7 +1701,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 70C - 70E were inserted, as from 1 July 1986 by section 2(1) Education Amendment Act 1986 (1986 No 28), and repealed, as from 1 February 1991 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 70C: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1935,11 +1709,11 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM357844"></a>
 
-#### 70D Child care premises, etc.
+#### 70D Child care premises, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 70C - 70E were inserted, as from 1 July 1986 by section 2(1) Education Amendment Act 1986 (1986 No 28), and repealed, as from 1 February 1991 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 70D: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1951,7 +1725,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Sections 70C - 70E were inserted, as from 1 July 1986 by section 2(1) Education Amendment Act 1986 (1986 No 28), and repealed, as from 1 February 1991 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 70E: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -1965,7 +1739,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 71 was repealed, as from 1 January 1990 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 71: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -1977,7 +1751,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 72 was repealed, as from 1 January 1990 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 72: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -1989,7 +1763,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 73 was repealed, as from 1 January 1990 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 73: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2001,7 +1775,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 74 was repealed, as from 1 January 1990 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 74: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2011,13 +1785,13 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 75 Organisation and conduct of State primary schools and intermediate departments of secondary schools
 
-1914 No 56 s 56
-
 <details><summary>Amendment history</summary>
 
-- Section 75 was repealed, as from 19 December 1998, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
+- Section 75: repealed, on 19 December 1998, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM357864"></a>
 
@@ -2025,7 +1799,7 @@ Be it enacted by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
-- Section 76 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Education Act 1989 (1989 No 80).
+- Section 76: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2040,13 +1814,14 @@ Except to the extent that—
 - (a) a school term commences on any day other than a Monday or ends with any day other than a Friday; or
 - (b) a school is lawfully closed pursuant to [section 129C](#DLM358281),—
 
-every State primary school shall be kept open 5 days in each week for at least 4 hours each day, of which hours 2 in the morning and 2 in the afternoon shall be and the teaching shall be entirely of a secular character.
+every State primary school shall be kept open 5 days in each week for at least 4 hours each day, of which hours 2 in the morning and 2 in the afternoon shall be; and the teaching shall be entirely of a secular character.
 
 1914 No 56 s 56(4)
 
 <details><summary>Amendment history</summary>
 
-- Section 77 was amended by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of 1982 No 155 and [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of 1993 No 51.
+- Section 77: amended, on 25 June 1993, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 77: amended, on 16 December 1982, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of the Education Amendment Act (No 2) 1982 (1982 No 155).
 
 </details>
 
@@ -2054,23 +1829,29 @@ every State primary school shall be kept open 5 days in each week for at least 4
 
 #### 78 Religious instruction and observances in State primary schools
 
-Notwithstanding anything to the contrary in [section 77](#DLM357866), if the School Committee for the school district in which the school is situated, after consultation with the Principal, so determines, any class or classes at the school, or the school as a whole, may be closed at any time or times of the school day for any period or periods exceeding in the aggregate neither 60 minutes in any week nor 20 hours in any school year, for any class, for the purposes of religious instruction given by voluntary instructors approved by the School Committee and of religious observances conducted in a manner approved by the School Committee or for either of those purposes; and the school buildings may be used for those purposes or for either of them.
+Notwithstanding anything to the contrary in [section 77](#DLM357866), if the school's board for the school district in which the school is situated, after consultation with the principal, so determines, any class or classes at the school, or the school as a whole, may be closed at any time or times of the school day for any period or periods exceeding in the aggregate neither 60 minutes in any week nor 20 hours in any school year, for any class, for the purposes of religious instruction given by voluntary instructors approved by the school's board and of religious observances conducted in a manner approved by the school's board or for either of those purposes; and the school buildings may be used for those purposes or for either of them.
+
+1962 No 129 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 78 was amended by section 11 of 1976 No 42 and [section 11(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of 1983 No 57.
+- Section 78: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 78: amended, on 6 December 1983, by [section 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
+- Section 78: amended, on 6 December 1983, by [section 11(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
+- Section 78: amended, on 1 November 1976, by section 11 of the Education Amendment Act 1976 (1976 No 42).
 
 </details>
 
 <a id="DLM357870"></a>
 
-#### 78A Additional religious instruction
+#### 78A
 
-Notwithstanding anything in [sections 77](#DLM357866) and [78](#DLM357868), in any case where the Minister is satisfied that the majority of the parents of pupils attending a school wish their children to receive religious instruction additional to that specified in the said section 78 and he is satisfied that such additional religious instruction will not be to the detriment of the normal curriculum of the school, he shall generally or in any special case, after consultation with the School Committee, authorise the additional religious instruction up to such an amount and subject to such conditions as he thinks fit.
+Notwithstanding anything in [sections 77](#DLM357866) and [78](#DLM357868), in any case where the Minister is satisfied that the majority of the parents of pupils attending a school wish their children to receive religious instruction additional to that specified in the said section 78 and he is satisfied that such additional religious instruction will not be to the detriment of the normal curriculum of the school, he shall generally or in any special case, after consultation with the school's board, authorise the additional religious instruction up to such an amount and subject to such conditions as he thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 78A was inserted by [section 83(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975. *See* [section 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of that Act.
+- Section 78A: inserted, on 16 August 1976, by [section 83(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
+- Section 78A: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -2078,7 +1859,7 @@ Notwithstanding anything in [sections 77](#DLM357866) and [78](#DLM357868), in a
 
 #### 79 Attendance at religious instruction or observances not compulsory
 
-(1) No pupil enrolled at a State primary school shall be required to attend or take part in any such instruction or observances if any parent or guardian of the pupil does not wish the pupil to take part therein and makes his or her wishes known in writing to the Head Teacher of the school.
+(1) No pupil enrolled at a State primary school shall be required to attend or take part in any such instruction or observances if any parent or guardian of the pupil does not wish the pupil to take part therein and makes his or her wishes known in writing to the head teacher of the school.
 
 (2) Any parent or guardian who has given such an indication of wishes may at any time withdraw it.
 
@@ -2088,13 +1869,19 @@ Notwithstanding anything in [sections 77](#DLM357866) and [78](#DLM357868), in a
 
 #### 80 Teachers may be freed from duties to take part in religious instruction or observances
 
-Any teacher at a State primary school shall, if the School Committee for the school district in which the school is situated so approves, at his request be freed from school duties for up to 30 minutes a week to allow him to take part in his own school in religious instruction and religious observances or either, but no person shall directly or indirectly bring any pressure to bear on a teacher to induce the teacher to take any such part, and the position of any teacher and his opportunities for appointments and for promotion shall not be adversely affected because he does not take part in religious instruction and religious observances or either.
+Any teacher at a State primary school shall, if the school's board for the school district in which the school is situated so approves, at his request be freed from school duties for up to 30 minutes a week to allow him to take part in his own school in religious instruction and religious observances or either, but no person shall directly or indirectly bring any pressure to bear on a teacher to induce the teacher to take any such part, and the position of any teacher and his opportunities for appointments and for promotion shall not be adversely affected because he does not take part in religious instruction and religious observances or either.
 
 1962 No 129 s 4
 
+<details><summary>Amendment history</summary>
+
+- Section 80: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+
+</details>
+
 <a id="DLM357874"></a>
 
-#### 81 Schools other than State primary schools not affected
+#### 81 Schools other than public schools not affected
 
 Nothing in this Act shall affect religious instruction or religious observances in schools other than State primary schools.
 
@@ -2102,13 +1889,19 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 ### Secondary education
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 19 December 1998, pursuant to [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+
+</details>
+
 <a id="DLM357876"></a>
 
 #### 82 Saving of schools already established
 
 <details><summary>Amendment history</summary>
 
-- Section 82 was repealed, as from 1 January 1990 by [section 15(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 82: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2120,7 +1913,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 <details><summary>Amendment history</summary>
 
-- Section 83 was repealed, as from 1 January 1990 by [section 15(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 83: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2130,13 +1923,13 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 #### 84 Courses of study in secondary schools
 
-1914 No 56 s 94
-
 <details><summary>Amendment history</summary>
 
-- Section 84 was repealed, as from 19 December 1998, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
+- Section 84: repealed, on 19 December 1998, by [section 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM357882"></a>
 
@@ -2144,7 +1937,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 1 January 1990, by [section 18(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 85: repealed, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2158,7 +1951,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 <details><summary>Amendment history</summary>
 
-- Section 86 was repealed, as from 1 January 1990 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act (1989 No 156).
+- Section 86: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2177,7 +1970,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 <details><summary>Amendment history</summary>
 
-- Section 87 was substituted, as from 20 July 1987 by section 8(1) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 87: substituted, on 20 July 1987, by section 8(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 
 </details>
 
@@ -2187,7 +1980,7 @@ Nothing in this Act shall affect religious instruction or religious observances 
 
 <details><summary>Amendment history</summary>
 
-- Section 88 was repealed, as from 20 July 1987 by section 8(1) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 88: repealed, on 20 July 1987, by section 8(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 
 </details>
 
@@ -2207,7 +2000,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 90-90D were repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 90: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2219,7 +2012,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 90-90D were repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 90A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2231,7 +2024,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 90-90D were repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 90B: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2243,7 +2036,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 90-90D were repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 90C: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2255,7 +2048,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 90-90D were repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 90D: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2271,7 +2064,7 @@ Every school established as a technical institute under any former Education Act
 
 <details><summary>Amendment history</summary>
 
-- Section 91 was substituted by section 15 Education Amendment Act (No 2) 1974.
+- Section 91: substituted, on 8 November 1974, by section 15 of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
 </details>
 
@@ -2281,7 +2074,7 @@ Every school established as a technical institute under any former Education Act
 
 (1) The Director-General may revoke the recognition granted to any class or course in continuing education if he considers that more economical or effective or appropriate provision for the instruction being given in the class or course is being, or will shortly be, otherwise provided, or if he is dissatisfied with the manner in which the class or course is being conducted or is of the opinion that the needs in response to which the class was provided no longer exist or have diminished to an extent no longer warranting the continuance of the class:
 
-Provided that, where the Director-General intends to revoke recognition of any class or course in continuing education on any grounds other than his dissatisfaction with the manner in which the class or course is being conducted, he shall, if the controlling authority of the class or course so requires, give 6 months' notice of his intention to cancel the recognition.
+provided that, where the Director-General intends to revoke recognition of any class or course in continuing education on any grounds other than his dissatisfaction with the manner in which the class or course is being conducted, he shall, if the controlling authority of the class or course so requires, give 6 months' notice of his intention to cancel the recognition.
 
 (2) Notwithstanding anything to the contrary in this section, the Governor-General may, by Order in Council, make regulations prescribing the conditions under which the recognition of classes or courses in continuing education may be revoked.
 
@@ -2289,7 +2082,9 @@ Provided that, where the Director-General intends to revoke recognition of any c
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the word “continuing” was substituted for the word “further” by section 14(2) of the Education Amendment Act (No 2) 1974.
+- Section 92(1): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 92(1) proviso: amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 92(2): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
 </details>
 
@@ -2299,7 +2094,7 @@ Provided that, where the Director-General intends to revoke recognition of any c
 
 <details><summary>Amendment history</summary>
 
-- Sections 93 and 94 were substituted by a new section 94, as from 1 January 1990, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 93: repealed, on 1 January 1990, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2311,7 +2106,7 @@ Provided that, where the Director-General intends to revoke recognition of any c
 
 <details><summary>Amendment history</summary>
 
-- Section 94 was repealed, as from 1 January 1991 by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 94: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2323,11 +2118,9 @@ Provided that, where the Director-General intends to revoke recognition of any c
 
 Within 4 months after the date of the close of the instruction in any year, the controlling authority shall forward to the Director-General such details of the work and attendance, and of the receipts and expenditure, of classes in continuing education under its control as are prescribed by such regulations as may be made by the Governor-General from time to time by Order in Council under this Act, or (if no such details are so prescribed) as the Minister may determine.
 
-1914 No 56 s 121(2)
-
 <details><summary>Amendment history</summary>
 
-- Section 95 was substituted by section 18 Education Amendment Act (No 2) 1974.
+- Section 95: substituted, on 8 November 1974, by section 18 of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
 </details>
 
@@ -2339,7 +2132,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 <details><summary>Amendment history</summary>
 
-- Section 96 was substituted by section 19(1) of the Education Amendment Act (No 2) 1974.
+- Section 96: substituted, on 8 November 1974, by section 19(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
 </details>
 
@@ -2349,7 +2142,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 <details><summary>Amendment history</summary>
 
-- Section 96A was inserted, as from 23 December 1977, by section 4 Education Amendment Act 1977 (1977 No 91), and repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 96A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2361,7 +2154,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 97: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2377,7 +2170,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 <details><summary>Amendment history</summary>
 
-- Section 97A was inserted by section 13 of 1976 No 42.
+- Section 97A: inserted, on 1 November 1976, by section 13 of the Education Amendment Act 1976 (1976 No 42).
 
 </details>
 
@@ -2393,17 +2186,19 @@ Having regard to the provision of continuing education, the Minister may establi
 - (b) establish, or authorise the establishment of, any special class, clinic, or service, either as a separate unit or in connection with any State primary school, secondary school, technical institute, community college or integrated school, or in connection with any public institution approved for the purpose by him:
 - (c) make provision for special educational facilities to be provided by any correspondence school established under [section 105](#DLM358165):
 
-Provided that any special school established under paragraph (a) may be placed under the control of the Education Board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the Education Board and with the approval of the Minister, be placed under the control of any person or persons appointed by the Education Board for the purpose instead of a School Committee.
+provided that any special school established under paragraph (a) may be placed under the control of the education board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the education board and with the approval of the Minister, be placed under the control of any person or persons appointed by the education board for the purpose instead of a school's board.
 
 (2) The Minister may likewise disestablish any special school, class, clinic, or service established under subsection (1), if he is dissatisfied with the manner in which the school, class, clinic, or service is being conducted, or if he considers that sufficient provision is made by another similarly established special school, class, clinic, or service, or by any other school or class in or reasonably near to the same locality:
 
-Provided that in the last-mentioned case he shall, if the controlling authority of the school, class, clinic, or service so requires, give 3 months' notice of his intention to disestablish the same.
+provided that in the last-mentioned case he shall, if the controlling authority of the school, class, clinic, or service so requires, give 3 months' notice of his intention to disestablish the same.
 
 1914 No 56 s 56; 1921–22 No 27 s 6
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(b) the words in single square brackets were substituted for the words “or technical institute” by section 14(2) of the Education Amendment Act (No 2) 1974, and the words in double square brackets were substituted for the words “or community college” by [section 83(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975. *See* [section 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the latter Act.
+- Section 98(1)(b): amended, on 16 August 1976, by [section 83(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
+- Section 98(1)(b): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -2413,7 +2208,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 99 was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 99: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -2425,7 +2220,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 100 was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 100: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -2433,13 +2228,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Maori schools
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1990, pursuant to [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+
+</details>
+
 <a id="DLM358149"></a>
 
 #### 101 Maori schools
 
 <details><summary>Amendment history</summary>
 
-- Sections 101-102A were repealed, as from 8 November 1989 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 101: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2451,7 +2252,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 101-102A were repealed, as from 8 November 1989 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 102: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2459,11 +2260,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358155"></a>
 
-#### 102A Change of control of Maori School
+#### 102A Change of control of Maori school
 
 <details><summary>Amendment history</summary>
 
-- Sections 101-102A were repealed, as from 8 November 1989 by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 102A: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2473,7 +2274,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 103, 104 and the heading “Chatham Islands Schools” were repealed, as from 3 September 1979 by section 2(3) Education Amendment Act 1977 (1977 No 91).
+- Heading: repealed, on 3 September 1979, pursuant to section 2(3) of the Education Amendment Act 1977 (1977 No 91).
 
 </details>
 
@@ -2483,7 +2284,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 103, 104 and the heading “Chatham Islands Schools” were repealed, as from 3 September 1979 by section 2(3) Education Amendment Act 1977 (1977 No 91).
+- Section 103: repealed, on 3 September 1979, by section 2(3) of the Education Amendment Act 1977 (1977 No 91).
 
 </details>
 
@@ -2495,7 +2296,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 103, 104 and the heading “Chatham Islands Schools” were repealed, as from 3 September 1979 by section 2(3) Education Amendment Act 1977 (1977 No 91).
+- Section 104: repealed, on 3 September 1979, by section 2(3) of the Education Amendment Act 1977 (1977 No 91).
 
 </details>
 
@@ -2503,17 +2304,31 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Correspondence schools
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1990, pursuant to [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+
+</details>
+
 <a id="DLM358165"></a>
 
 #### 105 Correspondence schools and classes
 
 <details><summary>Amendment history</summary>
 
-- Sections 105-105B were repealed, as from 8 November 1989, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 105: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
 *\[Repealed\]*
+
+### School camps
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1990, pursuant to [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+
+</details>
 
 <a id="DLM358167"></a>
 
@@ -2521,7 +2336,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 105-105B were repealed, as from 8 November 1989, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 105A: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2533,7 +2348,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 105-105B were repealed, as from 8 November 1989, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 105B: repealed, on 1 January 1990, by [section 15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -2541,13 +2356,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Health education
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 October 2001, pursuant to [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+
+</details>
+
 <a id="DLM358172"></a>
 
 #### 105C Parents to be consulted on treatment of health syllabus
 
 <details><summary>Amendment history</summary>
 
-- Section 105C was repealed, as from 25 October 2001, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
+- Section 105C: repealed, on 25 October 2001, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -2559,7 +2380,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 105C was repealed, as from 25 October 2001, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88).
+- Section 105D: repealed, on 25 October 2001, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -2567,13 +2388,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Teachers colleges
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
 <a id="DLM358179"></a>
 
 #### 106 Establishment of teachers colleges
 
 <details><summary>Amendment history</summary>
 
-- Section 106 was repealed, as from 1 February 1991 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 106: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2581,13 +2408,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Schools controlled by Director-General
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 May 2006, pursuant to [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 <a id="DLM358185"></a>
 
 #### 106A Schools controlled by Director-General
 
 <details><summary>Amendment history</summary>
 
-- Section 106A was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 106A: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -2599,7 +2432,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 106B was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 106B: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -2611,19 +2444,27 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107 was repealed, as from 8 November 1974 by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 107: repealed, on 8 November 1974, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM358195"></a>
-
-#### 107A Establishment of Education Centres
+### Education centres
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142 (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
+<a id="DLM358195"></a>
+
+#### 107A Establishment of education centres
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2635,7 +2476,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142 (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 107B: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2643,11 +2484,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358201"></a>
 
-#### 107C General powers of Education centre councils
+#### 107C General powers of education centre councils
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142 (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 107C: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2657,7 +2498,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ## Part 4 Enrolment and attendance of pupils
 
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
 ### Enrolment and attendance
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM358206"></a>
 
@@ -2665,7 +2518,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 108: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2677,7 +2530,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 109: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2689,7 +2542,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 110: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2701,7 +2554,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 111: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2713,19 +2566,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM358219"></a>
-
-#### 112A Equal rights to education
-
-<details><summary>Amendment history</summary>
-
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 112: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2737,7 +2578,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 113: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2745,11 +2586,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358224"></a>
 
-#### 114 Compulsory enrolment in special school, etc., of certain children
+#### 114 Compulsory enrolment in special school, etc, of certain children
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 114: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2757,11 +2598,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358226"></a>
 
-#### 115 Director-General may in certain circumstances direct that a child be sent to special school, etc.
+#### 115 Director-General may in certain circumstances direct that a child be sent to special school, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 115: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2773,7 +2614,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 116: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2785,7 +2626,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 117: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2797,7 +2638,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 117A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2809,7 +2650,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 118: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2821,7 +2662,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Amendment Act 1989 (1989 No 80).
+- Section 119: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2833,7 +2674,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 120: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2845,7 +2686,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 121: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2857,7 +2698,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 122: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2865,11 +2706,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358253"></a>
 
-#### 123 Appointment of Attendance Officers
+#### 123 Appointment of attendance officers
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 123: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2881,7 +2722,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 124: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2889,11 +2730,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358260"></a>
 
-#### 125 Evidence of school roll, etc.
+#### 125 Evidence of school roll, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 125: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2905,7 +2746,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 126: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2913,11 +2754,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358264"></a>
 
-#### 127 Fines to be paid into School or Board Funds
+#### 127 Fines to be paid into school or board funds
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 127: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2929,7 +2770,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 128: repealed, on 3 September 1979, by section 2(3) of the Education Amendment Act 1977 (1977 No 91).
 
 </details>
 
@@ -2937,11 +2778,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358270"></a>
 
-#### 129 Limitations on enrolment at State Primary Schools
+#### 129 Limitations on enrolment at State primary schools
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 129: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2953,7 +2794,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 129A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2965,7 +2806,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 129B: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -2973,11 +2814,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358281"></a>
 
-#### 129C Terms and Holidays
+#### 129C Terms and holidays
 
 <details><summary>Amendment history</summary>
 
-- Section 129C was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 129C: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -2985,7 +2826,13 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358284"></a>
 
-## Part 4A Supsension and expulsion of pupils
+## Part 4A Suspension and expulsion of pupils
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: repealed, on 19 December 1998, pursuant to [section 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+
+</details>
 
 <a id="DLM358285"></a>
 
@@ -2993,7 +2840,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3005,7 +2852,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3017,7 +2864,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130B: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3029,7 +2876,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130C: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3041,7 +2888,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130D: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3053,7 +2900,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130DA: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3061,11 +2908,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358409"></a>
 
-#### 130E Delegation of powers of Boards and governing bodies
+#### 130E Delegation of powers of boards and governing bodies
 
 <details><summary>Amendment history</summary>
 
-- Sections 130-130E were repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 130E: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3077,7 +2924,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 130F was repealed, as from 19 December 1998, by [section 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). See [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
+- Section 130F: repealed, on 19 December 1998, by [section 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -3089,13 +2936,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Registration of teachers
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1989, pursuant to [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
+
 <a id="DLM358420"></a>
 
 #### 131 Teachers to be registered
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 131: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3107,7 +2960,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 132: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3119,7 +2972,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 133: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3131,7 +2984,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 134: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3143,7 +2996,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 135: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -3155,99 +3008,27 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 131-136 were repealed, as from 1 October 1989 by [section 142(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 136: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM358433"></a>
-
-#### 136A Powers of Registration Board
-
-*\[Not-in-force\]*
-
-<a id="DLM358434"></a>
-
-#### 136B Annual report
-
-*\[Not-in-force\]*
-
-<a id="DLM358435"></a>
-
-#### 136C Register of Teachers
-
-*\[Not-in-force\]*
-
-<a id="DLM358436"></a>
-
-#### 136D Applications for registration
-
-*\[Not-in-force\]*
-
-<a id="DLM358437"></a>
-
-#### 136E Registration
-
-*\[Not-in-force\]*
-
-<a id="DLM358438"></a>
-
-#### 136F Transitional
-
-*\[Not-in-force\]*
-
-<a id="DLM358439"></a>
-
-#### 136G Annual publication of Register
-
-*\[Not-in-force\]*
-
-<a id="DLM358440"></a>
-
-#### 136H Cancellation and suspension of registration
-
-*\[Not-in-force\]*
-
-<a id="DLM358441"></a>
-
-#### 136I Appeals against decisions of Registration Board
-
-*\[Not-in-force\]*
-
-<a id="DLM358442"></a>
-
-#### 136J Notification of decisions
-
-*\[Not-in-force\]*
-
-<a id="DLM358443"></a>
-
-#### 136K Administrative and secretarial services
-
-*\[Not-in-force\]*
-
-<a id="DLM358444"></a>
-
-#### 136L Only registered teachers to be employed
-
-*\[Not-in-force\]*
-
-<a id="DLM358445"></a>
-
-#### 136M Offences in respect of persons who are not registered teachers
-
-*\[Not-in-force\]*
-
 ### Constitution of committees for primary appointments
-
-<a id="DLM358447"></a>
-
-#### 137 Appointments Committees
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Heading: repealed, on 1 October 1989, pursuant to [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
+
+</details>
+
+<a id="DLM358447"></a>
+
+#### 137 Appointments committees
+
+<details><summary>Amendment history</summary>
+
+- Section 137: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3259,7 +3040,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 138: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3267,11 +3048,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358455"></a>
 
-#### 139 Extraordinary vacancies on Committees
+#### 139 Extraordinary vacancies on committees
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 139: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3283,7 +3064,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 140: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3291,11 +3072,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358459"></a>
 
-#### 141 Member's travelling expenses
+#### 141 Members' travelling expenses
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 141: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3305,17 +3086,17 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Heading: repealed, on 1 October 1989, pursuant to [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
 <a id="DLM358463"></a>
 
-#### 142 Appointment to positions
+#### 142 Appointments to positions
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 142: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3327,7 +3108,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 142A: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3335,17 +3116,23 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358468"></a>
 
-#### 143 School Committees to be notified of proposed appointments
+#### 143 School committees to be notified of proposed appointments
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 143: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
 *\[Repealed\]*
 
-### Primary teachers appointment appeal board
+### Primary Teachers Appointment Appeal Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1989, pursuant to [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
+
+</details>
 
 <a id="DLM358471"></a>
 
@@ -3353,7 +3140,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 144: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3365,7 +3152,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 145: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3373,11 +3160,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358484"></a>
 
-#### 145A Rights of Appeal
+#### 145A Rights of appeal
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 145A: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3389,7 +3176,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 146: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3397,11 +3184,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358492"></a>
 
-#### 147 Notices of appeal, jurisdiction, etc.
+#### 147 Notices of appeal, jurisdiction, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 137-147 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 147: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3409,19 +3196,25 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Appointment of secondary teachers and teachers in technical institutes
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
 <a id="DLM358604"></a>
 
-#### 148 Governing body may appoint teachers
+#### 148 Governing body may appoint teachers or lecturers
 
 <details><summary>Amendment history</summary>
 
-- Section 148 was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 148: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 *\[Repealed\]*
 
-### Appointment and employment of teachers—general
+### Appointment and employment of teachers: General
 
 <a id="DLM358609"></a>
 
@@ -3429,7 +3222,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 149 was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 149: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -3441,7 +3234,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 150: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3449,11 +3242,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358617"></a>
 
-#### 151 Restriction upon eligibility of teachers for appointment
+#### 151 Restriction upon elegibility of teachers for appointment
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 151: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3465,7 +3258,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 152: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3477,7 +3270,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 152A: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3485,11 +3278,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358628"></a>
 
-#### 153 Payment of overgrade salaries, etc.
+#### 153 Payment of overgrade salaries, etc
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 153: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3501,7 +3294,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 154: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3513,7 +3306,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 150-155 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 155: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3525,17 +3318,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 156: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM358649"></a>
-
-#### 156A Teacher charged with offence to inform employing authority
-
-*\[Not-in-force\]*
 
 <a id="DLM358650"></a>
 
@@ -3543,17 +3330,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 157: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM358652"></a>
-
-#### 157A Teacher convicted of serious offence
-
-*\[Not-in-force\]*
 
 <a id="DLM358653"></a>
 
@@ -3561,23 +3342,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 158: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM358655"></a>
-
-#### 158A Disciplinary Board
-
-*\[Not-in-force\]*
-
-<a id="DLM358656"></a>
-
-#### 158B Nomination of members of Disciplinary Board
-
-*\[Not-in-force\]*
 
 <a id="DLM358657"></a>
 
@@ -3585,23 +3354,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 159: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM358661"></a>
-
-#### 159A Penalties for disciplinary offences
-
-*\[Not-in-force\]*
-
-<a id="DLM358662"></a>
-
-#### 159B Employing authority may appeal against penalty
-
-*\[Not-in-force\]*
 
 <a id="DLM358663"></a>
 
@@ -3609,7 +3366,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 160: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3621,7 +3378,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 161: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3633,38 +3390,33 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 156-161A were repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 161A: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM358670"></a>
-
-#### 161B Contracts of employment not affected
-
-*\[Not-in-force\]*
-
 <a id="DLM358671"></a>
 
 #### 162 Teachers to take oath of allegiance
 
-(1) No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, community college, college of education, endowed school, or private school or in any teaching position under the control of the Department of Education or under an Education Board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
+(1) No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, community college, teachers college, endowed school, or private school or in any teaching position under the control of the Ministry of Education or under an education board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
 
-(2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the Chairman of an Education Board or of the governing body or controlling authority of a secondary school, technical institute, community college, or college of education, or of a School Committee, and every such Justice, solicitor, and Chairman shall have authority to administer and receive any such oath or affirmation.
+(2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or teachers college, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
 
-(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding $100.
+(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on summary conviction to a fine not exceeding 50 pounds.
 
 1921–22 No 27 s 11
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 23 July 1990 by [section 162(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80), by substituting the words “college of education” for the words “teachers college”.
-- In subsection (1) the words “community college” were inserted by section 14(2) of the Education Amendment Act (No 2) 1974, and the words “teachers college” were inserted by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972.
-- Subsection (2) was amended, as from 23 July 1990 by [section 162(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80), by substituting the words “college of education” for the words “teachers college”.
-- In subsection (2) the words in single square brackets were substituted for the words “or technical institute” by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 and the words “community college” were inserted by section 14(2) of the Education Amendment Act (No 2) 1974.
-- The words “Supreme Court” have been changed to “High Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The words “college of education” were substituted, as from 23 July 1990, for the words “teachers college” pursuant to [section 162(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 162(1): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 162(1): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 162(1): amended, on 20 October 1972, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
+- Section 162(2): amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
+- Section 162(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 162(2): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 162(2): amended, on 20 October 1972, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
 
 </details>
 
@@ -3674,7 +3426,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 163 was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 163: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3682,11 +3434,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358682"></a>
 
-#### 164 Control of officers of public service engaged as teachers
+#### 164 Control of officers of Public Service engaged as teachers
 
 <details><summary>Amendment history</summary>
 
-- Section 164 was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 164: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3698,7 +3450,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A-164D were inserted by section 8 of the Education Amendment Act 1965 and repealed by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969.
+- Section 164A: repealed, on 22 October 1969, by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969 (1969 No 64).
 
 </details>
 
@@ -3710,7 +3462,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A-164D were inserted by section 8 of the Education Amendment Act 1965 and repealed by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969.
+- Section 164B: repealed, on 22 October 1969, by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969 (1969 No 64).
 
 </details>
 
@@ -3722,7 +3474,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A-164D were inserted by section 8 of the Education Amendment Act 1965 and repealed by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969.
+- Section 164C: repealed, on 22 October 1969, by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969 (1969 No 64).
 
 </details>
 
@@ -3734,7 +3486,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 164A-164D were inserted by section 8 of the Education Amendment Act 1965 and repealed by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969.
+- Section 164D: repealed, on 22 October 1969, by section 57(2)(a) of the State Services Remuneration and Conditions of Employment Act 1969 (1969 No 64).
 
 </details>
 
@@ -3742,11 +3494,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358693"></a>
 
-#### 164E Extent of application of Industrial Relations Act 1973
+#### 164E Extent of application of Industrial Conciliation and Arbitration Act 1954
 
 <details><summary>Amendment history</summary>
 
-- Section 164E was repealed, as from 1 April 1988 by [section 81(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 164E: repealed, on 1 April 1988, by [section 81(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -3758,7 +3510,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 165 was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 165: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -3766,11 +3518,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358804"></a>
 
-#### 165AA
+#### 165AA Appeals against selection in certain cases
 
 <details><summary>Amendment history</summary>
 
-- Section 165AA was repealed by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of 1989 No 67 and [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of 1989 No 80.
+- Section 165AA: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3782,7 +3534,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 165A was repealed, as from 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 165A: repealed, on 17 May 2006, by [section 61(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -3790,11 +3542,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358814"></a>
 
-## Part 5A Short-term appointments at technical institutes, community colleges, and colleges of education
+## Part 5A Short-term appointments at technical institutes, community colleges, and teachers colleges
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (comprising section 165B) was inserted, as from 23 October 1981 by section 6 Education Amendment Act 1981 (1981 No 124), and was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Part 5A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3804,7 +3556,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (comprising section 165B) was inserted, as from 23 October 1981 by section 6 Education Amendment Act 1981 (1981 No 124), and was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 165B: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3812,21 +3564,21 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358818"></a>
 
-## Part 5B Employees of Education Authorities
+## Part 5B Employees of education authorities
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 165C-165D) was inserted, as from 23 October 1981 by section 7(1) Education Amendment Act 1981 (1981 No 124), and was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Part 5B: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 <a id="DLM358820"></a>
 
-#### 165C Education Authorities may appoint staff
+#### 165C Education authorities may appoint staff
 
 <details><summary>Amendment history</summary>
 
-- Part 5B (comprising sections 165C-165D) was inserted, as from 23 October 1981 by section 7(1) Education Amendment Act 1981 (1981 No 124), and was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 165C: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3834,11 +3586,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358822"></a>
 
-#### 165D Regulations relating to appointment of staff by Education Authorities
+#### 165D Regulations relating to appointment of staff by education authorities
 
 <details><summary>Amendment history</summary>
 
-- Section 165D was repealed, as from 23 July 1990 by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 165D: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -3848,13 +3600,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ## Part 6 Teachers incorporation and Court of Appeal
 
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed, on 19 December 1989, pursuant to [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+
+</details>
+
 <a id="DLM358829"></a>
 
 #### 166 Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Section 166 was repealed, as from 20 July 1987 by section 27(a) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 166: repealed, on 20 July 1987, by section 27(a) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 
 </details>
 
@@ -3862,13 +3620,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Incorporation of societies of teachers
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1989, pursuant to [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
+
+</details>
+
 <a id="DLM358833"></a>
 
 #### 167 Applications for registration of societies
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 167: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3880,7 +3644,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 168: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3892,7 +3656,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 169: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3904,7 +3668,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 170: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3916,7 +3680,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 171: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3928,7 +3692,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 172: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3940,7 +3704,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 167-173 were repealed, as from 1 October 1989 by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) State Sector Amendment Act 1989 (1989 No 67).
+- Section 173: repealed, on 1 October 1989, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
 
 </details>
 
@@ -3948,13 +3712,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 ### Appeals by teachers
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 19 December 1989, pursuant to [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+
+</details>
+
 <a id="DLM358849"></a>
 
 #### 174 Court of Appeal
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 174: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3962,11 +3732,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358859"></a>
 
-#### 175 Rights of Appeal
+#### 175 Rights of appeal
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 175: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3978,7 +3748,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 176: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3990,7 +3760,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 177: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -3998,11 +3768,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358868"></a>
 
-#### 178 Decision of Court
+#### 178 Decision of court
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 178: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -4014,7 +3784,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 179: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -4026,7 +3796,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 180: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -4038,7 +3808,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 181: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -4050,7 +3820,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 174-182 was repealed, as from 19 December 1989 by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 182: repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -4062,7 +3832,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Part 7 (comprising sections 183 to 186A) was repealed, as from 17 May 2006, by [section 61(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Part 7: repealed, on 17 May 2006, by [section 61(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4072,7 +3842,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 183 was repealed, as from 1 January 1990 by [section 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) Education Amendment Act 1989 (1989 No 156).
+- Section 183: repealed, on 1 January 1990, by [section 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -4080,11 +3850,23 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358883"></a>
 
-#### 184
+#### 184 Inspection of technical institutes, teachers colleges, and community colleges
 
 <details><summary>Amendment history</summary>
 
-- Sections 184–186 were repealed by [section 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156 and [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of 1990 No 60.
+- Section 184: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4252624"></a>
+
+#### 184A Inspection of pre-school institutions
+
+<details><summary>Amendment history</summary>
+
+- Section 184A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4092,11 +3874,23 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358885"></a>
 
-#### 185
+#### 185 Schools to be open for inspection
 
 <details><summary>Amendment history</summary>
 
-- Sections 184–186 were repealed by [section 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156 and [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of 1990 No 60.
+- Section 185: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4252625"></a>
+
+#### 185A Inspection by the Director-General of school accounts
+
+<details><summary>Amendment history</summary>
+
+- Section 185A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4104,11 +3898,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358887"></a>
 
-#### 186
+#### 186 Registration and inspection of private schools
 
 <details><summary>Amendment history</summary>
 
-- Sections 184–186 were repealed by [section 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of 1989 No 156 and [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of 1990 No 60.
+- Section 186: repealed, on 1 January 1990, by [section 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -4120,7 +3914,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Part 7 (comprising sections 183 to 186A) was repealed, as from 17 May 2006, by [section 61(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 186A: repealed, on 17 May 2006, by [section 61(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4134,9 +3928,9 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 #### 187 Exemptions from taxation
 
-(1) Every Education Board and Secondary Schools Council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under [Part 3](#DLM357828), and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
+(1) Every education board and secondary schools council, and every governing body of a secondary school, teachers college, technical institute, or community college, being a school, college, or institute established or deemed to have been established under [Part 3](#DLM357828), and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
 
-(2) Nothing in subsection (1) exempts an Education Board, a Secondary Schools Council, the governing body of a secondary school, college of education, technical institute, or community college, or an education centre council, from—
+(2) Nothing in subsection (1) exempts an education board, a secondary schools council, the governing body of a secondary school, teachers college, technical institute, or community college, or an education centre council, from—
 
 - (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
 - (b) any obligation imposed by that Act.
@@ -4145,12 +3939,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 187:See section 50(5) of 1990 No 60.
-- The words in the second set of single square brackets were substituted for the words “or technical institute, being a school” by section 14 of the Education Amendment Act 1971; and the words in double square brackets were substituted for the words “or technical institute,” by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974.
-- Section 187 was further amended, as from 4 December 1974, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) Education Amendment Act 1983 (1983 No 57) by inserting the words “and Secondary Schools Council,”.
-- Section 187 was further amended, as from 20 July 1987, by section 26(3) Education Amendment Act (No 2) 1987 (1987 No 177) by inserting the words “, and every education centre council,”.
-- The words “college of education” were substituted, as from 23 July 1990, for the words “teachers college” pursuant to [section 162(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
-- Subsection (2) was inserted, as from 11 March 1989, by section 18(2) School Trustees Act 1989 (1989 No 3).
+- Section 187(1): amended, on 20 July 1987, by section 26(3) of the Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 187(1): amended (with effect on 15 October 1965), on 6 December 1983, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
+- Section 187(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 187(1): amended, on 9 December 1971, by section 14 of the Education Amendment Act 1971 (1971 No 145).
+- Section 187(2): added, on, 11 March 1989, by section 18(2) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -4160,7 +3953,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 188 was repealed, as from 1 April 1968, by section 177(1) Rating Act 1967 (1967 No 123).
+- Section 188: repealed, on 1 April 1968, by section 177(1) of the Rating Act 1967 (1967 No 123).
 
 </details>
 
@@ -4168,11 +3961,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358902"></a>
 
-#### 189 Trustees of school may agree to place it under control of Board
+#### 189 Trustees of school may agree to place it under control of board
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 189: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4180,11 +3973,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358905"></a>
 
-#### 190 Vesting of assets of school placed under control of Board
+#### 190 Vesting of assets of school placed under control of board
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 190: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4196,7 +3989,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 191 was repealed, as from 1 October 1989 by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 191: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -4208,7 +4001,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 192: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4220,7 +4013,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 192A: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4232,7 +4025,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 193, 193A and 193B were repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 193: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4240,11 +4033,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358923"></a>
 
-#### 193AA Tertiary assistance grants appeal authority
+#### 193AA Tertiary Assistance Grants Appeal Authority
 
 <details><summary>Amendment history</summary>
 
-- Sections 193AA and 193AB were inserted, as from 14 December 1979, by section 5 Education Amendment Act 1979 (1979 No 148), and repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 193AA: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4256,7 +4049,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 193AA and 193AB were inserted, as from 14 December 1979, by section 5 Education Amendment Act 1979 (1979 No 148), and repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 193AB: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4268,7 +4061,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 193A was repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80), and was further repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 193A: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -4280,7 +4073,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 193B was repealed, as from 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80), and was further repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 193B: repealed, on 1 October 1989, by [section 142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 
 </details>
 
@@ -4292,7 +4085,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 194: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4304,7 +4097,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 195: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4316,7 +4109,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 196: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4328,7 +4121,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 196A was inserted, as from 23 December 1977, by section 9(1) Education Amendment Act 1977 (1977 No 91), and repealed, as from 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+- Section 196A: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -4340,7 +4133,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 197: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4348,11 +4141,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM358949"></a>
 
-#### 198 Right of Head Teachers and Principals to attend meetings of School Committees and school governing bodies
+#### 198 Right of head teachers and principals to attend meetings of school committees and school governing bodies
 
 <details><summary>Amendment history</summary>
 
-- Section 198 was repealed, as from 18 May 1989 by section 24(6)(a) School Trustees Act 1989 (1989 No 3).
+- Section 198: repealed, on 18 May 1989, by section 24(6)(a) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
 
@@ -4364,7 +4157,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 199: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4376,7 +4169,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 200: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4388,7 +4181,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 201 was repealed, as from 20 July 1987, by section 9(3)(a) Education Amendment Act (No 2) 1987 (1987 No 177).
+- Section 201: repealed, on 20 July 1987, by section 9(3)(a) of the Education Amendment Act (No 2) 1987 (1987 No 177).
 
 </details>
 
@@ -4400,7 +4193,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 201A: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4412,7 +4205,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 201B: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4424,7 +4217,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 201C: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4436,7 +4229,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 201D: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4448,7 +4241,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 201E: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4460,7 +4253,7 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 202: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4472,19 +4265,19 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 203: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM358998"></a>
+<a id="DLM4366403"></a>
 
 #### 203A Building Act 1991
 
 <details><summary>Amendment history</summary>
 
-- Section 203A was repealed, as from 1 July 1992, by section 22(1) Building Act 1991 (1991 No 150) (as amended by section 22(1) Building Amendment Act 1993 (1993 No 99)).
+- Section 203A: repealed (with effect on 1 July 1992), on 15 September 1993, pursuant to section 22(1) of the Building Amendment Act 1993 (1993 No 99).
 
 </details>
 
@@ -4492,11 +4285,11 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <a id="DLM359101"></a>
 
-#### 204 Repeals
+#### 204 Repeals and amendment
 
 <details><summary>Amendment history</summary>
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 204: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -4510,22 +4303,229 @@ Provided that in the last-mentioned case he shall, if the controlling authority 
 
 <details><summary>Amendment history</summary>
 
-- The Schedule was repealed, as from 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Schedule: repealed, on 17 May 2006, by [section 61(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
+
+**Education Amendment Act (No 2) 1987**
+
+1987-07-20
+
+see section 1
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Education Amendment Act (No 2) 1987, and shall be read together with and deemed part of the Education Act 1964 (hereinafter referred to as “the principal Act”).
+
+(2) Sections 2, 14, 15, and 21 shall come into force on a date specified by the Governor-General by Order in Council; and a different date may be specified for each section.
+
+(3) Subject to subsection (2) and to sections 11(3) and 12 (2), this Act shall come into force on the day on which it receives the Governor-General's assent.
+
+#### 8 Regulations relating to composite schools
+
+(1) The principal Act is hereby amended by repealing section 87 and section 88 (as amended by section 2(3) of the Education Amendment Act 1976), and substituting the following section:
+
+> #### 87 Regulations relating to composite schools
+>
+> (1) Without limiting the generality of any provision of this Act, where any provisions of this Act empower the making of regulations relating to both State primary schools and secondary schools, or to State primary schools or secondary schools only, or to the staff or students of both State primary schools and secondary schools or to the staff or students of State primary schools or secondary schools only, any regulations made under those provisions may be limited in their application to composite schools or composite schools of any specified class or classes or, as the case may be, to staff or students of composite schools or composite schools of any specified class or classes.
+>
+> (2) Subject to any regulations to which subsection (1) applies, this Act shall apply to every composite school as if—
+>
+> - (a) every reference in this Act to a State primary school were a reference to those classes and courses in that composite school providing primary education; and
+> - (b) every reference in this Act to a secondary school were a reference to those classes and courses in the composite school providing secondary education.
+
+(2) Every regulation made under the principal Act before the commencement of this Act is hereby declared to be and to have been, as from its commencement, as valid and effectual as if this section had been in force when it was made.
+
+#### 31 Validation
+
+Every notice in the *Gazette* constituting the board of governors of an integrated secondary school that became an integrated secondary school before the commencement of this Act is hereby deemed to have been published on the day before the school became an integrated secondary school.
+
+**Education Amendment Act 1989**
+
+1989-12-20
+
+see section 1(2)
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md).
+
+(2) This Act shall come into force on 1 January 1990.
+
+## Part 2 Amendments to Education Act 1964
+
+#### 16 Part to be read with Education Act 1964
+
+This Part shall be read together with and deemed part of the Education Act 1964 (in this Part referred to as the **principal Act**).
+
+#### 23 Bulk funding of early childhood educational institutions
+
+(1) The Minister may from time to time—
+
+- (a) recognise for the purposes of funding out of money appropriated by Parliament institutions providing educational and developmental facilities and services for the benefit of children who have not yet enrolled at a State primary school:
+- (b) withdraw the recognition under paragraph (a) of any institution.
+
+(2) The governing body of an institution for the time being recognised under subsection (1) may be paid grants out of money appropriated by Parliament for the purpose.
+
+(3) The amount of every grant paid under subsection (2) shall be determined by the Minister.
+
+(4) Before a grant is paid under subsection (2), the Minister may give the governing body concerned written notice that the grant, or a part or parts of the grant (specified as a particular sum or as a proportion of the total grant), is not to be used except for purposes specified in the notice.
+
+(5) A governing body that has been given notice under subsection (4) shall ensure that no part of the grant to which the notice relates is used for purposes other than those specified for it in the notice.
+
+(6) Subject to subsection (5), a governing body to which a grant is paid under subsection (2) shall apply the grant in doing whatever it thinks will best achieve the purposes the institution or institutions concerned were established for.
+
+(7) Every institution that was, immediately before the commencement of this Part, recognised pursuant to regulations made under section 70(1)(b) of the principal Act shall be deemed on that commencement to have been recognised under paragraph (a) of subsection (1); and paragraph (b) of that subsection shall apply accordingly.
+
+(8) *\[Repealed\]*
+
+(9) *\[Repealed\]*
+
+(10) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 23(8): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 23(9): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 23(10): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+
+</details>
+
+**Education Amendment Act 1990**
+
+1990-07-23
+
+see section 1
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md), and shall be read together with and deemed part of the Education Act 1989 (hereinafter referred to as “the principal Act”).
+
+(2) Section 50(2), and Schedule 3, shall come into force on 1 October 1990.
+
+(3) Section 50(3), and Schedule 4, shall come into force on 1 November 1990.
+
+(4) Section 37 (except in so far as it inserts sections 168 to 172 into the principal Act), sections 38, 39, 50(4), and 51(4), and Schedule 5, shall come into force on 1 January 1991.
+
+(5) Section 51(5) shall come into force on 1 February 1991.
+
+(6) The remaining provisions of this Act shall come into force on the day on which this Act receives the Royal assent.
+
+## Part 1 Miscellaneous amendments to principal Act
+
+#### 2 Interpretation
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Every reference in any enactment passed before the commencement of Part 1 of the Education Amendment Act 1990 to an education authority within the meaning of section 2(1) of the Education Act 1964 shall be read as a reference to a body that is a Board, or the governing body of a college of education, a polytechnic, or a wananga, established under this Act.
+
+(3) *Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Education Act 1964. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Education Act 1964. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education Amendment Act (No 3) 2010 (2010 No 134): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
+
+Education Amendment Act 2006 (2006 No 19): [section 61(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
+
+Education Standards Act 2001 (2001 No 88): [sections 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md); [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
+
+Education Amendment Act (No 2) 1998 (1998 No 118): [sections 19(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md), [60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md)
+
+Building Amendment Act 1993 (1993 No 99): section 22(1)
+
+Education Amendment Act 1993 (1993 No 51): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md)
+
+Education Amendment Act (No 4) 1991 (1991 No 136): [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md)
+
+Education Amendment Act (No 2) 1990 (1990 No 118): section 2(2)(a)
+
+Education Amendment Act 1990 (1990 No 60): [section 50(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
+
+Education Amendment Act 1989 (1989 No 156): [sections 9(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), [12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), [15(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), [21(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md)
+
+State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
+
+Education Act 1989 (1989 No 80): [sections 142(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+State Sector Amendment Act 1989 (1989 No 67): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md)
+
+School Trustees Act 1989 (1989 No 3): sections 18(2), 22(3)(b), 24(1), (6)(a)
+
+State Sector Act 1988 (1988 No 20): [section 81(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Education Amendment Act (No 2) 1987 (1987 No 177)
+
+Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
+
+Education Amendment Act 1983 (1983 No 57)
+
+Education Amendment Act (No 2) 1982 (1982 No 155)
+
+Education Amendment Act 1981 (1981 No 124)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Education Amendment Act 1977 (1977 No 91)
+
+Education Amendment Act 1976 (1976 No 42)
+
+Private Schools Conditional Integration Act 1975 (1975 No 129): [section 83(1), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md)
+
+[Education Amendment Act (No 2) 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) (1974 No 136)
+
+[Education Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) (1972 No 34)
+
+Education Amendment Act 1971 (1971 No 145)
+
+State Services Remuneration and Conditions of Employment Act 1969 (1969 No 64): section 57(2)(a)
+
+Education Amendment Act 1967 (1967 No 136)
+
+Rating Act 1967 (1967 No 123): section 177(1)
+
+[Education Act Commencement Order 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/174-education-act-commencement-order-1965.md) (SR 1965/174)
