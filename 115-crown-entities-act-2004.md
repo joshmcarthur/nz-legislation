@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2010-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 21 December 2004
 
@@ -2298,7 +2298,7 @@ The statement of responsibility must—
 
 (2) However, the Minister of Finance may exempt a multi-parent subsidiary from the requirement to prepare a statement of intent or an annual report if the Minister is satisfied that it would be unduly onerous on the multi-parent subsidiary to comply with the requirement.
 
-(3) The exemption may be granted subject to any conditions the Minister thinks fit (which may include the condition that the statement of intent or annual report of 1 of the parents must cover the multi-parent subsidiary).
+(3) The exemption may be granted subject to any conditions the Minister thinks fit (which may include the condition that the statement of intent or annual report of one of the parents must cover the multi-parent subsidiary).
 
 <a id="DLM330560"></a>
 
@@ -2928,6 +2928,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Human Rights Commission |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
+| New Zealand Productivity Commission |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |
 | Securities Commission |  |  |  |  |  |
@@ -2936,11 +2937,10 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
-- Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 3: amended, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+- Schedule 1 Part 3: amended, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
+- Schedule 1 Part 3: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 3: amended, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 
 </details>
 
@@ -2967,7 +2967,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM331127"></a>
 
-## Schedule 3 Application of Crown Entities Act 2004 to School Boards of Trustees
+## Schedule 3 Application of Crown Entities Act 2004 to school boards of trustees
 
 [s 5](#DLM329639)
 
@@ -3004,7 +3004,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM331129"></a>
 
-## Schedule 4 Application of Crown Entities Act 2004 to Tertiary Education Institutions
+## Schedule 4 Application of Crown Entities Act 2004 to tertiary education institutions
 
 [s 6](#DLM329640)
 
@@ -3042,9 +3042,9 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 #### 1 Appointment
 
-(1) The responsible Minister may appoint 1 of the members as the chairperson, and another member as the deputy chairperson, of the board of a Crown agent or an autonomous Crown entity by written notice to the member (with a copy to the board).
+(1) The responsible Minister may appoint one of the members as the chairperson, and another member as the deputy chairperson, of the board of a Crown agent or an autonomous Crown entity by written notice to the member (with a copy to the board).
 
-(2) The Governor-General may, on the recommendation of the responsible Minister, appoint 1 of the members as the chairperson, and another member as the deputy chairperson, of the board of an independent Crown entity by written notice to the member (with a copy to the board).
+(2) The Governor-General may, on the recommendation of the responsible Minister, appoint one of the members as the chairperson, and another member as the deputy chairperson, of the board of an independent Crown entity by written notice to the member (with a copy to the board).
 
 (3) The notice of appointment must state the date on which the appointment takes effect.
 
@@ -3659,7 +3659,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 9 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3699,6 +3699,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+New Zealand Productivity Commission Act 2010 (2010 No 136): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md)
 
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md)
 
