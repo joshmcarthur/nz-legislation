@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Income Tax Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 20 December 1994
 
@@ -49,6 +49,7 @@ A general outline of these changes is set out in the notes at the end of this ep
 - Section CB 12(1D): inserted (with effect on 1 October 2001), on 6 October 2009, by [section 847(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401882) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CG 15(2B): inserted (with effect from 1 April 1995), on 19 December 2007, by [section 284(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172291) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CI 1(o)(vb): inserted (with effect on 1 October 2001), on 6 October 2009, by [section 848(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401883) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ED 4(3): amended (with effect on 1 January 2005), on 21 December 2010, by [section 184](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123603) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by [section 849](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179044) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EG 10(1)(b): substituted (with effect on 1 April 1995), on 6 October 2009, by [section 850(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401884) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 1(2)(i): amended (with effect from 1 April 2002), on 19 December 2007, by [section 285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -351,7 +352,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 19 December 2007.
+This is an eprint of the Income Tax Act 1994. It incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -360,6 +361,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [section 184](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123603)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 5](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170214)
 
