@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 6 September 2006
 
@@ -266,7 +266,7 @@ This Act is the KiwiSaver Act 2006.
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
     - (A) salary or wages described in [section RD 5(1)(b)(iii) and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007; and
-    - (B) payments of weekly compensation, as defined in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
+    - (B) payments of weekly compensation, as defined in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
 - (b) it includes extra pay (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), unless—
   - (i) otherwise excluded under paragraph (a) of this definition; or
   - (ii) the amount is a **redundancy payment** (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007)
@@ -328,6 +328,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (a)(ib): inserted (with effect on 1 April 2008), on 29 May 2008, by [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **tax file number**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -1236,17 +1237,24 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (c) send to the person the investment statement relating to that product in that scheme; and
 - (d) give notice to the person of what will happen if the person does not choose his or her own KiwiSaver scheme.
 
-(4) Subsection (3) also applies, with necessary modifications, and as provided in [section 57](#DLM379023) in cases to which that section applies, to a person if the Commissioner receives—
+(4) Subsection (3) also applies, with necessary modifications, and as provided in [section 57](#DLM379023) in cases to which that section applies, to a person when—
 
-- (a) notice under [section 58](#DLM379027) of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
-- (b) notice under [section 173(1)(b)](#DLM379403) that the person must transfer to another scheme on a scheme’s winding up; or
-- (c) notice under [section 210(2)](#DLM379453); or
-- (d) notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
+- (a) the Commissioner receives notice under [section 58](#DLM379027) of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
+- (b) the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
+- (bb) a scheme winds up, if that winding up is after the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on the scheme's winding up; or
+- (c) the Commissioner receives notice under [section 210(2)](#DLM379453); or
+- (d) the Commissioner receives notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 43(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 43(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107231) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(4): amended, on 21 December 2010, by [section 173(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(a): amended, on 21 December 2010, by [section 173(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(b): substituted, on 21 December 2010, by [section 173(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(bb): inserted, on 21 December 2010, by [section 173(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(c): amended, on 21 December 2010, by [section 173(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(d): amended, on 21 December 2010, by [section 173(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -1256,6 +1264,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (1) This section and [section 52](#DLM379001) apply, at the final allocation date specified in subsection (4), to a person (**A**) who has been provisionally allocated under [section 50](#DLM378898) if the Commissioner has not been notified by that date by a provider that A has applied to become a member of a KiwiSaver scheme.
 
+(1B) Despite subsection (1), subsections (4) and (5) do not apply if [section 50(4)(b) or (bb)](#DLM378898) applies. Instead, the allocation under section 50(3) is treated as completed on the day on which it occurs.
+
 (2) The Commissioner must give notice to A that the allocation of A is now completed as per the provisional allocation.
 
 (3) The Commissioner must give notice to the provider of the default KiwiSaver scheme that A has been allocated to the scheme, and A’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
@@ -1263,13 +1273,15 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 (4) The final allocation date is—
 
 - (a) in the case of a person referred to in [section 50(1)(a) or (b)](#DLM378898), as soon as practicable after 3 months after the Commissioner receives the first contribution in respect of A:
-- (b) in the case of a person referred to in [section 50(4)](#DLM378898), 3 months after the date on which the Commissioner receives that notice.
+- (b) in the case of a person referred to in [section 50(4)(a), (c), or (d)](#DLM378898), 3 months after the date on which the Commissioner receives that notice.
 
 (5) However, if a dispute in relation to [Part 2](#DLM378826) or [3](#DLM379029) is underway under [section 212](#DLM379457) or [213](#DLM379458) as at the date which would otherwise be the final allocation date, the final allocation date is the effective date of the notice given by the Commissioner to the effect that the dispute has been resolved or has otherwise been terminated.
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1B): inserted, on 21 December 2010, by [section 174(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51(4)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(4)(b): amended, on 21 December 2010, by [section 174(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123590) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51(5): amended (with effect on 1 July 2007), on 19 December 2007, by [section 44(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107232) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -1391,7 +1403,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 (1) This section applies if a person has to transfer KiwiSaver schemes or from a complying superannuation fund to a KiwiSaver scheme, including if—
 
 - (a) the Commissioner has received a notice under [section 58](#DLM379027) that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
-- (b) the Commissioner has received a notice under [section 173(1)(b)](#DLM379403) that a person is a member of a KiwiSaver scheme that is being wound up; or
+- (b) the Commissioner has received notice under [section 173(1)(b)](#DLM379403) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
+- (bb) a scheme winds up, if that winding up is after the Commissioner has received notice under [section 173(1)(b)](#DLM379403) that the person must transfer to another scheme on the scheme's winding up; or
 - (c) the Commissioner has received a notice in respect of a member of a KiwiSaver scheme under [section 210(2)](#DLM379453); or
 - (d) the Commissioner has received notice in accordance with clauses 4(a) and 5(a) in [schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106) of the Income Tax Act 2007.
 
@@ -1410,6 +1423,8 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 57(1): amended, on 1 July 2007, by [section 226(a)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57(1)(b): substituted, on 21 December 2010, by [section 175](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123591) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57(1)(bb): inserted, on 21 December 2010, by [section 175](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123591) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57(1)(c): amended, on 1 July 2007, by [section 226(b)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): added, on 1 July 2007, by [section 226(c)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 719](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178973) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1429,8 +1444,14 @@ The employer must give notice to the employee and the Commissioner if, under the
 
 The Commissioner must send to every person who is subject to an involuntary transfer under this subpart, as soon as practicable after the Commissioner receives the notice in respect of that person under [section 57(1)](#DLM379023),—
 
-- (a) an information pack; and
+- (a) an information pack, but not if [section 57(1)(b)](#DLM379023) applies; and
 - (b) advice as to the effect of this subpart and of [section 50](#DLM378898).
+
+<details><summary>Amendment history</summary>
+
+- Section 59(a): amended, on 21 December 2010, by [section 176](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123592) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
 
 <a id="DLM1144697"></a>
 
@@ -3936,9 +3957,15 @@ If the registration of a KiwiSaver scheme is cancelled, the following provisions
 (1) If a KiwiSaver scheme is to be wound up, the trustees must, within 14 days after a winding-up resolution or an order by the Government Actuary that the scheme be wound up is made,—
 
 - (a) lodge a copy of any order or resolution with the Government Actuary and the Commissioner; and
-- (b) give notice to the Commissioner of the name and address of each member of the KiwiSaver scheme.
+- (b) give notice to the Commissioner of the name, tax file number, and address of each member of the KiwiSaver scheme.
 
 (2) [Sections 50 to 52](#DLM378898) set out the effect of notice to the Commissioner in relation to members of the KiwiSaver scheme and [subpart 3](#DLM379004) of Part 2 relates to the transfer of members’ interests to another KiwiSaver scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 173(1)(b): amended, on 21 December 2010, by [section 177](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123593) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
 
 <a id="DLM379404"></a>
 
@@ -4752,6 +4779,18 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 (3) The investment statement must be treated for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) as if it had been received by the person immediately before the person is treated as having subscribed for securities in the scheme under [section 48(2)(b)](#DLM378895) or [52(1)](#DLM379001).
 
+<a id="DLM3478017"></a>
+
+#### 220B Information sharing
+
+The Commissioner and a provider may, for the purposes of administering this Act or a KiwiSaver scheme, communicate to each other by electronic means a person's name, address, date of birth, and tax file number.
+
+<details><summary>Amendment history</summary>
+
+- Section 220B: inserted, on 21 December 2010, by [section 178](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123594) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM379470"></a>
@@ -4834,7 +4873,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 #### 226 Crown contribution
 
-(1) The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member.
+(1) The Crown must pay 1 contribution to the first KiwiSaver scheme of which a person (**A**) is a member before they reach the New Zealand superannuation qualification age.
 
 (1A) The contribution must be paid as soon as practicable after the date provided by subsection (1B) or (1C).
 
@@ -4856,6 +4895,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 <details><summary>Amendment history</summary>
 
 - Section 226(1): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): amended, on 21 December 2010, by [section 179](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353330) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 226(1): amended (with effect on 1 July 2007), on 6 October 2009, by [section 731(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401736) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 226(1A): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 226(1B): inserted (with effect on 1 July 2007), on 19 December 2007, by [section 98(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107335) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -5219,14 +5259,15 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 (4) A member may not make a withdrawal under this clause of more than an amount equal to the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) at the time of the withdrawal.
 
-(5) If a person holds an estate in land in either of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
+(5) If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
 
 - (a) the person holds the estate in land as a bare trustee:
+- (ab) the estate in land is a leasehold estate:
 - (b) the person holds the estate in land as a trustee who—
   - (i) is a discretionary, contingent, or vested beneficiary under the relevant trust; but
   - (ii) has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-(6) In this clause, **estate** means a fee simple estate or a stratum estate.
+(6) In this clause, **estate** means a fee simple estate, a leasehold estate or a stratum estate.
 
 (7) It is a condition of subclause (3) that—
 
@@ -5241,7 +5282,9 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(1): substituted, on 6 October 2009, by [section 733(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178980) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 7 September 2010, by [section 189(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by [section 180(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by [section 180(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353331) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 1 clause 8(8): amended, on 1 April 2008, by [section 102(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -5550,7 +5593,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5591,7 +5634,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440), [189(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546443)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 173–180](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589)
+
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
