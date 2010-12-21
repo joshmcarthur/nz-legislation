@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 14 June 2010
 
@@ -1552,6 +1552,17 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
   - (ii) the council-controlled organisation.
 
 (18) The funds, assets, and property described in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of Schedule 1 of the Local Government (Auckland) Amendment Act 2004 continue not to be dutiable gifts for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) despite the dissolution of the Auckland Regional Council and ARTA and the repeal of the [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md).
+
+(19) If an Order in Council under [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 provides that Watercare Services Limited is liable for a debt to the Auckland Council as at 1 November 2010, for the purposes of the financial arrangements rules as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the Auckland Council is treated as paying to Watercare Services Limited on 1 November 2010 consideration equal to the debt.
+
+(20) If a council-controlled organisation of the Auckland Council is established by the Transition Agency under [section 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) or [19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 and is liable for a debt to the Auckland Council as at 1 November 2010, for the purposes of the financial arrangements rules as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the Auckland Council is treated as paying to the council-controlled organisation on 1 November 2010 consideration equal to the debt.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(19): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation GST and Remedial Matters Act 2010 (2010 No 130).
+- Section 83(20): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation GST and Remedial Matters Act 2010 (2010 No 130).
+
+</details>
 
 ### Solid waste
 
@@ -3881,7 +3892,7 @@ Revoke.
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Transitional Provisions) Act 2010. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3921,6 +3932,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation GST and Remedial Matters Act 2010 (2010 No 130): [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
