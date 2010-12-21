@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Customs Export Prohibition (Livestock for Slaughter) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/400/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/400/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2007
+**Version as at:** 21 December 2010
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Customs Export Prohibition (Livestock for Slaughter) Order 2007 is administered by the New Zealand Customs Service.
+This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs Export Prohibition (Livestock for Slaughter) Order 2007: revoked, on 21 December 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/396-customs-export-prohibition-livestock-for-slaughter-order-2010.md) of the  Customs Export Prohibition (Livestock for Slaughter) Order 2010 (SR 2010/396).
+
+</details>
 
 Pursuant to [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and being of the opinion that the prohibition effected by this order is necessary in the public interest, makes the following order.
 
@@ -89,9 +95,9 @@ Date of notification in *Gazette*: 20 December 2007.
 
 ### 1 General
 
-This is a reprint of the Customs Export Prohibition (Livestock for Slaughter) Order 2007. The reprint incorporates all the amendments to the order as at 20 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs Export Prohibition (Livestock for Slaughter) Order 2007. The reprint incorporates all the amendments to the order as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -101,7 +107,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -129,3 +135,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs Export Prohibition (Livestock for Slaughter) Order 2010 (SR 2010/396): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/396-customs-export-prohibition-livestock-for-slaughter-order-2010.md)
