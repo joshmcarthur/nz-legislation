@@ -9,21 +9,21 @@ assent: "1992-10-27"
 
 # Health and Safety in Employment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 27 October 1992
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Labour.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Labour.
 
 An Act to reform the law relating to the health and safety of employees, and other people at work or affected by the work of other people
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM278833"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Health and Safety in Employment Act 1992.
 
-(2) This Act shall come into force on the 1st day of April 1993.
+(2) This Act shall come into force on 1 April 1993.
 
 <a id="DLM278834"></a>
 
@@ -43,18 +43,18 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Accident** means an event that—
+**accident** means an event that—
 
 - (a) causes any person to be harmed; or
-- (b) in different circumstances, might have caused any person to be harmed:
+- (b) in different circumstances, might have caused any person to be harmed
 
-**approved code of practice** means a statement , for the time being approved under [section 20](#DLM279270) of this Act; but where any amendment of the statement has been approved under that section, means the statement as amended
+**approved code of practice** means a statement, for the time being approved under [section 20](#DLM279270); but where any amendment of the statement has been approved under that section, means the statement as amended
 
-**Armed Forces** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990.
+**Armed Forces** has the same meaning as in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **at work**, in relation to any person, means present, for gain or reward, in the person's place of work
 
-**coastal cargo** has the same meaning as in [section 198(6)](../1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994.
+**coastal cargo** has the same meaning as in [section 198(6)](../1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994
 
 **compliance order** means an order made under [section 137](../2000/24-employment-relations-act-2000.md#DLM60387) of the Employment Relations Act 2000
 
@@ -62,17 +62,17 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
-**demise charter** has the same meaning as in [section 2(1)](89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992.
+**demise charter** has the same meaning as in [section 2(1)](89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**departmental medical practitioner** means a person for the time being appointed under [section 34(1)](#DLM279624) of this Act
+**departmental medical practitioner** means a person for the time being appointed under [section 34(1)](#DLM279624)
 
 **employee**, subject to [sections 3C to 3F](#DLM279195), means any person of any age employed by an employer to do any work (other than residential work) for hire or reward under a contract of service and, in relation to any employer, means an employee of the employer
 
-**employer**—
+**employer**, subject to [sections 3C to 3F](#DLM279195),—
 
-- (a) means a person who or that employs any other person to do any work for hire or reward; and, in relation to any employee, means an employer, subject to [sections 3C to 3F](#DLM279195), of the employee; and
+- (a) means a person who or that employs any other person to do any work for hire or reward; and, in relation to any employee, means an employer of the employee; and
 - (b) includes, in relation to any person employed by the chief executive or other employee of a Crown organisation to do any work for the Crown organisation for hire or reward, that Crown organisation
 
 **enforcement action** means,—
@@ -83,18 +83,18 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (iii) the making of an application for a compliance order; and
 - (b) in relation to a person other than an inspector,—
   - (i) the laying of an information under this Act; or
-  - (ii) the making of an application for a compliance order.
+  - (ii) the making of an application for a compliance order
 
 **facility** includes amenity and equipment
 
 **fail** includes refuse; and **failure** includes refusal
 
-**harm** —
+**harm**—
 
 - (a) means illness, injury, or both; and
 - (b) includes physical or mental harm caused by work-related stress
 
-**hazard** —
+**hazard**—
 
 - (a) means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether arising or caused within or outside a place of work) that is an actual or potential cause or source of harm; and
 - (b) includes—
@@ -111,38 +111,45 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **home** means a place occupied as a dwellinghouse; and includes any garden, yard, garage, outhouse, or other appurtenance, of a home
 
-**improvement notice** means a notice under subsection (1) or subsection (2) of [section 39](#DLM279633) of this Act
+**improvement notice** means a notice under subsection (1) or subsection (2) of [section 39](#DLM279633)
 
 **infringement notice** means a notice given under [section 56B](#DLM279695)
 
-**Inspector** means a health and safety inspector for the time being appointed under [section 29(1)](#DLM279613) of this Act
+**inspector** means a health and safety inspector for the time being appointed under [section 29(1)](#DLM279613)
 
-**Inspector's notice** means an improvement notice or a prohibition notice
+**inspector's notice** means an improvement notice or a prohibition notice
+
+**limited child care centre** means any premises used regularly for the care of 3 or more children (not being children of the persons providing the care, or children enrolled at a school being provided with care before or after school) under the age of 6, none of whom attends for any period exceeding 2 hours per day, in circumstances where the children’s parents or caregivers are—
+
+- (a) in close proximity to the children and are able to be contacted; and
+- (b) able to resume responsibility for children at short notice
+
+**limited child care service provider** means the body, agency, or person who or that operates a limited child care centre
 
 **machinery** means an engine, motor, or other appliance that provides mechanical energy derived from compressed air, the combustion of fuel, electricity, gas, gaseous products, steam, water, wind, or any other source; and includes—
 
 - (a) any plant by or to which the motion of any machinery is transmitted; and
-- (b) a lifting machine, a lifting vehicle, a machine whose motive power is wholly or partly generated by the human body, and a tractor:
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+- (b) a lifting machine, a lifting vehicle, a machine whose motive power is wholly or partly generated by the human body, and a tractor
 
 **matter**, in [sections 54](#DLM279669), [54A](#DLM279675), [54C](#DLM279679), [54E](#DLM279683), [56B](#DLM279695), and [56C](#DLM279697), means—
 
 - (a) a failure to comply with this Act or regulations made under this Act; or
-- (b) a series of such associated failures arising out of, or relating to, the same incident, situation, or set of circumstances.
+- (b) a series of such associated failures arising out of, or relating to, the same incident, situation, or set of circumstances
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand** includes all airspace within the territorial limits of New Zealand
 
-**New Zealand ship** has the same meaning as in [section 2(1)](89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992.
+**New Zealand ship** has the same meaning as in [section 2(1)](89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
 **person** includes the Crown
 
 **person who controls a place of work** in relation to a place of work, means a person who is—
 
 - (a) the owner, lessee, sublessee, occupier, or person in possession, of the place or any part of it; or
-- (b) the owner, lessee, sublessee, or bailee, of any plant in the place:
+- (b) the owner, lessee, sublessee, or bailee, of any plant in the place
 
 **petroleum operations** means petroleum operations prescribed for the purposes of this Act by regulations made under this Act
 
@@ -152,16 +159,16 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 - (a) where the employee comes or may come to eat, rest, or get first-aid or pay; or
 - (b) where the employee comes or may come as part of the employee's duties to report in or out, get instructions, or deliver goods or vehicles; or
-- (c) through which the employee may or must pass to reach a place of work:
+- (c) through which the employee may or must pass to reach a place of work
 
 **plant** includes—
 
 - (a) appliance, equipment, fitting, furniture, implement, machine, machinery, tool, and vehicle; and
-- (b) part of any plant, the controls of any plant, and any thing connected to any plant:
+- (b) part of any plant, the controls of any plant, and any thing connected to any plant
 
 **principal** means a person who or that engages any person (otherwise than as an employee) to do any work for gain or reward
 
-**prohibition notice** means a notice under [section 41(1)](#DLM279635) of this Act
+**prohibition notice** means a notice under [section 41(1)](#DLM279635)
 
 **residential work**, in relation to the occupier of a home, means—
 
@@ -177,9 +184,9 @@ by a person employed or engaged by the occupier solely to do work of one or both
 
 and **unsafe** and **safety** have corresponding meanings
 
-**secretary** means the chief executive of the Department
+**Secretary** means the chief executive of the department
 
-**serious harm**, subject to subsection (4) of this section, means death, or harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of this Act; and **seriously harmed** has a corresponding meaning
+**serious harm**, subject to subsection (4), means death, or harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of this Act; and **seriously harmed** has a corresponding meaning
 
 **ship** has the same meaning as in [section 2(1)](89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
@@ -187,19 +194,19 @@ and **unsafe** and **safety** have corresponding meanings
 
 - (a) serious harm; or
 - (b) harm (being harm that is more than trivial) the severity of whose effects on any person depend (entirely or among other things) on the extent or frequency of the person's exposure to the hazard; or
-- (c) harm that does not usually occur, or usually is not easily detectable, until a significant time after exposure to the hazard:
+- (c) harm that does not usually occur, or usually is not easily detectable, until a significant time after exposure to the hazard
 
 **subcontractor** means a person engaged (otherwise than as an employee) by any contractor or subcontractor to do for gain or reward any work the contractor or subcontractor has been engaged (as contractor or subcontractor) to do
 
 **substance** includes a thing that is an organic material, whether living or not
 
-**suspension notice** means a notice under [section 37(1)](#DLM279630) of this Act.
+**suspension notice** means a notice under [section 37(1)](#DLM279630)
 
 **trained health and safety representative** has the meaning set out in [section 46A(1)](#DLM279645)
 
 **union** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
-**volunteer** —
+**volunteer**—
 
 - (a) means a person who—
   - (i) does not expect to be rewarded for work to be performed as a volunteer; and
@@ -217,39 +224,41 @@ and **unsafe** and **safety** have corresponding meanings
 - (a) the person moves through; or
 - (b) itself moves.
 
-(4) Until the commencement of the first Order in Council made under this Act declaring harm of any kind or description to be serious for the purposes of this Act, harm of any of the kinds and descriptions specified in [Schedule 1](#DLM279943) to this Act shall be deemed to be serious harm.
+(4) Until the commencement of the first Order in Council made under this Act declaring harm of any kind or description to be serious for the purposes of this Act, harm of any of the kinds and descriptions specified in [Schedule 1](#DLM279943) shall be deemed to be serious harm.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **all practicable steps**: repealed, on 5 May 2003, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **approved code of practice**: amended, on 18 March 1998, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
-- Section 2 **Armed Forces**: inserted, on 5 May 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **coastal cargo**: inserted, on 5 May 2003, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **compliance order**: inserted, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **crew**: repealed, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **Crown organisation**: inserted, as from 18 October 2002, by [section 23(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2 **demise charter**: inserted, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **employee**: substituted, on 5 May 2003, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **employer**: substituted, on 18 October 2002, by [section 23(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2 **employer**: amended, on 5 May 2003, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **enforcement action**: inserted, on 5 May 2003, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **harm**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **hazard**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **hazard notice**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **health and safety committee**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **health and safety representative**: inserted, , on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **infringement notice**: inserted, on 5 May 2003, by [section 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 **matter**: inserted, on 5 May 2003, by [section 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **New Zealand**: inserted, on 5 May 2003, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **New Zealand ship**: inserted, on 5 May 2003, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **petroleum operations**: inserted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
-- Section 2 **place of work**: amended, on 5 May 2003, by [section 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 **ship**: inserted, on 5 May 2003, by [section 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **trained health and safety representative**: inserted, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **union**: inserted, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 **volunteer**: inserted, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **all practicable steps**: repealed, on 5 May 2003, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **approved code of practice**: amended, on 18 March 1998, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 2(1) **Armed Forces**: inserted, on 5 May 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **coastal cargo**: inserted, on 5 May 2003, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **compliance order**: inserted, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **crew**: repealed, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **Crown organisation**: inserted, on 18 October 2002, by [section 23(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) **demise charter**: inserted, on 5 May 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **employee**: substituted, on 5 May 2003, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **employer**: substituted, on 18 October 2002, by [section 23(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) **employer**: amended, on 5 May 2003, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **enforcement action**: inserted, on 5 May 2003, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **harm**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **hazard**: substituted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **hazard notice**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **health and safety committee**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **health and safety representative**: inserted, on 5 May 2003, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **infringement notice**: inserted, on 5 May 2003, by [section 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **limited child care centre**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+- Section 2(1) **limited child care service provider**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+- Section 2(1) **matter**: inserted, on 5 May 2003, by [section 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **New Zealand**: inserted, on 5 May 2003, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **New Zealand ship**: inserted, on 5 May 2003, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **petroleum operations**: inserted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **place of work**: amended, on 5 May 2003, by [section 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **ship**: inserted, on 5 May 2003, by [section 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **trained health and safety representative**: added, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **union**: added, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **volunteer**: added, on 5 May 2003, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(3): substituted, on 5 May 2003, by [section 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
@@ -278,7 +287,7 @@ and **unsafe** and **safety** have corresponding meanings
 
 #### 3 Application of Act to the Crown
 
-(1) Except as expressly provided in subsections (2) and (3) of this section, this Act binds the Crown.
+(1) Except as expressly provided in subsections (2) and (3), this Act binds the Crown.
 
 (2) An instrument of the Crown may be prosecuted for an offence against this Act if, and only if,—
 
@@ -294,7 +303,7 @@ and **unsafe** and **safety** have corresponding meanings
 
 - Section 3(1): amended, on 18 October 2002, by [section 24(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156498) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 3(2): substituted, on 18 October 2002, by [section 24(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156498) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 3(3): inserted, on 18 October 2002, by [section 24(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156498) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(3): added, on 18 October 2002, by [section 24(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156498) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 
 </details>
 
@@ -404,11 +413,11 @@ and **unsafe** and **safety** have corresponding meanings
 
 #### 3E Application of Act to persons receiving on the job training or gaining work experience
 
-(1) This Act, except for [Part 2A](#DLM279241), applies when a person who is not an employee is in a place of work for the purpose of receiving on the job training or gaining work experience **(person A)**.
+(1) This Act, except for [Part 2A](#DLM279241), applies when a person who is not an employee is in a place of work for the purpose of receiving on the job training or gaining work experience (**person A**).
 
 (2) For the purposes of this Act,—
 
-- (a) person A must be treated as if he or she were an employee of the person who has agreed to provide the on the job training or work experience **(person B)**; and
+- (a) person A must be treated as if he or she were an employee of the person who has agreed to provide the on the job training or work experience (**person B**); and
 - (b) person B must be treated as if that person were person A's employer; and
 - (c) person A must be treated as if he or she were at work when in the place of work for the purposes set out in subsection (1).
 
@@ -501,7 +510,7 @@ Every employer shall take all practicable steps to ensure the safety of employee
 - (b) systematically identifying (if possible before, and otherwise as, they arise) new hazards to employees at work; and
 - (c) regularly assessing each hazard identified, and determining whether or not it is a significant hazard.
 
-(2) Where there occurs any accident or harm in respect of which an employer is required by [section 25(1)](#DLM279288) of this Act to record particulars, the employer shall take all practicable steps to ensure that the occurrence is so investigated as to determine whether it was caused by or arose from a significant hazard.
+(2) Where there occurs any accident or harm in respect of which an employer is required by [section 25(1)](#DLM279288) to record particulars, the employer shall take all practicable steps to ensure that the occurrence is so investigated as to determine whether it was caused by or arose from a significant hazard.
 
 <a id="DLM279216"></a>
 
@@ -520,7 +529,7 @@ Where—
   - (i) there are no practicable steps that may be taken to eliminate it; or
   - (ii) all practicable steps to eliminate it have been taken, but it has not been eliminated,—
 
-  the employer shall take all practicable steps to isolate it from the employees.
+the employer shall take all practicable steps to isolate it from the employees.
 
 <a id="DLM279218"></a>
 
@@ -536,7 +545,7 @@ Where—
   - (i) there are no practicable steps that may be taken to isolate it from the employees; or
   - (ii) all practicable steps to isolate it from the employees have been taken, but it has not been isolated,—
 
-  the employer shall take the steps set out in subsection (2) of this section.
+the employer shall take the steps set out in subsection (2).
 
 (2) The steps are—
 
@@ -549,7 +558,7 @@ Where—
 (3) An employer does not comply with subsection (2)(b) by—
 
 - (a) paying an employee an allowance or extra salary or wages instead of providing the protective clothing or equipment; or
-- (b) requiring an employee to provide his or her own protective clothing or equipment as a pre-condition of employment or as a term or condition in an employment agreement.
+- (b) requiring an employee to provide his or her own protective clothing or equipment as a precondition of employment or as a term or condition in an employment agreement.
 
 (4) However, an employer does not have to comply with subsection (2)(b) in relation to protective clothing if—
 
@@ -563,10 +572,10 @@ Where—
 <details><summary>Amendment history</summary>
 
 - Section 10(2)(b): amended, on 5 May 2003, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(3): inserted, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(4): inserted, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(5): inserted, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(6): inserted, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(3): added, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(4): added, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(5): added, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(6): added, on 5 May 2003, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -583,7 +592,7 @@ Where—
   - (i) the monitoring was undertaken by or on behalf of a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)); and
   - (ii) the results have been given to an employer.
 
-(2) Subject to subsection (3) of this section, every employer shall ensure that—
+(2) Subject to subsection (3), every employer shall ensure that—
 
 - (a) every employee is given all results to which this section applies of monitoring of the employee (whether as an individual or as one of a number of employees) in relation to health or safety; and
 - (b) all employees who ask for them are given all results to which this section applies of general monitoring of—
@@ -611,8 +620,8 @@ Where—
 <details><summary>Amendment history</summary>
 
 - Section 12 heading: amended, on 5 May 2003, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 12: amended, on 5 May 2003, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 12(2): inserted, on 5 May 2003, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 12(1): amended, on 5 May 2003, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 12(2): added, on 5 May 2003, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -631,6 +640,87 @@ Every employer shall take all practicable steps to ensure that every employee wh
   such knowledge and experience of similar places, and work, plant, or substances of that kind, as to ensure that the employee's doing the work, using the plant, or dealing with the substance, is not likely to cause harm to the employee or other people; and
 
 - (b) is adequately trained in the safe use of all plant, objects, substances, and protective clothing and equipment that the employee is or may be required to use or handle.
+
+### Duties of employers in relation to Police vetting of employees at limited child care centres
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
+
+<a id="DLM3557407"></a>
+
+#### 13A Limited child care centre employees must be suitable
+
+A limited child care service provider must take all practicable steps to ensure every employee employed to care for children in a limited child care centre is suitable for that role.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
+
+<a id="DLM3557408"></a>
+
+#### 13B Police vetting of employees at limited child care centres
+
+The service provider of a limited child care centre must obtain a Police vet of every person—
+
+- (a) whom the service provider employs, or intends to employ, in a position at the limited child care centre; and
+- (b) who is to work at the service during normal opening hours; and
+- (c) who is not a registered teacher or holder of a limited authority to teach.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
+
+<a id="DLM3557409"></a>
+
+#### 13C Police vetting of contractors and their employees who work at limited child care centres
+
+(1) The service provider of a limited child care centre must obtain a Police vet of every contractor, or the employee of a contractor, who has, or is likely to have, unsupervised access to children at the centre during normal opening hours.
+
+(2) In this section, contractor means a person who, under contract (other than an employment contract), works at a limited child care centre.
+
+<details><summary>Amendment history</summary>
+
+- Section 13C: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
+
+<a id="DLM3557410"></a>
+
+#### 13D Police vet must be obtained before person has unsupervised access to children
+
+(1) A Police vet required under [section 13B](#DLM3557408) or [13C](#DLM3557409) must be obtained before the person has, or is likely to have, unsupervised access to children at the centre during normal opening hours.
+
+(2) The service provider of a limited child care centre that is required under [section 13B](#DLM3557408) or [13C](#DLM3557409) to obtain a Police vet of a person must apply for the vet no later than 2 weeks after the person begins work at the centre.
+
+<details><summary>Amendment history</summary>
+
+- Section 13D: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
+
+<a id="DLM3557411"></a>
+
+#### 13E Procedures relating to Police vets under section 13B or 13C
+
+The service provider of a limited child care centre that applies for a Police vet of a person under [section 13B](#DLM3557408) or [13C](#DLM3557409)—
+
+- (a) must ensure that strict confidentiality is observed for Police vets; and
+- (b) must not take adverse action in relation to a person who is the subject of a Police vet until—
+  - (i) the person has validated the information contained in the vet; or
+  - (ii) the person has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
+
+<details><summary>Amendment history</summary>
+
+- Section 13E: inserted, on 21 December 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
+</details>
 
 <a id="DLM279229"></a>
 
@@ -718,7 +808,7 @@ Every self-employed person shall take all practicable steps to ensure that no ac
 
 is harmed while doing any work (other than residential work) that the contractor was engaged to do.
 
-(2) Subsection (1) of this section shall be read subject to [section 2(2)](#DLM278835) of this Act.
+(2) Subsection (1) shall be read subject to [section 2(2)](#DLM278835).
 
 <a id="DLM279237"></a>
 
@@ -740,7 +830,7 @@ is harmed while doing any work (other than residential work) that the contractor
 - (a) is secondhand; and
 - (b) is sold as is.
 
-(5) In subsection (4)(b), as is means that the plant is sold without any representations or warranties about its quality, durability, or fitness, and with the entire risk in those respects to be borne by the buyer.
+(5) In subsection (4)(b), **as is** means that the plant is sold without any representations or warranties about its quality, durability, or fitness, and with the entire risk in those respects to be borne by the buyer.
 
 (6) This section does not limit the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052).
 
@@ -881,7 +971,7 @@ The purpose of this Part is to require the participation of employees in process
 - (a) the representative were an eligible employee; and
 - (b) the leave were employment relations education leave.
 
-(4) In this section and [section 19F](#DLM279255), **year** —
+(4) In this section and [section 19F](#DLM279255), **year**—
 
 - (a) means a period of 12 months beginning on 1 April and ending on the close of 31 March; and
 - (b) includes the period beginning on 5 May 2003 and ending on the close of 31 March 2004.
@@ -907,7 +997,7 @@ The purpose of this Part is to require the participation of employees in process
 | 51–280 | 1 day for every 8 employees or part of that number |
 | 281 or more | 35 days plus 5 days for every 100 employees or part of that number |
 
-(2) In this section, **specified date** —
+(2) In this section, **specified date**—
 
 - (a) means 1 April; and
 - (b) for the period beginning on 5 May 2003 and ending on the close of 31 March 2004, includes 5 May 2003.
@@ -933,7 +1023,7 @@ The purpose of this Part is to require the participation of employees in process
 
 (3) The Minister may delegate his or her power under subsection (1) to 1 or more persons.
 
-(4) To avoid doubt, a course approved under this section may be a course that is also approved under [section 72](../2000/24-employment-relations-act-2000.md#DLM59947) of the Employment Relations Act 2000
+(4) To avoid doubt, a course approved under this section may be a course that is also approved under [section 72](../2000/24-employment-relations-act-2000.md#DLM59947) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
@@ -997,48 +1087,48 @@ In [sections 19C(1)](#DLM279248) and [19F(1)](#DLM279255), an **employee** means
 
 (2) A notice that the Secretary has asked the Minister to approve a statement under subsection (1) shall include a description of the general purport of the statement; and a notice that the Secretary has asked the Minister to approve the amendment of an approved code of practice shall include a description of the general purport of the amendment.
 
-(3) Subject to subsection (13) of this section, if—
+(3) Subject to subsection (13), if—
 
-- (a) at least a month has passed since the publication of a notice under subsection (1) of this section; and
+- (a) at least a month has passed since the publication of a notice under subsection (1); and
 - (b) the Minister has—
   - (i) consulted all persons affected, or reasonably likely to be affected, by the statement, amendment, or revocation concerned (or representatives of those persons); and
   - (ii) given them a reasonable time within which to comment; and—
   - (iii) considered all written comments (from any person) received within that time,—
 
-  the Minister may, by notice in the *Gazette*, approve the statement, amendment, or revocation.
+the Minister may, by notice in the *Gazette*, approve the statement, amendment, or revocation.
 
-(4) A notice under subsection (3) of this section shall come into force on the later of the following days:
+(4) A notice under subsection (3) shall come into force on the later of the following days:
 
 - (a) the 28th day after the date of its publication in the *Gazette*:
 - (b) a day specified in the notice.
 
-(5) The publication by the Minister of a notice in the *Gazette* approving a statement, amendment, or revocation is conclusive proof that subsection (3)(b) of this section has been complied with in respect of the notice.
+(5) The publication by the Minister of a notice in the *Gazette* approving a statement, amendment, or revocation is conclusive proof that subsection (3)(b) has been complied with in respect of the notice.
 
-(6) The Secretary shall ensure that at all reasonable times copies of approved codes of practice are available at every office of the Department that deals with matters relating to health and safety in employment for inspection and copying by the public.
+(6) The Secretary shall ensure that at all reasonable times copies of approved codes of practice are available at every office of the department that deals with matters relating to health and safety in employment for inspection and copying by the public.
 
 (7) The Secretary may charge any person a reasonable fee for—
 
 - (a) providing the person with a copy of an approved code of practice; or
 - (b) allowing the person to use equipment under the Secretary's control to copy all or any part of an approved code of practice.
 
-(8) Nothing in subsection (6) or subsection (7) of this section requires the Secretary to allow any person to use equipment under the Secretary's control to copy all or any part of an approved code of practice.
+(8) Nothing in subsection (6) or subsection (7) requires the Secretary to allow any person to use equipment under the Secretary's control to copy all or any part of an approved code of practice.
 
-(9) A Court may, in determining whether or not a person charged with failing to comply with any provision of this Act has complied with the provision, have regard to any approved code of practice that—
+(9) A court may, in determining whether or not a person charged with failing to comply with any provision of this Act has complied with the provision, have regard to any approved code of practice that—
 
 - (a) was in force at the time of the alleged failure; and
 - (b) in the form in which it was then in force, related to matters of a kind to which the provision relates.
 
 (10) In the absence of proof to the contrary, a document purporting to be an approved code of practice, or an amendment of an approved code of practice, issued by the Secretary shall in any proceedings be deemed to be an approved code of practice or an amendment of an approved code of practice.
 
-(11) Nothing in subsection (10) of this section limits any method of proof of an approved code of practice or an amendment of an approved code of practice.
+(11) Nothing in subsection (10) limits any method of proof of an approved code of practice or an amendment of an approved code of practice.
 
-(12) Subject to subsection (13) of this section, an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+(12) Subject to subsection (13), an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 (13) The Minister shall not—
 
 - (a) adopt with modification—
   - (i) any document previously approved by another Minister of the Crown; or
-  - (ii) any compliance document (within the meaning of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)); or.
+  - (ii) any compliance document (within the meaning of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)); or
 - (b) approve any amendment of any part of a code of practice that comprises a document referred to in paragraph (a),—
 
 without the consent of the other Minister (or the the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)).
@@ -1051,7 +1141,8 @@ without the consent of the other Minister (or the the chief executive of the dep
 - Section 20(1)(ac): inserted, on 18 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
 - Section 20(1)(ad): inserted, on 5 May 2003, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 20(2): amended, on 18 March 1998, by [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
-- Section 20(12): amended, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 20(12): amended for all other purposes, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 20(12): amended for those items relating to new organisms, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(13): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 20(13)(a): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 20(13)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1064,7 +1155,7 @@ without the consent of the other Minister (or the the chief executive of the dep
 
 #### 21 Regulations
 
-(1) Subject to subsection (2) of this section, the Governor-General may from time to time, on the recommendation of the Minister, by Order in Council, make regulations—
+(1) Subject to subsection (2), the Governor-General may from time to time, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) imposing duties relating to the health or safety of employees or other people on all or any of the following:
   - (i) employers, and other persons who or that control places of work:
@@ -1079,8 +1170,9 @@ without the consent of the other Minister (or the the chief executive of the dep
 
 <details><summary>Amendment history</summary>
 
-- Section 21(1)(a)(iv): inserted, on 5 May 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 21(3): inserted, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 21(1)(a)(iv): added, on 5 May 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 21(3): brought into force for all other purposes, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) of the Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+- Section 21(3): added for those items relating to new organisms, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
 </details>
 
@@ -1088,7 +1180,7 @@ without the consent of the other Minister (or the the chief executive of the dep
 
 #### 22 Application of regulations
 
-Regulations under [section 21(1)(a)](#DLM279280) of this Act may impose duties—
+Regulations under [section 21(1)(a)](#DLM279280) may impose duties—
 
 - (a) on all employers or other persons who or that control places of work:
 - (b) on employers, or other persons who or that control places of work, of a particular kind or description:
@@ -1104,7 +1196,7 @@ Regulations under [section 21(1)(a)](#DLM279280) of this Act may impose duties�
 
 #### 23 Other provisions relating to regulations
 
-(1) Regulations made under [section 21(1)(a)](#DLM279280) of this Act may provide for all or any of the following matters:
+(1) Regulations made under [section 21(1)(a)](#DLM279280) may provide for all or any of the following matters:
 
 - (a) the registration, licensing, or certification of plant, and places of work:
 - (b) the recording, notification, and investigation of the occurrence in places of work of events that (whether or not any person was in fact harmed) might have caused any person serious harm:
@@ -1120,10 +1212,10 @@ Regulations under [section 21(1)(a)](#DLM279280) of this Act may impose duties�
   - (ii) acts performed and services provided under this Act:
 - (k) the granting of exemption from any obligation or requirement under the regulations:
 - (l) the approval, and withdrawal of approval, of testing institutions:
-- (m) the procedures of inquiries under [section 27](#DLM279297) of this Act:
+- (m) the procedures of inquiries under [section 27](#DLM279297):
 - (n) the provision of accommodation for employees, contractors, subcontractors, or employees of contractors or subcontractors.
 
-(2) Regulations made under [section 21(1)(a)](#DLM279280) of this Act may incorporate by reference all or any part of any—
+(2) Regulations made under [section 21(1)(a)](#DLM279280) may incorporate by reference all or any part of any—
 
 - (a) New Zealand Standard:
 - (b) standard, requirement, recommended practice, rule, statute, or regulation, of any foreign government or organisation:
@@ -1131,11 +1223,11 @@ Regulations under [section 21(1)(a)](#DLM279280) of this Act may impose duties�
 
 (3) Any material incorporated in regulations by reference shall be deemed for all purposes to form part of the regulations; but any amendment made to the material after the commencement of the regulations shall not have effect until regulations have been made incorporating the amendment into the regulations.
 
-(4) A copy of all material incorporated in regulations by reference shall be made available at the Head Office of the Department for inspection by the public free of charge.
+(4) A copy of all material incorporated in regulations by reference shall be made available at the Head Office of the department for inspection by the public free of charge.
 
-(5) Regulations made under [section 21(1)(a)](#DLM279280) of this Act may impose prohibitions.
+(5) Regulations made under [section 21(1)(a)](#DLM279280) may impose prohibitions.
 
-(6) Regulations made under [section 21(1)(a)](#DLM279280) of this Act may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
+(6) Regulations made under [section 21(1)(a)](#DLM279280) may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
 
 (7) The fact that any provision of any regulations made under this Act contains an example does not limit or affect the generality of any other provision of those regulations.
 
@@ -1187,10 +1279,10 @@ may be amended or revoked by regulations made under this Act; but until so revok
 
 (1C) Subsection (1B) does not require the occupier of a home to maintain a register or record accidents or serious harm that occur to self-employed persons at work in the home.
 
-(2) Subsection (3) of this section applies to—
+(2) Subsection (3) applies to—
 
 - (a) serious harm in respect of which an employer, self-employed person, or principal is required by this section to record particulars; and
-- (b) accidents of a kind or description required by regulations made under [section 21](#DLM279280) of this Act to be notified to the Secretary.
+- (b) accidents of a kind or description required by regulations made under [section 21](#DLM279280) to be notified to the Secretary.
 
 (3) If there occurs any serious harm or accident to which this subsection applies, the employer, self-employed person, or principal concerned must,—
 
@@ -1209,7 +1301,7 @@ may be amended or revoked by regulations made under this Act; but until so revok
 - Section 25(1C): inserted, on 5 May 2003, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 25(2)(a): amended, on 5 May 2003, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 25(3): substituted, on 5 May 2003, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(4): inserted, as from 5 December 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).
+- Section 25(4): added, on 5 December 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).
 
 </details>
 
@@ -1219,8 +1311,8 @@ may be amended or revoked by regulations made under this Act; but until so revok
 
 The Secretary must, as soon as practicable after he or she is notified of an accident under [section 25](#DLM279288), provide the notice or information that has been given to the Secretary to—
 
-- (a) the person who must be notified of the particulars of an accident under [section 17(3)](124-gas-act-1992.md#DLM285763) of the Gas Act 1992 if the Secretary is of the opinion that [section 17](124-gas-act-1992.md#DLM285763) of that Act applies to the accident; and
-- (b) the person who must be notified of the particulars of an accident under [section 16(3)](122-electricity-act-1992.md#DLM282438) of the Electricity Act 1992 if the Secretary is of the opinion that [section 16](122-electricity-act-1992.md#DLM282438) of that Act applies to the accident.
+- (a) the person who must be notified of the particulars of an accident under [section 17(3)](124-gas-act-1992.md#DLM285763) of the Gas Act 1992 if the Secretary is of the opinion that section 17 of that Act applies to the accident; and
+- (b) the person who must be notified of the particulars of an accident under [section 16(3)](122-electricity-act-1992.md#DLM282438) of the Electricity Act 1992 if the Secretary is of the opinion that section 16 of that Act applies to the accident.
 
 <details><summary>Amendment history</summary>
 
@@ -1238,15 +1330,16 @@ The Secretary must, as soon as practicable after he or she is notified of an acc
 - (b) to maintain the access of the general public to an essential service or utility; or
 - (c) to prevent serious damage to or serious loss of property.
 
-(2) Subsection (1) of this section does not apply where a person is seriously harmed by—
+(2) Subsection (1) does not apply where a person is seriously harmed by—
 
 - (a) an accident involving a motor vehicle on a public highway; or
 - (b) an accident being investigated under Part 8 of the Shipping and Seamen Act 1952, the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710), the [Electricity Act 1992](122-electricity-act-1992.md#DLM281857), or the [Gas Act 1992](124-gas-act-1992.md#DLM285411); or
-- (c) an accident being investigated by a member of the Police.
+- (c) an accident being investigated by a constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 26(2)(b): amended, on 1 April 1993, by [section 173](122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Section 26(2)(b): amended, on 1 April 1993, by [section 173(2)](122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Section 26(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1254,18 +1347,19 @@ The Secretary must, as soon as practicable after he or she is notified of an acc
 
 #### 27 Inquiry into cause of accident
 
-(1) If an accident happens at any place of work, or if any person is seriously harmed while at work, the Minister may, after consultation with the Minister of the Crown who is responsible for the Department for Courts, direct an inquiry to be held before a District Court Judge.
+(1) If an accident happens at any place of work, or if any person is seriously harmed while at work, the Minister may, after consultation with the Minister of the Crown who is responsible for the Ministry of Justice, direct an inquiry to be held before a District Court Judge.
 
-(2) To assist the Judge, the Minister may appoint 2 or more people with skills or knowledge relevant to the subject-matter of the inquiry.
+(2) To assist the Judge, the Minister may appoint 2 or more people with skills or knowledge relevant to the subject matter of the inquiry.
 
 (3) The Judge may hold the inquiry at any times and places the Judge appoints, and shall report on the cause of the accident to the Minister.
 
-(4) The Judge has all the powers of a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and subject to subsections (2) and (3) of this section, that Act shall apply accordingly.
+(4) The Judge has all the powers of a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and subject to subsections (2) and (3), that Act shall apply accordingly.
 
-(5) Nothing in subsection (1) of this section applies to an accident or occurrence that is being (or has been) investigated under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
+(5) Nothing in subsection (1) applies to an accident or occurrence that is being (or has been) investigated under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 27(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -1398,7 +1492,7 @@ The functions of an inspector are—
 - (e) require the employer, or any other person who or that controls the place of work, to produce documents or information relating to the place of work or the employees who work there and permit the inspector to examine and make copies or extracts of the documents and information:
 - (f) require the employer, or any other person who or that controls the place of work, to make or provide statements, in any form and manner the inspector specifies, about conditions, material, or equipment that affect the safety or health of employees who work there.
 
-(1A) An inspector may do any of the things referred to in subsection [(1)](#DLM279616), whether or not—
+(1A) An inspector may do any of the things referred to in subsection (1), whether or not—
 
 - (a) the inspector or the person whom the inspector is dealing with is in the place of work; or
 - (b) the place of work is still a place of work; or
@@ -1410,12 +1504,12 @@ The functions of an inspector are—
   - (ii) in the place where the inspector is; or
   - (iii) in another place.
 
-(2) Notwithstanding subsection (1) or subsection (1A) of this section, an inspector shall not enter a place of work—
+(2) Notwithstanding subsection (1) or subsection (1A), an inspector shall not enter a place of work—
 
 - (a) that is, or is within, a home; or
 - (b) through a home,—
 
-except with the consent of an occupier or pursuant to a warrant issued under subsection (3) of this section.
+except with the consent of an occupier or pursuant to a warrant issued under subsection (3).
 
 (3) A District Court Judge who, on application made on oath, is satisfied that there is reasonable ground for believing that a home—
 
@@ -1424,9 +1518,9 @@ except with the consent of an occupier or pursuant to a warrant issued under sub
 
 may issue to an inspector named in it a warrant to enter any part of the home that is, or is the only practicable means through which the inspector may enter, the place of work.
 
-(4) Notwithstanding subsection (1) of this section, an inspector shall not enter a defence area (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) except in accordance with a written agreement between the Secretary and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
+(4) Notwithstanding subsection (1), an inspector shall not enter a defence area (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) except in accordance with a written agreement between the Secretary and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
 
-(5) Notwithstanding subsection (1)(e) of this section, if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
+(5) Notwithstanding subsection (1)(e), if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
 
 - (a) require any person to produce; or
 - (b) examine; or
@@ -1467,23 +1561,23 @@ the document or information (or that part of the document or information).
 - (c) determining whether or not this Act has been, is being, or is likely to be complied with; or
 - (d) gathering evidence to support the taking of enforcement action.
 
-(2) Where an inspector removes or retains a sample, material, substance, or thing under subsection (1) of this section, the following provisions shall apply:
+(2) Where an inspector removes or retains a sample, material, substance, or thing under subsection (1), the following provisions shall apply:
 
 - (a) as soon as it is reasonable after removing or retaining it, the inspector shall give the employer or other person apparently in charge of the place of work concerned written notice of—
   - (i) what has been (or is being) removed or retained; and
   - (ii) why it has been (or is being) removed or retained; and
   - (iii) where it will be kept in the meantime:
-- (b) subject to paragraph (c) of this subsection, within 7 days of removing or retaining it, the inspector shall give the employer or other person apparently in charge of the place of work concerned written notice of whether the inspector intends to return it or destroy it:
+- (b) subject to paragraph (c), within 7 days of removing or retaining it, the inspector shall give the employer or other person apparently in charge of the place of work concerned written notice of whether the inspector intends to return it or destroy it:
 - (c) where it is practicable to do so the sample, material, substance, or thing shall be returned to its owner—
   - (i) when it is no longer required for any purpose under this Act (or any other enactment); or
-  - (ii) if a Court earlier orders its return.
+  - (ii) if a court earlier orders its return.
 
 (3) This section does not allow an inspector to take a sample from a person's body unless the inspector has that person's informed consent to the taking of the sample.
 
 <details><summary>Amendment history</summary>
 
 - Section 33(1): substituted, on 5 May 2003, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 33(3): inserted, on 5 May 2003, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 33(3): added, on 5 May 2003, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -1512,7 +1606,7 @@ the document or information (or that part of the document or information).
 
 #### 35 Powers of entry and inspection of departmental medical practitioners
 
-For the purposes of this Act, any departmental medical practitioner may at any reasonable time enter any place of work and do anything specified in any of paragraphs (a), (b), (c), and (e) of [section 31(1)](#DLM279616) of this Act as if the departmental medical practitioner is an inspector; and subsections (2) to (4), and (6) of section 31, and [section 32](#DLM279619) of this Act shall have effect accordingly.
+For the purposes of this Act, any departmental medical practitioner may at any reasonable time enter any place of work and do anything specified in any of paragraphs (a), (b), (c), and (e) of [section 31(1)](#DLM279616) as if the departmental medical practitioner is an inspector; and subsections (2) to (4), and (6) of section 31, and [section 32](#DLM279619) shall have effect accordingly.
 
 <a id="DLM279628"></a>
 
@@ -1526,7 +1620,7 @@ If satisfied that—
   - (ii) the extent to which the employee is or has been exposed to the hazard; or
   - (iii) the extent to which the employee's health has been or may have been affected by exposure to the hazard,—
 
-  a departmental medical practitioner may, by notice in writing to the employee, require the employee—
+a departmental medical practitioner may, by notice in writing to the employee, require the employee—
 
 - (c) to—
   - (i) be examined by a medical practitioner; and
@@ -1552,7 +1646,7 @@ If satisfied that—
 
 - (a) an employee—
   - (i) is, has been, or may have been, exposed to a significant hazard while at work; and
-  - (ii) has failed or refused, without reasonable cause, to comply with a notice under [section 36](#DLM279628) of this Act; or
+  - (ii) has failed or refused, without reasonable cause, to comply with a notice under [section 36](#DLM279628); or
 - (b) an employee has been so harmed by exposure to a significant hazard while at work that the employee should not continue to be exposed to the hazard,—
 
 the departmental medical practitioner may, by written notice to the employee (a copy of which the departmental medical practitioner shall give to the employer),—
@@ -1566,7 +1660,7 @@ the departmental medical practitioner may, by written notice to the employee (a 
 
 #### 38 Administrative provisions
 
-[Sections 44 to 48](#DLM279638), [57](#DLM279914), and [58](#DLM279916) of this Act shall have effect in relation to departmental medical practitioners and suspension notices as if—
+[Sections 44 to 48](#DLM279638), [57](#DLM279914), and [58](#DLM279916) shall have effect in relation to departmental medical practitioners and suspension notices as if—
 
 - (a) every reference to an inspector is a reference to a departmental medical practitioner; and
 - (b) every reference to a notice is a reference to a suspension notice.
@@ -1607,7 +1701,7 @@ may give the person written notice to comply with the provision.
 - (b) given to a person apparently in charge of any activity, building, place of work, plant, process, situation, structure, or substance to which the provision of this Act that the inspector believes has not been complied with applies; or
 - (c) posted to any such person by registered letter.
 
-(2) An improvement notice posted under subsection (1)(c) of this section shall be deemed to have been received on the 7th day after it was posted.
+(2) An improvement notice posted under subsection (1)(c) shall be deemed to have been received on the seventh day after it was posted.
 
 <a id="DLM279635"></a>
 
@@ -1659,7 +1753,7 @@ An inspector's notice may be addressed to any person under the person's legal na
 
 <details><summary>Amendment history</summary>
 
-- Section 45(2): inserted, on 5 May 2003, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 45(2): added, on 5 May 2003, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -1671,11 +1765,11 @@ An inspector's notice may be addressed to any person under the person's legal na
 
 (1) Any person affected by an inspector's notice or any variation of an inspector's notice may, within 14 days of its being given, appeal against it to a District Court on the grounds that it is unreasonable.
 
-(2) The Court shall inquire into the circumstances of the notice or variation, and may vary, rescind, or confirm it.
+(2) The court shall inquire into the circumstances of the notice or variation, and may vary, rescind, or confirm it.
 
 (3) An appeal against an inspector's notice or variation does not operate as a stay of the notice or variation.
 
-(4) Subsections (1) to (3) of this section shall have effect in respect of—
+(4) Subsections (1) to (3) shall have effect in respect of—
 
 - (a) any notice given by an inspector under regulations made under this Act; and
 - (b) any failure or refusal by an inspector to give or allow an exemption, suspension, or variation provided for in regulations made under this Act,—
@@ -1778,7 +1872,7 @@ the person commits an offence against this Act.
 - (b) a fine of not more than $500,000; or
 - (c) both.
 
-(4) A person charged with an offence under this section may be convicted of an offence against [section 50](#DLM279658) of this Act as if the person had been charged under that section.
+(4) A person charged with an offence under this section may be convicted of an offence against [section 50](#DLM279658) as if the person had been charged under that section.
 
 <details><summary>Amendment history</summary>
 
@@ -1795,15 +1889,14 @@ the person commits an offence against this Act.
 
 - (a) a provision of [Part 2](#DLM279211) other than [section 16(3)](#DLM279233); or
 - (b) [section 19B](#DLM279245), [section 25](#DLM279288), [section 26](#DLM279295), [section 37(2)](#DLM279630), [section 39(5)](#DLM279633), [section 42(1)](#DLM279636), [section 43](#DLM279637), [section 47](#DLM279653), [section 48](#DLM279654), [section 56I(2)](#DLM279911), [section 58](#DLM279916), or [clause 6](#DLM279962) of Schedule 1A; or
-- (c) a provision of any regulations made under this Act, or continued in force by section [24](#DLM279285), declared by the regulations to be a provision to which this section applies.
+- (c) a provision of any regulations made under this Act, or continued in force by [section 24](#DLM279285), declared by the regulations to be a provision to which this section applies.
 
 (2) Every person who fails to comply with [section 16(3)](#DLM279233) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 50(1)(a): amended, on 18 March 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
 - Section 50(1): substituted, on 5 May 2003, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 50(2): inserted, on 18 March 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 50(2): added, on 18 March 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
 
 </details>
 
@@ -1811,18 +1904,18 @@ the person commits an offence against this Act.
 
 #### 51 Actions taken to prevent harm
 
-Notwithstanding [sections 49](#DLM279656) and [50](#DLM279658) of this Act, where any employee harms any person by taking any action necessary for the protection of that person or any other person from harm,—
+Notwithstanding [sections 49](#DLM279656) and [50](#DLM279658), where any employee harms any person by taking any action necessary for the protection of that person or any other person from harm,—
 
-- (a) the employee does not thereby commit an offence against [section 19](#DLM279239) of this Act; and
-- (b) the employee's employer does not thereby commit an offence against [section 15](#DLM279232) of this Act.
+- (a) the employee does not thereby commit an offence against [section 19](#DLM279239); and
+- (b) the employee's employer does not thereby commit an offence against [section 15](#DLM279232).
 
 <a id="DLM279663"></a>
 
 #### 51A Sentencing criteria
 
-(1) This section applies when the Court is determining how to sentence or otherwise deal with a person convicted of an offence under this Act.
+(1) This section applies when the court is determining how to sentence or otherwise deal with a person convicted of an offence under this Act.
 
-(2) The Court must apply the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and must have particular regard to—
+(2) The court must apply the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and must have particular regard to—
 
 - (a) [sections 7 to 10](../2002/9-sentencing-act-2002.md#DLM135543) of that Act; and
 - (b) the requirements of [sections 35](../2002/9-sentencing-act-2002.md#DLM136002) and [40](../2002/9-sentencing-act-2002.md#DLM136009) of that Act relating to the financial capacity of the person to pay any fine or sentence of reparation imposed; and
@@ -1885,9 +1978,7 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 <details><summary>Amendment history</summary>
 
 - Section 54: substituted, on 5 May 2003, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 54(2): inserted, on 18 October 2002, by [section 25](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156499) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 54(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 54(3): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 54(3): amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
 </details>
@@ -1904,10 +1995,10 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 - (b) an enforcement authority has not taken prosecution action under any other Act against any possible defendant in respect of the same incident, situation, or set of circumstances; and
 - (c) any person has received notification from the Secretary under [section 54(2)](#DLM279669) that an inspector has not and will not take enforcement action against any possible defendant in respect of the same matter.
 
-(3) Despite subsection [(2)(b)](#DLM279675), a person may lay an information even though an enforcement authority has taken prosecution action if—
+(3) Despite subsection (2)(b), a person may lay an information even though an enforcement authority has taken prosecution action if—
 
-- (a) the person has leave of the Court to lay the information; and
-- (b) subsection [(2)(a)](#DLM279675) and [(c)](#DLM279675) is complied with.
+- (a) the person has leave of the court to lay the information; and
+- (b) subsection (2)(a) and (c) is complied with.
 
 <details><summary>Amendment history</summary>
 
@@ -1945,13 +2036,13 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 (3) An application under subsection (2) must be made within 1 month after receiving notice from the Secretary under subsection (1)(b).
 
-(4) The Court must not grant an extension of time unless it is satisfied—
+(4) The court must not grant an extension of time unless it is satisfied—
 
 - (a) that another person wishes to decide whether to lay an information in respect of that matter; and
 - (b) it is unreasonable, having regard to the time taken by an inspector to respond to the matter, to expect, or to have expected, the person to make that decision before the 6-month period referred to in [section 54B](#DLM279677) expires; and
 - (c) an application under [section 54D](#DLM279681) has not been made.
 
-(5) The Court must give the following persons an opportunity to be heard:
+(5) The court must give the following persons an opportunity to be heard:
 
 - (a) the person seeking the extension:
 - (b) any proposed defendant:
@@ -1973,14 +2064,14 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 (3) An application under subsection (2) must be made within the 6-month period.
 
-(4) The Court must not grant an extension unless it is satisfied that—
+(4) The court must not grant an extension unless it is satisfied that—
 
 - (a) an inspector reasonably requires longer than the 6-month period to decide whether to lay an information; and
 - (b) the reason for requiring the longer period is that the investigation of the events and issues surrounding the alleged offence is complex or time consuming; and
 - (c) it is in the public interest in the circumstances that an information is able to be laid after the 6-month period expires; and
 - (d) laying the information after the 6-month period expires will not unfairly prejudice the proposed defendant in defending the charge.
 
-(5) The Court must give the following persons an opportunity to be heard:
+(5) The court must give the following persons an opportunity to be heard:
 
 - (a) the person seeking the extension:
 - (b) the proposed defendant:
@@ -2008,18 +2099,18 @@ Nothing in this Act prevents the taking of enforcement action by an inspector or
 
 #### 55 Other provisions relating to offences
 
-(1) An information laid by an inspector in respect of any offence against this Act may be proceeded with and conducted by the informant, any other inspector, or any other person permitted by the Court to proceed with and conduct it.
+(1) An information laid by an inspector in respect of any offence against this Act may be proceeded with and conducted by the informant, any other inspector, or any other person permitted by the court to proceed with and conduct it.
 
-(2) For the purposes of subsection (1) of this section, no person shall be called on to prove that—
+(2) For the purposes of subsection (1), no person shall be called on to prove that—
 
 - (a) the person is an inspector; or
 - (b) an information was laid by an inspector.
 
-(3) In any proceedings for an offence against this Act in respect of a duty imposed by this Act on employers or persons who control places of work, it is enough to state the name or title under which a person who or that is ostensibly an employer or such a person is usually known or appears to carry on business; and the Court may from time to time amend the indictment or information as to the actual name of the defendant.
+(3) In any proceedings for an offence against this Act in respect of a duty imposed by this Act on employers or persons who control places of work, it is enough to state the name or title under which a person who or that is ostensibly an employer or such a person is usually known or appears to carry on business; and the court may from time to time amend the indictment or information as to the actual name of the defendant.
 
 (3A) Subsection (3) is subject to [section 3(2)](#DLM279187).
 
-(4) In addition to any penalty imposed, a Court may require a person convicted of an offence against this Act to remedy any matter in respect of which the person was convicted.
+(4) In addition to any penalty imposed, a court may require a person convicted of an offence against this Act to remedy any matter in respect of which the person was convicted.
 
 (5) An inspector may lay an information for an offence against the Department of Labour, or any other agency designated under [section 28B](#DLM279606) to administer this Act, only with the authority of the Solicitor-General.
 
@@ -2028,8 +2119,8 @@ Nothing in this Act prevents the taking of enforcement action by an inspector or
 <details><summary>Amendment history</summary>
 
 - Section 55(3A): inserted, on 18 October 2002, by [section 26](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157101) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 55(5): inserted, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 55(6): inserted, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 55(5): added, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 55(6): added, on 5 May 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -2044,7 +2135,7 @@ Nothing in this Act prevents the taking of enforcement action by an inspector or
 <details><summary>Amendment history</summary>
 
 - Section 56 heading: amended, on 18 October 2002, by [section 27(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157102) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 56(2): inserted, on 18 October 2002, by [section 27(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157102) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 56(2): added, on 18 October 2002, by [section 27(2)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157102) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 
 </details>
 
@@ -2060,7 +2151,7 @@ Nothing in this Act prevents the taking of enforcement action by an inspector or
 
 #### 56A Infringement offences
 
-In [sections 56B to 56H](#DLM279695), an infringement offence means an offence described in [section 50(1)](#DLM279658).
+In [sections 56B to 56H](#DLM279695), an **infringement offence** means an offence described in [section 50(1)](#DLM279658).
 
 <details><summary>Amendment history</summary>
 
@@ -2078,7 +2169,7 @@ In [sections 56B to 56H](#DLM279695), an infringement offence means an offence d
 - (b) the person has had prior warning of the infringement offence under [section 56C](#DLM279697); and
 - (c) an inspector or another person has not taken enforcement action against the same defendant in respect of the same matter.
 
-(2) An inspector may revoke an infringement notice before the infringement fee is paid, or an order for payment of a fine is made or deemed to be made by a Court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+(2) An inspector may revoke an infringement notice before the infringement fee is paid, or an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 (3) An infringement notice is revoked by giving written notice to the person to whom it was issued that the notice is revoked.
 
@@ -2211,11 +2302,12 @@ A person has had prior warning of an infringement offence if the person has been
 
 #### 56G Payment of infringement fee
 
-The Secretary must pay all infringement fees received into the Crown Bank Account.
+The Secretary must pay all infringement fees received into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 56G: inserted, on 5 May 2003, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 56G: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -2295,7 +2387,7 @@ No person shall—
 
 (1) In this section,—
 
-**the applicable Act** means the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+**the applicable Act** means the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **earner**, **earnings**, **earnings as a self-employed person**, and **Corporation** have the same meanings as in [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the applicable Act
 
@@ -2319,27 +2411,34 @@ No person shall—
 
 (5) The Corporation may charge the Secretary a fee for collecting the funding levy.
 
-(6) The Secretary must pay into the Crown Bank Account all of the funding levy the Corporation pays to the Secretary.
+(6) The Secretary must pay into a Crown Bank Account all of the funding levy the Corporation pays to the Secretary.
 
 (7) The Minister must not recommend the making of regulations for the purposes of subsection (2) without first consulting the Corporation.
 
-(8) Subsection (7) does not limit the generality of [section 21(2)](#DLM279280) of this Act.
+(8) Subsection (7) does not limit the generality of [section 21(2)](#DLM279280).
 
 <details><summary>Amendment history</summary>
 
 - Section 59: substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 59(1) **the applicable Act**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(1) **Residual Claims levy**: repealed, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(1) **Work Account levy**: added, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 59(2)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 59(2)(c): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 59(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 59(3): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(3)(a): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(3)(b): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59(3)(c): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 59(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
 ### Information provided by Accident Rehabilitation and Compensation Insurance Corporation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 1999, pursuant to section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+
+</details>
 
 <a id="DLM279936"></a>
 
@@ -2367,11 +2466,11 @@ An inspector who, in the course of the inspector's duties, discovers anything th
 
 #### 62 Consequential amendments, repeals, revocations, and savings
 
-(1) The enactments specified in [Schedule 3](#DLM279968) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 3](#DLM279968) are hereby repealed.
 
-(2) The enactments specified in [Schedule 2](#DLM279964) to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+(2) The enactments specified in [Schedule 2](#DLM279964) are hereby consequentially amended in the manner indicated in that schedule.
 
-(3) The Orders in Council and notices specified in [Schedule 4](#DLM279969) to this Act are hereby revoked.
+(3) The Orders in Council and notices specified in [Schedule 4](#DLM279969) are hereby revoked.
 
 (4) Every reference in any enactment passed before the repeal of the Factories and Commercial Premises Act 1981 to a factory within the meaning of that Act shall have effect as if that Act is still in force.
 
@@ -2379,7 +2478,7 @@ An inspector who, in the course of the inspector's duties, discovers anything th
 
 <details><summary>Amendment history</summary>
 
-- Section 62(5): repealed, on 1 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 62(5): repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 
 </details>
 
@@ -2389,19 +2488,53 @@ An inspector who, in the course of the inspector's duties, discovers anything th
 
 [s 2(4)](#DLM278835)
 
-- 1 Any of the following conditions that amounts to or results in permanent loss of bodily function, or temporary severe loss of bodily function: respiratory disease, noise-induced hearing loss, neurological disease, cancer, dermatalogical disease, communicable disease, musculoskeletal disease, illness caused by exposure to infected material, decompression sickness, poisoning, vision impairment, chemical or hot-metal burn of eye, penetrating wound of eye, bone fracture, laceration, crushing.
-- 2 Amputation of body part.
-- 3 Burns requiring referral to a specialist medical practitioner or specialist outpatient clinic.
-- 4 Loss of consciousness from lack of oxygen.
-- 5 Loss of consciousness, or acute illness requiring treatment by a medical practitioner, from absorption, inhalation, or ingestion, of any substance.
-- 6 Any harm that causes the person harmed to be hospitalised for a period of 48 hours or more commencing within 7 days of the harm's occurrence.
+<a id="DLM3567834"></a>
+
+#### 1
+
+Any of the following conditions that amounts to or results in permanent loss of bodily function, or temporary severe loss of bodily function: respiratory disease, noise-induced hearing loss, neurological disease, cancer, dermatalogical disease, communicable disease, musculoskeletal disease, illness caused by exposure to infected material, decompression sickness, poisoning, vision impairment, chemical or hot-metal burn of eye, penetrating wound of eye, bone fracture, laceration, crushing.
+
+<a id="DLM3567835"></a>
+
+#### 2
+
+Amputation of body part.
+
+<a id="DLM3567836"></a>
+
+#### 3
+
+Burns requiring referral to a specialist medical practitioner or specialist outpatient clinic.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+</details>
+
+<a id="DLM3567837"></a>
+
+#### 4
+
+Loss of consciousness from lack of oxygen.
+
+<a id="DLM3567838"></a>
+
+#### 5
+
+Loss of consciousness, or acute illness requiring treatment by a medical practitioner, from absorption, inhalation, or ingestion, of any substance.
+
+<details><summary>Amendment history</summary>
+
 - Schedule 1 clause 5: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
+
+<a id="DLM3567839"></a>
+
+#### 6
+
+Any harm that causes the person harmed to be hospitalised for a period of 48 hours or more commencing within 7 days of the harm's occurrence.
 
 <a id="DLM279952"></a>
 
@@ -2523,27 +2656,35 @@ The following functions of health and safety representatives are examples of fun
 
 [s 62(2)](#DLM279941)
 
-<a id="DLM2709000"></a>
-
-#### Machinery Act 1950 (1950 No 52)
-
 <a id="DLM2709001"></a>
 
-#### Boilers, Lifts, and Cranes Act 1950 (1950 No 53)
+#### Boilers, Lifts, and Cranes Act 1950 (1950 No 53) (RS Vol 1, p 377)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2709002"></a>
 
-#### Disabled Persons Community Welfare Act 1975 (1975 No 122)
+#### Disabled Persons Community Welfare Act 1975 (1975 No 122) (RS Vol 26, p 143)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789)*.
+
+<a id="DLM2709000"></a>
+
+#### Machinery Act 1950 (1950 No 52) (RS Vol 18, p 409)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md)*.
+
+<a id="DLM3567840"></a>
+
+#### Marine Pollution Act 1974 (1974 No 14) (RS Vol 24, p 499)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2709003"></a>
 
 #### Wages Protection Act 1983 (1983 No 143)
 
-<details><summary>Amendment history</summary>
-
-- Schedule 2: amended, on 20 August 1998, by [section 481(1)](../1994/104-maritime-transport-act-1994.md#DLM339223) of the Maritime Transport Act 1994 (1994 No 104).
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1983/143-wages-protection-act-1983.md#DLM74807)*.
 
 <a id="DLM279968"></a>
 
@@ -2551,605 +2692,479 @@ The following functions of health and safety representatives are examples of fun
 
 [s 62(1)](#DLM279941)
 
-<a id="DLM2709004"></a>
+<a id="DLM2709103"></a>
 
-#### Petroleum Act 1937 (1937 No 27)
+#### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709005"></a>
-
-#### Bush Workers Act 1945 (1945 No 27)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709006"></a>
-
-#### Machinery Act 1950 (1950 No 52)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md).*
-
-<a id="DLM2709007"></a>
-
-#### Boilers, Lifts, and Cranes Act 1950 (1950 No 53)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709008"></a>
-
-#### Geothermal Energy Act 1953 (1953 No 102)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709009"></a>
-
-#### Machinery Amendment Act 1956 (1956 No 17)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709010"></a>
-
-#### Health Act 1956 (1956 No 65)
-
-*Amendment(s) incorporated in the [Act(s)](../1956/65-health-act-1956.md#DLM305839).*
-
-<a id="DLM2709011"></a>
-
-#### Geothermal Energy Amendment Act 1957 (1957 No 51)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709012"></a>
-
-#### Construction Act 1959 (1959 No 32)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709013"></a>
-
-#### Shearers Act 1962 (1962 No 136)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709014"></a>
-
-#### Machinery Amendment Act 1965 (1965 No 52)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709015"></a>
-
-#### Construction Amendment Act 1966 (1966 No 40)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709016"></a>
-
-#### Geothermal Energy Amendment Act 1966 (1966 No 50)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709017"></a>
-
-#### Boilers, Lifts, and Cranes Amendment Act 1966 (1966 No 100)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709018"></a>
-
-#### Bush Workers Amendment Act 1967 (1967 No 27)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709019"></a>
-
-#### Construction Amendment Act 1967 (1967 No 64)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709020"></a>
-
-#### Machinery Amendment Act 1968 (1968 No 28)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709021"></a>
-
-#### Construction Amendment Act 1968 (1968 No 74)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709022"></a>
-
-#### Construction Amendment Act 1969 (1969 No 11)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709023"></a>
-
-#### Machinery Amendment Act 1969 (1969 No 33)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709024"></a>
-
-#### Geothermal Energy Amendment Act 1969 (1969 No 79)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709025"></a>
-
-#### Construction Amendment Act 1970 (1970 No 32)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709026"></a>
-
-#### Machinery Amendment Act 1970 (1970 No 128)
-
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2709027"></a>
 
-#### Age of Majority Act 1970 (1970 No 137)
+#### Age of Majority Act 1970 (1970 No 137) (RS Vol 21, p 1)
 
-*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396478).*
-
-<a id="DLM2709028"></a>
-
-#### Mining Act 1971 (1971 No 25)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709029"></a>
-
-#### Boilers, Lifts, and Cranes Amendment Act 1971 (1971 No 84)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709030"></a>
-
-#### Construction Amendment Act 1971 (1971 No 90)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709031"></a>
-
-#### Construction Amendment Act 1972 (1972 No 51)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709032"></a>
-
-#### Mining Amendment Act 1972 (1972 No 83)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709033"></a>
-
-#### Geothermal Energy Amendment Act 1973 (1973 No 64)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709034"></a>
-
-#### Mining Amendment Act 1973 (1973 No 76)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709035"></a>
-
-#### Petroleum Amendment Act 1975 (1975 No 43)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709036"></a>
-
-#### Construction Amendment Act 1975 (1975 No 64)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709037"></a>
-
-#### Mining Amendment Act 1975 (1975 No 91)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709038"></a>
-
-#### Machinery Amendment Act 1976 (1976 No 37)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709039"></a>
-
-#### Construction Amendment Act 1976 (1976 No 810
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709040"></a>
-
-#### Territorial Sea and Exclusive Economic Zone Act 1977 (1977 No 28)
-
-*Amendment(s) incorporated in the [Act(s)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).*
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396478)*.
 
 <a id="DLM2709041"></a>
 
-#### Agricultural Workers Act 1977 (1977 No 43)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709042"></a>
-
-#### Geothermal Energy Amendment Act 1977 (1977 No 89)
-
-*Amendment(s) incorporated in the Act(s).*
+#### Agricultural Workers Act 1977 (1977 No 43) (RS Vol 22, p 1)
 
 <a id="DLM2709043"></a>
 
-#### Agricultural Workers Amendment Act 1977 (1977 No 106)
+#### Agricultural Workers Amendment Act 1977 (1977 No 106) (RS Vol 22, p 14)
 
-*Amendment(s) incorporated in the Act(s).*
+<a id="DLM2709056"></a>
 
-<a id="DLM2709044"></a>
+#### Agricultural Workers Amendment Act 1981 (1981 No 8) (RS Vol 22, p 15)
 
-#### Construction Amendment Act 1977 (1977 No 147)
+<a id="DLM2709067"></a>
 
-*Amendment(s) incorporated in the Act(s).*
+#### Agricultural Workers Amendment Act 1983 (1983 No 61) (RS Vol 22, p 15)
 
-<a id="DLM2709045"></a>
+<a id="DLM2709007"></a>
 
-#### Bush Workers Amendment Act 1978 (1978 No 89)
+#### Boilers, Lifts, and Cranes Act 1950 (1950 No 53) (RS Vol 1, p 377)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM2709046"></a>
+<a id="DLM2709017"></a>
 
-#### Construction Amendment Act 1978 (1978 No 90)
+#### Boilers, Lifts, and Cranes Amendment Act 1966 (1966 No 100) (RS Vol 1, p 406)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM2709047"></a>
+<a id="DLM2709029"></a>
 
-#### Coal Mines Act 1979 (1979 No 21)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709048"></a>
-
-#### Local Government Act 1979 (1979 No 59)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709049"></a>
-
-#### Bush Workers Amendment Act 1979 (1979 No 79)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709050"></a>
-
-#### National Parks Act 1980 (1980 No 66)
-
-*Amendment(s) incorporated in the [Act(s)](../1980/66-national-parks-act-1980.md#DLM36962).*
-
-<a id="DLM2709051"></a>
-
-#### Petroleum Amendment Act (No 2) 1980 (1980 No 72)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709052"></a>
-
-#### Family Proceedings Act 1980 (1980 No 94)
-
-*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39722).*
+#### Boilers, Lifts, and Cranes Amendment Act 1971 (1971 No 84) (RS Vol 1, p 409)
 
 <a id="DLM2709053"></a>
 
 #### Boilers, Lifts, and Cranes Amendment Act 1980 (1980 No 101)
 
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709054"></a>
-
-#### Coal Mines Amendment Act 1980 (1980 No 104)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709055"></a>
-
-#### Geothermal Energy Amendment Act 1980 (1980 No 113)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709056"></a>
-
-#### Agricultural Workers Amendment Act 1981 (1981 No 8)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709057"></a>
-
-#### Bush Workers Amendment Act 1981 (1981 No 9)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709058"></a>
-
-#### Machinery Amendment Act 1981 (1981 No 10)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709059"></a>
-
-#### Construction Amendment Act 1981 (1981 No 11)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709060"></a>
-
-#### Factories and Commercial Premises Act 1981 (1981 No 25)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709061"></a>
-
-#### Mining Amendment Act 1981 (1981 No 128)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709062"></a>
-
-#### Quarries and Tunnels Act 1982 (1982 No 18)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709063"></a>
-
-#### Coal Mines Amendment Act 1982 (1982 No 63)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709064"></a>
-
-#### Reserves and Other Lands Disposal Act 1982 (1982 No 133)
-
-*Amendment(s) incorporated in the [Act(s)](../1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64715).*
-
-<a id="DLM2709065"></a>
-
-#### Petroleum Amendment Act 1982 (1982 No 153)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709066"></a>
-
-#### Coal Mines Amendment Act 1983 (1983 No 45)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709067"></a>
-
-#### Agricultural Workers Amendment Act 1983 (1983 No 61)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709068"></a>
-
-#### Bush Workers Amendment Act 1983 (1983 No 64)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709069"></a>
-
-#### Factories and Commercial Premises Amendment Act 1983 (1983 No 72)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709070"></a>
-
-#### Shearers Amendment Act 1983 (1983 No 93)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709071"></a>
-
-#### Construction Amendment Act 1983 (1983 No 124)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709072"></a>
-
-#### Petroleum Amendment Act 1985 (1985 No 35)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709073"></a>
-
-#### Machinery Amendment Act 1986 (1986 No 15)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709074"></a>
-
-#### Coal Mines Amendment Act 1986 (1986 No 52)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709075"></a>
-
-#### Fair Trading Act 1986 (1986 No 121)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438).*
-
-<a id="DLM2709076"></a>
-
-#### National Development Act Repeal Act 1986 (1986 No 122)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md).*
-
-<a id="DLM2709077"></a>
-
-#### Survey Act 1986 (1986 No 123)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709078"></a>
-
-#### State-Owned Enterprises Act 1986 (1986 No 124)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).*
-
-<a id="DLM2709079"></a>
-
-#### Official Information Amendment Act 1987 (1987 No 8)
-
-*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101320).*
-
-<a id="DLM2709080"></a>
-
-#### Weights and Measures Act 1987 (1987 No 15)
-
-*Amendment(s) incorporated in the [Act(s)](../1987/15-weights-and-measures-act-1987.md#DLM102241).*
-
-<a id="DLM2709081"></a>
-
-#### Conservation Act 1987 (1987 No 65)
-
-*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609).*
-
-<a id="DLM2709082"></a>
-
-#### Mining Amendment Act 1987 (1987 No 99)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709083"></a>
-
-#### Electricity Operators Act 1987 (1987 No 109)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709084"></a>
-
-#### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709085"></a>
-
-#### State Sector Act 1988 (1988 No 20)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
-
-<a id="DLM2709086"></a>
-
-#### Coal Mines Amendment Act 1988 (1988 No 57)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709087"></a>
-
-#### Geothermal Energy Amendment Act 1988 (1988 No 62)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709088"></a>
-
-#### Petroleum Amendment Act 1988 (1988 No 78)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709089"></a>
-
-#### Finance Act (No 2) 1988 (1988 No 128)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md).*
-
 <a id="DLM2709090"></a>
 
 #### Boilers, Lifts, and Cranes Amendment Act 1988 (1988 No 177)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709091"></a>
-
-#### Public Finance Act 1989 (1989 No 44)
-
-*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808).*
-
-<a id="DLM2709092"></a>
-
-#### Sale of Liquor Act 1989 (1989 No 63)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).*
-
-<a id="DLM2709093"></a>
-
-#### Transit New Zealand Act 1989 (1989 No 75)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709094"></a>
-
-#### Construction Amendment Act 1989 (1989 No 83)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709095"></a>
-
-#### Factories and Commercial Premises Amendment Act 1989 (1989 No 86)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709096"></a>
-
-#### Ministry of Energy (Abolition) Act 1989 (1989 No 1400
-
-*Amendment(s) incorporated in the [Act(s)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753).*
-
-<a id="DLM2709097"></a>
-
-#### Conservation Law Reform Act 1990 (1990 No 31)
-
-*Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM207911).*
-
-<a id="DLM2709098"></a>
-
-#### Employment Contracts Act 1991 (1991 No 22)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2709099"></a>
-
-#### Judicature Amendment Act 1991 (1991 No 60)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md).*
-
-<a id="DLM2709100"></a>
-
-#### Resource Management Act 1991 (1991 No 69)
-
-*Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM230264).*
-
-<a id="DLM2709101"></a>
-
-#### Crown Minerals Act 1991 (1991 No 70)
-
-*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM242535).*
 
 <a id="DLM2709102"></a>
 
 #### Building Act 1991 (1991 No 150)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM2709103"></a>
+<a id="DLM2709005"></a>
 
-#### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
+#### Bush Workers Act 1945 (1945 No 27) (Reprinted 1976, Vol 3, p 2365)
 
-*Amendment(s) incorporated in the Act(s).*
+<a id="DLM2709018"></a>
+
+#### Bush Workers Amendment Act 1967 (1967 No 27) (Reprinted 1976, Vol 3, p 2376)
+
+<a id="DLM2709045"></a>
+
+#### Bush Workers Amendment Act 1978 (1978 No 89)
+
+<a id="DLM2709049"></a>
+
+#### Bush Workers Amendment Act 1979 (1979 No 79)
+
+<a id="DLM2709057"></a>
+
+#### Bush Workers Amendment Act 1981 (1981 No 9)
+
+<a id="DLM2709068"></a>
+
+#### Bush Workers Amendment Act 1983 (1983 No 64)
+
+<a id="DLM2709047"></a>
+
+#### Coal Mines Act 1979 (1979 No 21)
+
+<a id="DLM2709054"></a>
+
+#### Coal Mines Amendment Act 1980 (1980 No 104)
+
+<a id="DLM2709063"></a>
+
+#### Coal Mines Amendment Act 1982 (1982 No 63)
+
+<a id="DLM2709066"></a>
+
+#### Coal Mines Amendment Act 1983 (1983 No 45)
+
+<a id="DLM2709074"></a>
+
+#### Coal Mines Amendment Act 1986 (1986 No 52)
+
+<a id="DLM2709086"></a>
+
+#### Coal Mines Amendment Act 1988 (1988 No 57)
+
+<a id="DLM2709081"></a>
+
+#### Conservation Act 1987 (1987 No 65)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609)*.
+
+<a id="DLM2709097"></a>
+
+#### Conservation Law Reform Act 1990 (1990 No 31)
+
+*Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM207911)*.
+
+<a id="DLM2709012"></a>
+
+#### Construction Act 1959 (1959 No 32) (RS Vol 23, p 227)
+
+<a id="DLM2709015"></a>
+
+#### Construction Amendment Act 1966 (1966 No 40) (RS Vol 23, p 255)
+
+<a id="DLM2709019"></a>
+
+#### Construction Amendment Act 1967 (1967 No 64) (RS Vol 23, p 256)
+
+<a id="DLM2709021"></a>
+
+#### Construction Amendment Act 1968 (1968 No 74) (RS Vol 23, p 256)
+
+<a id="DLM2709022"></a>
+
+#### Construction Amendment Act 1969 (1969 No 11) (RS Vol 23, p 256)
+
+<a id="DLM2709025"></a>
+
+#### Construction Amendment Act 1970 (1970 No 32) (RS Vol 23, p 257)
+
+<a id="DLM2709030"></a>
+
+#### Construction Amendment Act 1971 (1971 No 90) (RS Vol 23, p 257)
+
+<a id="DLM2709031"></a>
+
+#### Construction Amendment Act 1972 (1972 No 51) (RS Vol 23, p 258)
+
+<a id="DLM2709036"></a>
+
+#### Construction Amendment Act 1975 (1975 No 64) (RS Vol 23, p 259)
+
+<a id="DLM2709039"></a>
+
+#### Construction Amendment Act 1976 (1976 No 81) (RS Vol 23, p 259)
+
+<a id="DLM2709044"></a>
+
+#### Construction Amendment Act 1977 (1977 No 147) (RS Vol 23, p 260)
+
+<a id="DLM2709046"></a>
+
+#### Construction Amendment Act 1978 (1978 No 90) (RS Vol 23, p 260)
+
+<a id="DLM2709059"></a>
+
+#### Construction Amendment Act 1981 (1981 No 11) (RS Vol 23, p 261)
+
+<a id="DLM2709071"></a>
+
+#### Construction Amendment Act 1983 (1983 No 124) (RS Vol 23, p 261)
+
+<a id="DLM2709094"></a>
+
+#### Construction Amendment Act 1989 (1989 No 83)
+
+<a id="DLM2709101"></a>
+
+#### Crown Minerals Act 1991 (1991 No 70)
+
+*Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM242535)*.
+
+<a id="DLM2709083"></a>
+
+#### Electricity Operators Act 1987 (1987 No 109)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709098"></a>
+
+#### Employment Contracts Act 1991 (1991 No 22)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709060"></a>
+
+#### Factories and Commercial Premises Act 1981 (1981 No 25)
+
+<a id="DLM2709069"></a>
+
+#### Factories and Commercial Premises Amendment Act 1983 (1983 No 72)
+
+<a id="DLM2709095"></a>
+
+#### Factories and Commercial Premises Amendment Act 1989 (1989 No 86)
+
+<a id="DLM2709075"></a>
+
+#### Fair Trading Act 1986 (1986 No 121)
+
+*Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM96438)*.
+
+<a id="DLM2709052"></a>
+
+#### Family Proceedings Act 1980 (1980 No 94)
+
+*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39722)*.
+
+<a id="DLM2709089"></a>
+
+#### Finance Act (No 2) 1988 (1988 No 128)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)*.
+
+<a id="DLM2709008"></a>
+
+#### Geothermal Energy Act 1953 (1953 No 102) (Reprinted 1975, Vol 3, p 2019)
+
+<a id="DLM2709011"></a>
+
+#### Geothermal Energy Amendment Act 1957 (1957 No 51) (Reprinted 1975, Vol 3, p 2035)
+
+<a id="DLM2709016"></a>
+
+#### Geothermal Energy Amendment Act 1966 (1966 No 50) (Reprinted 1975, Vol 3, p 2035)
+
+<a id="DLM2709024"></a>
+
+#### Geothermal Energy Amendment Act 1969 (1969 No 79) (Reprinted 1975, Vol 3, p 2036)
+
+<a id="DLM2709033"></a>
+
+#### Geothermal Energy Amendment Act 1973 (1973 No 64) (Reprinted 1975, Vol 3, p 2035)
+
+<a id="DLM2709042"></a>
+
+#### Geothermal Energy Amendment Act 1977 (1977 No 89)
+
+<a id="DLM2709055"></a>
+
+#### Geothermal Energy Amendment Act 1980 (1980 No 113)
+
+<a id="DLM2709087"></a>
+
+#### Geothermal Energy Amendment Act 1988 (1988 No 62)
+
+<a id="DLM2709010"></a>
+
+#### Health Act 1956 (1956 No 65) (RS Vol 19, p 493)
+
+*Amendment(s) incorporated in the [Act(s)](../1956/65-health-act-1956.md#DLM305839)*.
+
+<a id="DLM2709099"></a>
+
+#### Judicature Amendment Act 1991 (1991 No 60)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)*.
+
+<a id="DLM2709048"></a>
+
+#### Local Government Act 1979 (1979 No 59) (RS Vol 25, p 609)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709006"></a>
+
+#### Machinery Act 1950 (1950 No 52) (RS Vol 18, p 309)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md)*.
+
+<a id="DLM2709009"></a>
+
+#### Machinery Amendment Act 1956 (1956 No 17) (RS Vol 18, p 441)
+
+<a id="DLM2709014"></a>
+
+#### Machinery Amendment Act 1965 (1965 No 52)
+
+<a id="DLM2709020"></a>
+
+#### Machinery Amendment Act 1968 (1968 No 28)
+
+<a id="DLM2709023"></a>
+
+#### Machinery Amendment Act 1969 (1969 No 33) (RS Vol 18, p 443)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709026"></a>
+
+#### Machinery Amendment Act 1970 (1970 No 128) (RS Vol 18, p 444)
+
+<a id="DLM2709038"></a>
+
+#### Machinery Amendment Act 1976 (1976 No 37)
+
+<a id="DLM2709058"></a>
+
+#### Machinery Amendment Act 1981 (1981 No 10) (RS Vol 18, p 448)
+
+<a id="DLM2709073"></a>
+
+#### Machinery Amendment Act 1986 (1986 No 15) (RS Vol 18, p 448)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709028"></a>
+
+#### Mining Act 1971 (1971 No 25) (RS Vol 17, p 355)
+
+<a id="DLM2709032"></a>
+
+#### Mining Amendment Act 1972 (1972 No 83) (RS Vol 17, p 508)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709034"></a>
+
+#### Mining Amendment Act 1973 (1973 No 76) (RS Vol 17, p 508)
+
+<a id="DLM2709037"></a>
+
+#### Mining Amendment Act 1975 (1975 No 91) (RS Vol 17, p 509)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709061"></a>
+
+#### Mining Amendment Act 1981 (1981 No 128) (RS Vol 17, p 510)
+
+<a id="DLM2709082"></a>
+
+#### Mining Amendment Act 1987 (1987 No 99)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709096"></a>
+
+#### Ministry of Energy (Abolition) Act 1989 (1989 No 140)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)*.
+
+<a id="DLM2709076"></a>
+
+#### National Development Act Repeal Act 1986 (1986 No 122)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md)*.
+
+<a id="DLM2709050"></a>
+
+#### National Parks Act 1980 (1980 No 66)
+
+*Amendment(s) incorporated in the [Act(s)](../1980/66-national-parks-act-1980.md#DLM36962)*.
+
+<a id="DLM2709079"></a>
+
+#### Official Information Amendment Act 1987 (1987 No 8)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/8-official-information-amendment-act-1987.md#DLM101320)*.
+
+<a id="DLM2709004"></a>
+
+#### Petroleum Act 1937 (1937 No 27) (RS Vol 7, p 647)
+
+<a id="DLM2709035"></a>
+
+#### Petroleum Amendment Act 1975 (1975 No 43) (RS Vol 7, p 726)
+
+<a id="DLM2709051"></a>
+
+#### Petroleum Amendment Act (No 2) 1980 (1980 No 72) (RS Vol 7, p 728)
+
+<a id="DLM2709065"></a>
+
+#### Petroleum Amendment Act 1982 (1982 No 153)
+
+<a id="DLM2709072"></a>
+
+#### Petroleum Amendment Act 1985 (1985 No 35)
+
+<a id="DLM2709088"></a>
+
+#### Petroleum Amendment Act 1988 (1988 No 78)
+
+<a id="DLM2709091"></a>
+
+#### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808)*.
+
+<a id="DLM2709062"></a>
+
+#### Quarries and Tunnels Act 1982 (1982 No 18)
+
+<a id="DLM2709064"></a>
+
+#### Reserves and Other Lands Disposal Act 1982 (1982 No 133)
+
+*Amendment(s) incorporated in the [Act(s)](../1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64715)*.
+
+<a id="DLM2709100"></a>
+
+#### Resource Management Act 1991 (1991 No 69)
+
+*Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM230264)*.
+
+<a id="DLM2709092"></a>
+
+#### Sale of Liquor Act 1989 (1989 No 63)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)*.
+
+<a id="DLM2709013"></a>
+
+#### Shearers Act 1962 (1962 No 136) (RS Vol 9, p 575)
+
+<a id="DLM2709070"></a>
+
+#### Shearers Amendment Act 1983 (1983 No 93)
+
+<a id="DLM2709078"></a>
+
+#### State-Owned Enterprises Act 1986 (1986 No 124)
+
+*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)*.
+
+<a id="DLM2709084"></a>
+
+#### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709085"></a>
+
+#### State Sector Act 1988 (1988 No 20)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)*.
+
+<a id="DLM2709077"></a>
+
+#### Survey Act 1986 (1986 No 123)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709040"></a>
+
+#### Territorial Sea and Exclusive Economic Zone Act 1977 (1977 No 28)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578)*.
+
+<a id="DLM2709093"></a>
+
+#### Transit New Zealand Act 1989 (1989 No 75)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2709080"></a>
+
+#### Weights and Measures Act 1987 (1987 No 15)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/15-weights-and-measures-act-1987.md#DLM102241)*.
 
 <a id="DLM279969"></a>
 
@@ -3157,332 +3172,346 @@ The following functions of health and safety representatives are examples of fun
 
 [s 62(3)](#DLM279941)
 
-<a id="DLM2709104"></a>
-
-#### Construction Regulations 1961 (SR 1961 No 5)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709105"></a>
-
-#### Agricultural Workers Act Commencement Order 1963 (SR 1963 No 78)
-
-*Amendment(s) incorporated in the regulation(s).*
-
 <a id="DLM2709106"></a>
 
-#### Agricultural Workers Accommodation Regulations 1963 (SR 1963 No 79)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709107"></a>
-
-#### Shearers Act Commencement Order 1963 (SR 1963 No 82)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709108"></a>
-
-#### Shearers Regulations 1963 (SR 1963 No 83)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709109"></a>
-
-#### Construction Regulations 1961, Amendment No 1 (SR 1965 No 117)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709110"></a>
-
-#### Construction Regulations 1961, Amendment No 2 (SR 1965 No 186)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709111"></a>
-
-#### Cranes Exemption Order 1966 (SR 1966 No 207)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709112"></a>
-
-#### Construction Regulations 1961, Amendment No 3 (SR 1967 No 269)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709113"></a>
-
-#### Boilers, Lifts, and Cranes Exemption Notice 1968 (SR 1968 No 1)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709114"></a>
-
-#### Boilers (Gas Pipelines) Exemption Order 1969 (SR 1969 No 6)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709115"></a>
-
-#### Construction Regulations 1961, Amendment No 4 (SR 1969 No 45)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709116"></a>
-
-#### Construction Regulations 1961, Amendment No 5 (SR 1970 No 317)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709117"></a>
-
-#### Boilers and Machinery Exemption Order 1971 (SR 1971 No 13)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709118"></a>
-
-#### Construction Regulations 1961, Amendment No 6 (SR 1971 No 187)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709119"></a>
-
-#### Mining (Safety) Regulations 1973 (SR 1973 No 82)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709120"></a>
-
-#### Woodworking Machinery Regulations 1973 (SR 1973 No 85)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709121"></a>
-
-#### Construction Regulations 1961, Amendment No 7 (SR 1974 No 215)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709122"></a>
-
-#### Construction Regulations 1961, Amendment No 8 (SR 1975 No 209)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709123"></a>
-
-#### Shearers Regulations 1963, Amendment No 1 (SR 1975 No 220)
-
-*Amendment(s) incorporated in the regulation(s).*
+#### Agricultural Workers Accommodation Regulations 1963 (SR 1963/79)
 
 <a id="DLM2709124"></a>
 
-#### Agricultural Workers Accommodation Regulations 1963, Amendment No 1 (SR 1975 No 246)
+#### Agricultural Workers Accommodation Regulations 1963, Amendment No 1 (SR 1975/246)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709105"></a>
 
-<a id="DLM2709125"></a>
-
-#### Agricultural Workers (Market Gardens) Order 1976 (SR 1976 No 201)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709126"></a>
-
-#### Agricultural Workers (Tobacco Growers) Order 1976 (SR 1976 No 302)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709127"></a>
-
-#### Agricultural Workers (Dairy Farms) Order 1977 (SR 1977 No 32)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709128"></a>
-
-#### Agricultural Workers (Farms and Stations) Wages Order 1977 (SR 1977 No 33)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709129"></a>
-
-#### Agricultural Workers (Orchards and Vineyards) Order 1977 (SR 1977 No 218)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709130"></a>
-
-#### Construction Regulations 1961, Amendment No 9 (SR 1977 No 312)
-
-*Amendment(s) incorporated in the regulation(s).*
+#### Agricultural Workers Act Commencement Order 1963 (SR 1963/78)
 
 <a id="DLM2709131"></a>
 
-#### Agricultural Workers Act Commencement Order 1978 (SR 1978 No 100)
+#### Agricultural Workers Act Commencement Order 1978 (SR 1978/100)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709127"></a>
+
+#### Agricultural Workers (Dairy Farms) Order 1977 (SR 1977/32)
+
+<a id="DLM2709128"></a>
+
+#### Agricultural Workers (Farms and Stations) Wages Order 1977 (SR 1977/33)
+
+<a id="DLM2709125"></a>
+
+#### Agricultural Workers (Market Gardens) Order 1976 (SR 1976/201)
+
+<a id="DLM2709129"></a>
+
+#### Agricultural Workers (Orchards and Vineyards) Order 1977 (SR 1977/218)
 
 <a id="DLM2709132"></a>
 
-#### Agricultural Workers Regulations 1978 (SR 1978 No 233)
+#### Agricultural Workers Regulations 1978 (SR 1978/233)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709126"></a>
 
-<a id="DLM2709133"></a>
+#### Agricultural Workers (Tobacco Growers) Order 1976 (SR 1976/302)
 
-#### Petroleum Regulations 1978 (SR 1978 No 255)
+<a id="DLM2709117"></a>
 
-*Amendment(s) incorporated in the regulation(s).*
+#### Boilers and Machinery Exemption Order 1971 (SR 1971/13)
 
-<a id="DLM2709134"></a>
+<a id="DLM2709114"></a>
 
-#### Coal Mines (Electrical) Regulations 1980 (SR 1980 No 51)
+#### Boilers (Gas Pipelines) Exemption Order 1969 (SR 1969/6)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709113"></a>
 
-<a id="DLM2709135"></a>
-
-#### Coal Mines (Mine Management and Safety) Regulations 1980 (SR 1980 No 116)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709136"></a>
-
-#### Construction Regulations 1961, Amendment No 10 (SR 1980 No 148)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709137"></a>
-
-#### Factories and Commercial Premises Act Commencement Order 1981 (SR 1981 No 277)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709138"></a>
-
-#### Factories and Commercial Premises Regulations 1981 (SR 1981 No 323)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709139"></a>
-
-#### Woodworking Machinery Regulations 1973, Amendment No 1 (SR 1982 No 74)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709140"></a>
-
-#### Quarries Regulations 1983 (SR 1983 No 39)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709141"></a>
-
-#### Tunnels Regulations 1983 (SR 1983 No 40)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709142"></a>
-
-#### Mining (Safety) Regulations 1973, Amendment No 1 (SR 1983 No 41)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709143"></a>
-
-#### Boilers, Lifts, and Cranes Exemption Order 1983 (SR 1983 No 89)
-
-*Amendment(s) incorporated in the regulation(s).*
+#### Boilers, Lifts, and Cranes Exemption Notice 1968 (SR 1968/1)
 
 <a id="DLM2709144"></a>
 
-#### Boilers, Lifts, and Cranes Exemption Notice 1983 (SR 1983 No 90)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709145"></a>
-
-#### Quarries Regulations 1983, Amendment No 1 (SR 1984 No 258)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709146"></a>
-
-#### Tractor Safety Frame Regulations 1986 (SR 1986 No 229)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709147"></a>
-
-#### Factories and Commercial Premises Regulations 1981, Amendment No 1 (SR 1986 No 231)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709148"></a>
-
-#### Coal Mines (Mine Management and Safety) Regulations 1980, Amendment No 1 (SR 1986 No 276)
-
-<a id="DLM2709149"></a>
-
-#### Coal Mines (Opencast Coal Mines) Regulations 1986 (SR 1986 No 277)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709150"></a>
-
-#### Construction Regulations 1961, Amendment No 13 (SR 1986 No 337)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709151"></a>
-
-#### Mining (Safety) Regulations 1973, Amendment No 2 (SR 1987 No 187)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709152"></a>
-
-#### Quarries Regulations 1983, Amendment No 2 (SR 1987 No 188)
-
-*Amendment(s) incorporated in the regulation(s).*
-
-<a id="DLM2709153"></a>
-
-#### Tunnels Regulations 1983, Amendment No 1 (SR 1987 No 189)
-
-*Amendment(s) incorporated in the regulation(s).*
+#### Boilers, Lifts, and Cranes Exemption Notice 1983 (SR 1983/90)
 
 <a id="DLM2709154"></a>
 
-#### Boilers, Lifts, and Cranes Exemption Notice 1990 (SR 1990 No 174)
+#### Boilers, Lifts, and Cranes Exemption Notice 1990 (SR 1990/174)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709143"></a>
+
+#### Boilers, Lifts, and Cranes Exemption Order 1983 (SR 1983/89)
 
 <a id="DLM2709155"></a>
 
-#### Boilers, Lifts, and Cranes (Fees) Regulations 1990 (SR 1990 No 321)
+#### Boilers, Lifts, and Cranes (Fees) Regulations 1990 (SR 1990/321)
 
-*Amendment(s) incorporated in the regulation(s).*
+<a id="DLM2709134"></a>
+
+#### Coal Mines (Electrical) Regulations 1980 (SR 1980/51)
+
+<a id="DLM2709135"></a>
+
+#### Coal Mines (Mine Management and Safety) Regulations 1980 (SR 1980/116)
+
+<a id="DLM2709148"></a>
+
+#### Coal Mines (Mine Management and Safety) Regulations 1980, Amendment No 1 (SR 1986/276)
+
+<a id="DLM2709149"></a>
+
+#### Coal Mines (Opencast Coal Mines) Regulations 1986 (SR 1986/277)
+
+<a id="DLM2709104"></a>
+
+#### Construction Regulations 1961 (SR 1961/5)
+
+<a id="DLM2709109"></a>
+
+#### Construction Regulations 1961, Amendment No 1 (SR 1965/117)
+
+<a id="DLM2709110"></a>
+
+#### Construction Regulations 1961, Amendment No 2 (SR 1965/186)
+
+<a id="DLM2709112"></a>
+
+#### Construction Regulations 1961, Amendment No 3 (SR 1967/269)
+
+<a id="DLM2709115"></a>
+
+#### Construction Regulations 1961, Amendment No 4 (SR 1969/45)
+
+<a id="DLM2709116"></a>
+
+#### Construction Regulations 1961, Amendment No 5 (SR 1970/317)
+
+<a id="DLM2709118"></a>
+
+#### Construction Regulations 1961, Amendment No 6 (SR 1971/187)
+
+<a id="DLM3567801"></a>
+
+#### Construction Regulations 1961, Amendment No 7 (SR 1974/215)
+
+<a id="DLM2709122"></a>
+
+#### Construction Regulations 1961, Amendment No 8 (SR 1975/209)
+
+<a id="DLM2709130"></a>
+
+#### Construction Regulations 1961, Amendment No 9 (SR 1977/312)
+
+<a id="DLM2709136"></a>
+
+#### Construction Regulations 1961, Amendment No 10 (SR 1980/148)
+
+<a id="DLM2709150"></a>
+
+#### Construction Regulations 1961, Amendment No 13 (SR 1986/337)
+
+<a id="DLM2709111"></a>
+
+#### Cranes Exemption Order 1966 (SR 1966/207)
+
+<a id="DLM2709137"></a>
+
+#### Factories and Commercial Premises Act Commencement Order 1981 (SR 1981/277)
+
+<a id="DLM2709138"></a>
+
+#### Factories and Commercial Premises Regulations 1981 (SR 1981/323)
+
+<a id="DLM2709147"></a>
+
+#### Factories and Commercial Premises Regulations 1981, Amendment No 1 (SR 1986/231)
+
+<a id="DLM2709119"></a>
+
+#### Mining (Safety) Regulations 1973 (SR 1973/82)
+
+<a id="DLM2709142"></a>
+
+#### Mining (Safety) Regulations 1973, Amendment No 1 (SR 1983/41)
+
+<a id="DLM2709151"></a>
+
+#### Mining (Safety) Regulations 1973, Amendment No 2 (SR 1987/187)
+
+<a id="DLM2709133"></a>
+
+#### Petroleum Regulations 1978 (SR 1978/255)
+
+<a id="DLM2709140"></a>
+
+#### Quarries Regulations 1983 (SR 1983/39)
+
+<a id="DLM2709145"></a>
+
+#### Quarries Regulations 1983, Amendment No 1 (SR 1984/258)
+
+<a id="DLM2709152"></a>
+
+#### Quarries Regulations 1983, Amendment No 2 (SR 1987/188)
+
+<a id="DLM2709107"></a>
+
+#### Shearers Act Commencement Order 1963 (SR 1963/82)
+
+<a id="DLM2709108"></a>
+
+#### Shearers Regulations 1963 (SR 1963/83)
+
+<a id="DLM2709123"></a>
+
+#### Shearers Regulations 1963, Amendment No 1 (SR 1975/220)
+
+<a id="DLM2709146"></a>
+
+#### Tractor Safety Frame Regulations 1986 (SR 1986/229)
+
+<a id="DLM2709141"></a>
+
+#### Tunnels Regulations 1983 (SR 1983/40)
+
+<a id="DLM2709153"></a>
+
+#### Tunnels Regulations 1983, Amendment No 1 (SR 1987/189)
+
+<a id="DLM2709120"></a>
+
+#### Woodworking Machinery Regulations 1973 (SR 1973/85)
+
+<a id="DLM2709139"></a>
+
+#### Woodworking Machinery Regulations 1973, Amendment No 1 (SR 1982/74)
+
+**Health and Safety in Employment Amendment Act 2002**
+
+2002-12-24
+
+see section 2
+
+#### 1 Title
+
+(1) This Act is the [Health and Safety in Employment Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md).
+
+(2) In this Act, the Health and Safety in Employment Act 1992 is called “the principal Act”.
+
+## Part 1 Preliminary provisions
+
+#### 2 Commencement
+
+This Act comes into force on 5 May 2003.
+
+#### 3 Purpose
+
+The purpose of this Act is to—
+
+- (a) make the principal Act more comprehensive in its coverage, in particular by—
+  - (i) including the maritime, rail, and air industries; and
+  - (ii) confirming that persons who are mobile while they work are covered; and
+  - (iii) providing protection to volunteers, persons receiving on the job training or gaining work experience, and employees on loan; and
+  - (iv) confirming that harm can be caused by work-related stress; and
+  - (v) confirming that certain temporary conditions may cause a person's behaviour to be hazardous; and
+- (b) include provisions in the principal Act requiring good faith co-operation between employers and employees in relation to health and safety; and
+- (c) provide for more effective enforcement of the principal Act; and
+- (d) prohibit persons from being indemnified and from indemnifying others against the cost of fines and infringement fees for failing to comply with the principal Act; and
+- (e) promote compliance with International Labour Convention 155 concerning Occupational Safety and Health and the Working Environment.
+
+## Part 2 Amendments to principal Act
+
+#### 31 General transitional provision
+
+The principal Act continues to apply as if this Act had not been passed in respect of an incident, situation, or set of circumstances occurring before the commencement of this section.
+
+#### 32 Transitional provision for ships at sea
+
+(1) The Director of the Maritime Safety Authority is responsible for administering the principal Act for ships at sea until any designation regarding the maritime industry is made under section 28B of the principal Act.
+
+(2) While subsection (1) applies, the Director must be treated as if he or she were an inspector appointed under section 29(1) of the principal Act.
+
+(3) This section is subject to section 31.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Health and Safety in Employment Act 1992. It incorporates all the amendments to the Act as at 3 March 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Health and Safety in Employment Act 1992. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health and Safety in Employment Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) (2010 No 135)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [sections 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701), [49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+[Health and Safety in Employment Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) (2006 No 72)
+
+Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
+
+[Health and Safety in Employment Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/87-health-and-safety-in-employment-amendment-act-2004.md) (2004 No 87)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+[Health and Safety in Employment Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) (2002 No 86)
+
+Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [sections 23](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156493), [24](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156498), [26](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157101), [27](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157102)
+
+Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
+
+Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171): [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548)
+
+Accident Insurance Act 1998 (1998 No 114): section 415(1)
+
+[Health and Safety in Employment Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) (1998 No 3)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160), [150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Maritime Transport Act 1994 (1994 No 104): [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](122-electricity-act-1992.md#DLM284137)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
