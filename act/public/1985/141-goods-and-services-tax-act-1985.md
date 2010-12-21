@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 November 2010
+**Version as at:** 21 December 2010
 
 **Assent:** 3 December 1985
 
@@ -808,7 +808,7 @@ the money paid must be treated as payment for the supply of services by the hold
 Provided that this subsection shall not apply in respect of any payment received pursuant to a contract of insurance where—
 
 - (a) the supply of that contract of insurance is not a supply charged with tax pursuant to [section 8(1)](#DLM82299) of this Act; or
-- (b) that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)..
+- (b) that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)..
 
 (13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of the Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
@@ -918,6 +918,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(13) proviso: amended, by [section 86(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(13) proviso: amended, on 1 April 1992, by section 178 of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - Section 5(13) proviso: substituted, on 23 September 1987, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
+- Section 5(13) proviso (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(13A): substituted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13B): inserted by [section 52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 5(13B)(b): substituted, by [section 86(8)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1444,7 +1445,9 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
   - (i) the supply is agreed by the supplier and the recipient, in writing, to be the supply of a going concern; and
   - (ii) the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
 - (n) the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item; or
-- (o) the goods are supplied as consideration for a supply that is chargeable at the rate of 0% under [section 11A(1)(s)](#DLM83012) or (t).
+- (o) the goods are supplied to or by the Crown as consideration for a supply—
+  - (i) for which there is no payment of a price; and
+  - (ii) that is chargeable at the rate of 0% under [section 11A(1)(s) or (t)](#DLM83012).
 
 (2) For the purpose of subsection (1)(n), if a person is both a refiner of and a dealer in fine metal, the new fine metal is treated as having been supplied to the dealer at a time immediately before the making of an exempt supply of the new fine metal.
 
@@ -1524,7 +1527,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(n): amended, on 1 January 2009, by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11(1)(o): added, on 1 January 2009, by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(3B): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3C): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1593,7 +1596,9 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
   - (i) an agreement relating to a project to reduce emissions:
   - (ii) a negotiated greenhouse agreement, to a person because the person exceeds the milestone targets under the agreement.
 - (t) the services are an emissions unit, and the supply is the surrender of the emissions unit under [section 63](../2002/40-climate-change-response-act-2002.md#DLM1662493) of the Climate Change Response Act 2002; or
-- (u) the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
+- (u) the services are supplied to or by the Crown as consideration for a supply—
+  - (i) for which there is no payment of a price; and
+  - (ii) that is chargeable at the rate of 0% under paragraph (s) or (t); or
 - (v) *\[Repealed\]*
 - (w) the supply is a sale or other disposal of services that are a unit—
   - (i) issued by reference to the sequestration, or avoidance of emission, of human-induced greenhouse gases; and
@@ -1642,7 +1647,7 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 191(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(s): substituted, on 6 October 2009, by [section 710(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(u): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(u): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by [section 191(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(v): substituted, on 6 October 2009, by [section 710(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): amended, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2108,7 +2113,7 @@ by reference to the value of the goods as determined under subsection (2) of thi
 
 and the person selling the goods and the person whose goods were sold shall exclude from any return, other than a return required pursuant to this subsection, which either or both may be required to furnish under this Act, the tax charged on that supply of goods.
 
-(1B) A return that a person is required to furnish to the Commissioner under subsection (1) must be furnished on or before—
+(1B) The actions required of a person under subsection (1)(a) to (c) must be completed, on or before—
 
 - (a) the 28th of the month following the end of the month in which the relevant sale was made, if paragraphs (b) or (c) do not apply; or
 - (b) the 15th day of January, if November is the month in which the relevant sale was made; or
@@ -2129,6 +2134,7 @@ and the person selling the goods and the person whose goods were sold shall excl
 - Section 17(1)(a)(vi): substituted, on 3 December 1985, by section 15(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 17(1)(c): substituted, on 19 December 1989, by section 10 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 17(1B): inserted (with effect from 30 November 2007), on 19 December 2007, by [section 275(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 17(1B): amended, on 21 December 2010 (applying to taxable periods ending on or after 30 November 2007), by [section 12(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123443) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 17(3): inserted, on 21 December 2004, by [section 147(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326444) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
@@ -2342,6 +2348,13 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (2) Subsection (1) does not apply if the supply of goods and services is a **short term agreement for the sale and purchase of property or services**, as that term is defined in section YA 1 of the Income Tax Act 2007, except the reference to 93rd day is to be read as on or before the day that is 1 year.
 
+(2B) Subsection (1) does not apply if the supplier is a non-profit body that determines on the basis of reasonable information that, at the time of supply, the recipient—
+
+- (a) is not a registered person; and
+- (b) is either—
+  - (i) not intending to use the goods and services for the purposes of carrying on a taxable activity; or
+  - (ii) intending to use the goods and services for the purposes of carrying on a taxable activity but only after the full consideration for the supply is paid to the supplier.
+
 (3) For the purpose of subsection (1), the Commissioner may treat a registered person as having made a supply of goods and services for a consideration of more than $225,000 if—
 
 - (a) the person has made more than one supply and the sum of the consideration for each supply is more than $225,000 irrespective of whether each supply is one to which subsection (2) applies; and
@@ -2352,6 +2365,7 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 - Section 19D: inserted, by [section 98(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71217) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 19D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 19D(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 19D(2B) : inserted, on 21 December 2010, by [section 13](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -2392,7 +2406,7 @@ Provided that where a tax invoice or debit note or credit note in relation to th
   - (iii) shall not apply where the supply of that contract of insurance is a supply charged with tax at the rate of zero percent pursuant to [section 11](#DLM82734), [11A](#DLM83012) or [11B](#DLM83039) of this Act and that other person is, at the time that that payment is made, not a registered person and a non-resident:
   - (iv) shall not apply where that payment results from a supply of goods and services to that other person where those goods are situated outside New Zealand or those services are physically performed outside New Zealand at the time of that supply:
   - (iva) does not apply if the payment is made to a person who, on the date the payment is made, is not a registered person and is a non-resident:
-  - (v) does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
+  - (v) does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
 - (db) an amount equal to the tax fraction of the payment of a recovered amount to which [section 5(13B)](#DLM81877) applies; and
 - (da) *\[Repealed\]*
 - (e) any amount calculated in accordance with [sections 21E](#DLM83938), [21F](#DLM83944), [21G](#DLM83947) and [21H](#DLM83952) in relation to any goods and services so applied during that taxable period; and
@@ -2469,6 +2483,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
 - Subsection (3)(d) proviso paragraph (iva) was inserted by section [99(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Subsection (3)(d) proviso paragraph (iva) was amended, as from 25 November 2003, by section [154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (3)(d) proviso paragraph (v) was substituted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
+- Section 20(3)(d) proviso (v): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (3)(d) proviso paragraph (v) was amended, as from 1 April 2002, by section [338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the words “the Accident Insurance Act 1998”, the words “or the Injury Prevention, Rehabilitation, and Compensation Act 2001”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
 - Subsection (3)(da) was inserted, as from 3 December 1985, by section 17(11) Goods and Services Tax Amendment Act 1986 (1986 No 43), and repealed, as from 1 August 1990, by section [8(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213007) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Subsection (3)(db) was inserted, after subsection (3)(d), by section [99(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
@@ -3674,6 +3689,13 @@ but does not include money deposited in any account that is—
 - (d) any building society registered under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), in respect of any deposits with the building society:
 - (e) any person (not being a person of any of the kinds referred to in paragraphs (a) to (d) of this definition) that is a bank within the meaning of the Banking Act 1982.
 
+(1B) For the purposes of the definition of **amount payable** in subsection (1), money that is on deposit or is deposited to the credit of a registered person includes money that—
+
+- (a) is held in a joint bank account in the name of the registered person and 1 or more other persons; and
+- (b) can be withdrawn from the account by or on behalf of the registered person without a signature or other authorisation being required at the time of the withdrawal from, or on behalf of, the other person or persons.
+
+(1C) Subsection (1B) does not apply when the joint bank account is an account of a partnership that files a return of income under [section 33(1)](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994.
+
 (2) Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**), the Commissioner may from time to time by notice in writing require any person to—
 
 - (a) deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to that registered person such sum as is equal to the lesser of—
@@ -3720,6 +3742,8 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 - In subsection (1), paragraph (a) of the definition of the term bank was substituted, as from 1 April 1987, by section 16(4) State Services Conditions of Employment Amendment Act 1987 (1987 No 17). This amendment was declared to remain in force by section [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1986 No 43)) notwithstanding the repeal of the said section 16(4) by section [88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20). In paragraph (b) of that definition, the Trustee Banks Act 1983 was repealed, as from 23 September 1988, by section 40(1) of the Trustee Banks Restructuring Act 1988 (1988 No 90).
 - Subsection (1) “Bank” paragraphs (a)-(c) were repealed, as from 1 July 1994, by section [6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) Goods and Services Tax Amendment Act 1994 (1994 No 77)
 - In subsection (1), paragraph (d) of the definition amount payable, the Post Office Act 1959 was repealed, as from 1 January 1988, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/115-post-office-act-repeal-act-1987.md) of the Post Office Act Repeal Act 1987 (1987 No 115). As to paragraphs (e), (f), and (g), see section 41 of the Trustee Banks Restructuring Act 1988 (1988 No 90).
+- Section 43(1B) : inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(1C) : inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (2) was amended by section [10](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393236) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the words “or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**)” for the words “or additional tax or penal tax payable by the registered person under this Act, or any part of such tax” with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
 - Subsections (2A) and (2B) were inserted, as from 1 April 1997, by section [114](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section 17 of the Tax Administration Act 1994” for the words “section 21C of the Inland Revenue Department Act 1974”.
@@ -4819,7 +4843,7 @@ Provided further that this subsection shall not apply to require a public author
 
 Provided that where any such Act or regulation prescribes or determines either a maximum or a minimum amount in respect of any supply of goods and services, that maximum or, as the case may be, minimum amount shall, for the purposes of any such Act or regulation, be deemed to be increased or, as the case may be, decreased, by the amount of tax charged or, as the case may be, tax no longer charged by virtue of this subsection:
 
-Provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required to be paid by any public authority to any other person by virtue of that Act or regulation.
+Provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
 (4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 94A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding [section 94A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
@@ -4835,6 +4859,7 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 - Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (2) first and second provisos were substituted, as from 23 March 1989, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) Finance Act 1989 (1989 No 13).
 - In subsection (3) the Acts and Regulations Publication Act 1989 was substituted for the repealed Regulations Act 1936. In 3 places, the words “, or determined pursuant to,” were inserted, as from 3 December 1985, by section 34(3)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43). In paragraphs (a) and (b) the words “or determined” were inserted, as from 3 December 1985, by section 34(3)(b) of that Act. The provisos were inserted by section 34(4) of that Act.
+- Section 78(3) proviso: amended (with effect on 1 October 2010), on 21 December 2010, by [section 22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (5) was substituted, as from 3 December 1985, by section 34(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6) was inserted, as from 25 November 2003, by section [168](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232965) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
@@ -4872,7 +4897,7 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 - (f) the registered person elects that subsection (5) apply to supplies made under the agreement by treating each supply in that way in a return provided to the Commissioner; and
 - (g) within 30 days after the rate change day, the registered person gives notice to the recipient of the supplies, if the recipient is a registered person, that payments by the recipient made after the rate change day include goods and services tax charged at the original rate.
 
-(5) Each successive supply under the agreement that is deemed to take place after the rate change day is charged with tax at the original rate.
+(5) Each successive supply under the agreement that is deemed to take place on or after the rate change day is charged with tax at the original rate.
 
 (6) Despite [section 5(5)](#DLM81877), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) applies if—
 
@@ -4909,7 +4934,7 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 - (a) the supply is treated as being made on the day before the rate change day; and
 - (b) the registered person is treated as issuing a tax invoice as required by [section 24](#DLM83975) for the supply on the day before the rate change day.
 
-(12) Despite [sections 25(3)](#DLM83995) and (3C) and 143A(1)(f), subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
+(12) Despite [section 25(3) and (3C)](#DLM83995), and [section 143A(1)(f)](../1994/166-tax-administration-act-1994.md#DLM356691) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
 
 - (a) the rate change day occurs after the registered person provides the tax invoice for the supply; and
 - (b) in the absence of this subsection and subsection (13), the registered person would be required to provide after the rate change day a credit note or debit note for the supply; and
@@ -4930,6 +4955,8 @@ Provided further that this subsection shall not apply to any fee, charge, or oth
 <details><summary>Amendment history</summary>
 
 - Section 78AA: inserted, on 7 September 2010, by [section 193](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186466) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by [section 23(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by [section 23(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -5734,7 +5761,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 23 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -5743,6 +5770,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442), [11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500), [12](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123443), [13](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123444), [18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473), [22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425501), [23](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
 Governor-General Act 2010 (2010 No 122): [section 21(2)](../2010/122-governor-general-act-2010.md#DLM3324300)
 
