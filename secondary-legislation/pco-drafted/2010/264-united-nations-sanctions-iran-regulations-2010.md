@@ -10,7 +10,9 @@ gazetted: "2010-08-26"
 
 # United Nations Sanctions (Iran) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/264/en/2010-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/264/en/2010-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 December 2010
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 23rd day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
 Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General makes the following regulations—
 
@@ -163,9 +171,16 @@ The Minister may, by notice in the *Gazette*, by publication via the Internet, o
 - (d) any additions to, or deletions from, any of the lists referred to in paragraphs (a), (b), and (c):
 - (e) any determinations (relating to designated persons and) of the kind referred to in [regulation 4(2)(c)](#DLM3166801):
 - (f) any determinations of the kind referred to in paragraph (c) of the definition (in [regulation 3(1)](#DLM3166813)) of specified military equipment:
-- (g) any determinations of the kind referred to in paragraph (d) of the definition (in [regulation 3(1)](#DLM3166813)) of specified nuclear weapon, missile, or enrichment-related goods.
+- (g) any determinations of the kind referred to in paragraph (d) of the definition (in [regulation 3(1)](#DLM3166813)) of specified nuclear weapon, missile, or enrichment-related goods:
+- (h) any classes, descriptions, or kinds of provision or receipt of goods or services that the Minister has by notice in the *Gazette* under [regulation 21(4)](#DLM3167472) declared to be business that could not contribute to specified violations (as that term is defined in [regulation 21(3)](#DLM3167472)).
 
 SR 2007/74 [r 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(h): added, on 23 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
 
 ### Importation, exportation, etc
 
@@ -197,24 +212,41 @@ SR 2007/74 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 8 Customs and Excise Act 1996 to apply to prohibited imports, prohibited exports, and other goods and arms
 
-(1) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and of any regulations made under that Act with respect to prohibited imports (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose importation is prohibited by regulation 6 and goods and arms to which subclause (3) applies in all respects as if the importation of the goods or arms were prohibited by or under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and of any regulations made under that Act with respect to prohibited imports (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose importation is prohibited by regulation 6 and goods and arms to which subclause (3) or (4) applies in all respects as if the importation of the goods or arms were prohibited by or under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
 
-(2) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and of any regulations made under that Act with respect to prohibited exports (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose exportation is prohibited by [regulation 7](#DLM3166832) and goods and arms to which subclause (3) applies in all respects as if the exportation of the goods or arms were prohibited under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(2) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and of any regulations made under that Act with respect to prohibited exports (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose exportation is prohibited by [regulation 7](#DLM3166832) and goods and arms to which subclause (3) or (4) applies in all respects as if the exportation of the goods or arms were prohibited under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
 
-(3) This subclause applies to items of cargo to or from Iran, and in New Zealand, if—
+(3) This subclause applies to goods or arms that—
 
-- (a) the items are all or any of the following:
+- (a) are all or any of the following being exported or imported to or from Iran, and are in New Zealand:
   - (i) arms:
   - (ii) ballistic missile-related technology:
   - (iii) specified military equipment:
   - (iv) specified nuclear weapon, missile, or enrichment-related goods; and
-- (b) a Customs officer believes on reasonable grounds on the basis of information available to the officer that the items are being sold, transferred, carried, delivered, or otherwise dealt with, or exported, contrary to [regulation 13(1)](#DLM3166835), [14(1)](#DLM3166837), or [15(1)](#DLM3166839), or otherwise contrary to all or any of the following paragraphs of the following resolutions of the Security Council of the United Nations:
+- (b) a Customs officer believes on reasonable grounds on the basis of information available to the officer are being sold, transferred, carried, delivered, or otherwise dealt with, or exported, contrary to [regulation 13(1)](#DLM3166835), [14(1)](#DLM3166837), or [15(1)](#DLM3166839), or otherwise contrary to all or any of the following paragraphs of the following resolutions of the Security Council of the United Nations:
   - (i) paragraphs 3, 4, and 7 of resolution 1737 (2006):
   - (ii) paragraph 5 of resolution 1747 (2007):
   - (iii) paragraph 8 of resolution 1803 (2008):
   - (iv) paragraphs 8 and 9 of resolution 1929 (2010).
 
+(4) This subclause applies to goods or arms that—
+
+- (a) are being exported or imported to or from Iran, and are in New Zealand; and
+- (b) a Customs officer believes on reasonable grounds on the basis of information available to the officer are being provided or received in contravention of [regulation 21B(1)](#DLM3491523) (which imposes a duty to be registered for business with Iran when doing that business).
+
+(5) Subclauses (1) and (2) are subject to [regulation 10A](#DLM3491509).
+
 SR 2007/74 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 23 December 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 8(2): amended, on 23 December 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 8(3): substituted, on 23 December 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 8(4): added, on 23 December 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 8(5): added, on 23 December 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
 
 <a id="DLM3167462"></a>
 
@@ -234,29 +266,86 @@ SR 2007/74 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 10 Detention of prohibited imports, prohibited exports, and other goods or arms
 
-A Customs officer may detain any goods or arms he or she suspects on reasonable grounds to be—
+(1) A Customs officer may detain any goods or arms he or she suspects on reasonable grounds to be—
 
 - (a) goods whose importation is prohibited by [regulation 6](#DLM3166849); or
 - (b) goods whose exportation is prohibited by [regulation 7](#DLM3166832); or
-- (c) goods or arms to which [regulation 8(3)](#DLM3166843) applies.
+- (c) goods or arms to which [regulation 8(3)](#DLM3166843) or (4) applies.
+
+(2) The Customs officer may, in detaining the goods or arms, use any reasonably necessary force.
 
 SR 2007/74 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(c): amended, on 23 December 2010, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 10(2): added, on 23 December 2010, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+<a id="DLM3491509"></a>
+
+#### 10A Procedure after detention of certain goods being exported or imported without registration
+
+(1) This regulation applies if a Customs officer detains under [regulation 10](#DLM3167463) goods to which [regulation 8(4)](#DLM3166843) applies and that are not all or any of the following:
+
+- (a) arms:
+- (b) goods whose importation is prohibited by [regulation 6](#DLM3166849):
+- (c) goods whose exportation is prohibited by [regulation 7](#DLM3166832):
+- (d) goods to which [regulation 8(3)](#DLM3166843) applies.
+
+(2) All or any of the following involved in the provision or receipt of the goods may, after the goods are detained, apply to be registered under [regulation 21B](#DLM3491523) in respect of his, her, or its involvement in their provision or receipt:
+
+- (a) a person in New Zealand:
+- (b) a New Zealand citizen in any place outside New Zealand:
+- (c) an entity incorporated or constituted under New Zealand law, or otherwise subject to New Zealand's jurisdiction.
+
+(3) The goods cannot be seized or forfeited under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 unless—
+
+- (a) a person, citizen, or entity was required to be, but was not, registered under [regulation 21B](#DLM3491523) in respect of the provision or receipt of the goods; and either
+- (b) no application to be registered under [regulation 21B](#DLM3491523) in respect of their provision or receipt is made within 20 working days after the date on which they were detained; or
+- (c) an application of that kind is made within that 20-working-day period but has been finally determined and not approved.
+
+(4) [Section 226(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply to the goods, before they are so seized and forfeited, as if they were goods specified in section 226(1) of that Act.
+
+(5) This regulation overrides [regulation 8(1) and (2)](#DLM3166843), but does not prevent or restrict a prosecution of a person, citizen, or entity, in accordance with [regulations 27](#DLM3167478) and [28](#DLM3167479), for an offence of acting in contravention of, or failing to comply in any respect with, the provisions of all or any of [regulations 21 to 21D](#DLM3167472).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 23 December 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
 <a id="DLM3167464"></a>
 
-#### 11 Prohibited exports not to be loaded onto ships or aircraft
+#### 11 Prohibited exports and other goods not to be loaded onto ships or aircraft
 
-The master of a ship or the pilot in command of an aircraft must not permit to be laden in the ship or aircraft any goods whose exportation is prohibited by [regulation 7](#DLM3166832), knowing that the goods are intended to be exported in contravention of that regulation.
+The master of a ship or the pilot in command of an aircraft must not permit to be laden in the ship or aircraft either or both of the following:
+
+- (a) goods the exportation of which is prohibited by [regulation 7](#DLM3166832), and that the master or the pilot knows are intended to be exported in contravention of that regulation:
+- (b) goods the exportation of which contravenes [regulation 21B(1)](#DLM3491523) (which imposes a duty to be registered for business with Iran when doing that business), and that the master or the pilot knows are intended to be exported in contravention of that regulation.
 
 SR 2007/74 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: substituted, on 23 December 2010, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
 
 <a id="DLM3167465"></a>
 
 #### 12 Power to withhold clearance of ship or aircraft
 
-The Customs may withhold the clearance of any ship or aircraft so long as there are on board the ship or aircraft any goods any Customs officer knows to be goods whose exportation is prohibited by [regulation 7](#DLM3166832).
+The Customs may withhold the clearance of any ship or aircraft so long as there are on board the ship or aircraft any goods any Customs officer knows to be goods whose exportation is prohibited by [regulation 7](#DLM3166832) or goods to which [regulation 8(4)](#DLM3166843) applies.
 
 SR 2007/74 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 23 December 2010, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
 
 ### Dealings in relation to or procurement of certain equipment, goods, or arms
 
@@ -441,6 +530,102 @@ SR 2006/382 [r 14B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) an Islamic Revolutionary Guard Corps (IRGC, also known as “Army of the Guardians of the Islamic Revolution”) individual or entity as specified in Annex II, and designated by paragraphs 12 and 22, of resolution 1929 (2010) of the Security Council of the United Nations; or
 - (b) an entity of the Islamic Republic of Iran Shipping Lines (IRISL) as specified in Annex III, and designated by paragraphs 19 and 22, of resolution 1929 (2010) of the Security Council of the United Nations.
 
+(3) In this regulation and [regulations 21A](#DLM3491522) to [21D](#DLM3491525),—
+
+**doing business** means being in any way involved (even if not for reward) in any provision or receipt of any goods or services (other than exempt household or personal effects or gifts) that does not fall within a class, description, or kind of provision or receipt of goods or services declared under subclause (4) to be business that could not contribute to specified violations
+
+**exempt household or personal effects or gifts** means goods that—
+
+- (a) are household or personal effects of, or gifts given or received by, an individual; and
+- (b) are, or are to be, provided or received by or on behalf of that individual
+
+**specified violations** means activities, development, or violations in subclause (1)(b)(i), (ii), or (iii).
+
+(4) The Minister may by notice in the *Gazette* from time to time declare specified classes, descriptions, or kinds of provision or receipt of goods or services to be business that could not contribute to specified violations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(3): added, on 23 December 2010, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+- Regulation 21(4): added, on 23 December 2010, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+### Duties of persons, citizens, and entities doing business with Iran
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 December 2010, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+<a id="DLM3491522"></a>
+
+#### 21A Application of regulations 21B to 21D
+
+[Regulations 21B to 21D](#DLM3491523) apply to a person in New Zealand, a New Zealand citizen in any place outside New Zealand, and an entity incorporated or constituted under New Zealand law, or otherwise subject to New Zealand's jurisdiction who or that is, or is to be, doing business (as defined in regulation 21(3)) on or after 1 March 2011 with—
+
+- (a) a person in Iran; or
+- (b) an entity incorporated or constituted under Iranian law or otherwise subject to Iran's jurisdiction (including, without limitation, an entity specified in [regulation 21(2)(a) or (b)](#DLM3167472)); or
+- (c) any person or entity acting on behalf, or at the direction, of, or owned or controlled by, an entity specified in paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21A: inserted, on 23 December 2010, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+<a id="DLM3491523"></a>
+
+#### 21B Duty to be registered for business when doing it
+
+(1) The person, citizen, or entity may do the business concerned only if when doing that business the person, citizen, or entity is registered with the Secretary in respect of that business.
+
+(2) The Secretary must on an application for the purpose in a form approved by the Secretary register the person, citizen, or entity in respect of business to be done if satisfied that the application—
+
+- (a) shows clearly and accurately in respect of the business to be done the matters specified in [regulation 21C(1)(a), (b), and (c)](#DLM3491524); and
+- (b) includes a declaration by or on behalf of the person, citizen, or entity that the person, citizen, or entity believes on reasonable grounds that the business to be done could not contribute to specified violations (as defined in [regulation 21(3)](#DLM3167472)).
+
+(3) The Secretary may revoke the registration of the person, citizen, or entity if satisfied on reasonable grounds that—
+
+- (a) the application on which it was based is in any material respect false or misleading; or
+- (b) the person, citizen, or entity has failed or refused to comply with [regulation 21C](#DLM3491524) or [21D](#DLM3491525).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21B: inserted, on 23 December 2010, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+<a id="DLM3491524"></a>
+
+#### 21C Duties in respect of business records
+
+(1) The person, citizen, or entity must create as soon as practicable, and must keep for at least 7 years, after the business concerned is concluded electronic or written records that show accurately and clearly the following:
+
+- (a) the identity of every person or entity of the kind specified in [regulation 21A(a), (b), or (c)](#DLM3491522) with whom or which that business is done:
+- (b) the steps taken by or on behalf of the person, citizen, or entity to ascertain the identity of every person or entity of the kind specified in [regulation 21A(a), (b), or (c)](#DLM3491522) with whom or which that business is done:
+- (c) the general nature of (so not necessarily every transaction that forms part of, or the precise volumes and values of) that business.
+
+(2) The person, citizen, or entity must, on a request for the purpose by or on behalf of the Secretary, make available for inspection and copying at all reasonable times all records that the person, citizen, or entity has created and kept in compliance or purported compliance with subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21C: inserted, on 23 December 2010, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
+<a id="DLM3491525"></a>
+
+#### 21D Duty to report material changes in business
+
+The person, citizen, or entity must report to the Secretary the change concerned if, since the person, citizen, or entity first became registered or last reported under this regulation (whichever is the later), there is a change in a matter specified in [regulation 21C(1)(a) or (c)](#DLM3491524) in respect of the business done or to be done by the person, citizen, or entity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21D: inserted, on 23 December 2010, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) of the United Nations Sanctions (Iran) Amendment Regulations 2010 (SR 2010/426).
+
+</details>
+
 ### Funds, etc, of or for designated persons, etc
 
 <a id="DLM3166807"></a>
@@ -585,31 +770,53 @@ The [United Nations Sanctions (Iran) Regulations 2007](https://github.com/joshmc
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3167483"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 2 September 2010, give effect to 4 resolutions of the Security Council of the United Nations calling for the imposition of sanctions in respect of Iran. They revoke and replace the [United Nations Sanctions (Iran) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/74-united-nations-sanctions-iran-regulations-2007.md), which gave effect to resolution 1737 (2006), and were amended in 2007 and 2008 to give effect to resolutions 1747 (2007) and 1803 (2008). The changes to those 2007 regulations necessary to give effect to resolution 1929 (2010) are, in outline, as follows:
-
-- the prohibitions on the importation from Iran of specified nuclear weapon, missile, or enrichment-related goods, and on the exportation to Iran of nuclear weapon, missile, or enrichment-related goods, are updated, and the exportation prohibition is extended to ballistic missile-related technology, in accordance with paragraphs 9 and 13 of resolution 1929 (2010) (*regulations 3(1) and 5 to 12*):
-- new prohibitions on the direct or indirect supply, sale or transfer to Iran, from or through New Zealand, or by New Zealand citizens or individuals in New Zealand, or using New Zealand ships or New Zealand aircraft, and whether or not originating in New Zealand, of specified military equipment, in accordance with paragraph 8 of resolution 1929 (2010) (*regulations 3(1), 7, 13, and 15*):
-- a Customs officer is empowered to search for and detain, and Customs and Excise Act 1996 forfeiture and seizure provisions are applied to, and special provision is made for the disposal of, prohibited imports, prohibited exports, and other goods and arms, in accordance with paragraphs 14 and 16 of resolution 1929 (2010) (*regulations 8 to 10*):
-- a new prohibition on persons in New Zealand, and on New Zealand citizens outside New Zealand, conducting financial transactions the purpose or effect of which is, in whole or in part, to enable Iranian investment involving uranium mining or nuclear materials and technology (*regulation 17*):
-- the prohibition on provision to or from Iran of technical assistance, technical training, financial assistance, financial resources, or financial services is extended to assistance, training, resources, or services related to the supply, sale, transfer, provision, manufacture, maintenance, or use of specified military equipment (*regulations 3(1) and 18*):
-- a new prohibition, in accordance with paragraph 9 of resolution 1929 (2010), on persons in New Zealand, and New Zealand citizens outside New Zealand, engaging in conduct that assists or results in the transfer to Iran of ballistic missile-related technology, or technical assistance related to activities related to ballistic missiles capable of delivering nuclear weapons (*regulations 3(1) and 19*):
-- a new prohibition, in accordance with paragraph 18 of resolution 1929 (2010), on persons in New Zealand, and New Zealand citizens outside New Zealand, engaging in conduct that assists or results in the provision of bunkering services to an Iranian-owned, -contracted, or -chartered vessel if those persons or citizens believe on reasonable grounds that the vessel is carrying specified goods or arms (*regulation 20*):
-- a new duty, in accordance with paragraph 22 of resolution 1929 (2010), on a person in New Zealand, a New Zealand citizen outside New Zealand, and an entity subject to New Zealand's jurisdiction, to exercise vigilance when doing certain business that could contribute to Iran’s proliferation-sensitive nuclear activities, the development of nuclear weapon delivery systems, or violations of the 4 United Nations Security Council resolutions (*regulation 21*):
-- the prohibitions on dealings in assets, money, or securities of, or derived from property of, designated persons and on sending funds, etc, to designated persons are extended to all designated persons specified in paragraphs 11, 12, and 19 of resolution 1929 (2010) (*regulations 3(1), 4, and 22 to 24*):
-- the prohibition on entry into or transit through New Zealand is extended to all designated persons specified in paragraph 10 of resolution 1929 (2010) (*regulations 3(1), 4, and 25*).
-
-*Regulation 5* provides for the Minister of Foreign Affairs to give public notice of details of persons, goods, equipment, etc, to which the regulations apply. At the time of the making of the regulations, copies of document INFCIRC/254/Rev.9/Part 1, document INFCIRC/254/Rev.7/Part 2, and document S/2010/263 were available at the following Internet site:
-
-- www.un.org/sc/committees/1737/selecdocs.shtml
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 August 2010.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Notes**
+
+### 1 General
+
+This is a reprint of the United Nations Sanctions (Iran) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 23 December 2010, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[United Nations Sanctions (Iran) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) (SR 2010/426)
