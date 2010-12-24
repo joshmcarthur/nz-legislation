@@ -10,9 +10,9 @@ gazetted: "2009-12-17"
 
 # Judicial Salaries and Allowances Determination 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/419/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/419-judicial-salaries-and-allowances-determination-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/419/en/2010-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2010
+**Version as at:** 24 December 2010
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -20,7 +20,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 <details><summary>Amendment history</summary>
 
-- Judicial Salaries and Allowances Determination 2009: expired, on 30 September 2010, by [clause 3](#DLM2651806).
+- Judicial Salaries and Allowances Determination 2009: revoked (with effect on 1 October 2010), on 24 December 2010 (after expiring on 30 September 2010), by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/486-judicial-salaries-and-allowances-determination-2010.md) of the Judicial Salaries and Allowances Determination 2010 (SR 2010/486).
 
 </details>
 
@@ -155,7 +155,7 @@ Date of notification in *Gazette*: 17 December 2009.
 
 ### 1 General
 
-This is a reprint of the Judicial Salaries and Allowances Determination 2009. The reprint incorporates all the amendments to the determination as at 30 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicial Salaries and Allowances Determination 2009. The reprint incorporates all the amendments to the determination as at 24 December 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -196,4 +196,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Judicial Salaries and Allowances Determination 2009 (SR 2009/419): [clause 3](#DLM2651806)
+Judicial Salaries and Allowances Determination 2010 (SR 2010/486): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/486-judicial-salaries-and-allowances-determination-2010.md)
