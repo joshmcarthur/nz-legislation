@@ -10,9 +10,9 @@ gazetted: "2009-11-26"
 
 # Customs and Excise (Specified AANZFTA Parties) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/352/en/2010-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/352/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2010
+**Version as at:** 1 January 2011
 
 Anand Satyanand, Governor-General
 
@@ -52,6 +52,7 @@ The following countries that are parties to the AANZFTA are declared to be speci
 
 - (a) Australia:
 - (b) Brunei Darussalam:
+- (baa) the Lao People's Democratic Republic (also known as Lao PDR or Laos):
 - (ba) Malaysia:
 - (c) Myanmar:
 - (d) Philippines:
@@ -61,6 +62,7 @@ The following countries that are parties to the AANZFTA are declared to be speci
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(baa): inserted, on 1 January 2011, by [clause 4(1)](../2010/481-customs-and-excise-specified-aanzfta-partieslao-peoples-democratic-republic-and.md#DLM3420007) of the Customs and Excise (Specified AANZFTA Parties―Lao People's Democratic Republic and Cambodia) Amendment Order 2010 (SR 2010/481).
 - Clause 3(ba): inserted, on 1 January 2010, by [clause 4](423-customs-and-excise-specified-aanzfta-parties-amendment-order-2009.md#DLM2620462) of the Customs and Excise (Specified AANZFTA Parties) Amendment Order 2009 (SR 2009/423).
 - Clause 3(ea): inserted, on 12 March 2010, by [clause 4](../2010/17-customs-and-excise-specified-aanzfta-partiesthailand-amendment-order-2010.md#DLM2740430) of the Customs and Excise (Specified AANZFTA Parties—Thailand) Amendment Order 2010 (SR 2010/17).
 
@@ -76,9 +78,9 @@ Date of notification in *Gazette*: 26 November 2009.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 12 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -116,6 +118,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Specified AANZFTA Parties—Lao People's Democratic Republic and Cambodia) Amendment Order 2010](../2010/481-customs-and-excise-specified-aanzfta-partieslao-peoples-democratic-republic-and.md#DLM3420000) (SR 2010/481)
 
 [Customs and Excise (Specified AANZFTA Parties—Thailand) Amendment Order 2010](../2010/17-customs-and-excise-specified-aanzfta-partiesthailand-amendment-order-2010.md#DLM2740423) (SR 2010/17)
 
