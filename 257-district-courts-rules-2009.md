@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2010-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2010
+**Version as at:** 1 January 2011
 
 Anand Satyanand, Governor-General
 
@@ -366,9 +366,15 @@ SR 1992/109 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1.16.2) When a time of 1 day or a longer time is to be reckoned by reference to a given day or event, the given day or the day of the given event must not be counted.
 
-(1.16.3) Nothing in this rule or in [rules 1.17](#DLM2300210) and [1.18](#DLM2300211) affects the reckoning of a period of time fixed by the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other statute or the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the Limitation Act 1950 or any other statute.
+(1.16.3) Nothing in this rule or in [rules 1.17](#DLM2300210) and [1.18](#DLM2300211) affects the reckoning of a period of time fixed by the [Limitation Act 2010](../../../act/public/2010/110-limitation-act-2010.md#DLM2033100) or any other statute or the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the Limitation Act 2010 or any other statute.
 
 SR 1992/109 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); HCR [1.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.16.3: amended, on 1 January 2011, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) of the District Courts (Limitation Act 2010) Amendment Rules 2010 (SR 2010/395).
+
+</details>
 
 <a id="DLM2300210"></a>
 
@@ -12980,7 +12986,7 @@ and
 
 - (1) The \[*party*\] wishes to answer the following affirmative defence(s)/positive allegation(s)\* stated in \[*specify which party’s response this notice is replying to*\]:
 
-  \[*set out each defence or allegation being answered. For example, it is asserted that the plaintiff’s claim is statute-barred.*\]
+  \[*set out each defence or allegation being answered. For example, it is asserted that relief in respect of the plaintiff’s claim is statute-barred.*\]
 
   |  |
   | --- |
@@ -12990,7 +12996,7 @@ and
 
 - (2) The \[*party*\] answers as follows:
 
-  \[*set out each answer to the defence or allegation specified above. For example, the plaintiff’s claim is not statute-barred because …*\].
+  \[*set out each answer to the defence or allegation specified above. For example, relief in respect of the plaintiff’s claim is not statute-barred because …*\].
 
 Date:
 
@@ -13001,6 +13007,13 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 9: amended, on 1 January 2011, by [rule 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) of the District Courts (Limitation Act 2010) Amendment Rules 2010 (SR 2010/395).
+- Schedule 1 form 9: amended, on 1 January 2011, by [rule 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) of the District Courts (Limitation Act 2010) Amendment Rules 2010 (SR 2010/395).
+
+</details>
 
 <a id="DLM2300915"></a>
 
@@ -17725,7 +17738,7 @@ Date of notification in *Gazette*: 22 April 2010.
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 24 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -17765,6 +17778,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[District Courts (Limitation Act 2010) Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) (SR 2010/395)
 
 [District Courts Amendment Rules 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) (SR 2010/89)
 
