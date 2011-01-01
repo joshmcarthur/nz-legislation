@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Arbitration Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2007
+**Version as at:** 1 January 2011
 
 **Assent:** 2 September 1996
 
@@ -1822,12 +1822,6 @@ The Secretary-General of the United Nations shall notify the States contemplated
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)*.
 
-<a id="DLM2177730"></a>
-
-#### Limitation Act 1950 (1950 No 65) (RS Vol 6, p 845)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)*.
-
 <a id="DLM2177731"></a>
 
 #### Mercantile Law Act 1908 (1908 No 117) (RS Vol 10, p 91)
@@ -1845,6 +1839,12 @@ The Secretary-General of the United Nations shall notify the States contemplated
 #### Transit New Zealand Act 1989 (1989 No 75)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM174880)*.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM405827"></a>
 
@@ -1902,7 +1902,7 @@ The Secretary-General of the United Nations shall notify the States contemplated
 
 ### 1 General
 
-This is a reprint of the Arbitration Act 1996. It incorporates all the amendments to the Act as at 18 October 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arbitration Act 1996. It incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1942,6 +1942,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 [Arbitration Amendment Act 2007](../2007/94-arbitration-amendment-act-2007.md#DLM970193) (2007 No 94)
 
