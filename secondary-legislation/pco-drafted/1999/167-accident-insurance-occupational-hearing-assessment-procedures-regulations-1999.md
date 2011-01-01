@@ -10,9 +10,9 @@ gazetted: "1999-06-03"
 
 # Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2004-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/167/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2004
+**Version as at:** 1 January 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -52,8 +52,6 @@ In these regulations, unless the context otherwise requires,—
 
 **audiometer** means an audiometer that complies with the requirements of ISO 6189 and has been calibrated in accordance with ISO 6189 at a laboratory registered by the Testing Laboratory Registration Council under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md)
 
-**base-line hearing test** means the test used to assess the level of hearing of a person as referred to in section 117 of the Act
-
 **better ear** means the ear with the lesser HTL at the relevant audiometric frequency
 
 **dBA** means “A”-weighted decibel
@@ -62,7 +60,7 @@ In these regulations, unless the context otherwise requires,—
 
 **degree of deafness** means the binaural percentage loss of hearing as a result of a hearing impairment as determined using the tables set out in [Schedule 1](#DLM286769)
 
-**gradual process hearing test** means the test used to assess a claim for deafness arising from a personal injury caused by a work-related gradual process as required for the purposes of section 69 of the Act
+**gradual process hearing test** means the test used to assess a claim for deafness arising from a personal injury caused by a work-related gradual process as required for the purposes of [section 61](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100990) of the Accident Compensation Act 2001
 
 **HTL** means the hearing threshold level
 
@@ -91,6 +89,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **base-line hearing test**: revoked, on 1 January 2011, by [regulation 4(4)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 2 **gradual process hearing test**: amended, on 1 January 2011, by [regulation 4(5)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344669) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
 - Regulation 2 **otolaryngologist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2 **scope of practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -100,20 +100,21 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Application
 
-(1) These regulations apply to an insured who is required—
+These regulations apply to a claimant who is required to undergo a gradual process hearing test.
 
-- (a) to undergo a base-line hearing test; or
-- (b) to undergo a gradual process hearing test.
+<details><summary>Amendment history</summary>
 
-(2) An insured can only be required to undergo a base-line hearing test if the insured is commencing work in, is currently working in, or has previously worked in an industry specified in [Schedule 3](#DLM286780).
+- Regulation 3: substituted, on 1 January 2011, by [regulation 5](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344696) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+
+</details>
 
 <a id="DLM286765"></a>
 
 #### 4 Procedures to be followed in assessment
 
-(1) The insured must undergo a pure tone audiometry test of binaural loss of hearing conducted by an otolaryngologist or audiologist.
+(1) The claimant must undergo a pure tone audiometry test of binaural loss of hearing conducted by an otolaryngologist or audiologist.
 
-(2) A test of the hearing of any insured must be disregarded if the insured has been exposed to a noise level that is likely to result in a temporary threshold shift being present during the test (such as the Leq (8) hour level greater than 85 dBA within 16 hours before testing); and the person conducting the test must ask the appropriate questions to determine whether any such exposure has occurred.
+(2) A test of the hearing of any claimant must be diregarded if the claimant has been exposed to a noise level that is likely to result in a temporary threshold shift being present during the test (such as the Leq (8) hour level greater than 85 dBA within 16 hours before testing); and the person conducting the test must ask the appropriate questions to determine whether any such exposure has occurred.
 
 (3) During each test, the air conduction HTL of the insured must be measured with an audiometer at audiometric frequencies 500, 1 000, 1 500, 2 000, 3 000, 4 000, 6 000, and 8 000 Hz.
 
@@ -125,11 +126,24 @@ In these regulations, unless the context otherwise requires,—
 
 (7) Every pure tone audiometry test undertaken under these regulations must comply with the technical and procedural standards of ISO 6189.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 January 2011, by [regulation 6(1)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+- Regulation 4(2): amended, on 1 January 2011, by [regulation 6(2)](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344671) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+
+</details>
+
 <a id="DLM286766"></a>
 
 #### 5 Adjustment for hearing loss due to presbyacusis
 
-For either a base-line hearing test or a gradual process hearing test, the overall percentage loss of hearing calculated under [regulation 4(6)](#DLM286765) must be adjusted for presbyacusis by reducing the overall percentage loss of hearing by the appropriate percentage specified in [Schedule 2](#DLM286778).
+For  a gradual process hearing test, the overall percentage loss of hearing calculated under [regulation 4(6)](#DLM286765) must be adjusted for presbyacusis by reducing the overall percentage loss of hearing by the appropriate percentage specified in [Schedule 2](#DLM286778).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 January 2011, by [regulation 7](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344698) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+
+</details>
 
 <a id="DLM286767"></a>
 
@@ -384,33 +398,40 @@ The following regulations are consequentially revoked:
 
 [r 5](#DLM286766)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 1 January 2011, by [regulation 8](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344682) of the Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010 (SR 2010/425).
+
+</details>
+
 | **Male**<br>**Age** | **Percentage adjustment** | **Female**<br>**Age** | **Percentage adjustment** |
 | --- | --- | --- | --- |
-| \<57 | 0 | \<65 | 0 |
-| 57 | 0.2 | 65 | 0.1 |
-| 58 | 0.5 | 66 | 0.2 |
-| 59 | 0.7 | 67 | 0.3 |
-| 60 | 1.0 | 68 | 0.4 |
-| 61 | 1.4 | 69 | 0.5 |
-| 62 | 1.7 | 70 | 0.7 |
-| 63 | 2.1 | 71 | 1.0 |
-| 64 | 2.5 | 72 | 1.3 |
-| 65 | 2.9 | 73 | 1.6 |
-| 66 | 3.4 | 74 | 1.9 |
-| 67 | 3.9 | 75 | 2.3 |
-| 68 | 4.4 | 76 | 2.7 |
-| 69 | 5.0 | 77 | 3.2 |
-| 70 | 5.5 | 78 | 3.7 |
-| 71 | 6.1 | 79 | 4.3 |
-| 72 | 6.8 | 80 | 4.8 |
-| 73 | 7.4 |  |  |
-| 74 | 8.1 |  |  |
-| 75 | 8.8 |  |  |
-| 76 | 9.6 |  |  |
-| 77 | 10.3 |  |  |
-| 78 | 11.1 |  |  |
-| 79 | 12.0 |  |  |
-| 80 | 12.8 |  |  |
+| \<55 | 0 |  |  |
+| 56 | 0.1 |  |  |
+| 57 | 0.2 |  |  |
+| 58 | 0.4 |  |  |
+| 59 | 0.6 |  |  |
+| 60 | 0.8 |  |  |
+| 61 | 1.0 |  |  |
+| 62 | 1.3 |  |  |
+| 63 | 1.7 |  |  |
+| 64 | 2.0 |  |  |
+| 65 | 2.4 |  |  |
+| 66 | 2.9 |  |  |
+| 67 | 3.3 |  |  |
+| 68 | 3.8 | \<68 | 0 |
+| 69 | 4.4 | 69 | 0.2 |
+| 70 | 4.9 | 70 | 0.4 |
+| 71 | 5.5 | 71 | 0.6 |
+| 72 | 6.2 | 72 | 0.8 |
+| 73 | 6.8 | 73 | 1.1 |
+| 74 | 7.5 | 74 | 1.4 |
+| 75 | 8.3 | 75 | 1.7 |
+| 76 | 9.0 | 76 | 2.1 |
+| 77 | 9.8 | 77 | 2.5 |
+| 78 | 10.7 | 78 | 2.9 |
+| 79 | 11.5 | 79 | 3.4 |
+| 80 | 12.5 | 80 | 3.9 |
 
 <a id="DLM286780"></a>
 
@@ -484,9 +505,9 @@ Date of notification in *Gazette*: 3 June 1999.
 
 ### 1 General
 
-This is a reprint of the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 18 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Insurance (Occupational Hearing Assessment Procedures) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -496,7 +517,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -524,5 +545,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Accident Insurance (Occupational Hearing Assessment Procedures) Amendment Regulations 2010](../2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md#DLM3344684) (SR 2010/425)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
