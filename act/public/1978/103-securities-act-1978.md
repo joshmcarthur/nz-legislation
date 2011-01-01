@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2010-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 20 October 1978
 
@@ -1894,7 +1894,7 @@ An issuer must ensure that subscriptions for securities offered to the public ar
 
 Provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
-(7) For the purposes of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), any sum recoverable under subsection (5) or subsection (6) is not a penalty or forfeiture or sum by way of penalty or forfeiture.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -1909,7 +1909,7 @@ Provided that a director shall not be so liable if he or she proves that the def
 - Section 37(6): amended, on 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37(6): amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37(6): amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37(7): inserted, on 15 April 2004, by [section 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37(7): repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -2369,7 +2369,7 @@ whichever is the lesser.
 
 Provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
-(8) For the purposes of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), any sum recoverable under subsection (6) or subsection (7) is not a penalty or forfeiture or sum by way of penalty or forfeiture.
+(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -2389,7 +2389,7 @@ Provided that a director shall not be so liable if he or she proves that the def
 - Section 37A(7): amended, on 1 October 1997, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(7) proviso: amended, on 3 May 2001, pursuant to [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37A(7) proviso: amended, on 3 May 2001, pursuant to [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37A(8): inserted, on 15 April 2004, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37A(8): repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -6312,7 +6312,7 @@ This Act is the [Securities Amendment Act 2006](https://github.com/joshmcarthur/
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 16 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6321,6 +6321,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 [Securities Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/83-securities-amendment-act-2010.md) (2010 No 83)
 
