@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 1 January 2011
 
 Silvia Cartwright, Governor-General
 
@@ -574,6 +574,57 @@ SR 2004/199 [r 24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 
 - (a) the Court may consider and determine the application for leave in any manner it thinks fit; and
 - (b) [rules 22](#DLM320304) and [23](#DLM320305) apply subject to any directions given by the Judge under subclause (4)(a).
+
+### Abandonment of applications for leave
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [rule 4](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328511) of the Court of Appeal (Civil) Amendment Rules 2010 (SR 2010/392).
+
+</details>
+
+<a id="DLM3515301"></a>
+
+#### 26A Abandonment of applications for leave
+
+(1) An applicant for leave to appeal may, at any time, abandon an application by filing in the Registry a notice advising that the applicant—
+
+- (a) does not intend to pursue the application further; and
+- (b) abandons any right to prosecute the application and the proposed appeal.
+
+(2) The notice must be signed by—
+
+- (a) the applicant personally; or
+- (b) the applicant's solicitor or counsel.
+
+(3) The abandonment of an application does not affect the power of the Court or a Judge to make any order as to costs in respect of the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 26A: inserted, on 1 January 2011, by [rule 4](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328511) of the Court of Appeal (Civil) Amendment Rules 2010 (SR 2010/392).
+
+</details>
+
+<a id="DLM3515303"></a>
+
+#### 26B Effect of failing to pay fees of Court
+
+(1) This rule applies when the Registrar or a Judge determines that the fee payable on filing an application for leave to appeal is not to be waived and the applicant for leave to appeal then fails to comply with [regulation 7(2)(a)](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87807) of the Court of Appeal Fees Regulations 2001.
+
+(2) When this rule applies, the application for leave to appeal is to be treated as abandoned on the expiry of 2 months from the later of the date of the determination of—
+
+- (a) the Registrar, under [regulation 5](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87801) of the Court of Appeal Fees Regulations 2001; or
+- (b) the Judge, under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, in circumstances where the applicant for leave to appeal exercised the right to review the Registrar's decision.
+
+(3) A Judge, on application made within 20 working days of the date on which the application for leave to appeal was treated as abandoned under subclause (2), may, if the interests of justice so require, reinstate the application for leave to appeal, but only if the fee has been paid before the application under this subclause is made.
+
+(4) This rule is subject to [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 but overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
+
+<details><summary>Amendment history</summary>
+
+- Rule 26B: inserted, on 1 January 2011, by [rule 4](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328511) of the Court of Appeal (Civil) Amendment Rules 2010 (SR 2010/392).
+
+</details>
 
 ### Determination of applications for leave
 
@@ -1780,9 +1831,9 @@ Date of notification in *Gazette*: 29 May 2008.
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Court of Appeal (Civil) Rules 2005. The reprint incorporates all the amendments to the rules as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1792,7 +1843,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1820,6 +1871,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court of Appeal (Civil) Amendment Rules 2010](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328504) (SR 2010/392)
 
 [Court of Appeal (Civil) Amendment Rules (No 2) 2008](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341100) (SR 2008/141)
 
