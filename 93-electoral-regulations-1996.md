@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 January 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -411,7 +411,7 @@ An application for a special vote may be made—
 (5) Every person issuing a ballot paper in accordance with subclause (1)—
 
 - (a) shall issue together with the ballot paper—
-  - (i) a declaration in [form 16](#DLM211029) or [form 17](#DLM211031) or [form 18](#DLM211033) or [form 19](#DLM211035), as the case may require; and
+  - (i) a declaration in [form 17](#DLM211031) or [form 18](#DLM211033) or [form 19](#DLM211035), as the case may require; and
   - (ii) where the declaration issued is in [form 17](#DLM211031) or [form 18](#DLM211033) or [form 19](#DLM211035), an envelope which contains 2 self-contained compartments and which is addressed by the Issuing Officer to the Returning Officer for the district for which the vote is issued; and
   - (iii) any voting paper required to be issued under any enactment; and
   - (iv) unless the ballot paper is being issued to the voter in person, an instruction sheet on special voting; and
@@ -432,6 +432,7 @@ An application for a special vote may be made—
 <details><summary>Amendment history</summary>
 
 - Regulation 21(2)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Regulation 21(5)(a)(i): amended, on 1 January 2011, by [section 42(2)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Regulation 21(5)(b): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 21(7): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -563,11 +564,11 @@ An application for a special vote may be made—
 (2) The following provisions shall not apply in respect of a special vote under this regulation:
 
 - (a) the provisions of [regulation 21](#DLM210048):
-- (b) the provisions of [regulations 26 to 42](#DLM210073).
+- (b) the provisions of [regulations 25 to 42](#DLM210066).
 
-(3) Every declaration made in accordance with [regulation 25](#DLM210066) by a person exercising a special vote under this regulation shall be kept by the Issuing Officer.
+(3) *\[Revoked\]*
 
-(4) Every voter who exercises a vote under this regulation and who has made a declaration in accordance with [regulation 25](#DLM210066) shall alone and secretly—
+(4) Every voter who exercises a vote under this regulation shall alone and secretly—
 
 - (a) mark the party vote portion of the ballot paper with a tick within the circle immediately after the name of the party for which the voter wishes to vote; and
 - (b) mark the electorate vote portion of the ballot paper with a tick within the circle immediately before the name of the constituency candidate for whom the voter wishes to vote; and
@@ -605,14 +606,18 @@ An application for a special vote may be made—
   - (i) the certified copies of the main roll and supplementary rolls that have been marked by Issuing Officers to indicate the persons who applied to vote; and
   - (ii) all the counterfoils of ballot papers that have been issued to voters and all the unused ballot papers and voting papers; and
   - (iii) all the spoilt ballot papers and voting papers; and
-- (b) deliver into the possession of the Returning Officer the sealed or locked ballot box and, if applicable, its key and all parcels mentioned in paragraph (a), together with the declarations by special voters to whom this regulation applies.
+- (b) deliver into the possession of the Returning Officer the sealed or locked ballot box and, if applicable, its key and all parcels mentioned in paragraph (a).
 
 (10) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24(2)(b): amended, on 1 January 2011, by [section 42(3)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Regulation 24(3): revoked, on 1 January 2011, by [section 42(4)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Regulation 24(4): amended, on 1 January 2011, by [section 42(5)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Regulation 24(8): revoked, on 16 May 2002, by [regulation 10(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 24(9): substituted, on 16 May 2002, by [regulation 10(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 24(9)(b): amended, on 1 January 2011, by [section 42(6)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Regulation 24(10): revoked, on 16 May 2002, by [regulation 10(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120225) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
 </details>
@@ -623,7 +628,7 @@ An application for a special vote may be made—
 
 (1) Every person who makes a declaration under this Part or [Part 3](#DLM210510) shall indicate on the declaration the ground or grounds on which that person is claiming a special vote.
 
-(1A) Every declaration in [form 16](#DLM211029) or [form 17](#DLM211031) must be signed by the person making it and must be witnessed by the Issuing Officer.
+(1A) Every declaration in [form 17](#DLM211031) must be signed by the person making it and must be witnessed by the Issuing Officer.
 
 (2) Every declaration in  [form 18](#DLM211033) or [form 19](#DLM211035) shall be signed by the person making it and shall be witnessed by—
 
@@ -661,6 +666,7 @@ provided that if the witness is an Issuing Officer he or she shall, instead of i
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1A): inserted, on 16 May 2002, by [regulation 11(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 25(1A): amended, on 1 January 2011, by [section 42(7)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Regulation 25(2): amended, on 16 May 2002, by [regulation 11(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 25(2)(a): revoked, on 16 May 2002, by [regulation 11(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 25(3)(ca): inserted, on 16 May 2002, by [regulation 11(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
@@ -1931,11 +1937,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 21(5)(a)(i)](#DLM210048), [25(1A)](#DLM210066)
 
-![Form 16 Declaration by voter before polling day where voter is on printed roll for that electorate](93-electoral-regulations-1996/electoralsch1form16.jpg) Declaration by voter before polling day where the voter is on the printed roll for that electorate<br>\[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Voter’s electorate<br>This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of:<br>Grounds for special vote<br>Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>I intend to be outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I will be unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a polling place on polling day.<br>I have satisfied the issuing Officer that I cannot attend a polling place in the electorate on polling day without suffering hardship or serious inconvenience for the following reason: (Give reason below)<br>Voter’s details<br>Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>Declaration by voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of voter Date<br>Official use only<br>Signature of Issuing Officer<br>OFFICIAL MARK ISSUING OFFICER
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 16: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
+- Schedule 1 form 16: revoked, on 1 January 2011, by [section 42(8)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -2085,7 +2089,7 @@ Date of notification in *Gazette*: 9 May 1996.
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2125,6 +2129,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [section 42](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(1)(c), (2)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
