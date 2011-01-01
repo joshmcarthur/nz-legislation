@@ -9,9 +9,9 @@ assent: "1948-12-02"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 January 2011
 
 **Assent:** 2 December 1948
 
@@ -3991,14 +3991,18 @@ Provided that notwithstanding anything to the contrary in section [66](https://g
 
 (1) No dedication or grant of a right of way shall by reason only of user, be presumed or allowed to be asserted or established as against the Crown, or as against any person or body holding lands for any public work or in trust for any public purpose or as against any State enterprise referred to in Schedule [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), whether such user commenced before or after the coming into force of this Act.
 
-(2) Notwithstanding any statute of limitation, no title to any land that is a road or street, or is held for any public work, or that has in any manner been reserved for any purpose, or that is deemed to be reserved from sale or other disposition in accordance with section [58](#DLM251718) of this Act, or the corresponding provisions of any former Land Act, and no right, privilege, or easement in, upon, or over any such land shall be acquired, or be deemed at any time heretofore to have been acquired, by possession or user adversely to or in derogation of the title of Her Majesty, or of any local authority, public body, State enterprise referred to in Schedule [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), or person in whom the land has been at any time vested in trust for the purposes for which it has been reserved as aforesaid.
+(2) No title to any land that is a road or street, or is held for any public work, or that has in any manner been reserved for any purpose, or that is deemed to be reserved from sale or other disposition in accordance with section [58](#DLM251718) of this Act, or the corresponding provisions of any former Land Act, and no right, privilege, or easement in, upon, or over any such land shall be acquired, or be deemed at any time heretofore to have been acquired, by possession or user adversely to or in derogation of the title of Her Majesty, or of any local authority, public body, State enterprise referred to in Schedule [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), or person in whom the land has been at any time vested in trust for the purposes for which it has been reserved as aforesaid.
+
+(3) Subsection (2) applies despite any enactment that prescribes a limitation period or other limitation defence.
 
 1924 No 31 s 13; 1931 No 40 s 10
 
 <details><summary>Amendment history</summary>
 
 - In subsection (1) the words “or as against any State enterprise referred to in Schedule 2 to the State-Owned Enterprises Act 1986” were inserted by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State Owned Enterprises Act 1986.
+- Section 172(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - In subsection (2) the words “State enterprise referred to in Schedule 2 to the State-Owned Enterprises Act 1986” were inserted by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State Owned Enterprises Act 1986.
+- Section 172(3): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -4409,12 +4413,16 @@ Section [116(3)](#DLM252417)
 
 ### 1 General
 
-This is an eprint of the Land Act 1948. It incorporates all the amendments to the Land Act 1948 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Act 1948. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
