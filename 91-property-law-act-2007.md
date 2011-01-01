@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 4 October 2007
 
@@ -1190,9 +1190,15 @@ In this subpart, unless the context otherwise requires,—
 (5) For the purposes of subsection (4), an assignor may be joined in proceedings—
 
 - (a) when the proceedings are brought or subsequently; and
-- (b) if subsequently, whether before or after the expiry of the limitation period within which the proceedings must be brought.
+- (b) if subsequently, whether before or after the expiry of the limitation period within which the proceedings must be brought in order to avoid a limitation defence applying to a claim made in the proceedings.
 
 1952 No 51 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(5)(b): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM969201"></a>
 
@@ -5164,9 +5170,15 @@ In [sections 293 to 296](#DLM969513), **easement** includes a *profit à prendre
 
 (3) This section does not affect, or prevent a person from continuing to use, enjoy, or have the right to exercise, after 31 December 2007, rights of the kind specified in subsection (1)(a) and (b) and that existed, or that had accrued, immediately before 1 January 2008.
 
-(4) Despite the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), an action may be brought at any time for the possession of land free of an easement if the purported easement was used or enjoyed in circumstances amounting to trespass.
+(4) Despite the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100), a claim may be made at any time, and relief may be granted in respect of a claim made at any time, for the possession of land free of an easement if the purported easement was used or enjoyed in circumstances amounting to trespass.
 
 Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md), [4–8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1832/71-prescription-act-1832.md) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 296(4): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 ### Vehicular rights of way
 
@@ -8084,41 +8096,6 @@ Heading to [clause 18](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM368133)
 
 [Section 40B(2)(e)](../1908/105-life-insurance-act-1908.md#DLM170042): omit “distrain for rent,”.
 
-<a id="DLM1435132"></a>
-
-#### Limitation Act 1950 (1950 No 65)
-
-[Section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): omit “or, in the case of rentcharges, to distrain for arrears of rent;” and substitute “or distress”.
-
-[Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): repeal and substitute:
-
-> #### 16 Limitation of redemption actions
->
-> (1) This section applies to a mortgage of land—
->
-> - (a) only if none of that land is subject to the Land Transfer Act 1952; and
-> - (b) only if, and after, the mortgagee has been in possession of all or any of that land for 12 years.
->
-> (2) After the mortgage has become one to which this section applies, no action to redeem the land of which the mortgagee has been so in possession may be brought by, or by a person claiming through, the mortgagor.
->
-> (3) This section overrides anything to the contrary in section 97 of the Property Law Act 2007 or in any other enactment.
->
-> Limitation Act 1939 s 12 (UK)
-
-.
-
-[Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): omit “, or distress made,”.
-
-[Section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): repeal.
-
-[Section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): omit “and the right to foreclose on any personal property subject to the mortgage or charge”.
-
-[Section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): repeal and substitute:
-
-> (1) If a right of action to recover land has accrued, and the person in possession of the land acknowledges the title of the person to whom the right of action has accrued, the right is deemed to have accrued on, and not before, the date of the acknowledgment.
-
-[Section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md): omit “foreclose or otherwise to”.
-
 <a id="DLM1435133"></a>
 
 #### Maori Affairs Restructuring Act 1989 (1989 No 68)
@@ -8488,6 +8465,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 7: amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Schedule 7 **Insolvency Act 1967**: items repealed, on 1 January 2008, by [section 364(2)](#DLM969644).
 
 </details>
@@ -8496,7 +8474,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8536,6 +8514,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
