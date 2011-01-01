@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 January 2011
 
 Michael Hardie Boys, Governor General
 
@@ -50,7 +50,9 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 **certificate of identity** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
-**exclusive economic zone** has the same meaning as in [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+**exclusive economic zone** has the same meaning as in [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
+
+**Harmonised System** means the Harmonized Commodity Description and Coding System set out in the Annex to the International Convention on the Harmonized Commodity Description and Coding System (the **Convention**), signed at Brussels on 14 June 1983, as amended from time to time by any amendment to the Convention that is accepted and in force in respect of New Zealand in accordance with Article 16 of the Convention.
 
 (2) Expressions not defined in these regulations but defined in the Act have, in these regulations, the meanings so defined.
 
@@ -59,7 +61,8 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **certificate of identity**: substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Regulation 2(1)  **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Regulation 2(1) **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Regulation 2(1) **Harmonised System**: added, on 1 January 2011, by [regulation 4](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369641) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 
 </details>
 
@@ -2961,8 +2964,6 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 - (b) the disclosure of information:
 - (c) the preparation of financial statements
 
-**HS Code** means the Harmonized Commodity Description and Coding System established by the International Convention on the Harmonized Commodity Description and Coding System, signed at Brussels on 14 June 1983, as amended
-
 **identical and interchangeable materials** means materials that are fungible as a result of being of the same kind and commercial quality, possessing the same technical and physical characteristics, and which, once incorporated into a finished product, cannot be distinguished from one another for origin purposes by virtue of any markings or mere visual examination
 
 **in a party** means in the land, territorial sea, exclusive economic zone, or continental shelf over which a party exercises sovereignty, sovereign rights, or jurisdiction in accordance with international law
@@ -3014,6 +3015,7 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZM: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 51ZM **HS Code**: repealed, on 1 January 2011, by [regulation 5](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369644) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 
 </details>
 
@@ -3129,14 +3131,16 @@ Where a claim for origin is based solely on regional value content, the followin
 
 Where goods do not satisfy the change in tariff classification requirements in a product specific rule, they must still be treated as originating goods if they meet all applicable requirements under [regulations 51ZM to 51ZX](#DLM2683027) and [Schedule 8](#DLM2683427) and,—
 
-- (a) for goods other than goods classified within Chapters 50 to 63 of the HS Code, the value of all non-originating materials used in their production that did not undergo the required change in tariff classification does not exceed 10% of the FOB value of the goods; or
-- (b) for goods classified within Chapters 50 to 63 of the HS Code,—
+- (a) for goods other than goods classified within Chapters 50 to 63 of the Harmonised System, the value of all non-originating materials used in their production that did not undergo the required change in tariff classification does not exceed 10% of the FOB value of the goods; or
+- (b) for goods classified within Chapters 50 to 63 of the Harmonised System,—
   - (i) the weight of all non-originating materials used in their production that did not undergo the required change in tariff classification does not exceed 10% of the total weight of the goods; or
   - (ii) the value of all non-originating materials used in their production that did not undergo the required change in tariff classification does not exceed 10% of the FOB value of the goods.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZS: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 51ZS(a): amended, on 1 January 2011, by [regulation 6](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369646) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+- Regulation 51ZS(b): amended, on 1 January 2011, by [regulation 6](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369646) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 
 </details>
 
@@ -3216,6 +3220,57 @@ Goods will retain their originating status as determined under [regulation 51ZN]
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZX: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+
+</details>
+
+### Provisions relating to Hong Kong, China
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+
+</details>
+
+<a id="DLM3516508"></a>
+
+#### 51ZY Interpretation
+
+In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherwise requires,—
+
+**CEP Agreement** means the New Zealand–Hong Kong, China Closer Economic Partnership Agreement done at Hong Kong on 29 March 2010
+
+**operational certification procedures** means the operational certification procedures set out in the following documents (which were made in accordance with paragraph 4 of Article 17 of Chapter 4 of the CEP Agreement):
+
+- (a) the letter from the Customs to the Trade and Industry Department of Hong Kong, China dated 22 September 2010; and
+- (b) the Annex (including its Appendix) to the letter described in paragraph (a); and
+- (c) the letter from the Trade and Industry Department of Hong Kong, China to the Customs dated 21 October 2010.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZY: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+
+</details>
+
+<a id="DLM3516513"></a>
+
+#### 51ZZ Originating goods
+
+(1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China if the goods meet all applicable requirements set out in the following provisions of the CEP Agreement:
+
+- (a) Chapter 4; and
+- (b) Annex 5 (which is Annex I to Chapter 4, and deals with product specific rules of origin); and
+- (c) the headnote to Annex 5.
+
+(2) However, goods that are classified within Chapter 61 or 62 of the Harmonised System are deemed for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China only if—
+
+- (a) the goods meet all applicable requirements set out in the provisions specified in subclause (1); and
+- (b) the importer of the goods obtains, before the goods are entered by the importer, a certificate of origin for the goods that complies with—
+  - (i) Article 17 of Chapter 4 of the CEP Agreement; and
+  - (ii) the operational certification procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZ: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 
 </details>
 
@@ -8841,11 +8896,11 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 
 - (1) In this schedule,—
 
-  **chapter** means the first 2 digits in the tariff classification number under the HS Code
+  **chapter** means the first 2 digits in the tariff classification number under the Harmonised System
 
-  **heading**  means the first 4 digits in the tariff classification number under the HS Code
+  **heading** means the first 4 digits in the tariff classification number under the Harmonised System
 
-  **subheading** means the first 6 digits in the tariff classification number under the HS Code.
+  **subheading** means the first 6 digits in the tariff classification number under the Harmonised System.
 
 - (2) Where a Tariff heading or subheading is subject to alternative product specific rules, it is sufficient to comply with 1 of the rules.
 - (3) Where the product specific rule requires only a regional value content, the final process of production must be performed within a party.
@@ -8944,6 +8999,12 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
   - (•) water-repellent finishing:
   - (•) wet fixation finishing:
   - (•) Wigan finishing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 headnote paragraph 1: amended, on 1 January 2011, by [regulation 8](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369655) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+
+</details>
 
 <a id="DLM3245714"></a>
 
@@ -12255,7 +12316,7 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12267,7 +12328,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -12295,6 +12356,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369634) (SR 2010/430)
 
 [Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167610) (SR 2010/254)
 
