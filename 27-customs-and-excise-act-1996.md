@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 4 June 1996
 
@@ -8232,6 +8232,23 @@ Migration Act 1958 (Aust) s 495B
 
 </details>
 
+<a id="DLM3507600"></a>
+
+#### 274E No limitation of claims by Crown to recover duties or interest on duties, or on forfeiture proceedings, under this Act
+
+No relief in respect of a claim by the Crown to recover any tax or duty, or interest on any tax or duty, or in respect of any forfeiture proceedings, under this Act, is barred or otherwise affected by the following:
+
+- (a) the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100):
+- (b) any other enactment that prescribes a limitation period or other limitation defence.
+
+1950 No 65 proviso to [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 274E: inserted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
+
 <a id="DLM379981"></a>
 
 #### 275 Payments by chief executive out of public money
@@ -10152,12 +10169,6 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).*
 
-<a id="DLM2215440"></a>
-
-#### Limitation Act 1950 (1950 No 65) (RS Vol 6, p 845)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md).*
-
 <a id="DLM2215441"></a>
 
 #### Marine Mammals Protection Act 1978 (1978 No 80)
@@ -10319,6 +10330,12 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 #### Wool Industry Act 1977 (1977 No 92) (RS Vol 24, p 861)
 
 *Amendment(s) incorporated in the Act(s).*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM380832"></a>
 
@@ -11096,7 +11113,7 @@ Sections 231 to 235 of the principal Act, as in force before the commencement of
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11136,6 +11153,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md)
 
