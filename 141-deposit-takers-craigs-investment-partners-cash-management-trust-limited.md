@@ -10,15 +10,21 @@ gazetted: "2010-06-03"
 
 # Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/141/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/141/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 1 January 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010: expired, on 1 January 2011, by [clause 3](#DLM3012821).
+
+</details>
 
 Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989, the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
 
@@ -154,7 +160,7 @@ Date of notification in *Gazette*: 3 June 2010.
 
 ### 1 General
 
-This is a reprint of the Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -196,3 +202,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Amendment Notice 2010 (SR 2010/438)
+
+Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010 (SR 2010/141): [clause 3](#DLM3012821)
