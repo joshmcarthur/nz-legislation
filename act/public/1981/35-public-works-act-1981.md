@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 January 2011
 
 **Assent:** 3 October 1981
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in Land Information New Zealand
+This Act is administered in Land Information New Zealand.
 
 An Act to consolidate and amend the law relating to public works
 
@@ -1302,11 +1302,20 @@ Every power conferred by this Act on the Minister or a local authority, as the c
 
 #### 51 Prohibiting acquisition of rights by adverse user of land held for public work
 
-(1) Notwithstanding any statute of limitation, no title to any land held for any public work, and no right, privilege, or easement in, upon, or over any such land, shall be acquired by possession or user adversely to or in derogation of the title of the Crown or of any local authority in which the land is vested.
+(1) No title to any land held for any public work, and no right, privilege, or easement in, upon, or over any such land, shall be acquired by possession or user adversely to or in derogation of the title of the Crown or of any local authority in which the land is vested.
+
+(1A) Subsection (1) applies despite any enactment that prescribes a limitation period or other limitation defence.
 
 (2) The provisions of subsection (1) shall be in addition to and not in derogation from the provisions of [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
 1935 No 27 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 51(1A): inserted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM46307"></a>
 
@@ -6004,7 +6013,7 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 ### 1 General
 
-This is an eprint of the Public Works Act 1981. The eprint incorporates all the amendments to the Act as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Public Works Act 1981. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6013,6 +6022,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
