@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 3 June 2005
 
@@ -1242,12 +1242,18 @@ The Ministry of Justice must provide any secretarial, recording, and clerical se
 (2) This subpart applies whether or not the action was—
 
 - (a) commenced before the commencement of this Act; or
-- (b) one in respect of which a limitation defence (under the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other law of New Zealand) could, before the commencement of this Act, have been pleaded successfully.
+- (b) one in respect of which a limitation defence (under the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or any other law of New Zealand) could, before the commencement of this Act, have been pleaded successfully.
 
 (3) However, nothing in this subpart affects—
 
 - (a) an action or arbitration determined before the commencement of this Act; or
 - (b) the title to any property which is the subject of an action or arbitration of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2)(b): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM351703"></a>
 
@@ -1321,11 +1327,21 @@ The Ministry of Justice must provide any secretarial, recording, and clerical se
 
 ### Amendment to Limitation Act 1950
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
+
 <a id="DLM351719"></a>
 
 #### 73 Limitation of actions of contract and tort, and certain other actions
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)*.
+<details><summary>Amendment history</summary>
+
+- Section 73: repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 ### Amendments to Privacy Act 1993
 
@@ -1383,7 +1399,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1423,6 +1439,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
