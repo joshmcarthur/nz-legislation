@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2010-12-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2010
+**Version as at:** 1 January 2011
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -56,6 +56,8 @@ In these regulations, unless the context otherwise requires,—
 
 **dry-weight**, in relation to a product or an activity (other than a cementitious product or activity), means 100% equivalent dry-weight (0% moisture content)
 
+**fresh** means grown for commercial purposes other than processing (examples of processing include, but are not limited to, artificial drying, bottling, canning, evaporating, freezing, or preserving)
+
 **saleable**, in relation to a product specified in these regulations,—
 
 - (a) means the product is of a quality generally considered by persons who are regularly in the market for that product to be—
@@ -69,6 +71,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **dry-weight**: inserted, on 23 September 2010, by [regulation 4](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228618) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+- Regulation 3 **fresh**: inserted, on 1 January 2011, by [regulation 4](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357707) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 
 </details>
 
@@ -506,11 +509,87 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the Schedule, **production of protein meal** means the physical and chemical transformation of raw livestock-derived animal material to produce protein meal (for example, meat and bone meal, dried blood, and feather meal), where the output of the activity is protein meal that has a moisture content that does not exceed 10%.
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of protein meal** means the physical and chemical transformation of raw livestock-derived animal material to produce protein meal (for example, meat and bone meal, dried blood, and feather meal), where the output of the activity is protein meal that has a moisture content that does not exceed 10%.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: added, on 2 December 2010, by [regulation 5(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+
+</details>
+
+<a id="DLM3483104"></a>
+
+#### 26 Production of fresh capsicums
+
+(1) The production of fresh capsicums is an eligible industrial activity.
+
+(2) The product produced by the production of fresh capsicums that must be used as the basis of allocation is the total tonnes of fresh capsicums that are—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh capsicums** means the biological transformation of capsicum seedlings in their final growing position to produce capsicums, where the output of the activity is fresh capsicums.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+
+</details>
+
+<a id="DLM3483108"></a>
+
+#### 27 Production of fresh cucumbers
+
+(1) The production of fresh cucumbers is an eligible industrial activity.
+
+(2) The product produced by the production of fresh cucumbers that must be used as the basis of allocation is the total tonnes of fresh cucumbers that are—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh cucumbers** means the biological transformation of cucumber seedlings in their final growing position to produce cucumbers, where the output of the activity is fresh cucumbers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+
+</details>
+
+<a id="DLM3483112"></a>
+
+#### 28 Production of cut roses
+
+(1) The production of cut roses is an eligible industrial activity.
+
+(2) The product produced by the production of cut roses that must be used as the basis of allocation is the number of cut flowering rose stems that are—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of cut roses** means the biological transformation of rose plants in their final growing position to produce flowering rose stems grown for commercial purposes, where the output of the activity is cut flowering rose stems.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+
+</details>
+
+<a id="DLM3483116"></a>
+
+#### 29 Production of fresh tomatoes
+
+(1) The production of fresh tomatoes is an eligible industrial activity.
+
+(2) The product produced by the production of fresh tomatoes that must be used as the basis of allocation is the total tonnes of fresh tomatoes that are—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh tomatoes** means the biological transformation of tomato seedlings in their final growing position to produce tomatoes, where the output of the activity is fresh tomatoes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 
 </details>
 
@@ -531,7 +610,11 @@ The allocation factor for electricity used to determine—
 | Production of caustic soda |  | High |  | 1.606 |
 | Production of cementitious products |  | High |  | Product A:<br>0.9392<br>Product B:<br>0.02266 |
 | Production of clay bricks and field tiles |  | Moderate |  | Product A:<br>0.2249<br>Product B:<br>0.8784<br>Product C:<br>0.2209 |
+| Production of cut roses |  | High |  | 0.000935 |
 | Production of ethanol |  | Moderate |  | 1.465 |
+| Production of fresh capsicums |  | Moderate |  | 3.5240 |
+| Production of fresh cucumbers |  | Moderate |  | 3.2880 |
+| Production of fresh tomatoes |  | Moderate |  | 2.4260 |
 | Production of gelatine |  | Moderate |  | 6.413 |
 | Production of glass containers |  | Moderate |  | 0.5884 |
 | Production of hydrogen peroxide |  | High |  | 1.381 |
@@ -544,6 +627,7 @@ The allocation factor for electricity used to determine—
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 January 2011, by [regulation 6(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 2 December 2010, by [regulation 6(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 23 September 2010, by [regulation 6](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
 - Schedule: amended, on 12 August 2010, by [regulation 5](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
@@ -560,7 +644,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 2 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
