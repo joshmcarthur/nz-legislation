@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 9 April 2003
 
@@ -1681,12 +1681,15 @@ A search of the list for personal information that has not been carried out in a
 
 (4) This section is subject to [section 90](#DLM188867).
 
+(5) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) prescribes defences in respect of claims based on an act or omission after 31 December 2010.
+
 <details><summary>Amendment history</summary>
 
 - Section 89(1)(a)(iii): substituted, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)(a)(iv): added, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)(b)(iii): substituted, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)(b)(iv): added, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(5): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -3025,7 +3028,7 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3067,6 +3070,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Motor Vehicle Sales Amendment Act 2010](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061900) (2010 No 112)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
