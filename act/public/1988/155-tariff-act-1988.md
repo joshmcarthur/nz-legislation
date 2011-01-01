@@ -9,23 +9,21 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2010-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 29 November 1988
 
-**Commencement:** see section 1
+**Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered in the Ministry of Commerce
+This Act is administered by the Ministry of Economic Development.
 
 An Act to consolidate and amend the law relating to the imposition of tariff duty
-
-Be it enacted by the Parliament of New Zealand as follows:
 
 <a id="DLM136772"></a>
 
@@ -33,7 +31,7 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Tariff Act 1988.
 
-(2) This Act shall come into force on the 1st day of December 1988.
+(2) This Act shall come into force on 1 December 1988.
 
 <a id="DLM136773"></a>
 
@@ -43,7 +41,7 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **2010 Tariff Document** means the document certified under [section 9A(1)](#DLM137088)
 
-**AANZFTA**  means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
+**AANZFTA** means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
 
 **ASEAN** means the Association of South East Asian Nations
 
@@ -51,7 +49,7 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**Customs value** or **value**, in relation to any goods, means the Customs value of those goods, determined in accordance with the provisions set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to the Customs and Excise Act 1996
+**Customs value** or **value**, in relation to any goods, means the Customs value of those goods, determined in accordance with the provisions set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **duty** means any duty imposed on goods under any of the provisions of this Act
 
@@ -69,23 +67,23 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **Minister** means the Minister of Commerce
 
-**Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed “Normal Tariff” in the Tariff; and includes any modification or amendment thereof that may hereafter be made
+**Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed Normal Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
 **preferential abbreviation** has the meaning given to it by [section 7(3)](#DLM137077)
 
 **preferential country** has the meaning given to it by [section 7(3)](#DLM137077)
 
-**Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed “Preferential Tariff” in the Tariff; and includes any modification or amendment thereof that may hereafter be made
+**Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed Preferential Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
 **prescribed** in relation to forms includes prescribed by the chief executive
 
-**rate of duty** includes the term **Free**
+**rate of duty** includes the term Free
 
 **ship** means any kind of vessel used in navigation, not propelled by oars only
 
-**shipment** includes loading into an aircraft; and “to ship” and cognate expressions have corresponding meanings
+**shipment** includes loading into an aircraft; and **to ship** and cognate expressions have corresponding meanings
 
-**South Pacific Regional Trade and Economic Co-operation Agreement** means the agreement of that name done at Tarawa on the 14th day of July 1980; and includes any modification or amendment of it made after that day
+**South Pacific Regional Trade and Economic Co-operation Agreement** means the agreement of that name done at Tarawa on 14 July 1980; and includes any modification or amendment of it made after that day
 
 **specified AANZFTA party** means a country that is for the time being declared by Order in Council under [section 7A(1)(a)](#DLM137084) to be a specified AANZFTA party for the purposes of this Act
 
@@ -93,22 +91,22 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
-**Statistical key** means the code number and unit identified by 2 numeric and one alphabetical digits shown under the heading “Statistical Key” in the Standard Tariff and includes all the descriptions shown beside such numbers preceded by dots
+**statistical key** means the code number and unit identified by 2 numeric and 1 alphabetical digits shown under the heading Statistical Key in the Standard Tariff and includes all the descriptions shown beside such numbers preceded by dots
 
 **Tariff**—
 
 - (a) means the Tariff of New Zealand as set out in the 2010 Tariff Document; but
 - (b) if, and in so far as, the Tariff referred to in paragraph (a) is on or after 1 January 2010 from time to time amended, modified, or revoked and replaced, then despite paragraph (a) means that Tariff as from time to time amended, modified, or revoked and replaced
 
-**Tariff heading** or **heading**, means a heading of the Standard Tariff (printed in bold type), being a heading of the Harmonised System established by the International Convention on the Harmonised Commodity Description and Coding System signed in Brussels on the 14th day of June 1983 and identified by 4 digits; and includes any modification or amendment thereof that may hereafter be made
+**Tariff heading** or **heading**, means a heading of the Standard Tariff (printed in bold type), being a heading of the Harmonised System established by the International Convention on the Harmonised Commodity Description and Coding System signed in Brussels on 14 June 1983 and identified by 4 digits; and includes any modification or amendment thereof that may hereafter be made
 
 **Tariff item** means a Tariff item of the Standard Tariff identified by 8 digits; and includes a heading thereto so identified
 
-**Tariff subheading**, or **subheading**, means a subheading appearing in the Standard Tariff and identified by 6 digits or not identified by any number.
+**Tariff subheading**, or **subheading**, means a subheading appearing in the Standard Tariff and identified by 6 digits or not identified by any number
 
-**TPA** means the Trans-Pacific Strategic Economic Partnership Agreement that was opened for signature by Brunei Darussalam, Chile, New Zealand, and Singapore on 15 June 2005.
+**TPA** means the Trans-Pacific Strategic Economic Partnership Agreement that was opened for signature by Brunei Darussalam, Chile, New Zealand, and Singapore on 15 June 2005
 
-**Working Tariff Document** means the document maintained under that name by the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service
+**Working Tariff Document** means the document maintained under that name by the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service.
 
 (2) *\[Repealed\]*
 
@@ -117,33 +115,29 @@ Be it enacted by the Parliament of New Zealand as follows:
 - Section 2(1) **2010 Tariff Document**: inserted, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) **AANZFTA**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **ASEAN**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) **Chief executive**: inserted, as from 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 2(1) **Collector**: omitted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Comptroller**: omitted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Customs**: omitted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Customs or the Customs**: this definition was inserted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Customs value**: amended, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Imported**: inserted, as from 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **chief executive**: inserted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **Collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs** or **the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs value** or **value**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **imported**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **least developed country**: amended, on 1 January 2010, by [section 5(1)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **less developed country**: amended, on 1 January 2010, by [section 5(2)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) **Manufacturing area**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Normal Tariff**: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
+- Section 2(1) **manufacturing area**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Normal Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **preferential abbreviation**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **preferential country**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) **Preferential Tariff**: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
 - Section 2(1) **Preferential Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **prescribed**: amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 2(1) **secretary**: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **Secretary**: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) **South Pacific Regional Trade and Economic Co-operation Agreement**: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) **specified AANZFTA party**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **specified TPA party**: inserted, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) **specified TPA party**: amended, on 1 January 2010, by [section 5(3)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **Standard Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
-- Section 2(1) **Standard Tariff**: amended, on 7 October 1998, by section 3(1) of the Tariff (Zero Duty) Amendment Act 1998 (1998 No 100).
 - Section 2(1) **Tariff**: substituted, on 1 January 2010, by [section 6(1)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 2(1) **TPA**: inserted, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
-- Section 2(1) **Working Tariff Document**: inserted, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) **TPA**: added, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 2(1) **Working Tariff Document**: added, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(2): repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -210,7 +204,7 @@ This Act binds the Crown.
 
 (1) The enforcement and collection of duties payable under this Act shall be a function of Customs.
 
-(2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Part 16, and [Part 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply to the administration of the Tariff and the enforcement, collection, and payment of duties payable under this Act.
+(2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [Part 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply to the administration of the Tariff and the enforcement, collection, and payment of duties payable under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -255,9 +249,9 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 1 January 2010, by [section 6](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176053) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 7(1)(c): added, on 1 January 2010, by [section 5](../2009/62-tariff-amendment-act-2009.md#DLM2584115) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 7(3) **preferential abbreviation**: amended, on 1 January 2010, by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 7(3) **preferential country**: amended, on 1 January 2010, by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(1)(c): added, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 5](../2009/62-tariff-amendment-act-2009.md#DLM2584115) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(3) **preferential abbreviation**: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(3) **preferential country**: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -302,7 +296,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 (3) For the purposes of this section,—
 
-**court**  includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 
 **District Court** includes—
 
@@ -343,7 +337,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 <details><summary>Amendment history</summary>
 
-- Section 7C: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7C: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -355,7 +349,7 @@ An amendment to, or replacement of, provisions incorporated under [section 7C](#
 
 <details><summary>Amendment history</summary>
 
-- Section 7D: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7D: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -372,7 +366,7 @@ An amendment to, or replacement of, provisions incorporated under [section 7C](#
 
 <details><summary>Amendment history</summary>
 
-- Section 7E: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7E: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -395,7 +389,7 @@ An amendment to, or replacement of, provisions incorporated under [section 7C](#
 
 <details><summary>Amendment history</summary>
 
-- Section 7F: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7F: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -407,7 +401,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 <details><summary>Amendment history</summary>
 
-- Section 7G: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7G: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -421,7 +415,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 <details><summary>Amendment history</summary>
 
-- Section 7H: inserted, on 1 January 2010, by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7H: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 4](../2009/62-tariff-amendment-act-2009.md#DLM2584108) of the Tariff Amendment Act 2009 (2009 No 62).
 
 </details>
 
@@ -436,7 +430,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 the appropriate rate of duty or exemption specified in Part 2.
 
-(2) The Minister may from time to time, by notice in the *Gazette*, withdraw or modify any approval granted under subsection (1) of this section.
+(2) The Minister may from time to time, by notice in the *Gazette*, withdraw or modify any approval granted under subsection (1).
 
 1966 No 19 s 120(5)
 
@@ -444,13 +438,13 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 #### 9 Alterations and modifications of Tariff
 
-(1) Subject to subsection (2) of this section, the Governor-General may, by Order in Council, alter the existing Tariff in whole or in part and may impose on any goods such duties, or create such exemptions from duties, as the Governor-General thinks fit.
+(1) Subject to subsection (2), the Governor-General may, by Order in Council, alter the existing Tariff in whole or in part and may impose on any goods such duties, or create such exemptions from duties, as the Governor-General thinks fit.
 
 (2) The Governor-General shall not make an Order in Council under this section which has the effect of imposing on any goods a higher duty than specified in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that such an order is necessary or advisable in the public interest and is in conformity with New Zealand's international obligations.
 
 (3) Any Order in Council under this section may relate generally to all goods or to goods of any specified class or classes or to goods imported from any specified country or from any specified person.
 
-1966 No 19 ss 124, 125, 127, and 128
+1966 No 19 ss 124, 125, 127, 128
 
 <a id="DLM137088"></a>
 
@@ -607,9 +601,9 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 - (b) by revoking, suspending, or amending any provision of the notes forming part of the Tariff, or by inserting any new provision in the notes, for the purpose of ensuring the proper operation of the Tariff; or
 - (c) by revoking, suspending, or amending any statistical requirements of the Tariff.
 
-(2) Notwithstanding anything in subsection (1)(c) of this section, the Minister may, by notice in the *Gazette*, revoke, suspend, or amend any statistical requirement of the Tariff.
+(2) Notwithstanding anything in subsection (1)(c), the Minister may, by notice in the *Gazette*, revoke, suspend, or amend any statistical requirement of the Tariff.
 
-(3) The statistical requirements of the Tariff shall be those set out in the columns headed **Statistical Key** in the Tariff, including any amendment thereof that may hereafter be made.
+(3) The statistical requirements of the Tariff shall be those set out in the columns headed Statistical Key in the Tariff, including any amendment thereof that may hereafter be made.
 
 (4) No amendment made pursuant to this section shall alter the duties or exemptions from duty applicable to goods classified under any item or heading so amended.
 
@@ -619,22 +613,23 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 
 #### 11 Orders in Council relating to Tariff
 
-(1) Every Order in Council made under [section 9](#DLM137087) of this Act and laid before the House of Representatives pursuant to the Regulations Act 1936 shall expire on the close of the 31st day of December in the calendar year following the calendar year during which it was so laid, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
+(1) Every Order in Council made under [section 9](#DLM137087) and laid before the House of Representatives pursuant to the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) shall expire on the close of 31 December in the calendar year following the calendar year during which it was so laid, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
 
-(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1) of this section, any duty collected under that Order in Council shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
+(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1), any duty collected under that Order in Council shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
 
-(3) If the House of Representatives resolves that any Order in Council made under this Act (other than an Order in Council made under [section 9](#DLM137087) of this Act) laid before it pursuant to the Regulations Act 1936 should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty payable shall, so far as such resolution provides, be refunded.
+(3) If the House of Representatives resolves that any Order in Council made under this Act (other than an Order in Council made under [section 9](#DLM137087)) laid before it pursuant to the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty payable shall, so far as such resolution provides, be refunded.
 
-(4) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (1) of this section shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
+(4) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (1) shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
 
-(5) Any Order in Council made under section 124 of the Customs Act 1966 may be validated and confirmed, as if that Order in Council had been made under [section 9](#DLM137087) of this Act.
+(5) Any Order in Council made under section 124 of the Customs Act 1966 may be validated and confirmed, as if that Order in Council had been made under [section 9](#DLM137087).
 
 1966 No 19 s 131
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 28 July 1989, by section 2(2) of the Tariff Amendment Act 1989 (1989 No 48).
 - Section 11(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 11(1): amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 11(3): amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -642,13 +637,21 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 
 #### 12 Actions pending alteration of Tariff
 
-(1) When any resolution in favour of an alteration of the Tariff has in any session of Parliament been passed by the House of Representatives or any committee thereof, that resolution shall be deemed to have the force of law until such time as it is validated by an Act of Parliament or, where no such Act is enacted, the last day of that session and no action shall lie against the Crown, any Minister, or any person to whom the powers under this Act have been delegated, or member of the Police, by reason only that they had acted in accordance with any such resolution as if it had the force of law according to its tenor.
+(1) When any resolution in favour of an alteration of the Tariff has in any session of Parliament been passed by the House of Representatives or any committee thereof, that resolution shall be deemed to have the force of law until such time as it is validated by an Act of Parliament or, where no such Act is enacted, the last day of that session and no action shall lie against the Crown, any Minister, or any person to whom the powers under this Act have been delegated, or constable, by reason only that they had acted in accordance with any such resolution as if it had the force of law according to its tenor.
 
-(2) For the purpose of any period of limitation established by any Act, any cause of action that is subject to subsection (1) of this section shall be deemed to have first arisen on the day on which the Act of Parliament validating the resolution comes into force or, where no such Act is enacted, on the last day of the said session.
+(2) For the purpose of any limitation period or other limitation defence prescribed by an enactment, any claim that is subject to subsection (1) must be deemed to have first arisen on the day on which the Act of Parliament validating the resolution comes into force or, where no such Act is enacted, on the last day of the said session.
 
-(3) For the purpose of determining whether any act done by the Minister, or member of the Police or any person to whom the powers under this Act have been delegated, was done in the execution of their duty under this Act, that duty shall be deemed to include the duty of acting at all times in accordance with any such resolution as if it had the force of law according to its tenor.
+(3) For the purpose of determining whether any act done by the Minister, or constable or any person to whom the powers under this Act have been delegated, was done in the execution of their duty under this Act, that duty shall be deemed to include the duty of acting at all times in accordance with any such resolution as if it had the force of law according to its tenor.
 
 1966 No 19 s 133
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 12(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 12(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM137096"></a>
 
@@ -679,11 +682,13 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 For the purposes of this Act—
 
 - (a) the chief executive may from time to time prescribe any forms the chief executive deems necessary:
-- (b) the production of any document under the hand of the chief executive purporting to be a prescribed form or an extract from a prescribed form or a copy of any such form or extract shall in all Courts and in all proceedings be sufficient evidence of the fact that the form was prescribed; and all Courts shall in all proceedings take judicial notice of the signature of the chief executive either to the prescribed form or to any such extract or copy.
+- (b) the production of any document under the hand of the chief executive purporting to be a prescribed form or an extract from a prescribed form or a copy of any such form or extract shall in all courts and in all proceedings be sufficient evidence of the fact that the form was prescribed; and all courts shall in all proceedings take judicial notice of the signature of the chief executive either to the prescribed form or to any such extract or copy.
 
 <details><summary>Amendment history</summary>
 
-- Section 15: amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 15 heading: amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 15(a): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 15(b): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
 
@@ -726,7 +731,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 15A: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15A: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15A **China FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A **free trade agreement**: substituted, on 1 October 2008, by [section 7(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A **free trade agreement** paragraph (b): amended, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -756,7 +761,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 15B: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15B: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15B(1): amended, on 1 October 2008, by [section 8(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15B(2)(b): amended, on 1 October 2008, by [section 8(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
 
@@ -782,7 +787,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 <details><summary>Amendment history</summary>
 
-- Section 15C: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15C: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 
 </details>
 
@@ -799,7 +804,7 @@ When the chief executive is investigating, for the purposes of [section 15B](#DL
 
 <details><summary>Amendment history</summary>
 
-- Section 15D: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15D: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 
 </details>
 
@@ -816,7 +821,7 @@ When the chief executive is investigating, for the purposes of [section 15B](#DL
 
 <details><summary>Amendment history</summary>
 
-- Section 15E: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15E: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 
 </details>
 
@@ -852,7 +857,7 @@ When the chief executive is investigating, for the purposes of [section 15B](#DL
 
 <details><summary>Amendment history</summary>
 
-- Section 15F: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15F: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15F(4)(b): amended, on 1 October 2008, by [section 9(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15F(4)(c): amended, on 1 October 2008, by [section 9(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
 
@@ -915,12 +920,11 @@ The Minister may extend a transitional safeguard measure applied under [section 
 
 <details><summary>Amendment history</summary>
 
-- Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)(a): amended, on 1 October 2008, by [section 11(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b): substituted, on 1 October 2008, by [section 11(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b)(ii): amended, on 1 August 2010, by [section 5](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728923) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)(b): amended, on 1 October 2008, by [section 11(3)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
-- Section 15H(1)(b)(ii): amended, on 1 January 2010, by [section 9](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176076) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15H(4)(c): amended, on 1 October 2008, by [section 11(4)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
@@ -937,10 +941,10 @@ Without limiting the Acts Interpretation Act 1924, no Order in Council under thi
 
 The Governor-General may from time to time, by Order in Council, make regulations prescribing the fees to be paid in respect of—
 
-- (a) applications for any approval under [section 8(1)](#DLM137086) of this Act in respect of the entry of goods—
+- (a) applications for any approval under [section 8(1)](#DLM137086) in respect of the entry of goods—
   - (i) of any of the classes specified in Part 2 of the Tariff; or
   - (ii) in any of the circumstances specified in Part 2 of the Tariff:
-- (b) applications for any withdrawal or modification, under [section 8(2)](#DLM137086) of this Act, of any approval granted under section 8(1) of this Act.
+- (b) applications for any withdrawal or modification, under [section 8(2)](#DLM137086), of any approval granted under section 8(1).
 
 <details><summary>Amendment history</summary>
 
@@ -977,15 +981,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 18 Consequential amendments
 
-(1) The enactments specified in [Schedule 2](#DLM137539) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 2](#DLM137539) are hereby amended in the manner indicated in that schedule.
 
-(2) The enactments specified in [Schedule 3](#DLM137544) to this Act are hereby repealed.
+(2) The enactments specified in [Schedule 3](#DLM137544) are hereby repealed.
 
 (3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
-(5) Regulations 92 and 98 of the Customs Regulations 1968 are hereby revoked.
+(5) *Amendment(s) incorporated in the regulations*.
 
 <details><summary>Amendment history</summary>
 
@@ -1003,32 +1007,6 @@ The Governor-General may from time to time, by Order in Council, make regulation
 <details><summary>Amendment history</summary>
 
 - Schedule 1: repealed, on 1 January 2010, by [section 9(1)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
-- Schedule 1 note 2: substituted, on 1 October 2008, by [section 4(1)](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Act (No 2) 2008 (2008 No 62).
-- Schedule 1 note 2: amended, on 1 January 2010, by [section 10(1)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176077) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Schedule 1 note 2: amended, on 1 January 2010, by [section 10(2)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176077) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Schedule 1 note 3: added, on 1 January 2010, by [section 10(3)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176077) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(5)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(6)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(7)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 3(8)](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 January 2010, by [clause 4](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) of the Tariff (AANZFTA) Amendment Order 2009 (SR 2009/350).
-- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md#DLM1621106) of the Tariff Amendment Order (No 2) 2008 (SR 2008/337).
-- Schedule 1: amended, on 1 October 2008, by [section 4(2)](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583701) of the Tariff Amendment Act (No 2) 2008 (2008 No 62).
-- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) of the Tariff (Other Spirits Restructure) Amendment Order 2008 (SR 2008/259).
-- Schedule 1: amended, on 1 October 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) of the Tariff (Other Spirits Restructure) Amendment Order 2008 (SR 2008/259).
-- Schedule 1: amended, on 1 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/221-tariff-amendment-order-2008.md#DLM1465800) of the Tariff Amendment Order 2008 (SR 2008/221).
-- Schedule 1: amended, on 6 June 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359906) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 6 June 2008, by [clause 4(a)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 6 June 2008, by [clause 4(b)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 6 June 2008, by [clause 4(c)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 6 June 2008, by [clause 4(d)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 6 June 2008, by [clause 4(e)](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359907) of the Tariff (Concession Reference Number 80) Amendment Order 2008 (SR 2008/154).
-- Schedule 1: amended, on 15 November 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md#DLM974177) of the Tariff (Concession) Amendment Order (No 2) 2007 (SR 2007/315).
-- Schedule 1: amended, on 1 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md#DLM445305) of the Tariff (Concession) Amendment Order 2007 (SR 2007/224).
 
 </details>
 
@@ -1038,13 +1016,17 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 [s 18(1)](#DLM137536)
 
-<details><summary>Amendment history</summary>
+<a id="DLM3845907"></a>
 
-- Schedule 2: amended, on 1 December 1988, by section 2(3)(c) of the Customs Amendment Act (No 2) 1991 (1991 No 84).
-- Schedule 2: amended, on 1 January 1995, by section 6(1) of the Temporary Safeguard Authorities Amendment Act 1994 (1994 No 130).
-- Schedule 2: amended, on 1 October 1996, by [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+#### Customs Act 1966 (1966 No 19) (RS Vol 2, p 57)
 
-</details>
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3845908"></a>
+
+#### Temporary Safeguard Authorities Act 1987 (1987 No 88)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM137544"></a>
 
@@ -1052,17 +1034,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 [s 18(2)](#DLM137536)
 
-<a id="DLM2879601"></a>
+<a id="DLM2879606"></a>
 
-#### Customs Amendment Act 1979 (1979 No 7)
+#### Constitution Act 1986 (1986 No 114)
 
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2879602"></a>
-
-#### Customs Amendment Act 1981 (1981 No 20)
-
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94203).*
 
 <a id="DLM2879603"></a>
 
@@ -1082,15 +1058,19 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 *Amendment(s) incorporated in the Act(s).*
 
-<a id="DLM2879606"></a>
-
-#### Constitution Act 1986 (1986 No 114)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94203).*
-
 <a id="DLM2879607"></a>
 
 #### Customs Acts Amendment Act 1987 (1987 No 63)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2879601"></a>
+
+#### Customs Amendment Act 1979 (1979 No 7)
+
+<a id="DLM2879602"></a>
+
+#### Customs Amendment Act 1981 (1981 No 20)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -1104,36 +1084,73 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Act as at 1 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is a reprint of the Tariff Act 1988. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 [Tariff (Malaysia Free Trade Agreement) Amendment Act 2010](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728912) (2010 No 45)
 
 [Tariff Amendment Act 2009](../2009/62-tariff-amendment-act-2009.md#DLM2584102) (2009 No 62)
 
-[Tariff (AANZFTA) Amendment Order 2009](../../../secondary-legislation/pco-drafted/2009/350-tariff-aanzfta-amendment-order-2009.md#DLM2582400) (SR 2009/350)
-
 [Tariff (AANZFTA) Amendment Act 2009](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM1956108) (2009 No 20)
 
-[Tariff Amendment Order (No 2) 2008](../../../secondary-legislation/pco-drafted/2008/337-tariff-amendment-order-no-2-2008.md#DLM1621100) (SR 2008/337)
-
-[Tariff Amendment Act (No 2) 2008](../2008/62-tariff-amendment-act-no-2-2008.md#DLM1583302) (2008 No 62)
-
-[Tariff (Other Spirits Restructure) Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md#DLM1511200) (SR 2008/259)
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 [Tariff Amendment Act 2008](../2008/49-tariff-amendment-act-2008.md#DLM1314200) (2008 No 49)
 
-[Tariff Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/221-tariff-amendment-order-2008.md#DLM1465800) (SR 2008/221)
+[Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370777) (2006 No 4)
 
-[Tariff (Concession Reference Number 80) Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md#DLM1359900) (SR 2008/154)
+[Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353717) (2005 No 78)
 
-[Tariff (Concession) Amendment Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/315-tariff-concession-amendment-order-no-2-2007.md#DLM974169) (SR 2007/315)
+Ministry of Economic Development Act 2000 (2000 No 28): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
 
-[Tariff (Concession) Amendment Order 2007](../../../secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md#DLM445197) (SR 2007/224)
+[Tariff (Zero Duty Removal) Amendment Act 2000](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55828) (2000 No 15)
+
+Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+Tariff Amendment Act 1994 (1994 No 163)
+
+General Agreement on Tariffs and Trade Act Repeal Act 1994 (1994 No 132): [section 2(2)](../1994/132-general-agreement-on-tariffs-and-trade-act-repeal-act-1994.md#DLM345265)
+
+[Tariff Amendment Act 1990](../1990/88-tariff-amendment-act-1990.md#DLM214660) (1990 No 88)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
