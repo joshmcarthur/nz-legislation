@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2010-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 4 August 1908
 
@@ -4290,9 +4290,15 @@ A failure to comply with [rule 1.11](#DLM1818550) does not prevent a person spea
 
 (2) When a time of 1 day or a longer time is to be reckoned by reference to a given day or event, the given day or the day of the given event must not be counted.
 
-(3) Nothing in this rule or in [rules 1.18](#DLM1818560) and [1.19](#DLM1818561) affects the reckoning of a period of time fixed by the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other statute or the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the Limitation Act 1950 or any other statute.
+(3) Nothing in this rule or in [rules 1.18](#DLM1818560) and [1.19](#DLM1818561) affects the reckoning of a period of time fixed by the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or any other statute or the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the Limitation Act 2010 or any other statute.
 
 1908 No 89 Schedule 2 r 13
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 1.17(3): amended, on 1 January 2011, by [rule 17](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329041) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1818560"></a>
 
@@ -6114,9 +6120,9 @@ Numbers must be expressed in figures and not in words.
 
 <a id="DLM1818721"></a>
 
-#### 5.16 Information at foot of cover page
+#### 5.16 Information at foot of cover sheet
 
-(1) The following information must appear at the foot of the cover page of every document for filing:
+(1) The following information must appear at the foot of the cover sheet of every document for filing:
 
 - (a) the name of the solicitor or firm of solicitors (if any) presenting it for filing and the name of any agent by whom the document is filed; and
 - (b) when the document is presented for filing by or on behalf of a solicitor or firm of solicitors,—
@@ -6127,6 +6133,13 @@ Numbers must be expressed in figures and not in words.
 (2) The fact that the name of a solicitor or firm of solicitors is subscribed on a document is prima facie evidence that the document was filed by that solicitor or firm of solicitors.
 
 1908 No 89 Schedule 2 r 40
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.16 heading: amended, on 1 January 2011, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329024) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 5.16(1): amended, on 1 January 2011, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329024) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1818722"></a>
 
@@ -7524,11 +7537,17 @@ Except when the court otherwise orders, a defendant who has been served out of N
 - (a) address the matters set out in [Schedule 5](#DLM1817949) that are relevant to the proceeding and its current stage; and
 - (b) outline, with reasonable details, any application for an interlocutory order intended to be made at the case management conference.
 
-(4) Any memorandum filed for a conference under subclause (2) must address the matters in that subclause.
+(4) *\[Repealed\]*
 
 (5) Any memorandum may be filed by fax or by email transmission.
 
 1908 No 89 Schedule 2 r 429
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.4(4): repealed, on 1 January 2011, by [rule 5](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329025) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1818862"></a>
 
@@ -8619,12 +8638,12 @@ When an application is made under [rule 7.69](#DLM1818935), a Judge may give any
 
 (2) An amended pleading may introduce, as an alternative or otherwise,—
 
-- (a) a fresh cause of action, which is not statute barred; or
+- (a) relief in respect of a fresh cause of action, which is not statute barred; or
 - (b) a fresh ground of defence.
 
 (3) An amended pleading may introduce a fresh cause of action whether or not that cause of action has arisen since the filing of the statement of claim.
 
-(4) If a cause of action has arisen since the filing of the statement of claim, it may be added only by leave of the court. If leave is granted, the amended pleading must be treated, for the purposes of the law of limitation defences, as having been served on the date of the filing of the application for leave to introduce that cause of action.
+(4) If a cause of action has arisen since the filing of the statement of claim, it may be added only by leave of the court. If leave is granted, the amended pleading must be treated, for the purposes of the law of limitation defences, as having been filed on the date of the filing of the application for leave to introduce that cause of action.
 
 (5) Subclause (4) overrides subclause (1).
 
@@ -8639,6 +8658,13 @@ When an application is made under [rule 7.69](#DLM1818935), a Judge may give any
 (10) This rule is subject to [rule 7.18](#DLM1818875) (which prohibits steps after the setting down date without leave).
 
 1908 No 89 Schedule 2 r 187
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.77(2)(a): amended, on 1 January 2011, by [rule 18(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329042) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 7.77(4): amended, on 1 January 2011, by [rule 18(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329042) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1818945"></a>
 
@@ -10596,16 +10622,26 @@ Evidence that may, under these rules, be given by affidavit, may be given in an 
 
 #### 10.1 Venue and changing it
 
-(1) The place of trial is the town where the registry of the court in which the statement of defence is to be filed is situated, but if that registry is in Masterton, the place of trial is Wellington, and if that registry is in Tauranga the place of trial is Rotorua.
+(1) The place of trial is the town where the registry of the court in which the statement of defence is to be filed is situated.
 
-(2) Despite subclause (1), the court may at any time order that the proceeding be tried at a place—
+(2) Despite subclause (1), if that registry is in Masterton, the place of trial is Wellington.
+
+(3) Despite subclause (1), if that registry is in Tauranga, the court may direct at any time that the place of trial is either Hamilton or Rotorua.
+
+(4) Despite subclauses (1) to (3), the court may at any time order that the proceeding be tried at a place—
 
 - (a) that the parties consent to; or
 - (b) where the proceeding can be more conveniently or more fairly tried.
 
-(3) When the court orders a change of venue, it may direct that all subsequent steps in the proceeding be taken at the place where the trial is to take place.
+(5) When the court orders a change of venue, it may direct that all subsequent steps in the proceeding be taken at the place where the trial is to take place.
 
 1908 No 89 Schedule 2 rr 123, 479
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.1: substituted, on 1 January 2011, by [rule 15](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329037) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819129"></a>
 
@@ -11033,6 +11069,20 @@ The **delivery time** of a written judgment is—
 
 1908 No 89 Schedule 2 r 541(1), (2)
 
+<a id="DLM3487561"></a>
+
+#### 11.6A General court order
+
+(1) This rule applies to any order of the court, other than an order on an interlocutory application or an order that under these rules must or may be drawn up in a particular form.
+
+(2) When this rule applies, the order of the court must be in [form G 40](#DLM3483492).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 11.6A: inserted, on 1 January 2011, by [rule 6](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329026) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1819170"></a>
 
 #### 11.7 Duplicate judgments
@@ -11114,7 +11164,7 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 (4) A sealed judgment must state—
 
 - (a) the date on which the judgment is given; and
-- (b) the date on which it is sealed.
+- (b) *\[Repealed\]*
 
 (5) A party who has a judgment sealed must immediately serve a sealed copy of it on—
 
@@ -11122,6 +11172,12 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 - (b) any other person who, although not a party, is affected by the judgment.
 
 1908 No 89 Schedule 2 r 541(1), (3)–(5)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 11.11(4)(b): repealed, on 1 January 2011, by [rule 7](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329028) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819176"></a>
 
@@ -12854,7 +12910,7 @@ A court order, except an order made on an interlocutory application, may be enfo
 (2) The court’s leave is required to issue an enforcement process—
 
 - (a) if judgment has not been sealed; or
-- (b) if 6 years have elapsed since the date of the judgment; or
+- (b) if 6 years have elapsed since the date of the judgment (which for a judgment that is an arbitral award entered as a judgment has the meaning given to it by subclause (2A)); or
 - (c) if any change has taken place (whether by death or otherwise) in the parties entitled or liable to enforcement under the judgment; or
 - (d) if the judgment is against the assets of a deceased person, enforcement is sought against those assets, and that person’s executor or administrator has taken possession of those assets after the date of the judgment; or
 - (e) if a person is entitled to relief under the judgment only if that person has fulfilled a condition, and that person alleges that condition has been fulfilled; or
@@ -12862,9 +12918,18 @@ A court order, except an order made on an interlocutory application, may be enfo
   - (i) a receiver appointed by the court; or
   - (ii) a sequestrator.
 
+(2A) **Date of the judgment** in subclause (2)(b) for a judgment that is an arbitral award entered as a judgment means the date on which the award became enforceable by action in New Zealand.
+
 (3) If the court grants leave to issue an enforcement process (under this rule or otherwise) and the process is not issued within 1 year after the date of the order granting leave, that order expires but that does not prevent the making of a new order granting leave.
 
 1908 No 89 Schedule 2 r 556
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 17.9(2)(b): amended, on 1 January 2011, by [rule 19(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329043) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 17.9(2A): inserted, on 1 January 2011, by [rule 19(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329043) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819357"></a>
 
@@ -14495,13 +14560,21 @@ The following office holders may seek the directions of the court by originating
 
 (2) However, if there is neither a defendant nor a respondent to the proceeding, the heading must be in the following form:
 
-|  |
-| --- |
-| In the matter of \[*title of Act*\] |
-| and |
-| In the matter of \[*full name, place of residence, occupation*\] |
+In the matter of \[*title of enactment*\]
+
+And
+
+In the matter of an application by
+
+\[*full name, place of residence, occupation*\] for an order that \[*specify nature of the order(s) being sought*\].
 
 1908 No 89 Schedule 2 r 458E(4)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 19.9(2): substituted, on 1 January 2011, by [rule 8](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329029) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819499"></a>
 
@@ -16415,7 +16488,15 @@ Unless otherwise provided in this Part, the court may, in any proceeding, take a
 
 (4) A summons must also state the amount of any costs claimed.
 
+(5) An order of adjudication made on the application must be in [form B 16](#DLM3483496).
+
 1908 No 89 Schedule 2 r 829
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.11(5): added, on 1 January 2011, by [rule 9](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329030) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819708"></a>
 
@@ -16549,7 +16630,15 @@ The person who has applied for an order appointing the Official Assignee to be a
 
 (3) The Official Assignee must advertise the Official Assignee’s appointment as receiver and manager within 5 working days after the making of the order.
 
+(4) The order referred to in this rule must be in [form B 17](#DLM3485800).
+
 1908 No 89 Schedule 2 r 842
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.24(4): added, on 1 January 2011, by [rule 10](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329031) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819722"></a>
 
@@ -17624,7 +17713,7 @@ Any order limiting the plaintiff’s liability in an action *in personam* for re
 
 (2) The Registrar must, before issuing the warrant of arrest, ascertain whether a caveat against the issue of a warrant of arrest has been entered, but, under [rule 25.43(2)](#DLM1819831), the entry of a caveat against arrest does not prevent the issue of a warrant of arrest.
 
-(3) On being satisfied that the relevant requirements of [rule 24.34](#DLM1819733) and this rule have been complied with, the Registrar must—
+(3) On being satisfied that the relevant requirements of [rule 25.34](#DLM1819822) and this rule have been complied with, the Registrar must—
 
 - (a) complete the certificate on the application for a warrant of arrest; and
 - (b) issue a warrant of arrest in [form AD 9](#DLM1817689).
@@ -17637,6 +17726,12 @@ Any order limiting the plaintiff’s liability in an action *in personam* for re
 (5) The Registrar may, instead of completing the certificate on the application for warrant of arrest, endorse the application to the effect that the warrant is issued under subclause (4).
 
 1908 No 89 Schedule 2 r 776(5)–(7), (12), (13), (17)(b)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 25.35(3): amended, on 1 January 2011, by [rule 11](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329032) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819824"></a>
 
@@ -18452,7 +18547,7 @@ An application for a grant is made by—
 
 (3) The application is headed in the same way as [form PR 1](#DLM1817669).
 
-(4) A lawyer may give the certificate required by rule, even though he or she—
+(4) A lawyer may give the certificate required by [rule 7.23(2)](#DLM1818881), even though he or she—
 
 - (a) is one of the witnesses to the will that the application is about; or
 - (b) is named as an executor in the will; or
@@ -18472,6 +18567,12 @@ An application for a grant is made by—
 (9) A form presented for filing under this rule is not invalid just because it contains minor differences from a prescribed form as long as the form still has the same effect and is not misleading.
 
 1908 No 89 Schedule 2 r 634
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 27.4(4): amended, on 1 January 2011, by [rule 12](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329033) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819906"></a>
 
@@ -18676,16 +18777,25 @@ An application for a grant is made by—
 - (d) [section 76](../2001/100-public-trust-act-2001.md#DLM123797) of the Public Trust Act 2001; and
 - (e) [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956; and
 - (f) [section 8(1)](../1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967; and
-- (g) [rule 27.10(6)(b)](#DLM1819912); and
+- (g) [rules 27.10(6)(b) and 27.10(7)](#DLM1819912); and
 - (h) [rule 27.12(6)](#DLM1819914), if an unopposed application has been made under rule 27.12(3); and
 - (i) [rule 27.13(3)](#DLM1819915); and
 - (j) [rule 27.29(2)](#DLM1819933); and
 - (k) [rule 27.30(1) to (4)](#DLM1819934); and
-- (l) [rule 27.34(2)](#DLM1819941).
+- (l) [rule 27.34(2)](#DLM1819941); and
+- (m) [rule 7.23(5)](#DLM1818881).
 
 (3) [Rules 2.7 to 2.11](#DLM1818578) apply to a registrar acting under subclause (2) and, for this purpose, references in them to [rule 2.5](#DLM1818576) or [2.6](#DLM1818577) must be read as references to [rule 27.14(2)](#DLM1819916).
 
 1908 No 89 Schedule 2 r 644
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 27.14(2)(g): amended, on 1 January 2011, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 27.14(2)(l): amended, on 1 January 2011, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 27.14(2)(m): added, on 1 January 2011, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1819917"></a>
 
@@ -19940,14 +20050,21 @@ Unless the court otherwise directs, every application to which this Part applies
 
 - (a) the High Court in the town in which the statement of claim is filed; or
 - (b) if no Judge will be available in that town at the appointed time, the High Court in another town; or
-- (c) if the statement of claim is filed in Masterton, the High Court at Wellington; or
-- (d) if the statement of claim is filed in Tauranga, the High Court at Rotorua.
+- (c) if the statement of claim is filed in Masterton, the High Court at Wellington.
+- (d) *\[Repealed\]*
 
 (3) Notice of the time and place of the hearing must be included in the notice of proceeding in [form C 3](#DLM1817903).
 
 (4) The Registrar may change the time before the proceeding has been advertised.
 
 1908 No 89 Schedule 2 r 700F
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 31.6(2)(c): amended, on 1 January 2011, by [rule 16(a)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329039) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 31.6(2)(d): repealed, on 1 January 2011, by [rule 16(b)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329039) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1820012"></a>
 
@@ -20667,127 +20784,130 @@ The court may make a search order under [rule 33.2](#DLM1820087) only if the cou
 | **\_\_\_\_ Contents** |  |  |
 | *\_\_\_\_ General forms* |  |  |
 |  |  | Page |
-| G 1 | General heading for documents filed in proceeding | 644 |
-| G 2 | Notice of proceeding | 645 |
-| G 3 | Memorandum (general form) | 646 |
-| G 4 | Memorandum to be endorsed on form G 2 in proceeding under Declaratory Judgments Act 1908 | 648 |
-| G 5 | Memorandum to be endorsed on form G 2 in proceeding under Family Protection Act 1955 | 651 |
-| G 6 | Notice to defendant served overseas | 655 |
-| G 7 | Appearance under protest to jurisdiction | 657 |
-| G 8 | Appearance for ancillary purpose | 658 |
-| G 9 | Appearance reserving rights | 659 |
-| G 10 | Memorandum to be attached to first document filed by party | 660 |
-| G 11 | Memorandum as to change of representation and/or address for service | 662 |
-| G 12 | Notice of intention to speak Māori | 663 |
-| G 13 | Notice of proceeding when summary judgment sought by plaintiff | 665 |
-| G 14 | Third party notice | 670 |
-| G 15 | Notice to other defendant | 672 |
-| G 16 | Affidavit of service | 673 |
-| G 17 | Service of foreign process in New Zealand—Registrar’s certificate | 675 |
-| G 18 | Request for service abroad | 676 |
-| G 19 | Report of examiner | 677 |
-| G 20 | Subpoena to give evidence in New Zealand proceeding for service in Australia | 679 |
-| G 21 | Subpoena for production only issued in New Zealand proceeding for service in Australia | 680 |
-| G 22 | Statement of rights and obligations of person served in Australia with subpoena in Trans-Tasman Competition Proceedings | 682 |
-| G 23 | Certificate of non-compliance with subpoena issued in New Zealand proceeding for service in Australia | 684 |
-| G 24 | Notice of discontinuance | 685 |
-| G 25 | Subpoena | 686 |
-| G 26 | Subpoena to give evidence for service in Australia | 688 |
-| G 27 | Subpoena for production only for service in Australia | 689 |
-| G 28 | Statement of rights and obligations of person served in Australia with subpoena under Evidence Act 2006 | 690 |
-| G 29 | Certificate of non-compliance with subpoena for service in Australia | 694 |
-| G 30 | Application for registration of foreign judgment under Reciprocal Enforcement of Judgments Act 1934 | 695 |
-| G 31 | Interlocutory application on notice | 697 |
-| G 32 | Interlocutory application without notice | 698 |
-| G 33 | Notice of opposition | 699 |
-| G 34 | Interlocutory order | 700 |
-| G 35 | Notice to answer interrogatories | 701 |
-| G 36 | Notice to admit facts | 702 |
-| G 37 | Affidavit of documents | 703 |
-| G 38 | Freezing order | 706 |
-| G 39 | Search order | 709 |
-| J 1 | Judgment by default in case of liquidated demand | 711 |
-| J 2 | Judgment by default in proceeding for recovery of land | 712 |
-| J 3 | Judgment on trial by Judge | 713 |
-| J 4 | Judgment on trial by jury | 714 |
-| E 1 | Notice to liable party | 715 |
-| E 2 | Statement of means of liable party | 717 |
-| E 3 | Attachment order | 722 |
-| E 4 | Charging order on land | 724 |
-| E 5 | Interim charging order | 725 |
-| E 6 | Final charging order | 726 |
-| E 7 | Sale order | 727 |
-| E 8 | Possession order | 729 |
-| E 9 | Arrest order | 730 |
-| E 10 | Sequestration order | 731 |
-| E 11 | Order to arrest and imprison absconding debtor | 732 |
-| E 12 | Order to arrest and imprison absconding debtor (in civil proceedings for penalty) when necessary to prove material prejudice | 733 |
-| CL 1 | Commercial list | 734 |
-| CL 2 | Appearance in proceeding entered on commercial list | 736 |
-| CL 3 | Notice of proceeding (being application to commercial list Judge) under section 24C(4) of Judicature Act 1908 | 737 |
-| PR 1 | Affidavit for obtaining grant of probate | 739 |
-| PR 2 | Affidavit for obtaining grant of letters of administration with will annexed | 745 |
-| PR 3 | Affidavit for obtaining grant of administration on intestacy to surviving spouse, civil union partner, or de facto partner | 752 |
-| PR 4 | Affidavit for obtaining grant of administration on intestacy to daughter or son of deceased | 758 |
-| PR 5 | Affidavit for obtaining grant of administration on intestacy to parent of deceased | 764 |
-| PR 6 | Affidavit for obtaining grant of administration on intestacy to brother or sister of deceased | 769 |
-| PR 7 | Probate in common form | 775 |
-| PR 8 | Letters of administration with will annexed | 777 |
-| PR 9 | Letters of administration on intestacy | 779 |
-| PR 10 | Caveat | 780 |
-| PR 11 | Exemplification of probate or letters of administration | 781 |
-| PR 12 | Affidavit of valid execution | 783 |
-| AD 1 | General heading for action *in personam* | 786 |
-| AD 2 | Notice of proceeding *in personam* | 787 |
-| AD 3 | General heading for action *in rem* | 789 |
-| AD 4 | Notice of proceeding *in rem* | 790 |
-| AD 5 | Notice of proceeding both *in rem* and *in personam* | 792 |
-| AD 6 | Memorandum of appearance | 795 |
-| AD 7 | Application for warrant of arrest | 797 |
-| AD 8 | Indemnity to Registrar | 798 |
-| AD 9 | Warrant of arrest | 799 |
-| AD 10 | Notice by Registrar of arrest of property | 800 |
-| AD 11 | Request for caveat against arrest | 801 |
-| AD 12 | Release from arrest | 802 |
-| AD 13 | Bail bond | 803 |
-| AD 14 | Request for caveat against release and payment | 804 |
-| AD 15 | Request for commission for appraisement and sale | 805 |
-| AD 16 | Commission for appraisement and sale | 806 |
-| AD 17 | Notice for priority of claims on sale | 807 |
-| Arb 1 | Appeal under Arbitration Act 1996 | 808 |
-| Arb 2 | Notice for leave to appeal under Arbitration Act 1996 | 810 |
-| Arb 3 | Application to enter award as judgment | 812 |
-| C 1 | Statement of claim in proceeding for putting company into liquidation | 814 |
-| C 2 | Statement of claim in proceeding for order under section 174 of Companies Act 1993 | 815 |
-| C 3 | Notice of proceeding for putting company into liquidation or for order under section 174 of Companies Act 1993 | 817 |
-| C 4 | Verifying affidavit | 821 |
-| C 5 | Affidavit verifying statement of claim of limited company | 822 |
-| C 6 | Advertisement of application for putting company into liquidation | 823 |
-| C 7 | Advertisement of application for order under section 174 of Companies Act 1993 | 824 |
-| C 8 | Affidavit of service | 825 |
-| C 9 | Appearance in support of (or in opposition to) application for putting company into liquidation (or for making of order under section 174 of Companies Act 1993) | 826 |
-| C 10 | Notification to liquidator of order putting company into liquidation | 827 |
-| C 11 | Notification to interim liquidator of appointment | 828 |
-| C 12 | Order putting company into liquidation | 829 |
-| C 13 | Order appointing interim liquidator | 830 |
-| C 14 | General heading for notices in forms C 15 and C 16 | 831 |
-| C 15 | Notice to set aside voidable transaction under Companies Act 1993 | 832 |
-| C 16 | Notice to set aside voidable charge under Companies Act 1993 | 834 |
-| B 1 | Request for issue of bankruptcy notice | 836 |
-| B 2 | Bankruptcy notice | 837 |
-| B 3 | Creditor's application for adjudication order | 839 |
-| B 4 | Affidavit supporting creditor’s application for adjudication | 840 |
-| B 5 | Summons to debtor | 841 |
-| B 6 | Notice by debtor of intention to oppose application | 843 |
-| B 7 | Warrant to search for and seize bankrupt’s property under section 150 or 151 of Insolvency Act 2006 | 844 |
-| B 8 | Notice of objection to discharge | 845 |
-| B 9 | Proposal by insolvent to creditors under subpart 2 of Part 5 of Insolvency Act 2006 | 846 |
-| B 10 | Statement of affairs and affidavit | 848 |
-| B 11 | Report of trustee on proposal | 849 |
-| B 12 | Account of assets, debts, etc, of deceased person verified by affidavit | 851 |
-| B 13 | Certificate by Public Trust or Māori Trustee of election to administer under Part 6 of Insolvency Act 2006 | 853 |
-| B 14 | Originating application to cancel irregular transaction under section 206 of Insolvency Act 2006 | 855 |
-| B 15 | Originating application to order retransfer of property or payment of value under section 207 of Insolvency Act 2006 | 857 |
+| G 1 | General heading for documents filed in proceeding | 647 |
+| G 2 | Notice of proceeding | 648 |
+| G 3 | Memorandum (general form) | 649 |
+| G 4 | Memorandum to be endorsed on form G 2 in proceeding under Declaratory Judgments Act 1908 | 651 |
+| G 5 | Memorandum to be endorsed on form G 2 in proceeding under Family Protection Act 1955 | 654 |
+| G 6 | Notice to defendant served overseas | 658 |
+| G 7 | Appearance under protest to jurisdiction | 660 |
+| G 8 | Appearance for ancillary purpose | 661 |
+| G 9 | Appearance reserving rights | 662 |
+| G 10 | Memorandum to be attached to first document filed by party | 663 |
+| G 11 | Memorandum as to change of representation and/or address for service | 665 |
+| G 12 | Notice of intention to speak Māori | 666 |
+| G 13 | Notice of proceeding when summary judgment sought by plaintiff | 668 |
+| G 14 | Third party notice | 673 |
+| G 15 | Notice to other defendant | 675 |
+| G 16 | Affidavit of service | 676 |
+| G 17 | Service of foreign process in New Zealand—Registrar’s certificate | 678 |
+| G 18 | Request for service abroad | 679 |
+| G 19 | Report of examiner | 680 |
+| G 20 | Subpoena to give evidence in New Zealand proceeding for service in Australia | 682 |
+| G 21 | Subpoena for production only issued in New Zealand proceeding for service in Australia | 683 |
+| G 22 | Statement of rights and obligations of person served in Australia with subpoena in Trans-Tasman Competition Proceedings | 685 |
+| G 23 | Certificate of non-compliance with subpoena issued in New Zealand proceeding for service in Australia | 687 |
+| G 24 | Notice of discontinuance | 688 |
+| G 25 | Subpoena | 689 |
+| G 26 | Subpoena to give evidence for service in Australia | 691 |
+| G 27 | Subpoena for production only for service in Australia | 692 |
+| G 28 | Statement of rights and obligations of person served in Australia with subpoena under Evidence Act 2006 | 693 |
+| G 29 | Certificate of non-compliance with subpoena for service in Australia | 697 |
+| G 30 | Application for registration of foreign judgment under Reciprocal Enforcement of Judgments Act 1934 | 698 |
+| G 31 | Interlocutory application on notice | 700 |
+| G 32 | Interlocutory application without notice | 701 |
+| G 33 | Notice of opposition | 702 |
+| G 34 | Interlocutory order | 703 |
+| G 35 | Notice to answer interrogatories | 704 |
+| G 36 | Notice to admit facts | 705 |
+| G 37 | Affidavit of documents | 706 |
+| G 38 | Freezing order | 709 |
+| G 39 | Search order | 712 |
+| G 40 | General court order | 714 |
+| J 1 | Judgment by default in case of liquidated demand | 715 |
+| J 2 | Judgment by default in proceeding for recovery of land | 716 |
+| J 3 | Judgment on trial by Judge | 717 |
+| J 4 | Judgment on trial by jury | 718 |
+| E 1 | Notice to liable party | 719 |
+| E 2 | Statement of means of liable party | 721 |
+| E 3 | Attachment order | 726 |
+| E 4 | Charging order on land | 728 |
+| E 5 | Interim charging order | 729 |
+| E 6 | Final charging order | 730 |
+| E 7 | Sale order | 731 |
+| E 8 | Possession order | 733 |
+| E 9 | Arrest order | 734 |
+| E 10 | Sequestration order | 735 |
+| E 11 | Order to arrest and imprison absconding debtor | 736 |
+| E 12 | Order to arrest and imprison absconding debtor (in civil proceedings for penalty) when necessary to prove material prejudice | 737 |
+| CL 1 | Commercial list | 738 |
+| CL 2 | Appearance in proceeding entered on commercial list | 740 |
+| CL 3 | Notice of proceeding (being application to commercial list Judge) under section 24C(4) of Judicature Act 1908 | 741 |
+| PR 1 | Affidavit for obtaining grant of probate | 743 |
+| PR 2 | Affidavit for obtaining grant of letters of administration with will annexed | 750 |
+| PR 3 | Affidavit for obtaining grant of administration on intestacy to surviving spouse, civil union partner, or de facto partner | 757 |
+| PR 4 | Affidavit for obtaining grant of administration on intestacy to daughter or son of deceased | 763 |
+| PR 5 | Affidavit for obtaining grant of administration on intestacy to parent of deceased | 769 |
+| PR 6 | Affidavit for obtaining grant of administration on intestacy to brother or sister of deceased | 774 |
+| PR 7 | Probate in common form | 780 |
+| PR 8 | Letters of administration with will annexed | 782 |
+| PR 9 | Letters of administration on intestacy | 784 |
+| PR 10 | Caveat | 785 |
+| PR 11 | Exemplification of probate or letters of administration | 786 |
+| PR 12 | Affidavit of valid execution | 788 |
+| AD 1 | General heading for action *in personam* | 791 |
+| AD 2 | Notice of proceeding *in personam* | 792 |
+| AD 3 | General heading for action *in rem* | 794 |
+| AD 4 | Notice of proceeding *in rem* | 795 |
+| AD 5 | Notice of proceeding both *in rem* and *in personam* | 797 |
+| AD 6 | Memorandum of appearance | 800 |
+| AD 7 | Application for warrant of arrest | 802 |
+| AD 8 | Indemnity to Registrar | 803 |
+| AD 9 | Warrant of arrest | 804 |
+| AD 10 | Notice by Registrar of arrest of property | 805 |
+| AD 11 | Request for caveat against arrest | 806 |
+| AD 12 | Release from arrest | 807 |
+| AD 13 | Bail bond | 808 |
+| AD 14 | Request for caveat against release and payment | 809 |
+| AD 15 | Request for commission for appraisement and sale | 810 |
+| AD 16 | Commission for appraisement and sale | 811 |
+| AD 17 | Notice for priority of claims on sale | 812 |
+| Arb 1 | Appeal under Arbitration Act 1996 | 813 |
+| Arb 2 | Notice for leave to appeal under Arbitration Act 1996 | 815 |
+| Arb 3 | Application to enter award as judgment | 817 |
+| C 1 | Statement of claim in proceeding for putting company into liquidation | 819 |
+| C 2 | Statement of claim in proceeding for order under section 174 of Companies Act 1993 | 820 |
+| C 3 | Notice of proceeding for putting company into liquidation or for order under section 174 of Companies Act 1993 | 822 |
+| C 4 | Verifying affidavit | 826 |
+| C 5 | Affidavit verifying statement of claim of limited company | 827 |
+| C 6 | Advertisement of application for putting company into liquidation | 828 |
+| C 7 | Advertisement of application for order under section 174 of Companies Act 1993 | 829 |
+| C 8 | Affidavit of service | 830 |
+| C 9 | Appearance in support of (or in opposition to) application for putting company into liquidation (or for making of order under section 174 of Companies Act 1993) | 831 |
+| C 10 | Notification to liquidator of order putting company into liquidation | 832 |
+| C 11 | Notification to interim liquidator of appointment | 833 |
+| C 12 | Order putting company into liquidation | 834 |
+| C 13 | Order appointing interim liquidator | 835 |
+| C 14 | General heading for notices in forms C 15 and C 16 | 836 |
+| C 15 | Notice to set aside voidable transaction under Companies Act 1993 | 837 |
+| C 16 | Notice to set aside voidable charge under Companies Act 1993 | 839 |
+| B 1 | Request for issue of bankruptcy notice | 841 |
+| B 2 | Bankruptcy notice | 842 |
+| B 3 | Creditor's application for adjudication order | 845 |
+| B 4 | Affidavit supporting creditor’s application for adjudication | 846 |
+| B 5 | Summons to debtor | 847 |
+| B 6 | Notice by debtor of intention to oppose application | 849 |
+| B 7 | Warrant to search for and seize bankrupt’s property under section 150 or 151 of Insolvency Act 2006 | 850 |
+| B 8 | Notice of objection to discharge | 851 |
+| B 9 | Proposal by insolvent to creditors under subpart 2 of Part 5 of Insolvency Act 2006 | 852 |
+| B 10 | Statement of affairs and affidavit | 854 |
+| B 11 | Report of trustee on proposal | 855 |
+| B 12 | Account of assets, debts, etc, of deceased person verified by affidavit | 857 |
+| B 13 | Certificate by Public Trust or Māori Trustee of election to administer under Part 6 of Insolvency Act 2006 | 859 |
+| B 14 | Originating application to cancel irregular transaction under section 206 of Insolvency Act 2006 | 861 |
+| B 15 | Originating application to order retransfer of property or payment of value under section 207 of Insolvency Act 2006 | 863 |
+| B 16 | Order adjudicating debtor bankrupt | 865 |
+| B 17 | Appointment of Official Assignee as receiver and manager | 866 |
 
 <a id="DLM1817605"></a>
 
@@ -21150,7 +21270,7 @@ Signature:
 
 [r 6.31](#DLM1818851)
 
-###### *Add this notice to [form G 2](#DLM1817612), [G 4](#DLM1817614), or [G 5](#DLM1817615) as appropriate.*
+*Add this notice to [form G 3](#DLM1817613), [G 4](#DLM1817614), or [G 5](#DLM1817615) as appropriate.*
 
 Since you are resident outside New Zealand you are further notified that—
 
@@ -21178,11 +21298,19 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 6: amended, on 1 January 2011, by [rule 25](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329049) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817617"></a>
 
 ### G 7 Appearance under protest to jurisdiction
 
 [rr 5.52](#DLM1818766), [29.7](#DLM1819987)
+
+*Complete and attach the memorandum as set out in [form G 10](#DLM1817620).*
 
 - (1) The defendant, \[*name*\], appears under protest to object to the jurisdiction of the court to hear and determine this proceeding.
 - (2) The defendant’s objection is based on the following grounds: \[*specify grounds*\].
@@ -21197,13 +21325,19 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 7: amended, on 1 January 2011, by [rule 26](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329050) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817618"></a>
 
 ### G 8 Appearance for ancillary purpose
 
 [rr 5.52](#DLM1818766), [29.7](#DLM1819987)
 
-###### *Complete and attach the memorandum as set out in [form G 10](#DLM1817620)*
+*Complete and attach the memorandum as set out in [form G 10](#DLM1817620)*.
 
 The defendant, \[*name*\], does not oppose the plaintiff’s claim but appears in order to be heard on the following matters: \[*specify matters*\].
 
@@ -21223,7 +21357,7 @@ Signature:
 
 [rr 5.52](#DLM1818766),[29.7](#DLM1819987)
 
-###### *Complete and attach the memorandum as set out in [form G 10](#DLM1817620)*.
+*Complete and attach the memorandum as set out in [form G 10](#DLM1817620)*.
 
 The defendant, \[*name*\], does not oppose the plaintiff’s claim but appears in order to reserve the defendant’s rights in the event that another person becomes a party to this proceeding, or that a party takes a step in the proceeding that is against the defendant’s interests.
 
@@ -22304,12 +22438,7 @@ Signature:
 
 ###### This document notifies you that—
 
-- (1) The applicant, \[*name*\], will on \[*date*\] apply to the court for an order/orders\* \[*specify orders sought, numbering them if more than 1*\].
-
-  |  |
-  | --- |
-  | \*Select one. |
-
+- (1) The applicant, \[*name, place of residence, occupation*\], applies for an order/orders\* \[*specify orders sought, numbering them if more than 1*\].
 - (2) The grounds on which each order is sought are as follows: \[*specify concisely the grounds on which each order is sought*\].
 - (3) The application is made in reliance on \[*specify any particular provision of an enactment, principle of law, or judicial decision relied on*\].
 
@@ -22330,6 +22459,12 @@ Signature:
 | \*Select one. |
 
 \[*Telephone number*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 32: amended, on 1 January 2011, by [rule 27](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329051) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817643"></a>
 
@@ -22408,7 +22543,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 34: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817645"></a>
 
@@ -22470,7 +22609,7 @@ Signature:
 
 [r 8.20(3)](#DLM1818979)
 
-I, \[*full name, address*\], swear—
+I, \[*full name, place of residence, occupation*\], swear—
 
 - (1) I am \[*state which party you are (or the capacity in which you make the affidavit) and your authority to make the affidavit*\].
 - (2) I make this affidavit under an order for discovery made under [rule 8.17](#DLM1818976) of the High Court Rules on \[*date*\] (the discovery order).
@@ -22531,6 +22670,12 @@ Before me: \[*name, signature*\]
 
 \[*List any documents that you know relate to a matter in question in the proceeding but that are not, and have never been, in your control. State, to the best of your knowledge and belief, where the documents are.*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 37: amended, on 1 January 2011, by [rule 28](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329052) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817648"></a>
 
 ### G 38 Freezing order
@@ -22582,7 +22727,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 38: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817649"></a>
 
@@ -22636,11 +22785,37 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
-
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form G 39: substituted, on 15 May 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933011) of the High Court Amendment Rules 2009 (SR 2009/75).
+- Schedule 2 Schedule 1 form G 39: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
+<a id="DLM3483492"></a>
+
+### G 40 General court order
+
+[r 11.6A](#DLM3487561)
+
+*Complete and insert the heading as set out in form G 1*.
+
+Before the Honourable Justice \[*name, date*\]
+
+After reading \[*identify relevant court documents*\] and the affidavit(s) of \[*full name(s)*\] and after hearing/on the application of\* \[*name*\], counsel/solicitor/ on behalf of \[†*specify party applying for the order*\], and \[*name(s)*\], counsel/solicitor† on behalf of \[*specify the other party or parties*\], this court orders (by consent, *if appropriate*): \[*specify the order or orders made. When more than 1 order is made, they must be numbered*.\]
+
+|  |
+| --- |
+| \*Select “on the application of” if no appearance. |
+| †Select one. |
+
+Date:
+
+Deputy Registrar
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 40: inserted, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -22664,7 +22839,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form J 1: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817651"></a>
 
@@ -22686,7 +22865,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form J 2: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817652"></a>
 
@@ -22708,7 +22891,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form J 3: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817653"></a>
 
@@ -22730,7 +22917,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form J 4: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817654"></a>
 
@@ -23006,6 +23197,8 @@ Signature:
 
 [r 17.40(2)](#DLM1819406)
 
+*Omit the following words if the order is issued as of right without judicial order.*
+
 Before the Honourable Justice \[*name, date*\]
 
 ###### **To** \[*name of liable party*\]
@@ -23027,31 +23220,35 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 5: amended, on 1 January 2011, by [rule 29](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329053) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817659"></a>
 
 ### E 6 Final charging order
 
 [r 17.40(2)](#DLM1819406)
 
-Before the Honourable Justice \[*name, date*\]
+**To** \[*name of liable party*\]
 
-###### **To** \[*name of liable party*\]
-
-This court orders that your estate, right, title, or interest in \[*property description*\] is charged with payment of the amount for which the entitled party, \[*name*\], has obtained judgment. The amount charged is $\[*amount*\]\*.
+This court orders that your estate, right, title, or interest in \[*property description*\] be charged with payment of the amount for which the entitled party, \[*name*\], has obtained judgment and $\[*amount*\], being the costs and disbursements incurred in obtaining this order. The total amount charged is $\[*amount*\]\*.
 
 |  |
 | --- |
-| \*If this order seeks less than the full amount for which judgment was sealed, add the following words: “(less than the full amount of the judgment debt is being charged by this order)”. |
+| \*If this order seeks less than the full amount for which judgment was sealed, add the following words: “(Less than the full amount of the judgment debt is being charged by this order.)” |
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form E 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817660"></a>
 
@@ -23059,24 +23256,17 @@ Signature:
 
 [r 17.62(4)](#DLM1819431)
 
-**To** \[*name of enforcing officer*\]
+**To** the Sheriff at \[*place*\]
 
-This court authorises and requires you or your authorised agent to seize all the land and chattels\* of \[*name*\] (the liable party) except—
-
-- (a) necessary tools of trade to a value not exceeding $5,000; and
-- (b) necessary household furniture and effects to a value not exceeding $10,000 (which includes the clothes belonging to the liable party (and his or her family).
-
-|  |
-| --- |
-| \*Chattels includes money, cheques, bills of exchange, promissory notes, bonds, and other securities for money. |
-
-If money seized is not enough, you are authorised and required to obtain more money and deal with it in accordance with [rules 17.62 to 17.82](#DLM1819431) of the High Court Rules. You are authorised and required to obtain more money by—
-
-- (a) receiving and recovering the money—
-  - (i) payable to you under any cheques, bills of exchange, and promissory notes; or
-  - (ii) secured by bonds or other securities for money; and
-- (b) selling the liable party’s seized chattels; and
-- (c) selling the liable party’s estate, right, title, or interest in any land (whether it is in possession, remainder, reversion, or expectancy).
+- (1) This court authorises and requires you or your authorised agent to seize all the land and chattels (which include money, cheques, bills of exchange, promissory notes, bonds, and other securities for money) of \[*name*\] (the liable party) except—
+  - (a) necessary tools of trade to a value not exceeding $5,000; and
+  - (b) necessary household furniture and effects to a value not exceeding $10,000 (including the clothes belonging to the liable party (and his or her family)).
+- (2) If money seized is not enough, you are authorised and required to obtain more money and deal with it in accordance with [rules 17.62 to 17.79](#DLM1819431) of the High Court Rules. You are authorised and required to obtain more money by—
+  - (a) receiving and recovering—
+    - (i) the money payable to you under any cheques, bills of exchange, and promissory notes; or
+    - (ii) money secured by bonds or other securities for money; and
+  - (b) selling the liable party's seized chattels; and
+  - (c) selling the liable party's estate, right, title, or interest in any land (whether it is in possession, remainder, reversion, or expectancy).
 
 ###### Note
 
@@ -23086,26 +23276,26 @@ The money seized will not be enough if it—
 - (b) cannot pay the costs and expenses of executing this order; and
 - (c) is not—
   - (i) the whole/portion\* of the judgment debt sought by this order of $\[*amount*\]; and
-  - (ii) interest at the rate for the time being prescribed by or under [section 87](#DLM147379) of the Judicature Act 1908 or at a lower rate fixed by the court; and
-  - (iii) costs/disbursements/witnesses' expenses† of $\[*amount*\].
+  - (ii) interest at the rate for the time being prescribed by or under [section 87](#DLM147379) of the Judicature Act 1908 or at a different rate fixed by the court; and
+  - (iii) subsequent costs/disbursements† of $\[*amount*\].
 
-|  |
-| --- |
-| \*Select depending on whether enforcement is sought for less than the full amount for which judgment was sealed. If less than the full amount, add the following words: “(less than the full amount of the judgment debt)”. |
+  |  |
+  | --- |
+  | \*Select depending on whether enforcement is sought for less than the full amount for which judgment was sealed. If less than the full amount, add the following words: “(, which is less than the full amount of the judgment debt)”. |
 
-|  |
-| --- |
-| †Select one. |
+  |  |
+  | --- |
+  | †Select one. |
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form E 7: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817661"></a>
 
@@ -23113,7 +23303,7 @@ Signature:
 
 [r 17.80(3)](#DLM1819449)
 
-**To** \[*name of enforcing officer*\]
+**To** the Sheriff at \[*place*\]
 
 **Note:** In this possession order, liable party means \[*name of liable party*\].
 
@@ -23140,6 +23330,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 8: amended, on 1 January 2011, by [rule 30](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817662"></a>
 
 ### E 9 Arrest order
@@ -23148,7 +23344,7 @@ Signature:
 
 Before the Honourable Justice \[*name, date*\]
 
-###### **To** \[*name of enforcing officer*\]
+###### **To** the Sheriff at \[*place*\]
 
 This court orders that you are authorised and required to—
 
@@ -23166,6 +23362,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 9: amended, on 1 January 2011, by [rule 30](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817663"></a>
 
 ### E 10 Sequestration order
@@ -23174,7 +23376,7 @@ Signature:
 
 Before the Honourable Justice \[*name, date*\]
 
-###### **To** \[*name of enforcing officer*\]
+###### **To** the Sheriff at \[*place*\]
 
 This court orders that you are appointed sequestrator and authorised and required to enter and take possession of all the land and chattels of \[*name of liable party*\] (the liable party). The sequestrator must obtain the rents and profits from the property until—
 
@@ -23191,6 +23393,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 10: amended, on 1 January 2011, by [rule 30](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817664"></a>
 
 ### E 11 Order to arrest and imprison absconding debtor
@@ -23199,7 +23407,7 @@ Signature:
 
 Before the Honourable Justice \[*name, date*\]
 
-###### **To** \[*name of enforcing officer*\]
+###### **To** the Sheriff at \[*place*\]
 
 - (1) This court orders that you are authorised and required to arrest \[*name of liable party*\] (the liable party) within 1 month of the date of this order and imprison the liable party at \[*place*\] for \[*period of time*\] unless and until—
   - (a) the liable party deposits in the court $\[*amount*\] by way of security; or
@@ -23216,6 +23424,12 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 11: amended, on 1 January 2011, by [rule 30](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817665"></a>
 
 ### E 12 Order to arrest and imprison absconding debtor (in civil proceedings for penalty) when necessary to prove material prejudice
@@ -23224,7 +23438,7 @@ Signature:
 
 Before the Honourable Justice \[*name, date*\]
 
-###### **To** \[*name of enforcing officer*\]
+###### **To** the Sheriff at \[*place*\]
 
 - (1) This court orders that you are authorised and required to arrest \[*name of liable party*\] (the liable party) within 1 month of the date of this order and imprison the liable party at \[*place*\] for \[*period of time*\] unless and until—
   - (a) the liable party deposits in the court $\[*amount*\] by way of security; or
@@ -23242,6 +23456,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form E 12: amended, on 1 January 2011, by [rule 30](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817666"></a>
 
@@ -23310,7 +23530,7 @@ Signature:
 *To complete this document—*
 
 - (•) *complete and insert the heading as set out in [form G 1](#DLM1817611), modified by the addition of the words “Commercial list” immediately under the reference to registry:*
-- (•) *complete and attach the memorandum as set out in [form G 3](#DLM1817613).*
+- (•) *complete and attach the memorandum as set out in [form G 10](#DLM1817620).*
 
 ###### The defendant, by this appearance, gives notice that the defendant opposes the plaintiff’s claim and wants to be heard in relation to it.
 
@@ -23325,6 +23545,12 @@ Signature:
 | \*Select one. |
 
 **Note**: Please carefully read the memorandum attached to this notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form CL 2: amended, on 1 January 2011, by [rule 31](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329055) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817668"></a>
 
@@ -23403,7 +23629,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I/we\* knew) died at \[*place, country*\] on or about \[*date*\].
+- (1) The deceased, \[*name as on cover sheet*\], whom I/we\* knew, died at \[*place, country*\] on or about \[*date*\].
 
   |  |
   | --- |
@@ -23437,19 +23663,33 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the death certificate that is attached and marked “A”.
-- *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and knows or know about the deceased’s death personally.*
-- (3) When the deceased died, he or she resided at \[*place, country*\].
-- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
-- If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (7)](#DLM1819912) of the High Court Rules applies.
+- The deceased is the person named \[*full name*\] in the death certificate/certified copy of the death certificate\* that is attached and marked “A”.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased or knows or know about the deceased’s death personally.*
+- (3) When the deceased died, he/she\* resided at \[*place, country*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) The nearest registry† of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+
+  |  |
+  | --- |
+  | †If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
+
 - (5) I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is the deceased’s last will.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (6) *Include this paragraph only if there is a revocation or revival in a separate document.*
-- The deceased revoked or revived the will referred to in paragraph 5, or part of it, in a separate document. I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\*is the separate document.
+- (6) *Include this paragraph only if the deceased made a document (including a codicil) changing the will. If more than 1 codicil was made, amend this paragraph by referring to each of them as the “first codicil” or the “second codicil”, etc.*
+- The deceased made a document/codicil\* changing the will referred to in paragraph 5. I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is that document/codicil\*.
 
   |  |
   | --- |
@@ -23467,7 +23707,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 
 **Statement B**
 
-- I am one/We are some\* of the executors named in the will.
+- I am/We are\* the surviving/substituted\* executor/executors\* named in the will.
 
   |  |
   | --- |
@@ -23588,7 +23828,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 **Statement D**
 
 - The other executor is the person named \[*full name*\] in the death certificate that is attached and marked “\[*specify*\]”.
-- (11) I/We\* will faithfully execute the will of which probate is granted in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
+- (11) I/We\* will faithfully execute the will (including any document/codicil\* changing the will) of which probate is granted in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
   - (a) an accurate inventory of the deceased’s estate; and
   - (b) an account of the deceased’s estate that—
     - (i) is accurate; and
@@ -23598,6 +23838,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   |  |
   | --- |
   | \*Select one. |
+  | †Include words in the brackets only where such a document or codicil exists. |
 
 Severally sworn/affirmed\* by both persons/by all of the persons\* named above at \[*place, date*\]
 
@@ -23605,17 +23846,25 @@ Severally sworn/affirmed\* by both persons/by all of the persons\* named above a
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+before me:
 
 |  |
 | --- |
 | \*Select one. |
 
-(a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
+\[*print name*\]
+
+(A solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 1: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817670"></a>
 
@@ -23623,9 +23872,7 @@ Before me: \[*name, signature*\]
 
 [r 27.4](#DLM1819905)
 
-In the High Court of New Zealand
-
-\[*Name of registry*\] Registry
+*The cover sheet for this form should have the same heading as that set out in [form PR 1](#DLM1817669).*
 
 No: \[*number of proceeding*\]
 
@@ -23637,11 +23884,11 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I/we\* knew) died at \[*place, country*\] on or about \[*date*\].
+- (1) The deceased, \[*name as on cover sheet*\], whom I/we\* knew, died at \[*place, country*\] on or about \[*date*\].
 
   |  |
   | --- |
-  | \*Select one. |
+  | Select one. |
 
 - (2) *For this paragraph select the first of the following statements that applies.*
 
@@ -23671,14 +23918,24 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the death certificate that is attached and marked “A”.
-- *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and knows or know about the deceased’s death personally*.
-- (3) When the deceased died, he or she resided at \[*place, country*\].
-- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].\*
+- The deceased is the person named \[*full name*\] in the death certificate/certified copy of the death certificate\* that is attached and marked “A”.
 
   |  |
   | --- |
-  | \*If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (7)](#DLM1819912) applies. |
+  | \*Select one. |
+
+- *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased’s death personally*.
+- (3) When the deceased died, he/she\* resided at \[*place, country*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) The nearest registry† of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+
+  |  |
+  | --- |
+  | †If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
 
 - (5) I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is the deceased’s last will.
 
@@ -23686,8 +23943,8 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | --- |
   | \*Select one. |
 
-- (6) *Include this paragraph only if there is a revocation or revival in a separate document.*
-- The deceased revoked or revived the will referred to in paragraph 5, or part of it, in a separate document. I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is the separate document.
+- (6) *Include this paragraph only if the deceased made a document (including a codicil) changing the will. If more than 1 codicil was made, amend this paragraph by referring to each of them, as the “first codicil” or “second codicil”, etc.*
+- The deceased made a document/codicil\* changing the will referred to in paragraph 5. I/We\* believe the document dated \[*date*\] and marked “\[*specify*\]” now produced and shown to me/us\* is that document/codicil\*.
 
   |  |
   | --- |
@@ -23775,19 +24032,31 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 
 - (10) *Omit this paragraph if it does not apply.*
 - No child of the deceased died before the deceased leaving issue entitled to share under the will.
-- (11) *Omit this paragraph if it does not apply.*
+- (11) *Include this paragraph if there are other children of the deceased who are beneficiaries in the will but not applicants. Otherwise, state “The deceased was not survived by any other children.”*
+
+  In addition to myself, the deceased was survived by the following children, all of whom (except when otherwise stated) are adult:
+
+  \[*state full names and places of residence*\]
+
+  The consent of \[*name*\] and \[*name*\], the other children of the deceased and beneficiaries referred to in clause(s) \[*clause number(s)*\] of the will to my/our\* application, are attached and marked “\[*specify*\]” and “\[*specify*\]”.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (12) *Omit this paragraph if it does not apply.*
 - I am the deceased’s surviving spouse/surviving civil union partner/surviving de facto partner/former spouse/former civil union partner/former de facto partner\*.
 - I am still a beneficiary under the will.
-- I have not ceased to be a beneficiary under the will under [section 19](../2007/36-wills-act-2007.md#DLM413529) of the Wills Act 2007 \[*if the will was made on or after 1 November 2007*\]/[section 19](../2007/36-wills-act-2007.md#DLM413529), as modified by [section 40(2)(q)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007 \[*if the will was made before 1 November 2007*\]\*.
+- I have not ceased to be a beneficiary under the will under [section 19](../2007/36-wills-act-2007.md#DLM413529) of the Wills Act 2007 \[*if the will was made on or after 1 November 2007*\]/section 19, as modified by [section 40(2)(q)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007 \[*if the will was made before 1 November 2007*\]\*.
 - I have not ceased to be a beneficiary under the will under [section 61](../1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976. I chose option B under section 61. I lodged a notice of choice of option under [section 65(2)(c)](../1976/166-matrimonial-property-act-1976.md#DLM441994) in this court on \[*date*\]. A copy is attached and marked “\[*specify*\]”.
 
   |  |
   | --- |
   | \*Select one. |
 
-*Omit paragraphs 12 and 13 when a trustee corporation within the meaning of [section 2](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969 applies for the grant, either alone or jointly with another person.*
+*Omit paragraphs 13 and 14 when a trustee corporation within the meaning of [section 2](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969 applies for the grant, either alone or jointly with another person.*
 
-- (12) *For this paragraph select the statement that applies.*
+- (13) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -23808,7 +24077,7 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 **Statement D**
 
 - No useful purpose would be served by making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 because \[*state why*\].
-- (13) *If you selected statement A for paragraph 12, for this paragraph select the statement that applies, otherwise omit this paragraph.*
+- (14) *If you selected statement A for paragraph 13, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
 **Statement A**
 
@@ -23820,19 +24089,27 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
 
 **Statement B**
 
-- The result of my/our\* inquiries was that I/we\* discovered \[*full names and the relationship of those discovered. In the case of children, also state their ages “being children to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies”*\].
+- The result of my/our\* inquiries was that I/we\* discovered \[*full name(s) and the relationship of those discovered*\].
 
   |  |
   | --- |
   | \*Select one. |
 
-- (14) To the best of my/our\* knowledge, information, and belief, the gross value of the deceased’s estate does not exceed $\[*amount*\].
+- (15) *Include the following paragraph where those discovered are children.*
+
+  The person/Those\* discovered is/are\* aged \[*specify ages*\], being a child/children\* to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (15) I/We\* will faithfully execute the will annexed to the letters of administration in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
+- (16) To the best of my/our\* knowledge, information, and belief, the gross value of the deceased’s estate does not exceed $\[*amount*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (17) I/We\* will faithfully execute the will (including any document/codicil\* changing the will) annexed to the letters of administration in accordance with the law. If the court requires me/us\* to, I/we\* will file in the court and verify by affidavit—
   - (a) an accurate inventory of the deceased’s estate; and
   - (b) an account of the deceased’s estate that—
     - (i) is accurate; and
@@ -23843,17 +24120,21 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | --- |
   | \*Select one. |
 
+- *The words in the brackets should be included only where such a document or codicil exists*.
+
 Severally sworn/affirmed\* by both persons/by all of the persons\* named above at \[*place, date*\]
 
 *or*
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+Before me:
 
 |  |
 | --- |
 | \*Select one. |
+
+\[*print name*\]
 
 (a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
@@ -23861,15 +24142,19 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 2: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817671"></a>
 
 ### PR 3 Affidavit for obtaining grant of administration on intestacy to surviving spouse, civil union partner, or de facto partner
 
 [r 27.4](#DLM1819905)
 
-In the High Court of New Zealand
-
-\[*Name of registry*\] Registry
+*The cover sheet for this form should have the same heading as that set out in [form PR 1](#DLM1817669).*
 
 No: \[*number of proceeding*\]
 
@@ -23881,7 +24166,12 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I knew) died at \[*place, country*\] on or about \[*date*\].
+- (1) The deceased, \[*name as on cover sheet*\], whom I/we\* knew, died at \[*place, country*\] on or about \[*date*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) *For this paragraph select the first of the following statements that applies.*
 
 **Statement A**
@@ -23898,11 +24188,21 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the attached certified copy of the entry in the Register of Deaths at \[*place*\] marked “A”.
+- The deceased is the person named \[*full name*\] in the death certificate/certified copy of the death certificate\* that is attached and marked “A”.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - *If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and knows or know about the deceased’s death personally.*
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) The nearest registry of this court, by the most practicable route, to the place stated in paragraph 3 is \[*name of registry*\].
-- (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will (intestate).
+- (4) The nearest registry\* of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+
+  |  |
+  | --- |
+  | \*If the deceased did not reside in New Zealand when he or she died, [rule 27.10(3) to (6)](#DLM1819912) of the High Court Rules applies. |
+
+- (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
 - (6) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -23912,9 +24212,9 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   - (b) \[*in the case of a surviving spouse or surviving civil union partner*\] by [section 26(1)](../1980/94-family-proceedings-act-1980.md#DLM40256) of the Family Proceedings Act 1980; or
   - (c) \[*in every case*\] by the choice I have made between option A and option B, under [section 61](../1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with [section 65(2)(c)](../1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]. A copy is attached and marked “\[*specify*\]”.
 
-  |  |
-  | --- |
-  | \*Select one. |
+    |  |
+    | --- |
+    | \*Select one. |
 
 |  |  |
 | --- | --- |
@@ -23930,17 +24230,21 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- The deceased was not survived by a husband or wife, or by a civil union partner or by another de facto partner, entitled to succeed on the intestacy.
-
-**Statement C**
-
-- The deceased was also survived by a husband/wife/de facto partner/1 or more other de facto partners\* entitled to succeed on the intestacy, namely: \[*list full name and address of each*\].
+- The deceased was not survived by a husband/wife\*, or by a civil union partner or by another de facto partner, entitled to succeed on the intestacy.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (8) *If you selected statement C for the preceding paragraph, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
+**Statement C**
+
+- The deceased was also survived by a husband/wife/civil union partner/1 or more other de facto partners\* entitled to succeed on the intestacy, namely: \[*list full name(s) and places of residence*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (8) *If you selected statement C for paragraph 7, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
 
 **Statement A**
 
@@ -23952,7 +24256,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement C**
 
-- I attach to this affidavit the consents, marked \[“*specify*”\], of \[*full names*\], survivors of the deceased who are named in the preceding paragraph, granting me letters of administration of the deceased’s estate.
+- I attach to this affidavit the consents, marked “*specify*”, of \[*full names*\], survivors of the deceased who are named in paragraph 7, to letters of administration of the deceased's estate being granted to me.
 - (9) *For this paragraph select the statement that applies.*
 
 **Statement A**
@@ -23960,7 +24264,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 - The deceased was not survived by a child—
   - (a) who was born to the deceased; or
   - (b) who was adopted by the deceased; or
-- *Omit paragraphs (c) and (d) if the deceased was the applicant’s wife or female civil union partner or de facto partner*.
+- *Omit paragraphs (c) and (d) if the deceased was female*.
   - (c) in respect of whom the deceased had admitted paternity; or
   - (d) in respect of whom the deceased was adjudged, before or after his death, to be the father.
 
@@ -23973,14 +24277,14 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 - The deceased was not survived by any other child—
   - (a) who was born to the deceased; or
   - (b) who was adopted by the deceased; or
-- *Omit paragraphs (c) and (d) if the deceased was the applicant’s wife or female civil union partner or de facto partner.*
+- *Omit paragraphs (c) and (d) if the deceased was female*.
   - (c) in respect of whom the deceased had admitted paternity; or
   - (d) in respect of whom the deceased was adjudged, before or after his death, to be the father.
 - (12) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
-- I have made reasonable inquiries for the purposes of the [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653) as to the existence of a parent or child of the deceased (in addition to those already known to me) who could claim an interest in the estate by reason only of that Act. Those inquiries, which included those required by [section 5A(2)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969, consisted of \[*specify*\].
+- I have made reasonable inquiries for the purposes of the [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653) as to the existence of a parent or child of the deceased (in addition to those already known to me) who could claim an interest in the estate by reason only of that Act and the enactments governing the distribution of intestate estates. Those inquiries, which included those required by [section 5A(2)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969, consisted of \[*specify*\].
 
 **Statement B**
 
@@ -24001,9 +24305,16 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- The result of my inquiries was that I discovered \[*full names and relationship of those discovered. In the case of children, in addition, state their ages and add* “*being children to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies*”\].
-- (14) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
-- (15) I will faithfully administer the estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
+- The result of my inquiries was that I discovered \[*full names and relationship of those discovered*\].
+- (14) *Include the following paragraph where those discovered are children*.
+- The person/Those\* discovered is/are\* aged \[*specify ages*\] being a child/children\* to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (15) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
+- (16) I will faithfully administer the estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
   - (a) a true and complete inventory of the deceased’s estate; and
   - (b) a true and complete account of the deceased’s estate—
     - (i) setting out the dates and particulars of all receipts and disbursements; and
@@ -24011,11 +24322,13 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+Before me:
 
 |  |
 | --- |
 | \*Select one. |
+
+\[*print name*\]
 
 (a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
@@ -24023,15 +24336,19 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 3: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817672"></a>
 
 ### PR 4 Affidavit for obtaining grant of administration on intestacy to daughter or son of deceased
 
 [r 27.4](#DLM1819905)
 
-In the High Court of New Zealand
-
-\[*Name of registry*\] Registry
+*The cover sheet for this form should have the same heading as that set out in [form PR 1](#DLM1817669).*
 
 No: \[*number of proceeding*\]
 
@@ -24043,7 +24360,14 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I knew) died at \[*place, country*\] on or about \[*date*\].
+*Note: This form must be appropriately modified if more than 1 daughter or son is applying.*
+
+- (1) The deceased, \[*name as on cover sheet*\], whom I/we\* knew, died at \[*place, country*\] on or about \[*date*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) *For this paragraph select the first of the following statements that applies.*
 
 **Statement A**
@@ -24060,16 +24384,23 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the attached certified copy of the entry in the Register of Deaths at \[*place*\] marked “A”.
-- (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will (intestate).
-- (5) I am a daughter/son\* of the deceased.
+- The deceased is the person named \[*full name*\] in the death certificate/certified copy of the death certificate\* that is attached and marked “A”.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (6) *For this paragraph select the statement that applies.*
+- *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally*.
+- (3) At the time of death the deceased resided at \[*place, country*\].
+- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
+- (6) I am a daughter/son\* of the deceased.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (7) *For this paragraph select the statement that applies. Note: Statements B and C should be appropriately altered if the deceased entered a civil union that was dissolved or affected by court order.*
 
 **Statement A**
 
@@ -24103,25 +24434,33 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   | --- |
   | \*Select one. |
 
-- (7) *For this paragraph select the statement that applies.*
+**Statement E**
+
+- The deceased never married or entered into a civil union and at the time of his/her\* death, he/she\* was not living in a de facto relationship.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (8) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
 - The deceased was not survived by any other child—
   - (a) who was born to the deceased; or
   - (b) who was adopted by the deceased; or
-- *Omit paragraphs (c) and (d) if the deceased was the applicant’s mother.*
+- *Omit paragraphs (c) and (d) if the deceased was female.*
   - (c) in respect of whom the deceased had admitted paternity; or
   - (d) in respect of whom the deceased was adjudged, before or after his death, to be the father.
 
 **Statement B**
 
 - In addition to myself, the deceased was survived by the following children, all of whom, except where otherwise shown, are adult: \[*list full names, places of residence, and occupations of the other children of the deceased and, in the case of a child who is a minor, the age of that child*\].
-- (8) *If you selected statement B for paragraph 7, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
+- (9) *If you selected statement B for paragraph 8, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
 
 **Statement A**
 
-- On \[*date*\], I gave written notice to \[*full names*\], adult children of the deceased who are named in paragraph 7, that I intended to apply to this court for letters of administration of the estate of the deceased. Attached and marked “\[*specify*\]” is a copy/copies\* of that notice/those notices\*).
+- On \[*date*\], I gave written notice to \[*full names*\], adult children of the deceased who are named in paragraph 8, that I intended to apply to this court for letters of administration of the estate of the deceased. Attached and marked “\[*specify*\]” is a copy/copies\* of that notice/those notices\*).
 
   |  |
   | --- |
@@ -24129,8 +24468,8 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- I attach the consents marked “\[*specify*\]” of \[*full names*\], adult children of the deceased who are named in paragraph 7, granting me letters of administration of the deceased’s estate.
-- (9) *For this paragraph select the statement that applies.*
+- I attach to this affidavit the consents, marked “\[*specify*\]” of \[*full names*\], adult children of the deceased who are named in paragraph \[*specify*\], to letters of administration of the deceased's estate being granted to me.
+- (10) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24139,7 +24478,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement B**
 
 - Both in the case of the children of the deceased who are named in paragraph \[*number*\] of this affidavit and in my case, neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
-- (10) *For this paragraph select the statement that applies.*
+- (11) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24147,7 +24486,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- Making the inquiries specified in [section 5A(1)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 would unduly delay the making of a grant of administration because \[*state why*\].
+- Making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 would unduly delay the making of a grant of administration because \[*state why*\].
 
 **Statement C**
 
@@ -24156,7 +24495,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement D**
 
 - No useful purpose would be served by making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 because \[*state why*\].
-- (11) *If you selected statement A for paragraph 10, for this paragraph select the statement that applies, otherwise omit this paragraph.*
+- (12) *If you selected statement A for paragraph 11, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
 **Statement A**
 
@@ -24164,9 +24503,16 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- The result of my inquiries was that I discovered \[*full names and relationship of those discovered. In the case of children, in addition, state their ages, and add* “*being children to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies*”\].
-- (12) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
-- (13) I will faithfully administer the deceased’s estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
+- The result of my inquiries was that I discovered \[*full names and relationship of those discovered*\].
+- (13) *Include the following paragraph where those discovered are children.*
+- The person/Those\* discovered is/are\* aged \[*specify ages*\] being a child/children\* to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (14) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
+- (15) I will faithfully administer the deceased’s estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
   - (a) a true and complete inventory of the deceased’s estate; and
   - (b) a true and complete account of the deceased’s estate—
     - (i) setting out the dates and particulars of all receipts and disbursements; and
@@ -24174,11 +24520,13 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+Before me:
 
 |  |
 | --- |
 | \*Select one. |
+
+\[*print name*\]
 
 (a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
@@ -24186,19 +24534,25 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 4: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817673"></a>
 
 ### PR 5 Affidavit for obtaining grant of administration on intestacy to parent of deceased
 
 [r 27.4](#DLM1819905)
 
-In the High Court of New Zealand
-
-\[*Name of registry*\] Registry
+*The cover sheet for this form should have the same heading as that set out in [form PR 1](#DLM1817669).*
 
 No: \[*number of proceeding*\]
 
 In the estate of \[*full name, place, occupation*\] (deceased)
+
+*This form must be appropriately modified if more than 1 parent is applying.*
 
 I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely affirm\*—
 
@@ -24206,7 +24560,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I knew) died at \[*place, country*\] on or about \[*date*\].
+- (1) The deceased, \[*name as on cover sheet*\], whom I knew, died at \[*place, country*\] on or about \[*date*\].
 - (2) *For this paragraph select the first of the following statements that applies.*
 
 **Statement A**
@@ -24223,32 +24577,20 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the attached certified copy of the entry in the Register of Deaths at \[*place*\] marked “A”.
+- The deceased is the person named \[*full name*\] in the attached certified copy of the death certificate at \[*place*\] marked “A”.
+
+  *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally*.
+
 - (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will (intestate).
-
-**Statement B**
-
-- I have made full inquiries and searches for a will made by the deceased. The deceased left a will but there is an intestacy as to \[*specify beneficial interest in the real or personal property of the deceased*\].
-
-**Statement C**
-
-- I believe that the deceased died wholly intestate.
-
-**Statement D**
-
-- I believe that the deceased died intestate as to \[*specify beneficial interest in the real or personal property of the deceased*\].
-- (5) I am the deceased’s father/mother\*.
+- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
+- (6) I am the deceased’s father/mother\*.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (6) *For this paragraph select the statement that applies.*
+- (7) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24256,7 +24598,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- I attach to this affidavit a copy of the order/decree absolute\* marked “\[*specify*\]”, dissolving the marriage of my son/daughter\*, the deceased. He/She\* did not subsequently marry or enter into a civil union, and, at the time of his/her\* death, he/she\* was not living in a de facto relationship.
+- I attach to this affidavit a copy of the order/decree absolute\* marked “\[*specify*\]”, dissolving the marriage/civil union\*of my son/daughter\*, the deceased. He/She\* did not subsequently marry or enter into a civil union, and, at the time of his/her\* death, he/she\* was not living in a de facto relationship.
 
   |  |
   | --- |
@@ -24278,11 +24620,11 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   | --- |
   | \*Select one. |
 
-- (7) *For this paragraph select the statement that applies.*
+- (8) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
-- I attach the consent marked “\[*specify*\]”, of \[*full name*\], the father/mother\* of the deceased, granting me letters of administration of the deceased’s estate.
+- I attach to this affidavit the consent marked “\[*specify*\]” of \[*full name*\], the father/mother\* of the deceased, to letters of administration of the deceased's estate being granted to me.
 
   |  |
   | --- |
@@ -24304,18 +24646,18 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   | --- |
   | \*Select one. |
 
-- (8) The deceased was not survived by a child—
+- (9) The deceased was not survived by a child—
   - (a) who was born to the deceased; or
   - (b) who was adopted by the deceased; or
-- *Omit paragraphs (c) and (d) if the deceased was a daughter of the applicant.*
+- *Omit paragraphs (c) and (d) if the deceased was female*.
   - (c) in respect of whom the deceased had admitted paternity; or
   - (d) in respect of whom the deceased was adjudged, before or after his death, to be the father.
-- (9) The deceased was not survived by any grandchild—
+- (10) The deceased was not survived by any grandchild—
   - (a) who was born to a child of the deceased; or
   - (b) who was adopted by a child of the deceased; or
   - (c) in respect of whom a son of the deceased had admitted paternity; or
   - (d) in respect of whom a son of the deceased was adjudged, before or after the death of the child of the deceased, to be the father.
-- (10) *For this paragraph select the statement that applies.*
+- (11) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24323,7 +24665,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- Making the inquiries specified in [section 5A(1)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 would unduly delay the making of a grant of administration because \[*state why*\].
+- Making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 would unduly delay the making of a grant of administration because \[*state why*\].
 
 **Statement C**
 
@@ -24332,7 +24674,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement D**
 
 - No useful purpose would be served by making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 because \[*state why*\].
-- (11) *If you selected statement A for paragraph 10, for this paragraph select the statement that applies, otherwise omit this paragraph.*
+- (12) *If you selected statement A for paragraph 11, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
 **Statement A**
 
@@ -24340,9 +24682,16 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- The result of my inquiries was that I discovered \[*full names and relationship of those discovered. In the case of children, in addition, state their ages, and add “being children to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies”*\].
-- (12) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
-- (13) I will faithfully administer the deceased’s estate in accordance with the law, and will, when required by the court, file in the court and verify by affidavit—
+- The result of my inquiries was that I discovered \[*full names and relationship of those discovered.*\].
+- (13) *Include the following paragraph where those discovered are children.*
+- The person/Those\* discovered is/are\* aged \[*specify ages*\], being a child/children\* to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (14) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
+- (15) I will faithfully administer the deceased’s estate in accordance with the law, and will, when required by the court, file in the court and verify by affidavit—
   - (a) a true and complete inventory of the deceased’s estate; and
   - (b) a true and complete account of the deceased’s estate—
     - (i) setting out the dates and particulars of all receipts and disbursements; and
@@ -24350,11 +24699,13 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+Before me:
 
 |  |
 | --- |
 | \*Select one. |
+
+\[*print name*\]
 
 (a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
@@ -24362,19 +24713,25 @@ Before me: \[*name, signature*\]
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 5: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817674"></a>
 
 ### PR 6 Affidavit for obtaining grant of administration on intestacy to brother or sister of deceased
 
 [r 27.4](#DLM1819905)
 
-In the High Court of New Zealand
-
-\[*Name of registry*\] Registry
+*The cover sheet for this form should have the same heading as that set out in [form PR 1](#DLM1817669).*
 
 No: \[*number of proceeding*\]
 
 In the estate of \[*full name, place, occupation*\] (deceased)
+
+*This form must be appropriately altered if more than 1 brother or sister is applying.*
 
 I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely affirm\*—
 
@@ -24382,7 +24739,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 | --- |
 | \*Select one. |
 
-- (1) The deceased (whom I knew) died at \[*place, country*\] on or about \[*date*\].
+- (1) The deceased, \[*name as on cover sheet*\], whom I knew, died at \[*place, country*\] on or about \[*date*\].
 - (2) *For this paragraph select the first of the following statements that applies.*
 
 **Statement A**
@@ -24399,32 +24756,23 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement D**
 
-- The deceased is the person named \[*full name*\] in the attached certified copy of the entry in the Register of Deaths at \[*place*\] marked “A”.
-- (3) At the time of death the deceased resided at \[*place, country*\].
-- (4) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will (intestate).
-
-**Statement B**
-
-- I have made full inquiries and searches for a will made by the deceased. The deceased left a will but there is an intestacy as to \[*specify beneficial interest in the real or personal property of the deceased*\].
-
-**Statement C**
-
-- I believe that the deceased died wholly intestate.
-
-**Statement D**
-
-- I believe that the deceased died intestate as to \[*specify beneficial interest in the real or personal property of the deceased*\].
-- (5) I am a brother/sister\* of the deceased.
+- The deceased is the person named \[*full name*\] in the death certificate/certified copy of the death certificate\* attached and marked “A”.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (6) *For this paragraph select the statement that applies.*
+- *If the applicant or applicants for the grant do not know about the deceased's death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased and know(s) about the deceased's death personally.*
+- (3) At the time of death the deceased resided at \[*place, country*\].
+- (4) The nearest registry of this court to the place stated in paragraph 3, by the most practicable route, is \[*name of registry*\].
+- (5) I have made full inquiries and searches for a will made by the deceased. I am satisfied that the deceased died without leaving a will and was wholly intestate.
+- (6) I am a brother/sister\* of the deceased.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (7) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24432,7 +24780,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- I attach to this affidavit a copy of the order/decree absolute\* marked “\[*specify*\]”, dissolving the marriage of my brother/sister\*, the deceased. He/She\* did not subsequently marry or enter into a civil union, and at the time of his/her\* death he/she\* was not living in a de facto relationship.
+- I attach to this affidavit a copy of the order/decree absolute\* marked “\[*specify*\]”, dissolving the marriage/civil union\* of my brother/sister\*, the deceased. He/She\* did not subsequently marry or enter into a civil union, and at the time of his/her\* death he/she\* was not living in a de facto relationship.
 
 **Statement C**
 
@@ -24446,19 +24794,19 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
   | --- |
   | \*Select one. |
 
-- (7) The deceased was not survived by a parent.
-- (8) The deceased was not survived by any child—
+- (8) The deceased was not survived by a parent.
+- (9) The deceased was not survived by any child—
   - (a) who was born to the deceased; or
   - (b) who was adopted by the deceased; or
-- *Omit paragraphs (c) and (d) if the deceased was a sister of the applicant.*
+- *Omit paragraphs (c) and (d) if the deceased was female*.
   - (c) in respect of whom the deceased had admitted paternity; or
   - (d) in respect of whom the deceased was adjudged, before or after his death, to be the father.
-- (9) The deceased was not survived by any grandchild—
+- (10) The deceased was not survived by any grandchild—
   - (a) who was born to a child of the deceased; or
   - (b) who was adopted by a child of the deceased; or
   - (c) in respect of whom a son of the deceased had admitted paternity; or
   - (d) in respect of whom a son of the deceased was adjudged, before or after the death of the child of the deceased, to be the father.
-- (10) *For this paragraph select the statement that applies.*
+- (11) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24467,16 +24815,16 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement B**
 
 - In addition to myself, the deceased was survived by the following brothers and sisters, all of whom, except where otherwise shown, are adult: \[*list full names, places of residence, and occupations of the other brothers and sisters of the deceased and, in the case of any brother or sister who is a minor, the age of that brother or sister*\].
-- (11) *If you selected statement B for paragraph 10, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
+- (12) *If you selected statement B for paragraph 11, for this paragraph select the statement(s) that apply, otherwise omit this paragraph.*
 
 **Statement A**
 
-- On \[*date*\], I gave written notice to \[*full names*\], adult brothers and sisters of the deceased who are named in paragraph 10, that I intended to apply to this court for letters of administration of the deceased’s estate. Attached and marked “\[*specify*\]” is a copy of that notice.
+- On \[*date*\], I gave written notice to \[*full names*\], adult brothers and sisters of the deceased who are named in paragraph 11, that I intended to apply to this court for letters of administration of the deceased’s estate. Attached and marked “\[*specify*\]” is a copy of that notice.
 
 **Statement B**
 
-- I attach to this affidavit the consents, marked “\[*specify*\]”, of \[*full names*\], adult brothers and sisters of the deceased who are named in paragraph 10, granting me letters of administration of the deceased’s estate.
-- (12) *For this paragraph select the statement that applies.*
+- I attach to this affidavit the consents, marked “\[*specify*\]”, of \[*full names*\], adult brothers and sisters of the deceased who are named in paragraph 11, granting me letters of administration of the deceased’s estate.
+- (13) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24485,7 +24833,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement B**
 
 - Both in the case of the brothers and sisters of the deceased who are named in paragraph 11 of this affidavit and in my case, neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
-- (13) *For this paragraph select the statement that applies.*
+- (14) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
@@ -24502,7 +24850,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 **Statement D**
 
 - No useful purpose would be served by making the inquiries specified in [section 5A(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390679) of the Status of Children Act 1969 because \[*state why*\].
-- (14) *If you selected statement A for paragraph 13, for this paragraph select the statement that applies, otherwise omit this paragraph.*
+- (15) *If you selected statement A for paragraph 14, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
 **Statement A**
 
@@ -24510,9 +24858,16 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement B**
 
-- The result of my inquiries was that I discovered \[*full names and relationship of those discovered. In the case of children, in addition, state their ages, and add “being children to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies”*\].
-- (15) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
-- (16) I will faithfully administer the deceased’s estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
+- The result of my inquiries was that I discovered \[*full names and relationship of those discovered.*\].
+- (16) *Include the following paragraph where those discovered are children.*
+- The person/Those\* discovered are\* \[*specify ages*\], being a child/children\* to whom neither [section 16(2)(d)](../1955/93-adoption-act-1955.md#DLM293189) of the Adoption Act 1955 nor [section 4](../1969/18-status-of-children-act-1969.md#DLM390672) of the Status of Children Act 1969 is relevant or applies.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (17) To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $\[*amount*\].
+- (18) I will faithfully administer the deceased’s estate in accordance with the law, and will, if required by the court, file in the court and verify by affidavit—
   - (a) a true and complete inventory of the deceased’s estate; and
   - (b) a true and complete account of the deceased’s estate—
     - (i) setting out the dates and particulars of all receipts and disbursements; and
@@ -24520,17 +24875,25 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 Sworn/Affirmed\* at \[*place, date*\]
 
-Before me: \[*name, signature*\]
+Before me:
 
 |  |
 | --- |
 | \*Select one. |
+
+\[*print name*\]
 
 (a solicitor of the High Court of New Zealand *or* Registrar/Deputy Registrar\* of the High Court/District Court\* *or* Justice of the Peace)
 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form PR 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817675"></a>
 
@@ -24544,47 +24907,57 @@ In the High Court of New Zealand
 
 No: \[*number of proceeding*\]
 
-In the estate of \[*full name, place, occupation*\] (deceased)
+In the estate of \[*name, place of residence, occupation*\] (deceased)
 
-- (1) The deceased \[*full name*\] died at \[*place*\] on or about the \[*date*\], leaving a will. A copy is attached.
-- (2) *For this paragraph select the statement that applies*.
+- (1) *For this paragraph select the statement that applies*.
 
 **Statement A**
 
-- The will was proved before the Honourable Justice \[*name*\] in chambers at \[*place*\], and probate of the will was granted this day.
+- The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] leaving a will. A copy is attached.
 
 **Statement B**
 
-- The will was proved before Registrar \[*name*\] in chambers at \[*place*\]/before Senior Deputy Registrar \[*name*\] in chambers at Auckland\* acting under [rule 7.14](#DLM1818871) of the High Court Rules, and probate of the will was granted this day.
+- The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] leaving a will and \[*specify number*\] document(s)/codicil(s)\* changing the will. Copies are attached.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (3) This probate document appoints \[*full name, place of residence, and occupation of executor or each executor*\], the executor/executors\* named in the will, \[*state basis for grant as specified in the application*\], as the administrator/administrators\* of the deceased’s estate.
+- (2) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The will was proved before the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will was granted today.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (4) *Omit this paragraph if it does not apply.*
-- The court reserves the power to grant probate to \[*full name(s)*\], the other executor/executors\* named in the will, if they appear before this court and apply.
+**Statement B**
+
+- The will and \[*specify number*\] document(s)/codicil(s)\* changing the will were proved before the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules and probate of the will and \[*specify number*\] document(s)/codicils\* changing the will was granted today.
 
   |  |
   | --- |
   | \*Select one. |
+
+- (3) This probate document appoints \[*full name(s), place(s) of residence, occupation(s)*\], the executor/executors\* \[*or state basis for the grant as stated in paragraph 2 of the application*\] named in the will/document/codicil that changed the will as the administrator/administrators\* of the deceased's estate.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) \[*Specify any other order made as part of the grant*\].
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form PR 7: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
-Sealed: \[*date*\]
+</details>
 
 <a id="DLM1817676"></a>
 
@@ -24598,46 +24971,85 @@ In the High Court of New Zealand
 
 No: \[*number of proceeding*\]
 
-In the estate of \[*full name, place, occupation*\] (deceased)
+In the estate of \[*name, place of residence, occupation*\] (deceased)
 
-###### **To** \[*full name, place of residence, occupation*\]
+###### **To** \[*full name, place of residence, occupation*\] the \[*state basis for entitlement to grant as specified in [rule 27.26](#DLM1819929) that allowed grant of administration*\]
 
-\[*State basis for entitlement to grant as specified in [rule 27.26](#DLM1819929) that allowed grant of administration.*\]
+- (1) *For this paragraph select the statement that applies*.
 
-- (1) The deceased died at \[*place*\] on or about \[*date*\], leaving a will. A copy is attached.
+**Statement A**
+
+- The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] leaving a will. A copy is attached.
+
+  |  |
+  | --- |
+  | \*Select one. |
+  |  |
+
+**Statement B**
+
+- The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] leaving a will and \[*specify number if more than 1*\] document(s)/codicil(s)\* changing the will. Copies are attached.
+
+  |  |
+  | --- |
+  | \*Select one. |
+  |  |
+
 - (2) *For this paragraph select the statement that applies.*
 
 **Statement A**
 
-- The will was proved before the Honourable Justice \[*name*\] in chambers at \[*place*\], and letters of administration with the will annexed was granted this day.
+- The will was proved before the Registrar/Senior Deputy Registrar in chambers at \[*place*\] acting under rule [27.14](#DLM1819916) of the High Court Rules and letters of administration with the will annexed was granted today.
+
+  |  |
+  | --- |
+  | \*Select one. |
+  |  |
 
 **Statement B**
 
-- The will was proved before Registrar \[*name*\] in chambers at \[*place*\]/before Senior Deputy Registrar \[*name*\] in chambers at Auckland\* acting under [rule 27.14](#DLM1819916) of the High Court Rules, and letters of administration with the will annexed was granted this day.
+- The will and \[*specify number*\] document(s)/codicil(s) changing the will were proved before the Registrar/Senior Deputy Registrar in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules, and letters of administration with the will and \[*specify number*\] document(s)/codicils\* changing the will annexed was granted today.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (3) The circumstance in [rule 27.26(1) to (3)](#DLM1819929) of the High Court Rules that allowed the grant of administration was \[*specify*\].
+- (3) The circumstance in [rule 27.25(1) to (3)](#DLM1819928) of the High Court Rules allowing the grant of administration was \[*specify*\].
 - (4) These letters of administration authorise you—
   - (a) to administer the deceased’s estate; and
   - (b) to demand and recover whatever debts may belong to the deceased’s estate; and
   - (c) to pay whatever debts the deceased owed; and
-  - (d) to pay the legacies contained in the will to the extent that the estate allows.
-- (5) You are appointed as the administrator with the will annexed of all of the deceased’s estate.
+  - (d) to pay the legacies contained in the will and \[*specify number*\] document(s)/codicil(s)\* changing the will to the extent the estate allows.
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+- (5) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- You are appointed as the administrator with the will annexed of all of the deceased's estate.
+
+**Statement B**
+
+- You are appointed as the administrator with the will and \[*specify number*\] document(s)/codicil(s)\* changing the will annexed of all of the deceased's estate.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+\[*Specify any other order made as part of the grant*.\]
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form PR 8: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
-Sealed: \[*date*\]
+</details>
 
 <a id="DLM1817677"></a>
 
@@ -24651,25 +25063,17 @@ In the High Court of New Zealand
 
 No: \[*number of proceeding*\]
 
-In the estate of \[*full name, place, occupation*\] (deceased)
+In the estate of \[*full name, place of residence, occupation*\] (deceased)
 
-###### **To** \[*full name*\], \[*relationship to deceased, eg, widow, de facto partner*\] of \[*full name*\] (deceased)
+**To** \[*full name, place of residence, occupation*\] \[*state basis for entitlement to grant as specified in [rule 27.35(4)](#DLM1819943) that gives right to apply for administration, that is, the relationship to the deceased*\] .
 
-- (1) The deceased, \[*name*\], died without leaving a will (intestate) on or about \[*date*\].
-- (2) You are authorised by these letters of administration—
-  - (a) to administer the deceased’s estate; and
-  - (b) to demand and recover whatever debts may belong to the deceased’s estate; and
+- (1) The deceased, \[*full name*\], died at \[*place, country*\] on or about \[*date*\] without leaving a will.
+- (2) These letters of administration authorise you—
+  - (a) to administer the deceased's estate; and
+  - (b) to demand and recover whatever debts may belong to the deceased's estate; and
   - (c) to pay whatever debts the deceased owed, so far as the estate extends.
-- (3) You are appointed as the administrator of all of the deceased’s estate.
-- (4) *For this paragraph select the statement that applies.*
-
-**Statement A**
-
-- This grant was made this day by the Honourable Justice \[*name*\] in chambers at \[*place*\].
-
-**Statement B**
-
-- This grant was made this day by Registrar \[*name*\] in chambers at \[*place*\]/by Senior Deputy Registrar \[*name*\] in chambers at Auckland\* acting under [rule 27.14](#DLM1819916) of the High Court Rules.
+- (3) You are appointed as the administrator of all of the deceased's estate.
+- (4) This grant was made today by the Registrar/Senior Deputy Registrar\* in chambers at \[*place*\] acting under [rule 27.14](#DLM1819916) of the High Court Rules.
 
   |  |
   | --- |
@@ -24677,15 +25081,13 @@ In the estate of \[*full name, place, occupation*\] (deceased)
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form PR 9: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
-Sealed: \[*date*\]
+</details>
 
 <a id="DLM1817678"></a>
 
@@ -24963,15 +25365,24 @@ This notice of proceeding must be served within 12 months after the date of the 
 
 ###### Directions for entering appearance
 
-- (1) You may enter an appearance either personally (if acting without a solicitor) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at that registry. You may obtain the appropriate form at any registry of the High Court.
+- (1) You may enter an appearance either personally (if acting without a solicitor) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at that registry.
 - (2) If the last day for entering your appearance falls on a Saturday, Sunday, or court holiday, you may file the memorandum of appearance on the next working day following that Saturday, Sunday, or holiday.
 - (3) *Omit this paragraph if it conflicts with a direction by the court.*
 
   In calculating the time for filing the memorandum, you must disregard the period that commences with 25 December and ends with 15 January.
 
+*You must endorse the notice of proceeding before it is issued. The endorsement must contain a concise statement of the nature of the claim, the relief or remedy required, and the amount claimed (if any). In the case of a proceeding in rem add:* The plaintiff claims against the \[*name of ship or describe property*\] under sections \[*specify*\] of the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612).
+
 ###### Statement of defence
 
 A defendant who intends to defend an action must file or serve a statement of defence within 20 working days after the day on which the statement of claim was served on that defendant, unless the court or a Judge gives leave to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 2: amended, on 1 January 2011, by [rule 32(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form AD 2: amended, on 1 January 2011, by [rule 32(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817683"></a>
 
@@ -25046,12 +25457,21 @@ This notice of proceeding must be served within 12 months after the date of the 
 
 ###### Directions for entering appearance
 
-- (1) You may enter an appearance either personally (if suing in person) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at the registry. You may obtain the appropriate form at any registry of the High Court.
+- (1) You may enter an appearance either personally (if suing in person) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at the registry.
 - (2) The appearance must state the name and correct address of the party appearing and the capacity in which that party appears, whether as owner or part-owner or otherwise, and must also state the port of registry or port to which the ship belongs. Those statements are prima facie evidence of the matters stated in them.
 - (3) If the last day for entering your appearance falls on a Saturday, Sunday, or court holiday, you may file the memorandum of appearance on the next working day following that Saturday, Sunday, or holiday.
 - (4) *Omit this paragraph if it conflicts with a direction by the court.*
 
   In calculating the time for filing the memorandum, you must disregard the period that commences with 25 December and ends with 15 January.
+
+*You must endorse the notice of proceeding before it is issued. The endorsement must contain a concise statement of the nature of the claim, the relief or remedy required, and the amount claimed (if any). In the case of a proceeding in rem add:* The plaintiff claims against the \[*name of ship or describe property*\] under sections \[*specify*\] of the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 4: amended, on 1 January 2011, by [rule 32(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form AD 4: amended, on 1 January 2011, by [rule 32(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817685"></a>
 
@@ -25098,14 +25518,14 @@ This notice of proceeding must be served within 12 months after the date of the 
 
 ###### Directions for entering appearance
 
-- (1) You may enter an appearance either personally (if suing in person) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at the registry. You may obtain the appropriate form at any registry of the High Court.
+- (1) You may enter an appearance either personally (if suing in person) or by a solicitor at the registry of the court mentioned in the notice of proceeding, by either filing a memorandum of appearance (in duplicate) in that registry or by posting the memorandum (in duplicate) to the Registrar at the registry.
 - (2) The appearance must state the name and correct address of the party appearing and the capacity in which that party appears, whether as owner or part-owner or otherwise, and must also state the port of registry or port to which the ship belongs. Those statements are prima facie evidence of the matters stated in them.
 - (3) If the last day for entering your appearance falls on a Saturday, Sunday, or court holiday, you may file the memorandum of appearance on the next working day following that Saturday, Sunday, or holiday.
 - (4) *Omit this paragraph if it conflicts with a direction by the court.*
 
   In calculating the time for filing the memorandum, you must disregard the period that commences with 25 December and ends with 15 January.
 
-###### You must endorse the notice of proceeding before it is issued.
+*You must endorse the notice of proceeding before it is issued. The endorsement must contain a concise statement of the nature of the claim, the relief or remedy required, and the amount claimed (if any). In the case of a proceeding in rem add:* The plaintiff claims against the \[*name of ship or describe property*\] under sections \[*specify*\] of the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612).
 
 The plaintiff claims against the \[*name of ship or describe property*\] under sections \[*specify*\] of the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612) \[*summary of claim and amount*\].
 
@@ -25116,6 +25536,14 @@ The plaintiff claims against the second defendant \[*summary of claim and amount
 ###### Statement of defence
 
 A defendant who intends to defend an action must file or serve a statement of defence within 20 working days after the day on which the statement of claim was served on that defendant, unless the court or a Judge gives leave to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 5: amended, on 1 January 2011, by [rule 32(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form AD 5: amended, on 1 January 2011, by [rule 32(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form AD 5: amended, on 1 January 2011, by [rule 32(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329056) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817686"></a>
 
@@ -25298,7 +25726,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 10: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817691"></a>
 
@@ -25333,7 +25765,11 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 11: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817692"></a>
 
@@ -25361,11 +25797,15 @@ Signature:
 | --- |
 | \*Select one. |
 
-Sealed: \[*date*\]\*
-
 |  |
 | --- |
 | \*Omit if this release is not under an order of the court. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form AD 12: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817693"></a>
 
@@ -25594,7 +26034,7 @@ and
 
 ###### This document notifies you that—
 
-- (1) The plaintiff seeks leave to appeal from an award dated \[*date*\] made by \[*arbitral tribunal name(s)*\].
+- (1) On \[*date*\] at \[*time*\], or as soon after that as the applicant may be heard, \[*name of party seeking leave*\] will seek leave to appeal from an award dated \[*date*\] made by \[*arbitral tribunal name(s)*\].
 - (2) The question/questions\* of law arising out of the award is/are\* as follows: \[*specify precise form of question(s) of law alleged to arise, numbered if more than 1*\].
 
   |  |
@@ -25640,6 +26080,12 @@ You can oppose this application within 10 working days after the day on which yo
 ###### What can happen if I do not file and serve notice of opposition?
 
 If you do not file and serve a notice of opposition, the court may proceed to determine this application in your absence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form Arb 2: amended, on 1 January 2011, by [rule 33](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329057) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817900"></a>
 
@@ -25932,23 +26378,20 @@ Before me: \[*name, signature*\]
 
 [r 31.9(6)](#DLM1820014)
 
-**This document notifies you that—**
+###### This document notifies you that—
 
-- (1) On \[*date*\] an application for putting \[*full name of company*\] into liquidation was filed in the High Court at \[*place*\]. The application is to be heard by the High Court at \[*place, date, time*\].
+- (1) On \[*date*\], an application for putting \[*full name of company*\] into liquidation was filed in the High Court at \[*place*\]. Its reference number is \[*court file number*\]. The application is to be heard by the High Court at \[*place, date, time*\].
 - (2) A person, other than the defendant company, who wants to appear at the hearing of the application must file an appearance not later than the second working day before that day.
-- (3) The plaintiff is \[*full name*\], whose address for service is \[*address*\].
-
-**Note**: You may obtain further information from the registry of the court or from the plaintiff or the plaintiff’s solicitor.
+- (3) The statement of claim and the verifying affidavit may be inspected at the registry of the court or at the plaintiff's address for service.
+- (4) The plaintiff is \[*full name*\], whose address for service is \[*address*\]. The plaintiff's solicitor is \[*name*\], whose address is \[*address*\].
 
 Date:
 
-Signature:
+<details><summary>Amendment history</summary>
 
-(plaintiff/solicitor for plaintiff\*)
+- Schedule 2 Schedule 1 form C 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
-|  |
-| --- |
-| \*Select one. |
+</details>
 
 <a id="DLM1817907"></a>
 
@@ -26045,8 +26488,6 @@ Before me: \[*name, signature*\]
   | --- |
   | \*Select one. |
 
-- (4) I served the documents on the defendant company at \[*place*\] in New Zealand by \[*specify method by which service was effected*\].
-
 Date:
 
 Signature:
@@ -26056,6 +26497,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form C 9: amended, on 1 January 2011, by [rule 34](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329058) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817910"></a>
 
@@ -26123,32 +26570,32 @@ Signature:
 
 [r 31.31(1)](#DLM1820038)
 
-**This document notifies you that—**
+**This document notifies you that**—
 
-- (1) The application made by the plaintiff \[*name*\] was determined by the Honourable Justice/Associate Judge\* \[*name*\] on \[*date*\].
+- (1) The application made by the plaintiff \[*name*\] was determined by the Honourable Justice/Associate Judge\* \[*name*\] on \[*date, time*\].
 
   |  |
   | --- |
   | \*Select one. |
 
 - (2) This court orders that the defendant company be put into liquidation by the court under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and appoints \[*full name of liquidator*\] as liquidator.
-- (3) It also orders that the cost of $\[*amount*\] of the application be taxed and paid out of the assets of the defendant company.
+- (3) It also orders that the cost of $\[*amount*\] of the application be paid out of the assets of the defendant company.
 - (4) Before making this order, the court—
   - (a) heard \[*name of counsel*\] for the plaintiff, and \[*name of counsel*\] for \[*description of other party or person*\]; and
   - (b) read the statement of claim and the affidavit of \[*full name*\] verifying the allegations in the statement of claim; and
-  - (c) sighted the advertisements for the statement of claim published in \[*specify the date on which the advertisement appeared in the New Zealand Gazette, and name and date of issue of any other newspapers containing an advertisement for the statement of claim*\]; and
+  - (c) sighted the advertisements for the statement of claim published in \[*specify date on which the advertisement appeared in the New Zealand Gazette, and name and date of issue of any other newspapers containing an advertisement for the statement of claim*\]; and
   - (d) *Omit this paragraph if it does not apply.*
-  - \[*Specify any other evidence.*\]
+  - \[*Specify any other evidence*.\]
 
 Date:
 
-Signature:
+Deputy Registrar
 
-(Registrar/Deputy Registrar\*)
+<details><summary>Amendment history</summary>
 
-|  |
-| --- |
-| \*Select one. |
+- Schedule 2 Schedule 1 form C 12: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817913"></a>
 
@@ -26373,11 +26820,16 @@ Signature:
   - (c) you must satisfy the High Court that you have a counterclaim, set-off, or cross-demand against the judgment creditor—
     - (i) that equals or exceeds the amount claimed by the judgment creditor; and
     - (ii) that you could not put forward in the action or proceeding in which the judgment or order was obtained.
-- (2) The judgment creditor also claims costs against you of $\[*amount*\], which includes a fee for filing a request for this notice of $\[*amount*\] and a fee of $150 for serving this notice.
+- (2) The judgment creditor also claims costs against you of $\[*amount*\], which includes a fee of $150 for serving this notice.
+- (3) A certified copy of the judgment or order on which this bankruptcy notice is based is attached.
+
+Date:
+
+(Deputy Registrar)
 
 ###### Notes
 
-Please carefully read the following information.
+*Please carefully read the following information.*
 
 ###### Consequences of not complying with notice
 
@@ -26406,7 +26858,15 @@ This notice is issued by \[*name and address of judgment creditor*\] in person b
 | --- |
 | \*Select one. |
 
-**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM1817932) of the High Court Rules and the time allocation were the time allocation for item 18 and band B specified in [Schedule 3](#DLM1817936) of the High Court Rules.
+**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM1817932) of the High Court Rules and the time allocation were the time allocation for item 17 and band B specified in [Schedule 3](#DLM1817936) of the High Court Rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817919"></a>
 
@@ -26977,6 +27437,67 @@ Signature:
 | --- |
 | \*Select one. |
 
+<a id="DLM3483496"></a>
+
+### B 16 Order adjudicating debtor bankrupt
+
+[r 24.11](#DLM1819707)
+
+Before the Honourable Justice/Associate Judge\* \[*name*\]
+
+Date
+
+Time
+
+|  |
+| --- |
+| \*Select one. |
+
+On the application of \[*name, place of residence, occupation*\], a creditor of the debtor, the court orders that \[*full name, residential address, occupation*\] be adjudicated bankrupt and that the creditor be allowed costs and disbursements of $\[*amount*\].
+
+Date:
+
+Deputy Registrar
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form B 16: added, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
+<a id="DLM3485800"></a>
+
+### B 17 Appointment of Official Assignee as receiver and manager
+
+[r 24.24](#DLM1819721)
+
+Before the Honourable Justice/Associate Judge\* \[*name*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+On the application of \[*name, place of residence, occupation*\], a creditor of the debtor, the court orders that the Official Assignee be appointed as receiver and manager of all/the following part\* of the debtor's property†.
+
+|  |
+| --- |
+| \*Select one. |
+| †If part only, specify that part precisely. |
+
+Date:
+
+Deputy Registrar
+
+###### Note
+
+*Three copies of this order must be filed in the court immediately after the making of the order.*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form B 17: added, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
+
 <a id="DLM1817932"></a>
 
 ## Schedule 2 Appropriate daily recovery rates
@@ -27062,10 +27583,10 @@ Signature:
 | 9 | Appearance at hearing: |  |  |  |
 | 9.1 | For sole or principal counsel | Appearance in court measured in half days |  |  |
 | 9.2 | Second and subsequent counsel if allowed by court | 50% of allowance for principal counsel |  |  |
-| 10 | Execution of judgment or order: |  |  |  |
+| 10 | Enforcement of judgment or order: |  |  |  |
 | 10.1 | Charging order without application | 0.3 | 0.3 | 1 |
 | 10.2 | Charging order with application, including any unopposed order | 0.5 | 0.5 | 1.4 |
-| 10.3 | Writ of sale | 0.5 | 0.5 | 0.7 |
+| 10.3 | Sale order | 0.5 | 0.5 | 0.7 |
 | 10.4 | Other execution process | 0.5 | 0.5 | 0.7 |
 | 11 | Other steps in the proceeding not specifically mentioned | As allowed by court |  |  |
 | 12 | Commencement of appeal or review (including assessing original decision, noting appealable or reviewable points, and filing and serving notice of appeal and points of appeal or notice of application) | 0.2 | 0.5 | 1.5 |
@@ -27108,6 +27629,13 @@ Signature:
 |  |
 | --- |
 | \*In items 25 to 30,<br>specified originating application<br>means an originating application that is made to the court under any of the following provisions:<br>- (a) [sections 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:<br>- (b) [section 290](../1993/105-companies-act-1993.md#DLM321971) of the Companies Act 1993. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 January 2011, by [rule 36(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329061) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 3: amended, on 1 January 2011, by [rule 36(3)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329061) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+
+</details>
 
 <a id="DLM1817947"></a>
 
@@ -27699,6 +28227,16 @@ The purpose of this Act is to—
 - (c) provide for the electronic filing of court documents:
 - (d) enable judgment creditors to attach salaries, wages, and benefits of judgment debtors.
 
+## Part 1 Amendments to principal Act
+
+<a id="DLM3502601"></a>
+
+#### 8 New Schedule 2 substituted
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Despite subsection (1), Part 15 and forms 83 to 88 of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under section 51C.
+
 ## Part 2 Transitional provisions and consequential amendments
 
 <a id="DLM1820102"></a>
@@ -27902,11 +28440,61 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 22 April 2010.
 
+**High Court Amendment Rules (No 2) 2010**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 1st day of November 2010
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+**Rules**
+
+<a id="DLM3502603"></a>
+
+#### 1 Title
+
+These rules are the [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016).
+
+<a id="DLM3502604"></a>
+
+#### 2 Commencement
+
+(1) These rules (other than Part 5 and Part 6) come into force on 1 January 2011.
+
+(2) Part 5 comes into force on the date when the Unit Titles Act 2010 comes into force.
+
+(3) Part 6 comes into force on 2 December 2010.
+
+<a id="DLM3502611"></a>
+
+#### 3 Principal rules amended
+
+These rules amend the High Court Rules set out in Schedule 2 of the Judicature Act 1908.
+
+<a id="DLM3502616"></a>
+
+## Part 2 Constituency election petitions
+
+<a id="DLM3502617"></a>
+
+#### 14 Revocation of constituency election petition rules
+
+Part 15 and forms 83 to 88 of the High Court Rules (relating to constituency election petitions), which continued in force under section 8(2) of the Judicature (High Court Rules) Amendment Act 2008 despite the enactment of the Constituency Election Petition Rules 2008 superseding those provisions, are revoked as from 1 February 2009.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 4 November 2010.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 2 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
