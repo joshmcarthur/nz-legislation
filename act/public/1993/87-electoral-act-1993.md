@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 17 August 1993
 
@@ -23,7 +23,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the Ministry of Justice.
 
-An Act to reform the electoral system and to provide, in particular, if the proposal for the introduction of the mixed member proportional system is carried at the referendum held under the [Electoral Referendum Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/86-electoral-referendum-act-1993.md),—
+An Act to reform the electoral system and to provide, in particular, if the proposal for the introduction of the mixed member proportional system is carried at the referendum held under the Electoral Referendum Act 1993,—
 
 - (a) for the introduction of the mixed member proportional system of representation in relation to the House of Representatives:
 - (b) for the establishment of an Electoral Commission:
@@ -52,7 +52,7 @@ This Act may be cited as the Electoral Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101), and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
+- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
 
 </details>
 
@@ -73,14 +73,15 @@ This Act may be cited as the Electoral Act 1993.
 
 **candidate**,—
 
-- (a) in [Parts 1 to 6](#DLM308101) and [9](#DLM310474), means—
-  - (i) a constituency candidate; and
-  - (ii) a list candidate:
-- (b) in [Part 6A](#DLM1867438), means a constituency candidate:
-- (c) in [Parts 7](#DLM310397) and [8](#DLM310427), means—
-  - (i) a constituency candidate; and
-  - (ii) a list candidate; and
-  - (iii) any person who has declared his or her intention of becoming a constituency candidate or list candidate
+- (a) means a constituency candidate; and
+- (b) includes a list candidate (other than in [Parts 6AA](#DLM3486945) and [6A](#DLM1867438)); and
+- (c) in the definition of **candidate advertisement** and in [section 3A](#DLM3486918) and [Parts 6AA](#DLM3486945), [6A](#DLM1867438), [7](#DLM310397), and [8](#DLM310427) includes a person who has declared his or her intention of becoming a constituency candidate; and
+- (d) in [Parts 7](#DLM310397) and [8](#DLM310427) includes a person who has declared his or her intention of becoming a list candidate
+
+**candidate advertisement** means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to do either or both of the following:
+
+- (a) to vote for a constituency candidate (whether or not the name of the candidate is stated):
+- (b) not to vote for a constituency candidate (whether or not the name of the candidate is stated)
 
 **census** means the census of population and dwellings carried out by the Department of Statistics pursuant to the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
@@ -115,10 +116,12 @@ This Act may be cited as the Electoral Act 1993.
 
 **election** means an election of a member of the House of Representatives
 
+**election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
+
 **election expenses**,—
 
 - (a) in relation to a constituency candidate, has the meaning given to it by [section 205A](#DLM1867442):
-- (b) in relation to a party that is registered under Part 4, has the meaning given to it by [section 206A](#DLM1867465)
+- (b) in relation to a party that is registered under [Part 4](#DLM308569), has the meaning given to it by [section 206A](#DLM1867465)
 
 **elector**, in relation to any district, means a person registered, or qualified to be registered, as an elector of that district
 
@@ -177,10 +180,15 @@ This Act may be cited as the Electoral Act 1993.
 
 **nomination day**, in relation to any election, means the day appointed in the writ for that election as the latest day for the nomination of candidates
 
-**party**, in [Part 6A](#DLM1867438),—
+**party**, in [Parts 6AA](#DLM3486945) and [6A](#DLM1867438),—
 
 - (a) means a political party registered under [Part 4](#DLM308569); and
-- (b) includes a political party that at any time during the 3 months immediately preceding polling day has been registered under [Part 4](#DLM308569)
+- (b) includes a political party that at any time during the regulated period has been registered under [Part 4](#DLM308569)
+
+**party advertisement** means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to do either or both of the following:
+
+- (a) to vote for a party (whether or not the name of the party is stated):
+- (b) not to vote for a party (whether or not the name of the party is stated)
 
 **party secretary** or, in relation to a party, **secretary** means the person (whatever his or her designation or office) whose duties include responsibility for—
 
@@ -199,7 +207,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
-**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [209](#DLM1868338), [210](#DLM1868345), and [210C](#DLM1868348), the period—
+**public inspection period** means, in relation to a return filed under [sections 205K](#DLM1867453), [206I](#DLM1867474), [206ZC](#DLM3489728), [209](#DLM1868338), [210](#DLM1868345), and [210C](#DLM1868348), the period—
 
 - (a) beginning 3 working days after the date of receipt by the Electoral Commission of the duly completed return; and
 - (b) ending with the close of polling day for the second general election that takes place after the date of receipt by the Electoral Commission of the duly completed return
@@ -228,6 +236,8 @@ This Act may be cited as the Electoral Act 1993.
 **Registrar**, in relation to any district, means the Registrar of Electors appointed for that district under [section 22](#DLM308175); and includes his or her deputy
 
 **Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
+
+**regulated period** has the meaning given to it by [section 3B](#DLM3486924)
 
 **residence** and **to reside** have the meanings assigned thereto by [section 72](#DLM308818)
 
@@ -276,13 +286,15 @@ he or she shall not by reason of that membership be deemed to be a public servan
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
-- Section 3(1) **candidate**: substituted, on 1 March 2009, by [section 4(1)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **candidate**: substituted, on 1 January 2011, by [section 4(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **candidate advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **Clerk of the Writs**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **component party**: inserted, on 6 December 1995, by [section 2(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370809) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 3(1) **corrupt practice**: substituted, on 20 December 2007, by [section 4(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **corrupt practice**: amended, on 1 March 2009, by [section 4(3)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **current financial member**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Deputy Returning Officer**: repealed, on 28 February 2002, by [section 3(1)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **election advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **election expenses**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **election expenses**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 3(1) **Electoral Commission**: substituted, on 1 October 2010, by [section 5(1)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -301,12 +313,14 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **mental institution**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 3(1) **New Zealand Post** or **New Zealand Post Limited**: amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 3(1) **party**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **party**: substituted, on 1 January 2011, by [section 4(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 3(1) **party advertisement**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **party secretary**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **polling place official**: inserted, on 28 February 2002, by [section 3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **public inspection period**: inserted, on 1 March 2009, by [section 4(2)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 3(1) **public inspection period**: amended, on 1 January 2011, by [section 4(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **public inspection period** paragraph (a): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public inspection period** paragraph (b): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (b)(i): substituted, on 3 May 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
@@ -315,9 +329,211 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **public servant** paragraph (bb): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 3(1) **regulated period**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **secretary**: repealed, on 1 March 2009, by [section 4(5)](../2009/1-electoral-amendment-act-2009.md#DLM1833613) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 3(1) **Speaker**: substituted, on 28 February 2002, by [section 3(7)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
+
+</details>
+
+<a id="DLM3486918"></a>
+
+#### 3A Meaning of election advertisement
+
+(1) In this Act, **election advertisement**—
+
+- (a) means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to do either or both of the following:
+  - (i) to vote, or not to vote, for a type of candidate described or indicated by reference to views or positions that are, or are not, held or taken (whether or not the name of the candidate is stated):
+  - (ii) to vote, or not to vote, for a type of party described or indicated by reference to views or positions that are, or are not, held or taken (whether or not the name of the party is stated); and
+- (b) includes—
+  - (i) a candidate advertisement; and
+  - (ii) a party advertisement.
+
+(2) None of the following are election advertisements:
+
+- (a) an advertisement that—
+  - (i) is published, or caused or permitted to be published, by the Electoral Commission, the Chief Registrar of Electors, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand; and
+  - (ii) relates to electoral matters or the conduct of any general election or by-election; and
+  - (iii) contains either—
+    - (A) a statement indicating that the advertisement has been authorised by that officer or agency; or
+    - (B) a symbol indicating that the advertisement has been authorised by that officer or agency:
+- (b) contact information (as defined in subsection (3)) published in any medium by a member of Parliament that satisfies all of the following requirements:
+  - (i) the information was published by a member of Parliament in the course of performing his or her role and functions as a member of Parliament; and
+  - (ii) the information was prepared for publication and published by the member of Parliament using funding received under Vote Parliamentary Service; and
+  - (iii) the information was routinely published in that medium before the commencement of the regulated period and continues to be published in that medium during the regulated period; and
+  - (iv) the information is published during the regulated period no more often and to no greater extent than before the commencement of the regulated period; and
+  - (v) the information is published during the regulated period in the same form and style as before the commencement of the regulated period; and
+  - (vi) the information is not included, combined, or associated with an election advertisement (as defined in subsection (1)), or with any other information so as to constitute an election advertisement, that is published by—
+    - (A) the member of Parliament; or
+    - (B) the secretary of the party to which the member of Parliament belongs; or
+    - (C) any other person with the authority of the member of Parliament:
+- (c) the editorial content of—
+  - (i) a periodical:
+  - (ii) a radio or television programme:
+  - (iii) a publication on a news media Internet site:
+- (d) any transmission (whether live or not) of proceedings in the House of Representatives:
+- (e) any publication on the Internet, or other electronic medium, of personal political views by an individual who does not make or receive a payment in respect of the publication of those views.
+
+(3) In this section,—
+
+**contact information**, in relation to a member of Parliament, means information that—
+
+- (a) must include—
+  - (i) the name of the member of Parliament; and
+  - (ii) the contact details of the member of Parliament, being 1 or more of the following:
+    - (A) telephone number:
+    - (B) physical or postal address:
+    - (C) email address; and
+  - (iii) the name of the electoral district that the member of Parliament represents or, if the member has not been elected to represent an electoral district, the fact that the member has been elected from a party list; and
+- (b) may include 1 or more of the following:
+  - (i) a photograph of the member of Parliament:
+  - (ii) the website address of either or both—
+    - (A) the member of Parliament:
+    - (B) the party to which the member of Parliament belongs:
+  - (iii) the name of the party to which the member of Parliament belongs:
+  - (iv) the logo of the party to which the member of Parliament belongs:
+  - (v) the times when the member of Parliament is available for consultation by the public
+
+**periodical** means a newspaper, magazine, or trade or professional journal that—
+
+- (a) was established for purposes unrelated to the conduct of election campaigns; and
+- (b) since its establishment has been—
+  - (i) published at regular intervals; and
+  - (ii) generally available to members of the public.
+
+1993 No 87 ss 221(1), (6), 221A(2), (4) (pre-1 January 2011); 2007 No 111 [ss 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486924"></a>
+
+#### 3B Meaning of regulated period
+
+(1) In this Act, **regulated period**, in relation to a general election, has the meaning given to it by subsections (2) and (3).
+
+(2) If before the close of the default day the Prime Minister gives public notice of the day that is to be polling day for the election, the regulated period—
+
+- (a) commences on the later of the following days:
+  - (i) the day after the date on which the Prime Minister gives that public notice:
+  - (ii) the day that is 3 months before polling day; and
+- (b) ends with the close of the day before polling day.
+
+(3) If at the close of the default day the Prime Minister has not given public notice of the day that is to be polling day for the election, the regulated period—
+
+- (a) commences on the close of the default day; and
+- (b) ends with the close of the day before polling day.
+
+(4) In this Act, **regulated period**, in relation to a by-election, means the period that—
+
+- (a) commences on the day after the notice of the vacancy to be filled by the by-election is published under [section 129(1)](#DLM309454); and
+- (b) ends with the close of the day before polling day.
+
+(5) In this section,—
+
+**default day** means the day that is 2 years and 9 months after the polling day for the preceding general election
+
+**give public notice** means issue a media statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 3B: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486929"></a>
+
+#### 3C Electoral Commission to publish details relating to regulated period
+
+The Electoral Commission must, as soon as practicable after the commencement of the regulated period for a general election, publish in the *Gazette* notice of—
+
+- (a) the date on which the regulated period commenced; and
+- (b) the date on which the regulated period will end.
+
+<details><summary>Amendment history</summary>
+
+- Section 3C: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486930"></a>
+
+#### 3D Meaning of publish
+
+In this Act, unless the context otherwise requires, **publish**, in relation to an election advertisement, means to bring to the notice of a person in any manner—
+
+- (a) including—
+  - (i) displaying on any medium:
+  - (ii) distributing by any means:
+  - (iii) delivering to an address:
+  - (iv) leaving at a place:
+  - (v) sending by post or otherwise:
+  - (vi) printing in a newspaper or other periodical:
+  - (vii) broadcasting by any means:
+  - (viii) disseminating by means of the Internet or any other electronic medium:
+  - (ix) storing electronically in a way that is accessible to the public:
+  - (x) incorporating in a device for use with a computer:
+  - (xi) inserting in a film or video; but
+- (b) excluding addressing 1 or more persons face to face.
+
+<details><summary>Amendment history</summary>
+
+- Section 3D: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486932"></a>
+
+#### 3E Meaning of advertising expenses
+
+(1) In this Act, **advertising expenses**, in relation to an election advertisement—
+
+- (a) includes—
+  - (i) the cost incurred in the preparation, design, composition, printing, postage, and publication of the advertisement; and
+  - (ii) the reasonable market value of any material used for or applied towards the advertisement, including any such material that is provided free of charge or below reasonable market value; but
+- (b) excludes the cost of—
+  - (i) the conduct of any survey or public opinion poll; and
+  - (ii) any framework (other than a commercial framework) that supports a hoarding on which the advertisement is displayed; and
+  - (iii) the labour of any person that is provided free of charge by that person; and
+  - (iv) the replacement of any material used in respect of the advertisement if that advertisement has been destroyed or rendered unusable by—
+    - (A) 1 or more persons, other than the person promoting the advertisement (**person A**):
+    - (B) the occurrence of an event beyond the control of person A, or any person acting on behalf of person A.
+
+(2) To avoid doubt, advertising expenses does not include the cost (including running costs) of any vehicle used to display an election advertisement if the use of the vehicle for that purpose is not the subject of a contract, arrangement, or understanding for the payment of money or money's worth.
+
+(3) In this section, **vehicle** has the meaning given to it by [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 3E: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+### Extraterritorial application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486936"></a>
+
+#### 3F Application of Act to conduct outside New Zealand
+
+(1) The provisions of [Part 6AA](#DLM3486945) and [6A](#DLM1867438) apply in respect of the publication of an election advertisement—
+
+- (a) in New Zealand, in any case where the promoter of the advertisement is outside New Zealand; and
+- (b) outside New Zealand, in any case where the promoter of the advertisement is in New Zealand.
+
+(2) Subsection (1) does not affect the application of the provisions of this Act (other than those provisions in [Parts 6AA](#DLM3486945) and [6A](#DLM1867438) that apply in respect of the publication of an election advertisement) in respect of an offence that under any provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is deemed to be committed in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3F: inserted, on 1 January 2011, by [section 5](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926330) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -1863,11 +2079,17 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 (2) A person who is registered as an elector of a Maori electoral district and who is qualified to vote at any election in that district may vote as a special voter not only on the grounds set out in subsection (1) but also on the ground that the person attends to vote on polling day at a polling place that is not a polling place for that district.
 
+(3) A person whose name appears on the main roll or any supplementary roll for an electoral district and who is qualified to vote at an election in that district may vote as a special voter if the person—
+
+- (a) applies to vote in person before polling day; and
+- (b) does so within that district or at an office maintained by the Returning Officer of that district.
+
 1956 No 107 s 100; 1990 No 1 s 50(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 61(1)(f): amended, on 28 February 2002, by [section 101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 61(3): added, on 1 January 2011, by [section 6](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926340) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7202,6 +7424,536 @@ Every person who commits an offence against [section 203](#DLM310085) is guilty 
 
 1956 No 107 s 132(5); 1990 No 1 s 69
 
+<a id="DLM3486945"></a>
+
+## Part 6AA Election advertising
+
+<details><summary>Amendment history</summary>
+
+- Part 6AA: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+### Interpretation provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486947"></a>
+
+#### 204A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**address** means—
+
+- (a) in relation to an individual,—
+  - (i) the full street address of the place where that individual usually lives; or
+  - (ii) the full street address of any other place where that individual can usually be contacted between the hours of 9 am and 5 pm on any working day:
+- (b) in relation to a body corporate or unincorporated,—
+  - (i) the full street address of the body's principal place of business; or
+  - (ii) the full street address of the body's head office
+
+**contact details** for a person means that person's—
+
+- (a) address; and
+- (b) telephone numbers; and
+- (c) email address (if any)
+
+**election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
+
+**promoter** means a person who initiates or instigates an election advertisement that—
+
+- (a) is published; or
+- (b) is to be published
+
+**register** means the register of registered promoters established and maintained under [section 204R](#DLM3486980)
+
+**registered promoter**—
+
+- (a) means a promoter who is registered under [section 204N](#DLM3486976); and
+- (b) includes a promoter who at any time in the regulated period has been registered under [section 204N](#DLM3486976)
+
+**unregistered promoter** means a promoter who is not—
+
+- (a) a registered promoter; or
+- (b) a constituency candidate; or
+- (c) a list candidate; or
+- (d) a party; or
+- (e) a person involved in the administration of—
+  - (i) the affairs of a candidate in relation to the candidate's election campaign; or
+  - (ii) the affairs of a party.
+
+<details><summary>Amendment history</summary>
+
+- Section 204A: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486962"></a>
+
+### Subpart 1 General rules governing election advertisements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486963"></a>
+
+#### 204B Persons who may promote election advertisements
+
+(1) A person is entitled to promote an election advertisement if the person is—
+
+- (a) a party secretary:
+- (b) a candidate:
+- (c) a registered promoter:
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+
+(2) The amount in subsection (1)(d) is inclusive of goods and services tax.
+
+(3) Every person who wilfully promotes an election advertisement without being entitled to do so under subsection (1) is guilty of an illegal practice.
+
+2007 No 111 [s 63(3), (4)](#DLM308572)
+
+<details><summary>Amendment history</summary>
+
+- Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486964"></a>
+
+#### 204C Apportionment of advertising expenses for publication of election advertisement promoted by unregistered promoter both before and during regulated period
+
+(1) This section applies if an election advertisement that is promoted by an unregistered promoter—
+
+- (a) is published both before the commencement of the regulated period and during the regulated period; or
+- (b) is published before the commencement of the regulated period and continues to be published during the regulated period.
+
+(2) If this section applies,—
+
+- (a) the election advertisement is deemed to have been published during the regulated period; but
+- (b) the advertising expenses for the publication of the election advertisement must be apportioned so that only a fair proportion of the expenses is attributed to being incurred during the regulated period.
+
+(3) Only the advertising expenses attributed to being incurred during the regulated period determined in accordance with subsection (2) are advertising expenses for the purposes of [section 204B(1)(d)](#DLM3486963).
+
+1993 No 87 ss 205C, 206C (pre-1 January 2011)
+
+<details><summary>Amendment history</summary>
+
+- Section 204C: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486965"></a>
+
+#### 204D Offence to avoid limit set out in section 204B(1)(d)
+
+(1) An unregistered promoter may not enter into an agreement, or enter into an arrangement or understanding, with any other person for the purpose of circumventing the maximum amount prescribed in [section 204B(1)(d)](#DLM3486963).
+
+(2) A body corporate or unincorporated may not encourage its members to take any action for the purpose of circumventing the maximum amount prescribed in [section 204B(1)(d)](#DLM3486963).
+
+(3) No person may incorporate or form 2 or more bodies corporate or unincorporated for the purpose of circumventing the maximum amount prescribed in [section 204B(1)(d)](#DLM3486963).
+
+(4) Every person who wilfully contravenes subsection (1), (2), or (3) is guilty of an illegal practice.
+
+2007 No 111 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204D: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486966"></a>
+
+#### 204E Obligation to retain records necessary to verify promoter's advertising expenses
+
+(1) This section applies to a promoter who—
+
+- (a) is an unregistered promoter:
+- (b) at any time during the regulated period has been an unregistered promoter.
+
+(2) A promoter to whom this section applies must take all reasonable steps to retain the records, documents, and accounts that are necessary to enable verification of the advertising expenses incurred as an unregistered promoter in relation to an election advertisement.
+
+(3) Subsection (2) applies until the close of the day that is 3 years after polling day for the election to which the advertisement relates.
+
+(4) Every promoter who fails, without reasonable excuse, to comply with subsection (2) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 204E: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486967"></a>
+
+#### 204F Election advertisement to include promoter statement
+
+(1) A person may publish or cause or permit to be published an election advertisement only if the advertisement includes a promoter statement.
+
+(2) A promoter statement referred to in subsection (1) must state the name and address of the promoter of the election advertisement.
+
+(3) If the promoter is a registered promoter, the name and address of the promoter stated in the promoter statement must be the same name and address of the promoter that appear in the register.
+
+(4) If the promoter is an unregistered promoter and is a body corporate or unincorporated, the promoter statement must also include the name of a member of the body who is the duly authorised representative of the promoter.
+
+(5) If the election advertisement is published in a visual form, the promoter statement must be clearly displayed in the advertisement.
+
+(6) If the election advertisement is published only in an audible form, the promoter statement when published must be no less audible than the other content of the advertisement.
+
+(7) A person who wilfully contravenes any of subsections (1) to (6) is guilty of an illegal practice.
+
+1993 No 87 s 221(2)(b), (3)(b), (4) (pre-January 2011)
+
+<details><summary>Amendment history</summary>
+
+- Section 204F: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486968"></a>
+
+#### 204G Publication of candidate advertisement promoting candidate
+
+(1) A person may publish or cause or permit to be published a candidate advertisement that may reasonably be regarded as encouraging or persuading voters to vote for a constituency candidate only if the publication of the advertisement is authorised in writing by the candidate.
+
+(2) A person may publish or cause or permit to be published an election advertisement comprising 2 or more candidate advertisements of the kind described in subsection (1) only if the publication of the advertisement is authorised in writing by each of the candidates.
+
+(3) A person who wilfully contravenes subsection (1) or (2) is guilty of an illegal practice.
+
+1993 No 87 s 221(1)(a), (2)(a), (4), (5) (pre-1 January 2011)
+
+<details><summary>Amendment history</summary>
+
+- Section 204G: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486969"></a>
+
+#### 204H Publication of party advertisement promoting party
+
+(1) A person may publish or cause or permit to be published a party advertisement that may reasonably be regarded as encouraging or persuading voters to vote for a party only if the publication of the advertisement is authorised in writing by the party secretary.
+
+(2) A person who wilfully contravenes subsection (1) is guilty of an illegal practice.
+
+1993 No 87 s 221(1)(b), (3), (4), (5) (pre-1 January 2011)
+
+<details><summary>Amendment history</summary>
+
+- Section 204H: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486970"></a>
+
+#### 204I Electoral Commission to provide advice on application of definition of election advertisement
+
+(1) Any person (a **requestor**) may request the Electoral Commission to provide advice on whether, in the opinion of the Electoral Commission, an advertisement constitutes an election advertisement.
+
+(2) A request made under subsection (1) must be accompanied by the advertisement in the form required by the Electoral Commission.
+
+(3) On receipt of a request under subsection (1), the Electoral Commission must, as soon as is reasonably practicable, provide an opinion to the requestor.
+
+(4) During the period specified in subsection (6), the Electoral Commission must treat the following documents as confidential:
+
+- (a) an advertisement received under subsection (2):
+- (b) any supporting material made available by the requestor to the Electoral Commission:
+- (c) advice given by the Electoral Commission to a requestor under subsection (3).
+
+(5) Notwithstanding subsection (4), the Electoral Commission may, upon request or on its own initiative, make available to the New Zealand Police copies of the documents referred to in that subsection to assist with the investigation or prosecution of any offence or suspected offence relating to an election.
+
+(6) The period specified for the purposes of subsection (4) is, in relation to a document, the period that—
+
+- (a) begins on the day the Electoral Commission receives the document; and
+- (b) ends on the day after the day for the return of the writ for the election to which the advertisement relates.
+
+(7) Subsection (4) overrides the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 204I: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486971"></a>
+
+#### 204J Duty of Electoral Commission to report suspected offences
+
+(1) If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 204J: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486972"></a>
+
+### Subpart 2 Registered promoters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486973"></a>
+
+#### 204K Promoters eligible to be registered
+
+A promoter (including a corporation sole, a body corporate, and an unincorporated body) is eligible to be a registered promoter if the promoter is not—
+
+- (a) a constituency candidate:
+- (b) a list candidate:
+- (c) a party:
+- (d) an overseas person as defined in [section 207K](#DLM1868315):
+- (e) a person involved in the administration of—
+  - (i) the affairs of a candidate in relation to the candidate's election campaign; or
+  - (ii) the affairs of a party.
+
+2007 No 111 [s 13](#DLM308149)
+
+<details><summary>Amendment history</summary>
+
+- Section 204K: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486974"></a>
+
+#### 204L Application for registration
+
+(1) An application to be a registered promoter must be made to the Electoral Commission and made,—
+
+- (a) if the promoter is an individual, by that individual; or
+- (b) if the promoter is a company, by a person who is duly authorised by the board of directors to make the application; or
+- (c) if the promoter is not an individual or a company, by the promoter's representative who is duly authorised by the promoter to make the application.
+
+(2) An application to be a registered promoter must be made in the form required by the Electoral Commission and set out—
+
+- (a) the name and contact details of—
+  - (i) the promoter; and
+  - (ii) the person described in subsection (1)(b) or (c) who made the application, if the promoter is not an individual; and
+- (b) the names of the persons occupying a position in the body that is comparable with that of a director of a company, if the promoter is not an individual or a company; and
+- (c) the names of the trustees, if the promoter is a trust.
+
+(3) An application to be a registered promoter must be accompanied by evidence of the authority to make the application, if the application is made by a person described in subsection (1)(b) or (c).
+
+2007 No 111 [s 15(2), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204L: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486975"></a>
+
+#### 204M Grounds on which application for registration must be refused
+
+The Electoral Commission must refuse an application by a promoter to be registered if—
+
+- (a) the application does not comply with [section 204L](#DLM3486974); or
+- (b) the Electoral Commission is not satisfied that the promoter is eligible under [section 204K](#DLM3486973) to be registered; or
+- (c) the name of the promoter is—
+  - (i) indecent or offensive; or
+  - (ii) likely to cause confusion or mislead electors.
+
+1993 No 87 [s 65(a), (c)](#DLM308585); 2007 No 111 [s 17(1)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204M: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486976"></a>
+
+#### 204N Electoral Commission's decision on application
+
+(1) If there are no grounds under [section 204M](#DLM3486975) to refuse an application by a promoter to be registered, the Electoral Commission must, as soon as is reasonably practicable after receiving the application,—
+
+- (a) register the promoter; and
+- (b) notify the person who made the application of the date of registration of the promoter.
+
+(2) If there are grounds under [section 204M](#DLM3486975) to refuse an application, the Electoral Commission must, as soon as is reasonably practicable after receiving the application,—
+
+- (a) refuse the application; and
+- (b) notify the person who made the application of the refusal and the reasons.
+
+2007 No 111 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204N: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486977"></a>
+
+#### 204O Obligation to notify Electoral Commission of change in contact details
+
+A registered promoter must give written notice to the Electoral Commission of any change in the information provided under [section 204L(2)](#DLM3486974) within 10 working days after the change.
+
+2007 No 111 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204O: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486978"></a>
+
+#### 204P Cancellation of registration
+
+(1) The Electoral Commission must cancel the registration of a promoter if—
+
+- (a) the Electoral Commission is satisfied that the promoter is not eligible to be registered; or
+- (b) the promoter—
+  - (i) requests that it do so; and
+  - (ii) has not incurred expenses in relation to election advertisements that exceed the amount specified in [section 204B(1)(d)](#DLM3486963).
+
+(2) If the Electoral Commission cancels the registration of a promoter under subsection (1), the Electoral Commission must, as soon as is reasonably practicable, and in any case not later than 10 working days after the date of the cancellation, give the promoter written notice of—
+
+- (a) the cancellation; and
+- (b) the reason for the cancellation.
+
+2007 No 111 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204P: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486979"></a>
+
+#### 204Q Expiry of registration
+
+Unless earlier cancelled under [section 204P](#DLM3486978), a promoter's registration expires on the close of polling day for the next election following the date of the promoter's registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 204Q: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486980"></a>
+
+#### 204R Establishment of register
+
+(1) The Electoral Commission must establish and maintain a register of registered promoters.
+
+(2) The Electoral Commission must enter in the register in respect of every registered promoter—
+
+- (a) the name of the registered promoter; and
+- (b) the address of the registered promoter; and
+- (c) the names of the persons set out in the promoter's application, if any, provided under [section 204L(2)(a)(ii), (b), and (c)](#DLM3486974).
+
+(3) The Electoral Commission may enter in the register any other information that the Electoral Commission considers necessary or desirable for the purposes of the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 204R: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486981"></a>
+
+#### 204S Purposes of register
+
+The purposes of the register are—
+
+- (a) to enable members of the public to ascertain—
+  - (i) whether a person is a registered promoter and, if so, the address of that person; and
+  - (ii) whether an election advertisement is promoted by a registered promoter; and
+- (b) to assist with the enforcement of the provisions of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 204S: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486982"></a>
+
+#### 204T Form of register
+
+The register may be kept—
+
+- (a) as an electronic register (for example, on the Electoral Commission's Internet site); or
+- (b) in any other manner that the Electoral Commission thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 204T: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486983"></a>
+
+#### 204U Alterations to register
+
+The Electoral Commission may at any time make any amendments to the register that are necessary to—
+
+- (a) reflect any changes in the information referred to in [section 204O](#DLM3486977); or
+- (b) correct any error or omission on the part of the Electoral Commission or any person to whom the Electoral Commission has delegated its functions, duties, or powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 204U: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486984"></a>
+
+#### 204V Register to be public
+
+The Electoral Commission must—
+
+- (a) make the register available for public inspection at its office during ordinary office hours, without fee; and
+- (b) supply to a person copies of all or part of the register on request, subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 204V: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486985"></a>
+
+#### 204W Search of register
+
+A person may search the register for a purpose set out in [section 204S](#DLM3486981).
+
+<details><summary>Amendment history</summary>
+
+- Section 204W: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3486986"></a>
+
+#### 204X When search constitutes interference with privacy of individual
+
+A search of the register for personal information that has not been carried out for a purpose specified in [section 204S](#DLM3486981) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 204X: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
 <a id="DLM1867438"></a>
 
 ## Part 6A Election expenses and donations
@@ -7214,146 +7966,172 @@ Every person who commits an offence against [section 203](#DLM310085) is guilty 
 
 <a id="DLM1867439"></a>
 
-### Subpart 1 Candidates' election expenses
+### Subpart 1 Election expenses of candidates
 
 <details><summary>Amendment history</summary>
 
 - Subpart 1: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Subpart 1 heading: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867440"></a>
 
-#### 205 Meaning of election activity
+#### 205 Interpretation and application
 
-In this subpart, unless the context otherwise requires, **election activity**, in relation to a candidate, means an activity—
+(1) In this subpart, unless the context otherwise requires,—
 
-- (a) that is carried out by the candidate or with the candidate's authority; and
-- (b) that comprises—
-  - (i) advertising of any kind; or
-  - (ii) radio or television broadcasting; or
-  - (iii) publishing, issuing, distributing, or displaying addresses, notices, posters, pamphlets, handbills, billboards, and cards; and
-- (c) that—
-  - (i) relates to the campaign for the return of the candidate in the candidate's capacity as a constituency candidate and not to the candidate—
-    - (A) in his or her capacity as a member of Parliament or as the holder of any other office; or
-    - (B) in any other capacity; or
-  - (ii) encourages or persuades or appears to encourage or persuade voters not to vote for a candidate or for a party; or
-  - (iii) both; and
-- (d) that takes place, or is deemed by [section 205C](#DLM1867445) to have taken place, within the 3 months immediately preceding polling day.
+**advertising expenses** has the meaning given to it by [section 3E](#DLM3486932)
 
-1993 No 87 s 213(1) (pre-20 December 2007); 2007 No 111 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+**candidate advertisement** has the meaning given to it by [section 3(1)](#DLM307525)
+
+**election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
+
+**election expenses**, in relation to a candidate,—
+
+- (a) means the advertising expenses incurred in relation to a candidate advertisement that—
+  - (i) is published, or continues to be published, during the regulated period; and
+  - (ii) is promoted by—
+    - (A) the candidate; or
+    - (B) any person (including a registered promoter) authorised by the candidate; and
+- (b) includes—
+  - (i) any election expense of an election advertisement that is apportioned to a candidate under [section 205E](#DLM1867447) or [205EA](#DLM3487730); and
+  - (ii) as required by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010, any referendum expenses incurred in relation to an advertisement that comprises both—
+    - (A) a candidate advertisement; and
+    - (B) a referendum advertisement (within the meaning of [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010)
+
+**party advertisement** has the meaning given to it by [section 3(1)](#DLM307525).
+
+(2) For the purposes of the definition of **election expenses**, it is immaterial whether an election expense is paid or incurred before, during, or after the regulated period.
+
+(3) Nothing in [sections 205K to 205R](#DLM1867453) applies to a person who has not been nominated as a candidate for a seat in the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 205: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867442"></a>
 
-#### 205A Meaning of election expenses
+#### 205A Persons who may incur election expenses in relation to candidate advertisement
 
-In this subpart, unless the context otherwise requires, **election expenses**, in relation to a candidate,—
+An election expense in relation to a candidate advertisement may only be incurred by—
 
-- (a) means expenses that are incurred by or on behalf of a candidate in respect of any election activity; and
-- (b) includes—
-  - (i) expenses that are incurred by or on behalf of the candidate, before or after the 3 months immediately preceding polling day, in respect of any election activity; and
-  - (ii) the reasonable market value of any materials applied in respect of any election activity that are given to the candidate or that are provided to the candidate free of charge or below reasonable market value; and
-  - (iii) the cost of any printing or postage in respect of any election activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the candidate; but
-- (c) does not include the cost of any of the following:
-  - (i) travel:
-  - (ii) the conduct of any survey or public opinion poll:
-  - (iii) the labour of any person that is provided to the candidate free of charge by that person:
-  - (iv) the replacement of any materials that, during their application in respect of an election activity, have been destroyed or rendered unusable by 1 or more persons (other than the candidate or any person acting on his or her behalf) or by the occurrence of an event beyond the control of the candidate and any person acting on his or her behalf.
-
-1993 No 87 s 213(1) (pre-20 December 2007); 2007 No 111 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+- (a) a candidate; or
+- (b) a party secretary in relation to an election advertisement described in [section 205EA](#DLM3487730); or
+- (c) a promoter authorised by the candidate under [section 204G](#DLM3486968).
 
 <details><summary>Amendment history</summary>
 
-- Section 205A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205A: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867444"></a>
 
-#### 205B Maximum amounts of candidate's election expenses
+#### 205B Offence to incur unauthorised election expense
 
-(1) The total election expenses of a candidate at a general election must not exceed $20,000 (inclusive of goods and services tax).
+Every person is guilty of—
 
-(2) The total election expenses of a candidate at a by-election must not exceed $40,000 (inclusive of goods and services tax).
+- (a) a corrupt practice who wilfully contravenes [section 205A](#DLM1867442); and
+- (b) an illegal practice who contravenes [section 205A](#DLM1867442) in any other case.
 
-1993 No 87 s 213(2) (pre-20 December 2007); 2007 No 111 [s 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+2007 No 111 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 205B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205B: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867445"></a>
 
-#### 205C Apportionment of election expenses for election activity that takes place before and within 3 months immediately preceding polling day
+#### 205C Maximum amount of candidate's total election expenses
 
-(1) This section applies if an election activity as described in paragraphs (a) to (c) of the definition of that term in [section 205](#DLM1867440) takes place before, and within the 3 months immediately preceding, polling day.
+(1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-(2) If this section applies,—
+- (a) $25,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $50,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
-- (a) the election activity is deemed to have taken place within the 3 months immediately preceding polling day; but
-- (b) the election expenses must be apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in the 3 months immediately preceding polling day.
+(2) The amounts in subsection (1) are inclusive of goods and services tax.
 
-(3) Only the fair proportion of the expenses determined in accordance with subsection (2) are election expenses.
-
-1993 No 87 s 213(4) (pre-20 December 2007); 2007 No 111 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+1993 No 87 s 205B (pre-1 January 2011)
 
 <details><summary>Amendment history</summary>
 
-- Section 205C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 205C heading: amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867446"></a>
 
-#### 205D Apportionment of election expenses between candidates
+#### 205D Apportionment of advertising expenses for publication of candidate advertisement both before and during regulated period
 
-(1) This section applies to any election expenses incurred in respect of an election activity that relates exclusively to campaigns for the return of 2 or more candidates.
+(1) This section applies if a candidate advertisement—
 
-(2) The election expenses must be apportioned among the candidates according to the coverage provided by the election activity in relation to each of the candidates.
+- (a) is published both before the commencement of the regulated period and during the regulated period; or
+- (b) is published before the commencement of the regulated period and continues to be published during the regulated period.
 
-(3) If a candidate receives less than 10% of the coverage provided by the election activity, the expenses relating to that election activity must not be included in the election expenses of that candidate.
+(2) If this section applies,—
 
-(4) Coverage provided by an election activity must be calculated in a way that is appropriate to the form of the election activity.
+- (a) the candidate advertisement is deemed to have been published during the regulated period; but
+- (b) the advertising expenses for the publication of the candidate advertisement must be apportioned so that only a fair proportion of the expenses is attributed to being incurred during the regulated period.
 
-1993 No 87 s 214 (pre-20 December 2007); 2007 No 111 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+(3) Only the advertising expenses attributed to being incurred during the regulated period in accordance with subsection (2) are election expenses.
+
+1993 No 87 s 205C (pre-1 January 2011)
 
 <details><summary>Amendment history</summary>
 
-- Section 205D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205D: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867447"></a>
 
-#### 205E Advertisements for party lists
+#### 205E Apportionment of election expenses of election advertisement between candidates
 
-(1) This section applies to an advertisement that—
+(1) This section applies if an election advertisement comprises 2 or more candidate advertisements.
 
-- (a) is published or caused or permitted to be published in a newspaper, periodical, poster, or handbill, or is broadcast or caused or permitted to be broadcast by a radio or television station; and
-- (b) encourages or persuades or appears to encourage or persuade voters to vote for a party listed on the part of the ballot paper that relates to the party vote; and
-- (c) gives more than 10% of the coverage provided in the advertisement to a person who is a constituency candidate in a manner that either—
-  - (i) features that candidate in his or her capacity as a list candidate; or
-  - (ii) features that candidate as endorsing or supporting the party or its party list; and
-- (d) is or is to be published or broadcast in the district in which the person described in paragraph (c) is a candidate.
+(2) If this section applies, the election expenses of the election advertisement must be apportioned among the candidates in proportion to the coverage the advertisement provides to each candidate.
 
-(2) The cost of publishing or broadcasting the advertisement is part of the candidate’s election expenses.
+(3) For the purposes of this section,—
 
-(3) However, subsection (2) does not apply if the advertisement is published or broadcast to more or less the same extent in at least 10 other electoral districts in addition to the electoral district referred to in subsection (1)(d).
+- (a) **election expenses of the election advertisement** means the total of the election expenses of all of the candidate advertisements comprised in the election advertisement; and
+- (b) the coverage provided by an election advertisement must be calculated in such a manner as is appropriate in relation to the form of the advertisement.
 
-1993 No 87 s 214A (pre-20 December 2007); 2007 No 111 [s 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+(4) Only the expenses apportioned to a candidate in accordance with this section are election expenses of that candidate.
+
+1993 No 87 s 205D (pre-1 January 2011)
 
 <details><summary>Amendment history</summary>
 
-- Section 205E: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205E: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3487730"></a>
+
+#### 205EA Apportionment of election expenses of election advertisement between candidate and party
+
+(1) This section applies if an election advertisement comprises both—
+
+- (a) a candidate advertisement; and
+- (b) a party advertisement.
+
+(2) If this section applies, the election expenses of the election advertisement must be apportioned between the candidate and the party in proportion to the coverage the advertisement provides to the candidate and to the party.
+
+(3) For the purposes of this section,—
+
+- (a) **election expenses of the election advertisement** means the advertising expenses incurred in relation to both the candidate advertisement and the party advertisement; and
+- (b) the coverage provided by an election advertisement must be calculated in such a manner as is appropriate in relation to the form of the election advertisement.
+
+(4) Only the expenses apportioned to the candidate in accordance with this section are election expenses of the candidate.
+
+<details><summary>Amendment history</summary>
+
+- Section 205EA: inserted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7368,11 +8146,14 @@ In this subpart, unless the context otherwise requires, **election expenses**, i
 - (a) a corrupt practice if he or she knew the payment was in excess of the prescribed maximum amount; or
 - (b) an illegal practice in any other case, unless he or she proves that he or she took all reasonable steps to ensure that the election expenses did not exceed the prescribed maximum amount.
 
+(3) Every person who enters into an agreement or enters into an arrangement or understanding with any other person for the purpose of circumventing either of the maximum amounts prescribed in [section 205C](#DLM1867445) is guilty of a corrupt practice.
+
 1993 No 87 s 213(3) (pre-20 December 2007); 2007 No 111 [s 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 205F: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205F(3): added, on 1 January 2011, by [section 9](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383728) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7380,7 +8161,7 @@ In this subpart, unless the context otherwise requires, **election expenses**, i
 
 #### 205G Periods for claiming and paying candidate's election expenses
 
-(1) A claim for any election expenses against a candidate, or an agent of a candidate, is recoverable only if it is sent to the candidate within 20 working days after the day on which the declaration required by [section 179(2)](#DLM309893) is made.
+(1) A claim for any election expenses against a candidate is recoverable only if it is sent to the candidate within 20 working days after the day on which the declaration required by [section 179(2)](#DLM309893) is made.
 
 (2) A claim that is sent to a candidate in accordance with subsection (1) must be paid within 40 working days after the day on which that declaration is made, and not otherwise.
 
@@ -7392,6 +8173,7 @@ In this subpart, unless the context otherwise requires, **election expenses**, i
 
 <details><summary>Amendment history</summary>
 
+- Section 205G(1): amended, on 1 January 2011, by [section 10](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926408) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 205G: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 
 </details>
@@ -7546,7 +8328,9 @@ If a candidate considers that there is no relevant information to disclose under
 
 #### 205P Duty of Electoral Commission
 
-If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+(1) If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
 
 1993 No 87 s 210(8) (pre-20 December 2007); 2007 No 111 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
@@ -7554,7 +8338,8 @@ If the Electoral Commission believes that any person has committed an offence sp
 
 - Section 205P: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 205P heading: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 205P: amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 205P(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 205P(2): added, on 1 January 2011, by [section 11](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926409) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7602,101 +8387,171 @@ Nothing in this subpart validates any use of public money that would otherwise b
 
 <a id="DLM1867462"></a>
 
-### Subpart 2 Parties' election expenses
+### Subpart 2 Election expenses of parties
 
 <details><summary>Amendment history</summary>
 
 - Subpart 2: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Subpart 2 heading: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867463"></a>
 
-#### 206 Meaning of election activity
+#### 206 Interpretation
 
-In this subpart, unless the context otherwise requires, **election activity**, in relation to a party, means an activity—
+(1) In this subpart,—
 
-- (a) that is carried out by the party or with the party's authority; and
-- (b) that comprises—
-  - (i) advertising of any kind; or
-  - (ii) radio or television broadcasting; or
-  - (iii) publishing, issuing, distributing, or displaying addresses, notices, posters, pamphlets, handbills, billboards, and cards; and
-- (c) that—
-  - (i) encourages or persuades or appears to encourage or persuade voters to vote for the party; or
-  - (ii) encourages or persuades or appears to encourage or persuade voters not to vote for a party or for a candidate; or
-  - (iii) both; and
-- (d) that takes place, or is deemed by [section 206C](#DLM1867468) to have taken place, within the 3 months immediately preceding polling day.
+**advertising expenses** has the meaning given to it by [section 3E](#DLM3486932)
 
-1993 No 87 s 214B(1) (pre-20 December 2007); 2007 No 111 [s 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+**candidate advertisement** has the meaning given to it by [section 3(1)](#DLM307525)
+
+**election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
+
+**election expenses**, in relation to a party,—
+
+- (a) means the advertising expenses incurred in relation to a party advertisement that—
+  - (i) is published, or continues to be published, during the regulated period; and
+  - (ii) is promoted by—
+    - (A) the party secretary; or
+    - (B) any person (including a registered promoter) authorised by the party secretary; and
+- (b) includes—
+  - (i) any election expense of an election advertisement that is apportioned to a party under [section 206CB](#DLM3487754) or [206CC](#DLM3487756); and
+  - (ii) as required by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010, any referendum expenses incurred in relation to an advertisement that comprises both—
+    - (A) a party advertisement; and
+    - (B) a referendum advertisement (within the meaning of [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010); but
+- (c) excludes—
+  - (i) the costs representing the time allocated to a party under [section 73](../1989/25-broadcasting-act-1989.md#DLM158428) or [76A](../1989/25-broadcasting-act-1989.md#DLM158464) of the Broadcasting Act 1989; and
+  - (ii) the costs of broadcasting election programmes (as defined in [section 69](../1989/25-broadcasting-act-1989.md#DLM158150) of the Broadcasting Act 1989) that are paid by the Electoral Commission out of money allocated to the party under [section 74A](../1989/25-broadcasting-act-1989.md#DLM158437) or [76A](../1989/25-broadcasting-act-1989.md#DLM158464) of the Broadcasting Act 1989
+
+**party advertisement** has the meaning given to it by [section 3(1)](#DLM307525).
+
+(2) For the purposes of the definition of **election expenses**, it is immaterial whether an election expense is paid or incurred before, during, or after the regulated period.
 
 <details><summary>Amendment history</summary>
 
-- Section 206: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867465"></a>
 
-#### 206A Meaning of election expenses
+#### 206A Persons who may incur election expenses in relation to party advertisement
 
-In this subpart, unless the context otherwise requires, **election expenses**, in relation to a party,—
+An election expense in relation to a party advertisement may only be incurred by—
 
-- (a) means expenses that are incurred by or on behalf of a party in respect of any election activity; and
-- (b) includes—
-  - (i) expenses that are incurred by or on behalf of the party, before or after the 3 months immediately preceding polling day, in respect of any election activity; and
-  - (ii) the reasonable market value of any materials applied in respect of any election activity that are given to the party or that are provided to the party free of charge or below reasonable market value; and
-  - (iii) the cost of any printing or postage in respect of any election activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the party; but
-- (c) does not include the cost of any of the following:
-  - (i) travel:
-  - (ii) the conduct of any survey or public opinion poll:
-  - (iii) the labour of any person that is provided to the party free of charge by that person:
-  - (iv) the replacement of any materials that, during their application in respect of an election activity, have been destroyed or rendered unusable by 1 or more persons (other than a person acting on behalf of the party) or by the occurrence of an event beyond the control of any person acting on behalf of the party:
-  - (v) the election expenses of any of the party's candidates:
-  - (vi) allocations of time and money made to the party by the body responsible for such allocations under the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364).
-
-2003 No 87 s 214B(1) (pre-20 December 2007); 2007 No 111 [s 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+- (a) the party secretary; or
+- (b) a candidate in relation to an election advertisement described in [section 206CC](#DLM3487756); or
+- (c) a promoter authorised by the party secretary under [section 204H](#DLM3486969).
 
 <details><summary>Amendment history</summary>
 
-- Section 206A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206A: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867467"></a>
 
-#### 206B Maximum amounts of party's election expenses
+#### 206B Offence to incur unauthorised election expense
 
-(1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of the party must not exceed $1 million plus $20,000 for each constituency contested by a candidate for that party (inclusive of goods and services tax).
+Every person is guilty of—
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of the party must not exceed $20,000 for each constituency contested by a candidate for that party (inclusive of goods and services tax).
-
-1993 No 87 s 214B(2) (pre-20 December 2007); 2007 No 111 [s 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+- (a) a corrupt practice who wilfully contravenes [section 206A](#DLM1867465); and
+- (b) an illegal practice who contravenes [section 206A](#DLM1867465) in any other case.
 
 <details><summary>Amendment history</summary>
 
-- Section 206B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206B: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
 <a id="DLM1867468"></a>
 
-#### 206C Apportionment of election expenses for election activity that takes place before and within 3 months immediately preceding polling day
+#### 206C Maximum amount of party's total election expenses
 
-(1) This section applies if an election activity as described in paragraphs (a) to (c) of the definition of that term in [section 206](#DLM1867463) takes place before and within the 3 months immediately preceding polling day.
+(1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-(2) If this section applies,—
+- (a) $1,032,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $25,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-- (a) the election activity is deemed to have taken place within the 3 months immediately preceding polling day; but
-- (b) the election expenses must be apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in the 3 months immediately preceding polling day.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $25,000 for each electoral district contested by a candidate for the party.
 
-(3) Only the fair proportion of the expenses determined in accordance with subsection (2) are election expenses.
+(3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
-1993 No 87 s 214B(4) (pre-20 December 2007); 2007 No 111 [s 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+1993 No 87 s 206B (pre-1 January 2011)
 
 <details><summary>Amendment history</summary>
 
-- Section 206C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 206C heading: amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3487753"></a>
+
+#### 206CA Apportionment of advertising expenses for publication of party advertisement both before and during regulated period
+
+(1) This section applies if a party advertisement—
+
+- (a) is published both before the commencement of the regulated period and during the regulated period; or
+- (b) is published before the commencement of the regulated period and continues to be published during the regulated period.
+
+(2) If this section applies,—
+
+- (a) the party advertisement is deemed to have been published during the regulated period; but
+- (b) the advertising expenses for the publication of the party advertisement must be apportioned so that only a fair proportion of the expenses is attributed to being incurred during the regulated period.
+
+(3) Only the advertising expenses attributed to being incurred during the regulated period in accordance with subsection (2) are election expenses.
+
+1993 No 87 s 206C (pre-1 January 2011)
+
+<details><summary>Amendment history</summary>
+
+- Section 206CA: inserted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3487754"></a>
+
+#### 206CB Apportionment of election expenses of election advertisement between parties
+
+(1) This section applies if an election advertisement comprises 2 or more party advertisements.
+
+(2) If this section applies, the election expenses of the election advertisement must be apportioned among the parties in proportion to the coverage the advertisement provides to each party.
+
+(3) For the purposes of this section,—
+
+- (a) **election expenses of the election advertisement** means the total of the election expenses of all of the party advertisements comprised in the election advertisement; and
+- (b) the coverage provided by an election advertisement must be calculated in such a manner as is appropriate in relation to the form of the advertisement.
+
+(4) Only the expenses apportioned to a party in accordance with this section are election expenses of that party.
+
+<details><summary>Amendment history</summary>
+
+- Section 206CB: inserted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3487756"></a>
+
+#### 206CC Apportionment of election expenses of election advertisement between party and candidate
+
+(1) This section applies if an election advertisement comprises both—
+
+- (a) a party advertisement; and
+- (b) a candidate advertisement.
+
+(2) If this section applies, the election expenses of the election advertisement must be apportioned between the party and the candidate in proportion to the coverage the advertisement provides to the party and to the candidate.
+
+(3) For the purpose of this section,—
+
+- (a) **election expenses of the election advertisement** means the advertising expenses incurred in relation to both the candidate advertisement and the party advertisement; and
+- (b) the coverage provided by an election advertisement must be calculated in such a manner as is appropriate in relation to the form of the election advertisement.
+
+(4) Only the expenses apportioned to the party in accordance with this section are election expenses of the party.
+
+<details><summary>Amendment history</summary>
+
+- Section 206CC: inserted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7711,11 +8566,14 @@ In this subpart, unless the context otherwise requires, **election expenses**, i
 - (a) a corrupt practice if he or she knew the payment was in excess of the prescribed maximum amount; or
 - (b) an illegal practice in any other case, unless he or she proves that he or she took all reasonable steps to ensure that the election expenses did not exceed the prescribed maximum amount.
 
+(3) Every person who enters into an agreement or enters into an arrangement or understanding with any other person for the purpose of circumventing either of the maximum amounts prescribed in [section 206C](#DLM1867468) is guilty of a corrupt practice.
+
 1993 No 87 s 214B(3) (pre-20 December 2007); 2007 No 111 [s 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 206D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206D(3): added, on 1 January 2011, by [section 13](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383734) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7953,13 +8811,16 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 206P Duty of Electoral Commission
 
-If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+(1) If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
 
 1993 No 87 s 214C(6) (pre-20 December 2007); 2007 No 111 [s 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 206P: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206P(2): added, on 1 January 2011, by [section 14](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926430) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -7996,6 +8857,335 @@ Nothing in this subpart validates any use of public money that would otherwise b
 
 </details>
 
+<a id="DLM3489708"></a>
+
+### Subpart 2A Election expenses of registered promoters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489709"></a>
+
+#### 206S Interpretation
+
+(1) In this subpart,—
+
+**advertising expenses** has the meaning given to it by [section 3E](#DLM3486932)
+
+**election advertisement** has the meaning given to it by [section 3A](#DLM3486918)
+
+**election expenses**, in relation to a registered promoter,—
+
+- (a) means the advertising expenses incurred in relation to an election advertisement that—
+  - (i) is published, or continues to be published, during the regulated period; and
+  - (ii) is promoted by the registered promoter; and
+- (b) includes, as required by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010, any referendum expenses incurred in relation to an advertisement that comprises both—
+  - (i) an election advertisement; and
+  - (ii) a referendum advertisement (within the meaning of [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010)
+
+**registered promoter** has the meaning given to it by [section 204A](#DLM3486947).
+
+(2) For the purposes of the definition of **election expenses**, it is immaterial whether an election expense is paid or incurred before, during, or after the regulated period.
+
+<details><summary>Amendment history</summary>
+
+- Section 206S: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489719"></a>
+
+#### 206T Persons who may incur election expenses in relation to election advertisement promoted by registered promoter
+
+An election expense in relation to an election advertisement promoted by a registered promoter may only be incurred by—
+
+- (a) the registered promoter; or
+- (b) a person authorised by the registered promoter.
+
+<details><summary>Amendment history</summary>
+
+- Section 206T: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489720"></a>
+
+#### 206U Offence to incur unauthorised election expense
+
+Every person is guilty of—
+
+- (a) a corrupt practice who wilfully contravenes [section 206T](#DLM3489719); and
+- (b) an illegal practice who contravenes [section 206T](#DLM3489719) in any other case.
+
+2007 No 111 [s 117(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206U: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489721"></a>
+
+#### 206V Maximum amount of registered promoter's total election expenses
+
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $300,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+
+(2) The amount in subsection (1) is inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489722"></a>
+
+#### 206W Apportionment of advertising expenses for publication of election advertisement promoted by registered promoter both before and during regulated period
+
+(1) This section applies if an election advertisement that is promoted by a registered promoter—
+
+- (a) is published both before the commencement of the regulated period and during the regulated period; or
+- (b) is published before the commencement of the regulated period and continues to be published during the regulated period.
+
+(2) If this section applies,—
+
+- (a) the election advertisement is deemed to have been published during the regulated period; but
+- (b) the advertising expenses for the publication of the election advertisement must be apportioned so that only a fair proportion of the expenses is attributed to being incurred during the regulated period.
+
+(3) Only the advertising expenses attributed to being incurred during the regulated period in accordance with subsection (2) are election expenses.
+
+2007 No 111 [s 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206W: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489723"></a>
+
+#### 206X Offence to pay election expenses in excess of prescribed maximum
+
+(1) This section applies to any registered promoter or other person who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any election expenses any sum in excess of the maximum amount prescribed by [section 206V](#DLM3489721).
+
+(2) The registered promoter or other person is guilty of—
+
+- (a) a corrupt practice if he or she knew the payment was in excess of the prescribed maximum amount; or
+- (b) an illegal practice in any other case, unless he or she proves that he or she took all reasonable steps to ensure that the election expenses did not exceed the prescribed maximum amount.
+
+(3) Every person who enters into an agreement or enters into an arrangement or understanding with any other person for the purpose of circumventing the maximum amount prescribed in [section 206V](#DLM3489721) is guilty of a corrupt practice.
+
+2007 No 111 [s 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206X: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489724"></a>
+
+#### 206Y Periods for claiming and paying registered promoter's election expenses
+
+(1) A claim for any election expenses against a registered promoter is recoverable only if it is sent to the registered promoter within 20 working days after the day on which the declaration required by [section 179(2)](#DLM309893) is made.
+
+(2) A claim that is sent to a registered promoter in accordance with subsection (1) must be paid within 40 working days after the day on which that declaration is made, and not otherwise.
+
+(3) A person who makes a payment in breach of this section is guilty of an illegal practice.
+
+(4) This section is subject to [sections 206Z](#DLM3489725) and [206ZA](#DLM3489726).
+
+2007 No 111 [s 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206Y: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489725"></a>
+
+#### 206Z Procedure if claim disputed
+
+(1) If a registered promoter, in the case of a claim for election expenses sent to a registered promoter within the period specified in [section 206Y(1)](#DLM3489724), disputes the claim or fails to pay the claim within the period of 40 working days specified in section 206Y(2), then—
+
+- (a) the claim is to be treated as a disputed claim; and
+- (b) the claimant may, if he or she thinks fit, within 20 working days after the expiry of that period of 40 working days, bring an action for the disputed claim in any court of competent jurisdiction.
+
+(2) Any sum paid by the registered promoter in accordance with a judgment or order of the court in any such action is to be treated as paid within the period specified in [section 206Y(2)](#DLM3489724).
+
+2007 No 111 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206Z: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489726"></a>
+
+#### 206ZA Leave to pay claim after time limitation
+
+(1) On the application of a claimant or a registered promoter, a District Court may make an order granting leave to the registered promoter to pay—
+
+- (a) a claim for election expenses sent after the period specified in [section 206Y(1)](#DLM3489724); or
+- (b) a claim not paid in the period specified in [section 206Y(2)](#DLM3489724); or
+- (c) a disputed claim in respect of which an action was not brought within the period specified in [section 206Z(1)(b)](#DLM3489725).
+
+(2) Any sum paid by the registered promoter in accordance with an order made under subsection (1) is to be treated as having been paid within the period specified in [section 206Y(2)](#DLM3489724).
+
+2007 No 111 [s 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZA: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489727"></a>
+
+#### 206ZB Invoice and receipt required for election expenses of $50 or more
+
+(1) Every payment made in respect of any election expenses of a registered promoter must be vouched by an invoice stating the particulars, and by a receipt.
+
+(2) Subsection (1) does not apply to a payment less than $50.
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZB: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489728"></a>
+
+#### 206ZC Return of registered promoter's election expenses
+
+(1) This section applies to a registered promoter whose total election expenses in respect of any regulated period exceed $100,000 (inclusive of goods and services tax).
+
+(2) Within 70 working days after polling day, the registered promoter must file a return of election expenses with the Electoral Commission.
+
+(3) If the registered promoter is not an individual or a company, the return must be filed by the registered promoter's representative who is duly authorised to file the return.
+
+(4) A return filed under subsection (2) must be in the form required by the Electoral Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZC: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489729"></a>
+
+#### 206ZD Electoral Commission may require auditor's report on return of registered promoter's election expenses
+
+(1) If the Electoral Commission has reasonable grounds to believe that a return filed under [section 206ZC](#DLM3489728) may contain any false or misleading information, the Electoral Commission may require the registered promoter (at the registered promoter's expense) to obtain from an auditor a report on the return.
+
+(2) The auditor must state in the report—
+
+- (a) the position shown by the return in respect of the requirement that the registered promoter's total election expenses must not exceed the maximum amount prescribed by [section 206V](#DLM3489721); and
+- (b) either—
+  - (i) whether, in the auditor's opinion, the position stated under paragraph (a) is correct; or
+  - (ii) that the auditor has been unable to form an opinion as to whether the position stated under paragraph (a) is correct.
+
+(3) The auditor must make any examinations that the auditor considers necessary.
+
+(4) The auditor must specify in the report any case in which—
+
+- (a) the auditor has not received from the registered promoter all the information that the auditor requires to carry out his or her duties; or
+- (b) proper records of the registered promoter's election expenses have not, in the auditor's opinion, been kept by the registered promoter.
+
+(5) The auditor—
+
+- (a) must have access at all reasonable times to all records, documents, and accounts that relate to the registered promoter's election expenses and that are held by the registered promoter; and
+- (b) may require the registered promoter to provide any information and explanation that, in the auditor's opinion, may be necessary to enable the auditor to prepare the report.
+
+2007 No 111 [s 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZD: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489730"></a>
+
+#### 206ZE Offences relating to return of registered promoter's election expenses
+
+(1) A registered promoter who fails, without reasonable excuse, to comply with [section 206ZC](#DLM3489728) is liable on summary conviction to a fine not exceeding $40,000.
+
+(2) A registered promoter who files a return under [section 206ZC](#DLM3489728) that is false in any material particular is guilty of—
+
+- (a) a corrupt practice if the registered promoter filed the return knowing it to be false in any material particular:
+- (b) an illegal practice in any other case unless the registered promoter proves that—
+  - (i) he or she had no intention to misstate or conceal the facts; and
+  - (ii) he or she took all reasonable steps in the circumstances to ensure that the information was accurate.
+
+(3) If the registered promoter is not an individual or a company, the registered promoter's representative who files the return in accordance with [section 206ZC(3)](#DLM3489728) is liable under subsections (1) and (2).
+
+(4) Subsection (3) does not limit the liability of a registered promoter under subsection (1) or (2).
+
+2007 No 111 [s 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZE: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489731"></a>
+
+#### 206ZF Obligation to retain records necessary to verify return of registered promoter's election expenses
+
+(1) A registered promoter must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable a return filed under [section 206ZC](#DLM3489728) to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
+
+(2) A registered promoter who fails, without reasonable excuse, to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+
+2007 No 111 [s 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZF: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489732"></a>
+
+#### 206ZG Duty of Electoral Commission
+
+(1) If the Electoral Commission believes that any person has committed an offence specified in this subpart, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
+
+2007 No 111 [s 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZG: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
+<a id="DLM3489733"></a>
+
+#### 206ZH Return of registered promoter's election expenses to be publicly available
+
+(1) The Electoral Commission may publish, in any manner that the Electoral Commission considers appropriate, every return filed under [section 206ZC](#DLM3489728).
+
+(2) During the public inspection period, the Electoral Commission must make available for public inspection a copy of every return filed under [section 206ZC](#DLM3489728).
+
+(3) The Electoral Commission may make inspection under subsection (2) subject to the payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+2007 No 111 [s 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206ZH: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
+
 <a id="DLM1867484"></a>
 
 ### Subpart 3 General provisions relating to donations
@@ -8029,10 +9219,12 @@ Nothing in this subpart validates any use of public money that would otherwise b
 **candidate donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a candidate, or to any person on the candidate's behalf, for use in the candidate's campaign for election and—
 
 - (a) includes,—
-  - (i) where goods or services are provided to a candidate, or to any person on the candidate's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $200, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (i) where goods or services are provided to a candidate, or to any person on the candidate's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $300, the amount of the difference between the former value and the reasonable market value of those goods or services; and
   - (ii) where goods or services are provided by a candidate under a contract or arrangement at a value that is more than their reasonable market value, the amount of the difference between that value and the reasonable market value of those goods or services; and
   - (iii) where credit is provided to a candidate on terms and conditions substantially more favourable than the commercial terms and conditions prevailing at the time for the same or similar credit, the value to the candidate of those more favourable terms and conditions; but
-- (b) excludes the labour of any person that is provided to a candidate free of charge by that person
+- (b) excludes,—
+  - (i) the labour of any person that is provided to a candidate free of charge by that person; and
+  - (ii) goods or services provided free of charge to a candidate, or to any person on the candidate's behalf, that have a reasonable market value of $300 or less
 
 **contribution** means any thing (being money or the equivalent of money or goods or services or a combination of those things) that makes up a donation or is included in a donation or has been used to wholly or partly fund a donation, and that—
 
@@ -8054,12 +9246,13 @@ Nothing in this subpart validates any use of public money that would otherwise b
 **party donation** means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) that is made to a party, or to any person or body of persons on behalf of the party who are involved in the administration of the affairs of the party, and—
 
 - (a) includes,—
-  - (i) where goods or services are provided to a party, or to any person on the party's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $1,000, the amount of the difference between the former value and the reasonable market value of those goods or services; and
+  - (i) where goods or services are provided to a party, or to any person on the party's behalf, under a contract or arrangement at a value less than their reasonable market value, the latter being a value that exceeds $1,500, the amount of the difference between the former value and the reasonable market value of those goods or services; and
   - (ii) where goods or services are provided by a party under a contract or arrangement at a value that is more than their reasonable market value, the amount of the difference between that value and the reasonable market value of those goods or services; and
   - (iii) where credit is provided to a party on terms and conditions substantially more favourable than the commercial terms and conditions prevailing at the time for the same or similar credit, the value to the party of those more favourable terms and conditions; but
 - (b) excludes—
   - (i) the labour of any person that is provided to a party free of charge by that person; and
-  - (ii) any candidate donation that is included in a return made by a candidate under [section 209](#DLM1868338)
+  - (ii) goods or services provided free of charge to a party, or to any person on the party's behalf, that have a reasonable market value of $1,500 or less; and
+  - (iii) any candidate donation that is included in a return made by a candidate under [section 209](#DLM1868338)
 
 **receive**, in relation to a donation, means to get a donation that has been given or sent by—
 
@@ -8078,6 +9271,11 @@ Nothing in this subpart validates any use of public money that would otherwise b
 <details><summary>Amendment history</summary>
 
 - Section 207: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207(2) **candidate donation** paragraph (a)(i): amended, on 1 January 2011, by [section 16(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **candidate donation** paragraph (b): substituted, on 1 January 2011, by [section 16(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **party donation** paragraph (a)(i): amended, on 1 January 2011, by [section 16(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **party donation** paragraph (b)(ii): substituted, on 1 January 2011, by [section 16(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207(2) **party donation** paragraph (b)(iii): added, on 1 January 2011, by [section 16(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926431) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8101,13 +9299,17 @@ All references to an amount or value of a donation or contribution are inclusive
 
 (1) Every person to whom a candidate donation is given or sent must, within 10 working days after receiving the donation, transmit the donation to the candidate.
 
-(2) Every person to whom a party donation is given or sent must, within 10 working days after receiving the donation, transmit the donation to the party secretary.
+(2) Every person to whom a party donation is given or sent must, within 10 working days after receiving the donation, either—
+
+- (a) transmit the donation to the party secretary; or
+- (b) deposit the donation into a bank account nominated by the party secretary.
 
 2007 No 111 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207B: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207B(2): substituted, on 1 January 2011, by [section 17](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383766) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8115,13 +9317,13 @@ All references to an amount or value of a donation or contribution are inclusive
 
 #### 207C Contributors to be identified
 
-(1) This section applies to a donation that is funded from contributions.
+(1) This section applies to a donation (other than an anonymous donation) that is funded from contributions.
 
 (2) If this section applies to a donation, the donor must, at the time of making the donation,—
 
 - (a) disclose the fact that the donation is funded from contributions; and
-- (b) if 1 or more contributions are each in sum or value $1,000 or less, disclose the total amount of those contributions; and
-- (c) if 1 or more contributions are each in sum or value more than $1,000, disclose the following information about those contributions:
+- (b) if 1 or more contributions are each in sum or value $1,500 or less, disclose the total amount of those contributions; and
+- (c) if 1 or more contributions are each in sum or value more than $1,500, disclose the following information about those contributions:
   - (i) the total amount of those contributions; and
   - (ii) the information described in subsection (3) about those contributions.
 
@@ -8141,6 +9343,9 @@ All references to an amount or value of a donation or contribution are inclusive
 <details><summary>Amendment history</summary>
 
 - Section 207C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207C(1): amended, on 1 January 2011, by [section 18(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207C(2)(b): amended, on 1 January 2011, by [section 18(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207C(2)(c): amended, on 1 January 2011, by [section 18(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926435) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8196,15 +9401,17 @@ A transmitter who fails to comply with [section 207E](#DLM1868309) with the inte
 
 #### 207G Disclosure of identity of donor
 
-(1) If any person involved in the administration of the affairs of a candidate in relation to his or her election campaign knows the identity of the donor of an anonymous candidate donation exceeding $1,000, the person must disclose the identity of the donor to the candidate.
+(1) If any person involved in the administration of the affairs of a candidate in relation to his or her election campaign knows the identity of the donor of an anonymous candidate donation exceeding $1,500, the person must disclose the identity of the donor to the candidate.
 
-(2) If a candidate, list candidate, or any person involved in the administration of the affairs of a party knows the identity of the donor of an anonymous party donation exceeding $1,000, the candidate, list candidate, or person must disclose the identity of the donor to the party secretary.
+(2) If a candidate, list candidate, or any person involved in the administration of the affairs of a party knows the identity of the donor of an anonymous party donation exceeding $1,500, the candidate, list candidate, or person must disclose the identity of the donor to the party secretary.
 
 2007 No 111 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207G: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207G(1): amended, on 1 January 2011, by [section 19](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383767) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207G(2): amended, on 1 January 2011, by [section 19](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383767) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8224,11 +9431,11 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 <a id="DLM1868313"></a>
 
-#### 207I Anonymous donation may not exceed $1,000
+#### 207I Anonymous donation may not exceed $1,500
 
-(1) If an anonymous candidate donation exceeding $1,000 is received by a candidate, the candidate must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,000.
+(1) If an anonymous candidate donation exceeding $1,500 is received by a candidate, the candidate must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,500.
 
-(2) If an anonymous party donation exceeding $1,000 is received by a party secretary, the party secretary must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,000.
+(2) If an anonymous party donation exceeding $1,500 is received by a party secretary, the party secretary must, within 20 working days of receipt of the donation, pay to the Electoral Commission the amount of the donation, or its value, less $1,500.
 
 (3) All amounts received by the Electoral Commission under this section must be paid into a Crown Bank Account.
 
@@ -8237,7 +9444,10 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 <details><summary>Amendment history</summary>
 
 - Section 207I: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 207I heading: amended, on 1 January 2011, by [section 20(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207I(1): amended, on 1 January 2011, by [section 20(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207I(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 207I(2): amended, on 1 January 2011, by [section 20(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383768) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207I(3): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -8246,7 +9456,7 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 #### 207J Offence relating to contravention of section 207I
 
-(1) A person who enters into an agreement, arrangement, or understanding with any other person that has the effect of circumventing [section 207I(1)](#DLM1868313) or (2) is guilty of—
+(1) A person who enters into an agreement, arrangement, or understanding with any other person that has the effect of circumventing [section 207I(1) or (2)](#DLM1868313) is guilty of—
 
 - (a) a corrupt practice if the circumvention is wilful; or
 - (b) an illegal practice in any other case.
@@ -8263,7 +9473,7 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 <a id="DLM1868315"></a>
 
-#### 207K Overseas donation may not exceed $1,000
+#### 207K Overseas donation or contribution may not exceed $1,500
 
 (1) For the purposes of this section, **overseas person** means—
 
@@ -8273,12 +9483,17 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 - (b) a body corporate incorporated outside New Zealand; or
 - (c) an unincorporated body that has its head office or principal place of business outside New Zealand.
 
-(2) If a donation exceeding $1,000 is received from an overseas person by a candidate or party secretary, the candidate or party secretary must, within 20 working days of receipt of the donation,—
+(2) If a candidate receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign exceeds $1,500, the candidate must, within 20 working days of receipt of the donation,—
 
-- (a) return to the overseas person the amount of the donation, or its value, less $1,000; or
-- (b) if this is not possible, pay the amount of the donation, or its value, less $1,000 to the Electoral Commission.
+- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $1,500; or
+- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $1,500 to the Electoral Commission.
 
-(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $1,000 from an overseas person, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
+(2A) If a party secretary receives from an overseas person a donation that either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the same year ending 31 December exceeds $1,500, the party secretary must, within 20 working days of receipt of the donation,—
+
+- (a) return to the overseas person the total amount donated by the overseas person, or its value, less $1,500; or
+- (b) if this is not possible, pay the total amount donated by the overseas person, or its value, less $1,500 to the Electoral Commission.
+
+(3) If a candidate or party secretary receives, from a donor who is not an overseas person (as defined in subsection (1)), a donation funded from contributions that includes any contribution exceeding $1,500 from an overseas person, the candidate or party secretary must, within 20 working days after notification of that fact under [section 207C](#DLM1868307),—
 
 - (a) give back to the donor the amount of the donation, or its value; or
 - (b) if this is not possible, pay the amount of the donation, or its value, to the Electoral Commission.
@@ -8290,7 +9505,10 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 <details><summary>Amendment history</summary>
 
 - Section 207K: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
-- Section 207K(2)(b): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 207K heading: substituted, on 1 January 2011, by [section 21(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(2): substituted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(2A): inserted, on 1 January 2011, by [section 21(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 207K(3): amended, on 1 January 2011, by [section 21(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926440) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 207K(3)(b): substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 207K(4): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -8305,13 +9523,27 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 - (a) a corrupt practice if the circumvention is wilful; or
 - (b) an illegal practice in any other case.
 
-(2) A candidate or party secretary who contravenes [section 207K(2)](#DLM1868315) or (3) is guilty of an illegal practice.
+(2) A candidate or party secretary who contravenes [section 207K(2) or (3)](#DLM1868315) is guilty of an illegal practice.
 
 2007 No 111 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 207L: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+
+</details>
+
+<a id="DLM3489772"></a>
+
+#### 207LA Offence relating to splitting party donation or contribution to party donation
+
+(1) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a party donation in order to conceal the total amount of the donation and avoid the donation's inclusion by the party secretary in the return of party donations under [section 210(1)(a)](#DLM1868345).
+
+(2) A person is guilty of a corrupt practice who directs or procures, or is actively involved in directing or procuring, 2 or more bodies corporate to split between the bodies corporate a contribution to a party donation in order to conceal the total amount of the contribution and avoid the contribution's inclusion by the party secretary in the return of party donations under [section 210(1)(b)](#DLM1868345).
+
+<details><summary>Amendment history</summary>
+
+- Section 207LA: inserted, on 1 January 2011, by [section 22](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383769) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8351,11 +9583,15 @@ A person who fails to comply with [section 207G](#DLM1868311) with the intention
 
 #### 207O Duty of Electoral Commission in relation to donations
 
-If the Electoral Commission believes that any person has committed an offence against this subpart or against [subparts 4](#DLM1868322) to [6](#DLM1868344) of this Part, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+(1) If the Electoral Commission believes that any person has committed an offence against this subpart or [subparts 4 to 6](#DLM1868322) of this Part, the Electoral Commission must report the facts on which that belief is based to the New Zealand Police.
+
+(2) Subsection (1) does not apply if the Electoral Commission considers that the offence is so inconsequential that there is no public interest in reporting those facts to the New Zealand Police.
+
+2007 No 111 [ss 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 207O: substituted, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 207O: substituted, on 1 January 2011, by [section 23](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383771) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8403,18 +9639,18 @@ In this subpart, unless the context otherwise requires,—
 
 #### 208A Method of making donation protected from disclosure
 
-(1) This section applies to any person who intends to make a donation in excess of $1,000 to a party while preventing the disclosure of the person's identity to—
+(1) This section applies to any person who intends to make a donation in excess of $1,500 to a party while preventing the disclosure of the person's identity to—
 
 - (a) the party concerned; and
 - (b) the public generally.
 
-(2) A person to whom this section applies may send a donation in excess of $1,000 by way of a cheque, cash, or a bank draft to the Electoral Commission.
+(2) A person to whom this section applies may send a donation in excess of $1,500 by way of a cheque, cash, or a bank draft to the Electoral Commission.
 
 (3) A donation under subsection (2) must be accompanied by a statement identifying—
 
 - (a) the name of the party that is to receive the donation; and
 - (b) the full name and address of the donor; and
-- (c) if the donation made by the donor includes or comprises contributions from others, the name and address of every person who has contributed in excess of $1,000.
+- (c) if the donation made by the donor includes or comprises contributions from others, the name and address of every person who has contributed in excess of $1,500.
 
 (4) The Electoral Commission may request the donor to provide any further information the Commission considers necessary to confirm the identity of the donor or other details provided by the donor, and the donor must take all reasonable steps to comply with such a request as soon as is practicable.
 
@@ -8423,6 +9659,9 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 208A: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 208A(1): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 208A(2): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 208A(3)(c): amended, on 1 January 2011, by [section 25](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383774) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8455,7 +9694,7 @@ In this subpart, unless the context otherwise requires,—
 
 The Electoral Commission—
 
-- (a) must, as soon as practicable after the commencement of this Act, publish on its Internet site, and by any other means the Commission considers appropriate, guidance specifying the relevant figures that constitute the maximum amounts referred to in [section 208B(1)](#DLM1868329) and (2); and
+- (a) must, as soon as practicable after the commencement of this Act, publish on its Internet site, and by any other means the Commission considers appropriate, guidance specifying the relevant figures that constitute the maximum amounts referred to in [section 208B(1) and (2)](#DLM1868329); and
 - (b) may alter that guidance from time to time to reflect any changes in the relevant figures.
 
 2007 No 111 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
@@ -8586,17 +9825,18 @@ The Electoral Commission—
 
 (1) A candidate must, at the same time as filing a return of election expenses under [section 205K](#DLM1867453), file with the Electoral Commission a return setting out—
 
-- (a) the details specified in subsection (2) in respect of every candidate donation (other than a donation of the kind referred to in paragraphs (c) and (d)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person for use in the same campaign, exceeds $1,000 in sum or value; and
-- (c) the details specified in subsection (4) in respect of every anonymous candidate donation received by him or her exceeding $1,000; and
-- (d) the details specified in subsection (5) in respect of every candidate donation, or contribution to a candidate donation, received by him or her from an overseas person exceeding $1,000.
+- (a) the details specified in subsection (2) in respect of every candidate donation (other than a donation of the kind referred to in paragraphs (c) and (d)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor for use in the same campaign, exceeds $1,500 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person for use in the same campaign, exceeds $1,500 in sum or value; and
+- (c) the details specified in subsection (4) in respect of every anonymous candidate donation received by him or her exceeding $1,500; and
+- (d) the details specified in subsection (5) in respect of every candidate donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person for use in the same campaign, exceeds $1,500; and
+- (e) the details specified in subsection (5A) in respect of every contribution to a candidate donation received by him or her from an overseas person that exceeds $1,500.
 
 (2) The details referred to in subsection (1)(a) are—
 
 - (a) the name of the donor; and
 - (b) the address of the donor; and
-- (c) the amount of the donation; and
-- (d) the date the donation was received.
+- (c) the amount of the donation or, in the case of aggregated donations, the total amount of the donations; and
+- (d) the date the donation was received or, in the case of aggregated donations, the date that each donation was received.
 
 (3) The details referred to in subsection (1)(b) are—
 
@@ -8613,9 +9853,19 @@ The Electoral Commission—
 
 (5) The details referred to in subsection (1)(d) are—
 
-- (a) the date the donation or contribution was received; and
-- (b) the amount of the donation or contribution; and
-- (c) the amount paid to the overseas person or to the Electoral Commission under [section 207K(2)](#DLM1868315) or (3), and the date that payment was made.
+- (a) the name of the overseas person; and
+- (b) the address of the overseas person; and
+- (c) the amount of the donation or, in the case of aggregated donations, the total amount of the donations; and
+- (d) the date the donation was received or, in the case of aggregated donations, the date each donation was received; and
+- (e) the amount returned to an overseas person or paid to the Electoral Commission under [section 207K(2)](#DLM1868315), and the date of that return or payment, as the case may be.
+
+(5A) The details referred to in subsection (1)(e) are—
+
+- (a) the name of the overseas person; and
+- (b) the address of the overseas person; and
+- (c) the amount of the contribution; and
+- (d) the date on which the related donation funded from the contribution was made; and
+- (e) the amount returned to the donor or paid to the Electoral Commission under [section 207K(3)](#DLM1868315), and the date of that return or payment, as the case may be.
 
 (6) Every return filed under subsection (1) must be in the form required by the Electoral Commission.
 
@@ -8625,8 +9875,16 @@ The Electoral Commission—
 
 - Section 209: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 209(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 209(1)(a): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(b): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(c): amended, on 1 January 2011, by [section 26(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(d): substituted, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(1)(e): added, on 1 January 2011, by [section 26(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(2)(c): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(2)(d): substituted, on 1 January 2011, by [section 26(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(4)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 209(5)(c): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 209(5): substituted, on 1 January 2011, by [section 26(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 209(5A): inserted, on 1 January 2011, by [section 26(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926443) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 209(6): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -8737,18 +9995,20 @@ If a candidate considers that there is no relevant information to disclose under
 
 (1) A party secretary must file with the Electoral Commission, by 30 April in each year, a return of the party donations setting out, for the year ending with the immediately preceding 31 December,—
 
-- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $10,000 in sum or value; and
-- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person during the year, exceeds $10,000 in sum or value; and
-- (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her exceeding $1,000; and
-- (d) the details specified in subsection (5) in respect of every party donation, or contribution to a party donation, received by him or her from an overseas person exceeding $1,000; and
-- (e) the details specified in subsection (6) in respect of every payment of donations received from the Electoral Commission under [section 208D](#DLM1868332).
+- (a) the details specified in subsection (2) for every party donation (other than a donation of the kind referred to in paragraphs (c) to (e)) received by him or her that, either on its own or when aggregated with all other donations made by or on behalf of the same donor during the year, exceeds $15,000 in sum or value; and
+- (b) whether [section 207C](#DLM1868307) applies to any donation, and if so, and to the extent known or ascertainable from the information supplied under that section, the details specified in subsection (3) in respect of every contribution referred to in section 207C notified to him or her that, either on its own or when aggregated with other contributions made by or on behalf of the same person during the year, exceeds $15,000 in sum or value; and
+- (c) the details specified in subsection (4) in respect of every anonymous party donation received by him or her exceeding $1,500; and
+- (d) the details specified in subsection (5) in respect of every party donation received by him or her from an overseas person that, either on its own or when aggregated with all other donations made by or on behalf of the same overseas person during the year, exceeds $1,500; and
+- (da) the details specified in subsection (5A) in respect of every contribution to a party donation received by him or her from an overseas person that exceeds $1,500; and
+- (e) the details specified in subsection (6) in respect of every payment of donations received from the Electoral Commission under [section 208D](#DLM1868332); and
+- (f) the details specified in subsection (6A) in respect of all other party donations received by him or her.
 
 (2) The details referred to in subsection (1)(a) are—
 
 - (a) the name of the donor; and
 - (b) the address of the donor; and
-- (c) the amount of the donation; and
-- (d) the date the donation was received.
+- (c) the amount of the donation or, in the case of aggregated donations, the total amount of the donations; and
+- (d) the date the donation was received or, in the case of aggregated donations, the date that each donation was received.
 
 (3) The details referred to in subsection (1)(b) are—
 
@@ -8765,15 +10025,32 @@ If a candidate considers that there is no relevant information to disclose under
 
 (5) The details referred to in subsection (1)(d) are—
 
-- (a) the date the donation or contribution was received; and
-- (b) the amount of the donation or contribution; and
-- (c) the amount paid to the overseas person or to the Electoral Commission under [section 207K(2)](#DLM1868315) or (3), and the date that payment was made.
+- (a) the name of the overseas person; and
+- (b) the address of the overseas person; and
+- (c) the amount of the donation or, in the case of aggregated donations, the total amount of the donations; and
+- (d) the date the donation was received or, in the case of aggregated donations, the date each donation was received; and
+- (e) the amount returned to an overseas person or paid to the Electoral Commission under [section 207K(2A)](#DLM1868315), and the date of that return or payment, as the case may be.
+
+(5A) The details referred to in subsection (1)(da) are—
+
+- (a) the name of the overseas person; and
+- (b) the address of the overseas person; and
+- (c) the amount of the contribution; and
+- (d) the date on which the related donation funded from the contribution was made; and
+- (e) the amount returned to the donor or paid to the Electoral Commission under [section 207K(3)](#DLM1868315), and the date of that return or payment, as the case may be.
 
 (6) The details referred to in subsection (1)(e) are—
 
 - (a) the date the payment was received; and
 - (b) the amount of the payment; and
 - (c) the amount of interest included in the payment.
+
+(6A) The details referred to in subsection (1)(f) are—
+
+- (a) the number of anonymous party donations received of an amount not exceeding $1,500, and the total amount of all such donations:
+- (b) the number of overseas party donations received of an amount not exceeding $1,500, and the total amount of all such donations:
+- (c) the number of all party donations received of an amount exceeding $1,500 but not exceeding $5,000, and the total amount of all such donations:
+- (d) the number of all party donations received of an amount exceeding $5,000 but not exceeding $15,000, and the total amount of all such donations.
 
 (7) Every return filed under subsection (1) must be—
 
@@ -8787,6 +10064,18 @@ If a candidate considers that there is no relevant information to disclose under
 <details><summary>Amendment history</summary>
 
 - Section 210: substituted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210(1)(a): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(b): amended, on 1 January 2011, by [section 27(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(c): amended, on 1 January 2011, by [section 27(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(d): substituted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(da): inserted, on 1 January 2011, by [section 27(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(e): amended, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(1)(f): added, on 1 January 2011, by [section 27(4)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(2)(c): substituted, on 1 January 2011, by [section 27(5)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(2)(d): substituted, on 1 January 2011, by [section 27(5)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(5): substituted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(5A): inserted, on 1 January 2011, by [section 27(6)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210(6A): inserted, on 1 January 2011, by [section 27(7)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926444) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8835,14 +10124,14 @@ If a party secretary considers that there is no relevant information to disclose
 
 <a id="DLM1868348"></a>
 
-#### 210C Return of party donation received from same donor exceeding $20,000
+#### 210C Return of party donation received from same donor exceeding $30,000
 
-(1) A party secretary must file with the Electoral Commission a return in respect of every party donation that exceeds $20,000.
+(1) A party secretary must file with the Electoral Commission a return in respect of every party donation that exceeds $30,000.
 
 (2) A party secretary must file with the Electoral Commission a return in respect of every party donation that—
 
 - (a) the party secretary knows is from a donor who in the 12 months immediately preceding the date of receipt of the donation (the **last 12 months**) has made 1 or more previous donations; and
-- (b) when aggregated with all previous donations received from the donor in the last 12 months exceeds $20,000.
+- (b) when aggregated with all previous donations received from the donor in the last 12 months exceeds $30,000.
 
 (3) If a return is made under subsection (2), the donations disclosed in that return must be disregarded when applying this section in relation to a party donation that is made after that return is filed.
 
@@ -8869,6 +10158,9 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 210C: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210C heading: amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210C(1): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 210C(2)(b): amended, on 1 January 2011, by [section 28](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383775) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -8876,7 +10168,10 @@ If a party secretary considers that there is no relevant information to disclose
 
 #### 210D Offences relating to return of party donations
 
-(1) A party secretary who fails, without reasonable excuse, to comply with [section 210](#DLM1868345) or [210C](#DLM1868348) commits an offence and is liable on summary conviction to a fine not exceeding $40,000.
+(1) A party secretary commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who fails, without reasonable excuse, to comply with—
+
+- (a) [section 210](#DLM1868345):
+- (b) [section 210C.](#DLM1868348)
 
 (2) A party secretary who files a return under [section 210](#DLM1868345) or [210C](#DLM1868348) that is false in any material particular is guilty of—
 
@@ -8890,6 +10185,7 @@ If a party secretary considers that there is no relevant information to disclose
 <details><summary>Amendment history</summary>
 
 - Section 210D: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 210D(1): substituted, on 1 January 2011, by [section 29](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926445) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -9337,40 +10633,19 @@ Where any person knowingly provides money for any purpose which is contrary to t
 
 #### 221 Advertisements for candidates and political parties
 
-(1) Subject to subsections (2) and (3), no person may publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast by any radio or television station, any advertisement that—
-
-- (a) is used or appears to be used to promote or procure the election of a constituency candidate; or
-- (b) encourages or persuades or appears to encourage or persuade voters to vote for a party registered under [Part 4](#DLM308569).
-
-(2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1)(a) if—
-
-- (a) the publication of that advertisement is authorised in writing by the candidate or the candidate's agent or, in the case of an advertisement relating to more than 1 candidate, the candidates or the party to which they belong; and
-- (b) the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of his or her place of residence or business.
-
-(3) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1)(b) if—
-
-- (a) the publication of that advertisement is authorised in writing by the party secretary or his or her delegate; and
-- (b) the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of his or her place of residence or business.
-
-(4) Subject to subsections (2) and (3), a person who wilfully contravenes subsection (1) is guilty of an illegal practice.
-
-(5) A candidate or the party secretary or his or her delegate will not be liable for an illegal practice under this section committed by an agent without the consent or connivance of the candidate or of the party secretary or his or her delegate, as the case may be.
-
-(6) Nothing in this section restricts the publication of any news or comments relating to an election in a newspaper or other periodical or in a radio or television broadcast made by a broadcaster within the meaning of [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
-
-1993 No 87 s 221 (pre-20 December 2007)
-
 <details><summary>Amendment history</summary>
 
-- Section 221: substituted, on 1 March 2009, by [section 8](../2009/1-electoral-amendment-act-2009.md#DLM1833682) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 221: repealed, on 1 January 2011, by [section 30](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926446) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310409"></a>
 
 #### 221A Electoral advertisements
 
-(1) Subject to subsection (2), no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election  unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person’s place of residence or business.
+(1) Subject to subsection (2), no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election (not being an election advertisement as defined in [section 3A](#DLM3486918)) unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person’s place of residence or business.
 
 (2) Subsection (1) shall not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, by the Chief Registrar of Electors, the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
 
@@ -9381,6 +10656,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 <details><summary>Amendment history</summary>
 
 - Section 221A: inserted, on 6 December 1995, by [section 82](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371012) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 221A(1): amended, on 1 January 2011, by [section 31](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3069608) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 221A(1): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 221A(2): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
@@ -9441,13 +10717,14 @@ Every person is guilty of an illegal practice who induces or procures to vote at
 
 - (a) a term of imprisonment not exceeding 2 years:
 - (b) a fine not exceeding—
-  - (i) $100,000 in the case of a person who is a constituency candidate or a party secretary and who is convicted of any corrupt practice under [Part 6A](#DLM1867438); or
+  - (i) $100,000 in the case of a person who is a constituency candidate, party secretary, or registered promoter and who is convicted of any corrupt practice under [Part 6A](#DLM1867438); or
   - (ii) $40,000 in any other case.
 
 (2) Every person who is guilty of any illegal practice is liable on conviction on indictment to a fine not exceeding—
 
-- (a) $40,000 in the case of a person who is a constituency candidate or a party secretary and who is convicted of any illegal practice under [Part 6A](#DLM1867438); or
-- (b) $10,000 in any other case.
+- (a) $40,000 in the case of a person who is a constituency candidate, party secretary, or registered promoter and who is convicted of any illegal practice under [Part 6AA](#DLM3486945) or [6A](#DLM1867438); or
+- (b) $40,000 in the case of a person who is an unregistered promoter and who is convicted of any illegal practice under [section 204B](#DLM3486963) or [204D](#DLM3486965); or
+- (c) $10,000 in any other case.
 
 (3) Subsection (1) does not apply in relation to a corrupt practice under—
 
@@ -9459,6 +10736,8 @@ Every person is guilty of an illegal practice who induces or procures to vote at
 <details><summary>Amendment history</summary>
 
 - Section 224: substituted, on 1 March 2009, by [section 10](../2009/1-electoral-amendment-act-2009.md#DLM1833687) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 224(1)(b)(i): amended, on 1 January 2011, by [section 32(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383776) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 224(2): substituted, on 1 January 2011, by [section 32(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383776) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Section 224 compare note: amended, on 1 October 2010, by [section 14](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469758) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 
 </details>
@@ -9480,7 +10759,12 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 - (a) [section 205N(1)](#DLM1867456):
 - (b) [section 206N(1)](#DLM1867479):
 - (c) [section 209B(1)](#DLM1868340):
-- (d) [section 210D(1)](#DLM1868350).
+- (d) [section 210D(1)(a)](#DLM1868350).
+
+(1A) A prosecution under [section 210D(1)(b)](#DLM1868350) or [206ZE(1)](#DLM3489730) must be commenced—
+
+- (a) within 6 months of the date on which the prosecutor is satisfied that there is sufficient evidence to warrant the commencement of the proceedings; but
+- (b) not later than 3 years after the offence was committed.
 
 (2) A prosecution against any person for a corrupt practice or an illegal practice must be commenced—
 
@@ -9492,6 +10776,8 @@ Any person charged with a corrupt practice may, if the circumstances warrant tha
 <details><summary>Amendment history</summary>
 
 - Section 226: substituted, on 1 March 2009, by [section 11](../2009/1-electoral-amendment-act-2009.md#DLM1833689) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 226(1)(d): substituted, on 1 January 2011, by [section 33(1)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 226(1A): inserted, on 1 January 2011, by [section 33(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926448) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 
 </details>
 
@@ -10142,6 +11428,47 @@ Where anything is omitted to be done or cannot be done at the time required by o
 provided that this section shall not apply with respect to the presentation of an election petition or to the giving of security for costs in relation to an election petition.
 
 1956 No 107 s 187
+
+<a id="DLM3491607"></a>
+
+#### 266A Expenditure limits to be adjusted each year by Order in Council
+
+(1) The Governor-General must, by Order in Council made on the recommendation of the Minister, in the manner provided in subsections (2) to (6), adjust the amounts specified in the following provisions:
+
+- (a) [section 204B(1)(d)](#DLM3486963) (which relates to the maximum amount of advertising expenses that may be incurred by an unregistered promoter):
+- (b) [section 205C](#DLM1867445) (which relates to the maximum amount of a candidate's election expenses):
+- (c) [section 206C](#DLM1867468) (which relates to the maximum amount of a party's election expenses):
+- (d) [section 206V](#DLM3489721) (which relates to the maximum amount of a registered promoter's election expenses).
+
+(2) The first Order in Council must—
+
+- (a) come into force on 1 July 2011; and
+- (b) adjust the amount referred to in [section 206C(1)(a)](#DLM1867468) to reflect the movement between the CPI for the quarter ending 30 September 2010 and the CPI for the quarter ending 31 March 2011.
+
+(3) Every subsequent Order in Council must—
+
+- (a) come into force on every following 1 July; and
+- (b) adjust the amounts referred to in subsection (1) to reflect the movement between the CPI for the quarter ending 31 March of the previous year and the CPI for the quarter ending 31 March of the current year.
+
+(4) If after adjustment in accordance with subsection (3)(b) any of the amounts specified in the following sections is not a whole number of hundred dollars, the adjusted amount must be rounded up to the next whole hundred dollars:
+
+- (a) [section 204B(1)(d)](#DLM3486963):
+- (b) [section 205C(1)(a) and (b)](#DLM1867445):
+- (c) [section 206C(1)(b) and (2)](#DLM1867468).
+
+(5) If after adjustment in accordance with subsection (2)(b) or (3)(b) the amount specified in [section 206C(1)(a)](#DLM1867468) or [206V](#DLM3489721) is not a whole number of thousand dollars, the adjusted amount must be rounded up to the next whole thousand dollars.
+
+(6) If an adjusted amount has been rounded up in accordance with subsection (4) or (5), the adjustment to that amount made the following year must be based on the adjusted amount as it was before it was rounded up.
+
+(7) In this section **CPI** means the Consumers Price Index All Groups published by Statistics New Zealand.
+
+2007 No 111 [s 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 266A: inserted, on 1 January 2011, by [section 34](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926449) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+
+</details>
 
 <a id="DLM310486"></a>
 
@@ -11362,18 +12689,6 @@ Until 1 March 2010, section 210C(3) of the principal Act must be read as if the 
 
 Sections 17 and 18 of this Act do not limit section 19 of the Interpretation Act 1999 (which enables the investigation and prosecution of offences committed under the Electoral Finance Act 2007 before it was repealed).
 
-<a id="DLM1869914"></a>
-
-#### 23 Transitional regulations
-
-Without limiting the powers conferred by sections 267 and 267A of the principal Act, the Governor-General may from time to time, by order in Council, make regulations—
-
-- (a) prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this subpart:
-- (b) providing that subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of either the Electoral Finance Act 2007 or the principal Act (including definitions) do not apply:
-  - (ii) specified terms have the meanings given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
-
 <a id="DLM1869915"></a>
 
 #### 24 Expiry of section 23
@@ -11382,7 +12697,7 @@ Section 23 expires on the close of 1 March 2011 and on the close of that date is
 
 2011-03-02
 
-[Section 23](#DLM1869914)
+Section 23
 
 **Electoral (Administration) Amendment Act 2010**
 
@@ -11618,11 +12933,47 @@ To avoid doubt,—
 - (b) a person who is not disqualified for registration as an elector by section 80(1)(d) of the principal Act immediately before the commencement of this Act is not disqualified for registration as an elector by that section (as substituted) immediately after the commencement of this Act on the ground of an existing sentence of imprisonment; and
 - (c) section 4 of this Act does not override section 17 of the Interpretation Act 1999.
 
+**Electoral (Finance Reform and Advance Voting) Amendment Act 2010**
+
+2010-12-20
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Electoral (Finance Reform and Advance Voting) Amendment Act 2010](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926303).
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2011.
+
+## Part 2 Transitional provisions and consequential amendments to other enactments
+
+#### 35 Provision relating to donations and contributions received before 1 January 2011
+
+For the avoidance of doubt,—
+
+- (a) any provision in this Act that amends the principal Act in respect of the amount of a donation or contribution does not apply to any donation or contribution received before 1 January 2011; and
+- (b) section 210(6A) of the principal Act (as inserted by section 27(7) of this Act) does not apply to any donation received before 1 January 2011.
+
+#### 36 Transitional elections
+
+(1) In this section, a **transitional election** is—
+
+- (a) a general election in respect of which—
+  - (i) polling day is a date after the commencement day but before 31 March 2011; and
+  - (ii) the regulated period would, had this Act been in force, have commenced before the commencement day:
+- (b) a by-election in respect of which the regulated period would, had this Act been in force, have commenced before the commencement day.
+
+(2) In the case of a transitional election, the provisions of the Electoral Act 1993 apply as if this Act had not been enacted.
+
+(3) In this section, **commencement day** means the day on which this Act comes into force.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11634,7 +12985,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -11662,6 +13013,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electoral (Finance Reform and Advance Voting) Amendment Act 2010](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926303) (2010 No 137)
 
 [Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700) (2010 No 128)
 
