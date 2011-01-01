@@ -9,21 +9,21 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 January 2011
 
 **Assent:** 26 November 1992
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Justice.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 An Act to amend the law relating to defamation and other malicious falsehoods
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM280691"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Defamation Act 1992.
 
-(2) This Act shall come into force on the 1st day of February 1993.
+(2) This Act shall come into force on 1 February 1993.
 
 <a id="DLM280692"></a>
 
@@ -39,37 +39,37 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Broadcaster** has the meaning given to it by section [2](../1989/25-broadcasting-act-1989.md#DLM155371) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364)
+**broadcaster** has the meaning given to it by [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989
 
-**Defamation** includes libel and slander
+**defamation** includes libel and slander
 
-**Distributor** includes—
+**distributor** includes—
 
-- (a) A bookseller; and
-- (b) A librarian:
+- (a) a bookseller; and
+- (b) a librarian
 
-**Judge**, in Parts [2](#DLM281215), [3](#DLM281237), and [4](#DLM281250) of this Act, means,—
+**Judge**, in [Parts 2](#DLM281215), [3](#DLM281237), and [4](#DLM281250), means,—
 
-- (a) In the case of any proceedings before the High Court, a Judge of that Court:
-- (b) In the case of any proceedings before a District Court, a Judge of that Court:
+- (a) in the case of any proceedings before the High Court, a Judge of that court:
+- (b) in the case of any proceedings before a District Court, a Judge of that court
 
-**News medium** means a medium for the dissemination, to the public or to a section of the public, of news, or observations on news, or advertisements
+**news medium** means a medium for the dissemination, to the public or to a section of the public, of news, or observations on news, or advertisements
 
-**Newspaper** means a paper—
+**newspaper** means a paper—
 
-- (a) Containing news or observations on news; or
-- (b) Consisting wholly or mainly of advertisements—
+- (a) containing news or observations on news; or
+- (b) consisting wholly or mainly of advertisements—
 
 that is published, in New Zealand or elsewhere, periodically at intervals not exceeding 3 months
 
-**Processor** means a person who prints or reproduces, or plays a role in printing or reproducing, any matter
+**processor** means a person who prints or reproduces, or plays a role in printing or reproducing, any matter
 
-**Working day** means any day of the week other than—
+**working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-(2) The provisions of Part [3](#DLM281237) of Schedule 1 to this Act shall also have effect for the purposes of the interpretation of that Schedule.
+(2) The provisions of [Part 3](#DLM281237) of Schedule 1 shall also have effect for the purposes of the interpretation of that schedule.
 
 <a id="DLM281209"></a>
 
@@ -109,8 +109,8 @@ In proceedings for slander of title, slander of goods, or other malicious falseh
 
 Proceedings for defamation brought by a body corporate shall fail unless the body corporate alleges and proves that the publication of the matter that is the subject of the proceedings—
 
-- (a) Has caused pecuniary loss; or
-- (b) Is likely to cause pecuniary loss—
+- (a) has caused pecuniary loss; or
+- (b) is likely to cause pecuniary loss—
 
 to that body corporate.
 
@@ -136,8 +136,8 @@ Proceedings for defamation based on a single publication constitute one cause of
 
 (3) In proceedings for defamation, a defence of truth shall succeed if—
 
-- (a) The defendant proves that the imputations contained in the matter that is the subject of the proceedings were true, or not materially different from the truth; or
-- (b) Where the proceedings are based on all or any of the matter contained in a publication, the defendant proves that the publication taken as a whole was in substance true, or was in substance not materially different from the truth.
+- (a) the defendant proves that the imputations contained in the matter that is the subject of the proceedings were true, or not materially different from the truth; or
+- (b) where the proceedings are based on all or any of the matter contained in a publication, the defendant proves that the publication taken as a whole was in substance true, or was in substance not materially different from the truth.
 
 1954 No 46 s 7
 
@@ -157,12 +157,12 @@ In proceedings for defamation, the defence known before the commencement of this
 
 (2) In any proceedings for defamation in respect of matter that includes or consists of an expression of opinion, a defence of honest opinion by a defendant who is not the author of the matter containing the opinion shall fail unless,—
 
-- (a) Where the author of the matter containing the opinion was, at the time of the publication of that matter, an employee or agent of the defendant, the defendant proves that—
-  - (i) The opinion, in its context and in the circumstances of the publication of the matter that is the subject of the proceedings, did not purport to be the opinion of the defendant; and
-  - (ii) The defendant believed that the opinion was the genuine opinion of the author of the matter containing the opinion:
-- (b) Where the author of the matter containing the opinion was not an employee or agent of the defendant at the time of the publication of that matter, the defendant proves that—
-  - (i) The opinion, in its context and in the circumstances of the publication of the matter that is the subject of the proceedings, did not purport to be the opinion of the defendant or of any employee or agent of the defendant; and
-  - (ii) The defendant had no reasonable cause to believe that the opinion was not the genuine opinion of the author of the matter containing the opinion.
+- (a) where the author of the matter containing the opinion was, at the time of the publication of that matter, an employee or agent of the defendant, the defendant proves that—
+  - (i) the opinion, in its context and in the circumstances of the publication of the matter that is the subject of the proceedings, did not purport to be the opinion of the defendant; and
+  - (ii) the defendant believed that the opinion was the genuine opinion of the author of the matter containing the opinion:
+- (b) where the author of the matter containing the opinion was not an employee or agent of the defendant at the time of the publication of that matter, the defendant proves that—
+  - (i) the opinion, in its context and in the circumstances of the publication of the matter that is the subject of the proceedings, did not purport to be the opinion of the defendant or of any employee or agent of the defendant; and
+  - (ii) the defendant had no reasonable cause to believe that the opinion was not the genuine opinion of the author of the matter containing the opinion.
 
 (3) A defence of honest opinion shall not fail because the defendant was motivated by malice.
 
@@ -172,8 +172,8 @@ In proceedings for defamation, the defence known before the commencement of this
 
 In proceedings for defamation in respect of matter that consists partly of statements of fact and partly of statements of opinion, a defence of honest opinion shall not fail merely because the defendant does not prove the truth of every statement of fact if the opinion is shown to be genuine opinion having regard to—
 
-- (a) Those facts (being facts that are alleged or referred to in the publication containing the matter that is the subject of the proceedings) that are proved to be true, or not materially different from the truth; or
-- (b) Any other facts that were generally known at the time of the publication and are proved to be true.
+- (a) those facts (being facts that are alleged or referred to in the publication containing the matter that is the subject of the proceedings) that are proved to be true, or not materially different from the truth; or
+- (b) any other facts that were generally known at the time of the publication and are proved to be true.
 
 1954 No 46 s 8
 
@@ -195,10 +195,10 @@ In any proceedings for defamation in which the defendant relies on a defence of 
 
 (3) The following publications are protected by absolute privilege:
 
-- (a) The publication, by or under the authority of the House of Representatives, of any document:
-- (b) The publication, to the House of Representatives, of any document, either by presenting the document to, or laying the document before, the House of Representatives:
-- (c) The publication, by or under the authority of the House of Representatives, or under the authority of any enactment, of an official or authorised record of the proceedings of the House of Representatives:
-- (d) The publication of a correct copy of any document or record to which paragraph [(a)](#DLM281224) or paragraph [(c)](#DLM281224) of this subsection applies.
+- (a) the publication, by or under the authority of the House of Representatives, of any document:
+- (b) the publication, to the House of Representatives, of any document, either by presenting the document to, or laying the document before, the House of Representatives:
+- (c) the publication, by or under the authority of the House of Representatives, or under the authority of any enactment, of an official or authorised record of the proceedings of the House of Representatives:
+- (d) the publication of a correct copy of any document or record to which paragraph (a) or paragraph (c) applies.
 
 1954 No 46 ss 18, 19
 
@@ -208,8 +208,8 @@ In any proceedings for defamation in which the defendant relies on a defence of 
 
 (1) Subject to any provision to the contrary in any other enactment, in any proceedings before—
 
-- (a) A tribunal or authority that is established by or pursuant to any enactment and that has power to compel the attendance of witnesses; or
-- (b) A tribunal or authority that has a duty to act judicially,—
+- (a) a tribunal or authority that is established by or pursuant to any enactment and that has power to compel the attendance of witnesses; or
+- (b) a tribunal or authority that has a duty to act judicially,—
 
 anything said, written, or done in those proceedings by a member of the tribunal or authority, or by a party, representative, or witness, is protected by absolute privilege.
 
@@ -219,7 +219,7 @@ anything said, written, or done in those proceedings by a member of the tribunal
 
 #### 15 Other rules of law relating to absolute privilege not affected
 
-Nothing in section [13](#DLM281224) or section [14](#DLM281225) of this Act limits any other rule of law that relates to absolute privilege.
+Nothing in [section 13](#DLM281224) or [section 14](#DLM281225) limits any other rule of law that relates to absolute privilege.
 
 ### Qualified privilege
 
@@ -227,9 +227,9 @@ Nothing in section [13](#DLM281224) or section [14](#DLM281225) of this Act limi
 
 #### 16 Qualified privilege
 
-(1) Subject to sections [17](#DLM281229) and [19](#DLM281231) of this Act, the matters specified in Part [1](#DLM281210) of Schedule 1 to this Act are protected by qualified privilege.
+(1) Subject to [sections 17](#DLM281229) and [19](#DLM281231), the matters specified in [Part 1](#DLM2730120) of Schedule 1 are protected by qualified privilege.
 
-(2) Subject to sections [17 to 19](#DLM281229) of this Act, the publication of a report or other matter specified in Part [2](#DLM281215) of Schedule 1 to this Act is protected by qualified privilege.
+(2) Subject to [sections 17 to 19](#DLM281229), the publication of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1 is protected by qualified privilege.
 
 (3) Nothing in this section limits any other rule of law relating to qualified privilege.
 
@@ -239,7 +239,7 @@ Nothing in section [13](#DLM281224) or section [14](#DLM281225) of this Act limi
 
 #### 17 Qualified privilege not to apply where publication prohibited
 
-Nothing in subsection [(1)](#DLM281228) or subsection [(2)](#DLM281228) of section 16 of this Act protects the publication of any report or other matter where the publication of that report or matter is prohibited by law, or by a lawful order, in New Zealand or in a territory in which the subject-matter of the report or matter arose.
+Nothing in subsection (1) or subsection (2) of [section 16](#DLM281228) protects the publication of any report or other matter where the publication of that report or matter is prohibited by law, or by a lawful order, in New Zealand or in a territory in which the subject matter of the report or matter arose.
 
 1954 No 46 s 17(3)(a)
 
@@ -247,12 +247,12 @@ Nothing in subsection [(1)](#DLM281228) or subsection [(2)](#DLM281228) of secti
 
 #### 18 Restrictions on qualified privilege in relation to Part 2 of Schedule 1
 
-(1) Nothing in section [16(2)](#DLM281228) of this Act protects the publication of a report or other matter specified in Part [2](#DLM281215) of Schedule 1 to this Act unless, at the time of that publication, the report or matter is a matter of public interest in any place in which that publication occurs.
+(1) Nothing in [section 16(2)](#DLM281228) protects the publication of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1 unless, at the time of that publication, the report or matter is a matter of public interest in any place in which that publication occurs.
 
-(2) In any proceedings for defamation in respect of the publication in any newspaper, or as part of a programme or service provided by a broadcaster, of a report or other matter specified in Part [2](#DLM281215) of Schedule 1 to this Act, a defence of qualified privilege under section [16(2)](#DLM281228) of this Act shall fail if the plaintiff alleges and proves—
+(2) In any proceedings for defamation in respect of the publication in any newspaper, or as part of a programme or service provided by a broadcaster, of a report or other matter specified in [Part 2](#DLM2730121) of Schedule 1, a defence of qualified privilege under [section 16(2)](#DLM281228)  shall fail if the plaintiff alleges and proves—
 
-- (a) That the plaintiff requested the defendant to publish, in the manner in which the original publication was made, a reasonable letter or statement by way of explanation or contradiction; and
-- (b) That the defendant has refused or failed to comply with that request, or has complied with that request in a manner that, having regard to all the circumstances, is not adequate or not reasonable.
+- (a) that the plaintiff requested the defendant to publish, in the manner in which the original publication was made, a reasonable letter or statement by way of explanation or contradiction; and
+- (b) that the defendant has refused or failed to comply with that request, or has complied with that request in a manner that, having regard to all the circumstances, is not adequate or not reasonable.
 
 1954 No 46 s 17(2), (3)(b)
 
@@ -262,7 +262,7 @@ Nothing in subsection [(1)](#DLM281228) or subsection [(2)](#DLM281228) of secti
 
 (1) In any proceedings for defamation, a defence of qualified privilege shall fail if the plaintiff proves that, in publishing the matter that is the subject of the proceedings, the defendant was predominantly motivated by ill will towards the plaintiff, or otherwise took improper advantage of the occasion of publication.
 
-(2) Subject to subsection [(1)](#DLM281231) of this section, a defence of qualified privilege shall not fail because the defendant was motivated by malice.
+(2) Subject to subsection (1), a defence of qualified privilege shall not fail because the defendant was motivated by malice.
 
 1954 No 46 s 17(2)
 
@@ -276,7 +276,7 @@ Nothing in subsection [(1)](#DLM281228) or subsection [(2)](#DLM281228) of secti
 
 (2) In proceedings for defamation, a defence of qualified privilege shall not fail merely because any person jointly responsible with the defendant for the publication of the matter in respect of which the proceedings are brought is proved, in publishing the matter, to have been motivated by ill will towards the plaintiff, or otherwise to have taken improper advantage of the occasion of publication.
 
-(3) Subsections [(1)](#DLM281233) and [(2)](#DLM281233) of this section apply whether or not the person jointly responsible with the defendant for the publication of the matter is a defendant in the proceedings.
+(3) Subsections (1) and (2) apply whether or not the person jointly responsible with the defendant for the publication of the matter is a defendant in the proceedings.
 
 (4) Nothing in this section affects the liability of a defendant in any proceedings for defamation for any act of the defendant's employee or agent.
 
@@ -286,9 +286,9 @@ Nothing in subsection [(1)](#DLM281228) or subsection [(2)](#DLM281228) of secti
 
 In any proceedings for defamation against any person who has published the matter that is the subject of the proceedings solely in the capacity of, or as the employee or agent of, a processor or a distributor, it is a defence if that person alleges and proves—
 
-- (a) That that person did not know that the matter contained the material that is alleged to be defamatory; and
-- (b) That that person did not know that the matter was of a character likely to contain material of a defamatory nature; and
-- (c) That that person's lack of knowledge was not due to any negligence on that person's part.
+- (a) that that person did not know that the matter contained the material that is alleged to be defamatory; and
+- (b) that that person did not know that the matter was of a character likely to contain material of a defamatory nature; and
+- (c) that that person's lack of knowledge was not due to any negligence on that person's part.
 
 <a id="DLM281235"></a>
 
@@ -300,11 +300,11 @@ It is a defence to proceedings for defamation if the defendant alleges and prove
 
 #### 23 Evidence of adequacy of redress
 
-(1) In proceedings for defamation, it is evidence of the reasonableness of a letter or statement by way of explanation or contradiction under section [18(2)(a)](#DLM281230) of this Act, or of a retraction or statement of explanation or rebuttal, or of both explanation and rebuttal, under section [25](#DLM281239) of this Act, that the party by whom it was proposed has offered to have any issues as to its content or presentation determined, in chambers, by a Judge.
+(1) In proceedings for defamation, it is evidence of the reasonableness of a letter or statement by way of explanation or contradiction under [section 18(2)(a)](#DLM281230), or of a retraction or statement of explanation or rebuttal, or of both explanation and rebuttal, under [section 25](#DLM281239), that the party by whom it was proposed has offered to have any issues as to its content or presentation determined, in chambers, by a Judge.
 
 (2) In proceedings for defamation, it is evidence of the unreasonableness of any such statement, letter, or retraction that the party by whom it was proposed has refused an offer by any other party to have any issues as to its content or presentation determined, in chambers, by a Judge.
 
-(3) Any issue as to the content or presentation of a letter or statement by way of explanation or contradiction under section [18(2)(a)](#DLM281230) of this Act, or of a retraction or statement of explanation or rebuttal, or of both explanation and rebuttal, under section [25](#DLM281239) of this Act, may, on the application of any person, be determined, in chambers, by a Judge.
+(3) Any issue as to the content or presentation of a letter or statement by way of explanation or contradiction under [section 18(2)(a)](#DLM281230), or of a retraction or statement of explanation or rebuttal, or of both explanation and rebuttal, under [section 25](#DLM281239), may, on the application of any person, be determined, in chambers, by a Judge.
 
 <a id="DLM281237"></a>
 
@@ -318,10 +318,10 @@ It is a defence to proceedings for defamation if the defendant alleges and prove
 
 (2) Where, in any proceedings for defamation,—
 
-- (a) The plaintiff seeks only a declaration and costs; and
-- (b) The Court makes the declaration sought,—
+- (a) the plaintiff seeks only a declaration and costs; and
+- (b) the court makes the declaration sought,—
 
-the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the Court orders otherwise.
+the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the court orders otherwise.
 
 <a id="DLM281239"></a>
 
@@ -329,15 +329,15 @@ the plaintiff shall be awarded solicitor and client costs against the defendant 
 
 (1) Any person who claims to have been defamed by any matter published in a news medium may, not later than 5 working days after that person becomes aware of the publication of that matter in that news medium, request the person who was responsible for the publication of that matter to publish, in the same medium as the publication complained of, with substantially similar prominence, and without undue delay,—
 
-- (a) A retraction of the matter in so far as it includes or consists of statements of fact; or
-- (b) A reasonable reply.
+- (a) a retraction of the matter in so far as it includes or consists of statements of fact; or
+- (b) a reasonable reply.
 
-(2) Where, in response to a request made under subsection [(1)](#DLM281239) of this section, a person agrees to publish a retraction or a reply, that person shall also offer to pay to the person who made the request (in this subsection referred to as the requester),—
+(2) Where, in response to a request made under subsection (1), a person agrees to publish a retraction or a reply, that person shall also offer to pay to the person who made the request (in this subsection referred to as the requester),—
 
-- (a) Where it is agreed to publish a reply, the cost of publishing that reply; and
-- (b) The solicitor and client costs incurred by the requester in connection with the publication of the retraction or reply; and
-- (c) All other expenses reasonably incurred by the requester in connection with the publication complained of; and
-- (d) Compensation for any pecuniary loss suffered by the requester as a direct result of the publication complained of.
+- (a) where it is agreed to publish a reply, the cost of publishing that reply; and
+- (b) the solicitor and client costs incurred by the requester in connection with the publication of the retraction or reply; and
+- (c) all other expenses reasonably incurred by the requester in connection with the publication complained of; and
+- (d) compensation for any pecuniary loss suffered by the requester as a direct result of the publication complained of.
 
 (3) In this section, **reply** means a statement of explanation or rebuttal, or of both explanation and rebuttal.
 
@@ -345,43 +345,43 @@ the plaintiff shall be awarded solicitor and client costs against the defendant 
 
 #### 26 Court may recommend correction
 
-(1) In any proceedings for defamation, the plaintiff may seek a recommendation from the Court that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings, and the Court may make such a recommendation.
+(1) In any proceedings for defamation, the plaintiff may seek a recommendation from the court that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings, and the court may make such a recommendation.
 
 (2) Where, in any proceedings for defamation,—
 
-- (a) The Court recommends that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings; and
-- (b) The defendant publishes or causes to be published a correction in accordance with the terms of that recommendation,—
+- (a) the court recommends that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings; and
+- (b) the defendant publishes or causes to be published a correction in accordance with the terms of that recommendation,—
 
 then—
 
-- (c) The plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the Court orders otherwise; and
-- (d) The plaintiff shall be entitled to no other relief or remedy against that defendant in those proceedings; and
-- (e) The proceedings, so far as they relate to that defendant, shall be deemed to be finally determined by virtue of this section.
+- (c) the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the court orders otherwise; and
+- (d) the plaintiff shall be entitled to no other relief or remedy against that defendant in those proceedings; and
+- (e) the proceedings, so far as they relate to that defendant, shall be deemed to be finally determined by virtue of this section.
 
 (3) Where, in any proceedings for defamation,—
 
-- (a) The Court recommends that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings; and
-- (b) The defendant fails to publish or cause to be published a correction in accordance with the terms of that recommendation,—
+- (a) the court recommends that the defendant publish or cause to be published a correction of the matter that is the subject of the proceedings; and
+- (b) the defendant fails to publish or cause to be published a correction in accordance with the terms of that recommendation,—
 
-then, if the Court gives final judgment in favour of the plaintiff in those proceedings,—
+then, if the court gives final judgment in favour of the plaintiff in those proceedings,—
 
-- (c) That failure shall be taken into account in the assessment of any damages awarded against the defendant; and
-- (d) The plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the Court orders otherwise.
+- (c) that failure shall be taken into account in the assessment of any damages awarded against the defendant; and
+- (d) the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the court orders otherwise.
 
 <a id="DLM281242"></a>
 
 #### 27 Court may make recommendations as to content, etc, of correction
 
-(1) In recommending, pursuant to section [26(1)](#DLM281241) of this Act, the publication of a correction, a Court may include recommendations relating to—
+(1) In recommending, pursuant to [section 26(1)](#DLM281241), the publication of a correction, a court may include recommendations relating to—
 
-- (a) The content of the correction:
-- (b) The time of publication of the correction:
-- (c) The prominence to be given to the correction in the particular medium in which it is published.
+- (a) the content of the correction:
+- (b) the time of publication of the correction:
+- (c) the prominence to be given to the correction in the particular medium in which it is published.
 
-(2) In making any recommendation under subsection [(1)](#DLM281242) of this section, the Court shall have regard—
+(2) In making any recommendation under subsection (1), the court shall have regard—
 
-- (a) To the context and circumstances in which the matter that is the subject of the proceedings was published, including the manner and extent of publication; and
-- (b) In the case of matter published in a periodical, or in the course of a regular activity or presentation (including a radio or television programme), to the proper interest of the defendant in maintaining the style and character of the periodical, activity, or presentation.
+- (a) to the context and circumstances in which the matter that is the subject of the proceedings was published, including the manner and extent of publication; and
+- (b) in the case of matter published in a periodical, or in the course of a regular activity or presentation (including a radio or television programme), to the proper interest of the defendant in maintaining the style and character of the periodical, activity, or presentation.
 
 <a id="DLM281243"></a>
 
@@ -395,10 +395,10 @@ In any proceedings for defamation, punitive damages may be awarded against a def
 
 In assessing damages in any proceedings for defamation, the following matters shall be taken into account in mitigation of damages:
 
-- (a) In respect of the publication of any correction, retraction, or apology published by the defendant, the nature, extent, form, manner, and time of that publication:
-- (b) In respect of the publication, by the defendant, of any statement of explanation or rebuttal, or of both explanation and rebuttal, in relation to the matter that is the subject of the proceedings, the nature, extent, form, manner, and time of that publication:
-- (c) The terms of any injunction or declaration that the Court proposes to make or grant:
-- (d) Any delay between the publication of the matter in respect of which the proceedings are brought and the decision of the Court in those proceedings, being delay for which the plaintiff was responsible.
+- (a) in respect of the publication of any correction, retraction, or apology published by the defendant, the nature, extent, form, manner, and time of that publication:
+- (b) in respect of the publication, by the defendant, of any statement of explanation or rebuttal, or of both explanation and rebuttal, in relation to the matter that is the subject of the proceedings, the nature, extent, form, manner, and time of that publication:
+- (c) the terms of any injunction or declaration that the court proposes to make or grant:
+- (d) any delay between the publication of the matter in respect of which the proceedings are brought and the decision of the court in those proceedings, being delay for which the plaintiff was responsible.
 
 1954 No 46 s 12
 
@@ -414,9 +414,9 @@ In any proceedings for defamation, the defendant may prove, in mitigation of dam
 
 In any proceedings for defamation, the defendant may prove, in mitigation of damages, that the plaintiff—
 
-- (a) Has already recovered damages; or
-- (b) Has brought proceedings to recover damages; or
-- (c) Has received or agreed to receive compensation—
+- (a) has already recovered damages; or
+- (b) has brought proceedings to recover damages; or
+- (c) has received or agreed to receive compensation—
 
 in respect of any other publication by the defendant, or by any other person, of matter that is the same or substantially the same as the matter that is the subject of the proceedings.
 
@@ -426,42 +426,42 @@ in respect of any other publication by the defendant, or by any other person, of
 
 #### 32 Defendant's right to prove other matters in mitigation of damages not affected
 
-Nothing in section [29](#DLM281244) or section [30](#DLM281245) or section [31](#DLM281246) of this Act limits any other rule of law by virtue of which any matter is required or permitted to be taken into account, in assessing damages in any proceedings for defamation, in mitigation of damages.
+Nothing in [section 29](#DLM281244) or [section 30](#DLM281245) or [section 31](#DLM281246) limits any other rule of law by virtue of which any matter is required or permitted to be taken into account, in assessing damages in any proceedings for defamation, in mitigation of damages.
 
 <a id="DLM281248"></a>
 
 #### 33 Review of damages
 
-(1) In any proceedings for defamation, where a verdict is set aside by the Court by which the proceedings are tried, or by any Court on appeal, on the ground that the damages awarded in the proceedings are excessive or are inadequate, the Court by which the verdict is set aside may, with the consent of the plaintiff and of every defendant against whom the award was made, substitute its own award of damages in the proceedings.
+(1) In any proceedings for defamation, where a verdict is set aside by the court by which the proceedings are tried, or by any court on appeal, on the ground that the damages awarded in the proceedings are excessive or are inadequate, the court by which the verdict is set aside may, with the consent of the plaintiff and of every defendant against whom the award was made, substitute its own award of damages in the proceedings.
 
-(2) Where a Court substitutes its own award of damages under subsection [(1)](#DLM281248) of this section, the award so substituted shall be final.
+(2) Where a court substitutes its own award of damages under subsection (1), the award so substituted shall be final.
 
 <a id="DLM281249"></a>
 
-#### 34 Statements in open Court
+#### 34 Statements in open court
 
-(1) In any proceedings for defamation, a statement may be made by a party in open Court only in one or more of the following circumstances:
+(1) In any proceedings for defamation, a statement may be made by a party in open court only in 1 or more of the following circumstances:
 
-- (a) At any time before the final disposition of the proceedings, where—
-  - (i) The parties have agreed that such a statement may be made, and have agreed on the terms of the statement; and
-  - (ii) The Judge, in chambers, has granted leave to make the statement:
-- (b) Where the proceedings have been settled, and the terms of the settlement permit the party to make the statement:
-- (c) By the plaintiff, where the plaintiff has accepted, in full satisfaction of the plaintiff's claim, money paid into Court by the defendant, unless the plaintiff has agreed not to make such a statement.
+- (a) at any time before the final disposition of the proceedings, where—
+  - (i) the parties have agreed that such a statement may be made, and have agreed on the terms of the statement; and
+  - (ii) the Judge, in chambers, has granted leave to make the statement:
+- (b) where the proceedings have been settled, and the terms of the settlement permit the party to make the statement:
+- (c) by the plaintiff, where the plaintiff has accepted, in full satisfaction of the plaintiff's claim, money paid into court by the defendant, unless the plaintiff has agreed not to make such a statement.
 
 (2) Where—
 
-- (a) Any proceedings for defamation are settled, or the plaintiff in any proceedings for defamation accepts, in full satisfaction of the plaintiff's claim, money paid into Court by the defendant; and
-- (b) Any party to the proceedings wishes to make a statement in open Court; but
-- (c) The parties to the proceedings cannot agree as to—
-  - (i) Whether a statement should be made; or
-  - (ii) The terms of the statement,—
+- (a) any proceedings for defamation are settled, or the plaintiff in any proceedings for defamation accepts, in full satisfaction of the plaintiff's claim, money paid into court by the defendant; and
+- (b) any party to the proceedings wishes to make a statement in open court; but
+- (c) the parties to the proceedings cannot agree as to—
+  - (i) whether a statement should be made; or
+  - (ii) the terms of the statement,—
 
 any party may apply to the Judge, in chambers, to determine the question.
 
-(3) On hearing an application under subsection [(2)](#DLM281249) of this section, the Judge may, if he or she thinks fit,—
+(3) On hearing an application under subsection (2), the Judge may, if he or she thinks fit,—
 
-- (a) Determine the terms of the statement; or
-- (b) Direct that no statement be made.
+- (a) determine the terms of the statement; or
+- (b) direct that no statement be made.
 
 <a id="DLM281250"></a>
 
@@ -475,13 +475,13 @@ any party may apply to the Judge, in chambers, to determine the question.
 
 (2) At any such conference, the Judge presiding may—
 
-- (a) Identify the matters in issue between the parties, and ascertain whether those issues may be resolved, in whole or in part, by means (including the publication of a correction or a voluntary apology) acceptable to the parties, and, if the parties agree, the Judge may make such order as is necessary to give effect to the agreement between the parties:
-- (b) With the consent of the parties, or on the application of the plaintiff, exercise the powers conferred on a Court by sections [26](#DLM281241) and [27](#DLM281242) of this Act:
-- (c) Require any party to make admissions in respect of questions of fact; and if that party refuses to make an admission in respect of any such question, that party shall be liable to bear the costs of proving that question, unless the Judge before whom the proceedings are tried is satisfied that the party's refusal was reasonable in all the circumstances, and accordingly orders otherwise in respect of those costs:
-- (d) Require any party to make discovery of documents, or permit any party to administer interrogatories:
-- (e) Fix the time within which any statement of defence shall be filed or any other step in the proceedings (including the filing of any document and the giving of any notice) shall or may be taken by any party:
-- (f) Fix a time and place for the trial of the proceedings:
-- (g) Give such consequential directions as may be necessary.
+- (a) identify the matters in issue between the parties, and ascertain whether those issues may be resolved, in whole or in part, by means (including the publication of a correction or a voluntary apology) acceptable to the parties, and, if the parties agree, the Judge may make such order as is necessary to give effect to the agreement between the parties:
+- (b) with the consent of the parties, or on the application of the plaintiff, exercise the powers conferred on a court by [sections 26](#DLM281241) and [27](#DLM281242):
+- (c) require any party to make admissions in respect of questions of fact; and if that party refuses to make an admission in respect of any such question, that party shall be liable to bear the costs of proving that question, unless the Judge before whom the proceedings are tried is satisfied that the party's refusal was reasonable in all the circumstances, and accordingly orders otherwise in respect of those costs:
+- (d) require any party to make discovery of documents, or permit any party to administer interrogatories:
+- (e) fix the time within which any statement of defence shall be filed or any other step in the proceedings (including the filing of any document and the giving of any notice) shall or may be taken by any party:
+- (f) fix a time and place for the trial of the proceedings:
+- (g) give such consequential directions as may be necessary.
 
 (3) In this section **party**, in relation to any proceedings for defamation, includes any intended party to those proceedings.
 
@@ -491,8 +491,8 @@ any party may apply to the Judge, in chambers, to determine the question.
 
 Where any proceedings for defamation are tried before a Judge and jury,—
 
-- (a) The submissions of the parties on whether the matter that is the subject of the proceedings is capable of a defamatory meaning; and
-- (b) The ruling of the Judge on that issue—
+- (a) the submissions of the parties on whether the matter that is the subject of the proceedings is capable of a defamatory meaning; and
+- (b) the ruling of the Judge on that issue—
 
 shall be made or given in the absence of the jury.
 
@@ -506,10 +506,10 @@ shall be made or given in the absence of the jury.
 
 (3) Where the plaintiff alleges that the matter that is the subject of the proceedings was used in a defamatory sense other than its natural and ordinary meaning, the plaintiff shall give particulars specifying—
 
-- (a) The persons or class of persons to whom the defamatory meaning is alleged to be known; and
-- (b) The other facts and circumstances on which the plaintiff relies in support of the plaintiff's allegations.
+- (a) the persons or class of persons to whom the defamatory meaning is alleged to be known; and
+- (b) the other facts and circumstances on which the plaintiff relies in support of the plaintiff's allegations.
 
-[1908 No 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) Schedule 2, r [188](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); [1985 No 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109, r [211](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89, Schedule 2 [r 188](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1985 No 112 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109 [r 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM281255"></a>
 
@@ -517,10 +517,10 @@ shall be made or given in the absence of the jury.
 
 In any proceedings for defamation, where the defendant alleges that, in so far as the matter that is the subject of the proceedings consists of statements of fact, it is true in substance and in fact, and, so far as it consists of an expression of opinion, it is honest opinion, the defendant shall give particulars specifying—
 
-- (a) The statements that the defendant alleges are statements of fact; and
-- (b) The facts and circumstances on which the defendant relies in support of the allegation that those statements are true.
+- (a) the statements that the defendant alleges are statements of fact; and
+- (b) the facts and circumstances on which the defendant relies in support of the allegation that those statements are true.
 
-[1908 No 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) Schedule 2, r [189](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); [1985 No 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109, r [212](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2, [r 189](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1985 No 112 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109 [r 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM281256"></a>
 
@@ -528,16 +528,16 @@ In any proceedings for defamation, where the defendant alleges that, in so far a
 
 (1) In any proceedings for defamation, where—
 
-- (a) The defendant relies on a defence of honest opinion; and
-- (b) The plaintiff intends to allege, in relation to any opinion contained in the matter that is the subject of the proceedings,—
-  - (i) Where the opinion is that of the defendant, that the opinion was not the genuine opinion of the defendant; or
-  - (ii) Where the opinion is that of a person other than the defendant, that the defendant had reasonable cause to believe that the opinion was not the genuine opinion of that person,—
+- (a) the defendant relies on a defence of honest opinion; and
+- (b) the plaintiff intends to allege, in relation to any opinion contained in the matter that is the subject of the proceedings,—
+  - (i) where the opinion is that of the defendant, that the opinion was not the genuine opinion of the defendant; or
+  - (ii) where the opinion is that of a person other than the defendant, that the defendant had reasonable cause to believe that the opinion was not the genuine opinion of that person,—
 
   the plaintiff shall serve on the defendant a notice to that effect.
 
-(2) If the plaintiff intends to rely on any particular facts or circumstances in support of any allegation to which subsection [(1)(b)(i)](#DLM281256) or [(ii)](#DLM281256) of this section applies, the notice required by that subsection shall include particulars specifying those facts and circumstances.
+(2) If the plaintiff intends to rely on any particular facts or circumstances in support of any allegation to which subsection (1)(b)(i) or (ii) applies, the notice required by that subsection shall include particulars specifying those facts and circumstances.
 
-(3) The notice required by subsection [(1)](#DLM281256) of this section shall be served on the defendant within 10 working days after the defendant's statement of defence is served on the plaintiff, or within such further time as the Court may allow on application made to it for that purpose either before or after the expiration of those 10 working days.
+(3) The notice required by subsection (1) shall be served on the defendant within 10 working days after the defendant's statement of defence is served on the plaintiff, or within such further time as the court may allow on application made to it for that purpose either before or after the expiration of those 10 working days.
 
 <a id="DLM281257"></a>
 
@@ -551,16 +551,16 @@ In any proceedings for defamation, where the defendant intends to rely on a defe
 
 (1) Where, in any proceedings for defamation,—
 
-- (a) The defendant relies on a defence of qualified privilege; and
-- (b) The plaintiff intends to allege that the defendant was predominantly motivated by ill will towards the plaintiff, or otherwise took improper advantage of the occasion of publication,—
+- (a) the defendant relies on a defence of qualified privilege; and
+- (b) the plaintiff intends to allege that the defendant was predominantly motivated by ill will towards the plaintiff, or otherwise took improper advantage of the occasion of publication,—
 
 the plaintiff shall serve on the defendant a notice to that effect.
 
-(2) If the plaintiff intends to rely on any particular facts or circumstances in support of that allegation, the notice required by subsection [(1)](#DLM281258) of this section shall include particulars specifying those facts and circumstances.
+(2) If the plaintiff intends to rely on any particular facts or circumstances in support of that allegation, the notice required by subsection (1) shall include particulars specifying those facts and circumstances.
 
-(3) The notice required by subsection [(1)](#DLM281258) of this section shall be served on the defendant within 10 working days after the defendant's statement of defence is served on the plaintiff, or within such further time as the Court may allow on application made to it for that purpose either before or after the expiration of those 10 working days.
+(3) The notice required by subsection (1) shall be served on the defendant within 10 working days after the defendant's statement of defence is served on the plaintiff, or within such further time as the court may allow on application made to it for that purpose either before or after the expiration of those 10 working days.
 
-[1908 No 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) Schedule 2, r [190](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); [1985 No 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109, r [213](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2, [r 190](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1985 No 112 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md); SR 1992/109 [r 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM281259"></a>
 
@@ -576,11 +576,11 @@ In any proceedings for defamation, where the defendant intends to adduce evidenc
 
 (2) In any proceedings for defamation, where—
 
-- (a) Judgment is given in favour of the plaintiff; and
-- (b) The amount of damages awarded to the plaintiff is less than the amount claimed; and
-- (c) In the opinion of the Judge, the damages claimed are grossly excessive,—
+- (a) judgment is given in favour of the plaintiff; and
+- (b) the amount of damages awarded to the plaintiff is less than the amount claimed; and
+- (c) in the opinion of the Judge, the damages claimed are grossly excessive,—
 
-the Court shall award the defendant by whom the damages are payable the solicitor and client costs of the defendant in the proceedings.
+the court shall award the defendant by whom the damages are payable the solicitor and client costs of the defendant in the proceedings.
 
 <a id="DLM281261"></a>
 
@@ -600,16 +600,16 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 (1) In this section **publication** means the publication of any matter—
 
-- (a) In any newspaper; or
-- (b) By a broadcaster; or
-- (c) By any cinematographic film in any cinema that is open to the public (whether free or on payment of a charge).
+- (a) in any newspaper; or
+- (b) by a broadcaster; or
+- (c) by any cinematographic film in any cinema that is open to the public (whether free or on payment of a charge).
 
 (2) Where any proceedings for defamation have been commenced by any person in respect of the publication of any matter, no other proceedings for defamation may be commenced by that person in respect of any other publication, at any time before the commencement of the first proceedings, of the same or substantially the same matter, unless those other proceedings are commenced—
 
-- (a) Not later than 28 working days after the commencement of the first proceedings; or
-- (b) Within such longer period as the Court in which it is sought to commence the later proceedings may allow, being in no case later than the date on which a date is fixed for the trial of the first proceedings.
+- (a) not later than 28 working days after the commencement of the first proceedings; or
+- (b) within such longer period as the court in which it is sought to commence the later proceedings may allow, being in no case later than the date on which a date is fixed for the trial of the first proceedings.
 
-(3) Where any proceedings are commenced in breach of subsection [(2)](#DLM281263) of this section, a defendant may adduce evidence of that fact by way of defence at the trial of the proceedings, whether or not the defendant has pleaded that fact by way of defence.
+(3) Where any proceedings are commenced in breach of subsection (2), a defendant may adduce evidence of that fact by way of defence at the trial of the proceedings, whether or not the defendant has pleaded that fact by way of defence.
 
 (4) For the purposes of this section, matter in a newspaper shall be deemed to have been published on the date of issue of that newspaper, and at no subsequent time.
 
@@ -619,11 +619,11 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 #### 47 Notice of multiple actions
 
-(1) Where 2 or more proceedings for defamation have been commenced by the same person in respect of the publication of the same or substantially the same matter, the plaintiff shall as soon as practicable give to every defendant in each of the proceedings such notice of the existence of the other proceedings as is reasonably sufficient to enable each defendant to apply for the consolidation of the proceedings under section [48](#DLM281267) of this Act.
+(1) Where 2 or more proceedings for defamation have been commenced by the same person in respect of the publication of the same or substantially the same matter, the plaintiff shall as soon as practicable give to every defendant in each of the proceedings such notice of the existence of the other proceedings as is reasonably sufficient to enable each defendant to apply for the consolidation of the proceedings under [section 48](#DLM281267).
 
-(2) Where the plaintiff fails to give the notice required by subsection [(1)](#DLM281265) of this section to any defendant, that defendant may apply to the Court to dismiss or stay the proceedings, and the Court may dismiss or stay the proceedings accordingly.
+(2) Where the plaintiff fails to give the notice required by subsection (1) to any defendant, that defendant may apply to the court to dismiss or stay the proceedings, and the court may dismiss or stay the proceedings accordingly.
 
-(3) In this section **publication** has the same meaning as in section [46](#DLM281263) of this Act.
+(3) In this section **publication** has the same meaning as in [section 46](#DLM281263).
 
 1954 No 46 s 10
 
@@ -631,9 +631,9 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 #### 48 Consolidation of actions on application of defendants
 
-(1) The High Court, on the application of the defendants in any 2 or more proceedings for defamation commenced in that Court or in a District Court by the same person in respect of the publication of the same or substantially the same matter, may make an order for the consolidation of those proceedings so that they may be tried together.
+(1) The High Court, on the application of the defendants in any 2 or more proceedings for defamation commenced in that court or in a District Court by the same person in respect of the publication of the same or substantially the same matter, may make an order for the consolidation of those proceedings so that they may be tried together.
 
-(2) Where any order is made under subsection [(1)](#DLM281267) of this section in respect of any proceedings for defamation, any defendant in any other proceedings for defamation commenced in respect of the same or substantially the same matter shall be entitled, at any time before the trial of the consolidated proceedings, on making a joint application with the defendants in those proceedings, to be joined in common proceedings with those defendants.
+(2) Where any order is made under subsection (1) in respect of any proceedings for defamation, any defendant in any other proceedings for defamation commenced in respect of the same or substantially the same matter shall be entitled, at any time before the trial of the consolidated proceedings, on making a joint application with the defendants in those proceedings, to be joined in common proceedings with those defendants.
 
 (3) Proceedings that are consolidated under this section shall be tried in the High Court, and shall be tried at such time and place as the High Court may order.
 
@@ -641,10 +641,10 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 (5) In any proceedings that have been consolidated under this section, the following provisions shall apply:
 
-- (a) The Judge or jury shall assess in one sum the whole amount of any damages that may be awarded:
-- (b) Notwithstanding paragraph [(a)](#DLM281267) of this subsection, a separate verdict shall be given for or against each defendant in the same way as if the proceedings consolidated had been tried separately:
-- (c) If a verdict is given against the defendants in more than one of the proceedings consolidated, the Judge or jury shall apportion, between and against those defendants, the amount of damages so awarded:
-- (d) If the Judge at the trial awards to the plaintiff the costs of the proceedings, the Judge shall make such order as the Judge deems just for the apportionment of those costs between and against those defendants.
+- (a) the Judge or jury shall assess in one sum the whole amount of any damages that may be awarded:
+- (b) notwithstanding paragraph (a), a separate verdict shall be given for or against each defendant in the same way as if the proceedings consolidated had been tried separately:
+- (c) if a verdict is given against the defendants in more than 1 of the proceedings consolidated, the Judge or jury shall apportion, between and against those defendants, the amount of damages so awarded:
+- (d) if the Judge at the trial awards to the plaintiff the costs of the proceedings, the Judge shall make such order as the Judge deems just for the apportionment of those costs between and against those defendants.
 
 (6) This section applies to proceedings for slander of title, slander of goods, and other malicious falsehoods as it applies to proceedings for defamation; and references in this section to the same or substantially the same matter shall be construed accordingly.
 
@@ -654,26 +654,26 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 #### 49 Limitation on subsequent actions
 
-(1) Where any proceedings for defamation have been determined by settlement, judgment, final order, or discontinuance, the plaintiff in those proceedings may not, except by the leave of the Court, commence or continue any other proceedings for defamation against any defendant in the first proceedings in relation to the same publication or to any other publication of the matter in respect of which the first proceedings were commenced.
+(1) Where any proceedings for defamation have been determined by settlement, judgment, final order, or discontinuance, the plaintiff in those proceedings may not, except by the leave of the court, commence or continue any other proceedings for defamation against any defendant in the first proceedings in relation to the same publication or to any other publication of the matter in respect of which the first proceedings were commenced.
 
-(2) Notice of an application for leave under subsection [(1)](#DLM281268) of this section to commence or continue any proceedings for defamation shall be given by the applicant to every person against whom the proceedings are to be commenced or continued.
+(2) Notice of an application for leave under subsection (1) to commence or continue any proceedings for defamation shall be given by the applicant to every person against whom the proceedings are to be commenced or continued.
 
-(3) In this section **Court** means the Court in which it is sought to commence or continue the proceedings for defamation.
+(3) In this section **court** means the court in which it is sought to commence or continue the proceedings for defamation.
 
 <a id="DLM281270"></a>
 
 #### 50 Striking out for want of prosecution
 
-(1) In any proceedings for defamation, unless the Court in its discretion orders otherwise, the Court shall, on the application of the defendant, order the proceedings to be struck out for want of prosecution if—
+(1) In any proceedings for defamation, unless the court in its discretion orders otherwise, the court shall, on the application of the defendant, order the proceedings to be struck out for want of prosecution if—
 
-- (a) No date has been fixed for the trial of the proceedings; and
-- (b) No other step has been taken in the proceedings within the period of 12 months immediately preceding the date of the defendant's application.
+- (a) no date has been fixed for the trial of the proceedings; and
+- (b) no other step has been taken in the proceedings within the period of 12 months immediately preceding the date of the defendant's application.
 
-(2) Where any proceedings are struck out under subsection [(1)](#DLM281270) of this section, no further proceedings may be commenced by the plaintiff against any defendant in the proceedings in respect of the same or substantially the same cause of action, except by the leave of the Court in which it is sought to commence those proceedings.
+(2) Where any proceedings are struck out under subsection (1), no further proceedings may be commenced by the plaintiff against any defendant in the proceedings in respect of the same or substantially the same cause of action, except by the leave of the court in which it is sought to commence those proceedings.
 
-(3) Notice of an application for leave under subsection [(2)](#DLM281270) of this section to commence any proceedings for defamation shall be given by the applicant to every person against whom the proceedings are to be commenced.
+(3) Notice of an application for leave under subsection (2) to commence any proceedings for defamation shall be given by the applicant to every person against whom the proceedings are to be commenced.
 
-(4) Nothing in this section limits any other power of a Court to order any proceedings to be struck out for want of prosecution.
+(4) Nothing in this section limits any other power of a court to order any proceedings to be struck out for want of prosecution.
 
 <a id="DLM281271"></a>
 
@@ -689,14 +689,14 @@ Where, in any proceedings for defamation in respect of the publication of any ma
 
 (1) Where any proceedings for defamation are tried before a jury,—
 
-- (a) The jury may give a general verdict for or against a defendant upon the whole matter put in issue; and
-- (b) The jury shall not be required or directed by the Judge to give a verdict against a defendant merely on proof of the publication by that defendant of the matter that is the subject of the proceedings and on proof of the meaning ascribed to it in the statement of claim.
+- (a) the jury may give a general verdict for or against a defendant upon the whole matter put in issue; and
+- (b) the jury shall not be required or directed by the Judge to give a verdict against a defendant merely on proof of the publication by that defendant of the matter that is the subject of the proceedings and on proof of the meaning ascribed to it in the statement of claim.
 
-(2) Nothing in subsection [(1)](#DLM281272) of this section—
+(2) Nothing in subsection (1)—
 
-- (a) Limits the discretion of the Judge to give the Judge's opinion and directions to the jury on any issue between the parties, in the same manner as in other cases; or
-- (b) Limits the powers of the jury to return a special verdict, as in other cases; or
-- (c) Prevents a defendant in respect of whom a verdict is given from applying to set aside judgment on such grounds and in such manner as if this section had not been enacted.
+- (a) limits the discretion of the Judge to give the Judge's opinion and directions to the jury on any issue between the parties, in the same manner as in other cases; or
+- (b) limits the powers of the jury to return a special verdict, as in other cases; or
+- (c) prevents a defendant in respect of whom a verdict is given from applying to set aside judgment on such grounds and in such manner as if this section had not been enacted.
 
 1954 No 46 s 22
 
@@ -708,12 +708,12 @@ Where, in any proceedings for defamation in respect of the publication of any ma
 
 #### 53 Agreements to indemnify against liability for defamation
 
-(1) Subject to subsection [(2)](#DLM281274) of this section, an agreement is not unlawful merely because it indemnifies a person against civil liability for defamation in respect of the publication of any matter.
+(1) Subject to subsection (2), an agreement is not unlawful merely because it indemnifies a person against civil liability for defamation in respect of the publication of any matter.
 
-(2) Nothing in subsection [(1)](#DLM281274) of this section applies where, at the time of the publication, the person indemnified—
+(2) Nothing in subsection (1) applies where, at the time of the publication, the person indemnified—
 
-- (a) Knows that the matter is defamatory; and
-- (b) Does not reasonably believe that there is a good defence to any proceedings brought upon that matter.
+- (a) knows that the matter is defamatory; and
+- (b) does not reasonably believe that there is a good defence to any proceedings brought upon that matter.
 
 1954 No 46 s 14
 
@@ -723,41 +723,41 @@ Where, in any proceedings for defamation in respect of the publication of any ma
 
 Nothing in this Act derogates from any of the powers, privileges, and immunities that, immediately before the commencement of this Act, were enjoyed by—
 
-- (a) The House of Representatives:
+- (a) the House of Representatives:
 - (b) Members of Parliament:
-- (c) Any committee or subcommittee of the House of Representatives.
+- (c) any committee or subcommittee of the House of Representatives.
 
 <a id="DLM281276"></a>
 
 #### 55 Amendment to Limitation Act 1950
 
-The [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) is hereby amended by inserting in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), after subsection [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), the following subsections:
+<details><summary>Amendment history</summary>
 
-> (6A) Subject to subsection (6B) of this section, a defamation action shall not be brought after the expiration of 2 years from the date on which the cause of action accrued.
->
-> (6B) Notwithstanding anything in subsection (6A) of this section, any person may apply to the Court, after notice to the intended defendant, for leave to bring a defamation action at any time within 6 years from the date on which the cause of action accrued; and the Court may, if it thinks it just to do so, grant leave accordingly, subject to such conditions (if any) as it thinks it just to impose, where it considers that the delay in bringing the action was occasioned by mistake of fact or mistake of any matter of law (other than the provisions of subsection (6A) of this section), or by any other reasonable cause.
+- Section 55: repealed, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM281277"></a>
 
 #### 56 Repeals, revocations, and consequential amendments
 
-(1) The enactments specified in Schedule [2](#DLM281412) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 2](#DLM281412) are hereby amended in the manner indicated in that schedule.
 
-(2) The enactments specified in Schedule [3](#DLM281416) to this Act are hereby repealed.
+(2) The enactments specified in [Schedule 3](#DLM281416) are hereby repealed.
 
-(3) The High Court Rules set out in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) to the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are hereby amended by revoking rules 188 to 190 and the heading after rule 187.
-
-(4) The [District Court Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (SR 1992/109) are hereby amended by revoking rules [211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and the heading above rule [211](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(3), (4) *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM281278"></a>
 
 ## Schedule 1 Publications protected by qualified privilege
 
-Sections [16](#DLM281228), [17](#DLM281229), [18](#DLM281230), and [19](#DLM281231)
+[ss 16](#DLM281228), [17](#DLM281229), [18](#DLM281230), [19](#DLM281231)
 
-<a id="DLM281279"></a>
+<a id="DLM2730120"></a>
 
-### Part 1 Publications not subject to restrictions in section [18](#DLM281230)
+## Part 1 Publications not subject to restrictions in section 18
 
 <a id="DLM281280"></a>
 
@@ -775,28 +775,28 @@ The publication of a fair and accurate report of proceedings in the House of Rep
 
 #### 3
 
-The publication of a fair and accurate extract from, or summary of, any document or record to which section [13(3)(a)](#DLM281224) or [(c)](#DLM281224) of this Act applies.
+The publication of a fair and accurate extract from, or summary of, any document or record to which [section 13(3)(a) or (c)](#DLM281224) applies.
 
 <a id="DLM281283"></a>
 
 #### 4
 
-Subject to any provision to the contrary in any other enactment, the publication, in any proceedings before a tribunal or authority established by or pursuant to any enactment (other than proceedings to which section [14(1)](#DLM281225) of this Act applies), of any matter by a member of the tribunal or authority, or by a party, representative, or witness in those proceedings.
+Subject to any provision to the contrary in any other enactment, the publication, in any proceedings before a tribunal or authority established by or pursuant to any enactment (other than proceedings to which [section 14(1)](#DLM281225) applies), of any matter by a member of the tribunal or authority, or by a party, representative, or witness in those proceedings.
 
 <a id="DLM281284"></a>
 
 #### 5
 
-The publication of a fair and accurate report of the pleadings of the parties in any proceedings before any Court in New Zealand, at any time after,—
+The publication of a fair and accurate report of the pleadings of the parties in any proceedings before any court in New Zealand, at any time after,—
 
-- (a) In the case of proceedings before the High Court, a praecipe has been filed in those proceedings:
-- (b) In the case of proceedings before a District Court, the filing of an application for a fixture for the hearing of those proceedings.
+- (a) in the case of proceedings before the High Court, a *praecipe* has been filed in those proceedings:
+- (b) in the case of proceedings before a District Court, the filing of an application for a fixture for the hearing of those proceedings.
 
 <a id="DLM281285"></a>
 
 #### 6
 
-The publication of a fair and accurate report of the proceedings of any Court in New Zealand (whether those proceedings are preliminary, interlocutory, or final, and whether in open Court or not), or of the result of those proceedings.
+The publication of a fair and accurate report of the proceedings of any court in New Zealand (whether those proceedings are preliminary, interlocutory, or final, and whether in open court or not), or of the result of those proceedings.
 
 <a id="DLM281286"></a>
 
@@ -804,12 +804,12 @@ The publication of a fair and accurate report of the proceedings of any Court in
 
 The publication of a fair and accurate translation of words from one language to another, where the publication—
 
-- (a) Is by the person who made the translation; and
-- (b) Is by that person in his or her capacity as translator of those words.
+- (a) is by the person who made the translation; and
+- (b) is by that person in his or her capacity as translator of those words.
 
-<a id="DLM281287"></a>
+<a id="DLM2730121"></a>
 
-### Part 2 Publications subject to restrictions in section [18](#DLM281230)
+## Part 2 Publications subject to restrictions in section 18
 
 <a id="DLM281288"></a>
 
@@ -821,7 +821,7 @@ A fair and accurate report of the proceedings of a legislature of a territory ou
 
 #### 2
 
-A fair and accurate report of the proceedings of a Court outside New Zealand (whether those proceedings are preliminary, interlocutory, or final, and whether in open Court or not), or of the result of those proceedings.
+A fair and accurate report of the proceedings of a court outside New Zealand (whether those proceedings are preliminary, interlocutory, or final, and whether in open court or not), or of the result of those proceedings.
 
 <a id="DLM281290"></a>
 
@@ -829,8 +829,8 @@ A fair and accurate report of the proceedings of a Court outside New Zealand (wh
 
 A fair and accurate report of the proceedings in an inquiry held under the authority of—
 
-- (a) The Government or Parliament of New Zealand; or
-- (b) The Government or legislature of a territory outside New Zealand,—
+- (a) the Government or Parliament of New Zealand; or
+- (b) the Government or legislature of a territory outside New Zealand,—
 
 or a true copy of, or a fair and accurate extract from or summary of, any official report made by the person by whom the inquiry was held.
 
@@ -840,11 +840,11 @@ or a true copy of, or a fair and accurate extract from or summary of, any offici
 
 A fair and accurate report of the proceedings of—
 
-- (a) An international organisation of—
-  - (i) Countries or representatives of countries; or
-  - (ii) Legislatures or representatives of legislatures; or
-  - (iii) Governments or representatives of governments; or
-- (b) An international conference at which governments of any countries are represented.
+- (a) an international organisation of—
+  - (i) countries or representatives of countries; or
+  - (ii) legislatures or representatives of legislatures; or
+  - (iii) governments or representatives of governments; or
+- (b) an international conference at which governments of any countries are represented.
 
 <a id="DLM281292"></a>
 
@@ -852,8 +852,8 @@ A fair and accurate report of the proceedings of—
 
 A fair and accurate report of the proceedings at a meeting or sitting in any part of New Zealand of—
 
-- (a) A local authority or committee of a local authority or local authorities; or
-- (b) A person or body appointed or constituted by or under, and exercising functions under, any Act (not being a Court or a person holding an inquiry to which clause [3](#DLM281282) of this Part of this Schedule applies),—
+- (a) a local authority or committee of a local authority or local authorities; or
+- (b) a person or body appointed or constituted by or under, and exercising functions under, any Act (not being a court or a person holding an inquiry to which [clause 3](#DLM281282) of this Part of this Schedule applies),—
 
 not being proceedings from which the public or members of the news media or both were excluded.
 
@@ -863,9 +863,9 @@ not being proceedings from which the public or members of the news media or both
 
 A fair and accurate report of the proceedings, or of the result of the proceedings, in an inquiry held in accordance with the rules of an association formed for the purpose of—
 
-- (a) Promoting or safeguarding the interests of any game, sport, or pastime to the playing or exercise of which members of the public are invited or admitted; or
-- (b) Promoting or safeguarding the interests of any trade, business, industry, or profession, or of the persons carrying on or engaged in any trade, business, industry, or profession; or
-- (c) Promoting or encouraging the exercise of, or an interest in, any art, science, religion, or learning,—
+- (a) promoting or safeguarding the interests of any game, sport, or pastime to the playing or exercise of which members of the public are invited or admitted; or
+- (b) promoting or safeguarding the interests of any trade, business, industry, or profession, or of the persons carrying on or engaged in any trade, business, industry, or profession; or
+- (c) promoting or encouraging the exercise of, or an interest in, any art, science, religion, or learning,—
 
 being an inquiry relating to a person who is a member of the association, or is subject by virtue of a contract to the control of the association.
 
@@ -881,24 +881,24 @@ A fair and accurate report of the proceedings, or of the result of the proceedin
 
 A fair and accurate report of the proceedings at a meeting held in New Zealand that—
 
-- (a) Is bona fide and lawfully held for a lawful purpose and for the furtherance or discussion of any matter of public concern; and
-- (b) Is open to the public, whether with or without restriction.
+- (a) is bona fide and lawfully held for a lawful purpose and for the furtherance or discussion of any matter of public concern; and
+- (b) is open to the public, whether with or without restriction.
 
 <a id="DLM281296"></a>
 
-#### 9
+#### 9(1)
 
-(1) A fair and accurate report of—
+A fair and accurate report of—
 
-- (a) The proceedings at a general meeting of a body to which this clause applies (not being a meeting from which the public or members of the news media or both were excluded):
-- (b) A report or other document circulated to shareholders or members by the board of directors or other governing body of a body to which this clause applies (not being a report or document circulated on a confidential basis):
-- (c) A document circulated to shareholders or members by an auditor of a body to which this clause applies (not being a document circulated on a confidential basis).
+- (a) the proceedings at a general meeting of a body to which this clause applies (not being a meeting from which the public or members of the news media or both were excluded):
+- (b) a report or other document circulated to shareholders or members by the board of directors or other governing body of a body to which this clause applies (not being a report or document circulated on a confidential basis):
+- (c) a document circulated to shareholders or members by an auditor of a body to which this clause applies (not being a document circulated on a confidential basis).
 
 (2) This clause applies to—
 
-- (a) Any company or association constituted or registered under any Act:
-- (b) Any society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
-- (c) Any other body corporate operating in New Zealand,—
+- (a) any company or association constituted or registered under any Act:
+- (b) any society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (c) any other body corporate operating in New Zealand,—
 
 but does not apply to any private company within the meaning of the Companies Act 1955.
 
@@ -906,7 +906,7 @@ but does not apply to any private company within the meaning of the Companies Ac
 
 #### 10
 
-A fair and accurate report of the proceedings at a press conference given by or on behalf of any body or person (being a body or person in respect of whose proceedings the publication of any fair and accurate report is, by virtue of section [16(2)](#DLM281228) of this Act, protected by qualified privilege).
+A fair and accurate report of the proceedings at a press conference given by or on behalf of any body or person (being a body or person in respect of whose proceedings the publication of any fair and accurate report is, by virtue of [section 16(2)](#DLM281228), protected by qualified privilege).
 
 <a id="DLM281298"></a>
 
@@ -924,13 +924,13 @@ A fair and accurate copy of or extract from a register that is kept in pursuance
 
 #### 13
 
-A notice or advertisement published by or under the authority of a Court, whether within or outside New Zealand, or a Judge or officer of any Court.
+A notice or advertisement published by or under the authority of a court, whether within or outside New Zealand, or a Judge or officer of any court.
 
 <a id="DLM281401"></a>
 
 #### 14
 
-A notice or advertisement published for the purpose of complying with a New Zealand Act; but not including a notice of an application to a Court or tribunal, or to any other statutory office or statutory body, unless the application has been filed before the publication of the notice.
+A notice or advertisement published for the purpose of complying with a New Zealand Act; but not including a notice of an application to a court or tribunal, or to any other statutory office or statutory body, unless the application has been filed before the publication of the notice.
 
 <a id="DLM281402"></a>
 
@@ -938,23 +938,23 @@ A notice or advertisement published for the purpose of complying with a New Zeal
 
 A copy or a fair and accurate report or summary of a statement, notice, or other matter issued for the information of the public by or on behalf of the Government or any department or departmental officer, or any local authority or officer of the authority.
 
-<a id="DLM281403"></a>
+<a id="DLM2730122"></a>
 
-### Part 3 Interpretation
+## Part 3 Interpretation
 
 In this Schedule, unless the context otherwise requires,—
 
-**Court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007
+**court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007
 
-**Government**, in relation to a territory outside New Zealand that is subject to a central and a local government, means either of those governments
+**government**, in relation to a territory outside New Zealand that is subject to a central and a local government, means either of those governments
 
-**Legislature**, in relation to a territory outside New Zealand that is subject to a central and a local legislature, means either of those legislatures
+**legislature**, in relation to a territory outside New Zealand that is subject to a central and a local legislature, means either of those legislatures
 
-**Local authority** means a local body or public body named or specified in Schedule [1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) or Schedule [2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633) to the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+**local authority** means a local body or public body named or specified in [Schedule 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) or [Schedule 2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633) of the Local Government Official Information and Meetings Act 1987.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 3 **Court**: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Schedule 1 Part 3 **court**: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
 
@@ -962,61 +962,179 @@ In this Schedule, unless the context otherwise requires,—
 
 ## Schedule 2 Enactments amended
 
-Section [56(1)](#DLM281277)
+[s 56(1)](#DLM281277)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1971, No 150—The Race Relations Act 1971 (RS Vol 14, p 479) | By repealing section 20(3), and substituting the following subsection:<br>(3) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by the Conciliator or the Deputy Conciliator under this Act shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1975, No 9—The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) | By repealing section [26(4)](../1975/9-ombudsmen-act-1975.md#DLM431174) (as substituted by section 5 of the Ombudsmen Amendment Act (No 2) 1982, and amended by section [57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241)), and substituting the following subsection:<br>(4) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by an Ombudsmen under this Act, or under the Official Information Act 1982, or under the Local Government Official Information and Meetings Act 1987, shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-|  |  |
-| 1977, No 49—The Human Rights Commission Act 1977 (RS Vol 18, p 227) | By repealing section 76(3), and substituting the following subsection:<br>(3) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by the Commission under this Act shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1978, No 103—The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (RS Vol 15, p 533) | By repealing section [28(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (as substituted by section 10 of the Securities Amendment Act 1982), and substituting the following subsection:<br>(7) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report or comment made by the Commission in the course of the exercise or intended exercise of its functions shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1985, No 151—The [Law Commission Act 1985](../1985/151-law-commission-act-1985.md#DLM85581) | By repealing clause [14(5)](../1985/151-law-commission-act-1985.md#DLM87377) of Schedule 1, and substituting the following subclause:<br>(5) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by the Commission in the course of the exercise or intended exercise of its functions shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1986, No 5—The [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) | By repealing section [106(10)](../1986/5-commerce-act-1986.md#DLM89961), and substituting the following subsection:<br>(10) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any statement, document, determination, clearance, authorisation, or decision made by the Commission in the exercise or intended exercise of any of its functions or powers shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1987, No 174—The [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) | By omitting from section [52](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123606) the words “the publication is proved to be made with malice”, and substituting the words “, in any proceedings for defamation in respect of that publication, the plaintiff proves that, in publishing the matter, the defendant was predominantly motivated by ill will towards the plaintiff, or otherwise took improper advantage of the occasion of publication”.<br>By omitting from section [53(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123608) the words “the statement is proved to be made with malice”, and substituting the words “, in any proceedings for defamation in respect of the statement, the plaintiff proves that, in making the statement, the defendant was predominantly motivated by ill will towards the plaintiff, or otherwise took improper advantage of the occasion of publication”. |
-| 1988, No 2—The [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) | By omitting from section [33(4)](../1988/2-police-complaints-authority-act-1988.md#DLM126510) the words “clause 5 of the First Schedule to the Defamation 1954”, and substituting the words “clause 3 of Part II of the First Schedule to the Defamation Act 1992”. |
-|  |  |
-| 1989, No 24—The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | By repealing section [420(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155018), and substituting the following subsection:<br>(4) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by the Commissioner under this Act shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand. |
-| 1989, No 25—The [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) | By repealing section [13(4)](../1989/25-broadcasting-act-1989.md#DLM157431), and substituting the following subsection:<br>(4) Every statement published pursuant to an order made under subsection (1) of this section shall be deemed for the purposes of clause 13 of Part II of the First Schedule to the Defamation Act 1992 to be a notice published on the authority of a Court.<br>By repealing section [15(3)](../1989/25-broadcasting-act-1989.md#DLM157438), and substituting the following subsection:<br>(3) Every notice published under subsection (1) of this section shall be deemed for the purposes of clause 6 of Part I of the First Schedule to the Defamation Act 1992 to be a fair and accurate report of the proceedings of a Court in New Zealand.<br>By repealing so much of Schedule [2](../1989/25-broadcasting-act-1989.md#DLM158994) as relates to the Defamation Act 1954. |
-|  |  |
+<a id="DLM2730123"></a>
 
-<details><summary>Amendment history</summary>
+#### Broadcasting Act 1989 (1989 No 25)
 
-- This Schedule was amended, as from 1 July 1993, by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28), by omitting so much as relates to the Wanganui Computer Centre Act 1976 and the Privacy Commissioner Act 1991.
-- This Schedule was amended, as from 2 September 1996, by section 4(2) Coroners Amendment Act 1996 (1996 No 117), by omitting so much as relates to the Coroners Act 1988.
+*Amendment(s) incorporated in the [Act(s)](../1989/25-broadcasting-act-1989.md#DLM155364).*
 
-</details>
+<a id="DLM2730124"></a>
+
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155018).*
+
+<a id="DLM2730125"></a>
+
+#### Commerce Act 1986 (1986 No 5)
+
+*Amendment(s) incorporated in the [Act(s)](../1986/5-commerce-act-1986.md#DLM89961).*
+
+<a id="DLM3536101"></a>
+
+#### Coroners Act 1988 (1988 No 111)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)*.
+
+<a id="DLM2730126"></a>
+
+#### Human Rights Commission Act 1977 (1977 No 49) (RS Vol 18, p 227)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2730127"></a>
+
+#### Law Commission Act 1985 (1985 No 151)
+
+*Amendment(s) incorporated in the [Act(s)](../1985/151-law-commission-act-1985.md#DLM87377).*
+
+<a id="DLM2730128"></a>
+
+#### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+
+*Amendment(s) incorporated in the [Act(s)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).*
+
+<a id="DLM2730129"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983).*
+
+<a id="DLM2730130"></a>
+
+#### Police Complaints Authority Act 1988 (1988 No 2)
+
+*Amendment(s) incorporated in the [Act(s)](../1988/2-police-complaints-authority-act-1988.md#DLM126510).*
+
+<a id="DLM3536102"></a>
+
+#### Privacy Commissioner Act 1991 (1991 No 126)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2730131"></a>
+
+#### Race Relations Act 1971 (1971 No 150) (RS Vol 14, p 479)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2730132"></a>
+
+#### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).*
+
+<a id="DLM3536103"></a>
+
+#### Wanganui Computer Centre Act 1976 (1976 No 19)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM281416"></a>
 
 ## Schedule 3 Enactments repealed
 
-Section [56(2)](#DLM281277)
+[s 56(2)](#DLM281277)
 
-- 1954, No 46—The Defamation Act 1954. (RS Vol 2, p 307.)
-- 1956, No 107—The Electoral Act 1956: section 128. (RS Vol 26, p 173.)
-- 1958, No 63—The Defamation Amendment Act 1958. (RS Vol 2, p 321.)
-- 1961, No 43—The [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381): Part [9](../1961/43-crimes-act-1961.md#DLM329788), section [357(5)](../1961/43-crimes-act-1961.md#DLM331707), and so much of Schedule 3 as relates to the Defamation Act 1954. (RS Vol 1, p 635.)
-- 1974, No 82—The Defamation Amendment Act 1974. (RS Vol 2, p 322.)
-- 1976, No 144—The Local Elections and Polls Act 1976: section 55. (RS Vol 28, p 683.)
-- 1981, No 120—The Electoral Amendment Act 1981: so much of the Schedule as relates to section 128 of the Electoral Act 1956. (RS Vol 26, p 346.)
+<a id="DLM2730134"></a>
 
-<details><summary>Amendment history</summary>
+#### Crimes Act 1961 (1961 No 43) (RS Vol 1, p 635)
 
-- This Schedule was amended, as from 1 July 1993, by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28), by omitting so much as relates to the Wanganui Computer Centre Amendment Act 1980.
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327381).*
 
-</details>
+<a id="DLM2730135"></a>
+
+#### Defamation Act 1954 (1954 No 46) (RS Vol 2, p 307)
+
+<a id="DLM2730137"></a>
+
+#### Defamation Amendment Act 1958 (1958 No 63) (RS Vol 2, p 321)
+
+<a id="DLM2730136"></a>
+
+#### Defamation Amendment Act 1974 (1974 No 82) (RS Vol 2, p 322)
+
+<a id="DLM2730138"></a>
+
+#### Electoral Act 1956 (1956 No 107) (RS Vol 26, p 173)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2730139"></a>
+
+#### Electoral Amendment Act 1981 (1981 No 120) (RS Vol 26, p 346)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3536104"></a>
+
+#### Local Elections and Polls Act 1976 (1976 No 144) (RS Vol 28, p 683)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3536105"></a>
+
+#### Wanganui Computer Centre Amendment Act 1980 (1980 No 52)
+
+*Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Defamation Act 1992. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Defamation Act 1992. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
