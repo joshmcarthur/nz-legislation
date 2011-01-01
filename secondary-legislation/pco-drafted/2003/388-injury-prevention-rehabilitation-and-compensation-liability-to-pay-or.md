@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 January 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -539,11 +539,6 @@ All amounts specified or referred to in these regulations are inclusive of goods
 
 |  |  | **$** |
 | --- | --- | --- |
-| **Audiologists' costs** |  |  |
-| AA1 | Consultation | 19.57 |
-| AA2 | Pure-tone audiometry | 48.86 |
-| AA3 | Impedance tympanometry | 39.10 |
-| AA4 | Brain-stem evoked response (brain-damaged persons only) | 68.44 |
 | **Counsellors' costs** |  |  |
 | C1 | Consultation provided by a counsellor who is a specialist |  |
 | C2 | Consultation provided by a counsellor |  |
@@ -942,6 +937,12 @@ All amounts specified or referred to in these regulations are inclusive of goods
 | TMT | All treatment | 25.02 |
 | X-RAY | X-ray services provided by chiropractor (maximum of 2 films per claimant per personal injury) | 15.64 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 January 2011, by [regulation 12](../2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md#DLM3344637) of the Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010 (SR 2010/424).
+
+</details>
+
 Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -952,9 +953,9 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -964,7 +965,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -992,6 +993,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Accident Compensation (Apportioning Entitlements for Hearing Loss) Regulations 2010 (SR 2010/424): [regulation 12](../2010/424-accident-compensation-apportioning-entitlements-for-hearing-loss-regulations.md#DLM3344637)
 
 [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2010](../2010/329-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM3236124) (SR 2010/329)
 
