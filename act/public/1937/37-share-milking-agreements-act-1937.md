@@ -9,11 +9,17 @@ assent: "1938-03-15"
 
 # Sharemilking Agreements Act 1937
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2011
 
 **Assent:** 15 March 1938
 
-This Act is administered in the Department of Labour
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Department of Labour.
 
 An Act to make provision for safeguarding the interests of sharemilkers under sharemilking agreements
 
@@ -55,12 +61,13 @@ This Act may be cited as the Sharemilking Agreements Act 1937.
 
 (3) Any terms and conditions included in the sharemilking agreement that are inconsistent with the terms and conditions specified in the Schedule hereto (in so far as they would operate to the disadvantage of the sharemilker) shall, on and after the 1st day of August 1938, or the date of the agreement (whichever is the later), be deemed to be null and void.
 
-(4) Notwithstanding any other provision of this section, the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) shall be read subject to the terms and conditions specified in the Schedule hereto.
+(4) Notwithstanding any other provision of this section, the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) shall be read subject to the terms and conditions specified in the Schedule hereto.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended by section 2(1) Sharemilking Agreements Amendment Act 1985 (1985 No 98).
 - Subsection (4) was added by section 2 Sharemilking Agreements Amendment Act 1965 (1965 No 110).
+- Section 3(4): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -1855,3 +1862,19 @@ Stock numbers as at  \_\_\_\_  20
 | --- | --- |
 |  |  |
 |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Sharemilking Agreements Act 1937. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
