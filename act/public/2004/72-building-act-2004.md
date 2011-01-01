@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2010-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 24 August 2004
 
@@ -8037,12 +8037,12 @@ Any civil proceedings against a building consent authority in respect of the per
 
 #### 393 Limitation defences
 
-(1) The provisions of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) apply to civil proceedings against any person if those proceedings arise from—
+(1) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) applies to civil proceedings against any person if those proceedings arise from—
 
 - (a) building work associated with the design, construction, alteration, demolition, or removal of any building; or
 - (b) the performance of a function under this Act or a previous enactment relating to the construction, alteration, demolition, or removal of the building.
 
-(2) However, civil proceedings relating to building work may not be brought against a person after 10 years or more from the date of the act or omission on which the proceedings are based.
+(2) However, no relief may be granted in respect of civil proceedings relating to building work if those proceedings are brought against a person after 10 years or more from the date of the act or omission on which the proceedings are based.
 
 (3) For the purposes of subsection (2), the date of the act or omission is,—
 
@@ -8050,6 +8050,13 @@ Any civil proceedings against a building consent authority in respect of the per
 - (b) in the case of civil proceedings that are brought against a person in relation to the issue of an energy work certificate, the date of the issue of the certificate.
 
 1991 No 150 s 91
+
+<details><summary>Amendment history</summary>
+
+- Section 393(1): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110)
+- Section 393(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110)
+
+</details>
 
 <a id="DLM309056"></a>
 
@@ -9972,11 +9979,49 @@ A territorial authority that issues a project information memorandum need not co
 
 (2) A territorial authority that refuses to issue a certificate of acceptance in respect of an application to which this section applies need not comply with [section 99A](#DLM1220566) of the principal Act, as inserted by this Act, in respect of that refusal unless 3 months have elapsed since the commencement of this Act.
 
+**Building (National Multiple-use Approval) Regulations 2011**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 16th day of May 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 402(1)(ka), (kb), and (w) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister (as defined in section 7 of that Act), makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3821900"></a>
+
+#### 1 Title
+
+These regulations are the [Building (National Multiple-use Approval) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md#DLM3685930).
+
+<a id="DLM3821901"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 19 May 2011.
+
+<a id="DLM3821902"></a>
+
+#### 6 Revocation and transitional provision
+
+(1) The Building (National Multiple-use Approval) Regulations 2009 (SR 2009/409) are revoked.
+
+(2) Any application under section 30B of the Building Act 2004 received by the chief executive before the commencement of these regulations must be considered and determined as if these regulations (other than this regulation) had not been made.
+
+Rebecca Kitteridge, <br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 19 May 2011.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 23 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -10016,6 +10061,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 [Building (Exempt Building Work) Order 2010](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357900) (SR 2010/431)
 
