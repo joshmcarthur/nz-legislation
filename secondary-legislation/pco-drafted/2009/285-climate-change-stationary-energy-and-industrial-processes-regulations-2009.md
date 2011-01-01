@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2010-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2010
+**Version as at:** 1 January 2011
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -58,6 +58,8 @@ These regulations come into force on 1 January 2010.
 
 **Aluminium Sector Greenhouse Gas Protocol** means the *Aluminium Sector Greenhouse Gas Protocol (Addendum to the WRI/WBCSD Greenhouse Gas Protocol): Greenhouse Gas Emissions Monitoring and Reporting by the Aluminium Industry* (October 2006) produced by the International Aluminium Institute
 
+**ASHRAE designation** means the designation of a refrigerant mix from Standard 34–2007 *Designation and Safety Classification of Refrigerants*, published in 2007 by the American National Standards Institute/American Society of Heating, Refrigerating and Air-Conditioning Engineers, Inc
+
 **biomass** means—
 
 - (a) a material or fuel in respect of which at least 97% (related to mass) of the total carbon content comes from non-fossilised and biodegradable organic material originating from plants, animals, or micro-organisms; and
@@ -69,10 +71,14 @@ These regulations come into force on 1 January 2010.
 
 **calorific value** means the energy content of a fuel on a gross or high heating value basis, expressed in terajoules per tonne of fuel
 
-**category**, in relation to coal, means,—
+**category**,—
 
-- (a) if there is no unique emissions factor for fugitive coal seam gas in force in relation to the coal, a category specified in [Part A](#DLM2390304) of table 3 of Schedule 2; or
-- (b) if a unique emissions factor for fugitive coal seam gas is in force in relation to the coal, the category of coal to which the unique emissions factor relates
+- (a) in relation to coal, means,—
+  - (i) if there is no unique emissions factor for fugitive coal seam gas in force in relation to the coal, a category specified in [Part A](#DLM2390304) of table 3 of Schedule 2; or
+  - (ii) if a unique emissions factor for fugitive coal seam gas is in force in relation to the coal, the category of coal to which the unique emissions factor relates; and
+- (b) in relation to motor vehicles, means a category specified in [table 3](#DLM3514041) of Schedule 2A
+
+**charge**, in relation to sulphur hexafluoride or a class of hydro fluorocarbons or per fluorocarbons contained in pre-charged equipment or motor vehicles, means the amount of the gas or class of gas contained in the equipment or motor vehicles
 
 **chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
@@ -88,6 +94,16 @@ These regulations come into force on 1 January 2010.
 
 **customs point** means the point where goods are entered for import under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
+**excluded goods** means,—
+
+- (a) for the purposes of [regulations 44E](#DLM3513339) and [44F](#DLM3513340), any goods containing sulphur hexafluoride in respect of which the person is exempt from being a participant under clause 14 of the Climate Change (General Exemptions) Order 2009; and
+- (b) for the purposes of [regulations 44K to 44N](#DLM3513350),—
+  - (i) any goods containing hydro fluorocarbons or per fluorocarbons in respect of which the person is exempt from being a participant under clause 15(1) of the Climate Change (General Exemptions) Order 2009; and
+  - (ii) any household goods, or other effects of a passenger of a ship or aircraft (accompanied or unaccompanied) that—
+    - (A) contain hydro fluorocarbons or per fluorocarbons; and
+    - (B) are not intended for gift, sale, or exchange; and
+  - (iii) any goods containing hydro fluorocarbons or per fluorocarbons that have medical uses necessary for human health, including metered dose inhalers
+
 **flare**, in relation to natural gas, means dispose of by combusting in flares or burners during the production and processing of natural gas
 
 **gas miner** means—
@@ -98,6 +114,8 @@ These regulations come into force on 1 January 2010.
   - (ii) a holding company of which a person referred to in paragraph (a) is the wholly owned subsidiary; or
   - (iii) a wholly owned subsidiary of a holding company of which a person referred to in paragraph (a) is also a wholly owned subsidiary
 
+**GWP** means global warming potential
+
 **holding company** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **lignite** has the meaning set out in [Schedule 2](#DLM2390302)
@@ -107,6 +125,8 @@ These regulations come into force on 1 January 2010.
 **LPG** means liquefied petroleum gas
 
 **mass fraction** means the ratio of the mass of a component in a mixture to the total mass of the mixture
+
+**motor vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **obligation coal**—
 
@@ -135,9 +155,25 @@ These regulations come into force on 1 January 2010.
 - (a) mining or purchasing coal, means the point at which the sale of coal is deemed to have occurred in accordance with generally accepted accounting practice:
 - (b) mining or purchasing natural gas, means the first fiscal meter downstream of gas processing
 
+**pre-charged equipment**—
+
+- (a) means any refrigeration or air conditioning equipment or other goods—
+  - (i) that contain a synthetic greenhouse gas; and
+  - (ii) in which a synthetic greenhouse gas assists the functionality; and
+- (b) includes any aircraft or ship in which a synthetic greenhouse gas is contained in any refrigeration, air conditioning, or other system integrated into or powered by the aircraft or ship; but
+- (c) does not include any motor vehicle in which a synthetic greenhouse gas is contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicle
+
 **sub-bituminous coal** has the meaning set out in [Schedule 2](#DLM2390302)
 
 **subsidiary** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+
+**synthetic greenhouse gas** means—
+
+- (a) any hydro fluorocarbon (HFC); or
+- (b) any per fluorocarbon (PFC); or
+- (c) sulphur hexafluoride (SF<sub>6</sub>)
+
+**type**, in relation to pre-charged equipment or a motor vehicle, means a model or type of pre-charged equipment or motor vehicle that has the same characteristics, including (but not limited to) the amount and composition of synthetic greenhouse gases it contains
 
 **unique emissions factor** means a unique emissions factor that the chief executive has, under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, approved a participant to use for the purpose of calculating emissions in accordance with these regulations
 
@@ -179,9 +215,18 @@ These regulations come into force on 1 January 2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **ASHRAE designation**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **category**: substituted, on 1 January 2011, by [regulation 4(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **charge**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **coal miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **excluded goods**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **gas miner**: substituted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **GWP**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 3(1) **holding company**: inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **motor vehicle**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **pre-charged equipment**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **synthetic greenhouse gas**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 3(1) **type**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
 
@@ -221,6 +266,23 @@ In these regulations, unless the context otherwise requires, **class**,—
     - (A) a class of used oil, waste oil, used tyres or waste listed in the first column of [table 7](#DLM2390359) of Schedule 2; or
     - (B) a subset of a class referred to in subsubparagraph (A), which is combusted in particular equipment:
   - (ii) if there is a unique emissions factor in force in relation to used oil, waste oil, used tyres, or waste, the class of used oil, waste oil, used tyres, or waste to which the unique emissions factor relates.
+- (h) in relation to hydro fluorocarbons or per fluorocarbons, means—
+  - (i) a refrigerant gas or mix described by reference to its ASHRAE designation and listed in the first column of [table 2](#DLM3514039) of Schedule 2A; or
+  - (ii) any other mix of constituents that—
+    - (A) is not listed in the first column of [table 2](#DLM3514039) of Schedule 2A; but
+    - (B) contains a hydro fluorocarbon or per fluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A; or
+  - (iii) if it is not mixed with other constituents, any hydro fluorocarbon or per fluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A:
+- (i) in relation to synthetic greenhouse gases means—
+  - (i) sulphur hexafluoride; or
+  - (ii) a class of hydro fluorocarbons or per fluorocarbons specified in paragraph (h); or
+  - (iii) a mix of sulphur hexafluoride and a class of hydro fluorocarbons or per fluorocarbons specified in paragraph (h).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(h): added, on 1 January 2011, by [regulation 5](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256603) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 4(i): added, on 1 January 2011, by [regulation 5](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256603) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
 
 <a id="DLM2394272"></a>
 
@@ -1190,6 +1252,455 @@ where—
 
 (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 
+### Importing sulphur hexafluoride
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513333"></a>
+
+#### 44A Application of regulations 44B to 44F
+
+A person must comply with [regulations 44B to 44F](#DLM3513334) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of importing sulphur hexafluoride, including sulphur hexafluoride contained in goods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44A: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513334"></a>
+
+#### 44B Collection and recording of information for purpose of calculating emissions from importing sulphur hexafluoride
+
+(1) Information must be collected and recorded and emissions must be calculated in respect of imported sulphur hexafluoride—
+
+- (a) in accordance with [regulations 44C](#DLM3513335) and [44D](#DLM3513336), if the sulphur hexafluoride is imported in bulk in the year:
+- (b) in accordance with [regulations 44E](#DLM3513339) and [44F](#DLM3513340), if the sulphur hexafluoride is imported in pre-charged equipment.
+
+(2) An emissions return for the activity must record the person's total emissions in the period covered by the return, calculated by adding together the emissions for—
+
+- (a) sulphur hexafluoride imported in bulk by the person in the period, as calculated under [regulation 44D](#DLM3513336); and
+- (b) sulphur hexafluoride imported in pre-charged equipment by the person in the period, as calculated under [regulation 44F](#DLM3513340).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44B: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513335"></a>
+
+#### 44C Collection of information for purpose of calculating emissions from importing bulk sulphur hexafluoride
+
+The person must collect and record the total number of kilograms of sulphur hexafluoride imported in bulk by the person in the year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44C: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513336"></a>
+
+#### 44D Method of calculating emissions from importing bulk sulphur hexafluoride
+
+(1) Emissions in relation to sulphur hexafluoride imported in bulk by the person in the year must be calculated in accordance with the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| E = A × |  | GWP |
+|  | 1000 |  |
+
+where—
+
+*A* is the total number of kilograms of sulphur hexafluoride imported in bulk by the person in the year, as recorded under [regulation 44C](#DLM3513335)
+
+*E* is the emissions in tonnes for sulphur hexafluoride imported in bulk
+
+*GWP* is the GWP figure for sulphur hexafluoride in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44D: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513339"></a>
+
+#### 44E Collection of information for purpose of calculating emissions from importing sulphur hexafluoride in pre-charged equipment
+
+The following information must be collected and recorded in relation to sulphur hexafluoride imported in pre-charged equipment in the year:
+
+- (a) the total number of units of each type of pre-charged equipment containing sulphur hexafluoride imported by the person in the year that were not excluded goods, as recorded at the customs point; and
+- (b) the sulphur hexafluoride charge in grams for the type of pre-charged equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44E: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513340"></a>
+
+#### 44F Method of calculating emissions from importing sulphur hexafluoride in pre-charged equipment
+
+(1) Emissions in relation to sulphur hexafluoride imported in pre-charged equipment by the person in the year must be calculated in accordance with the following formula:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| E = Σ (A × B × |  | GWP | ) |
+|  | 1 000 000 |  |  |
+
+where—
+
+*A* is, for each type of pre-charged equipment containing sulphur hexafluoride imported by the person in the year, the total number of units of the type of pre-charged equipment that were not excluded goods, as recorded under [regulation 44E(a)](#DLM3513339)
+
+*B* is the sulphur hexafluoride charge in grams for the type of pre-charged equipment, as recorded under [regulation 44E(b)](#DLM3513339)
+
+*E* is the emissions in tonnes for sulphur hexafluoride imported in pre-charged equipment
+
+*GWP* is the GWP figure for sulphur hexafluoride in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44F: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+### Importing hydro fluorocarbons or per fluorocarbons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513344"></a>
+
+#### 44G Application of regulations 44H to 44N
+
+A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydro fluorocarbons or per fluorocarbons, including hydro fluorocarbons or per fluorocarbons contained in goods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44G: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513345"></a>
+
+#### 44H Collection and recording of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons
+
+(1) Information must be collected and recorded and emissions must be calculated in respect of imported hydro fluorocarbons or per fluorocarbons—
+
+- (a) in accordance with [regulations 44I](#DLM3513346) and [44J](#DLM3513347), if the hydro fluorocarbons or per fluorocarbons are imported in bulk in the year; and
+- (b) in accordance with [regulations 44K](#DLM3513350) and [44L](#DLM3513351), if the hydro fluorocarbons or per fluorocarbons are imported in pre-charged equipment in the year; and
+- (c) in accordance with [regulations 44M](#DLM3513354) and [44N](#DLM3513355), if the hydro fluorocarbons or per fluorocarbons are imported in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles in the year.
+
+(2) An emissions return for the activity must record the person's total emissions for the period covered by the return, calculated by adding together the emissions—
+
+- (a) for each class of hydro fluorocarbons or per fluorocarbons—
+  - (i) imported in bulk by the person in the period, as calculated under [regulation 44J](#DLM3513347); and
+  - (ii) imported in pre-charged equipment by the person in the year, as calculated under [regulation 44L](#DLM3513351); and
+- (b) for motor vehicles imported by the person in the period, as determined under [regulation 44N](#DLM3513355).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44H: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513346"></a>
+
+#### 44I Collection of information for purpose of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+
+The person must collect and record—
+
+- (a) the constituents of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year; and
+- (b) the total number of kilograms of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year, as recorded at the customs point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44I: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513347"></a>
+
+#### 44J Method of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+
+(1) Emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year must be calculated in accordance with the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| E = A × |  | GWP |
+|  | 1000 |  |
+
+where—
+
+*A* is the total number of kilograms of the class of hydro fluorocarbons or per fluorocarbons imported in bulk in the year, as recorded under [regulation 44I(b)](#DLM3513346)
+
+*E* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons imported in bulk
+
+*GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table; and<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under [regulation 44R](#DLM3513369); and<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44J: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513350"></a>
+
+#### 44K Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+
+The following information must be collected and recorded in relation to each class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment in the year:
+
+- (a) the constituents of the class of hydro fluorocarbons or per fluorocarbons; and
+- (b) the total number of units of each type of pre-charged equipment containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
+- (c) the hydro fluorocarbons or per fluorocarbons charge in grams for the type of pre-charged equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44K: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513351"></a>
+
+#### 44L Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+
+(1) Emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment by the person in the year must be calculated in accordance with the following formula:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| E = Σ (A × B × |  | GWP | ) |
+|  | 1 000 000 |  |  |
+
+where—
+
+*A* is, for each type of pre-charged equipment containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year, the total number of units of the type of pre-charged equipment that were not excluded goods, as recorded under [regulation 44K(b)](#DLM3513350)
+
+*B* is the hydro fluorocarbons or per fluorocarbons charge in grams for the type of pre-charged equipment, as recorded under [regulation 44K(c)](#DLM3513350)
+
+*E* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons imported in pre-charged equipment
+
+*GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under [regulation 44R](#DLM3513369); and<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44L: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513354"></a>
+
+#### 44M Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+
+(1) If the person imports hydro fluorocarbons or per fluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles (other than excluded goods) in the year, the person may elect whether to collect information and calculate emissions in respect of the motor vehicles under—
+
+- (a) subclause (2) and [section 44N(1)](#DLM3513355) (the **actual charge method**); or
+- (b) subclause (3) and [section 44N(2)](#DLM3513355) (the **default charge method**); or
+- (c) a combination of those provisions (that is, some vehicles in accordance with the actual charge method and others in accordance with the default charge method).
+
+(2) The person must collect and record the following information in relation to each class of hydro fluorocarbons or per fluorocarbons contained in any refrigeration, air conditioning, or other system integrated into or powered by the motor vehicles in respect of which the person wishes to calculate emissions in accordance with the actual charge method:
+
+- (a) the constituents of the class of hydro fluorocarbons or per fluorocarbons; and
+- (b) the total number of each type of motor vehicle containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year that were not excluded goods, as recorded at the customs point; and
+- (c) the hydro fluorocarbons or per fluorocarbons charge in grams for the type of motor vehicle.
+
+(3) The person must collect and record, for each category of motor vehicle in respect of which the person wishes to use the default charge method to calculate emissions from hydro fluorocarbons or per fluorocarbons in any refrigeration, air conditioning, or other systems integrated into or powered by the motor vehicles, the total number of motor vehicles in that category imported by the person in the year that were not excluded goods, as recorded at the customs point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44M: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513355"></a>
+
+#### 44N Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+
+(1) A person who wishes to use the actual charge method to calculate emissions from any motor vehicles imported in the year must calculate emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in those vehicles using the following formula:
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| E<sub>1</sub> = Σ (A × B × |  | GWP | ) |
+|  | 1 000 000 |  |  |
+
+where—
+
+*A* is, for each type of motor vehicle containing the class of hydro fluorocarbons or per fluorocarbons imported by the person in the year, the total number of units of the type of motor vehicle imported that were not excluded goods, as recorded under [regulation 44M(2)(b)](#DLM3513354)
+
+*B* is the hydro fluorocarbons or per fluorocarbons charge in grams for the type of motor vehicle, as recorded under [regulation 44M(2)(c)](#DLM3513354)
+
+*E<sub>1</sub>* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons
+
+*GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under [regulation 44R](#DLM3513369):<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) A person who wishes to use the default charge method to calculate emissions from any motor vehicles imported in the year must calculate emissions in relation to each category of those motor vehicles imported, using the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| E<sub>2</sub> = A × B × |  | GWP |
+|  | 1 000 000 |  |
+
+where—
+
+*A* is the total number of motor vehicles in that category that the person imported in the year that were not excluded goods, as recorded under [regulation 44M(3)](#DLM3513354)
+
+*B* is the default charge for the category from [table 3](#DLM3514041) of Schedule 2A
+
+*E<sub>2</sub>* is the emissions in tonnes for the category of motor vehicles
+
+*GWP* is the GWP figure for HFC-134a in [table 1](#DLM3514037) of Schedule 2A.
+
+(3) The person must calculate total emissions in relation to hydro fluorocarbons or per fluorocarbons in motor vehicles imported by the person in the year using the following formula:
+
+TE = Σ(E<sub>1</sub>) + Σ(E<sub>2</sub>)
+
+where—
+
+*E<sub>1</sub>* is the emissions in tonnes for each class of hydro fluorocarbons or per fluorocarbons in respect of which the person has calculated emissions using the actual charge method, as calculated under subclause (1)
+
+*E<sub>2</sub>* is the emissions in tonnes for each category of motor vehicle in respect of which the person has calculated emissions using the default charge method, as calculated under subclause (2)
+
+*TE* is the total emissions in tonnes for hydro fluorocarbons or per fluorocarbons in motor vehicles imported by the person in the year.
+
+(4) The emissions that must be included in the person’s emissions return for the year is the greater of—
+
+- (a) the figure determined under the following formula:
+
+  TE − 100
+
+  where—
+
+  *TE* is the person’s total emissions for motor vehicles imported by the person in the year as calculated under subclause (3); and
+
+  *100* is the tonnes of emissions from motor vehicles for which the person is entitled to an exemption under clause 15(3) of the Climate Change (General Exemptions) Order 2009; and
+
+- (b) zero.
+
+(5) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44N: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+### Manufacturing synthetic greenhouse gases
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513363"></a>
+
+#### 44O Application of regulations 44P and 44Q
+
+A person must comply with [regulations 44P](#DLM3513364) and [44Q](#DLM3513365) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of manufacturing sulphur hexafluoride, hydro fluorocarbons, or per fluorocarbons, other than through producing aluminium resulting in the consumption of anodes or the production of anode effects.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44O: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513364"></a>
+
+#### 44P Collection of information for purpose of calculating emissions from manufacturing synthetic greenhouse gases
+
+The person must collect and record the following information in relation to each class of synthetic greenhouse gas and each facility at which synthetic greenhouse gases are manufactured by the person in the year (whether the gas is manufactured in bulk or as a by-product of another manufacturing process, other than aluminium production):
+
+- (a) the constituents of the class of synthetic greenhouse gas; and
+- (b) the total number of kilograms of the class of synthetic greenhouse gas manufactured at the facility in the year; and
+- (c) the number of kilograms of the class of synthetic greenhouse gas emitted during manufacturing at the facility in the year; and
+- (d) the number of kilograms of the class of synthetic greenhouse gas emitted during handling at the facility in the year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44P: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513365"></a>
+
+#### 44Q Method of calculating emissions from manufacturing synthetic greenhouse gases
+
+(1) Emissions in relation to each class of synthetic greenhouse gas manufactured by the person in the year at each facility used by the person to manufacture a synthetic greenhouse gas (whether in bulk or as a by-product of another manufacturing process) must be calculated in accordance with the following formula:
+
+|  |  |  |
+| --- | --- | --- |
+| E = (A + B + C) × |  | GWP |
+|  | 1000 |  |
+
+where—
+
+*A* is the total number of kilograms of the class of synthetic greenhouse gas manufactured by the person in the year at the facility, as recorded under [regulation 44P(b)](#DLM3513364)
+
+*B* is the total number of kilograms of the class of synthetic greenhouse gas emitted during manufacturing in the year at the facility, as recorded under [regulation 44P(c)](#DLM3513364)
+
+*C* is the total number of kilograms of the class of synthetic greenhouse gas emitted during handling in the year at the facility, as recorded under [regulation 44P(d)](#DLM3513364)
+
+*E* is the emissions in tonnes for the class of synthetic greenhouse gas manufactured at the facility
+
+*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 synthetic greenhouse gas, the GWP figure determined under [regulation 44R](#DLM3513369); and<br>- (c) that contains a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas in [table 1](#DLM3514037) of Schedule 2A.
+
+(2) An emissions return submitted by a person required to comply with this regulation must record the person's total emissions from the manufacturing synthetic greenhouse gases activity in the year, calculated by adding together the emissions for each class of synthetic greenhouse gas manufactured at each facility in the year, as calculated under subclause (1).
+
+(3) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44Q: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+### Determination of GWP
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3513369"></a>
+
+#### 44R Determination of GWP figure for class of synthetic greenhouse gas
+
+If a person is required to use a GWP figure for a class of synthetic greenhouse gas that contains more than 1 synthetic greenhouse gas and the GWP figure for the class of synthetic greenhouse gas is not listed in [table 2](#DLM3514039) of Schedule 2A, then the GWP figure for the class of synthetic greenhouse gas must be calculated in accordance with the following formula:
+
+GWP = Σ (A × B)
+
+where—
+
+*A* is, for each synthetic greenhouse gas specified in [table 1](#DLM3514037) of Schedule 2A that is contained in the class of synthetic greenhouse gas, the GWP figure specified in that table
+
+*B* is, for the relevant synthetic greenhouse gas, the percentage by mass of the synthetic greenhouse gas in the class of synthetic greenhouse gas
+
+*GWP* is the GWP figure for the class, being—<br>- (a) the product of the equation rounded down to the nearest 10 if the last number of the product is 1, 2, 3, or 4:<br>- (b) the product of the equation rounded up to the nearest 10 if the last number of the product is 5, 6, 7, 8, or 9.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44R: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
 <a id="DLM2390306"></a>
 
 ## Part 4 Opt-in participants
@@ -1394,8 +1905,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 50(7) formula: substituted (with effect on 1 January 2010), on 25 zSeptember 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
-- Regulation 50(7) formula item EF: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EF<sub>avge</sub>: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Regulation 50(7) formula item S: substituted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
@@ -1991,6 +2502,80 @@ In this schedule—
 
 </details>
 
+<a id="DLM3514634"></a>
+
+## Schedule 2A Figures for synthetic greenhouse gases
+
+[rr 4](#DLM2391635), [44D](#DLM3513336), [44F](#DLM3513340), [44J](#DLM3513347), [44L](#DLM3513351), [44N](#DLM3513355), [44Q](#DLM3513363),[44R](#DLM3513369)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 1 January 2011, by [regulation 18](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256607) of the  Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+
+</details>
+
+<a id="DLM3514037"></a>
+
+### Table 1 GWP figures of individual synthetic greenhouse gases
+
+| **Gas** | **GWP figure** |
+| --- | --- |
+| *Hydro fluorocarbons* |  |
+| HFC-23 | 11 700 |
+| HFC-32 | 650 |
+| HFC-41 | 150 |
+| HFC-43–10mee | 1 300 |
+| HFC-125 | 2 800 |
+| HFC-134 | 1 000 |
+| HFC-134a | 1 300 |
+| HFC-143 | 300 |
+| HFC-143a | 3 800 |
+| HFC-152a | 140 |
+| HFC-227ea | 2 900 |
+| HFC-236fa | 6 300 |
+| HFC-245ca | 560 |
+| *Per fluorocarbons* |  |
+| Per fluoromethane – CF<sub>4</sub> | 6 500 |
+| Per fluoroethane – C<sub>2</sub>F<sub>6</sub> | 9 200 |
+| Per fluoropropane – C<sub>3</sub>F<sub>8</sub> | 7 000 |
+| Per fluorobutane – C<sub>4</sub>F<sub>10</sub> | 7 000 |
+| Per fluorocyclobutane – c-C<sub>4</sub>F<sub>8</sub> | 8 700 |
+| Per fluoropentane – C<sub>5</sub>F<sub>12</sub> | 7 500 |
+| Per fluorohexane – C<sub>6</sub>F<sub>14</sub> | 7 400 |
+| PFC-218 | 7 000 |
+| *Sulphur hexafluoride* |  |
+| SF<sub>6</sub> | 23 900 |
+
+<a id="DLM3514039"></a>
+
+### Table 2 GWP figures for classes of hydro fluorocarbons or per fluorocarbons
+
+| **Class**<br>*GWP* | **Type of hydro fluorocarbon**<br>**HFC-23**<br>*11 700* | **HFC-32**<br>*650* | **HFC-125**<br>*2 800* | **HFC-134a**<br>*1 300* | **HFC-143a**<br>*3 800* | **HFC-152a**<br>*140* | **Type of per fluorocarbon**<br>**PFC-218**<br>*7 000* | **Other gas**<br>*0* | **GWP**<br>**figure**<br>**for class** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R23 | 100% |  |  |  |  |  |  |  | 11 700 |
+| R134a |  |  |  | 100% |  |  |  |  | 1 300 |
+| R403B: 5% R290, 56% R22, 39% R218 |  |  |  |  |  |  | 39% | 61% | 2 730 |
+| R404A: 44% R125, 52% R143a, 4% R134a |  |  | 44% | 4% | 52% |  |  |  | 3 260 |
+| R407C: 23% R32, 25% R125, 52% R134a |  | 23% | 25% | 52% |  |  |  |  | 1 530 |
+| R408A: 7% R125, 46% R143a, 47% R22 |  |  | 7% |  | 46% |  |  | 47% | 1 940 |
+| R410A: 50% R32, 50% R125 |  | 50% | 50% |  |  |  |  |  | 1 730 |
+| R413A: 9% R218, 88% R134a, 3% R600a |  |  |  | 88% |  |  | 9% | 3% | 1 770 |
+| R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 770 |
+| R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 1 960 |
+| R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 2 530 |
+| R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 300 |
+
+<a id="DLM3514041"></a>
+
+### Table 3 Default charges for categories of motor vehicles
+
+|  |  |
+| --- | --- |
+| **Category of motor vehicle** | **Default charge**<br>**(g)** |
+| Cars, vans, and utes | 700 |
+| Trucks | 1 200 |
+| Buses and off-engine refrigerated trucks and trailers | 2 500 |
+
 <a id="DLM3265735"></a>
 
 ## Schedule 3 Storage adjustments for activities of purchasing natural gas
@@ -2066,9 +2651,9 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 25 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2078,7 +2663,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
