@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 30 March 2002
 
@@ -1489,7 +1489,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 (1) Despite [rule 578](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, a charging order issued under [rule 567](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [rule 568](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for a judgment for rates, and registered against a rating unit under [rule 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), continues in force until a memorandum of satisfaction is registered under [rule 577](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
 
-(2) [Section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950 applies to subsection (1).
+(2) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) applies to subsection (1).
 
 (3) If a charging order for a judgment for rates is registered against a rating unit, the ratepayer must not register a dealing against the unit without the consent of the local authority.
 
@@ -1498,6 +1498,12 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 (5) This section and [sections 67 to 83](#DLM132727) do not apply to Māori freehold land or to the rates payable in respect of Māori freehold land.
 
 1988 No 97 s 143(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 ### Rating sales and leases
 
@@ -2169,9 +2175,15 @@ If a charging order is made under [section 101](#DLM132789), no owner may deal w
 
 (1) A charging order made against Māori freehold land under [section 101](#DLM132789) (or under the corresponding section of a former Act) is in force until it is discharged.
 
-(2) Subsection (1) does not override [section 113](#DLM133105) of this Act or [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) of the Limitation Act 1950.
+(2) Subsection (1) does not override [section 113](#DLM133105) of this Act or the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100).
 
 1988 No 97 s 186(8)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM132796"></a>
 
@@ -4624,7 +4636,7 @@ Any amendments made by this Act that have the effect of requiring an amendment t
 
 ### 1 General
 
-This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4664,6 +4676,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Local Government Act 2002 Amendment Act 2010: [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
