@@ -9,17 +9,19 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 8 August 1990
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Transport.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
 
 An Act—
 
@@ -33,7 +35,7 @@ An Act—
 
 (1) This Act may be cited as the Civil Aviation Act 1990.
 
-(2) This Act shall come into force on the 1st day of September 1990.
+(2) This Act shall come into force on 1 September 1990.
 
 <a id="DLM214692"></a>
 
@@ -56,12 +58,12 @@ An Act—
 
   except engine failure or damage that is limited to the engine, its cowlings, or accessories, or damage limited to propellers, wing tips, antennas, tyres, brakes, fairings, small dents, or puncture holes in the aircraft skin; or
 
-- (c) the aircraft is missing or is completely inaccessible:
+- (c) the aircraft is missing or is completely inaccessible
 
 **aerodrome**—
 
 - (a) means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, and surface movement of aircraft; and
-- (b) includes any buildings, installations, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration:
+- (b) includes any buildings, installations, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration
 
 **aerodrome control service** means an air traffic control service provided for the control of aerodrome traffic
 
@@ -70,15 +72,11 @@ An Act—
 **aerodrome traffic** means—
 
 - (a) all traffic in the manoeuvring area of an aerodrome; and
-- (b) all aircraft flying in the vicinity of an aerodrome:
+- (b) all aircraft flying in the vicinity of an aerodrome
 
 **aerodrome traffic circuit** means the pattern flown by aircraft operating in the vicinity of an aerodrome
 
 **aeronautical product** means anything that comprises or is intended to comprise any part of an aircraft or that is or is intended to be installed in or fitted or supplied to an aircraft; and includes fuel and other similar consumable items necessary for the operation of the aircraft
-
-**aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth
-
-**aircraft flying in the vicinity of an aerodrome** means any aircraft that is in, entering, or leaving an aerodrome traffic circuit
 
 **air service** means an air transport service or an aerial work service, whether regular or casual
 
@@ -89,7 +87,7 @@ An Act—
 - (a) preventing collisions—
   - (i) between aircraft; and
   - (ii) between aircraft and obstructions on any manoeuvring area; and
-- (b) expediting and maintaining a safe and efficient flow of air traffic:
+- (b) expediting and maintaining a safe and efficient flow of air traffic
 
 **air traffic service** includes—
 
@@ -99,7 +97,11 @@ An Act—
 - (d) any flight information service:
 - (e) any aerodrome flight information service:
 - (f) any alerting service:
-- (g) any other air traffic service considered by the Director to be necessary or desirable for the safe and efficient operation of the civil aviation system:
+- (g) any other air traffic service considered by the Director to be necessary or desirable for the safe and efficient operation of the civil aviation system
+
+**aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth
+
+**aircraft flying in the vicinity of an aerodrome** means any aircraft that is in, entering, or leaving an aerodrome traffic circuit
 
 **alerting service** means an air traffic service provided to notify appropriate organisations regarding aircraft in need of search and rescue aid, and to assist such organisations as required
 
@@ -117,7 +119,7 @@ An Act—
 
 **Australian temporary stop notice** has the same meaning as in section 3(1) of the Civil Aviation Act 1988 (Aust)
 
-**Authority** means the Civil Aviation Authority of New Zealand established by [section 72A](#DLM217180) of this Act
+**Authority** means the Civil Aviation Authority of New Zealand established by [section 72A](#DLM217180)
 
 **aviation document** means any licence, permit, certificate, or other document issued under this Act to or in respect of any person, aircraft, aerodrome, aeronautical procedure, aeronautical product, or aviation related service
 
@@ -127,14 +129,14 @@ An Act—
 
 **aviation security officer** means a person for the time being employed as such in the Aviation Security Service
 
-**Aviation Security Service** means the Aviation Security Service established under [section 72B(2)(ca)](#DLM217197) of this Act
+**Aviation Security Service** means the Aviation Security Service established under [section 72B(2)(ca)](#DLM217197)
 
 **CASA** means—
 
 - (a) the Civil Aviation Safety Authority established by the Civil Aviation Act 1988 (Aust); and
 - (b) any successor of that Authority
 
-**Civil Aviation Registry** means the Registry established under [section 74](#DLM217465) of this Act
+**Civil Aviation Registry** means the Registry established under [section 74](#DLM217465)
 
 **Commission** means the Transport Accident Investigation Commission established under the [Transport Accident Investigation Commission Act 1990](99-transport-accident-investigation-commission-act-1990.md#DLM219710)
 
@@ -154,16 +156,16 @@ An Act—
 
 **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
 
-- (a) are listed in, or classified in accordance with, the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air ; or
-- (b) have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air
+- (a) are listed in, or classified in accordance with, the ICAO's *Technical Instructions for the Safe Transport of Dangerous Goods by Air*; or
+- (b) have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's *Technical Instructions for the Safe Transport of Dangerous Goods by Air*
 
 **deputy convener** means a medical practitioner appointed as deputy convener by the Minister under [section 27J](#DLM216311)
 
-**Director** means the person who is for the time being the Director of Civil Aviation under [section 72I](#DLM217433) of this Act
+**Director** means the person who is for the time being the Director of Civil Aviation under [section 72I](#DLM217433)
 
 **flight information service** means an air traffic service provided for the purpose of giving advice and information intended for the safe and efficient conduct of flights
 
-**General Manager** means the person who is for the time being the General Manager of the Aviation Security Service under [section 72L](#DLM217453) of this Act
+**General Manager** means the person who is for the time being the General Manager of the Aviation Security Service under [section 72L](#DLM217453)
 
 **health professional** means a person who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
@@ -175,12 +177,12 @@ An Act—
 
 **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
-**judicial officer** means a District Court Judge, a Justice, a Community Magistrate, or a Court Registrar (other than a member of the Police)
+**judicial officer** means a District Court Judge, a Justice, a Community Magistrate, or a court Registrar (other than a constable)
 
 **manoeuvring area**—
 
 - (a) means that part of an aerodrome to be used for the take-off and landing of aircraft and for the surface movement of aircraft associated with take-off and landing; but
-- (b) does not include areas set aside for loading, unloading, or maintenance of aircraft:
+- (b) does not include areas set aside for loading, unloading, or maintenance of aircraft
 
 **medical examiner** means a medical practitioner to whom the Director has issued an aviation document under [section 27F(1)](#DLM216303) or [section 27Q(2)(b)](#DLM216330) to conduct examinations under [section 27D](#DLM216199)
 
@@ -198,13 +200,13 @@ An Act—
 **navigation installation**—
 
 - (a) means any building, facility, work, apparatus, equipment, or place, (whether or not part of an aerodrome) that is intended to assist in the control of air traffic or as an aid to air navigation; and
-- (b) includes any land adjacent to any such building, facility, work, apparatus, equipment, or place, and used in connection therewith:
+- (b) includes any land adjacent to any such building, facility, work, apparatus, equipment, or place, and used in connection therewith
 
 **New Zealand AOC with ANZA privileges** has the meaning set out in [section 11G](#DLM215751)
 
-**New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under [section 6(1)(a)](#DLM215591) of this Act
+**New Zealand Register of Aircraft** means the register of that name that is established under [section 73](#DLM217463)
 
-**New Zealand Register of Aircraft** means the register of that name that is established under [section 73](#DLM217463) of this Act
+**New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under [section 6(1)(a)](#DLM215591)
 
 **New Zealand temporary stop notice** means a notice issued under [section 11C(1)](#DLM215742)
 
@@ -216,19 +218,19 @@ An Act—
 
 **prescribed** means prescribed by this Act or by regulations or rules made under this Act
 
-**rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under [Part 3](#DLM216334) of this Act
+**rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under [Part 3](#DLM216334)
 
-**secretary** means the chief executive of the Ministry
+**Secretary** means the chief executive of the Ministry
 
-**security area** means an area that the Director has declared to be a security area under [section 84](#DLM217805) of this Act
+**security area** means an area that the Director has declared to be a security area under [section 84](#DLM217805)
 
-**security designated aerodrome** means an aerodrome for the time being designated as a security aerodrome under [section 82](#DLM217803) of this Act
+**security designated aerodrome** means an aerodrome for the time being designated as a security aerodrome under [section 82](#DLM217803)
 
-**security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under [section 82](#DLM217803) of this Act.
+**security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under [section 82](#DLM217803)
 
 **security enhanced area** means an area that the Director has declared to be a security enhanced area under [section 84(1A)](#DLM217805)
 
-**service charter** means a service charter prepared and made available to the public under [section 72G](#DLM217428) of this Act.
+**service charter** means a service charter prepared and made available to the public under [section 72G](#DLM217428)
 
 **specified examination** means—
 
@@ -239,20 +241,20 @@ An Act—
 
 **sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
 
-**unruly passenger offence** —
+**unruly passenger offence**—
 
 - (a) means an offence against [Part 5A](#DLM217101); and
 - (b) includes an offence to which [section 65C](#DLM217109) applies.
 
 (2) For the purposes of this Act, an aviation identity card issued or approved by the Director under any regulations or rules made under this Act is not an aviation document.
 
-1964 No 68 s 2; 1968 No 39 s 16(1); 1969 No 9 s 2; 1973 No 6 s 6(1); 1976 No 122 s [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964); 1976 No 153 s 2; 1977 No 146 s 2; 1987 No 108 s 2
+1964 No 68 s 2; 1968 No 39 s 16(1); 1969 No 9 s 2; 1973 No 6 s 6(1); 1976 No 122 [s 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964); 1976 No 153 s 2; 1977 No 146 s 2; 1987 No 108 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **accident** paragraph (b): amended, on 1 June 2002, by [section 4(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143141) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 2(1) **air traffic service** paragraph (g): amended, on 10 August 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) **air transport operations**: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 2(1) **air transport operations**: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 2(1) **ANZA**: inserted, on 30 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **ANZA mutual recognition agreements**: inserted, on 30 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **Australia**: inserted, on 30 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
@@ -261,7 +263,7 @@ An Act—
 - Section 2(1) **Authority**: inserted, on 10 August 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) **aviation examiner**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **aviation examiner**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **Aviation Security Service**: amended, on 20 August 1993, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) **Aviation Security Service**: amended, on 20 August 1993, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) **CASA**: inserted, on 30 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **convener**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **convener**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -270,8 +272,9 @@ An Act—
 - Section 2(1) **deputy convener**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **deputy convener**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Director**: substituted, on 10 August 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) **General Manager**: inserted, on 20 August 1993, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) **General Manager**: inserted, on 20 August 1993, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) **health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **judicial officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **judicial officer**: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) **medical examiner**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **medical examiner**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -286,13 +289,13 @@ An Act—
 - Section 2(1) **performance agreement**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **rules**: amended, on 1 August 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 2(1) **secretary**: substituted, on 1 December 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 2(1) **security area**: amended, on 20 August 1993, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) **Secretary**: substituted, on 1 December 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 2(1) **security area**: amended, on 20 August 1993, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2 **security enhanced area**: inserted, on 26 September 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) **service charter**: inserted, on 10 August 1992, by [section 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) **specified examination**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2 **sterile area**: inserted, on 26 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) **unruly passenger offence**: inserted, on 1 June 2004, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) **service charter**: added, on 10 August 1992, by [section 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) **specified examination**: added, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) **sterile area**: added, on 26 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(1) **unruly passenger offence**: added, on 1 June 2004, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(2): added, on 11 April 2008, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
@@ -301,24 +304,24 @@ An Act—
 
 #### 3 Act to bind the Crown
 
-(1) Subject to subsection (2) of this section, this Act shall bind the Crown.
+(1) Subject to subsection (2), this Act shall bind the Crown.
 
 (2) Except as otherwise expressly provided in this Act or any other Act, or in the regulations or rules concerned, nothing in this Act or in any regulations or rules made under this Act shall apply to the New Zealand Defence Force.
 
-1964 No 68 s 26; 1986 No 124 s [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437); 1987 No 108 s 5
+1964 No 68 s 26; 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437); 1987 No 108 s 5
 
 <a id="DLM215583"></a>
 
 #### 4 Application of Act
 
-(1) Except as provided in [section 53A](#DLM216969), [Part 5A](#DLM217101), and [section 96A](#DLM218577) of this Act, this Act and all regulations and rules made under this Act shall apply to the following:
+(1) Except as provided in [section 53A](#DLM216969), [Part 5A](#DLM217101), and [section 96A](#DLM218577), this Act and all regulations and rules made under this Act shall apply to the following:
 
 - (a) every person, aircraft, aerodrome, aeronautical product, air service, and aviation related service, in New Zealand:
 - (b) every New Zealand registered aircraft whether within or outside New Zealand:
 - (c) every holder of an aviation document while outside New Zealand and exercising or purporting to exercise privileges accorded by that document:
 - (d) every foreign registered aircraft operating in New Zealand.
 
-(2) Notwithstanding subsection (1) of this section, the Minister, acting on the recommendation of the Authority or the Director, as the case may require, may, by agreement with the appropriate foreign aeronautical authority,—
+(2) Notwithstanding subsection (1), the Minister, acting on the recommendation of the Authority or the Director, as the case may require, may, by agreement with the appropriate foreign aeronautical authority,—
 
 - (a) transfer to the aeronautical authority in the country of a foreign operator all or part of the responsibility for a New Zealand registered aircraft operated by that foreign operator that the Authority or the Director has under this Act or regulations or rules made under this Act:
 - (b) vest in the Authority or the Director, as the case may require, all or part of the responsibility for foreign registered aircraft operated by a New Zealand operator that arises under this Act or regulations or rules made under this Act:
@@ -326,9 +329,9 @@ An Act—
 
 (2A) Every New Zealand registered aircraft shall, while being operated over the high seas, be operated in a manner that complies with the Rules of the Air contained in Annex 2 of the Convention.
 
-(3) Except where an act or omission is required in order to comply with the laws of any foreign state, every holder of an aviation document who, while outside New Zealand and exercising or purporting to exercise the privileges accorded by that document, commits an act or omission that would constitute an offence if it were committed in New Zealand, shall be deemed to have committed an offence under this Act and may be proceeded against in New Zealand as if the act or omission had occurred within New Zealand.
+(3) Except where an act or omission is required in order to comply with the laws of any foreign State, every holder of an aviation document who, while outside New Zealand and exercising or purporting to exercise the privileges accorded by that document, commits an act or omission that would constitute an offence if it were committed in New Zealand, shall be deemed to have committed an offence under this Act and may be proceeded against in New Zealand as if the act or omission had occurred within New Zealand.
 
-(4) Nothing in this section shall be interpreted as requiring a person or aircraft to contravene or be operated in contravention of a law of a foreign state that applies to or in respect of the person or aircraft.
+(4) Nothing in this section shall be interpreted as requiring a person or aircraft to contravene or be operated in contravention of a law of a foreign State that applies to or in respect of the person or aircraft.
 
 (5) Nothing in this Act shall be interpreted as limiting the privileges or immunities of—
 
@@ -374,15 +377,15 @@ An Act—
 
 (3) The Director may decline to register any aircraft in accordance with the provisions of rules made under this Act.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
 
 1964 No 68 s 29(2)(h)
 
 <details><summary>Amendment history</summary>
 
 - Section 6(1): amended, on 13 August 1996, by section 4 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 6(1)(a): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 6(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 6(1)(a): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 6(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -408,20 +411,20 @@ An Act—
 - (n) aviation security services:
 - (o) aviation meteorological services:
 - (p) aviation communications services:
-- (q) any persons, services, or things within any of the classes specified in paragraphs (a) to (p) of this subsection:
-- (r) such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules.
+- (q) any persons, services, or things within any of the classes specified in paragraphs (a) to (p):
+- (r) such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules:
 - (s) any person who is an aviation examiner or medical examiner.
 
 (2) The requirements, standards, and application procedure for each aviation document, and the maximum period for which each document may be issued, shall be prescribed by rules made under this Act.
 
 (3) Subject to any rules made under this Act, an aviation document may be issued by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
-- Section 7(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 7(1)(s): added, on 1 April 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 7(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -433,7 +436,7 @@ An Act—
 
 (2) Every applicant for an aviation document shall include in the application the applicant's address for service in New Zealand including, where applicable, telephone and facsimile numbers.
 
-(3) It shall be the duty of every holder of an aviation document to maintain the currency of the information provided under subsection (2) of this section by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
+(3) It shall be the duty of every holder of an aviation document to maintain the currency of the information provided under subsection (2) by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
 
 (4) The Director shall ensure that a record of all information provided under this section is maintained at the Civil Aviation Registry.
 
@@ -454,7 +457,7 @@ An Act—
 
 - (a) all things in respect of which the document is sought meet the relevant prescribed requirements; and
 - (b) the applicant and any person who is to have or is likely to have control over the exercise of the privileges under the document—
-  - (i) either holds the relevant prescribed qualifications and experience or holds such foreign qualifications as are acceptable to the Director under subsection (2) of this section; and
+  - (i) either holds the relevant prescribed qualifications and experience or holds such foreign qualifications as are acceptable to the Director under subsection (2); and
   - (ii) is a fit and proper person to have such control or hold the document; and
   - (iii) meets all other relevant prescribed requirements; and
 - (ba) in the case of a New Zealand AOC with ANZA privileges,—
@@ -464,18 +467,18 @@ An Act—
 
 (2) For the purpose of granting or renewing an aviation document, the Director may, subject to any provisions in the rules, accept such foreign qualifications or recognise such foreign certifications as he or she considers appropriate in each case.
 
-(3) It shall be a condition of every current aviation document that the holder and any person who has or is likely to have control over the exercise of the privileges under the document continue to satisfy the fit and proper person test specified in subsection (1)(b)(ii) of this section.
+(3) It shall be a condition of every current aviation document that the holder and any person who has or is likely to have control over the exercise of the privileges under the document continue to satisfy the fit and proper person test specified in subsection (1)(b)(ii).
 
-(4) Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(4) Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to a District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(1)(b)(i): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(1)(b)(i): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(1)(b)(iii): amended, on 10 August 1992, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(1)(ba): inserted, on 30 March 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 9(1)(c): added, on 10 August 1992, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 9(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(3): amended, on 13 August 1996, by section 6 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 9(3): amended, on 10 August 1992, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(4): substituted, on 10 August 1992, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
@@ -493,26 +496,26 @@ An Act—
 - (c) the person's knowledge of the applicable civil aviation system regulatory requirements:
 - (d) any history of physical or mental health or serious behavioural problems:
 - (e) any conviction for any transport safety offence, whether or not—
-  - (i) the conviction was in a New Zealand Court; or
+  - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
-- (f) any evidence that the person has committed a transport safety offence or has contravened or failed to comply with any rule made under this Act.
+- (f) any evidence that the person has committed a transport safety offence or has contravened or failed to comply with any rule made under this Act:
 - (g) in the case where a New Zealand AOC with ANZA privileges applies, the person's compliance with the conditions specified in [section 11G(4)](#DLM215751).
 
-(2) The Director shall not be confined to consideration of the matters specified in subsection (1) of this section and may take into account such other matters and evidence as may be relevant.
+(2) The Director shall not be confined to consideration of the matters specified in subsection (1) and may take into account such other matters and evidence as may be relevant.
 
 (3) The Director may, for the purpose of determining whether or not a person is a fit and proper person for any purpose under this Act,—
 
 - (a) seek and receive such information (including medical reports) as the Director thinks fit; and
 - (b) consider information obtained from any source.
 
-(4) Subsection (1) of this section applies to a body corporate with the following modifications:
+(4) Subsection (1) applies to a body corporate with the following modifications:
 
 - (a) paragraphs (a), (b), (c), (e), (f), and (g) of that subsection shall be read as if they refer to the body corporate and its officers:
 - (b) paragraph (d) of that subsection shall be read as if it refers only to the officers of the body corporate.
 
-(5) If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6) of this section, disclose that information to that person and, in accordance with [section 11](#DLM215720) of this Act, give that person a reasonable opportunity to refute or comment on it.
+(5) If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6), disclose that information to that person and, in accordance with [section 11](#DLM215720), give that person a reasonable opportunity to refute or comment on it.
 
-(6) Nothing in subsection (5) of this section shall require the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
+(6) Nothing in subsection (5) shall require the Director to disclose any information the disclosure of which would be likely to endanger the safety of any person.
 
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and,—
 
@@ -525,16 +528,18 @@ An Act—
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(1): amended, on 10 August 1992, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(1)(d): amended, on 10 August 1992, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(1)(g): inserted, on 30 March 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 10(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 10(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(1)(g): added, on 30 March 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 10(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(3): amended, on 10 August 1992, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(3)(a): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(4): substituted, on 28 November 1991, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 10(4)(a): amended, on 30 March 2007, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 10(6): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 10(6): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(7): substituted, on 1 June 2004, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
@@ -549,62 +554,62 @@ An Act—
 
 **affected document holder**, in relation to a person directly affected by an adverse decision, means the holder of or the applicant for the aviation document
 
-**person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 66](#DLM217153) of this Act to appeal against that adverse decision
+**person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 66](#DLM217153) to appeal against that adverse decision
 
-**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the grounds referred to in [section 10](#DLM215709) of this Act, means the person whom the Director assesses as not being a fit and proper person.
+**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the grounds referred to in [section 10](#DLM215709), means the person whom the Director assesses as not being a fit and proper person.
 
 (2) Where the Director proposes to make an adverse decision under this Act in respect of any person, the Director, by notice in writing, shall—
 
 - (a) notify the person directly affected by the proposed decision of the proposed decision; and
-- (b) subject to subsection (4) of this section, inform that person of the grounds for the proposed decision; and
+- (b) subject to subsection (4), inform that person of the grounds for the proposed decision; and
 - (c) specify a date by which submissions may be made to the Director in respect of the proposed decision, which date shall not be less than 21 days after the date on which the notice is given; and
 - (d) where appropriate, specify the date on which the proposed decision will, unless the Director otherwise determines, take effect, being a date not less than 28 days after the date on which the notice is given; and
-- (e) notify the person of the person's right of appeal under [section 66](#DLM217153) of this Act, in the event of the Director proceeding with the proposed decision; and
+- (e) notify the person of the person's right of appeal under [section 66](#DLM217153), in the event of the Director proceeding with the proposed decision; and
 - (f) specify such other matters as in any particular case may be required by any provision of this or any other Act.
 
-(3) Where the Director gives a notice under subsection (2) of this section, the Director—
+(3) Where the Director gives a notice under subsection (2), the Director—
 
 - (a) shall also supply a copy of the notice to—
   - (i) any person on the basis of whose character the adverse decision arises, where that person is not the person directly affected by the proposed decision; and
   - (ii) any affected document holder, where the Director considers that the proposed decision is likely to have a significant impact on the operations of the document holder; and
 - (b) may supply a copy of the notice to any other affected document holder.
 
-(4) No notice or copy of a notice given under this section shall include or be accompanied by any information referred to in [section 10(1)](#DLM215709) of this Act, except to the extent that—
+(4) No notice or copy of a notice given under this section shall include or be accompanied by any information referred to in [section 10(1)](#DLM215709), except to the extent that—
 
 - (a) the notice or copy is supplied to the person to whom the information relates; or
 - (b) that person consents to the supply of that information to any other person.
 
 (5) Where any notice or copy of a notice is given to any person under this section, the following provisions shall apply:
 
-- (a) it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)(c) of this section, or within such further period as the Director may allow:
-- (b) the Director may consider any information supplied by that person after the expiry of the period referred to in paragraph (a) of this subsection, other than information requested by the Director and supplied by that person within such reasonable time as the Director may specify:
-- (c) the Director shall consider any submissions made in accordance with paragraph (a) of this subsection, other than information requested by the Director and supplied pursuant to a request referred to in paragraph (b) of this subsection.
+- (a) it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)(c), or within such further period as the Director may allow:
+- (b) the Director may consider any information supplied by that person after the expiry of the period referred to in paragraph (a), other than information requested by the Director and supplied by that person within such reasonable time as the Director may specify:
+- (c) the Director shall consider any submissions made in accordance with paragraph (a), other than information requested by the Director and supplied pursuant to a request referred to in paragraph (b).
 
-(6) After considering the matters referred to in subsection (5) of this section, the Director shall—
+(6) After considering the matters referred to in subsection (5), the Director shall—
 
 - (a) finally determine whether or not to make the proposed adverse decision; and
-- (b) as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)(a) of this section, of—
+- (b) as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)(a), of—
   - (i) the Director's decision and the grounds for the decision; and
   - (ii) the date on which the decision will take effect; and
-  - (iii) in the case of an adverse decision, the consequences of that decision and any applicable right of appeal (being a right of appeal specified in [section 9(4)](#DLM215701) or [section 17(7)](#DLM215790) or [section 18(4)](#DLM216100) of this Act).
+  - (iii) in the case of an adverse decision, the consequences of that decision and any applicable right of appeal (being a right of appeal specified in [section 9(4)](#DLM215701) or [section 17(7)](#DLM215790) or [section 18(4)](#DLM216100)).
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1) **adverse decision**: substituted, on 10 August 1992, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(1) **person on the basis of whose character the adverse decision arises**: amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(1) **person on the basis of whose character the adverse decision arises**: amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(2): amended, on 10 August 1992, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(c): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(d): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(e): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(3)(a)(ii): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(a): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(b): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(c): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(c): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(d): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)(e): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(3)(a)(ii): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(a): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(b): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)(c): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(6): amended, on 10 August 1992, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6)(b)(i): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6)(b)(i): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(6)(b)(iii): substituted, on 10 August 1992, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -620,6 +625,12 @@ An Act—
 </details>
 
 ### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 March 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+</details>
 
 <a id="DLM215737"></a>
 
@@ -684,7 +695,7 @@ The purpose of this Part is to implement the ANZA mutual recognition agreements.
 
 (5) The Director may amend or revoke a New Zealand temporary stop notice before the period specified in that notice has expired.
 
-(6) The Director must revoke a New Zealand temporary stop notice if the Authority receives notification from CASA of the Director of CASA' s response to the New Zealand temporary stop notice.
+(6) The Director must revoke a New Zealand temporary stop notice if the Authority receives notification from CASA of the Director of CASA's response to the New Zealand temporary stop notice.
 
 <details><summary>Amendment history</summary>
 
@@ -819,7 +830,7 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 
 - (a) consult with CASA; and
 - (b) notify the holder—
-  - (i) that the Director believes on reasonable grounds that the holder is no longer able to comply with all the conditions specified in [section 11G(4)](#DLM215751): and
+  - (i) that the Director believes on reasonable grounds that the holder is no longer able to comply with all the conditions specified in [section 11G(4)](#DLM215751); and
   - (ii) of the grounds for the Director's belief; and
 - (c) allow the holder at least 90 days from the date of the Director's notification under paragraph (b) to refute and comment on the Director's belief.
 
@@ -881,9 +892,9 @@ An employee of the Authority may, subject to any directions from the Director of
 
 The pilot-in-command of an aircraft shall—
 
-- (a) be responsible for the safe operation of the aircraft in flight, the safety and wellbeing of all passengers and crew, and the safety of cargo carried; and
+- (a) be responsible for the safe operation of the aircraft in flight, the safety and well-being of all passengers and crew, and the safety of cargo carried; and
 - (b) have final authority to control the aircraft while in command and for the maintenance of discipline by all persons on board; and
-- (c) subject to [section 13A](#DLM215767) of this Act, be responsible for compliance with all relevant requirements of this Act and regulations and rules made under this Act.
+- (c) subject to [section 13A](#DLM215767), be responsible for compliance with all relevant requirements of this Act and regulations and rules made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -895,25 +906,25 @@ The pilot-in-command of an aircraft shall—
 
 #### 13A Duties of pilot-in-command and operator during emergencies
 
-(1) Subject to subsections (2) and (6) of this section, in an emergency that arises in flight, the pilot-in-command may breach the provisions of this Act or of regulations or rules made under this Act.
+(1) Subject to subsections (2) and (6), in an emergency that arises in flight, the pilot-in-command may breach the provisions of this Act or of regulations or rules made under this Act.
 
-(2) For the purposes of subsection (1) of this section, a breach of any prescribed requirement is permitted only if the pilot-in-command is satisfied that—
+(2) For the purposes of subsection (1), a breach of any prescribed requirement is permitted only if the pilot-in-command is satisfied that—
 
 - (a) the emergency involves a danger to life or property; and
 - (b) the extent of the breach of the prescribed requirement goes only as far as is necessary to deal with the emergency; and
 - (c) there is no other reasonable means of alleviating, avoiding, or assisting with the emergency; and
 - (d) the degree of danger involved in complying with the prescribed requirement is clearly greater than the degree of danger involved in deviating from it.
 
-(3) Subject to subsections (4) to (6) of this section, where an emergency (not being an emergency that arises in flight) necessitates the urgent transportation of persons or medical or other supplies for the protection of life or property, the pilot-in-command of the aircraft or the operator of the aircraft may breach the provisions of this Act or of regulations or rules made under this Act.
+(3) Subject to subsections (4) to (6), where an emergency (not being an emergency that arises in flight) necessitates the urgent transportation of persons or medical or other supplies for the protection of life or property, the pilot-in-command of the aircraft or the operator of the aircraft may breach the provisions of this Act or of regulations or rules made under this Act.
 
-(4) For the purposes of subsection (3) of this section, a breach of any prescribed requirement is permitted only if—
+(4) For the purposes of subsection (3), a breach of any prescribed requirement is permitted only if—
 
 - (a) the emergency involves a danger to life or property; and
 - (b) the extent of the breach of the prescribed requirement goes only as far as is necessary to deal with the emergency; and
 - (c) there is no other reasonable means of alleviating, avoiding, or assisting with the emergency; and
 - (d) the degree of danger involved in deviating from the prescribed requirement is clearly less than the degree of risk in failing to attend to the emergency.
 
-(5) Nothing in subsection (3) of this section permits—
+(5) Nothing in subsection (3) permits—
 
 - (a) the operation of an aircraft that is not registered in New Zealand or elsewhere; or
 - (b) the breach of any prescribed requirement as to the airworthiness of an aircraft; or
@@ -1013,25 +1024,25 @@ The Minister may direct the Civil Aviation Authority or Maritime New Zealand, or
 (1) The Director may in writing require any person who—
 
 - (a) holds an aviation document or an Australian AOC with ANZA privileges; or
-- (b) operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, aviation related service, air traffic service, or aeronautical procedure or,—
-- (c) is designated as an aviation examiner or medical examiner under [Part 2A](#DLM216176)
+- (b) operates, maintains, or services, or does any other act in respect of any aircraft, aeronautical product, aviation related service, air traffic service, or aeronautical procedure; or
+- (c) is designated as an aviation examiner or medical examiner under [Part 2A](#DLM216176),—
 
 to undergo or carry out such inspections and such monitoring as the Director considers necessary in the interests of civil aviation safety and security.
 
 (1A) In the case of an Australian AOC with ANZA privileges, the Director may only carry out inspections and monitoring at the request of CASA.
 
-(2) The Director may, in respect of any person described in paragraph (a) or paragraph (b) of subsection (1) of this section, carry out such inspections and monitoring as the Director considers necessary in the interests of civil aviation safety and security.
+(2) The Director may, in respect of any person described in paragraph (a) or paragraph (b) of subsection (1), carry out such inspections and monitoring as the Director considers necessary in the interests of civil aviation safety and security.
 
 (2A) The Director may, in respect of a holder of a New Zealand AOC with ANZA privileges, carry out in Australia any inspections and monitoring that the Director considers necessary in the interests of civil aviation safety.
 
-(3) For the purposes of any inspection or monitoring carried out in respect of any person under subsection (2) of this section, the Director may in writing require from that person such information as the Director considers relevant to the inspection or the monitoring.
+(3) For the purposes of any inspection or monitoring carried out in respect of any person under subsection (2), the Director may in writing require from that person such information as the Director considers relevant to the inspection or the monitoring.
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 13 August 1996, by section 10 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 15: substituted, on 13 August 1996, by section 8(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 15(1)(a): amended, on 30 March 2007, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 15(1)(b): amended, on 1 April 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 15(1)(c): added, on 1 April 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 15(1)(c): inserted, on 1 April 2002, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 15(1A): inserted, on 30 March 2007, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 15(2A): inserted, on 30 March 2007, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
@@ -1080,12 +1091,12 @@ to undergo or carry out such inspections and such monitoring as the Director con
 (1) The Director may suspend any aviation document issued under this Act or rules made under this Act or impose conditions in respect of any such document, if he or she considers such action necessary in the interests of safety, and if he or she—
 
 - (a) considers such action necessary to ensure compliance with this Act or rules made under this Act; or
-- (b) is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of [section 12](#DLM215761) of this Act; or
-- (c) is satisfied the holder has contravened or failed to comply with [section 49](#DLM216933) of this Act; or
+- (b) is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of [section 12](#DLM215761); or
+- (c) is satisfied the holder has contravened or failed to comply with [section 49](#DLM216933); or
 - (d) considers that the privileges or duties for which the document has been granted are being carried out by the holder in a careless or incompetent manner; or
 - (e) in the case of a holder of a New Zealand AOC with ANZA privileges, has received from the Director of CASA a copy of an Australian temporary stop notice given to the holder.
 
-(2) Without limiting the general provisions of subsection (1) of this section, the Director may suspend any aviation document relating to the use of any aircraft, aeronautical product, or the provision of any service, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the airworthiness of the aircraft or as to the quality or safety of the aeronautical product or service to which the document relates.
+(2) Without limiting the general provisions of subsection (1), the Director may suspend any aviation document relating to the use of any aircraft, aeronautical product, or the provision of any service, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the airworthiness of the aircraft or as to the quality or safety of the aeronautical product or service to which the document relates.
 
 (3) The suspension of any aviation document and any conditions imposed under subsection (1) or subsection (2) remain in force until the Director determines what action, if any, referred to in subsection (4) is to be taken; but any such suspension or conditions expire 10 working days after the date that the suspension or conditions are imposed unless, before the expiry of that 10-working day period, the Director extends the suspension or conditions for a further specified period.
 
@@ -1103,7 +1114,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (6) The whole or any part of an aviation document may be suspended under this section.
 
-(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
@@ -1153,24 +1164,24 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 #### 19 Criteria for action taken under section 17 or section 18
 
-(1) The provisions of this section shall apply for the purpose of determining whether an aviation document should be suspended or made subject to conditions under [section 17](#DLM215790) or revoked or made subject to conditions under [section 18](#DLM216100) of this Act.
+(1) The provisions of this section shall apply for the purpose of determining whether an aviation document should be suspended or made subject to conditions under [section 17](#DLM215790) or revoked or made subject to conditions under [section 18](#DLM216100).
 
 (2) Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
 - (a) the person's compliance history with transport safety regulatory requirements:
 - (b) any conviction for any transport safety offence, whether or not—
-  - (i) the conviction was in a New Zealand Court; or
+  - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
 - (c) any evidence that the person has committed a transport safety offence or has contravened or failed to comply with any rule made under this Act.
 
-(3) The Director shall not be confined to consideration of the matters specified in subsection (2) of this section and may take into account such other matters and evidence as may be relevant.
+(3) The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
 (4) The Director may—
 
 - (a) seek and receive such information as the Director thinks fit; or
 - (b) consider information obtained from any source.
 
-(5) If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6) of this section, as soon as is practicable, but, in the case of the suspension of an aviation document or the imposition of conditions under [section 17](#DLM215790), no later than 5 working days after suspending the aviation document or imposing conditions, disclose that information to that person and give that person a reasonable opportunity to refute or comment on it.
+(5) If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6), as soon as is practicable, but, in the case of the suspension of an aviation document or the imposition of conditions under [section 17](#DLM215790), no later than 5 working days after suspending the aviation document or imposing conditions, disclose that information to that person and give that person a reasonable opportunity to refute or comment on it.
 
 (6) Nothing in subsection (5) or subsection (7) requires the Director to disclose—
 
@@ -1189,13 +1200,13 @@ to undergo or carry out such inspections and such monitoring as the Director con
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 June 2002, by [section 8(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143151) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 19(2): amended, on 10 August 1992, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(3): amended, on 10 August 1992, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(4): amended, on 10 August 1992, by [section 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(2): amended, on 10 August 1992, by [section 13(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(2): amended, on 10 August 1992, by [section 13(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(3): amended, on 10 August 1992, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(4): amended, on 10 August 1992, by [section 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(4)(a): amended, on 10 August 1992, by [section 13(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(5): amended, on 10 August 1992, by [section 13(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(5): amended, on 10 August 1992, by [section 13(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(5): amended, on 1 June 2002, by [section 8(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143151) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 19(5): amended, on 10 August 1992, by [section 13(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(6): substituted, on 1 June 2002, by [section 8(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143151) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 19(7): substituted, on 1 June 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
@@ -1207,13 +1218,13 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (1) The Director may, if so requested in writing by the holder of any aviation document, amend that document in the manner requested or revoke that document.
 
-(2) Subject to subsection (3) of this section, the Director may do any of the following:
+(2) Subject to subsection (3), the Director may do any of the following:
 
 - (a) amend any aviation document to reflect the fact that any privilege or duty for which the document has been granted is no longer being carried out, or is no longer able to be carried out, by the holder:
 - (b) revoke any aviation document if none of the privileges or duties for which the document has been granted are being carried out, or are able to be carried out, by the holder:
 - (c) amend any aviation document to correct any clerical error or obvious mistake on the face of the document.
 
-(3) Before taking any action under subsection (2) of this section, the Director shall notify the holder in writing of the proposed action and give the holder a reasonable opportunity to comment or make submissions on the proposed action.
+(3) Before taking any action under subsection (2), the Director shall notify the holder in writing of the proposed action and give the holder a reasonable opportunity to comment or make submissions on the proposed action.
 
 (4) The power to amend an aviation document under this section includes—
 
@@ -1224,11 +1235,11 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 <details><summary>Amendment history</summary>
 
-- Section 20 heading: amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 20(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 20(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 20(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 20(5): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 20 heading: amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 20(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 20(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 20(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 20(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -1248,13 +1259,13 @@ to undergo or carry out such inspections and such monitoring as the Director con
 - (b) prohibit or impose conditions on the use of the aeronautical product or aeronautical products of that class:
 - (c) detain particular aircraft or seize particular aeronautical products where necessary in order to prevent their operation or use.
 
-(3) Any detention or seizure under subsection (1) or subsection (2) of this section shall be maintained for only such time as is necessary in the interest of safety; but, if aircraft, aeronautical products, or parts thereof are required for the purpose of evidence in any prosecution under this Act those aircraft, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
+(3) Any detention or seizure under subsection (1) or subsection (2) shall be maintained for only such time as is necessary in the interest of safety; but, if aircraft, aeronautical products, or parts thereof are required for the purpose of evidence in any prosecution under this Act those aircraft, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
 
-(4) The Director shall, if requested by the owner or the person for the time being in charge of an aircraft detained or an aeronautical product seized under subsection (1) of this section, provide in writing to the owner or that person the reasons for the detention or seizure.
+(4) The Director shall, if requested by the owner or the person for the time being in charge of an aircraft detained or an aeronautical product seized under subsection (1), provide in writing to the owner or that person the reasons for the detention or seizure.
 
-(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
 
-(6) For the purpose of subsections (1) and (2) of this section, the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
+(6) For the purpose of subsections (1) and (2), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
 (7) *\[Repealed\]*
 
@@ -1278,7 +1289,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (4) The power of the Minister to delegate under this section—
 
-- (a) is subject to [section 28(9)](#DLM216335) of this Act and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
+- (a) is subject to [section 28(9)](#DLM216335) and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 - (b) does not limit any power of delegation conferred on the Minister by any other Act.
 
 (5) Subject to any general or special directions given or conditions imposed by the Minister, the Authority may exercise any functions or powers so delegated to the Authority in the same manner and with the same effect as if they had been conferred on the Authority directly by this section and not by delegation.
@@ -1318,10 +1329,10 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (3) *\[Repealed\]*
 
-(4) Notwithstanding subsection (1) of this section, the Director shall not delegate—
+(4) Notwithstanding subsection (1), the Director shall not delegate—
 
 - (a) *\[Repealed\]*
-- (b) the power under [section 18](#DLM216100) of this Act to revoke an aviation document.
+- (b) the power under [section 18](#DLM216100) to revoke an aviation document.
 
 (5) The provisions of [sections 73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) and [74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the Crown Entities Act 2004 apply as if references to the board were references to the Director, with all necessary modifications.
 
@@ -1351,9 +1362,9 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (2) Subject to this section, the Director may from time to time either generally or particularly delegate to any person who is not an employee of the Authority any of the Director's functions and powers under this Act, or under any regulations or rules made under this Act, other than—
 
-- (a) the power under [section 18](#DLM216100) of this Act to revoke aviation documents; or
-- (b) the power under [section 41](#DLM216387) of this Act to suspend or revoke aviation documents; or
-- (c) the power under [section 58](#DLM216982) of this Act to issue infringement notices.
+- (a) the power under [section 18](#DLM216100) to revoke aviation documents; or
+- (b) the power under [section 41](#DLM216387) to suspend or revoke aviation documents; or
+- (c) the power under [section 58](#DLM216982) to issue infringement notices.
 
 (2A) Any function or power that may be delegated under subsection (2) to a person in New Zealand who is not an employee of the Authority may be delegated under that subsection to an officer of CASA for the purpose of enabling that officer to perform the function or exercise the power in Australia in respect of New Zealand AOCs with ANZA privileges.
 
@@ -1385,8 +1396,8 @@ to undergo or carry out such inspections and such monitoring as the Director con
 - Section 23B(2A): inserted, on 30 March 2007, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 23B(5): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 23B(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(9) : repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(10) : repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(9): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(10): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 23B(12): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -1419,14 +1430,14 @@ Notwithstanding [sections 23 to 23B](#DLM216129) of this Act or [section 73](../
 
 (1A) In the case of an Australian AOC with ANZA privileges, the power conferred by subsection (1) may only be exercised at the request of CASA.
 
-(2) Without limiting the power conferred by subsection (1) of this section, every person duly authorised by the Director who has reasonable grounds to believe that—
+(2) Without limiting the power conferred by subsection (1), every person duly authorised by the Director who has reasonable grounds to believe that—
 
 - (a) any breach of this Act or of regulations or rules made under this Act is being or about to be committed; or
 - (ab) in the case of an Australian AOC with ANZA privileges, a breach of the Civil Aviation 1988 (Aust) or of regulations or orders made under that Act is being, or is about to be, committed; or
 - (b) a condition imposed under any civil aviation document or Australian AOC with ANZA privileges is not being complied with; or
 - (c) a situation exists within the civil aviation system or is about to exist that constitutes a danger to persons or property—
 
-may at any reasonable time enter any aircraft, aerodrome, building, or place, and carry out an inspection to determine whether or not a matter referred to in paragraphs (a) to (c) of this subsection exists.
+may at any reasonable time enter any aircraft, aerodrome, building, or place, and carry out an inspection to determine whether or not a matter referred to in paragraphs (a) to (c) exists.
 
 (3) Every person who is authorised to have access to or to enter any aircraft, aerodrome, building, or place under subsection (1) or subsection (2)—
 
@@ -1435,29 +1446,29 @@ may at any reasonable time enter any aircraft, aerodrome, building, or place, an
 
 (3A) The right of access and the powers conferred by any of subsections (1) to (3) may not be used to gain a right of access to, to inspect, or to require the production or surrender of a record specified in paragraph (a) or paragraph (b) of [section 14C(2)](99-transport-accident-investigation-commission-act-1990.md#DLM221861) of the Transport Accident Investigation Commission Act 1990.
 
-(4) Nothing in subsection (1) or subsection (2) of this section shall confer on any person the power to enter any dwellinghouse, or any marae or building associated with a marae, unless the entry is authorised by a warrant given by a judicial officer on written application on oath, which shall not be granted unless the judicial officer is satisfied that the entry is essential to enable the inspection to be carried out.
+(4) Nothing in subsection (1) or subsection (2) shall confer on any person the power to enter any dwellinghouse, or any marae or building associated with a marae, unless the entry is authorised by a warrant given by a judicial officer on written application on oath, which shall not be granted unless the judicial officer is satisfied that the entry is essential to enable the inspection to be carried out.
 
-(5) Every warrant issued under subsection (4) of this section shall be directed to a named person and shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and the period of validity shall be shown in the warrant.
+(5) Every warrant issued under subsection (4) shall be directed to a named person and shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and the period of validity shall be shown in the warrant.
 
-(6) Every person exercising the power of entry conferred by subsection (1) or subsection (2) of this section shall carry a warrant of authority issued by the Director specifying—
+(6) Every person exercising the power of entry conferred by subsection (1) or subsection (2) shall carry a warrant of authority issued by the Director specifying—
 
 - (a) the name and the office or offices held by the person; and
-- (b) that the person is authorised by the Director to exercise the power conferred by subsections (1) and (2) of this section to enter aircraft, aerodromes, buildings, and places, and to carry out such inspection; and
+- (b) that the person is authorised by the Director to exercise the power conferred by subsections (1) and (2) to enter aircraft, aerodromes, buildings, and places, and to carry out such inspection; and
 - (c) in the case of an Australian AOC with ANZA privileges, that the power is being exercised at the request of CASA.
 
-(7) Every person exercising the power of entry conferred by subsections (1) and (2) of this section shall produce the warrant of authority and evidence of identity—
+(7) Every person exercising the power of entry conferred by subsections (1) and (2) shall produce the warrant of authority and evidence of identity—
 
 - (a) if practicable on first entering the aircraft, aerodrome, building, or place; and
 - (b) whenever subsequently reasonably required to do so.
 
-(8) Every sworn member of the Police shall have and may exercise all or any of the powers conferred on a person who has been duly authorised by the Director under this section.
+(8) Every constable shall have and may exercise all or any of the powers conferred on a person who has been duly authorised by the Director under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 24(1): amended, on 30 March 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(1A): inserted, on 30 March 2007, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(2)(ab): inserted, on 30 March 2007, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(2)(b): amended, on 30 March 2007, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(3): substituted, on 1 June 2002, by [section 9](../2002/15-civil-aviation-amendment-act-2002.md#DLM143152) of the Civil Aviation Amendment Act 2002 (2002 No 15).
@@ -1465,11 +1476,12 @@ may at any reasonable time enter any aircraft, aerodrome, building, or place, an
 - Section 24(3)(a): amended, on 30 March 2007, by [section 14(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(3)(b): substituted, on 30 March 2007, by [section 14(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 24(3A): inserted, on 10 September 1999, by [section 10](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43062) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
-- Section 24(6): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(6): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(6)(b): amended, on 30 March 2007, by [section 14(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(6)(b): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(6)(b): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 24(6)(c): added, on 30 March 2007, by [section 14(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 24(8): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 24(8): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 24(8): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -1477,23 +1489,29 @@ may at any reasonable time enter any aircraft, aerodrome, building, or place, an
 
 #### 25 Powers of entry of Corporation
 
-(1) Subject to subsection (3) of this section, Airways Corporation of New Zealand Limited may—
+(1) Subject to subsection (3), Airways Corporation of New Zealand Limited may—
 
-- (a) enter upon any land for the purpose of gaining access to cables, wires, navigational aids, or other equipment used for the purpose of carrying out the functions of the Corporation, being equipment installed before the 1st day of January 1988; and
+- (a) enter upon any land for the purpose of gaining access to cables, wires, navigational aids, or other equipment used for the purpose of carrying out the functions of the Corporation, being equipment installed before 1 January 1988; and
 - (b) perform any act or operation necessary for the purpose of inspecting, maintaining, or repairing any such equipment.
 
-(2) A certificate under the seal of the Corporation containing a statement that any equipment of a kind referred to in subsection (1) of this section was installed before the 1st day of January 1988 shall be admissible in evidence in any proceedings and shall, in the absence of proof to the contrary, constitute proof of that statement.
+(2) A certificate under the seal of the Corporation containing a statement that any equipment of a kind referred to in subsection (1) was installed before 1 January 1988 shall be admissible in evidence in any proceedings and shall, in the absence of proof to the contrary, constitute proof of that statement.
 
-(3) The power to enter upon land conferred by subsection (1) of this section shall be subject to the following conditions:
+(3) The power to enter upon land conferred by subsection (1) shall be subject to the following conditions:
 
 - (a) entry to the land shall be made only by an officer, employee, or agent of the Corporation authorised by it in writing, or by persons under the immediate control of such an officer, employee, or agent:
 - (b) reasonable notice of the intention to enter shall be given, and the provisions of [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993 shall apply in respect of notices served in the circumstances set out in that Part of that Act:
 - (c) entry shall be made at reasonable times:
 - (d) the officer, employee, or agent shall have with him or her, and shall produce on initial entry and subsequently if required to do so, evidence of his or her identity and authority.
 
-(4) Subsection (3) of this section shall not apply where the entry is necessary in circumstances of probable danger to life or property.
+(4) Subsection (3) shall not apply where the entry is necessary in circumstances of probable danger to life or property.
 
 (5) Any equipment owned by the Corporation that is fixed to or installed over or under the land and is not owned by the Corporation shall be deemed to be lawfully fixed or installed and shall continue to be fixed or installed until the Corporation otherwise decides, and no person other than the Corporation shall have any interest in any such equipment by reason only of having an interest in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3)(b): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
 
 <a id="DLM216164"></a>
 
@@ -1508,11 +1526,11 @@ may at any reasonable time enter any aircraft, aerodrome, building, or place, an
 
 shall, where required to do so under rules made under this Act, notify the incident to the Authority.
 
-(2) If, due to injuries or death, the pilot-in-command is unable to give the necessary notice under subsection (1) of this section, the operator shall provide the necessary notice.
+(2) If, due to injuries or death, the pilot-in-command is unable to give the necessary notice under subsection (1), the operator shall provide the necessary notice.
 
 (3) The co-ordinator of any search and rescue operation for any aircraft shall notify the Authority of the operation as soon as practicable.
 
-(4) The Authority may on being notified under subsection (1) or subsection (1A) or subsection (2) or subsection (3) of this section request such additional information, in such form as the Authority considers appropriate in each specific case, and the pilot-in-command or operator or person of whom the request is made shall provide the additional information forthwith.
+(4) The Authority may on being notified under subsection (1) or subsection (1A) or subsection (2) or subsection (3) request such additional information, in such form as the Authority considers appropriate in each specific case, and the pilot-in-command or operator or person of whom the request is made shall provide the additional information forthwith.
 
 <details><summary>Amendment history</summary>
 
@@ -1521,15 +1539,15 @@ shall, where required to do so under rules made under this Act, notify the incid
 - Section 26(3): substituted, on 10 August 1992, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 26(4): amended, on 13 August 1996, by section 9 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 26(4): amended, on 10 August 1992, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 26(4): amended, on 10 August 1992, pursuant to [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 26(4): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
 <a id="DLM216170"></a>
 
-#### 26A Obligation to identify pilot in command
+#### 26A Obligation to identify pilot-in-command
 
-(1) If a pilot in command of an aircraft is alleged to have committed an offence under this Act or the rules, the Director or a member of the police may—
+(1) If a pilot-in-command of an aircraft is alleged to have committed an offence under this Act or the rules, the Director or a constable may—
 
 - (a) inform the operator of the aircraft or the holder of the certificate of registration for the aircraft of the alleged offence; and
 - (b) require that person to give all information in that person's possession or reasonably obtainable by that person that may lead to the identification of the pilot.
@@ -1541,6 +1559,7 @@ shall, where required to do so under rules made under this Act, notify the incid
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 1 June 2002, by [section 10](../2002/15-civil-aviation-amendment-act-2002.md#DLM143153) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 26A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1548,16 +1567,16 @@ shall, where required to do so under rules made under this Act, notify the incid
 
 #### 27 Duty of Authority to notify accidents and incidents to Transport Accident Investigation Commission
 
-(1) As soon as practicable after any accident or incident is notified to the Authority under [section 26](#DLM216164) of this Act, the Authority shall notify the Transport Accident Investigation Commission that the Authority has been notified of the accident or incident, if it is—
+(1) As soon as practicable after any accident or incident is notified to the Authority under [section 26](#DLM216164), the Authority shall notify the Transport Accident Investigation Commission that the Authority has been notified of the accident or incident, if it is—
 
 - (a) an accident involving aircraft; or
 - (b) a serious incident in accordance with the provisions of the Convention.
 
-(2) Where the Authority has been notified of a search and rescue operation under [section 26(3)](#DLM216164) of this Act, the Authority shall forthwith notify the Transport Accident Investigation Commission accordingly.
+(2) Where the Authority has been notified of a search and rescue operation under [section 26(3)](#DLM216164), the Authority shall forthwith notify the Transport Accident Investigation Commission accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: substituted, on 13 August 1996, by section 10 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 27: substituted, on 13 August 1996, by section 10(1) the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 </details>
 
@@ -1826,7 +1845,7 @@ The Director may, on receiving an application for a medical certificate from a l
 
 (8) If the Director revokes a medical certificate under subsection (2)(b) or subsection (3)(a)(ii) or subsection (7)(d) or subsection (11) or imposes any conditions, restrictions, or endorsements on a medical certificate under subsection (7)(a) or disqualifies a licence holder under subsection (7)(c), the licence holder has 20 working days from the date of the decision to ask the convener to review the decision under [section 27L](#DLM216316), after which time the decision may not be referred to the convener.
 
-(9) A person who has had his or her medical certificate revoked, withdrawn, or suspended or who is disqualified from holding the medical certificate for a specified period must surrender the medical certificate to the Director, a person authorised by the Director, or a member of the police.
+(9) A person who has had his or her medical certificate revoked, withdrawn, or suspended or who is disqualified from holding the medical certificate for a specified period must surrender the medical certificate to the Director, a person authorised by the Director, or a constable.
 
 (10) If the Director issues a notice under this section, the Director—
 
@@ -1845,6 +1864,7 @@ The Director may, on receiving an application for a medical certificate from a l
 <details><summary>Amendment history</summary>
 
 - Section 27I: inserted, on 1 April 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27I(9): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -2157,7 +2177,6 @@ Any medical certificate issued under the rules before the commencement of this P
 - Section 28(1)(ce): inserted, on 1 December 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(5): substituted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 28(5): amended, on 10 August 1992, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -2165,7 +2184,7 @@ Any medical certificate issued under the rules before the commencement of this P
 
 #### 29 Rules relating to safety and security
 
-Without limiting the power conferred by [section 28](#DLM216335) of this Act, in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
+Without limiting the power conferred by [section 28](#DLM216335), in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
 
 - (a) *\[Repealed\]*
 - (b) rules providing for the use of aerodromes and other aviation related facilities, including but not limited to the following:
@@ -2188,7 +2207,7 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, in
 
 #### 29A Rules relating to airspace
 
-Without limiting the power conferred by [section 28](#DLM216335) of this Act,—
+Without limiting the power conferred by [section 28](#DLM216335),—
 
 - (a) in the interests of safety or security within the civil aviation system; or
 - (b) in the interests of national security; or
@@ -2198,7 +2217,7 @@ the Minister may make ordinary rules providing for the classification, designati
 
 <details><summary>Amendment history</summary>
 
-- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 </details>
 
@@ -2206,11 +2225,11 @@ the Minister may make ordinary rules providing for the classification, designati
 
 #### 29B Rules for noise abatement purposes
 
-Without limiting the power conferred by [section 28](#DLM216335) of this Act, the Minister may make ordinary rules prescribing flight rules, flight paths, altitude restrictions, and operating procedures for the purposes of noise abatement in the vicinity of aerodromes.
+Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules prescribing flight rules, flight paths, altitude restrictions, and operating procedures for the purposes of noise abatement in the vicinity of aerodromes.
 
 <details><summary>Amendment history</summary>
 
-- Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 </details>
 
@@ -2218,7 +2237,7 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 
 #### 30 Rules relating to general matters
 
-Without limiting the power conferred by [section 28](#DLM216335) of this Act, the Minister may make ordinary rules for all or any of the following purposes:
+Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules for all or any of the following purposes:
 
 - (a) the designation, classification, and certification of all or any of the following:
   - (i) aircraft:
@@ -2239,7 +2258,7 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
   - (xv) aviation meteorological services:
   - (xvi) aviation communications services:
   - (xvii) any other person who provides services in the civil aviation system, and any aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system:
-- (b) The setting of standards, specifications, restrictions, and licensing requirements for all or any of those persons or things specified in paragraph (a) of this section, including but not limited to the following:
+- (b) the setting of standards, specifications, restrictions, and licensing requirements for all or any of those persons or things specified in paragraph (a), including but not limited to the following:
   - (i) the specification of the privileges, limitations, and ratings associated with licences or other forms of approval:
   - (ii) the setting of standards for training systems and techniques, including recurrent training requirements:
   - (iii) the setting of medical standards for personnel:
@@ -2254,20 +2273,20 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
   - (xii) the requirements and criteria for determining medical experts acceptable to the Director for the purposes of reaching an accredited medical conclusion:
 - (c) the conditions of operation of foreign aircraft and international flights to, from, or within New Zealand:
 - (ca) to provide for the privileges of an air operator certificate to include conducting air operations in Australia:
-- (d) the definitions, abbreviations, and units of measurement to apply within the civil aviation system.
+- (d) the definitions, abbreviations, and units of measurement to apply within the civil aviation system:
 - (e) prescribing the design and colours of the New Zealand Civil Air Ensign, and where and by whom it may be flown.
 
 1964 No 68 s 29(4), (5); 1970 No 52 s 2(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 30(a): amended, on 1 April 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(a)(via): inserted, on 1 April 2002, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 30(b)(vi): amended, on 10 August 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(viii): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(ix): inserted, on 1 April 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(x): inserted, on 1 April 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xi): inserted, on 1 April 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xii): inserted, on 1 April 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)(viii): amended, on 10 August 1992, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 30(b)(ix): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)(x): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)(xi): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)(xii): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 30(ca): inserted, on 30 March 2007, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 30(e): added, on 13 August 1996, by section 13 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
@@ -2277,11 +2296,11 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 
 #### 31 Power of Director to make emergency rules
 
-(1) Subject to subsection (2) of this section, the Director may from time to time, in accordance with [section 35](#DLM216368) of this Act, make such emergency rules as may be necessary to alleviate or minimise any risk of the death of or a serious injury to any person, or of damage to any property.
+(1) Subject to subsection (2), the Director may from time to time, in accordance with [section 35](#DLM216368), make such emergency rules as may be necessary to alleviate or minimise any risk of the death of or a serious injury to any person, or of damage to any property.
 
 (2) The Director shall not make emergency rules unless it is impracticable in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection (1) of this section, and the revocation shall be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation shall be notified as if it were an emergency rule.
 
 (4) Every emergency rule is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -2292,13 +2311,13 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 (1) Every ordinary rule shall—
 
 - (a) be signed by the Minister; and
-- (b) contain a statement specifying the objective of the rule and the extent of any consultation under [section 34](#DLM216362) of this Act; and
+- (b) contain a statement specifying the objective of the rule and the extent of any consultation under [section 34](#DLM216362); and
 - (c) set out fully the requirements of the rule, except where certain information is, under [section 36](#DLM216372), incorporated in the rule by reference.
 
 (2) Every emergency rule shall—
 
 - (a) be signed by the Director; and
-- (b) contain a statement specifying the objective of the rule and the extent of the consultation under [section 35](#DLM216368) of this Act that took place before the making of the rule; and
+- (b) contain a statement specifying the objective of the rule and the extent of the consultation under [section 35](#DLM216368) that took place before the making of the rule; and
 - (c) set out fully the requirements of the rule, except where certain information is, under [section 36](#DLM216372), incorporated in the rule by reference.
 
 <details><summary>Amendment history</summary>
@@ -2356,16 +2375,16 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
   - (i) the persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies; and
   - (ii) the Environmental Risk Management Authority, established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), about the contents of any rule that relates to the transportation of hazardous substances as defined in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of that Act.
 
-(2) Subject to subsection (3) of this section, every ordinary rule shall be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
+(2) Subject to subsection (3), every ordinary rule shall be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
 
-(3) Where for reasons of security it is inappropriate to notify a rule under subsection (2) of this section, the Minister shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of notification may be effected in such other manner as the Minister considers appropriate or necessary in the circumstances, and the rule shall apply only to each person so notified (with effect from service of the rule on the person).
+(3) Where for reasons of security it is inappropriate to notify a rule under subsection (2), the Minister shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of notification may be effected in such other manner as the Minister considers appropriate or necessary in the circumstances, and the rule shall apply only to each person so notified (with effect from service of the rule on the person).
 
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 34(1): substituted, on 1 August 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 34(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 34(2): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 34(3): amended, on 1 August 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 34(4): repealed, on 1 August 2010, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 
@@ -2400,19 +2419,19 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 
 #### 35 Procedure for making emergency rules
 
-(1) Before making an emergency rule, the Director shall consult with such persons, representative groups within the aviation industry or elsewhere, Government departments, and Crown agencies as the Director in each case considers appropriate.
+(1) Before making an emergency rule, the Director shall consult with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as the Director in each case considers appropriate.
 
-(2) Subject to subsection (4) of this section, every emergency rule shall be notified in the *Gazette* and be made available by the Director for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
+(2) Subject to subsection (4), every emergency rule shall be notified in the *Gazette* and be made available by the Director for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
 
-(3) Every emergency rule shall come into force immediately upon its being notified in the *Gazette*, or, where notified by service on any person under subsection (4) of this section, immediately upon service of notification upon that person and in respect of that person only.
+(3) Every emergency rule shall come into force immediately upon its being notified in the *Gazette*, or, where notified by service on any person under subsection (4), immediately upon service of notification upon that person and in respect of that person only.
 
-(4) Where for reasons of safety or security it is impracticable or inappropriate to notify an emergency rule under subsection (2) of this section, the Director shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of such notification may be effected by facsimile, telephone, or such other manner as the Director considers appropriate or necessary in the circumstances.
+(4) Where for reasons of safety or security it is impracticable or inappropriate to notify an emergency rule under subsection (2), the Director shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of such notification may be effected by facsimile, telephone, or such other manner as the Director considers appropriate or necessary in the circumstances.
 
 (5) An emergency rule may be in force for a period not exceeding 90 days, and may be renewed by the Director once only for a further period not exceeding 30 days.
 
-(5A) The Minister may, at any time while an emergency rule is in force in accordance with subsection (5) of this section, by notice in the *Gazette*, renew the rule in accordance with subsection (5B) of this section for a further period not exceeding 180 days from the date of the notification.
+(5A) The Minister may, at any time while an emergency rule is in force in accordance with subsection (5), by notice in the *Gazette*, renew the rule in accordance with subsection (5B) for a further period not exceeding 180 days from the date of the notification.
 
-(5B) Before renewing an emergency rule under subsection (5A) of this section, the Minister shall consult with such persons, representative groups within the aviation industry or elsewhere, Government departments, and Crown agencies as the Minister thinks appropriate.
+(5B) Before renewing an emergency rule under subsection (5A), the Minister shall consult with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as the Minister thinks appropriate.
 
 (6) So far as any emergency rule is inconsistent or repugnant to any ordinary rule made under this Act, the emergency rule shall prevail.
 
@@ -2479,7 +2498,7 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 
 (1) The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt any person, aircraft, aeronautical product, aerodrome, or aviation related service from any specified requirement in any rule made under [section 28](#DLM216335), [29A](#DLM216343), [29B](#DLM216345), or [30](#DLM216347).
 
-(2) Before granting an exemption under subsection (1) of this section, the Director shall be satisfied in the circumstances of each case that—
+(2) Before granting an exemption under subsection (1), the Director shall be satisfied in the circumstances of each case that—
 
 - (a) the requirement has been substantially complied with and that further compliance is unnecessary; or
 - (b) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
@@ -2488,7 +2507,7 @@ Without limiting the power conferred by [section 28](#DLM216335) of this Act, th
 
 and that the risk to safety will not be significantly increased by the granting of the exemption.
 
-(3) The number and nature of exemptions granted under subsection (1) of this section shall be notified as soon as practicable in the *Gazette*.
+(3) The number and nature of exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
 
 (4) Nothing in this section shall apply in any case where any rule specifically provides that no exemptions are to be granted.
 
@@ -2506,7 +2525,7 @@ and that the risk to safety will not be significantly increased by the granting 
 
 #### 38 Fees and charges
 
-(1) Without limiting the power to make regulations conferred by [section 100](#DLM218720) of this Act, but subject to the provisions of this Act, the Governor-General may, from time to time, by Order in Council, make regulations prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
+(1) Without limiting the power to make regulations conferred by [section 100](#DLM218720), but subject to the provisions of this Act, the Governor-General may, from time to time, by Order in Council, make regulations prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
 - (a) to provide funds for the establishment, maintenance, and operation of works, facilities, and services under this Act:
 - (b) to defray the costs and expenses incurred by the Ministry or the Authority or any of their employees in the exercise of functions, powers, and duties, and in providing services, under this Act:
@@ -2533,7 +2552,7 @@ and that the risk to safety will not be significantly increased by the granting 
 
 <details><summary>Amendment history</summary>
 
-- Section 38(1)(b): amended, on 10 August 1992, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75)..
+- Section 38(1)(b): amended, on 10 August 1992, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 38(1)(ba): inserted, on 1 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 38(4A): inserted, on 10 August 1992, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
@@ -2545,7 +2564,7 @@ and that the risk to safety will not be significantly increased by the granting 
 
 (1) The person or authority to whom any fees or charges are payable under regulations made under this Act may grant a rebate of such fees or charges to any person who is liable to pay them.
 
-(2) Every rebate of fees or charges granted under subsection (1) of this section shall—
+(2) Every rebate of fees or charges granted under subsection (1) shall—
 
 - (a) be based on the quantity of services used by the person liable to pay the fees or charges; and
 - (b) be offered on an equal percentage basis to any other person using a similar quantity of such services; and
@@ -2577,14 +2596,14 @@ and that the risk to safety will not be significantly increased by the granting 
 
 (2) Where any fee or charge payable under this Act is not paid within 6 months after the date prescribed or fixed for payment of that fee or charge, the Director may revoke the aviation document to which the fee or charge relates.
 
-(3) Before suspending an aviation document under subsection (1) of this section, or revoking an aviation document under subsection (2) of this section, the Director shall notify the holder of that document of—
+(3) Before suspending an aviation document under subsection (1), or revoking an aviation document under subsection (2), the Director shall notify the holder of that document of—
 
 - (a) the Director's intention to suspend or revoke the document; and
 - (b) the right of appeal available to the holder of that document in the event of the document being suspended or revoked.
 
 (4) Where a fee or a charge is payable in respect of an application under this Act or the provision of a service under this Act, the Authority or the Director or other person asked to process the application or provide the service, as the case may be, may, unless the safety of any person would be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-(5) The holder of an aviation document that is suspended under subsection (1) of this section or revoked under subsection (2) of this section may appeal against that decision to a District Court under [section 66](#DLM217153) of this Act.
+(5) The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against that decision to a District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
@@ -2596,9 +2615,9 @@ and that the risk to safety will not be significantly increased by the granting 
 
 #### 42 Recovery of fees and charges for aviation related services
 
-(1) Subject to subsection (2) of this section, where a fee or charge is payable under this Act in respect of any function, power, duty, or service carried out or provided by the Authority or the Director in respect of any aircraft, the person whose name appears on the New Zealand Register of Aircraft in respect of that aircraft shall be deemed to be liable to pay that fee or charge.
+(1) Subject to subsection (2), where a fee or charge is payable under this Act in respect of any function, power, duty, or service carried out or provided by the Authority or the Director in respect of any aircraft, the person whose name appears on the New Zealand Register of Aircraft in respect of that aircraft shall be deemed to be liable to pay that fee or charge.
 
-(2) Any person who would otherwise be liable to pay a fee or charge in relation to any aircraft in terms of subsection (1) of this section shall not be so liable if that person—
+(2) Any person who would otherwise be liable to pay a fee or charge in relation to any aircraft in terms of subsection (1) shall not be so liable if that person—
 
 - (a) proves that during any relevant period of use of the aircraft that person was not entitled, whether alone or together with some other person, to possession of the aircraft or that another person was unlawfully in possession of it; and
 - (b) has taken all reasonable steps to supply the Authority with such information as would identify the actual user.
@@ -2621,18 +2640,18 @@ and that the risk to safety will not be significantly increased by the granting 
 
 #### 42A Governor-General may impose levies
 
-(1) Subject to subsection (3) of this section, for the purpose of enabling the Authority to carry out its functions under this Act and any other Act, the Governor-General may from time to time, on the recommendation of the Minister, by Order in Council impose on all or any of the persons referred to in subsection (2) of this section a levy payable to the Authority, and may in the same manner vary any such order.
+(1) Subject to subsection (3), for the purpose of enabling the Authority to carry out its functions under this Act and any other Act, the Governor-General may from time to time, on the recommendation of the Minister, by Order in Council impose on all or any of the persons referred to in subsection (2) a levy payable to the Authority, and may in the same manner vary any such order.
 
-(2) A levy may be imposed under subsection (1) of this section on—
+(2) A levy may be imposed under subsection (1) on—
 
 - (a) the holders of aviation documents of any class or classes specified in the order:
 - (b) persons who, but for an exemption granted under this Act, would be required by this Act to hold an aviation document of the class or classes specified in the order.
 
-(3) The Minister shall not make any recommendation under subsection (1) of this section unless—
+(3) The Minister shall not make any recommendation under subsection (1) unless—
 
 - (a) the recommendation has been made at the request and with the concurrence of the Authority; and
 - (b) he or she is satisfied that the Authority's income from other sources is not or will not be sufficient to enable it to perform its functions under this Act without the imposition of a levy at the rate recommended; and
-- (c) he or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, Government departments, and Crown agencies as he or she considers appropriate.
+- (c) he or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as he or she considers appropriate.
 
 <details><summary>Amendment history</summary>
 
@@ -2644,9 +2663,9 @@ and that the risk to safety will not be significantly increased by the granting 
 
 #### 42B Basis on which levies may be imposed
 
-(1) Different rates of levies may be imposed or varied under [section 42A](#DLM216393) of this Act in respect of different classes of persons, aerodromes, aircraft, aeronautical products, or aviation related services, or on the basis of different times of use or on any other differential basis.
+(1) Different rates of levies may be imposed or varied under [section 42A](#DLM216393) in respect of different classes of persons, aerodromes, aircraft, aeronautical products, or aviation related services, or on the basis of different times of use or on any other differential basis.
 
-(2) The rate of any levy imposed or varied under [section 42A](#DLM216393) of this Act may be calculated according to any one of, or any combination of one or more of, the following factors:
+(2) The rate of any levy imposed or varied under [section 42A](#DLM216393) may be calculated according to any one of, or any combination of 1 or more of, the following factors:
 
 - (a) the quantity of aviation fuel purchased by any person:
 - (b) the number of passengers able to be carried on any aircraft:
@@ -2672,28 +2691,22 @@ and that the risk to safety will not be significantly increased by the granting 
 
 #### 42C Levy orders to be confirmed
 
-(1) Every Order in Council made under [section 42A](#DLM216393) of this Act shall be laid before the House of Representatives not later than the sixteenth sitting day of the House of Representatives after the day on which it is made.
+(1) Every Order in Council made under [section 42A](#DLM216393) shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
 
 (2) Every such Order in Council shall—
 
-- (a) where the order is made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
-- (b) where the order is made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
+- (a) where the order is made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
+- (b) where the order is made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
 
-(3) Where an Order in Council made under [section 42A](#DLM216393) of this Act expires by virtue of subsection (2) of this section, the following provisions shall apply:
+(3) Where an Order in Council made under [section 42A](#DLM216393) expires by virtue of subsection (2), the following provisions shall apply:
 
 - (a) every levy imposed or increased or decreased by the order shall thereupon cease to be payable:
 - (b) the expiry of the order does not affect the liability of any person to pay any amount under the order, so long as the liability was incurred while the order was in force:
 - (c) where a payment of a levy under the order has been made in error or in excess of the amount payable, then, except so far as any other provision is made by any other Act in respect thereof, the person in respect of whom the payment was made shall, upon application made to the Authority, be entitled to a refund of the amount paid in error or in excess of the amount payable.
 
-(4) Every application under subsection (3)(c) of this section shall be in a form provided for the purpose by the Authority and shall contain such information as the Authority considers necessary to enable the refund to be made in accordance with this section.
+(4) Every application under subsection (3)(c) shall be in a form provided for the purpose by the Authority and shall contain such information as the Authority considers necessary to enable the refund to be made in accordance with this section.
 
-(5) The repeal of any Act passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (2) of this section shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those orders.
-
-2011-01-01
-
-[Civil Aviation (Safety) Levies Amendment Order 2009](../../../secondary-legislation/pco-drafted/2009/341-civil-aviation-safety-levies-amendment-order-2009.md#DLM2504712)
-
-Order deemed expired on close of 31 December 2010 unless confirmed prior to that date.
+(5) The repeal of any Act passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (2) shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those orders.
 
 <details><summary>Amendment history</summary>
 
@@ -2705,15 +2718,15 @@ Order deemed expired on close of 31 December 2010 unless confirmed prior to that
 
 #### 42D Other provisions relating to levies
 
-(1) Every levy imposed under [section 42A](#DLM216393) of this Act shall be paid to the Authority to be applied by the Authority in performing its functions under this Act.
+(1) Every levy imposed under [section 42A](#DLM216393) shall be paid to the Authority to be applied by the Authority in performing its functions under this Act.
 
-(2) An Order in Council made under [section 42A](#DLM216393) of this Act may—
+(2) An Order in Council made under [section 42A](#DLM216393) may—
 
 - (a) specify the persons by whom any levy is payable and the place at which it is payable:
 - (b) prescribe a date by which any levy is payable or authorise the Authority to fix the date by which the levy is payable:
 - (c) require returns to be made by persons by whom any levy is payable, and prescribe conditions relating to the making of such returns.
 
-(3) Every levy imposed under [section 42A](#DLM216393) of this Act is hereby deemed for the purposes of [section 41](#DLM216387) of this Act to be a charge payable under this Act.
+(3) Every levy imposed under [section 42A](#DLM216393) is hereby deemed for the purposes of [section 41](#DLM216387) to be a charge payable under this Act.
 
 (4) Every such levy order is hereby declared to be a specific authorisation by an enactment for the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986.
 
@@ -2735,7 +2748,7 @@ Order deemed expired on close of 31 December 2010 unless confirmed prior to that
 
 (1) Every holder of an aviation document commits an offence who, in respect of any activity or service to which the document relates, does or omits to do any act or causes or permits any act or omission, if the act or omission causes unnecessary danger to any other person or to any property.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2754,7 +2767,7 @@ Order deemed expired on close of 31 December 2010 unless confirmed prior to that
 
 (1) Every person commits an offence who operates any aircraft in a careless manner.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $7,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $35,000.
@@ -2763,7 +2776,7 @@ Order deemed expired on close of 31 December 2010 unless confirmed prior to that
 
 <details><summary>Amendment history</summary>
 
-- Section 43A: inserted, on 13 August 1996, by section 17 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 43A: inserted, on 13 August 1996, by section 17 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 </details>
 
@@ -2785,7 +2798,7 @@ any aircraft, aeronautical product, or aviation related service, in a manner whi
 
 in a manner which causes unnecessary danger to any other person or to any property.
 
-(3) Every person who commits an offence against subsection (1) or subsection (2) of this section is liable,—
+(3) Every person who commits an offence against subsection (1) or subsection (2) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2802,9 +2815,9 @@ in a manner which causes unnecessary danger to any other person or to any proper
 
 #### 44A Failure to comply with inspection or monitoring request
 
-(1) Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of [section 15](#DLM215778) of this Act.
+(1) Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of [section 15](#DLM215778).
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued.
@@ -2820,20 +2833,20 @@ in a manner which causes unnecessary danger to any other person or to any proper
 
 #### 45 Court may disqualify holder of aviation document or impose conditions on holding of document
 
-(1) In addition to any penalty the Court may impose under [section 43](#DLM216903) or [section 43A](#DLM216905) or [section 44](#DLM216907) or [section 44A](#DLM216909) of this Act, the Court may, on convicting any person of an offence against either of those sections,—
+(1) In addition to any penalty the court may impose under [section 43](#DLM216903) or [section 43A](#DLM216905) or [section 44](#DLM216907) or [section 44A](#DLM216909), the court may, on convicting any person of an offence against either of those sections,—
 
 - (a) disqualify the person convicted from holding or obtaining an aviation document or a particular aviation document; or
-- (b) impose on any aviation document held by or issued to the person convicted such restrictions or conditions or both as the Court, having regard to the circumstances of the offence, thinks fit—
+- (b) impose on any aviation document held by or issued to the person convicted such restrictions or conditions or both as the court, having regard to the circumstances of the offence, thinks fit—
 
-for such period not exceeding 12 months as the Court thinks fit.
+for such period not exceeding 12 months as the court thinks fit.
 
-(2) Nothing in subsection (1) of this section shall affect or prevent the exercise by the Director of his or her powers under [section 9](#DLM215701) of this Act.
+(2) Nothing in subsection (1) shall affect or prevent the exercise by the Director of his or her powers under [section 9](#DLM215701).
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1): amended, on 13 August 1996, by section 18 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 45(1): amended, on 10 August 1992, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 45(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 45(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -2848,7 +2861,7 @@ for such period not exceeding 12 months as the Court thinks fit.
 
 any aircraft, aeronautical product, or aviation related service, either without holding the appropriate current aviation document or knowing that a current aviation document is required to be held in respect of that aircraft, product, or service before that act may lawfully be done and knowing that the appropriate aviation document is not held.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
@@ -2914,7 +2927,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 #### 46D Failure to provide information to Director relating to Australian AOCs with ANZA privileges
 
-(1) Every person commits an offence who conducts an air operation in New Zealand while in breach of [section 11B(1)](#DLM215740) or (2).
+(1) Every person commits an offence who conducts an air operation in New Zealand while in breach of [section 11B(1) or (2)](#DLM215740).
 
 (2) Every person who commits an offence against subsection (1) is liable,—
 
@@ -2948,9 +2961,9 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 #### 47 Additional penalty for offences involving commercial gain
 
-(1) In addition to any penalty the Court may impose under [section 43](#DLM216903) or [section 44](#DLM216907) or [section 44A](#DLM216909) or [section 46](#DLM216916) of this Act, the Court may, on convicting any person of an offence specified in any of those sections, order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the Court is satisfied that the offence was committed in the course of producing a commercial gain.
+(1) In addition to any penalty the court may impose under [section 43](#DLM216903) or [section 44](#DLM216907) or [section 44A](#DLM216909) or [section 46](#DLM216916), the court may, on convicting any person of an offence specified in any of those sections, order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
 
-(2) For the purpose of subsection (1) of this section, the value of any gain shall be assessed by the Court, and shall be recoverable in the same manner as a fine.
+(2) For the purpose of subsection (1), the value of any gain shall be assessed by the court, and shall be recoverable in the same manner as a fine.
 
 <details><summary>Amendment history</summary>
 
@@ -2964,14 +2977,14 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 #### 48 Applying for aviation document while disqualified
 
-(1) Every person commits an offence who applies for or obtains an aviation document while disqualified by an order of the Court from obtaining such a document and any such document so obtained shall be of no effect.
+(1) Every person commits an offence who applies for or obtains an aviation document while disqualified by an order of the court from obtaining such a document and any such document so obtained shall be of no effect.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $2,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $20,000,—
 
-and the Court may order the person to be disqualified from holding or obtaining an aviation document for such period not exceeding 12 months as the Court thinks fit.
+and the court may order the person to be disqualified from holding or obtaining an aviation document for such period not exceeding 12 months as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -2987,9 +3000,9 @@ and the Court may order the person to be disqualified from holding or obtaining 
 
 - (a) by any means, provides to the Authority or the Director information relevant to the Authority's or the Director's exercise of powers under this Act, or under regulations or rules made under this Act, knowing the information to be false; or
 - (b) being an applicant for an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the Authority's or the Director's exercise of powers under this Act, or under regulations or rules made under this Act; or
-- (c) being the holder of an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the condition specified in [section 9(3)](#DLM215701) of this Act.
+- (c) being the holder of an aviation document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the condition specified in [section 9(3)](#DLM215701).
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -2997,10 +3010,9 @@ and the Court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 49(1): substituted, on 10 August 1992, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 49(1)(c): substituted, on 1 June 2004, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 49(2)(a): amended, on 1 June 2004, by [section 21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 49(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 49(2)(b): amended, on 1 June 2004, by [section 21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 49(2)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3010,10 +3022,10 @@ and the Court may order the person to be disqualified from holding or obtaining 
 
 (1) Every person commits an offence who—
 
-- (a) carries on a scheduled international air service in New Zealand without a licence granted under [Part 8A](#DLM217810) of this Act; or
-- (b) being the holder of a licence granted under [Part 8A](#DLM217810) of this Act, carries on a scheduled international air service in New Zealand in a manner contrary to the terms and conditions of the licence.
+- (a) carries on a scheduled international air service in New Zealand without a licence granted under [Part 8A](#DLM217810); or
+- (b) being the holder of a licence granted under [Part 8A](#DLM217810), carries on a scheduled international air service in New Zealand in a manner contrary to the terms and conditions of the licence.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -3032,10 +3044,10 @@ and the Court may order the person to be disqualified from holding or obtaining 
 
 (1) Every person commits an offence who—
 
-- (a) operates a non-scheduled international flight to which [section 87ZE](#DLM217894) of this Act applies contrary to the provisions of that section; or
+- (a) operates a non-scheduled international flight to which [section 87ZE](#DLM217894) applies contrary to the provisions of that section; or
 - (b) being the holder of an open aviation market licence, carries on a non-scheduled international flight in a manner contrary to the terms and conditions of the licence.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $6,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -3057,12 +3069,12 @@ and the Court may order the person to be disqualified from holding or obtaining 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-(2) Subsection (1) of this section shall apply only where the person obstructed or impeded is in uniform or produces evidence of his or her authority.
+(2) Subsection (1) shall apply only where the person obstructed or impeded is in uniform or produces evidence of his or her authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 50 heading: amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 50(1): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 50 heading: amended, on 10 August 1992, pursuant to [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 50(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 50(1)(b): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3071,9 +3083,9 @@ and the Court may order the person to be disqualified from holding or obtaining 
 
 #### 50A Failure or refusal to produce or surrender documents
 
-(1) Every person commits an offence who, without reasonable excuse, fails or refuses to comply with a requirement made in accordance with [section 24(3)](#DLM216149) of this Act.
+(1) Every person commits an offence who, without reasonable excuse, fails or refuses to comply with a requirement made in accordance with [section 24(3)](#DLM216149).
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding $1,000.
+(2) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
@@ -3085,10 +3097,11 @@ and the Court may order the person to be disqualified from holding or obtaining 
 
 #### 51 Trespass
 
-Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, without reasonable excuse, enters or remains within any aerodrome or any building or area in which are operated technical facilities or services for civil aviation, when directed not to enter or not to remain by a person duly authorised by the Director in writing for that purpose, a member of the New Zealand Police, or an aviation security officer, or by notice posted by one of those persons.
+Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who, without reasonable excuse, enters or remains within any aerodrome or any building or area in which are operated technical facilities or services for civil aviation, when directed not to enter or not to remain by a person duly authorised by the Director in writing for that purpose, a constable, or an aviation security officer, or by notice posted by one of those persons.
 
 <details><summary>Amendment history</summary>
 
+- Section 51: amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 51: amended, on 20 August 1993, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 </details>
@@ -3103,7 +3116,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 - (b) to maintain an accurate record; or
 - (c) to produce to the Authority or the Director an accurate record.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -3119,7 +3132,7 @@ Every person commits an offence and is liable to imprisonment for a term not exc
 
 #### 52A Failure to notify emergency breach of Act or regulations or rules
 
-Every pilot-in-command commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with [section 13A(6)](#DLM215767) of this Act (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
+Every pilot-in-command commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with [section 13A(6)](#DLM215767) (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
 
 <details><summary>Amendment history</summary>
 
@@ -3132,7 +3145,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 #### 52B Failure to notify accident or incident
 
-(1) Every pilot-in-command or operator commits an offence who, without reasonable excuse, fails to comply with subsection (1) or subsection (1A) or subsection (2) of [section 26](#DLM216164) of this Act (which subsections relate to the notification of an accident or incident).
+(1) Every pilot-in-command or operator commits an offence who, without reasonable excuse, fails to comply with subsection (1) or subsection (1A) or subsection (2) of [section 26](#DLM216164) (which subsections relate to the notification of an accident or incident).
 
 (2) Every pilot-in-command or operator who commits an offence against subsection (1) is liable,—
 
@@ -3150,7 +3163,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 #### 52C Failure to provide identifying information
 
-(1) Every operator of an aircraft or holder of a certificate of registration commits an offence who, without reasonable excuse, fails to comply with [section 26A(1)](#DLM216170) (which relates to the identification of the pilot in command of an aircraft).
+(1) Every operator of an aircraft or holder of a certificate of registration commits an offence who, without reasonable excuse, fails to comply with [section 26A(1)](#DLM216170) (which relates to the identification of the pilot-in-command of an aircraft).
 
 (2) Every operator or holder of a certificate of registration who commits an offence against subsection (1) is liable,—
 
@@ -3169,7 +3182,7 @@ Every pilot-in-command commits an offence and is liable to a fine not exceeding 
 
 #### 53 Contravention of emergency rule, prohibition, or condition
 
-Every person who, without reasonable excuse, acts in contravention of or fails to comply with any emergency rule made under [section 31](#DLM216354) of this Act or any prohibition or condition notified under [section 21](#DLM216122) of this Act commits an offence and is liable,—
+Every person who, without reasonable excuse, acts in contravention of or fails to comply with any emergency rule made under [section 31](#DLM216354) or any prohibition or condition notified under [section 21](#DLM216122) commits an offence and is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $30,000.
@@ -3187,11 +3200,11 @@ Every person who, without reasonable excuse, acts in contravention of or fails t
 (1) This section applies to—
 
 - (a) any aircraft that is registered or required to be registered in New Zealand under this Act:
-- (b) any other aircraft operated by a person who is a normally resident in New Zealand or whose principal place of business is in New Zealand.
+- (b) any other aircraft operated by a person who is normally resident in New Zealand or whose principal place of business is in New Zealand.
 
 (2) Every person commits an offence who, being the operator or pilot-in-command of an aircraft to which this section applies that is being flown over a foreign country or territory, knowingly allows that aircraft to be used for a purpose that is prejudicial to the security of, public order or public health of, or the safety of air navigation in relation to, that country or territory.
 
-(3) In any prosecution for an offence against subsection (2) of this section, where it is proved by the prosecution that the aircraft was used for a purpose that is prejudicial to the security of, public order or public health of, or the safety of air navigation in relation to, the foreign country or territory, in the absence of evidence to the contrary it shall be presumed that the defendant knew that the aircraft was being so used.
+(3) In any prosecution for an offence against subsection (2), where it is proved by the prosecution that the aircraft was used for a purpose that is prejudicial to the security of, public order or public health of, or the safety of air navigation in relation to, the foreign country or territory, in the absence of evidence to the contrary it shall be presumed that the defendant knew that the aircraft was being so used.
 
 (4) Every person commits an offence who, being the operator or pilot-in-command of an aircraft to which this section applies that is being flown over any foreign country or territory, knowingly fails to comply with any direction that is given in respect of the aircraft by the appropriate aeronautical authority of that country or territory where—
 
@@ -3200,21 +3213,21 @@ Every person who, without reasonable excuse, acts in contravention of or fails t
 
 unless the lives of persons on board the aircraft or the safety of the aircraft would be endangered by complying with the direction.
 
-(5) In any prosecution for an offence against subsection (4) of this section, where it is proved by the prosecution that the defendant failed to comply with a direction that was given in respect of that aircraft by the appropriate aeronautical authority, in the absence of evidence to the contrary it shall be presumed that the defendant knew that the direction had been given.
+(5) In any prosecution for an offence against subsection (4), where it is proved by the prosecution that the defendant failed to comply with a direction that was given in respect of that aircraft by the appropriate aeronautical authority, in the absence of evidence to the contrary it shall be presumed that the defendant knew that the direction had been given.
 
-(6) The requirement in subsection (4) of this section is without prejudice to any other requirement to comply with directions given by an aeronautical authority.
+(6) The requirement in subsection (4) is without prejudice to any other requirement to comply with directions given by an aeronautical authority.
 
 (7) For the purposes of this section, **appropriate aeronautical authority** includes any person, whether a member of the military authorities or the civil authorities of the foreign country or territory, who is authorised under the law of the foreign country or territory to issue directions to aircraft flying over that country or territory.
 
-(8) Every person who commits an offence against subsection (2) or subsection (4) of this section is liable on conviction,—
+(8) Every person who commits an offence against subsection (2) or subsection (4) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91)
-- Section 53A(1)(b): amended, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 53A(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -3242,6 +3255,9 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 - Section 54 heading: amended, on 18 January 2008, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(1): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(a): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(a)(i): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(b): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(2): substituted, on 18 January 2008, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
@@ -3255,7 +3271,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 - (a) by words, conduct, demeanor, or the assumption of the dress, name, designation, or description of an aviation security officer, holds himself or herself out as being an aviation security officer; or
 - (b) wilfully obstructs, or incites or encourages any person to obstruct an aviation security officer in the execution of his or her duty.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+(2) Every person who commits an offence against subsection (1) is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
 1964 No 68 s 21I; 1976 No 153 s 4
 
@@ -3265,12 +3281,12 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 (1) Every person commits an offence who by any means provides to another person information relating to the safety of an aircraft, aerodrome, aeronautical product, aviation related service, or any other facility or product used in or connected with aviation, or any person associated therewith, knowing the information to be false or in a manner reckless as to whether it is false.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection (1) is liable,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(3) Where the commission of an offence against subsection (1) of this section causes financial loss to any person and where the Court imposes a fine under subsection (2) of this section in respect of that offence, the Court may order that such part of the fine as it thinks fit, but in any event not more than one-half of the fine, be awarded to that person.
+(3) Where the commission of an offence against subsection (1) causes financial loss to any person and where the court imposes a fine under subsection (2) in respect of that offence, the court may order that such part of the fine as it thinks fit, but in any event not more than one-half of the fine, be awarded to that person.
 
 <details><summary>Amendment history</summary>
 
@@ -3306,7 +3322,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 (2) Subject to [section 65P](#DLM217139), if any person is alleged to have committed an infringement offence that person may either—
 
 - (a) be proceeded against summarily for the alleged offence; or
-- (b) be served with an infringement notice as provided in [section 58](#DLM216982) of this Act.
+- (b) be served with an infringement notice as provided in [section 58](#DLM216982).
 
 <details><summary>Amendment history</summary>
 
@@ -3325,9 +3341,9 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 - (a) by delivering it personally to the person who appears to have committed the infringement offence; or
 - (b) by sending it by post addressed to him or her at his or her last known place of residence or business; or
-- (c) where the person is a holder of an aviation document, by serving it by post on that person at his or her last address for service provided under [section 8](#DLM215598) of this Act.
+- (c) where the person is a holder of an aviation document, by serving it by post on that person at his or her last address for service provided under [section 8](#DLM215598).
 
-(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) of this section shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -3346,7 +3362,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 58(1): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3356,7 +3372,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 #### 59 Effect of disqualification
 
-(1) Where the holder of an aviation document is disqualified by an order of a Court from holding or obtaining an aviation document, the document shall be deemed to be suspended while the disqualification continues in force, and during the period of suspension shall be of no effect.
+(1) Where the holder of an aviation document is disqualified by an order of a court from holding or obtaining an aviation document, the document shall be deemed to be suspended while the disqualification continues in force, and during the period of suspension shall be of no effect.
 
 (2) If the holder of an aviation document is disqualified from holding or obtaining a document, and the disqualification will expire before the expiration of the term of the document, the document shall, on the expiration of the disqualification, continue to be of no effect until the holder of it undergoes and passes such tests and fulfils such requirements as the Director may from time to time specify.
 
@@ -3364,7 +3380,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 <details><summary>Amendment history</summary>
 
-- Section 59(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 59(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3372,7 +3388,7 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 #### 60 Commencement of period of disqualification
 
-Where an order is made disqualifying any person from holding or obtaining an aviation document, the period of disqualification shall commence on the date of the making of the order unless the Court making the order directs that the period of disqualification shall commence on a later date.
+Where an order is made disqualifying any person from holding or obtaining an aviation document, the period of disqualification shall commence on the date of the making of the order unless the court making the order directs that the period of disqualification shall commence on a later date.
 
 1964 No 68 s 24C; 1975 No 34 s 6
 
@@ -3380,21 +3396,21 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 #### 61 Retention and custody of document
 
-(1) Where by an order of a Court the holder of an aviation document is disqualified from holding or obtaining a document, the person in respect of whom the order is made shall forthwith, and whether or not demand is made, surrender the document to—
+(1) Where by an order of a court the holder of an aviation document is disqualified from holding or obtaining a document, the person in respect of whom the order is made shall forthwith, and whether or not demand is made, surrender the document to—
 
-- (a) the Court where the order was made; or
+- (a) the court where the order was made; or
 - (b) to the Authority.
 
 (2) Where an aviation document is so surrendered, it shall forthwith be forwarded to the Director who shall endorse the terms of the disqualification on the document and retain it until the disqualification has expired or been removed and the person entitled to the document has made a request in writing for its return.
 
-(3) If the person entitled to the document is a person to whom [section 59(2)](#DLM216985) of this Act applies, the document shall not be returned to that person until that person has passed the tests and fulfilled the requirements referred to in that provision.
+(3) If the person entitled to the document is a person to whom [section 59(2)](#DLM216985) applies, the document shall not be returned to that person until that person has passed the tests and fulfilled the requirements referred to in that provision.
 
 1964 No 68 s 24D; 1975 No 34 s 6
 
 <details><summary>Amendment history</summary>
 
 - Section 61(1)(b): substituted, on 10 August 1992, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 61(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 61(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3402,11 +3418,11 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 #### 62 Removal of disqualification
 
-(1) Subject to this section, any person who by order of a Court is disqualified for a period exceeding 6 months from holding or obtaining an aviation document may, after the expiration of 6 months after the date on which the order of disqualification became effective, apply to the Court by which that order was made to remove the disqualification.
+(1) Subject to this section, any person who by order of a court is disqualified for a period exceeding 6 months from holding or obtaining an aviation document may, after the expiration of 6 months after the date on which the order of disqualification became effective, apply to the court by which that order was made to remove the disqualification.
 
-(2) On an application under this section the Court may, having regard to the character of the applicant and the applicant's conduct subsequent to the order, the nature of the offence, and any other circumstances of the case, remove the disqualification as from such date as may be specified in the order or refuse the application.
+(2) On an application under this section the court may, having regard to the character of the applicant and the applicant's conduct subsequent to the order, the nature of the offence, and any other circumstances of the case, remove the disqualification as from such date as may be specified in the order or refuse the application.
 
-(3) Where the disqualification was ordered by a District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the Court by which the order was made.
+(3) Where the disqualification was ordered by a District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 (4) Notice of every application under this section shall be served on the Director who shall have a right to appear and be heard in respect of the matter.
 
@@ -3414,7 +3430,7 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 <details><summary>Amendment history</summary>
 
-- Section 62(4): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 62(4): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3422,13 +3438,14 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 #### 63 Particulars of disqualification orders, etc, to be sent to Director
 
-Where a Court makes an order disqualifying a person from holding or obtaining an aviation document or imposes restrictions or conditions (or both) on any aviation document held by or issued to any person or makes an order under [section 62](#DLM216991) of this Act removing any disqualification, particulars of the order shall be sent by the Registrar of the Court to the Director.
+Where a court makes an order disqualifying a person from holding or obtaining an aviation document or imposes restrictions or conditions (or both) on any aviation document held by or issued to any person or makes an order under [section 62](#DLM216991) removing any disqualification, particulars of the order shall be sent by the Registrar of the court to the Director.
 
 1964 No 68 s 24F; 1975 No 34 s 6
 
 <details><summary>Amendment history</summary>
 
-- Section 63: amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 63 heading: amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 63: amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3436,13 +3453,13 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 
 #### 64 Appeals against disqualification
 
-(1) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, an order of a District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the Court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
+(1) For the purposes of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957, an order of a District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
 
 (2) Any person who is disqualified by an order of a District Court from holding or obtaining an aviation document and who applies for a removal of that disqualification and whose application is refused, may appeal against the refusal to the High Court, and in any such case the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 shall, with the necessary modifications, apply.
 
 (3) Any person who is disqualified by an order of the High Court from holding or obtaining an aviation document and who applies for a removal of that disqualification and whose application is refused, may, with the leave of the Court of Appeal, appeal to the Court of Appeal against the refusal, and in any such case the provisions of subsections (3) to (5) of [section 379A](../1961/43-crimes-act-1961.md#DLM331903) of the Crimes Act 1961 shall, with the necessary modifications, apply as if it were an appeal under that section.
 
-(4) Where application is made to the Court of Appeal for leave to appeal to that Court against a sentence of the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the appeal.
+(4) Where application is made to the Court of Appeal for leave to appeal to that court against a sentence of the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the appeal.
 
 (5) Where an appeal to the High Court or Court of Appeal is allowed under this section, whether in whole or in part, the Registrar of the High Court shall send notice thereof to the Director who shall have a right to appear and be heard in respect of the matter.
 
@@ -3452,7 +3469,7 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 
 <details><summary>Amendment history</summary>
 
-- Section 64(5): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 64(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -3469,7 +3486,7 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 <details><summary>Amendment history</summary>
 
 - Section 65(1): amended, on 1 June 2004, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65(2): inserted, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 65(2): added, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
 </details>
 
@@ -3477,11 +3494,17 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 
 ## Part 5A Unruly passenger offences
 
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+</details>
+
 ### Preliminary provisions
 
 <details><summary>Amendment history</summary>
 
-- Part 5A: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Heading: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
 
@@ -3503,13 +3526,14 @@ Where a Court makes an order disqualifying a person from holding or obtaining an
 - (a) the name of, and the office or offices held by, that person; and
 - (b) the powers and functions that the person is authorised to exercise under this Part.
 
-(5) A member of the police may exercise all or any of the powers and functions that may be conferred on a person authorised by the Director under this Part.
+(5) A constable may exercise all or any of the powers and functions that may be conferred on a person authorised by the Director under this Part.
 
 (6) For the purposes of this Part, **person authorised by the Director** includes (but is not limited to) an aviation security officer authorised by the Director.
 
 <details><summary>Amendment history</summary>
 
 - Section 65A: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65A(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3527,7 +3551,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 <a id="DLM217109"></a>
 
-#### 65C Liability for offences underSummary Offences Act 1981 despite extraterritoriality
+#### 65C Liability for offences under Summary Offences Act 1981 despite extraterritoriality
 
 (1) Any person who commits an act or omission on an aircraft in flight outside New Zealand that would, if it occurred in New Zealand, be an offence against [sections 3](../1981/113-summary-offences-act-1981.md#DLM53398) (disorderly behaviour), [7](../1981/113-summary-offences-act-1981.md#DLM53522) (fighting in public place), [9](../1981/113-summary-offences-act-1981.md#DLM53528) (common assault), [11](../1981/113-summary-offences-act-1981.md#DLM53538) (wilful damage), or [27](../1981/113-summary-offences-act-1981.md#DLM53587) (indecent exposure) of the Summary Offences Act 1981, is liable under that Act as if the act or omission had occurred in New Zealand.
 
@@ -3547,7 +3571,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 - (a) the pilot-in-command—
   - (i) makes a request in the prescribed form to the Director or a person authorised by the Director to issue an infringement notice or to commence proceedings; and
-  - (ii) provides an undertaking in the prescribed form that he or she (or the operator of the aircraft) has not made or will not make a similar request to the authorities of any other state; and
+  - (ii) provides an undertaking in the prescribed form that he or she (or the operator of the aircraft) has not made or will not make a similar request to the authorities of any other State; and
 - (b) in the case of proceedings, the Attorney-General consents.
 
 (2) To avoid doubt, a person may, in respect of an unruly passenger offence, be arrested, charged, remanded in custody, or released on bail before the Attorney-General decides whether or not to consent to proceedings.
@@ -3557,7 +3581,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) a copy of the infringement notice is filed or particulars of the infringement notice are provided under [section 65S(1)](#DLM217146); or
 - (b) the defendant requests a hearing in respect of the infringement offence to which the infringement notice relates.
 
-(4) In any proceedings for an offence under this Part, the pilot-in-command' s request and undertaking, if made in the prescribed form or forms, are—
+(4) In any proceedings for an offence under this Part, the pilot-in-command's request and undertaking, if made in the prescribed form or forms, are—
 
 - (a) admissible in evidence; and
 - (b) in the absence of proof to the contrary, sufficient evidence of the matters stated in the form or forms.
@@ -3588,6 +3612,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 </details>
 
 ### Unruly passenger offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+</details>
 
 <a id="DLM217117"></a>
 
@@ -3654,7 +3684,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) subsection (1)(a) is liable to a fine not exceeding $5,000:
 - (b) subsection (1)(b) is liable to a fine not exceeding $3,000.
 
-(3) For the purposes of this section, a person is intoxicated if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
+(3) For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
 
 - (a) be incapable of properly looking after himself or herself; or
 - (b) actively present a hazard to the aircraft or to persons on the aircraft; or
@@ -3773,7 +3803,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 65P Procedure for certain unruly passenger offences
 
-(1) If any offence specified in [section 65Q(2)](#DLM217142) is alleged to have been committed by any person (in this section, the **defendant**), the pilot-in-command of the aircraft at the time of the alleged offence may, by any available means, notify, or cause to be notified,—
+(1) If any offence specified in [section 65Q(2)](#DLM217142) is alleged to have been committed by any person (in this section, the defendant), the pilot-in-command of the aircraft at the time of the alleged offence may, by any available means, notify, or cause to be notified,—
 
 - (a) the Director; or
 - (b) a person authorised by the Director.
@@ -3787,7 +3817,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (4) If the Director or the person authorised by the Director has reasonable grounds to suppose that any details provided under subsection (3) are false or misleading, he or she may require the person to give such verification of those details as it is reasonable in the circumstances to require that person to provide.
 
-(5) If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a member of the police may arrest that person without warrant.
+(5) If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a constable may arrest that person without warrant.
 
 (6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
@@ -3804,6 +3834,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 <details><summary>Amendment history</summary>
 
 - Section 65P: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65P(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3844,11 +3875,12 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) If an infringement notice under [section 65P](#DLM217139) (or a copy of it) is served by delivering it to the defendant on arrival at an international airport for an offence on an international flight, the defendant may choose to pay immediately the infringement fee in the manner specified in the notice.
 
-(2) All infringement fees received in respect of an infringement notice under [section 65P](#DLM217139), whether immediately after service or later, must be paid into the Crown Bank Account.
+(2) All infringement fees received in respect of an infringement notice under [section 65P](#DLM217139), whether immediately after service or later, must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 65R: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65R(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -3856,7 +3888,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 65S Filing of notices
 
-(1) The Director, or a person authorised by the Director, may provide particulars of an infringement notice issued under [section 65P](#DLM217139), in accordance with [section 21(4)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and (4A) of the Summary Proceedings Act 1957, after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
+(1) The Director, or a person authorised by the Director, may provide particulars of an infringement notice issued under [section 65P](#DLM217139), in accordance with [section 21(4) and (4A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
 
 - (a) the infringement fee for the offence has not by then been paid to the Director as specified in the notice; and
 - (b) the Director has not by then received at the address specified in the notice a notice requesting a hearing in respect of that offence.
@@ -3866,14 +3898,14 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (a) the reference in [section 21(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection (1) of this section; and
 - (b) subsection (1) of this section were in the place of [section 21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346); and
 - (c) the reference in [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the particulars of a reminder notice not having been provided under section 21(3) were a reference to the particulars of the infringement notice not having been provided under subsection (1) of this section; and
-- (d) every reference in [section 21(4)](../1957/87-summary-proceedings-act-1957.md#DLM311346), (4A), and (4B) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
+- (d) every reference in [section 21(4), (4A), and (4B)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
 - (e) the reference in [section 21(4)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to parts of the reminder notice were a reference to parts of the infringement notice; and
 - (f) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to particulars of an infringement notice; and
 - (g) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the reminder notice were a reference to the infringement notice; and
-- (h) the reference in [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the verification of particulars of a reminder notice provided under [section 21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346) were a reference to the verification of particulars of an infringement notice provided under subsection (1) of this section; and
-- (i) the reference in [section 21(6)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and in [section 21(10)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
+- (h) the reference in [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (1) of this section; and
+- (i) the reference in [section 21(6)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) and in section 21(10)(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
 - (j) each reference in [section 21A](../1957/87-summary-proceedings-act-1957.md#DLM311371) and [section 78B](../1957/87-summary-proceedings-act-1957.md#DLM311858) to a reminder notice were a reference to an infringement notice and each reference in section 21A and section 78B to the reminder notice were a reference to the infringement notice; and
-- (k) the references to reminder notices in the definition of **defendant** in [section 2](../1957/87-summary-proceedings-act-1957.md#DLM310749), and in [section 212](../1957/87-summary-proceedings-act-1957.md#DLM314098), and in any other relevant provisions of that Act or in any regulations made under that Act, were references to the infringement notice.
+- (k) the references to reminder notices in the definition of defendant in [section 2](../1957/87-summary-proceedings-act-1957.md#DLM310749), and in [section 212](../1957/87-summary-proceedings-act-1957.md#DLM314098), and in any other relevant provisions of that Act or in any regulations made under that Act, were references to the infringement notice.
 
 (3) *\[Repealed\]*
 
@@ -3923,7 +3955,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
   - (ii) is dissatisfied with the decision; or
 - (b) the person is the owner, operator, or person for the time being in charge of the aircraft or aeronautical product that is the subject of the decision.
 
-(2) The Court may confirm, reverse, or modify the decision appealed against.
+(2) The court may confirm, reverse, or modify the decision appealed against.
 
 (3) Every decision of the Director appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
 
@@ -3938,18 +3970,18 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 - (e) concerning the issue of a medical certificate under [section 27B](#DLM216192) (other than a decision under subsection (5)(b) of that section):
 - (f) to impose or amend conditions, restrictions, or endorsements on a medical certificate under [section 27I(7)(a)](#DLM216309):
 - (g) to disqualify a licence holder under [section 27I(7)(c)](#DLM216309):
-- (h) to revoke a medical certificate under [section 27I(7)(d)](#DLM216309) and (11):
+- (h) to revoke a medical certificate under [section 27I(7)(d) and (11)](#DLM216309):
 - (i) concerning the implementation of the results of a report by the convener under [section 27L](#DLM216316) or [section 27M](#DLM216318):
 - (j) to amend an AOC with ANZA privileges or withdraw those privileges under [section 11I(3)](#DLM215756).
 
 <details><summary>Amendment history</summary>
 
 - Section 66: substituted, on 1 June 2002, by [section 14](../2002/15-civil-aviation-amendment-act-2002.md#DLM143159) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 66(5)(e): inserted, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(f): inserted, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(g): inserted, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(h): inserted, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(i): inserted, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(e): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(f): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(g): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(h): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)(i): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 66(5)(j): added, on 30 March 2007, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
@@ -3982,7 +4014,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 69 Appeal to High Court on question of law
 
-(1) Every party to an appeal under [section 66](#DLM217153) of this Act may appeal to the High Court on a question of law.
+(1) Every party to an appeal under [section 66](#DLM217153) may appeal to the High Court on a question of law.
 
 (2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
@@ -3996,13 +4028,13 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 70 Further appeal to Court of Appeal
 
-(1) Every party to an appeal under [section 69](#DLM217166) of this Act may, with the leave of the High Court or (if that leave is declined) with special leave of the Court of Appeal, appeal to the Court of Appeal on that question of law.
+(1) Every party to an appeal under [section 69](#DLM217166) may, with the leave of the High Court or (if that leave is declined) with special leave of the Court of Appeal, appeal to the Court of Appeal on that question of law.
 
-(2) On any appeal under subsection (1) of this section, the Court of Appeal may make such order or determination as it thinks fit.
+(2) On any appeal under subsection (1), the Court of Appeal may make such order or determination as it thinks fit.
 
-(3) The decision of the Court of Appeal on an appeal under this section, or on any application for leave to appeal to the Court, shall be final.
+(3) The decision of the Court of Appeal on an appeal under this section, or on any application for leave to appeal to the court, shall be final.
 
-(4) Subject to this section, the procedure in respect of any appeal under this section shall be in accordance with the rules of Court.
+(4) Subject to this section, the procedure in respect of any appeal under this section shall be in accordance with the rules of court.
 
 <a id="DLM217169"></a>
 
@@ -4011,19 +4043,19 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 (1) In any proceedings for an offence against this Act, the following provisions shall apply:
 
 - (a) a copy of any aviation document which is certified correct by the Director or any other employee of the Authority authorised in that behalf by the Director shall be sufficient, in the absence of proof to the contrary, to prove that document:
-- (b) evidence of the contents of the New Zealand Register of Aircraft maintained under [section 72B(f)](#DLM217197) of this Act may be given by a certificate signed by the Director or any other employee of the Authority authorised in that behalf by the Director; and every such certificate shall be sufficient evidence of the matters stated in it, until the contrary is proved:
+- (b) evidence of the contents of the New Zealand Register of Aircraft maintained under [section 72B(f)](#DLM217197) may be given by a certificate signed by the Director or any other employee of the Authority authorised in that behalf by the Director; and every such certificate shall be sufficient evidence of the matters stated in it, until the contrary is proved:
 - (c) the production of a certificate signed by the Director or any other employee of the Authority authorised in that behalf by the Director to the effect that on a specified date a person or organisation was or was not the holder of any aviation document or any specified type of aviation document shall be sufficient evidence of the matter certified, until the contrary is proved:
 - (ca) the production of a written statement signed by the Director to the effect that on a specified date a person was or was not the holder of a medical certificate issued under [Part 2A](#DLM216176), or the rules before the commencement of the [Civil Aviation (Medical Certification) Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md), is sufficient evidence of the matter stated, until the contrary is proved:
 - (cb) the production of a certified copy of material incorporated by reference is, in the absence of evidence to the contrary, sufficient evidence that the material produced is the material incorporated by reference in a rule:
-- (d) until the contrary is proved, it shall be presumed that every certificate purporting to have been certified or given under this section has been certified or given by the Director or any other employee of the Authority authorised in that behalf by the Director to certify documents or give certificates under this section.
-- (e) any licence granted under [Part 8A](#DLM217810) of this Act may be proved by the production of a copy of that licence certified to be correct by the Secretary.
+- (d) until the contrary is proved, it shall be presumed that every certificate purporting to have been certified or given under this section has been certified or given by the Director or by any other employee of the Authority authorised by the Director to certify documents or give certificates under this section.
+- (e) any licence granted under [Part 8A](#DLM217810) may be proved by the production of a copy of that licence certified to be correct by the Secretary.
 
 (2) Without limiting any other method of proof, the production in any proceedings of a copy of—
 
-- (a) any ordinary rule purporting to have been made by the Minister under [Part 3](#DLM216334) of this Act; or
-- (b) any emergency rule purporting to have been made by the Director under [section 31](#DLM216354) of this Act—
+- (a) any ordinary rule purporting to have been made by the Minister under [Part 3](#DLM216334); or
+- (b) any emergency rule purporting to have been made by the Director under [section 31](#DLM216354)—
 
-shall, in the absence of proof to the contrary, be sufficient evidence of the rule and of the fact that it has been made in accordance with the provisions of that Part of this Act.
+shall, in the absence of proof to the contrary, be sufficient evidence of the rule and of the fact that it has been made in accordance with the provisions of that Part.
 
 <details><summary>Amendment history</summary>
 
@@ -4034,7 +4066,7 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ru
 - Section 71(1)(ca): inserted, on 1 April 2002, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 71(1)(cb): inserted, on 1 August 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 71(1)(d): amended, on 10 August 1992, by [section 30(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 71(1)(e): inserted, on 13 August 1996, by section 23(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 71(1)(e): added, on 13 August 1996, by section 23(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 71(2): added, on 20 August 1993, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 </details>
@@ -4043,9 +4075,9 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ru
 
 #### 72 Evidence of air traffic services provider
 
-(1) Any document used in recording services in relation to the movement of any aircraft and purporting to have been initiated at the time of the movement by an employee of a person providing air traffic services shall be admissible in every Court and in every judicial examination or proceeding as prima facie evidence that the air traffic services described in such document were provided on the date and for the aircraft referred to in the document.
+(1) Any document used in recording services in relation to the movement of any aircraft and purporting to have been initiated at the time of the movement by an employee of a person providing air traffic services shall be admissible in every court and in every judicial examination or proceeding as prima facie evidence that the air traffic services described in such document were provided on the date and for the aircraft referred to in the document.
 
-(2) A document certified by an employee of a person providing air traffic services purporting to be a computer record of the provision of air traffic services, the particulars of which have been recorded or stored in the usual and ordinary course of the business of such person, shall be admissible as if it were a document to which subsection (1) of this section applies.
+(2) A document certified by an employee of a person providing air traffic services purporting to be a computer record of the provision of air traffic services, the particulars of which have been recorded or stored in the usual and ordinary course of the business of such person, shall be admissible as if it were a document to which subsection (1) applies.
 
 (3) For the purposes of this section, the expression **computer record** includes a microfiche, a microfiche printout, a computer printout, or any other document produced by a device by means of which information is recorded or stored.
 
@@ -4095,20 +4127,20 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ru
 
 (11) *\[Repealed\]*
 
-(12) The provisions of [Schedule 3](#DLM218743) to this Act shall apply in relation to the Authority.
+(12) The provisions of [Schedule 3](#DLM218743) shall apply in relation to the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 10 August 1992, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72A(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 72A(1B) : inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 72A(1B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(2): amended, on 1 June 2004, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 72A(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(4A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 72A(5): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 72A(5): amended, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(9): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(10): amended, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
@@ -4141,7 +4173,7 @@ The objective of the Authority is to undertake its safety, security, and other f
 - (c) *\[Repealed\]*
 - (ca) to establish and continue a service to be called the Aviation Security Service:
 - (d) to investigate and review civil aviation accidents and incidents in its capacity as the responsible safety and security authority, subject to the limitations set out in [section 14(3)](99-transport-accident-investigation-commission-act-1990.md#DLM221842) of the Transport Accident Investigation Commission Act 1990:
-- (e) to notify the Transport Accident Investigation Commission in accordance with [section 27](#DLM216172) of this Act of accidents and incidents notified to the Authority:
+- (e) to notify the Transport Accident Investigation Commission in accordance with [section 27](#DLM216172) of accidents and incidents notified to the Authority:
 - (f) to maintain and preserve records and documents relating to activities within the civil aviation system, and in particular to maintain the New Zealand Register of Aircraft and the Civil Aviation Registry:
 - (g) to ensure the collection, publication, and provision of charts and aeronautical information, and to enter into arrangements with any other person or organisation to collect, publish, and distribute such charts and information:
 - (h) to provide to the Minister such information and advice as the Minister may from time to time require:
@@ -4154,7 +4186,7 @@ The objective of the Authority is to undertake its safety, security, and other f
 - (a) operate and maintain the search and rescue co-ordination centre established under [section 14B(1)(a)](#DLM215773):
 - (b) co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in [section 14B(1)(a)](#DLM215773):
 - (c) perform, or participate in the performance of, any search and rescue operation specified in [section 14B(1)(a)](#DLM215773):
-- (d) exercise any or all of the powers of the Minister under [section 14B(1)(b)](#DLM215773) and (c) and [section 14B(2)](#DLM215773).
+- (d) exercise any or all of the powers of the Minister under [section 14B(1)(b)](#DLM215773) and (c) and section 14B(2).
 
 (3) The Authority must carry out any other civil aviation functions and duties that—
 
@@ -4261,22 +4293,22 @@ Subject to this Act, the Authority shall, in the course of performing its functi
 
 #### 72G Service charter
 
-(1) As soon as practicable after the commencement of this Act but in any event not later than the 1st day of January 1993, the Authority shall prepare and make available to the public a service charter including (but not limited to)—
+(1) As soon as practicable after the commencement of this Act but in any event not later than 1 January 1993, the Authority shall prepare and make available to the public a service charter including (but not limited to)—
 
 - (a) a statement by the Authority of the standards of service which the public can expect to apply to the carrying out of functions of the Authority and the Director under this Act and any regulations or rules made under this Act; and
 - (b) details of the procedures to be followed under the service charter by a person who alleges that the standards were not met; and
 - (c) details of the remedies that are available under the service charter to the person affected where it is established by that person to the satisfaction of the Authority that the standards were not met; and
 - (d) provision for the appointment by the Authority of an appropriate independent person to assist in the resolution of disputes arising in respect of alleged failures to meet the standards of service specified in the service charter.
 
-(2) The service charter may make provision for a person to be appointed as a deputy to the person appointed under the provision referred to in subsection [(1)(d)](#DLM217428) of this section, and for the functions, duties, and powers of the deputy.
+(2) The service charter may make provision for a person to be appointed as a deputy to the person appointed under the provision referred to in subsection (1)(d), and for the functions, duties, and powers of the deputy.
 
 (3) The Authority, the Director, any employee or agent of the Authority, and any agent of the Director shall have a public duty to observe the provisions of the service charter.
 
-(4) If the Authority fails to comply with subsection (1) of this section, the Minister shall prepare the service charter and shall make it available to the public.
+(4) If the Authority fails to comply with subsection (1), the Minister shall prepare the service charter and shall make it available to the public.
 
 (5) The Authority (in any case) and the Minister (where the Minister has prepared it) may from time to time, in writing, amend the service charter, and shall make such amendments available to the public.
 
-(6) The Authority shall not amend the service charter under subsection (5) of this section if the service charter is prepared by the Minister under subsection (4) of this section.
+(6) The Authority shall not amend the service charter under subsection (5) if the service charter is prepared by the Minister under subsection (4).
 
 (7) Nothing in the service charter shall limit or restrict any right to make any complaint or to bring any proceedings under any Act or rule of law.
 
@@ -4289,11 +4321,11 @@ Subject to this Act, the Authority shall, in the course of performing its functi
 
 <a id="DLM217431"></a>
 
-#### 72H Use of words “Civil Aviation Authority”
+#### 72H Use of words Civil Aviation Authority
 
 (1) No company or other body shall be incorporated or registered under a name that contains the words “Civil Aviation Authority” or under any name that, in the opinion of the Registrar of Companies, or the appropriate registering authority within the meaning of [section 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51363) of the Flags, Emblems, and Names Protection Act 1981, so resembles such a name as to be likely to deceive.
 
-(2) Nothing in subsection (1) of this section shall apply to the Authority or to any person who is appropriately authorised by the Authority.
+(2) Nothing in subsection (1) shall apply to the Authority or to any person who is appropriately authorised by the Authority.
 
 <details><summary>Amendment history</summary>
 
@@ -4309,7 +4341,7 @@ Subject to this Act, the Authority shall, in the course of performing its functi
 
 (2) The Director shall have and may exercise such functions and powers as may be conferred or imposed on the Director by this Act, or regulations or rules made under this Act, and such functions and powers as may be delegated to the Director by the Authority under [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
 
-(3) Without limiting subsection (2) of this section, the Director shall—
+(3) Without limiting subsection (2), the Director shall—
 
 - (a) exercise control over entry into the civil aviation system through the granting of aviation documents under this Act; and
 - (b) take such action as may be appropriate in the public interest to enforce the provisions of this Act and of regulations and rules made under this Act, including the carrying out or requiring of inspections and monitoring; and
@@ -4321,7 +4353,7 @@ Subject to this Act, the Authority shall, in the course of performing its functi
   - (v) any other matter; and
 - (d) ensure regular reviews of the civil aviation system to promote the improvement and development of its safety and security.
 
-(3A) Without limiting subsection (2) of this section, where the Director believes on reasonable grounds—
+(3A) Without limiting subsection (2), where the Director believes on reasonable grounds—
 
 - (a) that an unsafe condition exists in any aircraft or aeronautical product; and
 - (b) that condition is likely to exist or develop in any other aircraft or aeronautical products of the same design,—
@@ -4353,13 +4385,12 @@ in respect of any particular case, the Director shall act independently and shal
 
 - Section 72I: inserted, on 10 August 1992, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72I(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 72I(3)(b): amended, on 1 June 2002, by [section 16(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143163) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3)(b): amended, on 1 December 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72I(3)(b): amended, on 1 June 2002, by [section 16(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143163) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3)(c): added, on 1 December 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72I(3)(d): added, on 1 December 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72I(3A): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 72I(3A): amended, on 1 June 2002, by [section 16(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143163) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 72I(3B): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 72I(3B): substituted, on 1 June 2002, by [section 16(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143163) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3C): inserted, on 1 June 2002, by [section 16(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143163) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3D): inserted, on 30 March 2007, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
@@ -4386,7 +4417,7 @@ whether the direction has been given or the appointment has been made before the
 <details><summary>Amendment history</summary>
 
 - Section 72J: inserted, on 10 August 1992, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 72J(3): inserted, on 20 August 1993, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72J(3): added, on 20 August 1993, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 </details>
 
@@ -4442,11 +4473,11 @@ whether the direction has been given or the appointment has been made before the
 
 <a id="DLM217458"></a>
 
-#### 72N Use of words “Aviation Security Service”
+#### 72N Use of words Aviation Security Service
 
 (1) No company or other body shall be incorporated or registered under a name that contains the words “Aviation Security Service” or under any name that, in the opinion of the Registrar of Companies, or the appropriate registering authority within the meaning of [section 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51363) of the Flags, Emblems, and Names Protection Act 1981, so resembles such a name as to be likely to deceive.
 
-(2) Nothing in subsection (1) of this section shall apply to the Aviation Security Service or the Authority or to any person who is appropriately authorised by the Authority.
+(2) Nothing in subsection (1) shall apply to the Aviation Security Service or the Authority or to any person who is appropriately authorised by the Authority.
 
 <details><summary>Amendment history</summary>
 
@@ -4458,9 +4489,9 @@ whether the direction has been given or the appointment has been made before the
 
 #### 72O References to Director to be read as General Manager of Aviation Security Service in certain circumstances
 
-(1) Every reference in [sections 23A](#DLM216132), [23B](#DLM216137), [42](#DLM216389), [49(1)(a)](#DLM216933), and [50](#DLM216947) of this Act to the Director shall be read as a reference to the General Manager in so far as the subject-matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager.
+(1) Every reference in [sections 23A](#DLM216132), [23B](#DLM216137), [42](#DLM216389), [49(1)(a)](#DLM216933), and [50](#DLM216947) to the Director shall be read as a reference to the General Manager in so far as the subject matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager.
 
-(2) Where any doubt arises as to whether or not any subject-matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager, or relates to any other matter to which this Act relates, the issue shall be determined by the Authority.
+(2) Where any doubt arises as to whether or not any subject matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager, or relates to any other matter to which this Act relates, the issue shall be determined by the Authority.
 
 (3) No act, omission, or proceeding shall be called into question or declared invalid on the ground that the Director or the General Manager was not the appropriate person to be involved in the act, omission, or proceeding if it is clear that either the Director or the General Manager was the appropriate person to be so involved.
 
@@ -4480,14 +4511,14 @@ whether the direction has been given or the appointment has been made before the
 
 (1) The Authority shall establish a register to be called the New Zealand Register of Aircraft.
 
-(2) The Authority shall enter in the Register such particulars as may be prescribed of every aircraft registered under [section 6(1)(a)](#DLM215591) of this Act.
+(2) The Authority shall enter in the Register such particulars as may be prescribed of every aircraft registered under [section 6(1)(a)](#DLM215591).
 
 1964 No 68 s 29(2)(h)
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 73(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 73(1): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 73(2): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -4503,12 +4534,12 @@ whether the direction has been given or the appointment has been made before the
 - (ab) every Australian AOC with ANZA privileges:
 - (b) the New Zealand Register of Aircraft:
 - (c) every regulation made under this Act, and every rule notified in the *Gazette* and for the time being in force:
-- (ca) any material incorporated into a rule by reference under [section 36](#DLM216372) of this Act:
-- (d) every accident and incident notification given under [section 26](#DLM216164) of this Act:
-- (da) every airworthiness directive issued by the Director under [section 72I(3A)](#DLM217433) of this Act:
+- (ca) any material incorporated into a rule by reference under [section 36](#DLM216372):
+- (d) every accident and incident notification given under [section 26](#DLM216164):
+- (da) every airworthiness directive issued by the Director under [section 72I(3A)](#DLM217433):
 - (e) every delegation, authorisation, and exemption granted in writing under this Act:
 - (f) the address for service of every current applicant for an aviation document and of every current aviation document holder:
-- (g) all information published under [section 75](#DLM217475) of this Act.
+- (g) all information published under [section 75](#DLM217475):
 - (h) the current service charter:
 - (i) the current statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004.
 
@@ -4518,14 +4549,14 @@ whether the direction has been given or the appointment has been made before the
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 74(1): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(2)(a): substituted, on 13 August 1996, by section 27(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 74(2)(ab): inserted, on 30 March 2007, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 74(2)(ca): inserted, on 13 August 1996, by section 27(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 74(2)(da): inserted, on 13 August 1996, by section 27(3) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 74(2)(h): added, on 10 August 1992, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(2)(i): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 74(3): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 74(3): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(4): added, on 1 June 2004, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
@@ -4540,8 +4571,8 @@ whether the direction has been given or the appointment has been made before the
 
 <details><summary>Amendment history</summary>
 
-- Section 75(1): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 75(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 75(1): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 75(2): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -4613,9 +4644,9 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
 - (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(5A) A direction is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
 (5) If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+(5A) A direction is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 (6) The Minister may rescind a direction made under subsection (1).
 
@@ -4706,7 +4737,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 (1) A notice to be published in the *Gazette* under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483) in relation to security enhanced areas may not include security sensitive information.
 
-(2) For the purposes of this section, security sensitive information means information that would prejudice the national security interests of New Zealand if disclosed.
+(2) For the purposes of this section, **security sensitive information** means information that would prejudice the national security interests of New Zealand if disclosed.
 
 <details><summary>Amendment history</summary>
 
@@ -4868,18 +4899,18 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 79 Authorised aviation security service providers
 
-(1) Subject to subsection (2) of this section, aviation security services at any security designated aerodrome or security designated navigation installation may be provided by—
+(1) Subject to subsection (2), aviation security services at any security designated aerodrome or security designated navigation installation may be provided by—
 
 - (a) the Aviation Security Service; or
 - (b) the operator of that aerodrome or navigation installation.
 
-(2) No operator of an aerodrome or navigation installation, and no person employed by any such operator to provide aviation security services, shall provide aviation security services at that aerodrome or installation, except pursuant to a current aviation document issued by the Director under [section 7](#DLM215595) of this Act.
+(2) No operator of an aerodrome or navigation installation, and no person employed by any such operator to provide aviation security services, shall provide aviation security services at that aerodrome or installation, except pursuant to a current aviation document issued by the Director under [section 7](#DLM215595).
 
 (3) The holder of every such document shall comply with the relevant prescribed requirements and standards.
 
 <details><summary>Amendment history</summary>
 
-- Section 79(2): amended, on 10 August 1992, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 79(2): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -4887,13 +4918,13 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 79A Further provisions relating to Aviation Security Service
 
-(1) Notwithstanding [sections 9](#DLM215701) and [79](#DLM217490) of this Act, but subject to subsection (2) of this section, the Minister may from time to time by notice in the *Gazette* specify that only the Aviation Security Service may be granted an aviation document to provide aviation security services at any security designated aerodrome or security designated navigation installation. Any such notice may be amended or revoked by the Minister by notice in the *Gazette*.
+(1) Notwithstanding [sections 9](#DLM215701) and [79](#DLM217490), but subject to subsection (2), the Minister may from time to time by notice in the *Gazette* specify that only the Aviation Security Service may be granted an aviation document to provide aviation security services at any security designated aerodrome or security designated navigation installation. Any such notice may be amended or revoked by the Minister by notice in the *Gazette*.
 
-(2) Where any person already holds an aviation document entitling that person to provide aviation security services at a security designated aerodrome or security designated navigation installation, the Minister shall not give a notice under subsection (1) of this section in respect of that aerodrome or navigation installation without the consent of that person.
+(2) Where any person already holds an aviation document entitling that person to provide aviation security services at a security designated aerodrome or security designated navigation installation, the Minister shall not give a notice under subsection (1) in respect of that aerodrome or navigation installation without the consent of that person.
 
-(3) Notwithstanding anything in [section 79](#DLM217490) of this Act, the Minister may at any time, in the event of an emergency or other crisis, appoint the Aviation Security Service to provide aviation security services at any designated aerodrome or security designated navigation installation, notwithstanding that the operator of that aerodrome or navigation installation is providing aviation security services.
+(3) Notwithstanding anything in [section 79](#DLM217490), the Minister may at any time, in the event of an emergency or other crisis, appoint the Aviation Security Service to provide aviation security services at any designated aerodrome or security designated navigation installation, notwithstanding that the operator of that aerodrome or navigation installation is providing aviation security services.
 
-(4) Any appointment made by the Minister under subsection (3) of this section shall have effect for a period specified by the Minister, being not more than 10 days.
+(4) Any appointment made by the Minister under subsection (3) shall have effect for a period specified by the Minister, being not more than 10 days.
 
 <details><summary>Amendment history</summary>
 
@@ -4905,7 +4936,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 80 Powers, functions, and duties of Aviation Security Service
 
-Without limiting the powers, functions, duties, or responsibilities of the Police under this Act or any other enactment, and without limiting the generality of [section 77](#DLM217479) of this Act, the Aviation Security Service shall have the following powers, functions, and duties:
+Without limiting the powers, functions, duties, or responsibilities of the Police under this Act or any other enactment, and without limiting the generality of [section 77](#DLM217479), the Aviation Security Service shall have the following powers, functions, and duties:
 
 - (a) to carry out—
   - (i) crew, passenger, and baggage screening of all international aircraft passenger services; and
@@ -4914,8 +4945,8 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 - (b) to carry out aerodrome security patrols and patrols of navigation installations:
 - (c) to review, inquire into, and keep itself informed on security techniques, systems, devices, practices, and procedures related to the protection of civil aviation and persons employed in or using it:
 - (d) to undertake, or encourage or supervise, such experimental or research work in respect of any aspect of aviation security as the Director may specify:
-- (e) for the purpose of better carrying out any of its functions under this Act, to co-operate with the Police, Government departments, airport authorities, operators, and authorities administering the airport security services of other countries, and with any appropriate international organisation:
-- (ea) to provide security support services to the police when requested by the Commissioner of Police, but only subject to the following conditions:
+- (e) for the purpose of better carrying out any of its functions under this Act, to co-operate with the Police, government departments, airport authorities, operators, and authorities administering the airport security services of other countries, and with any appropriate international organisation:
+- (ea) to provide security support services to the Police when requested by the Commissioner of Police, but only subject to the following conditions:
   - (i) the Commissioner of Police is satisfied that the provision of those services to the New Zealand Police is necessary to enable the New Zealand Police to carry out its security duties; and
   - (ii) the Aviation Security Service is satisfied that the provision of those services to the New Zealand Police will not compromise aviation security:
 - (eb) to co-operate with, or to provide advice and assistance to, any government agency or local government agency when requested to do so by the Minister, but only if the Minister and the Aviation Security Service are satisfied that the performance of the functions and duties of the Aviation Security Service will not be compromised:
@@ -4927,12 +4958,12 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 - Section 80 heading: amended, on 26 September 2007, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 80: amended, on 26 September 2007, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 80: amended, on 20 August 1993, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 80(a): substituted, on 1 June 2002, by [section 19](../2002/15-civil-aviation-amendment-act-2002.md#DLM143169) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 80(a)(ii): amended, on 26 September 2007, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 80(ab): inserted, on 1 June 2002, by [section 19](../2002/15-civil-aviation-amendment-act-2002.md#DLM143169) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 80(d): amended, on 20 August 1993, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 80(ea): inserted, on 24 March 2004, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 80(eb):inserted, on 1 December 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 80(eb): inserted, on 1 December 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 
 </details>
 
@@ -4940,7 +4971,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 #### 80A Powers and duties of aviation security officer relating to dangerous goods
 
-(1) Without limiting [section 80(a)](#DLM217494) and (ab), an aviation security officer may screen any person boarding an aircraft or any thing to be carried by an aircraft for the purpose of detecting dangerous goods.
+(1) Without limiting [section 80(a) and (ab)](#DLM217494), an aviation security officer may screen any person boarding an aircraft or any thing to be carried by an aircraft for the purpose of detecting dangerous goods.
 
 (2) If dangerous goods are detected and the aviation security officer has reasonable grounds to believe that they may not be lawfully carried on an aircraft, the aviation security officer may seize and detain the dangerous goods for the purpose of determining whether or not they may be lawfully carried on an aircraft.
 
@@ -4958,7 +4989,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 <details><summary>Amendment history</summary>
 
-- Section 80A: inserted,on 1 June 2002, by [section 20](../2002/15-civil-aviation-amendment-act-2002.md#DLM143170) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 80A: inserted, on 1 June 2002, by [section 20](../2002/15-civil-aviation-amendment-act-2002.md#DLM143170) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 
 </details>
 
@@ -4984,15 +5015,17 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 - (a) detain the item or substance until it is dealt with in accordance with paragraph (b) or (c); or
 - (b) dispose of or destroy the item or substance; or
-- (c) deliver the item or substance to a member of the police.
+- (c) deliver the item or substance to a constable.
 
-(6) If an aviation security officer delivers an item or substance to a member of the police under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
+(6) If an aviation security officer delivers an item or substance to a constable under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
 
 (7) Despite anything in this section, if the aviation security officer has reasonable grounds to believe that an item or substance poses an imminent risk to safety, the aviation security officer may destroy or otherwise dispose of the item or substance.
 
 <details><summary>Amendment history</summary>
 
 - Section 80B: inserted, on 26 September 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80B(5)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)of the Policing Act 2008 (2008 No 72).
+- Section 80B(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5012,7 +5045,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 (4) If the aviation security officer determines that there is no lawful authority or reasonable excuse for the item or substance to be carried into or remain in the security enhanced area, the aviation security officer—
 
 - (a) must—
-  - (i) detain the item or substance until it is delivered to a member of the police or, if the Director agrees, destroyed or otherwise disposed of; or
+  - (i) detain the item or substance until it is delivered to a constable or, if the Director agrees, destroyed or otherwise disposed of; or
   - (ii) deny entry into the security enhanced area to any person in possession of the item or substance; or
   - (iii) direct the person in possession of the item to leave the security enhanced area, with or without—
     - (A) the item or substance:
@@ -5026,6 +5059,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 <details><summary>Amendment history</summary>
 
 - Section 80C: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80C(4)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5069,7 +5103,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
   - (i) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; or
   - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
 
-(4) A person detained under subsection (3) must be delivered to a member of the police as soon as practicable.
+(4) A person detained under subsection (3) must be delivered to a constable as soon as practicable.
 
 (5) An aviation security officer, or any person assisting an aviation security officer, may use reasonable force, or any assistance that is reasonably necessary in the circumstances, to—
 
@@ -5082,6 +5116,7 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 <details><summary>Amendment history</summary>
 
 - Section 80E: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80E(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5089,26 +5124,30 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 #### 80F Searches of persons refusing consent to be searched
 
-(1) If a person refuses to consent to the screening or searching under [section 80C(1)](#DLM1136016), a member of the police may, without a warrant, search the person and any item, substance, or vehicle in the person's possession, and may detain the person for the purposes of the search, and may take possession of any item or substance found in the course of the search that is specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972, if the member of the police has reasonable grounds to suspect that—
+(1) If a person refuses to consent to the screening or searching under [section 80C(1)](#DLM1136016), a constable may, without a warrant, search the person and any item, substance, or vehicle in the person's possession, and may detain the person for the purposes of the search, and may take possession of any item or substance found in the course of the search that is specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972, if the constable has reasonable grounds to suspect that—
 
 - (a) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; and
 - (b) a search of the person refusing to consent, or any item, substance, or vehicle in the person's possession, is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
 
 (2) The refusal of a person to consent to the searching of his or her person, or any item, substance, or vehicle in the person's possession, does not of itself constitute reasonable grounds for suspecting that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed.
 
-(3) A member of the police exercising the power of search under subsection (1) must, before the search is conducted, and on any subsequent request,—
+(3) A constable exercising the power of search under subsection (1) must, before the search is conducted, and on any subsequent request,—
 
 - (a) provide evidence of his or her identity to the person to be searched; and
 - (b) inform the person to be searched that the search is authorised under this section; and
-- (c) if not in uniform, provide evidence, if asked, that he or she is a member of the police to the person to be searched.
+- (c) if not in uniform, provide evidence, if asked, that he or she is a constable to the person to be searched.
 
-(4) If a member of the police exercises the power of search under subsection (1), he or she must, within 3 days after the day on which he or she exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
+(4) If a constable exercises the power of search under subsection (1), he or she must, within 3 days after the day on which he or she exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
 
 2004 No 16 [s 55](../2004/16-maritime-security-act-2004.md#DLM241851)
 
 <details><summary>Amendment history</summary>
 
 - Section 80F: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80F(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80F(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80F(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80F(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5189,7 +5228,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 (1) Aviation security service providers (other than the Aviation Security Service) shall have such functions and duties as may be prescribed by rules made under this Act.
 
-(2) Such aviation security service providers shall designate employees to be aviation security officers; and every such officer shall have and may exercise, in relation to the aerodrome or navigation installation at which he or she is employed, all the powers of an aviation security officer under this Part of this Act, except the powers to arrest and detain any person.
+(2) Such aviation security service providers shall designate employees to be aviation security officers; and every such officer shall have and may exercise, in relation to the aerodrome or navigation installation at which he or she is employed, all the powers of an aviation security officer under this Part, except the powers to arrest and detain any person.
 
 <a id="DLM217803"></a>
 
@@ -5197,7 +5236,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 (1) The Minister may, by notice in the *Gazette*, designate any aerodrome or navigation installation as a security designated aerodrome or security designated navigation installation.
 
-(2) Any designation under subsection (1) of this section may at any time be revoked, in whole or in part, or amended by the Minister by notice in the *Gazette*.
+(2) Any designation under subsection (1) may at any time be revoked, in whole or in part, or amended by the Minister by notice in the *Gazette*.
 
 1964 No 68 s 21C; 1976 No 153 s 4
 
@@ -5205,15 +5244,22 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 #### 83 Right of access
 
-(1) Subject to subsections (2) and (3) of this section, an aviation security officer while on duty may at any time enter any security designated aerodrome or a security designated navigation installation, or any aircraft, building, or place in any part of a security designated aerodrome or security designated navigation installation, for the purpose of exercising and carrying out his or her powers, functions, and duties under this Act.
+(1) Subject to subsections (2) and (3), an aviation security officer while on duty may at any time enter any security designated aerodrome or a security designated navigation installation, or any aircraft, building, or place in any part of a security designated aerodrome or security designated navigation installation, for the purpose of exercising and carrying out his or her powers, functions, and duties under this Act.
 
-(2) Unless the aviation security officer is accompanied by an officer of the Police, the power of entry conferred by subsection (1) of this section shall be limited to peaceful and non-forceable entry.
+(2) Unless the aviation security officer is accompanied by a constable, the power of entry conferred by subsection (1) shall be limited to peaceful and non-forceable entry.
 
-(3) Where the Police have taken command of any situation at an aerodrome or navigation installation, the rights of aviation security officers to enter any part thereof or any aircraft, building, or place shall be subject to such limitations as the senior member of the Police present at the aerodrome or navigation installation specifies.
+(3) Where the Police have taken command of any situation at an aerodrome or navigation installation, the rights of aviation security officers to enter any part thereof or any aircraft, building, or place shall be subject to such limitations as the senior constable present at the aerodrome or navigation installation specifies.
 
-(4) Where an aircraft or vehicle is not being used for commercial purposes, subsection (1) of this section shall not apply unless the aviation security officer believes on reasonable grounds that there is in that vehicle or aircraft a person or thing likely to endanger the aerodrome or installation or any of its facilities or any person.
+(4) Where an aircraft or vehicle is not being used for commercial purposes, subsection (1) shall not apply unless the aviation security officer believes on reasonable grounds that there is in that vehicle or aircraft a person or thing likely to endanger the aerodrome or installation or any of its facilities or any person.
 
 1964 No 68 s 21D; 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 1 October 2008, pursuant to [section 116(a)(v)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 83(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM217805"></a>
 
@@ -5223,7 +5269,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 (1A) The Director may declare, by appropriate notification, that an area within a security area is a security enhanced area.
 
-(2) No person other than a member of the police on official duties or an aviation security officer on official duties may enter or remain in any security area or security enhanced area unless the person is—
+(2) No person other than a constable on official duties or an aviation security officer on official duties may enter or remain in any security area or security enhanced area unless the person is—
 
 - (a) wearing an airport identity card issued under the rules (or other identity document approved by the Director under the rules) and worn in accordance with the rules; and
 - (b) authorised by the Director or the airport manager or other person having control of the area.
@@ -5232,11 +5278,11 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 (4) Where a person who fails or refuses to provide an aviation security officer with satisfactory evidence of his or her name and address when requested by the aviation security officer, or where a person fails to satisfy the aviation security officer that he or she is authorised to be there, the aviation security officer may order that person to leave the security area or security enhanced area.
 
-(5) An aviation security officer, and any person whom he or she calls to his or her assistance, may use such force as may be reasonably necessary to remove from any security area or security enhanced area any person who fails or refuses forthwith to leave the security area or security enhanced area after having been ordered by an aviation security officer to do so under subsection (4) of this section.
+(5) An aviation security officer, and any person whom he or she calls to his or her assistance, may use such force as may be reasonably necessary to remove from any security area or security enhanced area any person who fails or refuses forthwith to leave the security area or security enhanced area after having been ordered by an aviation security officer to do so under subsection (4).
 
-(6) Any person who refuses to comply with subsection (3) or subsection (4) of this section and, after having been warned that he or she commits an offence, persists in its commission, may be detained by an aviation security officer and in that case he or she shall as soon as may be practicable be delivered to a member of the Police.
+(6) Any person who refuses to comply with subsection (3) or subsection (4) and, after having been warned that he or she commits an offence, persists in its commission, may be detained by an aviation security officer and in that case he or she shall as soon as may be practicable be delivered to a constable.
 
-(7) Despite subsection (2), a passenger embarking or disembarking directly through a gateway or thoroughfare in an airport approved for that purpose by the airport manager may pass through a security area or security enhanced area fanning part of the gateway or thoroughfare without an airport identity card.
+(7) Despite subsection (2), a passenger embarking or disembarking directly through a gateway or thoroughfare in an airport approved for that purpose by the airport manager may pass through a security area or security enhanced area forming part of the gateway or thoroughfare without an airport identity card.
 
 (8) Despite subsection (2), a person allowed under the rules may pass through a security area or security enhanced area without an airport identity card.
 
@@ -5249,9 +5295,11 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 - Section 84(1): amended, on 10 August 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 84(1A): inserted, on 18 January 2008, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(2): substituted, on 18 January 2008, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 84(3): amended, on 18 January 2008, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(4): amended, on 18 January 2008, by [section 15(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(5): amended, on 18 January 2008, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 84(7): substituted, on 18 January 2008, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84(8): added, on 18 January 2008, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
@@ -5286,7 +5334,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 (2) Any person called upon to do so by an aviation security officer is justified in assisting him or her in good faith to arrest any person.
 
-(3) An aviation security officer shall as soon as may be practicable deliver any person he or she arrests, and any item or substance he or she seizes, to a member of the Police.
+(3) An aviation security officer shall as soon as may be practicable deliver any person he or she arrests, and any item or substance he or she seizes, to a constable.
 
 (4) An aviation security officer may seize an item or substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against an enactment specified in subsection (1).
 
@@ -5300,6 +5348,7 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 - Section 85(1B): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1C): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1D): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 85(3): amended, on 26 September 2007, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(4): added, on 26 September 2007, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
@@ -5309,21 +5358,35 @@ Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM
 
 #### 86 Arrest of persons delivered to Police
 
-(1) A member of the Police shall accept delivery of a person whom an aviation security officer seeks to deliver to him or her under this Part of this Act if he or she has reasonable grounds to suspect that person of having done or omitted to do anything if that act or omission is an offence against [section 54](#DLM216973) of this Act or any enactment specified in [section 85(1)](#DLM217807) of this Act.
+(1) A constable shall accept delivery of a person whom an aviation security officer seeks to deliver to him or her under this Part if he or she has reasonable grounds to suspect that person of having done or omitted to do anything if that act or omission is an offence against [section 54](#DLM216973) or any enactment specified in [section 85(1)](#DLM217807).
 
-(2) A member of the Police who accepts delivery of a person under subsection (1) of this section may forthwith arrest that person.
+(2) A constable who accepts delivery of a person under subsection (1) may forthwith arrest that person.
 
-(3) An aviation security officer who detains any person in accordance with the provisions of [section 84(6)](#DLM217805) of this Act and delivers him or her to a member of the Police, and any person who at his or her request and in good faith assists an aviation security officer in doing so, is justified in so detaining and delivering that person and in using such force as may be reasonably necessary in doing so.
+(3) An aviation security officer who detains any person in accordance with the provisions of [section 84(6)](#DLM217805) and delivers him or her to a constable, and any person who at his or her request and in good faith assists an aviation security officer in doing so, is justified in so detaining and delivering that person and in using such force as may be reasonably necessary in doing so.
 
 1964 No 68 s 21G; 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 86(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM217809"></a>
 
 #### 87 Powers of Police
 
-Every sworn member of the Police shall have and may exercise all or any of the powers conferred on an aviation security officer under this Act or regulations or rules made under this Act
+Every constable shall have and may exercise all or any of the powers conferred on an aviation security officer under this Act or regulations or rules made under this Act
 
 1964 No 68 s 21H; 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 87: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM217810"></a>
 
@@ -5339,20 +5402,20 @@ Every sworn member of the Police shall have and may exercise all or any of the p
 
 #### 87A Interpretation
 
-In this Part of this Act,—
+In this Part,—
 
 **capacity**, in relation to a scheduled international air service, means—
 
 - (a) with respect to the transport of passengers, the number of seats provided per week on each route followed (expressed either as a number of seats or in terms of aircraft equivalents); and
-- (b) with respect to the transport of cargo, the amount of cargo space provided per week on each route followed (expressed in terms of cargo aircraft equivalents):
+- (b) with respect to the transport of cargo, the amount of cargo space provided per week on each route followed (expressed in terms of cargo aircraft equivalents)
 
 **foreign international airline** means an air transport enterprise of a country or territory other than New Zealand that is offering or operating a scheduled international air service or intends to offer or operate such a service
 
-**licensee** means the holder for the time being of a licence issued under this Part of this Act
+**licensee** means the holder for the time being of a licence issued under this Part
 
 **New Zealand international airline** means a New Zealand air transport enterprise that is offering or operating a scheduled international air service or intends to offer or operate such a service
 
-**scheduled international air service** means a series of flights performed by aircraft for the transport of passengers, cargo, or mail between New Zealand and one or more points in any other country or territory, where the flights are so regular or frequent as to constitute a systematic service, whether or not in accordance with a published timetable, and which are operated in such a manner that each flight is open to use by members of the public; and, in relation to a New Zealand international airline, includes a seventh freedom service.
+**scheduled international air service** means a series of flights performed by aircraft for the transport of passengers, cargo, or mail between New Zealand and 1 or more points in any other country or territory, where the flights are so regular or frequent as to constitute a systematic service, whether or not in accordance with a published timetable, and which are operated in such a manner that each flight is open to use by members of the public; and, in relation to a New Zealand international airline, includes a seventh freedom service
 
 **seventh freedom service** means a series of flights between 1 or more points in 1 country or territory other than New Zealand and 1 or more points in another country or territory other than New Zealand, if—
 
@@ -5364,7 +5427,7 @@ In this Part of this Act,—
 
 - Section 87A: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 87A **scheduled international air service**: amended, on 1 June 2002, by [section 22(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143173) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 87A **seventh freedom service**: inserted, on 1 June 2002, by [section 22(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143173) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 87A **seventh freedom service**: added, on 1 June 2002, by [section 22(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143173) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 
 </details>
 
@@ -5385,7 +5448,7 @@ No person shall carry on in New Zealand any scheduled international air service 
 
 #### 87C Application for licence
 
-(1) Every application for a licence under this Part of this Act shall be lodged with the Secretary.
+(1) Every application for a licence under this Part shall be lodged with the Secretary.
 
 (2) Every applicant for a licence shall, when making the application,—
 
@@ -5400,11 +5463,17 @@ No person shall carry on in New Zealand any scheduled international air service 
 
 ### Scheduled international air service licences for New Zealand international airlines
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
+</details>
+
 <a id="DLM217834"></a>
 
 #### 87D Minister to be licensing authority for New Zealand international airlines
 
-The Minister shall be the licensing authority to grant scheduled international air service licences to New Zealand international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part of this Act.
+The Minister shall be the licensing authority to grant scheduled international air service licences to New Zealand international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -5416,7 +5485,7 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 #### 87E Notice of application
 
-(1) Where an application for a scheduled international air service licence is lodged by a New Zealand international airline in accordance with [section 87C](#DLM217831) of this Act, the Secretary shall give notice in the *Gazette* that the application has been received.
+(1) Where an application for a scheduled international air service licence is lodged by a New Zealand international airline in accordance with [section 87C](#DLM217831), the Secretary shall give notice in the *Gazette* that the application has been received.
 
 (2) Every notice under this section shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations from any person relating to the application.
 
@@ -5439,7 +5508,7 @@ The Minister shall be the licensing authority to grant scheduled international a
 - (e) any written representations received by the Minister in relation to the application:
 - (f) such other matters as the Minister thinks fit.
 
-(2) If the granting of the licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a) of this section, the Minister shall refuse to grant the licence.
+(2) If the granting of the licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a), the Minister shall refuse to grant the licence.
 
 <details><summary>Amendment history</summary>
 
@@ -5451,11 +5520,11 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 #### 87G Scheduled international air service licence may be granted subject to conditions
 
-(1) The Minister, after giving consideration to the application in accordance with [section 87F](#DLM217838) of this Act, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Minister thinks fit.
+(1) The Minister, after giving consideration to the application in accordance with [section 87F](#DLM217838), may refuse it, or may grant it wholly or partly, and subject to such conditions as the Minister thinks fit.
 
 (2) The scheduled international air service licence shall be in such form as the Minister thinks fit.
 
-(3) Without prejudice to the generality of subsection (1) of this section, the Minister, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
+(3) Without prejudice to the generality of subsection (1), the Minister, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
 
 - (a) the countries or territories, or points within those countries or territories, that may be served and the route or routes that may be followed:
 - (b) the maximum capacity that may be provided:
@@ -5471,9 +5540,9 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 #### 87H Duration of scheduled international air service licence
 
-(1) Every scheduled international air service licence granted under [section 87G](#DLM217840) of this Act shall take effect from the date stated in the licence, and may be granted for such term as the Minister considers appropriate in the particular case.
+(1) Every scheduled international air service licence granted under [section 87G](#DLM217840) shall take effect from the date stated in the licence, and may be granted for such term as the Minister considers appropriate in the particular case.
 
-(2) Where an application is made under [section 87I](#DLM217844) of this Act for the renewal of a scheduled international air service licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Minister otherwise directs.
+(2) Where an application is made under [section 87I](#DLM217844) for the renewal of a scheduled international air service licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Minister otherwise directs.
 
 <details><summary>Amendment history</summary>
 
@@ -5485,17 +5554,17 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 #### 87I Renewal of scheduled international air service licence
 
-(1) The Minister may, from time to time, renew a scheduled international air service licence granted under [section 87G](#DLM217840) of this Act.
+(1) The Minister may, from time to time, renew a scheduled international air service licence granted under [section 87G](#DLM217840).
 
-(2) Every application for the renewal of a scheduled international air service licence granted under [section 87G](#DLM217840) of this Act shall be lodged with the Secretary not less than 3 months before the date on which the licence expires.
+(2) Every application for the renewal of a scheduled international air service licence granted under [section 87G](#DLM217840) shall be lodged with the Secretary not less than 3 months before the date on which the licence expires.
 
-(3) [Section 87C(2)](#DLM217831) of this Act shall apply to every application for the renewal of the licence as if it were an application for a new licence.
+(3) [Section 87C(2)](#DLM217831) shall apply to every application for the renewal of the licence as if it were an application for a new licence.
 
-(4) The Secretary shall give notice in the *Gazette* of the Minister's intention to consider exercising the power conferred on the Minister by subsection (1) of this section.
+(4) The Secretary shall give notice in the *Gazette* of the Minister's intention to consider exercising the power conferred on the Minister by subsection (1).
 
-(5) The notice given under subsection (4) of this section shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations from any person relating to the application.
+(5) The notice given under subsection (4) shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations from any person relating to the application.
 
-(6) No person shall be entitled as of right to a renewal of a scheduled international air service licence, and in considering any application for a renewal the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) of this Act as if the application were an application for a new licence.
+(6) No person shall be entitled as of right to a renewal of a scheduled international air service licence, and in considering any application for a renewal the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) as if the application were an application for a new licence.
 
 (7) The renewal of the licence shall take effect from the date of the expiry of the licence for which the renewal is granted, and may be for such term as the Minister considers appropriate in the particular case.
 
@@ -5509,9 +5578,9 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 #### 87J Variation of terms and conditions of scheduled international air service licence
 
-(1) The Minister, while a scheduled international air service licence granted under [section 87G](#DLM217840) of this Act is in force, may, of the Minister's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Minister's opinion are necessary or desirable in the public interest.
+(1) The Minister, while a scheduled international air service licence granted under [section 87G](#DLM217840) is in force, may, of the Minister's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Minister's opinion are necessary or desirable in the public interest.
 
-(2) Where the Minister, on the Minister's own motion, proposes to exercise the power conferred on the Minister by subsection (1) of this section, the Minister shall give the licensee not less than 21 clear days' notice in writing of the Minister's intention to exercise that power.
+(2) Where the Minister, on the Minister's own motion, proposes to exercise the power conferred on the Minister by subsection (1), the Minister shall give the licensee not less than 21 clear days' notice in writing of the Minister's intention to exercise that power.
 
 (3) Where any proposed variation involves—
 
@@ -5520,9 +5589,9 @@ The Minister shall be the licensing authority to grant scheduled international a
 
 pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give not less than 21 clear days' notice of the Minister's intention to consider exercising the power conferred on the Minister by this section.
 
-(4) The notice given under subsection (3) of this section shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations regarding the proposed variation.
+(4) The notice given under subsection (3) shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations regarding the proposed variation.
 
-(5) In considering any application referred to in subsection (3) of this section, the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) of this Act as if the application were an application for a new licence.
+(5) In considering any application referred to in subsection (3), the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) as if the application were an application for a new licence.
 
 (6) Where the Minister has varied the terms or conditions of any scheduled international air service licence under this section, the Minister shall give notice in the *Gazette* of the fact of, and the terms of, that variation.
 
@@ -5536,15 +5605,15 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87K Transfer of scheduled international air service licence
 
-(1) Any scheduled international air service licence granted under [section 87G](#DLM217840) of this Act may, subject to the provisions of this section, be transferred to any person.
+(1) Any scheduled international air service licence granted under [section 87G](#DLM217840) may, subject to the provisions of this section, be transferred to any person.
 
 (2) Every application for the transfer of a scheduled international air service licence shall be lodged with the Secretary not less than 3 months before the date of the proposed transfer.
 
 (3) The Secretary shall give notice in the *Gazette* of the Minister's intention to consider the application for the transfer of the licence.
 
-(4) The notice given under subsection (3) of this section shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations from any person relating to the application.
+(4) The notice given under subsection (3) shall specify a time, being not less than 21 clear days from the date of the notice, within which the Minister will receive written representations from any person relating to the application.
 
-(5) In considering the application for the transfer of the licence the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) of this Act as if the application were an application for a new licence.
+(5) In considering the application for the transfer of the licence the Minister shall take into account all the matters referred to in [section 87F](#DLM217838) as if the application were an application for a new licence.
 
 <details><summary>Amendment history</summary>
 
@@ -5564,9 +5633,9 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87L Secretary to be licensing authority for foreign international airlines
 
-(1) Subject to subsection (2) of this section, the Secretary shall be the licensing authority to grant scheduled international air service licences to foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part of this Act.
+(1) Subject to subsection (2), the Secretary shall be the licensing authority to grant scheduled international air service licences to foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part.
 
-(2) Where the applicant for a scheduled international air service licence is a foreign international airline of a country or territory with which New Zealand does not have an air service agreement or similar arrangement, the application shall be referred to the Minister for determination in accordance with [sections 87M to 87O](#DLM217853) of this Act as if the references in those sections to the Secretary were references to the Minister.
+(2) Where the applicant for a scheduled international air service licence is a foreign international airline of a country or territory with which New Zealand does not have an air service agreement or similar arrangement, the application shall be referred to the Minister for determination in accordance with [sections 87M to 87O](#DLM217853) as if the references in those sections to the Secretary were references to the Minister.
 
 <details><summary>Amendment history</summary>
 
@@ -5584,7 +5653,7 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 - (b) the safety and security requirements of the Director:
 - (c) such other matters as the Minister thinks fit and has determined in writing should be taken into account.
 
-(2) If the granting of the licence would be contrary to any agreement, arrangement, or convention referred to in subsection (1)(a) of this section, the Secretary shall refuse to grant the licence.
+(2) If the granting of the licence would be contrary to any agreement, arrangement, or convention referred to in subsection (1)(a), the Secretary shall refuse to grant the licence.
 
 <details><summary>Amendment history</summary>
 
@@ -5596,11 +5665,11 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87N Scheduled international air service licence may be granted subject to conditions
 
-(1) The Secretary, after giving consideration to the application in accordance with [section 87M](#DLM217853) of this Act, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
+(1) The Secretary, after giving consideration to the application in accordance with [section 87M](#DLM217853), may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
 
 (2) The scheduled international air service licence shall be in such form as the Secretary thinks fit.
 
-(3) Without prejudice to the generality of subsection (1) of this section, the Secretary, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
+(3) Without prejudice to the generality of subsection (1), the Secretary, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
 
 - (a) the countries or territories, or points within those countries or territories that may be served and the route or routes that may be followed:
 - (b) the maximum capacity that may be provided:
@@ -5618,9 +5687,9 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87O Duration of scheduled international air service licence
 
-(1) Every scheduled international air service licence granted under [section 87N](#DLM217855) of this Act shall take effect from the date stated in the licence, and may be granted for such term as the Secretary considers appropriate in the particular case or, if the Secretary thinks fit, for an indefinite term.
+(1) Every scheduled international air service licence granted under [section 87N](#DLM217855) shall take effect from the date stated in the licence, and may be granted for such term as the Secretary considers appropriate in the particular case or, if the Secretary thinks fit, for an indefinite term.
 
-(2) Where an application is made under [section 87P](#DLM217859) of this Act for the renewal of a scheduled international air service licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Secretary otherwise directs.
+(2) Where an application is made under [section 87P](#DLM217859) for the renewal of a scheduled international air service licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Secretary otherwise directs.
 
 <details><summary>Amendment history</summary>
 
@@ -5632,13 +5701,13 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87P Renewal of scheduled international air service licence
 
-(1) The Secretary may, from time to time, renew a scheduled international air service licence granted under [section 87N](#DLM217855) of this Act.
+(1) The Secretary may, from time to time, renew a scheduled international air service licence granted under [section 87N](#DLM217855).
 
-(2) Every application for the renewal of a scheduled international air service licence granted under [section 87N](#DLM217855) of this Act shall be lodged with the Secretary not less than 1 month before the date on which the licence expires.
+(2) Every application for the renewal of a scheduled international air service licence granted under [section 87N](#DLM217855) shall be lodged with the Secretary not less than 1 month before the date on which the licence expires.
 
-(3) [Section 87C(2)](#DLM217831) of this Act shall apply to every application for the renewal of the licence as if it were an application for a new licence.
+(3) [Section 87C(2)](#DLM217831) shall apply to every application for the renewal of the licence as if it were an application for a new licence.
 
-(4) No person shall be entitled as of right to a renewal of a scheduled international air service licence, and in considering any application for a renewal the Secretary shall take into account all the matters referred to in [section 87M](#DLM217853) of this Act as if the application were an application for a new licence.
+(4) No person shall be entitled as of right to a renewal of a scheduled international air service licence, and in considering any application for a renewal the Secretary shall take into account all the matters referred to in [section 87M](#DLM217853) as if the application were an application for a new licence.
 
 (5) The renewal of the licence shall take effect from the date of the expiry of the licence for which the renewal is granted and may be for such term as the Secretary considers appropriate in the particular case or, if the Secretary thinks fit, for an indefinite term.
 
@@ -5653,16 +5722,16 @@ pursuant to the licence, the Secretary shall, by notice in the *Gazette*, give n
 
 #### 87Q Variation of terms and conditions of scheduled international air service licence
 
-(1) The Secretary, while a scheduled international air service licence granted under [section 87N](#DLM217855) of this Act is in force, may, of the Secretary's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Secretary's opinion are necessary or desirable in the public interest.
+(1) The Secretary, while a scheduled international air service licence granted under [section 87N](#DLM217855) is in force, may, of the Secretary's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Secretary's opinion are necessary or desirable in the public interest.
 
-(2) Where the Secretary, on the Secretary's own motion, proposes to exercise the power conferred on the Secretary by subsection (1) of this section, the Secretary shall give the licensee not less than 21 clear days' notice in writing of the Secretary's intention to exercise that power.
+(2) Where the Secretary, on the Secretary's own motion, proposes to exercise the power conferred on the Secretary by subsection (1), the Secretary shall give the licensee not less than 21 clear days' notice in writing of the Secretary's intention to exercise that power.
 
-(3) Where any application under subsection (1) of this section seeks approval for—
+(3) Where any application under subsection (1) seeks approval for—
 
 - (a) a change or addition to the route or routes to be operated; or
 - (b) an increase in the capacity of the service to be provided—
 
-pursuant to the licence, the Secretary shall take into account all the matters referred to in [section 87M](#DLM217853) of this Act as if the application were an application for a new licence.
+pursuant to the licence, the Secretary shall take into account all the matters referred to in [section 87M](#DLM217853) as if the application were an application for a new licence.
 
 (4) Where the Secretary has varied the terms or conditions of any licence under this section, the Secretary shall give notice in the *Gazette* of the fact of, and the terms of, that variation.
 
@@ -5684,7 +5753,7 @@ pursuant to the licence, the Secretary shall take into account all the matters r
 
 #### 87R Minister may designate countries or territories for open aviation market licences
 
-The Minister may from time to time, by notice in the *Gazette*, designate any one or more countries or territories in respect of which—
+The Minister may from time to time, by notice in the *Gazette*, designate any 1 or more countries or territories in respect of which—
 
 - (a) scheduled international air services; and
 - (b) non-scheduled international flights engaged in the carriage of passengers, cargo, or mail for remuneration or hire—
@@ -5701,7 +5770,7 @@ may be carried on pursuant to and in conformity with an open aviation market lic
 
 #### 87S Secretary to be licensing authority for open aviation market licences
 
-The Secretary shall be the licensing authority to grant open aviation market licences to New Zealand international airlines and foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part of this Act.
+The Secretary shall be the licensing authority to grant open aviation market licences to New Zealand international airlines and foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -5719,7 +5788,7 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 - (b) the safety and security requirements of the Director:
 - (c) such other matters as the Minister thinks fit and has determined in writing should be taken into account.
 
-(2) If the granting of the open aviation market licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a) of this section, the Secretary shall refuse to grant the licence.
+(2) If the granting of the open aviation market licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a), the Secretary shall refuse to grant the licence.
 
 <details><summary>Amendment history</summary>
 
@@ -5731,9 +5800,9 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87U Open aviation market licence may be granted subject to conditions
 
-(1) The Secretary, after giving consideration to the application in accordance with [section 87T](#DLM217869) of this Act, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
+(1) The Secretary, after giving consideration to the application in accordance with [section 87T](#DLM217869), may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
 
-(2) Without prejudice to the generality of subsection (1) of this section, the Secretary, in granting any open aviation market licence, shall prescribe, in respect of any scheduled international air service and non-scheduled international flight carried on pursuant to the licence, the countries or territories that may be served.
+(2) Without prejudice to the generality of subsection (1), the Secretary, in granting any open aviation market licence, shall prescribe, in respect of any scheduled international air service and non-scheduled international flight carried on pursuant to the licence, the countries or territories that may be served.
 
 (3) The open aviation market licence shall be in such form as the Secretary thinks fit.
 
@@ -5749,9 +5818,9 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87V Duration of open aviation market licence
 
-(1) Every open aviation market licence granted under [section 87U](#DLM217871) of this Act shall take effect from the date stated in the licence, and may be granted for such term as the Secretary considers appropriate in the particular case or, in respect of a foreign international airline, if the Secretary thinks fit, for an indefinite term.
+(1) Every open aviation market licence granted under [section 87U](#DLM217871) shall take effect from the date stated in the licence, and may be granted for such term as the Secretary considers appropriate in the particular case or, in respect of a foreign international airline, if the Secretary thinks fit, for an indefinite term.
 
-(2) Where an application is made under [section 87W](#DLM217875) of this Act for the renewal of an open aviation market licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Secretary otherwise directs.
+(2) Where an application is made under [section 87W](#DLM217875) for the renewal of an open aviation market licence, the licence shall, where the application is not disposed of before the date of expiry of the licence, continue in force until the application is disposed of, unless the Secretary otherwise directs.
 
 <details><summary>Amendment history</summary>
 
@@ -5763,13 +5832,13 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87W Renewal of open aviation market licence
 
-(1) The Secretary may, from time to time, renew an open aviation market licence granted under [section 87U](#DLM217871) of this Act.
+(1) The Secretary may, from time to time, renew an open aviation market licence granted under [section 87U](#DLM217871).
 
-(2) Every application for the renewal of an open aviation market licence granted under [section 87U](#DLM217871) of this Act shall be lodged with the Secretary not less than 3 months before the date on which the licence expires.
+(2) Every application for the renewal of an open aviation market licence granted under [section 87U](#DLM217871) shall be lodged with the Secretary not less than 3 months before the date on which the licence expires.
 
-(3) [Section 87C(2)](#DLM217831) of this Act shall apply to every application for the renewal of an open aviation market licence as if it were an application for a new licence.
+(3) [Section 87C(2)](#DLM217831) shall apply to every application for the renewal of an open aviation market licence as if it were an application for a new licence.
 
-(4) No person shall be entitled as of right to a renewal of an open aviation market licence, and in considering any application for a renewal the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) of this Act as if the application were an application for a new licence.
+(4) No person shall be entitled as of right to a renewal of an open aviation market licence, and in considering any application for a renewal the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) as if the application were an application for a new licence.
 
 (5) The renewal of the open aviation market licence shall take effect from the date of expiry of the licence for which the renewal is granted and may be for such term as the Secretary considers appropriate in the particular case or, in respect of a foreign international airline, if the Secretary thinks fit, for an indefinite term.
 
@@ -5783,11 +5852,11 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87X Variation of terms and conditions of open aviation market licence
 
-(1) The Secretary, while an open aviation market licence granted under [section 87U](#DLM217871) of this Act is in force, may, of the Secretary's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Secretary's opinion are necessary or desirable in the public interest.
+(1) The Secretary, while an open aviation market licence granted under [section 87U](#DLM217871) is in force, may, of the Secretary's own motion or on the application of the licensee, amend or revoke any of the terms and conditions of the licence or add any new terms or conditions that in the Secretary's opinion are necessary or desirable in the public interest.
 
-(2) Where the Secretary, on the Secretary's own motion, proposes to exercise the power conferred on the Secretary by subsection (1) of this section, the Secretary shall give the licensee not less than 21 clear days' notice in writing of the Secretary's intention to exercise that power.
+(2) Where the Secretary, on the Secretary's own motion, proposes to exercise the power conferred on the Secretary by subsection (1), the Secretary shall give the licensee not less than 21 clear days' notice in writing of the Secretary's intention to exercise that power.
 
-(3) Where any application under subsection (1) of this section seeks approval for a change or addition to the country or countries, or territory or territories, to be served pursuant to the open market aviation licence, the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) of this Act as if the application were an application for a new licence.
+(3) Where any application under subsection (1) seeks approval for a change or addition to the country or countries, or territory or territories, to be served pursuant to the open market aviation licence, the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) as if the application were an application for a new licence.
 
 (4) Where the Secretary has varied the terms or conditions of an open aviation market licence under this section, the Secretary shall give notice in the *Gazette* of the fact of, and the terms of, that variation.
 
@@ -5801,11 +5870,11 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87Y Transfer of open aviation market licence
 
-(1) Any open aviation market licence granted to a New Zealand international airline under [section 87U](#DLM217871) of this Act may, subject to the provisions of this section, be transferred to any other New Zealand international airline.
+(1) Any open aviation market licence granted to a New Zealand international airline under [section 87U](#DLM217871) may, subject to the provisions of this section, be transferred to any other New Zealand international airline.
 
 (2) Every application for the transfer of an open aviation market licence shall be lodged with the Secretary not less than 3 months before the date of the proposed transfer.
 
-(3) In considering the application for the transfer of the licence the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) of this Act as if the application were an application for a new licence.
+(3) In considering the application for the transfer of the licence the Secretary shall take into account all the matters referred to in [section 87T](#DLM217869) as if the application were an application for a new licence.
 
 (4) Where the Secretary transfers any open aviation market licence under this section, the Secretary shall give notice in the *Gazette* that the licence has been transferred.
 
@@ -5819,7 +5888,7 @@ The Secretary shall be the licensing authority to grant open aviation market lic
 
 #### 87Z Holder of open aviation market licence may operate non-scheduled international flights without authorisation under section 87ZE
 
-The holder of an open aviation market licence under this Part of this Act shall be entitled to carry on, to or from the countries or territories that may be served pursuant to the licence as prescribed under [section 87U(2)](#DLM217871) of this Act, non-scheduled international flights engaged in the carriage of passengers, cargo, or mail for remuneration or hire without authorisation under [section 87ZE](#DLM217894) of this Act.
+The holder of an open aviation market licence under this Part shall be entitled to carry on, to or from the countries or territories that may be served pursuant to the licence as prescribed under [section 87U(2)](#DLM217871), non-scheduled international flights engaged in the carriage of passengers, cargo, or mail for remuneration or hire without authorisation under [section 87ZE](#DLM217894).
 
 <details><summary>Amendment history</summary>
 
@@ -5871,7 +5940,7 @@ Every person carrying on a scheduled international air service or non-scheduled 
 
 #### 87ZC Suspension of licences
 
-Where the Minister is satisfied that a licensee has wilfully committed a breach of any of the conditions of a licence granted under this Part of this Act, the Minister may suspend the licence for such period as the Minister thinks fit.
+Where the Minister is satisfied that a licensee has wilfully committed a breach of any of the conditions of a licence granted under this Part, the Minister may suspend the licence for such period as the Minister thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -5883,13 +5952,13 @@ Where the Minister is satisfied that a licensee has wilfully committed a breach 
 
 #### 87ZD Revocation of licences
 
-The Minister may revoke a licence granted under this Part of this Act if—
+The Minister may revoke a licence granted under this Part if—
 
 - (a) the service authorised by the licence is not commenced on the date specified in the licence; or
 - (b) the Minister is satisfied that the service authorised by the licence is not being carried on in conformity with the terms and conditions of the licence; or
 - (c) the service authorised by the licence has been terminated; or
 - (d) the licence has been granted under or in accordance with any convention, agreement, or arrangement between the Government of New Zealand and the Government of any other country (whether or not any other Government is also a party thereof) and that convention, agreement, or arrangement has been terminated or has ceased to bind the Government of New Zealand or the Government of that other country; or
-- (e) the licence has been granted under or in accordance with any such convention, agreement, or arrangement referred to in paragraph (d) of this section and circumstances have occurred or any condition has been fulfilled whereby the Minister, or the Government of New Zealand, has become entitled under or in accordance with the convention, agreement, or arrangement, to revoke the licence.
+- (e) the licence has been granted under or in accordance with any such convention, agreement, or arrangement referred to in paragraph (d) and circumstances have occurred or any condition has been fulfilled whereby the Minister, or the Government of New Zealand, has become entitled under or in accordance with the convention, agreement, or arrangement, to revoke the licence.
 
 <details><summary>Amendment history</summary>
 
@@ -5909,13 +5978,13 @@ The Minister may revoke a licence granted under this Part of this Act if—
 
 #### 87ZE Commercial non-scheduled international flights not to be operated except as authorised by Secretary
 
-(1) Subject to [section 87Z](#DLM217881) of this Act, no person shall operate a non-scheduled international flight engaged in the carriage of passengers, cargo, or mail for remuneration or hire between New Zealand and one or more points in any other country or territory, except as authorised by the Secretary and in accordance with such conditions as the Secretary may impose in accordance with guidelines specified by the Minister in accordance with subsection (2) of this section.
+(1) Subject to [section 87Z](#DLM217881), no person shall operate a non-scheduled international flight engaged in the carriage of passengers, cargo, or mail for remuneration or hire between New Zealand and 1 or more points in any other country or territory, except as authorised by the Secretary and in accordance with such conditions as the Secretary may impose in accordance with guidelines specified by the Minister in accordance with subsection (2).
 
-(2) For the purposes of this section, the Minister may issue guidelines to the Secretary for the regulation of flights described in subsection (1) of this section.
+(2) For the purposes of this section, the Minister may issue guidelines to the Secretary for the regulation of flights described in subsection (1).
 
-(3) The Minister may from time to time review and amend the guidelines referred to in subsection (2) of this section.
+(3) The Minister may from time to time review and amend the guidelines referred to in subsection (2).
 
-(4) The Secretary shall, when requested by any person, make a copy of the guidelines issued in accordance with subsection (2) of this section available to that person.
+(4) The Secretary shall, when requested by any person, make a copy of the guidelines issued in accordance with subsection (2) available to that person.
 
 <details><summary>Amendment history</summary>
 
@@ -5933,9 +6002,9 @@ The Minister may revoke a licence granted under this Part of this Act if—
 
 <a id="DLM217897"></a>
 
-#### 87ZF Provisions of this Part of this Act in addition to requirements of regulations and rules
+#### 87ZF Provisions of this Part in addition to requirements of regulations and rules
 
-No aircraft being used in connection with any scheduled international air service pursuant to a licence granted under this Part of this Act or a non-scheduled international flight shall, by virtue of its being used in connection with that service or flight, be exempt from the operation of any regulation or rules made under this Act.
+No aircraft being used in connection with any scheduled international air service pursuant to a licence granted under this Part or a non-scheduled international flight shall, by virtue of its being used in connection with that service or flight, be exempt from the operation of any regulation or rules made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5947,7 +6016,7 @@ No aircraft being used in connection with any scheduled international air servic
 
 #### 87ZG This Part not in force in Tokelau
 
-Except as may be provided in regulations made under [section 4](../1948/24-tokelau-islands-act-1948.md#DLM248025) of the Tokelau Act 1948, this Part of this Act shall not be in force in Tokelau.
+Except as may be provided in regulations made under [section 4](../1948/24-tokelau-islands-act-1948.md#DLM248025) of the Tokelau Act 1948, this Part shall not be in force in Tokelau.
 
 <details><summary>Amendment history</summary>
 
@@ -5963,22 +6032,22 @@ Except as may be provided in regulations made under [section 4](../1948/24-tokel
 
 #### 88 Authorisation of contracts, arrangements, and understandings relating to international carriage by air
 
-(1) In this section and in [sections 89 to 91](#DLM218011) of this Act, unless the context otherwise requires,—
+(1) In this section and in [sections 89 to 91](#DLM218011), unless the context otherwise requires,—
 
-**capacity** means a statement, expressed to apply to one or more specified airlines, or to all airlines other than one or more specified airlines, or to all airlines, specifying the number of flights to be undertaken between specified points in a period or successive periods by the airline or airlines, whether or not by reference to specified classes of aircraft or the number of seats or volume of cargo space to be provided
+**capacity** means a statement, expressed to apply to 1 or more specified airlines, or to all airlines other than 1 or more specified airlines, or to all airlines, specifying the number of flights to be undertaken between specified points in a period or successive periods by the airline or airlines, whether or not by reference to specified classes of aircraft or the number of seats or volume of cargo space to be provided
 
-**commission regime** means a statement, expressed to apply to any specified international carriage by air, specifying the rates and bases of calculation of agency commissions (including any benefit, whether in monetary form or otherwise, supplied to an agent) to be allowed, charged, disbursed, given, offered, paid, provided, or retained, in relation to the international carriage by air to which it is expressed to apply, and the circumstances and conditions under and subject to which any such commission is to be allowed, charged, disbursed, given, offered, paid, provided, or retained; and different rates, bases, circumstances, and conditions may be specified in respect of all or any of the following
+**commission regime** means a statement, expressed to apply to any specified international carriage by air, specifying the rates and bases of calculation of agency commissions (including any benefit, whether in monetary form or otherwise, supplied to an agent) to be allowed, charged, disbursed, given, offered, paid, provided, or retained, in relation to the international carriage by air to which it is expressed to apply, and the circumstances and conditions under and subject to which any such commission is to be allowed, charged, disbursed, given, offered, paid, provided, or retained; and different rates, bases, circumstances, and conditions may be specified in respect of all or any of the following:
 
 - (a) international carriage by air provided by different airlines:
 - (b) international carriage by air arranged by persons of different classes:
-- (c) international carriage by air provided for persons of different classes:
+- (c) international carriage by air provided for persons of different classes
 
 **international carriage by air** means the carriage by air of persons, baggage, or cargo—
 
 - (a) between New Zealand and any place outside New Zealand; or
-- (b) where that carriage is purchased, sold, or arranged in New Zealand, between places outside New Zealand:
+- (b) where that carriage is purchased, sold, or arranged in New Zealand, between places outside New Zealand
 
-**tariff** means a statement, expressed to apply to one or more specified airlines, or to all airlines other than one or more specified airlines, or to all airlines, specifying—
+**tariff** means a statement, expressed to apply to 1 or more specified airlines, or to all airlines other than 1 or more specified airlines, or to all airlines, specifying—
 
 - (a) the fares, rates, and charges applicable to international carriage by air between specified points (whether direct or indirect, and whether or not including any stopovers) that may at any time be provided by the airlines to which it is expressed to apply; and
 - (b) any conditions subject to which any such fares, rates, and charges, or any of them, are to apply to international carriage by air between those points; and
@@ -5986,18 +6055,18 @@ Except as may be provided in regulations made under [section 4](../1948/24-tokel
 
 (2) The Minister may from time to time specifically authorise all or any provisions of a contract, arrangement, or understanding made between 2 or more persons in respect of international carriage by air and related to such carriage so far as the provisions relate, whether directly or indirectly, to the fixing of tariffs, the application of tariffs, or the fixing of capacity, or any combination thereof.
 
-(3) In considering whether to grant authorisation under subsection (2) of this section, the Minister shall ensure that the granting of such authorisation will not prejudice compliance with any relevant international convention, agreement, or arrangement to which the Government of New Zealand is a party.
+(3) In considering whether to grant authorisation under subsection (2), the Minister shall ensure that the granting of such authorisation will not prejudice compliance with any relevant international convention, agreement, or arrangement to which the Government of New Zealand is a party.
 
-(4) Subject to subsection (5) of this section, authorisation shall not be given under this section to any provision of any contract, arrangement, or understanding that—
+(4) Subject to subsection (5), authorisation shall not be given under this section to any provision of any contract, arrangement, or understanding that—
 
 - (a) provides that any party to it may directly or indirectly enforce it through any form of action by way of fines or market pressures against any person, whether or not that person is a party to the contract, arrangement, or understanding; or
-- (b) has the purpose or effect of breaching the terms of a commission regime issued under [section 89](#DLM218011) of this Act; or
+- (b) has the purpose or effect of breaching the terms of a commission regime issued under [section 89](#DLM218011); or
 - (c) unjustifiably discriminates between consumers of international air services in the access they have to competitive tariffs; or
 - (d) so far as it relates to tariffs, has the effect of excluding any supplier of international carriage by air from participating in the market to which it relates; or
-- (e) has the purpose or effect of preventing any party from seeking approval, in terms of [section 90](#DLM218012) of this Act, for the purpose of selling international carriage by air at any other tariff so approved; or
+- (e) has the purpose or effect of preventing any party from seeking approval, in terms of [section 90](#DLM218012), for the purpose of selling international carriage by air at any other tariff so approved; or
 - (f) prevents any party from withdrawing without penalty on reasonable notice from the contract, arrangement, or understanding.
 
-(5) Notwithstanding the provisions of subsection (4) of this section, the Minister may authorise any provision of any contract, arrangement, or understanding under this section if the Minister believes that to decline authorisation would have an undesirable effect on international comity between New Zealand and any other State.
+(5) Notwithstanding the provisions of subsection (4), the Minister may authorise any provision of any contract, arrangement, or understanding under this section if the Minister believes that to decline authorisation would have an undesirable effect on international comity between New Zealand and any other State.
 
 (6) If the Minister declines to authorise any provision of any contract, arrangement, or understanding under this section, the Minister shall give notice in the *Gazette* that authorisation has been declined.
 
@@ -6036,10 +6105,10 @@ and shall ensure that the granting of such authorisation will not prejudice comp
 
 (1) Nothing in [sections 27 to 29](../1986/5-commerce-act-1986.md#DLM88263) of the Commerce Act 1986 shall apply to or in respect of—
 
-- (a) the negotiation or conclusion of any contract, arrangement, or understanding so far as it contains a provision relating to international carriage by air, so long as that provision is not given effect to before its authorisation under [section 88](#DLM218002) of this Act; or
-- (b) any provision of a contract, arrangement, or understanding relating to international carriage by air so long as it is not given effect to before its authorisation under [section 88](#DLM218002) of this Act.
+- (a) the negotiation or conclusion of any contract, arrangement, or understanding so far as it contains a provision relating to international carriage by air, so long as that provision is not given effect to before its authorisation under [section 88](#DLM218002); or
+- (b) any provision of a contract, arrangement, or understanding relating to international carriage by air so long as it is not given effect to before its authorisation under [section 88](#DLM218002).
 
-(2) Every authorisation by the Minister under [section 88](#DLM218002) or [section 90](#DLM218012) of this Act and every issue or amendment of a commission regime under [section 89](#DLM218011) of this Act is hereby declared to be a specific authorisation by an enactment for the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986.
+(2) Every authorisation by the Minister under [section 88](#DLM218002) or [section 90](#DLM218012) and every issue or amendment of a commission regime under [section 89](#DLM218011) is hereby declared to be a specific authorisation by an enactment for the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986.
 
 1964 No 68 s 29D; 1987 No 12 s 2(1)
 
@@ -6063,10 +6132,10 @@ In this Part, unless the context otherwise requires,—
 
 **Additional Protocol No 2** means Additional Protocol No 2 to amend the Warsaw Convention and the Hague Protocol which was opened for signature at Montreal on 25 September 1975
 
-**the amended Convention** means the Convention, the English text of which is set out in [Schedule 4](#DLM219171), being the Warsaw Convention as amended by the following protocols
+**the amended Convention** means the Convention, the English text of which is set out in [Schedule 4](#DLM219171), being the Warsaw Convention as amended by the following protocols:
 
 - (a) the Hague Protocol:
-- (b) Additional Protocols Nos 1 and 2, and Protocol No 4:
+- (b) Additional Protocols Nos 1 and 2, and Protocol No 4
 
 **court**, in relation to an arbitration allowed by the Montreal Convention, the amended Convention, or the Guadalajara Convention, includes an arbitrator
 
@@ -6074,7 +6143,7 @@ In this Part, unless the context otherwise requires,—
 
 **the Hague Protocol** means the Protocol opened for signature at the Hague on 28 September 1955
 
-**High Contracting Party** has the same meaning as in [Article 40A](#DLM219328) of the amended Convention
+**High Contracting Party** has the same meaning as in Article 40A of the amended Convention
 
 **Montreal Convention** means the Convention, the English text of which is set out in [Schedule 6](#DLM219632), for the unification of certain rules for international carriage by air done at Montreal on 28 May 1999
 
@@ -6116,9 +6185,9 @@ In this Part, references to the amended Convention or to any Article of that Con
 
 (3) The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention apply in New Zealand in accordance with subsection (1), irrespective of the nationality of the aircraft performing that carriage.
 
-(4) The provisions of the amended Convention and the Guadalajara Convention apply in New Zealand subject to the provisions of the Montreal Convention, this Part.
+(4) The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention apply in New Zealand subject to the provisions of this Part.
 
-(5) Each version of [Article 22](#DLM219302) of the amended Convention set out in Schedule 4 applies in the circumstances outlined in the heading of that version.
+(5) Each version of Article 22 of the amended Convention set out in Schedule 4 applies in the circumstances outlined in the heading of that version.
 
 1967 No 151 s 7(1)
 
@@ -6165,7 +6234,7 @@ In this Part, references to the amended Convention or to any Article of that Con
 
 #### 91E Fatal accidents
 
-References in [section 4](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265858) of the Deaths by Accidents Compensation Act 1952 to a wrongful act, neglect, or default, include references to any occurrence which gives rise to a liability under [Article 17(1)](#DLM219664) of the Montreal Convention or [Article 17](#DLM219197) of the amended Convention.
+References in [section 4](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265858) of the Deaths by Accidents Compensation Act 1952 to a wrongful act, neglect, or default, include references to any occurrence which gives rise to a liability under Article 17(1) of the Montreal Convention or Article 17 of the amended Convention.
 
 1967 No 151 s 9
 
@@ -6180,7 +6249,7 @@ References in [section 4](../1952/35-deaths-by-accidents-compensation-act-1952.m
 
 #### 91F Contributory negligence
 
-For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Article 21](#DLM219301) of the amended Convention, the provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-negligence-act-1947.md#DLM242491) are the provisions of the law of New Zealand under which a court may exonerate the carrier wholly or partly from the carrier's liability.
+For the purposes of Article 20 of the Montreal Convention or Article 21 of the amended Convention, the provisions of the Contributory Negligence Act 1947 are the provisions of the law of New Zealand under which a court may exonerate the carrier wholly or partly from the carrier's liability.
 
 1967 No 151 s 12
 
@@ -6195,24 +6264,24 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 #### 91G Limitation of liability
 
-(1) The limitations on liability referred to in [Articles 21](#DLM219668) and [22](#DLM219669) of the Montreal Convention or in [Article 22](#DLM219303) of the amended Convention apply whatever the nature of the proceedings by which liability may be enforced and, in particular,—
+(1) The limitations on liability referred to in Articles 21 and 22 of the Montreal Convention or in Article 22 of the amended Convention apply whatever the nature of the proceedings by which liability may be enforced and, in particular,—
 
 - (a) those limitations apply where proceedings are brought by a tortfeasor to obtain contribution from another tortfeasor if the tortfeasor from whom contribution is sought is the carrier or a servant or agent of the carrier; and
-- (b) the limitation for each passenger referred to in [Article 21](#DLM219668) of the Montreal Convention or in paragraph (1) of Article 22 of the amended Convention applies to the aggregate liability of the carrier in all proceedings which may be brought against the carrier under the law of New Zealand, together with any proceedings brought against the carrier outside New Zealand.
+- (b) the limitation for each passenger referred to in Article 21 of the Montreal Convention or in paragraph (1) of Article 22 of the amended Convention applies to the aggregate liability of the carrier in all proceedings which may be brought against the carrier under the law of New Zealand, together with any proceedings brought against the carrier outside New Zealand.
 
-(2) A court before which proceedings are brought to enforce a liability which is limited by [Article 21](#DLM219668) or [Article 22](#DLM219669) of the Montreal Convention or [Article 22](#DLM219303) of the amended Convention may at any stage of the proceedings make any order that appears to the Court to be just and equitable, in view of—
+(2) A court before which proceedings are brought to enforce a liability which is limited by Article 21 or Article 22 of the Montreal Convention or Article 22 of the amended Convention may at any stage of the proceedings make any order that appears to the court to be just and equitable, in view of—
 
-- (a) the provisions of [Article 21](#DLM219668) or [Article 22](#DLM219669) of the Montreal Convention or [Article 22](#DLM219303) of the amended Convention; and
+- (a) the provisions of Article 21 or Article 22 of the Montreal Convention or Article 22 of the amended Convention; and
 - (b) any other proceedings which have been, or are likely to be, commenced in New Zealand or elsewhere to enforce the liability in whole or in part.
 
-(3) A court before which proceedings are brought to enforce a liability that is limited by [Article 21](#DLM219668) or [Article 22](#DLM219669) of the Montreal Convention or [Article 22](#DLM219302) of the amended Convention has jurisdiction, where the liability is, or may be, partly enforceable in other proceedings in New Zealand or elsewhere, to—
+(3) A court before which proceedings are brought to enforce a liability that is limited by Article 21 or Article 22 of the Montreal Convention or Article 22 of the amended Convention has jurisdiction, where the liability is, or may be, partly enforceable in other proceedings in New Zealand or elsewhere, to—
 
 - (a) award an amount less than the court would have awarded if the limitation applied solely to the proceedings before the court; or
 - (b) make any part of its award conditional on the result of any other proceedings.
 
 (4) The provisions of subsection (3) do not limit the powers conferred on a court by subsection (2).
 
-(5) Unless the context otherwise requires, references in this section to [Article 22](#DLM219302) of the amended Convention are, subject to any necessary modifications, to be read as references to that Article as applied or supplemented by [Article 25A](#DLM219308) of the amended Convention and [Articles V](#DLM219373) and [VI](#DLM219374) of the Guadalajara Convention.
+(5) Unless the context otherwise requires, references in this section to Article 22 of the amended Convention are, subject to any necessary modifications, to be read as references to that Article as applied or supplemented by Article 25A of the amended Convention and Articles V and VI of the Guadalajara Convention.
 
 1967 No 151 s 10(1), (2), (3), (5)
 
@@ -6224,10 +6293,10 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 - Section 91G(1)(b): amended, on 4 November 2003, by [section 29(2)(b)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91G(2): amended, on 1 December 2004, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 91G(2): amended, on 4 November 2003, by [section 29(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91G(2)(a): amended, on 1 December 2004, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 91G(2)(a): amended, on 4 November 2003, by [section 29(4)(a)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91G(2)(a): amended, on 4 November 2003, by [section 29(4)(b)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91G(3): substituted, on 1 December 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 91G(3): amended, on 4 November 2003, by [section 29(5)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91G(5): amended, on 4 November 2003, by [section 29(6)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143186) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 
 </details>
@@ -6236,7 +6305,7 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 #### 91H Value of special drawing right
 
-(1) For the purposes of [Article 23](#DLM219670) of the Montreal Convention or [Article 22](#DLM219303) of the amended Convention, the value of 1 special drawing right must be treated as equal to such a sum in New Zealand currency as is fixed by the International Monetary Fund as being the equivalent of 1 special drawing right for—
+(1) For the purposes of Article 23 of the Montreal Convention or Article 22 of the amended Convention, the value of 1 special drawing right must be treated as equal to such a sum in New Zealand currency as is fixed by the International Monetary Fund as being the equivalent of 1 special drawing right for—
 
 - (a) the date of judgment; or
 - (b) any other relevant date; or
@@ -6249,7 +6318,7 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 (3) Any certificate given under subsection (2) must be received in evidence in any proceedings and, in the absence of proof to the contrary, is sufficient evidence of the value of 1 special drawing right in terms of the New Zealand currency for the purposes of subsection (1).
 
-(4) Unless the context otherwise requires, references in this section to [Article 22](#DLM219303) of the amended Convention are, subject to any necessary modifications, to be read as references to that Article as applied or supplemented by [Article 25A](#DLM219308) of the amended Convention and [Articles V](#DLM219373) and [VI](#DLM219374) of the Guadalajara Convention.
+(4) Unless the context otherwise requires, references in this section to Article 22 of the amended Convention are, subject to any necessary modifications, to be read as references to that Article as applied or supplemented by Article 25A of the amended Convention and Articles V and VI of the Guadalajara Convention.
 
 1967 No 151 s 10(4), (4A), (5); 1990 No 102 s 4
 
@@ -6273,11 +6342,19 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 - (b) the date the aircraft ought to have arrived:
 - (c) the date carriage stopped.
 
-(3) Neither [Article 35](#DLM219682) of the Montreal Convention nor [Article 29](#DLM219312) of the amended Convention applies to any proceedings for contribution between tortfeasors.
+(3) Neither Article 35 of the Montreal Convention nor Article 29 of the amended Convention applies to any proceedings for contribution between tortfeasors.
 
-(4) Despite subsection (3), no action may be brought by a tortfeasor to obtain a contribution from a carrier in respect of a tort to which [Article 35](#DLM219682) of the Montreal Convention or [Article 29](#DLM219312) of the amended Convention applies after the expiration of 2 years from the time when judgment is obtained against the person seeking to obtain the contribution.
+(4) Despite subsection (3), no action may be brought by a tortfeasor to obtain a contribution from a carrier in respect of a tort to which Article 35 of the Montreal Convention or Article 29 of the amended Convention applies after the expiration of 2 years from the time when judgment is obtained against the person seeking to obtain the contribution.
 
-(5) Subsections (1) to (4) and the provisions of [Article 35](#DLM219682) of the Montreal Convention and [Article 29](#DLM219312) of the amended Convention have effect as if references in those provisions to an action included references to an arbitration, and Article 21 of [Schedule 1](../1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996 and [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) to (4) of the Limitation Act 1950 (which determine the time at which an arbitration is deemed to have commenced) apply for the purposes of this subsection.
+(5) Subsections (1) to (4) and the provisions of Article 35 of the Montreal Convention and Article 29 of the amended Convention have effect as if references in those provisions to an action included references to an arbitration.
+
+(6) Subsections (7) and (8) (which determine the time at which an arbitration is deemed to have commenced) apply for the purposes of subsection (5).
+
+(7) An arbitration (whether under an enactment or under an arbitration agreement) must be treated as being commenced in the same manner as provided in Article 21 of [Schedule 1](../1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996.
+
+(8) If the High Court orders that an award be set aside, it may also order that the period between the commencement of the arbitration and the date of the setting aside order must be excluded in computing the time prescribed by this section for the commencement of civil proceedings (including arbitration) with respect to the dispute referred.
+
+(9) Subsections (6) to (8) do not limit or affect [section 39](../2010/110-limitation-act-2010.md#DLM2033251) of the Limitation Act 2010.
 
 1967 No 151 s 11
 
@@ -6286,7 +6363,11 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 - Section 91I: inserted, on 1 December 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) of the Civil Aviation Amendment Act 1999 (1999 No 70).
 - Section 91I(3): substituted, on 4 November 2003, by [section 31(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143190) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91I(4): amended, on 4 November 2003, by [section 31(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143190) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91I(5): amended, on 4 November 2003, by [section 31(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143190) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91I(5): substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 91I(6): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 91I(7): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 91I(8): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 91I(9): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
 
@@ -6294,11 +6375,11 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 #### 91J Actions against High Contracting Parties
 
-(1) Every High Contracting Party to the amended Convention is to be regarded as having submitted to the jurisdiction of the Court in the circumstances described in subsection (2).
+(1) Every High Contracting Party to the amended Convention is to be regarded as having submitted to the jurisdiction of the court in the circumstances described in subsection (2).
 
-(2) Subsection (1) applies where any action is brought in a court in New Zealand by a High Contracting Party in accordance with the provisions of [Article 28](#DLM219311) of the amended Convention or [Article VIII](#DLM219376) of the Guadalajara Convention to enforce a claim in respect of carriage undertaken by that Party.
+(2) Subsection (1) applies where any action is brought in a court in New Zealand by a High Contracting Party in accordance with the provisions of Article 28 of the amended Convention or Article VIII of the Guadalajara Convention to enforce a claim in respect of carriage undertaken by that Party.
 
-(3) Rules of Court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
+(3) Rules of court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
 
 (4) Nothing in this section authorises the issue of execution against the property of any High Contracting Party.
 
@@ -6318,9 +6399,9 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 (1) Every Party to the Montreal Convention is to be regarded as having submitted to the jurisdiction of the court in the circumstances described in subsection (2).
 
-(2) Subsection (1) applies if any action is brought in a court in New Zealand by a Party to the Montreal Convention in accordance with [Article 46](#DLM219694) of the Montreal Convention to enforce a claim in respect of carriage undertaken by that Party.
+(2) Subsection (1) applies if any action is brought in a court in New Zealand by a Party to the Montreal Convention in accordance with Article 46 of the Montreal Convention to enforce a claim in respect of carriage undertaken by that Party.
 
-(3) Rules of Court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
+(3) Rules of court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
 
 (4) Nothing in this section authorises the issue of execution against the property of any Party to the Montreal Convention.
 
@@ -6354,7 +6435,7 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 (4) An Order in Council under this section certifying who are the High Contracting Parties to the amended Convention or the Parties to the Guadalajara Convention or the Parties to the Hague Protocol or the Parties to Additional Protocol No 1 or No 2 or to Protocol No 4 or the High Contracting Parties to the Warsaw Convention or the Parties to the Montreal Convention, must specify the date on and from which any such Party became or ceased to be a Party.
 
-1967 No 151 s 8(1), (3) , (4), (5)
+1967 No 151 s 8(1), (3), (4), (5)
 
 <details><summary>Amendment history</summary>
 
@@ -6400,6 +6481,12 @@ For the purposes of [Article 20](#DLM219667) of the Montreal Convention or [Arti
 
 ### Transitional provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) of the Civil Aviation Amendment Act 1999 (1999 No 70).
+
+</details>
+
 <a id="DLM218094"></a>
 
 #### 91N Occurrences before commencement of this Part
@@ -6424,12 +6511,12 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 
 (3) Despite subsection (2), if the Guadalajara Convention applies to carriage by air where that subsection applies, the applicable law includes the provisions of that Convention which have the force of law in New Zealand under [section 91C](#DLM218042).
 
-(4) For the purposes of subsections (2) and (3), section 3 of the Carriage by Air Act 1940 applies as if the reference to the provisions of [Article 28](#DLM219311) of the Warsaw Convention included a reference to [Article VIII](#DLM219376) of the Guadalajara Convention.
+(4) For the purposes of subsections (2) and (3), section 3 of the Carriage by Air Act 1940 applies as if the reference to the provisions of Article 28 of the Warsaw Convention included a reference to Article VIII of the Guadalajara Convention.
 
 (5) Despite subsection (2), if Additional Protocol No 1 applies to carriage by air where that subsection applies, the applicable law includes—
 
-- (a) the provisions of [Article 22](#DLM219302) of the Warsaw Convention as substituted by Additional Protocol No 1; and
-- (b) the provisions of [section 91H](#DLM218070) of this Act.
+- (a) the provisions of Article 22 of the Warsaw Convention as substituted by Additional Protocol No 1; and
+- (b) the provisions of [section 91H](#DLM218070).
 
 1967 No 151 s 15(2), (3)
 
@@ -6500,7 +6587,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 (4) If this subsection applies,—
 
 - (a) the law applicable to any carriage by air is the law set out in the amended Convention; and
-- (b) each version of [Article 22](#DLM219302) of the amended Convention set out in [Schedule 4](#DLM219171) applies in the circumstances outlined in the heading of that version.
+- (b) each version of Article 22 of the amended Convention set out in [Schedule 4](#DLM219171) applies in the circumstances outlined in the heading of that version.
 
 <details><summary>Amendment history</summary>
 
@@ -6512,7 +6599,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 
 #### 91S Currency equivalent notices
 
-(1) The Minister of Finance may from time to time, by notice in the *Gazette*, specify the respective amounts which for the purpose of [Article 22](#DLM219302) of the Warsaw Convention (as amended by the Hague Protocol and as set out in Schedule 1 of the Carriage by Air Act 1967), and in particular of paragraph 5 of that Article, are to be taken as equivalent to the sums expressed in francs which are mentioned in that Article.
+(1) The Minister of Finance may from time to time, by notice in the *Gazette*, specify the respective amounts which for the purpose of Article 22 of the Warsaw Convention (as amended by the Hague Protocol and as set out in Schedule 1 of the Carriage by Air Act 1967), and in particular of paragraph 5 of that Article, are to be taken as equivalent to the sums expressed in francs which are mentioned in that Article.
 
 (2) The [Carriage by Air (New Zealand Currency Equivalents) Notice (No 2) 1998](../../../secondary-legislation/pco-drafted/1998/347-carriage-by-air-new-zealand-currency-equivalents-notice-no-2-1998.md#DLM264488) (SR 1998/347) continues in force as if it had been made under subsection (1) until replaced under that subsection.
 
@@ -6530,8 +6617,8 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 
 (1) The Governor-General may from time to time, by Order in Council,—
 
-- (a) prescribe any advance payments for compensation that carriers must make to natural persons under [Article 28](#DLM219675) of the Montreal Convention:
-- (b) prescribe any arrangements for making advance payments for compensation that carriers must make to natural persons under [Article 28](#DLM219675) of the Montreal Convention:
+- (a) prescribe any advance payments for compensation that carriers must make to natural persons under Article 28 of the Montreal Convention:
+- (b) prescribe any arrangements for making advance payments for compensation that carriers must make to natural persons under Article 28 of the Montreal Convention:
 - (c) amend [Schedule 6](#DLM219632) by making such amendments to the text of the Montreal Convention set out in that schedule as are required to bring that text up to date:
 - (d) revoke [Schedule 6](#DLM219632), and substitute a new schedule setting out, in an up-to-date form, the text of the Montreal Convention.
 
@@ -6576,7 +6663,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 
 **contract** includes an arrangement made without consideration
 
-**contracting carrier** —
+**contracting carrier**—
 
 - (a) means a person who, as a principal, makes a contract for carriage with a passenger, or with a person acting on behalf of the passenger; and
 - (b) includes a successive carrier
@@ -6648,7 +6735,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 
 <a id="DLM218535"></a>
 
-#### 91X Provisions if carriage performed by actual carrier—
+#### 91X Provisions if carriage performed by actual carrier
 
 (1) If the whole or any part of any carriage to which this Part applies is performed by an actual carrier,—
 
@@ -6695,7 +6782,7 @@ If carriage is performed or is to be performed by successive carriers, the contr
   - (i) meteorological conditions; or
   - (ii) compliance with instructions, advice, or information given by an air traffic control service; or
   - (iii) obedience to orders or directions given by a lawful authority; or
-- (b) was made necessary by force majeure; or
+- (b) was made necessary by *force majeure*; or
 - (c) was necessary for the purpose of saving or attempting to save life.
 
 1967 No 151 s 25
@@ -6766,7 +6853,7 @@ If the carrier proves that the damage was caused, or contributed to, by the negl
 
 (2) The invalidity under subsection (1) of a provision in a contract of carriage or in any bylaws does not, by itself, make any other provision of that contract or those bylaws invalid.
 
-1967 No 151 1967 No 151 s 30
+1967 No 151 s 30
 
 <details><summary>Amendment history</summary>
 
@@ -6789,7 +6876,7 @@ If the carrier proves that the damage was caused, or contributed to, by the negl
 - (b) recklessly and with knowledge that damage would probably result; and
 - (c) while the servant or agent was acting within the scope of that servant's or agent's employment.
 
-1967 No 151 1967 No 151 s 31
+1967 No 151 s 31
 
 <details><summary>Amendment history</summary>
 
@@ -6959,7 +7046,7 @@ If a contract of carriage made with an air carrier provides for the carriage to 
 
 #### 92 Definition of joint venture airport
 
-In this Part of this Act, the expression **joint venture airport** means an aerodrome or airport that is established, maintained, operated, or managed as a joint venture by and between the Crown and an Airport Authority under this Act and the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
+In this Part, the expression **joint venture airport** means an aerodrome or airport that is established, maintained, operated, or managed as a joint venture by and between the Crown and an Airport Authority under this Act and the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
 
 1964 No 68 s 13B(1); 1971 No 22 s 3
 
@@ -6971,7 +7058,7 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 (2) All works undertaken under the authority of this section shall be public works within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
-(3) Subject to the provisions of this Act, the Minister may do all that is necessary, convenient, or incidental to the establishment, maintenance, and operation of any aerodrome under his or her complete or partial control or of any services or facilities in connection with the operation of any such aerodrome in all respects as if the operation of the aerodrome or of the services or facilities were a commercial undertaking, and, in particular, may himself or herself carry out any work or undertaking in respect of which he or she is authorised to enter into any agreement under [section 94](#DLM218571) of this Act.
+(3) Subject to the provisions of this Act, the Minister may do all that is necessary, convenient, or incidental to the establishment, maintenance, and operation of any aerodrome under his or her complete or partial control or of any services or facilities in connection with the operation of any such aerodrome in all respects as if the operation of the aerodrome or of the services or facilities were a commercial undertaking, and, in particular, may himself or herself carry out any work or undertaking in respect of which he or she is authorised to enter into any agreement under [section 94](#DLM218571).
 
 (4) Any power given to the Minister under this Act in respect of any aerodrome or any facilities in connection with any aerodrome may be exercised by him or her whether or not the aerodrome or the facilities had been established by him or her under this Act.
 
@@ -6985,9 +7072,9 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 #### 94 Joint ventures
 
-(1) The Minister and any one or more local authorities, bodies, or persons may from time to time enter into and carry out such agreements for the execution, control, operation, or management of any work or undertaking authorised by this Act as may to them seem most suited to the circumstances.
+(1) The Minister and any 1 or more local authorities, bodies, or persons may from time to time enter into and carry out such agreements for the execution, control, operation, or management of any work or undertaking authorised by this Act as may to them seem most suited to the circumstances.
 
-(2) Any agreement entered into under subsection (1) of this section may provide for all or any of the following:
+(2) Any agreement entered into under subsection (1) may provide for all or any of the following:
 
 - (a) for the establishment, maintenance, or operation of any aerodrome or services and facilities in connection with the operation of the aerodrome as a joint venture between the Minister and any other party or parties to the agreement:
 - (b) for the vesting of aerodrome buildings and facilities in trust for aerodrome purposes in any authority, body, or person approved by the Minister in that behalf:
@@ -7001,27 +7088,33 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 - (j) for the payment of grants or subsidies or the making of advances to any party to the agreement in respect of any work or undertaking to which the agreement relates:
 - (k) for the entering into contracts of insurance by any party to the agreement in respect of such matters in relation to the agreement as may require the provision of insurance.
 
-(3) Any agreement entered into under subsection (1) of this section may from time to time be varied by the parties to the agreement or may be terminated in accordance with the terms of the agreement.
+(3) Any agreement entered into under subsection (1) may from time to time be varied by the parties to the agreement or may be terminated in accordance with the terms of the agreement.
 
-(4) Any agreement relating to the development or reconstruction of an aerodrome entered into by the Crown under [section 224](../1981/35-public-works-act-1981.md#DLM48325) of the Public Works Act 1981 may include any provision referred to in subsection (2) of this section.
+(4) Any agreement relating to the development or reconstruction of an aerodrome entered into by the Crown under [section 224](../1981/35-public-works-act-1981.md#DLM48325) of the Public Works Act 1981 may include any provision referred to in subsection (2).
 
-1964 No 68 s 12(3)-(6)
+1964 No 68 s 12(3)–(6)
 
 <a id="DLM218572"></a>
 
 #### 95 Retention of Crown money in joint venture airport accounts
 
-(1) Any money standing to the credit of or held on behalf of the Crown in the accounts of a joint venture airport as a result of the operations of that airport, together with any money representing the Crown's share of the proceeds of any fees or charges imposed under this Act may, with the approval of the Minister of Finance, instead of being paid into the Crown Bank Account, be retained on behalf of the Crown in the accounts of that joint venture airport, and may, without further authority than this section, be used for such purposes in connection with the operation and development of that airport as may be authorised by the Minister with the concurrence of the Minister of Finance.
+(1) Any money standing to the credit of or held on behalf of the Crown in the accounts of a joint venture airport as a result of the operations of that airport, together with any money representing the Crown's share of the proceeds of any fees or charges imposed under this Act may, with the approval of the Minister of Finance, instead of being paid into a Crown Bank Account, be retained on behalf of the Crown in the accounts of that joint venture airport, and may, without further authority than this section, be used for such purposes in connection with the operation and development of that airport as may be authorised by the Minister with the concurrence of the Minister of Finance.
 
 (2) Notwithstanding any other enactment, rule of law, deed, or agreement, the Minister may require any money standing to the credit of or held on behalf of the Crown in the accounts of a joint venture airport as a result of the operations of that airport, together with any money representing the Crown's share of the proceeds of any fees or charges imposed under this Act, to be paid to the Crown.
 
-(3) Any money paid to the Crown under subsection (2) of this section may, notwithstanding any other enactment, rule of law, deed, or agreement, be used for such purposes (whether or not related to the airport) as the Minister thinks fit.
+(3) Any money paid to the Crown under subsection (2) may, notwithstanding any other enactment, rule of law, deed, or agreement, be used for such purposes (whether or not related to the airport) as the Minister thinks fit.
 
 (4) Notwithstanding any other enactment, rule of law, deed, or agreement, any money standing to the credit of or held on behalf of an airport authority in the accounts of a joint venture airport as a result of the operations of that airport, together with any money representing the airport authority's share of the proceeds of any fees or charges imposed under this Act, may be withdrawn by the airport authority; and, subject to the liability (if any) of the airport authority under any enactment, deed, or agreement to pay any part of such money to any other body or person, may be used for such purposes (whether or not related to the airport) as the airport authority thinks fit.
 
-(5) If any money withdrawn under subsection (4) of this section is paid by an airport authority, pursuant to the liability of the airport authority under any enactment, deed, or agreement, to any other body or person, it may be used for such purposes (whether or not related to the airport) as the body or person receiving it thinks fit.
+(5) If any money withdrawn under subsection (4) is paid by an airport authority, pursuant to the liability of the airport authority under any enactment, deed, or agreement, to any other body or person, it may be used for such purposes (whether or not related to the airport) as the body or person receiving it thinks fit.
 
-1964 No 68 s 13B; 1986 No 128 s 8(4); 1987 No 195 s [15](../1987/195-auckland-airport-act-1987.md#DLM125644)
+1964 No 68 s 13B; 1986 No 128 s 8(4); 1987 No 195 [s 15](../1987/195-auckland-airport-act-1987.md#DLM125644)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM218573"></a>
 
@@ -7056,7 +7149,7 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 #### 96A Minister may prohibit smoking on international air routes
 
-(1) For the purposes of this section and [sections 96B](#DLM218586) and [96C](#DLM218589) of this Act,—
+(1) For the purposes of this section and [sections 96B](#DLM218586) and [96C](#DLM218589),—
 
 **New Zealand international airline** means a New Zealand air transport enterprise that is offering or operating a scheduled international air service or a non-scheduled international flight
 
@@ -7064,10 +7157,10 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 (2) The Minister may from time to time, by notice in the *Gazette*,—
 
-- (a) designate any one or more international air routes, or class or classes of international air routes, or all international air routes generally, as non-smoking routes; and
-- (b) exempt any specified route or part of a route from any designation imposed by the Minister in accordance with paragraph (a) of this subsection, subject to any conditions that the Minister thinks fit.
+- (a) designate any 1 or more international air routes, or class or classes of international air routes, or all international air routes generally, as non-smoking routes; and
+- (b) exempt any specified route or part of a route from any designation imposed by the Minister in accordance with paragraph (a), subject to any conditions that the Minister thinks fit.
 
-(3) The Minister shall, before giving any notice under subsection (2) of this section, consult with New Zealand international airlines.
+(3) The Minister shall, before giving any notice under subsection (2), consult with New Zealand international airlines.
 
 (4) A New Zealand international airline that is operating an aircraft carrying passengers on any route designated as a non-smoking route pursuant to this section shall ensure that—
 
@@ -7089,13 +7182,13 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 #### 96B Offences in respect of smoking on international flights
 
-(1) Every person commits an offence who, being a New Zealand international airline, without reasonable excuse, fails to comply with the requirements of [section 96A(4)](#DLM218577) of this Act.
+(1) Every person commits an offence who, being a New Zealand international airline, without reasonable excuse, fails to comply with the requirements of [section 96A(4)](#DLM218577).
 
-(2) Every person commits an offence who, being a New Zealand international airline, without reasonable excuse permits any person to smoke in contravention of [section 96A(5)](#DLM218577) of this Act.
+(2) Every person commits an offence who, being a New Zealand international airline, without reasonable excuse permits any person to smoke in contravention of [section 96A(5)](#DLM218577).
 
 (3) *\[Repealed\]*
 
-(4) Every person who commits an offence against subsection (1) or subsection (2) of this section is liable to a fine not exceeding $4,000.
+(4) Every person who commits an offence against subsection (1) or subsection (2) is liable to a fine not exceeding $4,000.
 
 (5) *\[Repealed\]*
 
@@ -7159,22 +7252,22 @@ In this Part of this Act, the expression **joint venture airport** means an aero
 
 #### 97 Nuisance, trespass, and responsibility for damage
 
-(1) No action for nuisance may be brought in respect of the noise or vibration caused by aircraft or aircraft engines on an aerodrome, if the noise or vibration is of a kind specified in any rules made under [section 28](#DLM216335) or [section 29](#DLM216341) or [section 30](#DLM216347) of this Act, so long as the provisions of the rules are duly complied with.
+(1) No action for nuisance may be brought in respect of the noise or vibration caused by aircraft or aircraft engines on an aerodrome, if the noise or vibration is of a kind specified in any rules made under [section 28](#DLM216335) or [section 29](#DLM216341) or [section 30](#DLM216347), so long as the provisions of the rules are duly complied with.
 
 (2) No action shall lie in respect of trespass, or in respect of nuisance, by reason only of the flight of aircraft over any property at a height above the ground which having regard to wind, weather, and all the circumstances of the case is reasonable, so long as the provisions of this Act and of any rules made under this Act are duly complied with.
 
 (3) Where material damage or loss is caused to property on land or water by an aircraft in flight, taking off, landing, or alighting, or by any person or article in or falling from any such aircraft, damages shall be recoverable from the owner of the aircraft, without proof of negligence or intention or other cause of action, as if the damage or loss was caused by his or her fault, except where the damage or loss was caused by or contributed to by the fault of the person by whom the same was suffered.
 
-(4) Where damage or loss is caused in the manner described in subsection (3) of this section and in circumstances in which—
+(4) Where damage or loss is caused in the manner described in subsection (3) and in circumstances in which—
 
-- (a) damages are recoverable from the owner of the aircraft in respect of the damage or loss by virtue only of the provisions of subsection (3) of this section; and
+- (a) damages are recoverable from the owner of the aircraft in respect of the damage or loss by virtue only of the provisions of subsection (3); and
 - (b) some person other than the owner is liable to pay damages in respect of the damage or loss,—
 
 the owner shall be entitled to be indemnified by that other person against any claim in respect of the damage or loss.
 
 (5) Where damage or loss is contributed to by the fault of the person by whom the same was suffered, the provisions of the [Contributory Negligence Act 1947](../1947/3-contributory-negligence-act-1947.md#DLM242491) as to apportionment shall apply.
 
-(6) Damages shall not be recoverable under subsection (4) of this section from the owner of an aircraft in respect of damage or loss caused by a person descending from the aircraft by parachute. Damages shall be recoverable from the person descending and the provisions of subsection (4) of this section shall, with the necessary modifications, apply as if the person descending were the owner of the aircraft. This subsection shall not apply in respect of damage or loss caused by a person descending from an aircraft by parachute where the descent is required to avoid injury or death.
+(6) Damages shall not be recoverable under subsection (4) from the owner of an aircraft in respect of damage or loss caused by a person descending from the aircraft by parachute. Damages shall be recoverable from the person descending and the provisions of subsection (4) shall, with the necessary modifications, apply as if the person descending were the owner of the aircraft. This subsection shall not apply in respect of damage or loss caused by a person descending from an aircraft by parachute where the descent is required to avoid injury or death.
 
 (7) Where an aircraft has been hired out to any other person by the owner thereof, for a period greater than 28 days and no pilot, commander, navigator, or operative member of the crew of the aircraft is in the employment of the owner, this section shall apply as though every reference to the owner were a reference to the person to whom the aircraft has been so hired out.
 
@@ -7216,21 +7309,23 @@ the owner shall be entitled to be indemnified by that other person against any c
 
 #### 99A Regulations relating to information disclosure
 
-Without limiting [section 100](#DLM218720) of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+Without limiting [section 100](#DLM218720), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) requiring every holder of an aviation document relating to an air traffic service to publish in the prescribed manner information in relation to the provision of that service by that holder; and prescribing the information, including prices, terms, and conditions, that the holder shall make available, which information shall include—
   - (i) prices, terms, and conditions:
   - (ii) pricing policies and methodologies:
   - (iii) costs:
   - (iv) cost allocation policies and methodologies:
-- (b) requiring every holder of an aviation document relating to an air traffic service to make publicly available prescribed financial statements that follow generally accepted accounting principles (including profit and loss statements and balance sheets and statements of accounting principles) in respect of that holder, or any of that holder's subsidiaries, or any part or division of the person as if the holder or the subsidiary or a part or division of the holder, as the case may be, were independent and unrelated companies:
-- (c) prescribing the form and manner in which the financial statements required by any regulations made under paragraph (b) of this section shall be made available:
-- (d) prescribing the form of statutory declaration and by whom it shall be made for the purpose of [section 99B](#DLM218710) of this Act:
+- (b) requiring every holder of an aviation document relating to an air traffic service to make publicly available prescribed financial statements that follow generally accepted accounting principles (including statements of financial performance and statements of financial position and statements of accounting principles) in respect of that holder, or any of that holder's subsidiaries, or any part or division of the person as if the holder or the subsidiary or a part or division of the holder, as the case may be, were independent and unrelated companies:
+- (c) prescribing the form and manner in which the financial statements required by any regulations made under paragraph (b) shall be made available:
+- (d) prescribing the form of statutory declaration and by whom it shall be made for the purpose of [section 99B](#DLM218710):
 - (e) prescribing the time limits within which the information disclosure required by any regulations made under this section shall be made to the public.
 
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 10 August 1992, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 99A(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 99A(b): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 </details>
 
@@ -7238,22 +7333,20 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 
 #### 99B Information to be supplied to Secretary
 
-(1) Every person who is required by regulations made under [section 99A](#DLM218708) of this Act to make available statements and information shall supply to the Secretary—
+(1) Every person who is required by regulations made under [section 99A](#DLM218708) to make available statements and information shall supply to the Secretary—
 
 - (a) a copy of all statements and information, made available to the public pursuant to regulations made under that section:
 - (b) any further statements, reports, agreements, particulars, and other information requested in writing by the Secretary for the purpose of monitoring the person's compliance with those regulations within 30 days of receipt of such request.
 
-(2) All statements, reports, agreements, particulars, and information supplied to the Secretary under paragraph (a) or paragraph (b) of subsection (1) of this section shall be verified by statutory declaration in the form and by the persons prescribed by regulations made under [section 99A(d)](#DLM218708) of this Act.
+(2) All statements, reports, agreements, particulars, and information supplied to the Secretary under paragraph (a) or paragraph (b) of subsection (1) shall be verified by statutory declaration in the form and by the persons prescribed by regulations made under [section 99A(d)](#DLM218708).
 
 <details><summary>Amendment history</summary>
 
 - Section 99B: inserted, on 10 August 1992, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 99B heading: amended, on 1 June 2002, by [section 40](../2002/15-civil-aviation-amendment-act-2002.md#DLM143607) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 99B(1): amended, on 1 June 2002, by [section 40](../2002/15-civil-aviation-amendment-act-2002.md#DLM143607) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 99B(1): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 99B(1)(b): amended, on 1 June 2002, by [section 40](../2002/15-civil-aviation-amendment-act-2002.md#DLM143607) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 99B(1)(b): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 99B(2): amended, on 1 June 2002, by [section 40](../2002/15-civil-aviation-amendment-act-2002.md#DLM143607) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 99B(2): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
 </details>
 
@@ -7263,14 +7356,14 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 
 (1) Every person commits an offence against this section who—
 
-- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 99A](#DLM218708) of this Act; or
-- (b) fails, without reasonable excuse, to comply with the requirements of paragraph (a) or paragraph (b) of [section 99B(1)](#DLM218710) of this Act.
+- (a) fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under [section 99A](#DLM218708); or
+- (b) fails, without reasonable excuse, to comply with the requirements of paragraph (a) or paragraph (b) of [section 99B(1)](#DLM218710).
 
-(2) Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to [section 99B](#DLM218710) of this Act.
+(2) Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to [section 99B](#DLM218710).
 
-(3) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+(3) Every person who commits an offence against subsection (1) is liable to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
-(4) Every person who commits an offence against subsection (2) of this section is liable to a fine not exceeding $20,000.
+(4) Every person who commits an offence against subsection (2) is liable to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
@@ -7301,15 +7394,15 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 - (ba) prescribing those breaches of regulations made under paragraph (ee) that constitute offences under this Act:
 - (c) prescribing those breaches of rules made under this Act that constitute infringement offences against this Act:
 - (ca) prescribing those breaches of regulations made under paragraph (ee) that constitute infringement offences against this Act:
-- (d) prescribing the penalty for each offence prescribed under paragraph (b) of this subsection, which,—
+- (d) prescribing the penalty for each offence prescribed under paragraph (b), which,—
   - (i) in the case of an individual, shall be a fine not exceeding $10,000; or
   - (ii) in the case of a body corporate, shall be a fine not exceeding $50,000:
-- (e) prescribing the infringement fee for each offence prescribed under paragraph (c) of this subsection, which,—
+- (e) prescribing the infringement fee for each offence prescribed under paragraph (c), which,—
   - (i) in the case of an individual, shall not exceed $2,000; or
   - (ii) in the case of a body corporate, shall not exceed $12,000:
-- (ea) prescribing the matters in respect of which fees or charges are to be payable under [Part 8A](#DLM217810) of this Act, the amount of the fees or charges, and the persons liable to pay them:
-- (eb) providing for the refund or waiver of any fee or charge payable under [Part 8A](#DLM217810) of this Act, in whole or in part, in any specified case or class of cases:
-- (ec) prescribing the information and documents that may be required to be supplied by applicants for scheduled international air services licences under [Part 8A](#DLM217810) of this Act, and the time within which such information or documents must be supplied:
+- (ea) prescribing the matters in respect of which fees or charges are to be payable under [Part 8A](#DLM217810), the amount of the fees or charges, and the persons liable to pay them:
+- (eb) providing for the refund or waiver of any fee or charge payable under [Part 8A](#DLM217810), in whole or in part, in any specified case or class of cases:
+- (ec) prescribing the information and documents that may be required to be supplied by applicants for scheduled international air services licences under [Part 8A](#DLM217810), and the time within which such information or documents must be supplied:
 - (ed) specifying, for the purposes of [Part 1A](#DLM215734), the agreements or arrangements between the Governments of Australia and New Zealand regarding mutual recognition of aviation-related certification:
 - (ee) assisting aviation security, including (but not limited to)—
   - (i) the specification and application of security controls for—
@@ -7338,11 +7431,11 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 
 - Section 100(1)(ba): inserted, on 26 September 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(1)(ca): inserted, on 26 September 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(d): amended, on 28 November 1991, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)(d): amended, on 28 November 1991, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(d)(i): amended, on 1 June 2004, by [section 39(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 100(1)(d)(ii): amended, on 1 June 2004, by [section 39(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(e): amended, on 28 November 1991, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(d)(ii): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)(e): amended, on 28 November 1991, by [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(e)(ii): amended, on 10 August 1992, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 100(1)(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 100(1)(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
@@ -7359,13 +7452,13 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 
 #### 101 Repeals, revocation, amendments, and savings
 
-(1) The enactments specified in [Schedule 1](#DLM218735) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 1](#DLM218735) are hereby repealed.
 
 (2) The Civil Aviation (Accident Investigation) Regulations 1978 (SR 1978/112) are hereby revoked.
 
-(3) The enactments specified in [Schedule 2](#DLM218736) to this Act are hereby amended in the manner indicated in that Schedule.
+(3) The enactments specified in [Schedule 2](#DLM218736) are hereby amended in the manner indicated in that schedule.
 
-(4) Nothing in subsection (1) of this section shall affect any amendment made by section 6 of the Civil Aviation Amendment Act 1976.
+(4) Nothing in subsection (1) shall affect any amendment made by section 6 of the Civil Aviation Amendment Act 1976.
 
 <a id="DLM218729"></a>
 
@@ -7384,7 +7477,7 @@ Without limiting [section 100](#DLM218720) of this Act, the Governor-General may
 
 (5) Every licence, rating, certificate, permit, authorisation, approval, or other document issued under the Civil Aviation Regulations 1953, that is in force immediately before the commencement of this Act, shall be deemed to be an aviation document issued under this Act, and shall have effect and be subject to the provisions of this Act accordingly.
 
-(6) Every authorisation given under section 29A or section 29C of the Civil Aviation Act 1964, and every commission regime issued under section 29C of that Act, that is in force immediately before the commencement of this Act, shall be deemed to have been given or issued, as the case may be, under [Part 9](#DLM218001) of this Act, and shall have effect and be subject to the provisions of that Part accordingly.
+(6) Every authorisation given under section 29A or section 29C of the Civil Aviation Act 1964, and every commission regime issued under section 29C of that Act, that is in force immediately before the commencement of this Act, shall be deemed to have been given or issued, as the case may be, under [Part 9](#DLM218001), and shall have effect and be subject to the provisions of that Part accordingly.
 
 (7) *\[Repealed\]*
 
@@ -7603,7 +7696,7 @@ The Director may not exercise any power that the Director may exercise under thi
 
 ## Schedule 1 Enactments repealed
 
-[Section 101(1)](#DLM218728)
+[s 101(1)](#DLM218728)
 
 <a id="DLM2771643"></a>
 
@@ -7615,39 +7708,39 @@ The Director may not exercise any power that the Director may exercise under thi
 
 <a id="DLM2771645"></a>
 
-#### Civil Aviation Act 1964 (1964 No 68)
+#### Civil Aviation Act 1964 (1964 No 68) (RS Vol 16, p 41)
 
 <a id="DLM2771646"></a>
 
-#### Civil Aviation Amendment Act 1969 (1969 No 9)
+#### Civil Aviation Amendment Act 1969 (1969 No 9) (RS Vol 16, p 76)
 
 <a id="DLM2771647"></a>
 
-#### Civil Aviation Amendment Act 1970 (1970 No 52)
+#### Civil Aviation Amendment Act 1970 (1970 No 52) (RS Vol 16, p 77)
 
 <a id="DLM2771648"></a>
 
-#### Civil Aviation Amendment Act 1971 (1971 No 22)
+#### Civil Aviation Amendment Act 1971 (1971 No 22) (RS Vol 16, p 77)
 
 <a id="DLM2771649"></a>
 
-#### Civil Aviation Amendment Act (No 2) 1971 (1971 No 85)
+#### Civil Aviation Amendment Act (No 2) 1971 (1971 No 85) (RS Vol 16, p 78)
 
 <a id="DLM2771650"></a>
 
-#### Civil Aviation Amendment Act 1975 (1975 No 34)
+#### Civil Aviation Amendment Act 1975 (1975 No 34) (RS Vol 16, p 78)
 
 <a id="DLM2771651"></a>
 
-#### Civil Aviation Amendment Act 1976 (1976 No 153)
+#### Civil Aviation Amendment Act 1976 (1976 No 153) (RS Vol 16, p 79)
 
 <a id="DLM2771652"></a>
 
-#### Civil Aviation Amendment Act 1977 (1977 No 146)
+#### Civil Aviation Amendment Act 1977 (1977 No 146) (RS Vol 16, p 80)
 
 <a id="DLM2771653"></a>
 
-#### Civil Aviation Amendment Act 1982 (1982 No 175)
+#### Civil Aviation Amendment Act 1982 (1982 No 175) (RS Vol 16, p 80)
 
 <a id="DLM2771654"></a>
 
@@ -7669,52 +7762,31 @@ The Director may not exercise any power that the Director may exercise under thi
 
 ## Schedule 2 Enactments amended
 
-[Section 101(3)](#DLM218728)
+[s 101(3)](#DLM218728)
 
-<details><summary>Amendment history</summary>
+<a id="DLM2771659"></a>
 
-- Schedule 2 **Airport Authorities Act 1966**: amended, on 26 November 1998, by [section 4(3)](../1997/90-airport-authorities-amendment-act-1997.md#DLM417062) of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Schedule 2 **International Air Services Licensing Act 1947**: repealed, on 13 August 1996, by section 29 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+#### Airport Authorities Act 1966 (1966 No 51) (RS Vol 71, p 1)
 
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1966/51-airport-authorities-act-1966.md#DLM379823)*.
 
 <a id="DLM2771658"></a>
 
 #### Crown Proceedings Act 1950 (1950 No 54)
 
-By repealing the definition of the term **service aircraft** in [section 2(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472), and substituting the following definition:
+*Amendment(s) incorporated in the [Act(s)](../1950/54-crown-proceedings-act-1950.md#DLM261466).*
 
-> **service aircraft** means any aircraft within the meaning of the Civil Aviation Act 1990 which is being used exclusively for the purposes of the Armed Forces of New Zealand
+<a id="DLM3766007"></a>
 
-.
+#### International Air Services Licensing Act 1947 (1947 No 17) (RS Vol 7, p 501)
 
-By repealing subsection (3) of section 9, and substituting the following subsection:
-
-> (3) Where any claim is made against the Crown in respect of any damage, loss, or injury sustained or alleged to have been sustained by or through or in connection with the use of any service aircraft, the provisions of section 97 of the Civil Aviation Act 1990 shall, notwithstanding anything in section 3 of that Act, apply with respect to the aircraft.
-
-<a id="DLM2771659"></a>
-
-#### Airport Authorities Act 1966 (1966 No 51)
-
-By inserting, after [section 3B](../1966/51-airport-authorities-act-1966.md#DLM379899) (as inserted by section 4 of the Airport Authorities Amendment Act 1986), the following section:
-
-> #### 3BA Airport companies to disclose aircraft related charges
->
-> Every airport company shall whenever requested to do so by any person, disclose to that person the current aircraft related charges (including landing charges) fixed by the company.
-
-By omitting from [section 3C](../1966/51-airport-authorities-act-1966.md#DLM380007) (as so inserted) the expression “section 3B(2)”, and inserting the expression “sections 3B(2) and 3BA”.
-
-By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380054), after paragraph (i), the following paragraph:
-
-> (ia) Prescribing charges in respect of aviation security services provided at the airport, in respect of which no charge is prescribed under the Civil Aviation Act 1990:
-
-.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM218743"></a>
 
 ## Schedule 3 Provisions relating to Civil Aviation Authority of New Zealand
 
-[Section 72A(12)](#DLM217180)
+[s 72A(12)](#DLM217180)
 
 <details><summary>Amendment history</summary>
 
@@ -7722,11 +7794,19 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 </details>
 
-<a id="DLM218745"></a>
+<a id="DLM3649946"></a>
 
-###### Membership
+##### Membership
 
-<a id="DLM218746"></a>
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM3649947"></a>
 
 #### 1
 
@@ -7822,9 +7902,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM218763"></a>
+<a id="DLM3649948"></a>
 
-###### Remuneration and expenses of Authority members
+##### Remuneration and expenses of Authority members
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM218764"></a>
 
@@ -7838,9 +7926,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM218766"></a>
+<a id="DLM3649949"></a>
 
-###### Meetings
+##### Meetings
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM218767"></a>
 
@@ -7926,9 +8022,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM218783"></a>
+<a id="DLM3649950"></a>
 
-###### Disclosure of interest
+##### Disclosure of interest
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM218784"></a>
 
@@ -8014,9 +8118,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM219100"></a>
+<a id="DLM3649951"></a>
 
-###### Committees
+##### Committees
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM219101"></a>
 
@@ -8030,13 +8142,15 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM219103"></a>
+<a id="DLM3649952"></a>
 
-###### Execution of documents
+##### Execution of documents
+
+*\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 20 August 1993, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -8076,9 +8190,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM219114"></a>
+<a id="DLM3649953"></a>
 
-###### Powers to borrow, etc
+##### Powers to borrow, etc
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM219115"></a>
 
@@ -8092,9 +8214,17 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM219117"></a>
+<a id="DLM3649954"></a>
 
-###### Director
+##### Director
+
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM219118"></a>
 
@@ -8120,13 +8250,13 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 *\[Repealed\]*
 
-<a id="DLM219122"></a>
+<a id="DLM3649955"></a>
 
-###### General Manager
+##### General Manager
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 20 August 1993, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Heading: inserted, on 20 August 1993, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 </details>
 
@@ -8134,11 +8264,11 @@ By inserting in [section 9(1)](../1966/51-airport-authorities-act-1966.md#DLM380
 
 #### 23A
 
-The terms and conditions of employment of the General Manager appointed under [section 72L](#DLM217453) of this Act shall be determined from time to time by the Authority.
+The terms and conditions of employment of the General Manager appointed under [section 72L](#DLM217453) shall be determined from time to time by the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 23A: inserted, on 20 August 1993, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Schedule 3 clause 23A: inserted, on 20 August 1993, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 </details>
 
@@ -8154,9 +8284,9 @@ The terms and conditions of employment of the General Manager appointed under [s
 
 *\[Repealed\]*
 
-<a id="DLM219129"></a>
+<a id="DLM3649956"></a>
 
-###### Appointment of staff
+##### Appointment of staff
 
 <a id="DLM219130"></a>
 
@@ -8174,7 +8304,7 @@ Subject to the terms and conditions of employment, the Director may at any time 
 
 #### 25A
 
-In respect of the functions of the Authority in relation to employees in the Aviation Security Service, the references in [clauses 24](#DLM219130) and [25](#DLM219131) of this Schedule to the Director shall be read as references to the General Manager.
+In respect of the functions of the Authority in relation to employees in the Aviation Security Service, the references in [clauses 24](#DLM219130) and [25](#DLM219131) to the Director shall be read as references to the General Manager.
 
 <details><summary>Amendment history</summary>
 
@@ -8254,9 +8384,9 @@ No person employed in the Aviation Security Service may hold any other office wi
 
 *\[Repealed\]*
 
-<a id="DLM219147"></a>
+<a id="DLM3649957"></a>
 
-###### Superannuation or retiring allowances
+##### Superannuation or retiring allowances
 
 <a id="DLM219148"></a>
 
@@ -8280,13 +8410,13 @@ Notwithstanding anything in this Act, a person who, immediately before becoming 
 
 #### 33
 
-Nothing in [clause 32](#DLM219150) of this Schedule entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+Nothing in [clause 32](#DLM219150) entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
 <a id="DLM219152"></a>
 
 #### 34
 
-For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with [clause 32](#DLM219150) of this Schedule, to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that employee, means the Authority.
+For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with [clause 32](#DLM219150), to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that employee, means the Authority.
 
 <a id="DLM219154"></a>
 
@@ -8300,9 +8430,9 @@ For the purposes of applying the [Government Superannuation Fund Act 1956](../19
 
 *\[Repealed\]*
 
-<a id="DLM219156"></a>
+<a id="DLM3649958"></a>
 
-###### Consultants, agents, etc
+##### Consultants, agents, etc
 
 <a id="DLM219157"></a>
 
@@ -8335,9 +8465,9 @@ The Director or the General Manager may—
 
 </details>
 
-<a id="DLM219164"></a>
+<a id="DLM3766008"></a>
 
-###### Annual report
+##### Annual report
 
 <a id="DLM219165"></a>
 
@@ -8345,7 +8475,7 @@ The Director or the General Manager may—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 38 was repealed, as from 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 38: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -8355,7 +8485,7 @@ The Director or the General Manager may—
 
 #### 38A
 
-The annual report shall separately identify all financial and performance matters that relate to the Aviation Security Service (including any direction given under [section 72CA](#DLM217416) of this Act) and shall include a statement by the General Manager in relation to those matters.
+The annual report shall separately identify all financial and performance matters that relate to the Aviation Security Service (including any direction given under [section 72CA](#DLM217416)) and shall include a statement by the General Manager in relation to those matters.
 
 <details><summary>Amendment history</summary>
 
@@ -8379,7 +8509,7 @@ The annual report shall separately identify all financial and performance matter
 
 ## Schedule 4 The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975
 
-[Section 91A](#DLM218016)
+[s 91A](#DLM218016)
 
 <details><summary>Amendment history</summary>
 
@@ -8387,55 +8517,55 @@ The annual report shall separately identify all financial and performance matter
 
 </details>
 
-<a id="DLM3143136"></a>
+<a id="DLM219173"></a>
 
-##### **Convention for the Unification of Certain Rules Relating to International Carriage by Air**
+## Convention for the Unification of Certain Rules Relating to International Carriage by Air
 
-<a id="DLM219175"></a>
+<a id="DLM3649959"></a>
 
 ### Chapter 1 Scope—Definitions
 
-<a id="DLM2794800"></a>
+<a id="DLM3663000"></a>
 
-##### *Article 1*
+##### Article 1
 
 - (1) This Convention applies to all international carriage of persons, baggage or cargo performed by aircraft for reward. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
 - (2) For the purposes of this Convention, the expression *international carriage* means any carriage in which, according to the agreement between the parties, the place of departure and the place of destination, whether or not there be a break in the carriage or a transhipment, are situated either within the territories of two High Contracting Parties or within the territory of a single High Contracting Party if there is an agreed stopping place within the territory of another State, even if that State is not a High Contracting Party. Carriage between two points within the territory of a single High Contracting Party without an agreed stopping place within the territory of another State is not international carriage for the purposes of this Convention.
 - (3) Carriage to be performed by several successive air carriers is deemed, for the purposes of this Convention, to be one undivided carriage if it has been regarded by the parties as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts, and it does not lose its international character merely because one contract or a series of contracts is to be performed entirely within the territory of the same State.
 
-<a id="DLM2794801"></a>
+<a id="DLM3663001"></a>
 
-##### *Article 2*
+##### Article 2
 
-- (1) This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in [Article 1](#DLM219176).
+- (1) This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
 - (2) In the carriage of postal items the carrier shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
 - (3) Except as provided in paragraph (2) of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
 
-<a id="DLM219178"></a>
+<a id="DLM3649962"></a>
 
-### Chapter II Documents of Carriage
+### Chapter II Documents of carriage
 
-<a id="DLM2794802"></a>
+<a id="DLM3649963"></a>
 
-##### Section 1—Passenger Ticket
+#### Section 1 Passenger ticket
 
-<a id="DLM2794803"></a>
+<a id="DLM3649964"></a>
 
-##### *Article 3*
+##### Article 3
 
 - (1) In respect of the carriage of passengers a ticket shall be delivered containing:
   - (a) an indication of the places of departure and destination;
   - (b) if the places of departure and destination are within the territory of a single High Contracting Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place;
   - (c) a notice to the effect that, if the passenger's journey involves an ultimate destination or stop in a country other than the country of departure, the Warsaw Convention may be applicable and that the Convention governs and in most cases limits the liability of carriers for death or personal injury and in respect of loss of or damage to baggage.
-- (2) The passenger ticket shall constitute *prima facie* evidence of the conclusion and conditions of the contract of carriage. The absence, irregularity or loss of the passenger ticket does not affect the existence or the validity of the contract of carriage which shall, none the less, be subject to the rules of this Convention. Nevertheless, if, with the consent of the carrier, the passenger embarks without a passenger ticket having been delivered, or if the ticket does not include the notice required by paragraph (1)(c) of this Article, the carrier shall not be entitled to avail himself of the provisions of [Article 22](#DLM219303).
+- (2) The passenger ticket shall constitute *prima facie* evidence of the conclusion and conditions of the contract of carriage. The absence, irregularity or loss of the passenger ticket does not affect the existence or the validity of the contract of carriage which shall, none the less, be subject to the rules of this Convention. Nevertheless, if, with the consent of the carrier, the passenger embarks without a passenger ticket having been delivered, or if the ticket does not include the notice required by paragraph (1)(c) of this Article, the carrier shall not be entitled to avail himself of the provisions of Article 22.
 
-<a id="DLM2794804"></a>
+<a id="DLM3649965"></a>
 
-##### Section 2—Baggage Check
+#### Section 2 Baggage check
 
-<a id="DLM2794805"></a>
+<a id="DLM3649966"></a>
 
-##### *Article 4*
+##### Article 4
 
 - (1) In respect of the carriage of registered baggage, a baggage check shall be delivered, which, unless combined with or incorporated in a passenger ticket which complies with the provisions of Article 3, paragraph (1), shall contain:
   - (a) an indication of the places of departure and destination;
@@ -8443,13 +8573,13 @@ The annual report shall separately identify all financial and performance matter
   - (c) a notice to the effect that, if the carriage involves an ultimate destination or stop in a country other than the country of departure, the Warsaw Convention may be applicable and that the Convention governs and in most cases limits the liability of carriers in respect of loss of or damage to baggage.
 - (2) The baggage check shall constitute *prima facie* evidence of the registration of the baggage and of the conditions of the contract of carriage. The absence, irregularity or loss of the baggage check does not affect the existence or the validity of the contract of carriage which shall, none the less, be subject to the rules of this Convention. Nevertheless, if the carrier takes charge of the baggage without a baggage check having been delivered or if the baggage check (unless combined with or incorporated in the passenger ticket which complies with the provisions of Article 3, paragraph (1)(c)) does not include the notice required by paragraph (1)(c) of this Article, he shall not be entitled to avail himself of the provisions of Article 22, paragraph (2).
 
-<a id="DLM2794806"></a>
+<a id="DLM3663002"></a>
 
-##### Section III—Documentation Relating to Cargo
+#### Section III Documentation relating to cargo
 
 <a id="DLM2794807"></a>
 
-##### *Article 5*
+##### Article 5
 
 - 1. In respect of the carriage of cargo an air waybill shall be delivered.
 - 2. Any other means which would preserve a record of the carriage to be performed may, with the consent of the consignor, be substituted for the delivery of an air waybill. If such other means are used, the carrier shall, if so requested by the consignor, deliver to the consignor a receipt for the cargo permitting identification of the consignment and access to the information contained in the record preserved by such other means.
@@ -8457,199 +8587,201 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794808"></a>
 
-##### *Article 6*
+##### Article 6
 
-- 1. The air waybill shall be made out by the consignor in three original parts.
-- 2. The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier and handed by him to the consignor after the cargo has been accepted.
-- 3. The signature of the carrier and that of the consignor may be printed or stamped.
-- 4. If, at the request of the consignor, the carrier makes out the air waybill, he shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
+- (1.) The air waybill shall be made out by the consignor in three original parts.
+- (2.) The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier and handed by him to the consignor after the cargo has been accepted.
+- (3.) The signature of the carrier and that of the consignor may be printed or stamped.
+- (4.) If, at the request of the consignor, the carrier makes out the air waybill, he shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
 
 <a id="DLM2794809"></a>
 
-##### *Article 7*
+##### Article 7
 
-- When there is more than one package:
-  - a) the carrier of cargo has the right to require the consignor to make out separate air waybills:
-  - b) the consignor has the right to require the carrier to deliver separate receipts when the other means referred to in paragraph 2 of Article 5 are used.
+When there is more than one package:
+
+- (a) the carrier of cargo has the right to require the consignor to make out separate air waybills;
+- (b) the consignor has the right to require the carrier to deliver separate receipts when the other means referred to in paragraph 2 of Article 5 are used.
 
 <a id="DLM2794810"></a>
 
-##### *Article 8*
+##### Article 8
 
-- The air waybill and the receipt for the cargo shall contain:
-  - a) an indication of the places of departure and destination;
-  - b) if the places of departure and destination are within the territory of a single High Contracting Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place; and
-  - c) an indication of the weight of the consignment.
+The air waybill and the receipt for the cargo shall contain:
+
+- (a) an indication of the places of departure and destination;
+- (b) if the places of departure and destination are within the territory of a single High Contracting Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place; and
+- (c) an indication of the weight of the consignment.
 
 <a id="DLM2794811"></a>
 
-##### *Article 9*
+##### Article 9
 
-- Non-compliance with the provisions of [Articles 5 to 8](#DLM219184) shall not affect the existence or the validity of the contract of carriage, which shall, none the less, be subject to the rules of this Convention including those relating to limitation of liability.
+Non-compliance with the provisions of Articles 5 to 8 shall not affect the existence or the validity of the contract of carriage, which shall, none the less, be subject to the rules of this Convention including those relating to limitation of liability.
 
 <a id="DLM2794812"></a>
 
-##### *Article 10*
+##### Article 10
 
-- 1. The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by him or on his behalf in the air waybill or furnished by him or on his behalf to the carrier for insertion in the receipt for the cargo or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 5.
-- 2. The consignor shall indemnify the carrier against all damage suffered by him, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on his behalf.
-- 3. Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damage suffered by him, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier or on his behalf in the receipt for the cargo or in the record preserved by the other means referred to in paragraph 2 of Article 5.
+- (1.) The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by him or on his behalf in the air waybill or furnished by him or on his behalf to the carrier for insertion in the receipt for the cargo or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 5.
+- (2.) The consignor shall indemnify the carrier against all damage suffered by him, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on his behalf.
+- (3.) Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damage suffered by him, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier or on his behalf in the receipt for the cargo or in the record preserved by the other means referred to in paragraph 2 of Article 5.
 
 <a id="DLM2794813"></a>
 
-##### *Article 11*
+##### Article 11
 
-- 1. The air waybill or the receipt for the cargo is *prima facie* evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
-- 2. Any statements in the air waybill or the receipt for the cargo relating to the weight, dimensions and packing of the cargo, as well as those relating to the number of packages, are *prima facie* evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill to have been, checked by him in the presence of the consignor, or relate to the apparent condition of the cargo.
+- (1.) The air waybill or the receipt for the cargo is *prima facie* evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
+- (2.) Any statements in the air waybill or the receipt for the cargo relating to the weight, dimensions and packing of the cargo, as well as those relating to the number of packages, are *prima facie* evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill to have been, checked by him in the presence of the consignor, or relate to the apparent condition of the cargo.
 
 <a id="DLM2794814"></a>
 
-##### *Article 12*
+##### Article 12
 
-- 1. Subject to his liability to carry out all his obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. He must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and he must repay any expenses occasioned by the exercise of this right.
-- 2. If it is impossible to carry out the orders of the consignor the carrier must so inform him forthwith.
-- 3. If the carrier obeys the orders of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the receipt for the cargo delivered to the latter, he will be liable, without prejudice to his right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the receipt for the cargo.
-- 4. The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with [Article 13](#DLM219192). Nevertheless, if the consignee declines to accept the cargo, or if he cannot be communicated with, the consignor resumes his right of disposition.
+- (1.) Subject to his liability to carry out all his obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. He must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and he must repay any expenses occasioned by the exercise of this right.
+- (2.) If it is impossible to carry out the orders of the consignor the carrier must so inform him forthwith.
+- (3.) If the carrier obeys the orders of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the receipt for the cargo delivered to the latter, he will be liable, without prejudice to his right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the receipt for the cargo.
+- (4.) The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article 13. Nevertheless, if the consignee declines to accept the cargo, or if he cannot be communicated with, the consignor resumes his right of disposition.
 
 <a id="DLM2794815"></a>
 
-##### *Article 13*
+##### Article 13
 
-- 1. Except when the consignor has exercised his right under [Article 12](#DLM219191), the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to him, on payment of the charges due and on complying with the conditions of carriage.
-- 2. Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
-- 3. If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+- (1.) Except when the consignor has exercised his right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to him, on payment of the charges due and on complying with the conditions of carriage.
+- (2.) Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
+- (3.) If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
 
 <a id="DLM2794816"></a>
 
-##### *Article 14*
+##### Article 14
 
-- The consignor and the consignee can respectively enforce all the rights given them by [Articles 12](#DLM219191) and [13](#DLM219192), each in his own name, whether he is acting in his own interest or in the interest of another, provided that he carries out the obligations imposed by the contract of carriage.
+The consignor and the consignee can respectively enforce all the rights given them by Articles 12 and 13, each in his own name, whether he is acting in his own interest or in the interest of another, provided that he carries out the obligations imposed by the contract of carriage.
 
 <a id="DLM2794817"></a>
 
-##### *Article 15*
+##### Article 15
 
-- 1. [Articles 12](#DLM219191), [13](#DLM219192) and [14](#DLM219193) do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
-- 2. The provisions of [Articles 12](#DLM219191), [13](#DLM219192) and [14](#DLM219193) can only be varied by express provision in the air waybill or the receipt for the cargo.
+- (1.) Articles 12, 13 and 14 do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
+- (2.) The provisions of Articles 12, 13 and 14 can only be varied by express provision in the air waybill or the receipt for the cargo.
 
 <a id="DLM2794818"></a>
 
-##### *Article 16*
+##### Article 16
 
-- 1. The consignor must furnish such information and such documents as are necessary to meet the formalities of customs, octroi or police before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, his servants or agents.
-- 2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
+- (1.) The consignor must furnish such information and such documents as are necessary to meet the formalities of customs, octroi or police before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, his servants or agents.
+- (2.) The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
 <a id="DLM219196"></a>
 
-### Chapter III Liability of the Carrier
+### Chapter III Liability of the carrier
 
 <a id="DLM2794819"></a>
 
-##### *Article 17*
+##### Article 17
 
-- The carrier is liable for damage sustained in the event of the death or wounding of a passenger or any other bodily injury suffered by a passenger, if the accident which caused the damage so sustained took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
+The carrier is liable for damage sustained in the event of the death or wounding of a passenger or any other bodily injury suffered by a passenger, if the accident which caused the damage so sustained took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
 
 <a id="DLM2794820"></a>
 
-##### *Article 18*
+##### Article 18
 
-- 1. The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, any registered baggage, if the occurrence which caused the damage so sustained took place during the carriage by air.
-- 2. The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the occurrence which caused the damage so sustained took place during the carriage by air.
-- 3. However, the carrier is not liable if he proves that the destruction, loss of, or damage to, the cargo resulted solely from one or more of the following:
-  - a) inherent defect, quality or vice of that cargo;
-  - b) defective packing of that cargo performed by a person other than the carrier or his servants or agents;
-  - c) an act of war or an armed conflict;
-  - d) an act of public authority carried out in connection with the entry, exit or transit of the cargo.
-- 4. The carriage by air within the meaning of the preceding paragraphs of this Article comprises the period during which the baggage or cargo is in the charge of the carrier, whether in an airport or on board an aircraft, or, in the case of a landing outside an airport, in any place whatsoever.
-- 5. The period of the carriage by air does not extend to any carriage by land, by sea or by river performed outside an airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transhipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air.
+- (1.) The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, any registered baggage, if the occurrence which caused the damage so sustained took place during the carriage by air.
+- (2.) The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the occurrence which caused the damage so sustained took place during the carriage by air.
+- (3.) However, the carrier is not liable if he proves that the destruction, loss of, or damage to, the cargo resulted solely from one or more of the following:
+  - (a) inherent defect, quality or vice of that cargo;
+  - (b) defective packing of that cargo performed by a person other than the carrier or his servants or agents;
+  - (c) an act of war or an armed conflict;
+  - (d) an act of public authority carried out in connexion with the entry, exit or transit of the cargo.
+- (4.) The carriage by air within the meaning of the preceding paragraphs of this Article comprises the period during which the baggage or cargo is in the charge of the carrier, whether in an airport or on board an aircraft, or, in the case of a landing outside an airport, in any place whatsoever.
+- (5.) The period of the carriage by air does not extend to any carriage by land, by sea or by river performed outside an airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transhipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air.
 
 <a id="DLM2794821"></a>
 
-##### *Article 19*
+##### Article 19
 
-- The carrier is liable for damage occasioned by delay in the carriage by air of passengers, baggage or cargo.
+The carrier is liable for damage occasioned by delay in the carriage by air of passengers, baggage or cargo.
 
 <a id="DLM2794822"></a>
 
-##### *Article 20*
+##### Article 20
 
-- In the carriage of passengers and baggage, and in the case of damage occasioned by delay in the carriage of cargo, the carrier shall not be liable if he proves that he and his servants and agents have taken all necessary measures to avoid the damage or that it was impossible for them to take such measures.
+In the carriage of passengers and baggage, and in the case of damage occasioned by delay in the carriage of cargo, the carrier shall not be liable if he proves that he and his servants and agents have taken all necessary measures to avoid the damage or that it was impossible for them to take such measures.
 
 <a id="DLM2794823"></a>
 
-##### *Article 21*
+##### Article 21
 
-- 1. In the carriage of passengers and baggage, if the carrier proves that the damage was caused by or contributed to by the negligence of the person suffering the damage the Court may, in accordance with the provisions of its own law, exonerate the carrier wholly or partly from his liability.
-- 2. In the carriage of cargo, if the carrier proves that the damage was caused by or contributed to by the negligence or other wrongful act or omission of the person claiming compensation, or the person from whom he derives his rights, the carrier shall be wholly or partly exonerated from his liability to the claimant to the extent that such negligence or wrongful act or omission caused or contributed to the damage.
+- (1.) In the carriage of passengers and baggage, if the carrier proves that the damage was caused by or contributed to by the negligence of the person suffering the damage the Court may, in accordance with the provisions of its own law, exonerate the carrier wholly or partly from his liability.
+- (2.) In the carriage of cargo, if the carrier proves that the damage was caused by or contributed to by the negligence or other wrongful act or omission of the person claiming compensation, or the person from whom he derives his rights, the carrier shall be wholly or partly exonerated from his liability to the claimant to the extent that such negligence or wrongful act or omission caused or contributed to the damage.
 
 <a id="DLM2794824"></a>
 
-##### *Article 22 (As it reads where Additional Protocol No 1 applies)*
+##### Article 22 (as it reads where Additional Protocol No. 1 applies)
 
-- 1. In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 8 300 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
-- 2. In the carriage of registered baggage and of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the consignor's actual interest in delivery at destination.
-- 3. As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
-- 4. The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
+- (1.) In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 8 300 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
+- (2.) In the carriage of registered baggage and of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the consignor's actual interest in delivery at destination.
+- (3.) As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
+- (4.) The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
 - Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraphs 1, 2 and 3 of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of 125 000 monetary units per passenger with respect to paragraph 1 of Article 22; 250 monetary units per kilogramme with respect to paragraph 2 of Article 22; and 5 000 monetary units per passenger with respect to paragraph 3 of Article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
 
 <a id="DLM2794825"></a>
 
-##### *Article 22 (As it reads where Additional Protocol No 2 applies but not Protocol No 4)*
+##### Article 22 (as it reads where Additional Protocol No. 2 applies but not Protocol No. 4)
 
-- 1. In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 16 600 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
-- 2. a) in the carriage of registered baggage and of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the passenger or consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the passenger's or consignor's actual interest in delivery at destination.
-- b) in the case of loss, damage or delay of part of registered baggage or cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the loss, damage or delay of a part of the registered baggage or cargo or of an object contained therein, affects the value of other packages covered by the same baggage check or the same air waybill, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
-- 3. As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
-- 4. The limits prescribed in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
-- 5. The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
-- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraphs 1, 2(a) and 3 of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of 250 000 monetary units per passenger with respect to paragraph 1 of Article 22; 250 monetary units per kilogramme with respect to paragraph 2(a) of Article 22; and 5 000 monetary units per passenger with respect to paragraph 3 of Article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
+- (1.) In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 16 600 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
+- (2. a) In the carriage of registered baggage and of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the passenger or consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the passenger's or consignor's actual interest in delivery at destination.
+- (b) In the case of loss, damage or delay of part of registered baggage or cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the loss, damage or delay of a part of the registered baggage or cargo or of an object contained therein, affects the value of other packages covered by the same baggage check or the same air waybill, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
+- (3.) As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
+- (4.) The limits prescribed in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+- (5.) The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
+- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraphs 1, 2 a) and 3 of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of 250 000 monetary units per passenger with respect to paragraph 1 of Article 22; 250 monetary units per kilogramme with respect to paragraph 2 a) of Article 22; and 5 000 monetary units per passenger with respect to paragraph 3 of Article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
 
 <a id="DLM2794826"></a>
 
-##### *Article 22 (As it reads where Additional Protocol No 2 and Protocol No 4 apply)*
+##### Article 22 (as it reads where Additional Protocol No. 2 and Protocol No. 4 apply)
 
-- 1. In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 16 600 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
-- 2. a) in the carriage of registered baggage, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the passenger or consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the passenger's or, consignor's actual interest in delivery at destination.
-- b) in the carriage of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the consignor's actual interest in delivery at destination.
-- c) in the case of loss, damage or delay of part of registered baggage or cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the loss, damage or delay of a part of the registered baggage or cargo or of an object contained therein, affects the value of other packages covered by the same baggage check or the same air waybill, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
-- 3. As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
-- 4. The limits prescribed in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff. The foregoing provision shall not apply if the amount of the damage awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
-- 5. The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
-- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraphs 1, 2(a) and 3 of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of 250 000 monetary units per passenger with respect to paragraph 1 of Article 22; and 250 monetary units per kilogramme with respect to paragraph 2(a) of Article 22 and 5000 monetary units per passenger with respect to paragraph 3 of article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
-- 6. The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
-- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 2(b) of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of two hundred and fifty monetary units per kilogramme. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. This sum may be converted into the national currency concerned in round figures. The conversion of this sum into the national currency shall be made according to the law of the State concerned.
+- (1.) In the carriage of persons the liability of the carrier for each passenger is limited to the sum of 16 600 Special Drawing Rights. Where, in accordance with the law of the court seised of the case, damages may be awarded in the form of periodic payments, the equivalent capital value of the said payments shall not exceed this limit. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
+- (2. a) In the carriage of registered baggage, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the passenger or consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the passenger's or consignor's actual interest in delivery at destination.
+- (b) In the carriage of cargo, the liability of the carrier is limited to a sum of 17 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that that sum is greater than the consignor's actual interest in delivery at destination.
+- (c) In the case of loss, damage or delay of part of registered baggage or cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the loss, damage or delay of a part of the registered baggage or cargo or of an object contained therein, affects the value of other packages covered by the same baggage check or the same air waybill, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
+- (3.) As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 332 Special Drawing Rights per passenger.
+- (4.) The limits prescribed in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff. The foregoing provision shall not apply if the amount of the damage awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+- (5.) The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
+- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraphs 1, 2 a) and 3 of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of 250 000 monetary units per passenger with respect to paragraph 1 of Article 22; and 250 monetary units per kilogramme with respect to paragraph 2 a) of Article 22 and 5000 monetary units per passenger with respect to paragraph 3 of article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
+- (6.) The sums mentioned in terms of the Special Drawing Right in this Article shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgment. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgment, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a High Contracting Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that High Contracting Party.
+- Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 2 b) of Article 22 may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier in judicial proceedings in their territories is fixed at a sum of two hundred and fifty monetary units per kilogramme. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. This sum may be converted into the national currency concerned in round figures. The conversion of this sum into the national currency shall be made according to the law of the State concerned.
 
 <a id="DLM2794827"></a>
 
-##### *Article 23*
+##### Article 23
 
 - (1) Any provision tending to relieve the carrier of liability or to fix a lower limit than that which is laid down in this Convention shall be null and void, but the nullity of any such provision does not involve the nullity of the whole contract, which shall remain subject to the provisions of this Convention.
-- (12) Paragraph (1) of this Article shall not apply to provisions governing loss or damage resulting from the inherent defect, quality or vice of the cargo carried.
+- (2) Paragraph (1) of this Article shall not apply to provisions governing loss or damage resulting from the inherent defect, quality or vice of the cargo carried.
 
 <a id="DLM2794828"></a>
 
-##### *Article 24*
+##### Article 24
 
-- 1. In the carriage of passengers and baggage, any action for damages, however founded, can only be brought subject to the conditions and limits set out in this Convention, without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights.
-- 2. In the carriage of cargo, any action for damages, however founded, whether under this Convention or in contract or in tort or otherwise, can only be brought subject to the conditions and limits of liability set out in this Convention without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights. Such limits of liability constitute maximum limits and may not be exceeded whatever the circumstances which gave rise to the liability.
+- (1.) In the carriage of passengers and baggage, any action for damages, however founded, can only be brought subject to the conditions and limits set out in this Convention, without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights.
+- (2.) In the carriage of cargo, any action for damages, however founded, whether under this Convention or in contract or in tort or otherwise, can only be brought subject to the conditions and limits of liability set out in this Convention without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights. Such limits of liability constitute maximum limits and may not be exceeded whatever the circumstances which gave rise to the liability.
 
 <a id="DLM2794829"></a>
 
-##### *Article 25*
+##### Article 25
 
-- In the carriage of passengers and baggage, the limits of liability specified in [Article 22](#DLM219302) shall not apply if it is proved that the damage resulted from an act or omission of the carrier, his servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that he was acting within the scope of his employment.
+In the carriage of passengers and baggage, the limits of liability specified in Article 22 shall not apply if it is proved that the damage resulted from an act or omission of the carrier, his servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that he was acting within the scope of his employment.
 
 <a id="DLM2794830"></a>
 
-##### *Article 25A*
+##### Article 25A
 
-- (1) If an action is brought against a servant or agent of the carrier arising out of damage to which this Convention relates, such servant or agent, if he proves that he acted within the scope of his employment, shall be entitled to avail himself of the limits of liability which that carrier himself is entitled to invoke under [Article 22](#DLM219302).
+- (1) If an action is brought against a servant or agent of the carrier arising out of damage to which this Convention relates, such servant or agent, if he proves that he acted within the scope of his employment, shall be entitled to avail himself of the limits of liability which that carrier himself is entitled to invoke under Article 22.
 - (2) The aggregate of the amounts recoverable from the carrier, his servants and agents, in that case, shall not exceed the said limits.
-- 3. In the carriage of passengers and baggage, the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
+- (3.) In the carriage of passengers and baggage, the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
 
 <a id="DLM2794831"></a>
 
-##### *Article 26*
+##### Article 26
 
 - (1) Receipt by the person entitled to delivery of baggage or cargo without complaint is *prima facie* evidence that the same has been delivered in good condition and in accordance with the document of carriage.
 - (2) In the case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within seven days from the date of receipt in the case of baggage and fourteen days from the date of receipt in the case of cargo. In the case of delay the complaint must be made at the latest within twenty-one days from the date on which the baggage or cargo have been placed at his disposal.
@@ -8658,27 +8790,27 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794832"></a>
 
-##### *Article 27*
+##### Article 27
 
-- In the case of the death of the person liable, an action for damages lies in accordance with the terms of this Convention against those legally representing his estate.
+In the case of the death of the person liable, an action for damages lies in accordance with the terms of this Convention against those legally representing his estate.
 
 <a id="DLM2794833"></a>
 
-##### *Article 28*
+##### Article 28
 
 - (1) An action for damages must be brought, at the option of the plaintiff, in the territory of one of the High Contracting Parties, either before the court having jurisdiction where the carrier is ordinarily resident, or has his principal place of business, or has an establishment by which the contract has been made or before the court having jurisdiction at the place of destination.
 - (2) Questions of procedure shall be governed by the law of the court seised of the case.
 
 <a id="DLM2794834"></a>
 
-##### *Article 29*
+##### Article 29
 
 - (1) The right to damages shall be extinguished if an action is not brought within two years, reckoned from the date of arrival at the destination, or from the date on which the aircraft ought to have arrived, or from the date on which the carriage stopped.
 - (2) The method of calculating the period of limitation shall be determined by the law of the court seised of the case.
 
 <a id="DLM2794835"></a>
 
-##### *Article 30*
+##### Article 30
 
 - (1) In the case of carriage to be performed by various successive carriers and falling within the definition set-out in the third paragraph of Article 1, each carrier who accepts passengers, baggage or cargo is subjected to the rules set out in this Convention, and is deemed to be one of the contracting parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under his supervision.
 - (2) In the case of carriage of this nature, the passenger or his representative can take action only against the carrier who performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier assumed liability for the whole journey.
@@ -8686,58 +8818,58 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794836"></a>
 
-##### *Article 30A*
+##### Article 30A
 
-- Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
+Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
 
 <a id="DLM219315"></a>
 
-### Chapter IV Provisions Relating to Combined Carriage
+### Chapter IV Provisions relating to combined carriage
 
 <a id="DLM2794837"></a>
 
-##### *Article 31*
+##### Article 31
 
 - (1) In the case of combined carriage performed partly by air and partly by any other mode of carriage, the provisions of this Convention apply only to the carriage by air, provided that the carriage by air falls within the terms of Article 1.
 - (2) Nothing in this Convention shall prevent the parties in the case of combined carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
 
 <a id="DLM219317"></a>
 
-### Chapter V General and Final Provisions
+### Chapter V General and final provisions
 
 <a id="DLM2794838"></a>
 
-##### *Article 32*
+##### Article 32
 
-- Any clause contained in the contract and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void. Nevertheless for the carriage of cargo arbitration clauses are allowed, subject to this Convention, if the arbitration is to take place within one of the jurisdictions referred to in the first paragraph of [Article 28](#DLM219311).
+Any clause contained in the contract and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void. Nevertheless for the carriage of cargo arbitration clauses are allowed, subject to this Convention, if the arbitration is to take place within one of the jurisdictions referred to in the first paragraph of Article 28.
 
 <a id="DLM2794839"></a>
 
-##### *Article 33*
+##### Article 33
 
-- Except as provided in paragraph 3 of Article 5, nothing in this Convention shall prevent the carrier either from refusing to enter into any contract of carriage, or from making regulations which do not conflict with the provisions of this Convention.
+Except as provided in paragraph 3 of Article 5, nothing in this Convention shall prevent the carrier either from refusing to enter into any contract of carriage, or from making regulations which do not conflict with the provisions of this Convention.
 
 <a id="DLM2794840"></a>
 
-##### *Article 34*
+##### Article 34
 
-- The provisions of [Articles 3 to 8](#DLM219184) inclusive relating to documents of carriage shall not apply in the case of carriage performed in extraordinary circumstances outside the normal scope of an air carrier's business.
+The provisions of Articles 3 to 8 inclusive relating to documents of carriage shall not apply in the case of carriage performed in extraordinary circumstances outside the normal scope of an air carrier's business.
 
 <a id="DLM2794841"></a>
 
-##### *Article 35*
+##### Article 35
 
-- The expression “days” when used in this Convention means current days not working days.
+The expression “days” when used in this Convention means current days not working days.
 
 <a id="DLM2794842"></a>
 
-##### *Article 36*
+##### Article 36
 
-- The Convention is drawn up in French in a single copy which shall remain deposited in the archives of the Ministry for Foreign Affairs of Poland and of which one duly certified copy shall be sent by the Polish Government to the Government of each of the High Contracting Parties.
+The Convention is drawn up in French in a single copy which shall remain deposited in the archives of the Ministry for Foreign Affairs of Poland and of which one duly certified copy shall be sent by the Polish Government to the Government of each of the High Contracting Parties.
 
 <a id="DLM2794843"></a>
 
-##### *Article 37*
+##### Article 37
 
 - (1) This Convention shall be ratified. The instruments of ratification shall be deposited in the archives of the Ministry for Foreign Affairs of Poland, which will notify the deposit to the Government of each of the High Contracting Parties.
 - (2) As soon as this Convention shall have been ratified by five of the High Contracting Parties it shall come into force as between them on the ninetieth day after the deposit of the fifth ratification. Thereafter it shall come into force between the High Contracting Parties who shall have ratified and the High Contracting Party who deposits his instrument of ratification on the ninetieth day after the deposit.
@@ -8745,7 +8877,7 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794844"></a>
 
-##### *Article 38*
+##### Article 38
 
 - (1) This Convention shall, after it has come into force, remain open for accession by any State.
 - (2) The accession shall be effected by a notification addressed to the Government of the Republic of Poland, which will inform the Government of each of the High Contracting Parties thereof.
@@ -8753,14 +8885,14 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794845"></a>
 
-##### *Article 39*
+##### Article 39
 
 - (1) Any one of the High Contracting Parties may denounce this Convention by a notification addressed to the Government of the Republic of Poland, which will at once inform the Government of each of the High Contracting Parties.
 - (2) Denunciation shall take effect six months after the notification of denunciation, and shall operate only as regards the Party who shall have proceeded to denunciation.
 
 <a id="DLM2794846"></a>
 
-##### *Article 40*
+##### Article 40
 
 - (1) Any High Contracting Party may, at the time of signature or of deposit of ratification or of accession declare that the acceptance which he gives to this Convention does not apply to all or any of his colonies, protectorates, territories under mandate, or any other territory subject to his sovereignty or his authority, or any territory under his suzerainty.
 - (2) Accordingly any High Contracting Party may subsequently accede separately in the name of all or any of his colonies, protectorates, territories under mandate or any other territory subject to his sovereignty or to his authority or any territory under his suzerainty which has been thus excluded by his original declaration.
@@ -8768,398 +8900,402 @@ The annual report shall separately identify all financial and performance matter
 
 <a id="DLM2794847"></a>
 
-##### *Article 40A*
+##### Article 40A
 
-- (1) In Article 37 paragraph 2, and Article 40, paragraph 1, the expression a “High Contracting Party” shall mean a *State*. In all other cases, the expression “High Contracting Party” shall mean a State whose ratification of or adherence to the Convention has become effective and whose denunciation thereof has not become effective.
-- (2) For the purposes of the Convention the word “territory” means not only the metropolitan territory of a State but also all other territories for the foreign relations of which that State is responsible.
+- (1) In Article 37 paragraph 2, and Article 40, paragraph 1, the expression a *High Contracting Party* shall mean a *State*. In all other cases, the expression *High Contracting Party* shall mean a State whose ratification of or adherence to the Convention has become effective and whose denunciation thereof has not become effective.
+- (2) For the purposes of the Convention the word *territory* means not only the metropolitan territory of a State but also all other territories for the foreign relations of which that State is responsible.
 
 <a id="DLM2794848"></a>
 
-##### *Article 41*
+##### Article 41
 
-- Any High Contracting Party shall be entitled not earlier than two years after the coming into force of this Convention to call for the assembling of a new international Conference in order to consider any improvements which may be made in this Convention. To this end he will communicate with the Government of the French Republic which will take the necessary measures to make preparations for such Conference.
-- This Convention done at Warsaw on the 12th October, 1929, shall remain open for signature until the 31st January, 1930.
-- *(Here follow the signatures of the Plenipotentiaries of the States on behalf of which the Convention was signed.)*
+Any High Contracting Party shall be entitled not earlier than two years after the coming into force of this Convention to call for the assembling of a new international Conference in order to consider any improvements which may be made in this Convention. To this end he will communicate with the Government of the French Republic which will take the necessary measures to make preparations for such Conference.
+
+This Convention done at Warsaw on the 12th October, 1929, shall remain open for signature until the 31st January, 1930.
+
+*(Here follow the signatures of the Plenipotentiaries of the States on behalf of which the Convention was signed.)*
 
 <a id="DLM219333"></a>
 
-## ADDITIONAL PROTOCOL
+## Additional Protocol
 
 <a id="DLM2794849"></a>
 
 ##### (With reference to Article 2)
 
-- The High Contracting Parties reserve to themselves the right to declare at the time of ratification or of accession that the first paragraph of [Article 2](#DLM219177) of this Convention shall not apply to international carriage by air performed directly by the State, its colonies, protectorates or mandated territories or by any other territory under its sovereignty, suzerainty or authority.
+The High Contracting Parties reserve to themselves the right to declare at the time of ratification or of accession that the first paragraph of Article 2 of this Convention shall not apply to international carriage by air performed directly by the State, its colonies, protectorates or mandated territories or by any other territory under its sovereignty, suzerainty or authority.
 
-<a id="DLM3143137"></a>
+<a id="DLM219336"></a>
 
-##### **Additional Provisions of the Hague Protocol Affecting the Warsaw Convention**
+## Additional Provisions of the Hague Protocol Affecting the Warsaw Convention
 
 <a id="DLM219338"></a>
 
-### Chapter II Scope of Application of the Convention as Amended
+### Chapter II Scope of application of the Convention as amended
 
-<a id="DLM2794850"></a>
+<a id="DLM3688400"></a>
 
-##### *Article XVIII*
+#### Article XVIII
 
-- The Convention as amended by this Protocol shall apply to international carriage as defined in [Article 1](#DLM219176) of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two parties to this Protocol or within the territory of a single party to this Protocol with an agreed stopping place within the territory of another State.
+The Convention as amended by this Protocol shall apply to international carriage as defined in Article 1 of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two parties to this Protocol or within the territory of a single party to this Protocol with an agreed stopping place within the territory of another State.
 
 <a id="DLM219340"></a>
 
-### Chapter III Final Clauses
+### Chapter III Final clauses
 
-<a id="DLM2794851"></a>
+<a id="DLM3688401"></a>
 
-##### *Article XIX*
+#### Article XIX
 
-- As between the Parties to this Protocol, the Convention and the Protocol shall be read and interpreted together as one single instrument and shall be known as the Warsaw Convention as amended at The Hague, 1955.
+As between the Parties to this Protocol, the Convention and the Protocol shall be read and interpreted together as one single instrument and shall be known as the Warsaw Convention as amended at The Hague, 1955.
 
-<a id="DLM2794852"></a>
+<a id="DLM3688402"></a>
 
-##### *Article XX*
+#### Article XX
 
-- Until the date on which this Protocol comes into force in accordance with the provisions of Article XXII, paragraph 1, it shall remain open for signature on behalf of any State which up to that date has ratified or adhered to the Convention or which has participated in the Conference at which this Protocol was adopted.
+Until the date on which this Protocol comes into force in accordance with the provisions of Article XXII, paragraph 1, it shall remain open for signature on behalf of any State which up to that date has ratified or adhered to the Convention or which has participated in the Conference at which this Protocol was adopted.
 
-<a id="DLM2794853"></a>
+<a id="DLM3688403"></a>
 
-##### *Article XXI*
+#### Article XXI
 
-- 1. This Protocol shall be subject to ratification by the signatory States.
-- 2. Ratification of this Protocol by any State which is not a party to the Convention shall have the effect of adherence to the Convention as amended by this Protocol.
-- 3. The instruments of ratification shall be deposited with the Government of the People's Republic of Poland.
+- (1.) This Protocol shall be subject to ratification by the signatory States.
+- (2.) Ratification of this Protocol by any State which is not a party to the Convention shall have the effect of adherence to the Convention as amended by this Protocol.
+- (3.) The instruments of ratification shall be deposited with the Government of the People's Republic of Poland.
 
-<a id="DLM2794854"></a>
+<a id="DLM3688404"></a>
 
-##### *Article XXII*
+#### Article XXII
 
-- 1. As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
-- 2. As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the People's Republic of Poland.
+- (1.) As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
+- (2.) As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the People's Republic of Poland.
 
-<a id="DLM2794855"></a>
+<a id="DLM3688405"></a>
 
-##### *Article XXIII*
+#### Article XXIII
 
-- 1. This Protocol shall, after it has come into force, be open for adherence by any non-signatory State.
-- 2. Adherence to this Protocol by any State which is not a Party to the Convention shall have the effect of adherence to the Convention as amended by this Protocol.
-- 3. Adherence shall be effected by the deposit of an instrument of adherence with the Government of the People's Republic of Poland and shall take effect on the ninetieth day after the deposit.
+- (1.) This Protocol shall, after it has come into force, be open for adherence by any non-signatory State.
+- (2.) Adherence to this Protocol by any State which is not a Party to the Convention shall have the effect of adherence to the Convention as amended by this Protocol.
+- (3.) Adherence shall be effected by the deposit of an instrument of adherence with the Government of the People's Republic of Poland and shall take effect on the ninetieth day after the deposit.
 
-<a id="DLM2794856"></a>
+<a id="DLM3688406"></a>
 
-##### *Article XXIV*
+#### Article XXIV
 
-- 1. Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the People's Republic of Poland.
-- 2. Denunciation shall take effect six months after the date of receipt by the Government of the People's Republic of Poland of the notification of denunciation.
-- 3. As between the Parties to this Protocol, denunciation by any of them of the Convention in accordance with [Article 39](#DLM219326) thereof shall not be construed in any way as a denunciation of the Convention as amended by this Protocol.
+- (1.) Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the People's Republic of Poland.
+- (2.) Denunciation shall take effect six months after the date of receipt by the Government of the People's Republic of Poland of the notification of denunciation.
+- (3.) As between the Parties to this Protocol, denunciation by any of them of the Convention in accordance with Article 39 thereof shall not be construed in any way as a denunciation of the Convention as amended by this Protocol.
 
-<a id="DLM2794857"></a>
+<a id="DLM3688407"></a>
 
-##### *Article XXV*
+#### Article XXV
 
-- 1. This Protocol shall apply to all territories for the foreign relations of which a State Party to this Protocol is responsible, with the exception of territories in respect of which a declaration has been made in accordance with paragraph 2 of this Article.
-- 2. Any State may, at the time of deposit of its instrument of ratification or adherence, declare that its acceptance of this Protocol does not apply to any one or more of the territories for the foreign relations of which such State is responsible.
-- 3. Any State may subsequently, by notification to the Government of the People's Republic of Poland, extend the application of this Protocol to any or all of the territories regarding which it has made a declaration in accordance with paragraph 2 of this Article. The notification shall take effect on the ninetieth day after its receipt by that Government.
-- 4. Any State Party to this Protocol may denounce it, in accordance with the provisions of Article XXIV, paragraph 1, separately for any or all of the territories for the foreign relations of which such State is responsible.
+- (1.) This Protocol shall apply to all territories for the foreign relations of which a State Party to this Protocol is responsible, with the exception of territories in respect of which a declaration has been made in accordance with paragraph 2 of this Article.
+- (2.) Any State may, at the time of deposit of its instrument of ratification or adherence, declare that its acceptance of this Protocol does not apply to any one or more of the territories for the foreign relations of which such State is responsible.
+- (3.) Any State may subsequently, by notification to the Government of the People's Republic of Poland, extend the application of this Protocol to any or all of the territories regarding which it has made a declaration in accordance with paragraph 2 of this Article. The notification shall take effect on the ninetieth day after its receipt by that Government.
+- (4.) Any State Party to this Protocol may denounce it, in accordance with the provisions of Article XXIV, paragraph 1, separately for any or all of the territories for the foreign relations of which such State is responsible.
 
-<a id="DLM2794858"></a>
+<a id="DLM3688408"></a>
 
-##### *Article XXVI*
+#### Article XXVI
 
-- No reservation may be made to this Protocol except that a State may at any time declare by a notification addressed to the Government of the People's Republic of Poland that the Convention as amended by this Protocol shall not apply to the carriage of persons, cargo and baggage for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities.
+No reservation may be made to this Protocol except that a State may at any time declare by a notification addressed to the Government of the People's Republic of Poland that the Convention as amended by this Protocol shall not apply to the carriage of persons, cargo and baggage for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities.
 
-<a id="DLM2794859"></a>
+<a id="DLM3688409"></a>
 
-##### *Article XXVII*
+#### Article XXVII
 
-- The Government of the People's Republic of Poland shall give immediate notice to the Governments of all States signatories to the Convention or this Protocol, all States Parties to the Convention or this Protocol, and all States Members of the International Civil Aviation Organization or of the United Nations and to the International Civil Aviation Organization:
-  - (a) of any signature of this Protocol and the date thereof;
-  - (b) of the deposit of any instrument of ratification or adherence in respect of this Protocol and the date thereof;
-  - (c) of the date on which this Protocol comes into force in accordance with Article XXII, paragraph 1;
-  - (d) of the receipt of any notification of denunciation and the date thereof;
-  - (e) of the receipt of any declaration or notification made under [Article XXV](#DLM219347) and the date thereof; and
-  - (f) of the receipt of any notification made under [Article XXVI](#DLM219348) and the date thereof.
+The Government of the People's Republic of Poland shall give immediate notice to the Governments of all States signatories to the Convention or this Protocol, all States Parties to the Convention or this Protocol, and all States Members of the International Civil Aviation Organization or of the United Nations and to the International Civil Aviation Organization:
+
+- (a) of any signature of this Protocol and the date thereof;
+- (b) of the deposit of any instrument of ratification or adherence in respect of this Protocol and the date thereof;
+- (c) of the date on which this Protocol comes into force in accordance with Article XXII, paragraph 1;
+- (d) of the receipt of any notification of denunciation and the date thereof;
+- (e) of the receipt of any declaration or notification made under Article XXV and the date thereof; and
+- (f) of the receipt of any notification made under Article XXVI and the date thereof.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorised, have signed this Protocol.
 
 DONE at The Hague on the twenty-eighth day of the month of September of the year One Thousand Nine Hundred and Fifty-five, in three authentic texts in the English, French and Spanish languages. In the case of any inconsistency, the text in the French language, in which language the Convention was drawn up, shall prevail.
 
-This Protocol shall be deposited with the Government of the People's Republic of Poland with which, in accordance with [Article XX](#DLM219342), it shall remain open for signature, and that Government shall send certified copies thereof to the Governments of all States signatories to the Convention or this Protocol, all States Parties to the Convention or this Protocol, and all States Members of the International Civil Aviation Organisation or of the United Nations and to the International Civil Aviation Organisation.
+This Protocol shall be deposited with the Government of the People's Republic of Poland with which, in accordance with Article XX, it shall remain open for signature, and that Government shall send certified copies thereof to the Governments of all States signatories to the Convention or this Protocol, all States Parties to the Convention or this Protocol, and all States Members of the International Civil Aviation Organisation or of the United Nations, and to the International Civil Aviation Organisation.
 
 *(Here follow the signatures of the Plenipotentiaries of the States on behalf of which the Protocol was signed.)*
 
-<a id="DLM3143138"></a>
+<a id="DLM219350"></a>
 
-##### **Additional Provisions of Additional Protocol No 1 Affecting the Warsaw Convention**
+## Additional Provisions of Additional Protocol No. 1 Affecting the Warsaw Convention
 
 <a id="DLM219352"></a>
 
-### Chapter II Scope of Application of the Convention as Amended
+### Chapter II Scope of application of the Convention as amended
 
 <a id="DLM2794860"></a>
 
 ##### *Article III*
 
-- The Warsaw Convention as amended by this Protocol shall apply to international carriage as defined in [Article 1](#DLM219176) of the Convention, provided that the place of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol, or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
+The Warsaw Convention as amended by this Protocol shall apply to international carriage as defined in Article 1 of the Convention, provided that the place of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol, or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
 
 <a id="DLM219354"></a>
 
-### Chapter III Final Clauses
+### Chapter III Final clauses
 
-<a id="DLM2794861"></a>
+<a id="DLM3688410"></a>
 
-##### *Article IV*
+#### Article IV
 
-- As between the Parties to this Protocol, the Convention and the Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended by Additional Protocol No 1 of Montreal, 1975*.
+As between the Parties to this Protocol, the Convention and the Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended by Additional Protocol No. 1 of Montreal, 1975*.
 
-<a id="DLM2794862"></a>
+<a id="DLM3688411"></a>
 
-##### *Article V*
+#### Article V
 
-- Until the date on which this Protocol comes into force in accordance with the provisions of [Article VII](#DLM219358), it shall remain open for signature by any State.
+Until the date on which this Protocol comes into force in accordance with the provisions of Article VII, it shall remain open for signature by any State.
 
-<a id="DLM2794863"></a>
+<a id="DLM3688412"></a>
 
-##### *Article VI*
+#### Article VI
 
-- 1. This Protocol shall be subject to ratification by the signatory States.
-- 2. Ratification of this Protocol by any State which is not a Party to the Warsaw Convention shall have the effect of accession to the Convention as amended by this Protocol.
-- 3. The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
+- (1.) This Protocol shall be subject to ratification by the signatory States.
+- (2.) Ratification of this Protocol by any State which is not a Party to the Warsaw Convention shall have the effect of accession to the Convention as amended by this Protocol.
+- (3.) The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
 
-<a id="DLM2794864"></a>
+<a id="DLM3688413"></a>
 
-##### *Article VII*
+#### Article VII
 
-- 1. As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
-- 2. As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
+- (1.) As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
+- (2.) As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
 
-<a id="DLM2794865"></a>
+<a id="DLM3688414"></a>
 
-##### *Article VIII*
+#### Article VIII
 
-- 1. This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
-- 2. Accession to this Protocol by any State which is not a Party to the Convention shall have the effect of accession to the Convention as amended by this Protocol.
-- 3. Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
+- (1.) This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
+- (2.) Accession to this Protocol by any State which is not a Party to the Convention shall have the effect of accession to the Convention as amended by this Protocol.
+- (3.) Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
 
-<a id="DLM2794866"></a>
+<a id="DLM3688415"></a>
 
-##### *Article IX*
+#### Article IX
 
-- 1. Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
-- 2. Denunciation shall take effect six months after the receipt by the Government of the Polish People's Republic of the notification of denunciation.
-- 3. As between the Parties to this Protocol, denunciation by any of them of the Convention in accordance with [Article 39](#DLM219326) thereof shall not be construed in any way as a denunciation of the Convention as amended by this Protocol.
+- (1.) Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
+- (2.) Denunciation shall take effect six months after the receipt by the Government of the Polish People's Republic of the notification of denunciation.
+- (3.) As between the Parties to this Protocol, denunciation by any of them of the Convention in accordance with Article 39 thereof shall not be construed in any way as a denunciation of the Convention as amended by this Protocol.
 
-<a id="DLM2794867"></a>
+<a id="DLM3688416"></a>
 
-##### *Article X*
+#### Article X
 
-- No reservation may be made to this Protocol.
+No reservation may be made to this Protocol.
 
-<a id="DLM2794868"></a>
+<a id="DLM3688417"></a>
 
-##### *Article XI*
+#### Article XI
 
-- The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or of that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol and other relevant information.
+The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or of that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol and other relevant information.
 
-<a id="DLM2794869"></a>
+<a id="DLM3688418"></a>
 
-##### *Article XII*
+#### Article XII
 
-- As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the “Guadalajara Convention”) any reference to the “Warsaw Convention” contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended by Additional Protocol No 1 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph (b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the “Guadalajara Convention”) any reference to the “Warsaw Convention” contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended by Additional Protocol No. 1 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
 
-<a id="DLM2794870"></a>
+<a id="DLM3688419"></a>
 
-##### *Article XIII*
+#### Article XIII
 
-- This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of International Civil Aviation Organization and thereafter until it comes into force in accordance with [Article VII](#DLM219358) at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
+This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article VII at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
 DONE at Montreal on the twenty-fifth day of the month of September of the year One Thousand Nine Hundred and Seventy-five in four authentic texts in the English, French, Russian and Spanish languages. In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
 
-<a id="DLM3143139"></a>
+<a id="DLM219367"></a>
 
-##### **Additional Provisions of Additional Protocol No 2 Affecting the Warsaw Convention**
+## Additional Provisions of Additional Protocol No. 2 Affecting the Warsaw Convention
 
 <a id="DLM219369"></a>
 
-### Chapter II Scope of Application of the Convention as Amended
+### Chapter II Scope of application of the Convention as amended
 
-<a id="DLM2794871"></a>
+<a id="DLM3688420"></a>
 
-##### *Article III*
+#### Article III
 
-- The Warsaw Convention as amended at The Hague in 1955 and by this Protocol shall apply to international carriage as defined in [Article 1](#DLM219176) of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
+The Warsaw Convention as amended at The Hague in 1955 and by this Protocol shall apply to international carriage as defined in Article 1 of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
 
 <a id="DLM219371"></a>
 
-### Chapter III Final Clauses
+### Chapter III Final clauses
 
-<a id="DLM2794872"></a>
+<a id="DLM3688421"></a>
 
-##### *Article IV*
+#### Article IV
 
-- As between the Parties to this Protocol, the Warsaw Convention as amended at The Hague in 1955 and this Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No 2 of Montreal, 1975.*
+As between the Parties to this Protocol, the Warsaw Convention as amended at The Hague in 1955 and this Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975.*
 
-<a id="DLM2794873"></a>
+<a id="DLM3688422"></a>
 
-##### *Article V*
+#### Article V
 
-- Until the date on which this Protocol enters into force in accordance with the provisions of [Article VII](#DLM219375), it shall remain open for signature by any State.
+Until the date on which this Protocol enters into force in accordance with the provisions of Article VII, it shall remain open for signature by any State.
 
-<a id="DLM2794874"></a>
+<a id="DLM3688423"></a>
 
-##### *Article VI*
+#### Article VI
 
-- 1. This Protocol shall be subject to ratification by the signatory States.
-- 2. Ratification of this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No 2 of Montreal, 1975.*
-- 3. The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
+- (1.) This Protocol shall be subject to ratification by the signatory States.
+- (2.) Ratification of this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975.*
+- (3.) The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
 
-<a id="DLM2794875"></a>
+<a id="DLM3688424"></a>
 
-##### *Article VII*
+#### Article VII
 
-- 1. As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
-- 2. As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
+- (1.) As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
+- (2.) As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
 
-<a id="DLM2794876"></a>
+<a id="DLM3688425"></a>
 
-##### *Article VIII*
+#### Article VIII
 
-- 1. This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
-- 2. Accession to this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No 2 of Montreal, 1975.*
-- 3. Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
+- (1.) This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
+- (2.) Accession to this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975.*
+- (3.) Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
 
-<a id="DLM2794877"></a>
+<a id="DLM3688426"></a>
 
-##### *Article IX*
+#### Article IX
 
-- 1. Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
-- 2. Denunciation shall take effect six months after the date of receipt by the Government of the Polish People's Republic of the notification of denunciation.
-- 3. As between the Parties to this Protocol, denunciation by any of them of the Warsaw Convention in accordance with [Article 39](#DLM219326) thereof or of The Hague Protocol in accordance with [Article XXIV](#DLM219600) thereof shall not be construed in any way as a denunciation of the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No 2 of Montreal, 1975.*
+- (1.) Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
+- (2.) Denunciation shall take effect six months after the date of receipt by the Government of the Polish People's Republic of the notification of denunciation.
+- (3.) As between the Parties to this Protocol, denunciation by any of them of the Warsaw Convention in accordance with Article 39 thereof or of The Hague Protocol in accordance with Article XXIV thereof shall not be construed in any way as a denunciation of the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975.*
 
-<a id="DLM2794878"></a>
+<a id="DLM3688427"></a>
 
-##### *Article X*
+#### Article X
 
-- No reservation may be made to this Protocol except that a State may at any time declare by a notification addressed to the Government of the Polish People's Republic that the Convention as amended by this Protocol shall not apply to the carriage of persons, cargo and baggage for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities.
+No reservation may be made to this Protocol except that a State may at any time declare by a notification addressed to the Government of the Polish People's Republic that the Convention as amended by this Protocol shall not apply to the carriage of persons, cargo and baggage for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities.
 
-<a id="DLM2794879"></a>
+<a id="DLM3688428"></a>
 
-##### *Article XI*
+#### Article XI
 
-- The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or to that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol, and other relevant information.
+The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or to that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol, and other relevant information.
 
-<a id="DLM2794880"></a>
+<a id="DLM3688429"></a>
 
-##### *Article XII*
+#### Article XII
 
-- As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the **Guadalajara Convention**) any reference to the **Warsaw Convention** contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No 2 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the “Guadalajara Convention”) any reference to the “Warsaw Convention” contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Additional Protocol No. 2 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph b) of the Guadalajara Convention is governed by this Protocol.
 
-<a id="DLM2794881"></a>
+<a id="DLM3688430"></a>
 
-##### *Article XIII*
+#### Article XIII
 
-- This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with [Article VII](#DLM219375) at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
+This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article VII at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
 DONE at Montreal on the twenty-fifth day of the month of September of the year One Thousand Nine Hundred and Seventy-five in four authentic texts in the English, French, Russian and Spanish languages. In the case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail.
 
-<a id="DLM3143140"></a>
+<a id="DLM219384"></a>
 
-##### **Additional Provisions of Protocol No 4 Affecting the Warsaw Convention**
+## Additional Provisions of Protocol No. 4 Affecting the Warsaw Convention
 
 <a id="DLM219386"></a>
 
 ### Chapter II Scope of Application of the Convention as Amended
 
-<a id="DLM2794882"></a>
+<a id="DLM3688431"></a>
 
-##### *Article XIV*
+#### Article XIV
 
-- The Warsaw Convention as amended at The Hague in 1955 and by this Protocol shall apply to international carriage as defined in [Article 1](#DLM219173) of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
+The Warsaw Convention as amended at The Hague in 1955 and by this Protocol shall apply to international carriage as defined in Article 1 of the Convention, provided that the places of departure and destination referred to in that Article are situated either in the territories of two Parties to this Protocol or within the territory of a single Party to this Protocol with an agreed stopping place in the territory of another State.
 
 <a id="DLM219388"></a>
 
 ### Chapter III Final Clauses
 
-<a id="DLM2794883"></a>
+<a id="DLM3688432"></a>
 
-##### *Article XV*
+#### Article XV
 
-- As between the Parties to this Protocol, the Warsaw Convention as amended at The Hague in 1955 and this Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975.*
+As between the Parties to this Protocol, the Warsaw Convention as amended at The Hague in 1955 and this Protocol shall be read and interpreted together as one single instrument and shall be known as the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975.*
 
-<a id="DLM2794884"></a>
+<a id="DLM3688433"></a>
 
-##### *Article XVI*
+#### Article XVI
 
-- Until the date on which this Protocol enters into force in accordance with the provisions of [Article XVIII](#DLM219392), it shall remain open for signature by any State.
+Until the date on which this Protocol enters into force in accordance with the provisions of Article XVIII, it shall remain open for signature by any State.
 
-<a id="DLM2794885"></a>
+<a id="DLM3688434"></a>
 
-##### *Article XVII*
+#### Article XVII
 
-- 1. This Protocol shall be subject to ratification by the signatory States.
-- 2. Ratification of this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975.*
-- 3. The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
+- (1.) This Protocol shall be subject to ratification by the signatory States.
+- (2.) Ratification of this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975.*
+- (3.) The instruments of ratification shall be deposited with the Government of the Polish People's Republic.
 
-<a id="DLM2794886"></a>
+<a id="DLM3688435"></a>
 
-##### *Article XVIII*
+#### Article XVIII
 
-- 1. As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
-- 2. As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
+- (1.) As soon as thirty signatory States have deposited their instruments of ratification of this Protocol, it shall come into force between them on the ninetieth day after the deposit of the thirtieth instrument of ratification. It shall come into force for each State ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
+- (2.) As soon as this Protocol comes into force it shall be registered with the United Nations by the Government of the Polish People's Republic.
 
-<a id="DLM2794887"></a>
+<a id="DLM3688436"></a>
 
-##### *Article XIX*
+#### Article XIX
 
-- 1. This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
-- 2. Accession to this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975.*
-- 3. Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
+- (1.) This Protocol, after it has come into force, shall be open for accession by any non-signatory State.
+- (2.) Accession to this Protocol by any State which is not a Party to the Warsaw Convention or by any State which is not a Party to the Warsaw Convention as amended at The Hague, 1955, shall have the effect of accession to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975.*
+- (3.) Accession shall be effected by the deposit of an instrument of accession with the Government of the Polish People's Republic and shall take effect on the ninetieth day after the deposit.
 
-<a id="DLM2794888"></a>
+<a id="DLM3688437"></a>
 
-##### *Article XX*
+#### Article XX
 
-- 1. Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
-- 2. Denunciation shall take effect six months after the date of receipt by the Government of the Polish People's Republic of the notification of denunciation.
-- 3. As between the Parties to this Protocol, denunciation by any of them of the Warsaw Convention in accordance with [Article 39](#DLM219326) thereof or of The Hague Protocol in accordance with [Article XXIV](#DLM219387) thereof shall not be construed in any way as a denunciation of the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975.*
+- (1.) Any Party to this Protocol may denounce the Protocol by notification addressed to the Government of the Polish People's Republic.
+- (2.) Denunciation shall take effect six months after the date of receipt by the Government of the Polish People's Republic of the notification of denunciation.
+- (3.) As between the Parties to this Protocol, denunciation by any of them of the Warsaw Convention in accordance with Article 39 thereof or of The Hague Protocol in accordance with Article XXIV thereof shall not be construed in any way as a denunciation of the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975.*
 
-<a id="DLM2794889"></a>
+<a id="DLM3688438"></a>
 
-##### *Article XXI*
+#### Article XXI
 
-- 1. Only the following reservations may be made to this Protocol:—
-  - a) a State may at any time declare by a notification addressed to the Government of the Polish People's Republic that the Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975, shall not apply to the carriage of persons, baggage and cargo for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities; and
-  - b) any State may declare at the time of ratification of or accession to the Additional Protocol No 3 of Montreal, 1975, or at any time thereafter, that it is not bound by the provisions of the Warsaw Convention as amended at The Hague, 1955, and by Protocol No 4 of Montreal, 1975, in so far as they relate to the carriage of passengers and baggage. Such declaration shall have effect ninety days after the date of receipt of the declaration by the Government of the Polish People's Republic.
-- 2. Any State having made a reservation in accordance with the preceding paragraph may at any time withdraw such reservation by notification to the Government of the Polish People's Republic.
+- (1.) Only the following reservations may be made to this Protocol:—
+  - (a) a State may at any time declare by a notification addressed to the Government of the Polish People's Republic that the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975*, shall not apply to the carriage of persons, baggage and cargo for its military authorities on aircraft, registered in that State, the whole capacity of which has been reserved by or on behalf of such authorities; and
+  - (b) any State may declare at the time of ratification of or accession to the Additional Protocol No. 3 of Montreal, 1975, or at any time thereafter, that it is not bound by the provisions of the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975*, in so far as they relate to the carriage of passengers and baggage. Such declaration shall have effect ninety days after the date of receipt of the declaration by the Government of the Polish People's Republic.
+- (2.) Any State having made a reservation in accordance with the preceding paragraph may at any time withdraw such reservation by notification to the Government of the Polish People's Republic.
 
-<a id="DLM2794890"></a>
+<a id="DLM3688439"></a>
 
-##### *Article XXII*
+#### Article XXII
 
-- The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or to that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol, and other relevant information.
+The Government of the Polish People's Republic shall promptly inform all States Parties to the Warsaw Convention or to that Convention as amended, all signatory or acceding States to the present Protocol, as well as the International Civil Aviation Organization, of the date of each signature, the date of deposit of each instrument of ratification or accession, the date of coming into force of this Protocol, and other relevant information.
 
-<a id="DLM2794891"></a>
+<a id="DLM3688440"></a>
 
-##### *Article XXIII*
+#### Article XXIII
 
-- As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the “Guadalajara Convention”) any reference to the “Warsaw Convention” contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955 and by Protocol No 4 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph (b) of the Guadalajara Convention is governed by this Protocol.
+As between the Parties to this Protocol which are also Parties to the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter referred to as the “Guadalajara Convention”) any reference to the “Warsaw Convention” contained in the Guadalajara Convention shall include reference to the *Warsaw Convention as amended at The Hague, 1955, and by Protocol No. 4 of Montreal, 1975*, in cases where the carriage under the agreement referred to in Article 1, paragraph (b) of the Guadalajara Convention is governed by this Protocol.
 
-<a id="DLM2794892"></a>
+<a id="DLM3688441"></a>
 
-##### *Article XXIV*
+#### Article XXIV
 
-- If two or more States are Parties both to this Protocol and to the Guatemala City Protocol 1971, or to the Additional Protocol No 3 of Montreal, 1975, the following rules shall apply between them:
-  - a) the provisions resulting from the system established by this Protocol, concerning cargo and postal items, shall prevail over the provisions resulting from the system established by the Guatemala City Protocol 1971, or by the Additional Protocol No 3 of Montreal, 1975;
-  - b) the provisions resulting from the system established by the Guatemala City Protocol, 1971, or by the Additional Protocol No 3 of Montreal, 1975, concerning passengers and baggage, shall prevail over the provisions resulting from the system established by this Protocol.
+If two or more States are Parties both to this Protocol and to the Guatemala City Protocol, 1971, or to the Additional Protocol No. 3 of Montreal, 1975, the following rules shall apply between them:
 
-<a id="DLM2794893"></a>
+- (a) the provisions resulting from the system established by this Protocol, concerning cargo and postal items, shall prevail over the provisions resulting from the system established by the Guatemala City Protocol, 1971, or by the Additional Protocol No. 3 of Montreal, 1975;
+- (b) the provisions resulting from the system established by the Guatemala City Protocol, 1971, or by the Additional Protocol No. 3 of Montreal, 1975, concerning passengers and baggage, shall prevail over the provisions resulting from the system established by this Protocol.
 
-##### *Article XXV*
+<a id="DLM3688442"></a>
 
-- This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with [Article XVIII](#DLM219392) at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
+#### Article XXV
+
+This Protocol shall remain open for signature until 1 January 1976 at the Headquarters of the International Civil Aviation Organization and thereafter until it comes into force in accordance with Article XVIII at the Ministry for Foreign Affairs of the Polish People's Republic. The International Civil Aviation Organization shall promptly inform the Government of the Polish People's Republic of any signature and the date thereof during the time that the Protocol shall be open for signature at the Headquarters of the International Civil Aviation Organization.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Protocol.
 
@@ -9169,7 +9305,7 @@ DONE AT MONTREAL on the twenty-fifth day of September of the year One Thousand N
 
 ## Schedule 5 The Guadalajara Convention
 
-[Section 91A](#DLM218016)
+[s 91A](#DLM218016)
 
 <details><summary>Amendment history</summary>
 
@@ -9177,7 +9313,9 @@ DONE AT MONTREAL on the twenty-fifth day of September of the year One Thousand N
 
 </details>
 
-Part 1
+<a id="DLM3688443"></a>
+
+### Part 1
 
 <a id="DLM2794894"></a>
 
@@ -9189,11 +9327,11 @@ Part 1
 
 <a id="DLM2794896"></a>
 
-##### Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by A Person Other Than the Contracting Carrier.
+##### Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other Than the Contracting Carrier.
 
 <a id="DLM2794897"></a>
 
-##### The States Signatory to the Present Convention
+##### The States signatory to the present Convention
 
 NOTING that the Warsaw Convention does not contain particular rules relating to international carriage by air performed by a person who is not a party to the agreement for carriage
 
@@ -9201,144 +9339,146 @@ CONSIDERING that it is therefore desirable to formulate rules to apply in such c
 
 HAVE AGREED AS FOLLOWS:
 
-<a id="DLM2794898"></a>
+<a id="DLM3688444"></a>
 
-##### *Article I*
+#### Article I
 
-- In this Convention
-  - a) “Warsaw Convention” means the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed at Warsaw on 12 October 1929, or the Warsaw Convention as amended at The Hague, 1955, according to whether the carriage under the agreement referred to in paragraph (b) is governed by the one or by the other;
-  - b) “contracting carrier” means a person who as a principal makes an agreement for carriage governed by the Warsaw Convention with a passenger or consignor or with a person acting on behalf of the passenger or consignor;
-  - c) “actual carrier” means a person, other than the contracting carrier, who, by virtue of authority from the contracting carrier, performs the whole or part of the carriage contemplated in paragraph (b) but who is not with respect to such part a successive carrier within the meaning of the Warsaw Convention. Such authority is presumed in the absence of proof to the contrary.
+In this Convention:
 
-<a id="DLM2794899"></a>
+- (a) “Warsaw Convention” means the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed at Warsaw on 12 October 1929, or the Warsaw Convention as amended at The Hague, 1955, according to whether the carriage under the agreement referred to in paragraph (b) is governed by the one or by the other;
+- (b) “contracting carrier” means a person who as a principal makes an agreement for carriage governed by the Warsaw Convention with a passenger or consignor or with a person acting on behalf of the passenger or consignor;
+- (c) “actual carrier” means a person, other than the contracting carrier, who, by virtue of authority from the contracting carrier, performs the whole or part of the carriage contemplated in paragraph (b) but who is not with respect to such part a successive carrier within the meaning of the Warsaw Convention. Such authority is presumed in the absence of proof to the contrary.
 
-##### *Article II*
+<a id="DLM3688445"></a>
 
-- If an actual carrier performs the whole or part of carriage which, according to the agreement referred to in Article I, paragraph (b), is governed by the Warsaw Convention, both the contracting carrier and the actual carrier shall, except as otherwise provided in this Convention, be subject to the rules of the Warsaw Convention, the former for the whole of the carriage contemplated in the agreement, the latter solely for the carriage which he performs.
+#### Article II
 
-<a id="DLM2794900"></a>
+If an actual carrier performs the whole or part of carriage which, according to the agreement referred to in Article I, paragraph (b), is governed by the Warsaw Convention, both the contracting carrier and the actual carrier shall, except as otherwise provided in this Convention, be subject to the rules of the Warsaw Convention, the former for the whole of the carriage contemplated in the agreement, the latter solely for the carriage which he performs.
 
-##### *Article III*
+<a id="DLM3688446"></a>
 
-- 1. The acts and omissions of the actual carrier and of his servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
-- 2. The acts and omissions of the contracting carrier and of his servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the limits specified in Article 22 of the Warsaw Convention. Any special agreement under which the contracting carrier assumes obligations not imposed by the Warsaw Convention or any waiver of rights conferred by that Convention or any special declaration of interest in delivery at destination contemplated in [Article 22](#DLM219302) of the said Convention, shall not affect the actual carrier unless agreed to by him.
+#### Article III
 
-<a id="DLM2794901"></a>
+- (1.) The acts and omissions of the actual carrier and of his servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
+- (2.) The acts and omissions of the contracting carrier and of his servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the limits specified in Article 22 of the Warsaw Convention. Any special agreement under which the contracting carrier assumes obligations not imposed by the Warsaw Convention or any waiver of rights conferred by that Convention or any special declaration of interest in delivery at destination contemplated in Article 22 of the said Convention, shall not affect the actual carrier unless agreed to by him.
 
-##### *Article IV*
+<a id="DLM3688447"></a>
 
-- Any complaint to be made or order to be given under the Warsaw Convention to the carrier shall have the same effect whether addressed to the contracting carrier or to the actual carrier. Nevertheless, orders referred to in [Article 12](#DLM219191) of the Warsaw Convention shall only be effective if addressed to the contracting carrier.
+#### Article IV
 
-<a id="DLM2794902"></a>
+Any complaint to be made or order to be given under the Warsaw Convention to the carrier shall have the same effect whether addressed to the contracting carrier or to the actual carrier. Nevertheless, orders referred to in Article 12 of the Warsaw Convention shall only be effective if addressed to the contracting carrier.
 
-##### *Article V*
+<a id="DLM3688448"></a>
 
-- In relation to the carriage performed by the actual carrier, any servant or agent of that carrier or of the contracting carrier shall, if he proves that he acted within the scope of his employment, be entitled to avail himself of the limits of liability which are applicable under this Convention to the carrier whose servant or agent he is unless it is proved that he acted in a manner which, under the Warsaw Convention, prevents the limits of liability from being invoked.
+#### Article V
 
-<a id="DLM2794903"></a>
+In relation to the carriage performed by the actual carrier, any servant or agent of that carrier or of the contracting carrier shall, if he proves that he acted within the scope of his employment, be entitled to avail himself of the limits of liability which are applicable under this Convention to the carrier whose servant or agent he is unless it is proved that he acted in a manner which, under the Warsaw Convention, prevents the limits of liability from being invoked.
 
-##### *Article VI*
+<a id="DLM3688449"></a>
 
-- In relation to the carriage performed by the actual carrier, the aggregate of the amounts recoverable from that carrier and the contracting carrier, and from their servants and agents acting within the scope of their employment, shall not exceed the highest amount which could be awarded against either the contracting carrier or the actual carrier under this Convention, but none of the persons mentioned shall be liable for a sum in excess of the limit applicable to him.
+#### Article VI
 
-<a id="DLM2794904"></a>
+In relation to the carriage performed by the actual carrier, the aggregate of the amounts recoverable from that carrier and the contracting carrier, and from their servants and agents acting within the scope of their employment, shall not exceed the highest amount which could be awarded against either the contracting carrier or the actual carrier under this Convention, but none of the persons mentioned shall be liable for a sum in excess of the limit applicable to him.
 
-##### *Article VII*
+<a id="DLM3688450"></a>
 
-- In relation to the carriage performed by the actual carrier, an action for damages may be brought, at the option of the plaintiff, against that carrier or the contracting carrier, or against both together or separately. If the action is brought against only one of those carriers, that carrier shall have the right to require the other carrier to be joined in the proceedings, the procedure and effects being governed by the law of the court seised of the case.
+#### Article VII
 
-<a id="DLM2794905"></a>
+In relation to the carriage performed by the actual carrier, an action for damages may be brought, at the option of the plaintiff, against that carrier or the contracting carrier, or against both together or separately. If the action is brought against only one of those carriers, that carrier shall have the right to require the other carrier to be joined in the proceedings, the procedure and effects being governed by the law of the court seised of the case.
 
-##### *Article VIII*
+<a id="DLM3688451"></a>
 
-- Any action for damages contemplated in [Article VII](#DLM219620) of this Convention must be brought, at the option of the plaintiff, either before a court in which an action may be brought against the contracting carrier, as provided in [Article 28](#DLM219311) of the Warsaw Convention, or before the court having jurisdiction at the place where the actual carrier is ordinarily resident or has his principal place of business.
+#### Article VIII
 
-<a id="DLM2794906"></a>
+Any action for damages contemplated in Article VII of this Convention must be brought, at the option of the plaintiff, either before a court in which an action may be brought against the contracting carrier, as provided in Article 28 of the Warsaw Convention, or before the court having jurisdiction at the place where the actual carrier is ordinarily resident or has his principal place of business.
 
-##### *Article IX*
+<a id="DLM3688452"></a>
 
-- 1. Any contractual provision tending to relieve the contracting carrier or the actual carrier of liability under this Convention or to fix a lower limit than that which is applicable according to this Convention shall be null and void, but the nullity of any such provision does not involve the nullity of the whole agreement, which shall remain subject to the provisions of this Convention.
-- 2. In respect of the carriage performed by the actual carrier, the preceding paragraph shall not apply to contractual provisions governing loss or damage resulting from the inherent defect, quality or vice of the cargo carried.
-- 3. Any clause contained in an agreement for carriage and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void. Nevertheless, for the carriage of cargo arbitration clauses are allowed, subject to this Convention, if the arbitration is to take place in one of the jurisdictions referred to in [Article VIII](#DLM219621).
+#### Article IX
 
-<a id="DLM2794907"></a>
+- (1.) Any contractual provision tending to relieve the contracting carrier or the actual carrier of liability under this Convention or to fix a lower limit than that which is applicable according to this Convention shall be null and void, but the nullity of any such provision does not involve the nullity of the whole agreement, which shall remain subject to the provisions of this Convention.
+- (2.) In respect of the carriage performed by the actual carrier, the preceding paragraph shall not apply to contractual provisions governing loss or damage resulting from the inherent defect, quality or vice of the cargo carried.
+- (3.) Any clause contained in an agreement for carriage and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void. Nevertheless, for the carriage of cargo arbitration clauses are allowed, subject to this Convention, if the arbitration is to take place in one of the jurisdictions referred to in Article VIII.
 
-##### *Article X*
+<a id="DLM3688453"></a>
 
-- Except as provided in [Article VII](#DLM219620), nothing in this Convention shall affect the rights and obligations of the two carriers between themselves.
+#### Article X
 
-<a id="DLM2794908"></a>
+Except as provided in Article VII, nothing in this Convention shall affect the rights and obligations of the two carriers between themselves.
 
-##### *Article XI*
+<a id="DLM3688454"></a>
 
-- Until the date on which this Convention comes into force in accordance with the provisions of [Article XIII](#DLM219626), it shall remain open for signature on behalf of any State which at that date is a Member of the United Nations or of any of the Specialised Agencies.
+#### Article XI
 
-<a id="DLM2794909"></a>
+Until the date on which this Convention comes into force in accordance with the provisions of Article XIII, it shall remain open for signature on behalf of any State which at that date is a Member of the United Nations or of any of the Specialised Agencies.
 
-##### *Article XII*
+<a id="DLM3688455"></a>
 
-- 1. This Convention shall be subject to ratification by the signatory States.
-- 2. The instruments of ratification shall be deposited with the Government of the United States of Mexico.
+#### Article XII
 
-<a id="DLM2794910"></a>
+- (1.) This Convention shall be subject to ratification by the signatory States.
+- (2.) The instruments of ratification shall be deposited with the Government of the United States of Mexico.
 
-##### *Article XIII*
+<a id="DLM3688456"></a>
 
-- 1. As soon as five of the signatory States have deposited their instruments of ratification of this Convention, it shall come into force between them on the ninetieth day after the date of the deposit of the fifth instrument of ratification. It shall come into force for each state ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
-- 2. As soon as this Convention comes into force, it shall be registered with the United Nations and the International Civil Aviation Organisation by the Government of the United States of Mexico.
+#### Article XIII
 
-<a id="DLM2794911"></a>
+- (1.) As soon as five of the signatory States have deposited their instruments of ratification of this Convention, it shall come into force between them on the ninetieth day after the date of the deposit of the fifth instrument of ratification. It shall come into force for each state ratifying thereafter on the ninetieth day after the deposit of its instrument of ratification.
+- (2.) As soon as this Convention comes into force, it shall be registered with the United Nations and the International Civil Aviation Organisation by the Government of the United States of Mexico.
 
-##### *Article XIV*
+<a id="DLM3688457"></a>
 
-- 1. This Convention shall, after it has come into force, be open for accession by any State Member of the United Nations or any of the Specialised Agencies.
-- 2. The accession of a State shall be effected by the deposit of an instrument of accession with the Government of the United States of Mexico and shall take effect as from the ninetieth day after the date of such deposit.
+#### Article XIV
 
-<a id="DLM2794912"></a>
+- (1.) This Convention shall, after it has come into force, be open for accession by any State Member of the United Nations or any of the Specialised Agencies.
+- (2.) The accession of a State shall be effected by the deposit of an instrument of accession with the Government of the United States of Mexico and shall take effect as from the ninetieth day after the date of such deposit.
 
-##### *Article XV*
+<a id="DLM3688458"></a>
 
-- 1. Any Contracting State may denounce this Convention by notification addressed to the Government of the United States of Mexico.
-- 2. The Denunciation shall take effect six months after the date of receipt by the Government of the United States of Mexico of the notification of denunciation.
+#### Article XV
 
-<a id="DLM2794913"></a>
+- (1.) Any Contracting State may denounce this Convention by notification addressed to the Government of the United States of Mexico.
+- (2.) The Denunciation shall take effect six months after the date of receipt by the Government of the United States of Mexico of the notification of denunciation.
 
-##### *Article XVI*
+<a id="DLM3688459"></a>
 
-- 1. Any Contracting State may at the time of its ratification of or accession to this Convention or at any time thereafter declare by notification to the Government of the United States of Mexico that the Convention shall extend to any of the territories for whose international relations it is responsible.
-- 2. The Convention shall, ninety days after the date of the receipt of such notification by the Government of the United States of Mexico, extend to the territories named therein.
-- 3. Any Contracting State may denounce this Convention in accordance with the provisions of [Article XV](#DLM219628) separately for any or all of the territories for the international relations of which such State is responsible.
+#### Article XVI
 
-<a id="DLM2794914"></a>
+- (1.) Any Contracting State may at the time of its ratification of or accession to this Convention or at any time thereafter declare by notification to the Government of the United States of Mexico that the Convention shall extend to any of the territories for whose international relations it is responsible.
+- (2.) The Convention shall, ninety days after the date of the receipt of such notification by the Government of the United States of Mexico, extend to the territories named therein.
+- (3.) Any Contracting State may denounce this Convention in accordance with the provisions of Article XV separately for any or all of the territories for the international relations of which such State is responsible.
 
-##### *Article XVII*
+<a id="DLM3688460"></a>
 
-- No reservation may be made to this Convention.
+#### Article XVII
 
-<a id="DLM2794915"></a>
+No reservation may be made to this Convention.
 
-##### *Article XVIII*
+<a id="DLM3688461"></a>
 
-- The Government of the United States of Mexico shall give notice to the International Civil Aviation Organisation and to all States Members of the United Nations or of any of the Specialised Agencies:
-  - (a) of any signature of this Convention and the date thereof;
-  - (b) of the deposit of any instrument of ratification or accession and the date thereof;
-  - (c) of the date on which this Convention comes into force in accordance with Article XIII, paragraph 1;
-  - (d) of the receipt of any notification of denunciation and the date thereof;
-  - (e) of the receipt of any declaration or notification made under [Article XVI](#DLM219629) and the date thereof.
+#### Article XVIII
+
+The Government of the United States of Mexico shall give notice to the International Civil Aviation Organisation and to all States Members of the United Nations or of any of the Specialised Agencies:
+
+- (a) of any signature of this Convention and the date thereof;
+- (b) of the deposit of any instrument of ratification or accession and the date thereof;
+- (c) of the date on which this Convention comes into force in accordance with Article XIII, paragraph 1;
+- (d) of the receipt of any notification of denunciation and the date thereof;
+- (e) of the receipt of any declaration or notification made under Article XVI and the date thereof.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorised, have signed this Convention.
 
 DONE at Guadalajara on the eighteenth day of September One Thousand Nine Hundred and Sixty-one in three authentic texts drawn up in the English, French and Spanish languages. In case of any inconsistency, the text in the French language, in which language the Warsaw Convention of 12 October 1929 was drawn up, shall prevail. The Government of the United States of Mexico will establish an official translation of the text of the Convention in the Russian language.
 
-This Convention shall be deposited with the Government of the United States of Mexico with which, in accordance with [Article XI](#DLM219624), it shall remain open for signature, and that Government shall send certified copies thereof to the International Civil Aviation Organisation and to all States Members of the United Nations or of any Specialised Agency.
+This Convention shall be deposited with the Government of the United States of Mexico with which, in accordance with Article XI, it shall remain open for signature, and that Government shall send certified copies thereof to the International Civil Aviation Organisation and to all States Members of the United Nations or of any Specialised Agency.
 
-*(Here follow signatures)*
+*(Here follow signatures.)*
 
 <a id="DLM219632"></a>
 
 ## Schedule 6 The Montreal Convention
 
-s [91A(2)](#DLM218016)
+[s 91A(2)](#DLM218016)
 
 <details><summary>Amendment history</summary>
 
@@ -9352,11 +9492,11 @@ s [91A(2)](#DLM218016)
 
 <a id="DLM3143142"></a>
 
-##### CONVENTION FOR THE UNIFICATION OF CERTAIN RULES FOR INTERNATIONAL CARRIAGE BY AIR
+##### Convention for the Unification of Certain Rules For International Carriage by Air
 
-THE STATES PARTIES TO THIS CONVENTION
+The States Parties To This Convention
 
-RECOGNIZING the significant contribution of the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed in Warsaw on 12 October 1929, hereinafter referred to as the **Warsaw Convention**, and other related instruments to the harmonization of private international air law;
+RECOGNIZING the significant contribution of the Convention for the Unification of Certain Rules Relating to International Carriage by Air signed in Warsaw on 12 October 1929, hereinafter referred to as the “Warsaw Convention”, and other related instruments to the harmonization of private international air law;
 
 RECOGNIZING the need to modernize and consolidate the Warsaw Convention and related instruments;
 
@@ -9370,484 +9510,488 @@ HAVE AGREED AS FOLLOWS:
 
 <a id="DLM219645"></a>
 
-### Chapter I General Provisions
+### Chapter I General provisions
 
-<a id="DLM2794916"></a>
+<a id="DLM3688462"></a>
 
-##### **Article 1—Scope of Application**
+#### Article 1 Scope of application
 
-- 1. This Convention applies to all international carriage of persons, baggage or cargo performed by aircraft for reward. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
-- 2. For the purposes of this Convention, the expression *international carriage* means any carriage in which, according to the agreement between the parties, the place of departure and the place of destination, whether or not there be a break in the carriage or a transhipment, are situated either within the territories of two States Parties, or within the territory of a single State Party if there is an agreed stopping place within the territory of another State, even if that State is not a State Party. Carriage between two points within the territory of a single State Party without an agreed stopping place within the territory of another State is not international carriage for the purposes of this Convention.
-- 3. Carriage to be performed by several successive carriers is deemed, for the purposes of this Convention, to be one undivided carriage if it has been regarded by the parties as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts, and it does not lose its international character merely because one contract or a series of contracts is to be performed entirely within the territory of the same State.
-- 4. This Convention applies also to carriage as set out in [Chapter V](#DLM219687), subject to the terms contained therein.
+- (1.) This Convention applies to all international carriage of persons, baggage or cargo performed by aircraft for reward. It applies equally to gratuitous carriage by aircraft performed by an air transport undertaking.
+- (2.) For the purposes of this Convention, the expression *international carriage* means any carriage in which, according to the agreement between the parties, the place of departure and the place of destination, whether or not there be a break in the carriage or a transhipment, are situated either within the territories of two States Parties, or within the territory of a single State Party if there is an agreed stopping place within the territory of another State, even if that State is not a State Party. Carriage between two points within the territory of a single State Party without an agreed stopping place within the territory of another State is not international carriage for the purposes of this Convention.
+- (3.) Carriage to be performed by several successive carriers is deemed, for the purposes of this Convention, to be one undivided carriage if it has been regarded by the parties as a single operation, whether it had been agreed upon under the form of a single contract or of a series of contracts, and it does not lose its international character merely because one contract or a series of contracts is to be performed entirely within the territory of the same State.
+- (4.) This Convention applies also to carriage as set out in Chapter V, subject to the terms contained therein.
 
-<a id="DLM2794917"></a>
+<a id="DLM3688463"></a>
 
-##### **Article 2—Carriage Performed by State and Carriage of Postal Items**
+#### Article 2 Carriage performed by State and carriage of postal items
 
-- 1. This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in [Article 1](#DLM219646).
-- 2. In the carriage of postal items, the carrier shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
-- 3. Except as provided in paragraph 2 of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
+- (1.) This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
+- (2.) In the carriage of postal items, the carrier shall be liable only to the relevant postal administration in accordance with the rules applicable to the relationship between the carriers and the postal administrations.
+- (3.) Except as provided in paragraph 2 of this Article, the provisions of this Convention shall not apply to the carriage of postal items.
 
 <a id="DLM219648"></a>
 
-### Chapter II Documentation and Duties of the Parties Relating to the Carriage of Passengers, Baggage and Cargo
+### Chapter II Documentation and duties of the parties relating to the carriage of passengers, baggage and cargo
 
-<a id="DLM2794918"></a>
+<a id="DLM3688464"></a>
 
-##### **Article 3—Passengers and Baggage**
+#### Article 3 Passengers and baggage
 
-- 1. In respect of carriage of passengers, an individual or collective document of carriage shall be delivered containing:
+- (1.) In respect of carriage of passengers, an individual or collective document of carriage shall be delivered containing:
   - (a) an indication of the places of departure and destination;
   - (b) if the places of departure and destination are within the territory of a single State Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place.
-- 2. Any other means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger a written statement of the information so preserved.
-- 3. The carrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
-- 4. The passenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage, and for delay.
-- 5. Non-compliance with the provisions of the foregoing paragraphs shall not affect the existence or the validity of the contract of carriage, which shall, nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
+- (2.) Any other means which preserves the information indicated in paragraph 1 may be substituted for the delivery of the document referred to in that paragraph. If any such other means is used, the carrier shall offer to deliver to the passenger a written statement of the information so preserved.
+- (3.) The carrier shall deliver to the passenger a baggage identification tag for each piece of checked baggage.
+- (4.) The passenger shall be given written notice to the effect that where this Convention is applicable it governs and may limit the liability of carriers in respect of death or injury and for destruction or loss of, or damage to, baggage, and for delay.
+- (5.) Non-compliance with the provisions of the foregoing paragraphs shall not affect the existence or the validity of the contract of carriage, which shall, nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
 
-<a id="DLM2794919"></a>
+<a id="DLM3688465"></a>
 
-##### **Article 4—Cargo**
+#### Article 4 Cargo
 
-- 1. In respect of the carriage of cargo, an air waybill shall be delivered.
-- 2. Any other means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carrier shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
+- (1.) In respect of the carriage of cargo, an air waybill shall be delivered.
+- (2.) Any other means which preserves a record of the carriage to be performed may be substituted for the delivery of an air waybill. If such other means are used, the carrier shall, if so requested by the consignor, deliver to the consignor a cargo receipt permitting identification of the consignment and access to the information contained in the record preserved by such other means.
 
-<a id="DLM2794920"></a>
+<a id="DLM3688466"></a>
 
-##### **Article 5—Contents of Air Waybill or Cargo Receipt**
+#### Article 5 Contents of air waybill or cargo receipt
 
-- The air waybill or the cargo receipt shall include:
-  - (a) an indication of the places of departure and destination;
-  - (b) if the places of departure and destination are within the territory of a single State Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place; and
-  - (c) an indication of the weight of the consignment.
+The air waybill or the cargo receipt shall include:
 
-<a id="DLM2794921"></a>
+- (a) an indication of the places of departure and destination;
+- (b) if the places of departure and destination are within the territory of a single State Party, one or more agreed stopping places being within the territory of another State, an indication of at least one such stopping place; and
+- (c) an indication of the weight of the consignment.
 
-##### **Article 6—Document Relating to the Nature of the Cargo**
+<a id="DLM3688467"></a>
 
-- The consignor may be required, if necessary, to meet the formalities of customs, police and similar public authorities to deliver a document indicating the nature of the cargo. This provision creates for the carrier no duty, obligation or liability resulting therefrom.
+#### Article 6 Document relating to the nature of the cargo
 
-<a id="DLM2794922"></a>
+The consignor may be required, if necessary, to meet the formalities of customs, police and similar public authorities to deliver a document indicating the nature of the cargo. This provision creates for the carrier no duty, obligation or liability resulting therefrom.
 
-##### **Article 7—Description of Air Waybill**
+<a id="DLM3688468"></a>
 
-- 1. The air waybill shall be made out by the consignor in three original parts.
-- 2. The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
-- 3. The signature of the carrier and that of the consignor may be printed or stamped.
-- 4. If, at the request of the consignor, the carrier makes out the air waybill, the carrier shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
+#### Article 7 Description of air waybill
 
-<a id="DLM2794923"></a>
+- (1.) The air waybill shall be made out by the consignor in three original parts.
+- (2.) The first part shall be marked “for the carrier”; it shall be signed by the consignor. The second part shall be marked “for the consignee”; it shall be signed by the consignor and by the carrier. The third part shall be signed by the carrier who shall hand it to the consignor after the cargo has been accepted.
+- (3.) The signature of the carrier and that of the consignor may be printed or stamped.
+- (4.) If, at the request of the consignor, the carrier makes out the air waybill, the carrier shall be deemed, subject to proof to the contrary, to have done so on behalf of the consignor.
 
-##### **Article 8—Documentation for Multiple Packages**
+<a id="DLM3688469"></a>
 
-- When there is more than one package:
-  - (a) the carrier of cargo has the right to require the consignor to make out separate air waybills;
-  - (b) the consignor has the right to require the carrier to deliver separate cargo receipts when the other means referred to in paragraph 2 of Article 4 are used.
+#### Article 8 Documentation for multiple packages
 
-<a id="DLM2794924"></a>
+When there is more than one package:
 
-##### **Article 9—Non-Compliance with Documentary Requirements**
+- (a) the carrier of cargo has the right to require the consignor to make out separate air waybills;
+- (b) the consignor has the right to require the carrier to deliver separate cargo receipts when the other means referred to in paragraph 2 of Article 4 are used.
 
-- Non-compliance with the provisions of [Articles 4 to 8](#DLM219650) shall not affect the existence or the validity of the contract of carriage, which shall, nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
+<a id="DLM3688470"></a>
 
-<a id="DLM2794925"></a>
+#### Article 9 Non-compliance with documentary requirements
 
-##### **Article 10—Responsibility for Particulars of Documentation**
+Non-compliance with the provisions of Articles 4 to 8 shall not affect the existence or the validity of the contract of carriage, which shall, nonetheless, be subject to the rules of this Convention including those relating to limitation of liability.
 
-- 1. The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply where the person acting on behalf of the consignor is also the agent of the carrier.
-- 2. The consignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
-- 3. Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damage suffered by it, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier or on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
+<a id="DLM3688471"></a>
 
-<a id="DLM2794926"></a>
+#### Article 10 Responsibility for particulars of documentation
 
-##### **Article 11—Evidentiary Value of Documentation**
+- (1.) The consignor is responsible for the correctness of the particulars and statements relating to the cargo inserted by it or on its behalf in the air waybill or furnished by it or on its behalf to the carrier for insertion in the cargo receipt or for insertion in the record preserved by the other means referred to in paragraph 2 of Article 4. The foregoing shall also apply where the person acting on behalf of the consignor is also the agent of the carrier.
+- (2.) The consignor shall indemnify the carrier against all damage suffered by it, or by any other person to whom the carrier is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements furnished by the consignor or on its behalf.
+- (3.) Subject to the provisions of paragraphs 1 and 2 of this Article, the carrier shall indemnify the consignor against all damage suffered by it, or by any other person to whom the consignor is liable, by reason of the irregularity, incorrectness or incompleteness of the particulars and statements inserted by the carrier or on its behalf in the cargo receipt or in the record preserved by the other means referred to in paragraph 2 of Article 4.
 
-- 1. The air waybill or the cargo receipt is *prima facie* evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
-- 2. Any statements in the air waybill or the cargo receipt relating to the weight, dimensions and packing of the cargo, as well as those relating to the number of packages, are *prima facie* evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
+<a id="DLM3688472"></a>
 
-<a id="DLM2794927"></a>
+#### Article 11 Evidentiary value of documentation
 
-##### **Article 12—Right of Disposition of Cargo**
+- (1.) The air waybill or the cargo receipt is *prima facie* evidence of the conclusion of the contract, of the acceptance of the cargo and of the conditions of carriage mentioned therein.
+- (2.) Any statements in the air waybill or the cargo receipt relating to the weight, dimensions and packing of the cargo, as well as those relating to the number of packages, are *prima facie* evidence of the facts stated; those relating to the quantity, volume and condition of the cargo do not constitute evidence against the carrier except so far as they both have been, and are stated in the air waybill or the cargo receipt to have been, checked by it in the presence of the consignor, or relate to the apparent condition of the cargo.
 
-- 1. Subject to its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
-- 2. If it is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
-- 3. If the carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the cargo receipt delivered to the latter, the carrier will be liable, without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the cargo receipt.
-- 4. The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article 13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with, the consignor resumes its right of disposition.
+<a id="DLM3688473"></a>
 
-<a id="DLM2794928"></a>
+#### Article 12 Right of disposition of cargo
 
-##### **Article 13—Delivery of the Cargo**
+- (1.) Subject to its liability to carry out all its obligations under the contract of carriage, the consignor has the right to dispose of the cargo by withdrawing it at the airport of departure or destination, or by stopping it in the course of the journey on any landing, or by calling for it to be delivered at the place of destination or in the course of the journey to a person other than the consignee originally designated, or by requiring it to be returned to the airport of departure. The consignor must not exercise this right of disposition in such a way as to prejudice the carrier or other consignors and must reimburse any expenses occasioned by the exercise of this right.
+- (2.) If it is impossible to carry out the instructions of the consignor, the carrier must so inform the consignor forthwith.
+- (3.) If the carrier carries out the instructions of the consignor for the disposition of the cargo without requiring the production of the part of the air waybill or the cargo receipt delivered to the latter, the carrier will be liable, without prejudice to its right of recovery from the consignor, for any damage which may be caused thereby to any person who is lawfully in possession of that part of the air waybill or the cargo receipt.
+- (4.) The right conferred on the consignor ceases at the moment when that of the consignee begins in accordance with Article 13. Nevertheless, if the consignee declines to accept the cargo, or cannot be communicated with, the consignor resumes its right of disposition.
 
-- 1. Except when the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due and on complying with the conditions of carriage.
-- 2. Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
-- 3. If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+<a id="DLM3688474"></a>
 
-<a id="DLM2794929"></a>
+#### Article 13 Delivery of the cargo
 
-##### **Article 14—Enforcement of the Rights of Consignor and Consignee**
+- (1.) Except when the consignor has exercised its right under Article 12, the consignee is entitled, on arrival of the cargo at the place of destination, to require the carrier to deliver the cargo to it, on payment of the charges due and on complying with the conditions of carriage.
+- (2.) Unless it is otherwise agreed, it is the duty of the carrier to give notice to the consignee as soon as the cargo arrives.
+- (3.) If the carrier admits the loss of the cargo, or if the cargo has not arrived at the expiration of seven days after the date on which it ought to have arrived, the consignee is entitled to enforce against the carrier the rights which flow from the contract of carriage.
 
-- The consignor and the consignee can respectively enforce all the rights given to them by Articles 12 and 13, each in its own name, whether it is acting in its own interest or in the interest of another, provided that it carries out the obligations imposed by the contract of carriage.
+<a id="DLM3688475"></a>
 
-<a id="DLM2794930"></a>
+#### Article 14 Enforcement of the rights of consignor and consignee
 
-##### **Article 15—Relations of Consignor and Consignee or Mutual Relations of Third Parties**
+The consignor and the consignee can respectively enforce all the rights given to them by Articles 12 and 13, each in its own name, whether it is acting in its own interest or in the interest of another, provided that it carries out the obligations imposed by the contract of carriage.
 
-- 1. [Articles 12](#DLM219658), [13](#DLM219659) and [14](#DLM219660) do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
-- 2. The provisions of [Articles 12](#DLM219658), [13](#DLM219659) and [14](#DLM219660) can only be varied by express provision in the air waybill or the cargo receipt.
+<a id="DLM3688476"></a>
 
-<a id="DLM2794931"></a>
+#### Article 15 Relations of consignor and consignee or mutual relations of third parties
 
-##### **Article 16—Formalities of Customs, Police or Other Public Authorities**
+- (1.) Articles 12, 13 and 14 do not affect either the relations of the consignor and the consignee with each other or the mutual relations of third parties whose rights are derived either from the consignor or from the consignee.
+- (2.) The provisions of Articles 12, 13 and 14 can only be varied by express provision in the air waybill or the cargo receipt.
 
-- 1. The consignor must furnish such information and such documents as are necessary to meet the formalities of customs, police and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
-- 2. The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
+<a id="DLM3688477"></a>
+
+#### Article 16 Formalities of Customs, Police or other public authorities
+
+- (1.) The consignor must furnish such information and such documents as are necessary to meet the formalities of customs, police and any other public authorities before the cargo can be delivered to the consignee. The consignor is liable to the carrier for any damage occasioned by the absence, insufficiency or irregularity of any such information or documents, unless the damage is due to the fault of the carrier, its servants or agents.
+- (2.) The carrier is under no obligation to enquire into the correctness or sufficiency of such information or documents.
 
 <a id="DLM219663"></a>
 
-### Chapter III Liability of the Carrier and Extent of Compensation for Damage
+### Chapter III Liability of the carrier and extent of compensation for damage
 
-<a id="DLM2794932"></a>
+<a id="DLM3688478"></a>
 
-##### **Article 17—Death and Injury of Passengers—Damage to Baggage**
+#### Article 17 Death and injury of passengers—Damage to baggage
 
-- 1. The carrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
-- 2. The carrier is liable for damage sustained in case of destruction or loss of, or of damage to, checked baggage upon condition only that the event which caused the destruction, loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect, quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents.
-- 3. If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of twenty-one days after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage.
-- 4. Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
+- (1.) The carrier is liable for damage sustained in case of death or bodily injury of a passenger upon condition only that the accident which caused the death or injury took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
+- (2.) The carrier is liable for damage sustained in case of destruction or loss of, or of damage to, checked baggage upon condition only that the event which caused the destruction, loss or damage took place on board the aircraft or during any period within which the checked baggage was in the charge of the carrier. However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect, quality or vice of the baggage. In the case of unchecked baggage, including personal items, the carrier is liable if the damage resulted from its fault or that of its servants or agents.
+- (3.) If the carrier admits the loss of the checked baggage, or if the checked baggage has not arrived at the expiration of twenty-one days after the date on which it ought to have arrived, the passenger is entitled to enforce against the carrier the rights which flow from the contract of carriage.
+- (4.) Unless otherwise specified, in this Convention the term “baggage” means both checked baggage and unchecked baggage.
 
-<a id="DLM2794933"></a>
+<a id="DLM3688479"></a>
 
-##### **Article 18—Damage to Cargo**
+#### Article 18 Damage to cargo
 
-- 1. The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the event which caused the damage so sustained took place during the carriage by air.
-- 2. However, the carrier is not liable if and to the extent it proves that the destruction, or loss of, or damage to, the cargo resulted from one or more of the following:
+- (1.) The carrier is liable for damage sustained in the event of the destruction or loss of, or damage to, cargo upon condition only that the event which caused the damage so sustained took place during the carriage by air.
+- (2.) However, the carrier is not liable if and to the extent it proves that the destruction, or loss of, or damage to, the cargo resulted from one or more of the following:
   - (a) inherent defect, quality or vice of that cargo;
   - (b) defective packaging of that cargo performed by a person other than the carrier or its servants or agents;
   - (c) an act of war or an armed conflict;
   - (d) an act of public authority carried out in connection with the entry, exit or transit of the cargo.
-- 3. The carriage by air within the meaning of paragraph 1 of this Article comprises the period during which the cargo is in the charge of the carrier.
-- 4. The period of the carriage by air does not extend to any carriage by land, by sea or by inland waterway performed outside an airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transhipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air. If a carrier, without the consent of the consignor, substitutes carriage by another mode of transport for the whole or part of a carriage intended by the agreement between the parties to be carriage by air, such carriage by another mode of transport is deemed to be within the period of carriage by air.
+- (3.) The carriage by air within the meaning of paragraph 1 of this Article comprises the period during which the cargo is in the charge of the carrier.
+- (4.) The period of the carriage by air does not extend to any carriage by land, by sea or by inland waterway performed outside an airport. If, however, such carriage takes place in the performance of a contract for carriage by air, for the purpose of loading, delivery or transhipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air. If a carrier, without the consent of the consignor, substitutes carriage by another mode of transport for the whole or part of a carriage intended by the agreement between the parties to be carriage by air, such carriage by another mode of transport is deemed to be within the period of carriage by air.
 
-<a id="DLM2794934"></a>
+<a id="DLM3688480"></a>
 
-##### **Article 19—Delay**
+#### Article 19 Delay
 
-- The carrier is liable for damage occasioned by delay in the carriage by air of passengers, baggage or cargo. Nevertheless, the carrier shall not be liable for damage occasioned by delay if it proves that it and its servants and agents took all measures that could reasonably be required to avoid the damage or that it was impossible for it or them to take such measures.
+The carrier is liable for damage occasioned by delay in the carriage by air of passengers, baggage or cargo. Nevertheless, the carrier shall not be liable for damage occasioned by delay if it proves that it and its servants and agents took all measures that could reasonably be required to avoid the damage or that it was impossible for it or them to take such measures.
 
-<a id="DLM2794935"></a>
+<a id="DLM3688481"></a>
 
-##### **Article 20—Exoneration**
+#### Article 20 Exoneration
 
-- If the carrier proves that the damage was caused or contributed to by the negligence or other wrongful act or omission of the person claiming compensation, or the person from whom he or she derives his or her rights, the carrier shall be wholly or partly exonerated from its liability to the claimant to the extent that such negligence or wrongful act or omission caused or contributed to the damage. When by reason of death or injury of a passenger compensation is claimed by a person other than the passenger, the carrier shall likewise be wholly or partly exonerated from its liability to the extent that it proves that the damage was caused or contributed to by the negligence or other wrongful act or omission of that passenger. This Article applies to all the liability provisions in the Convention, including paragraph 1 of Article 21.
+If the carrier proves that the damage was caused or contributed to by the negligence or other wrongful act or omission of the person claiming compensation, or the person from whom he or she derives his or her rights, the carrier shall be wholly or partly exonerated from its liability to the claimant to the extent that such negligence or wrongful act or omission caused or contributed to the damage. When by reason of death or injury of a passenger compensation is claimed by a person other than the passenger, the carrier shall likewise be wholly or partly exonerated from its liability to the extent that it proves that the damage was caused or contributed to by the negligence or other wrongful act or omission of that passenger. This Article applies to all the liability provisions in the Convention, including paragraph 1 of Article 21.
 
-<a id="DLM2794936"></a>
+<a id="DLM3688482"></a>
 
-##### **Article 21—Compensation in Case of Death or Injury of Passengers**
+#### Article 21 Compensation in case of death or injury of passengers
 
-- 1. For damages arising under paragraph 1 of Article 17 not exceeding 113 000 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
-- 2. The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 113 000 Special Drawing Rights if the carrier proves that:
+- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 113 000 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 113 000 Special Drawing Rights if the carrier proves that:
   - (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
   - (b) such damage was solely due to the negligence or other wrongful act or omission of a third party.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Chapter III Article 21 paragraph (1): amended, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Chapter III Article 21 paragraph (2): amended, on 1 December 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 21(1): amended, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 21(2): amended, on 1 December 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
 
 </details>
 
-<a id="DLM2794937"></a>
+<a id="DLM3688483"></a>
 
-##### **Article 22—Limits of Liability in Relation to Delay, Baggage and Cargo**
+#### Article 22 Limits of liability in relation to delay, baggage and cargo
 
-- 1. In the case of damage caused by delay as specified in [Article 19](#DLM219666) in the carriage of persons, the liability of the carrier for each passenger is limited to 4 694 Special Drawing Rights.
-- 2. In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 131 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
-- 3. In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 19 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
-- 4. In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
-- 5. The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
-- 6. The limits prescribed in [Article 21](#DLM219668) and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
+- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4 694 Special Drawing Rights.
+- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 131 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
+- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 19 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
+- (4.) In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
+- (5.) The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
+- (6.) The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Chapter III Article 22 paragraph (1): amended, on 1 December 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Chapter III Article 22 paragraph (2): amended, on 1 December 2010, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Chapter III Article 22 paragraph (3): amended, on 1 December 2010, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 22(1): amended, on 1 December 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 22(2): amended, on 1 December 2010, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 22(3): amended, on 1 December 2010, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
 
 </details>
 
-<a id="DLM2794938"></a>
+<a id="DLM3688484"></a>
 
-##### **Article 23—Conversion of Monetary Units**
+#### Article 23 Conversion of Monetary Units
 
-- 1. The sums mentioned in terms of Special Drawing Right in this Convention shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgement. The value of a national currency, in terms of the Special Drawing Right, of a State Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgement, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a State Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that State.
-- 2. Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 1 of this Article may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier prescribed in [Article 21](#DLM219668) is fixed at a sum of 1500000 monetary units per passenger in judicial proceedings in their territories; 62500 monetary units per passenger with respect to paragraph 1 of Article 22; 15000 monetary units per passenger with respect to paragraph 2 of Article 22; and 250 monetary units per kilogramme with respect to paragraph 3 of Article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
-- 3. The calculation mentioned in the last sentence of paragraph 1 of this Article and the conversion method mentioned in paragraph 2 of this Article shall be made in such manner as to express in the national currency of the State Party as far as possible the same real value for the amounts in [Articles 21](#DLM219668) and [22](#DLM219669) as would result from the application of the first three sentences of paragraph 1 of this Article. States Parties shall communicate to the depositary the manner of calculation pursuant to paragraph 1 of this Article, or the result of the conversion in paragraph 2 of this Article as the case may be, when depositing an instrument of ratification, acceptance, approval of or accession to this Convention and whenever there is a change in either.
+- (1.) The sums mentioned in terms of Special Drawing Right in this Convention shall be deemed to refer to the Special Drawing Right as defined by the International Monetary Fund. Conversion of the sums into national currencies shall, in case of judicial proceedings, be made according to the value of such currencies in terms of the Special Drawing Right at the date of the judgement. The value of a national currency, in terms of the Special Drawing Right, of a State Party which is a Member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund, in effect at the date of the judgement, for its operations and transactions. The value of a national currency, in terms of the Special Drawing Right, of a State Party which is not a Member of the International Monetary Fund, shall be calculated in a manner determined by that State.
+- (2.) Nevertheless, those States which are not Members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 1 of this Article may, at the time of ratification or accession or at any time thereafter, declare that the limit of liability of the carrier prescribed in Article 21 is fixed at a sum of 1 500 000 monetary units per passenger in judicial proceedings in their territories; 62 500 monetary units per passenger with respect to paragraph 1 of Article 22; 15 000 monetary units per passenger with respect to paragraph 2 of Article 22; and 250 monetary units per kilogramme with respect to paragraph 3 of Article 22. This monetary unit corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. These sums may be converted into the national currency concerned in round figures. The conversion of these sums into national currency shall be made according to the law of the State concerned.
+- (3.) The calculation mentioned in the last sentence of paragraph 1 of this Article and the conversion method mentioned in paragraph 2 of this Article shall be made in such manner as to express in the national currency of the State Party as far as possible the same real value for the amounts in Articles 21 and 22 as would result from the application of the first three sentences of paragraph 1 of this Article. States Parties shall communicate to the depositary the manner of calculation pursuant to paragraph 1 of this Article, or the result of the conversion in paragraph 2 of this Article as the case may be, when depositing an instrument of ratification, acceptance, approval of or accession to this Convention and whenever there is a change in either.
 
-<a id="DLM2794939"></a>
+<a id="DLM3688485"></a>
 
-##### **Article 24—Review of Limits**
+#### Article 24 Review of Limits
 
-- 1. Without prejudice to the provisions of [Article 25](#DLM219672) of this Convention and subject to paragraph 2 below, the limits of liability prescribed in [Articles 21](#DLM219668), [22](#DLM219669) and [23](#DLM219670) shall be reviewed by the Depositary at five-year intervals, the first such review to take place at the end of the fifth year following the date of entry into force of this Convention, or if the Convention does not enter into force within five years of the date it is first open for signature, within the first year of its entry into force, by reference to an inflation factor which corresponds to the accumulated rate of inflation since the previous revision or in the first instance since the date of entry into force of the Convention. The measure of the rate of inflation to be used in determining the inflation factor shall be the weighted average of the annual rates of increase or decrease in the Consumer Price Indices of the States whose currencies comprise the Special Drawing Right mentioned in paragraph 1 of Article 23.
-- 2. If the review referred to in the preceding paragraph concludes that the inflation factor has exceeded 10 per cent, the Depositary shall notify States Parties of a revision of the limits of liability. Any such revision shall become effective six months after its notification to the States Parties. If within three months after its notification to the States Parties a majority of the States Parties register their disapproval, the revision shall not become effective and the Depositary shall refer the matter to a meeting of the States Parties. The Depositary shall immediately notify all States Parties of the coming into force of any revision.
-- 3. Notwithstanding paragraph 1 of this Article, the procedure referred to in paragraph 2 of this Article shall be applied at any time provided that one-third of the States Parties express a desire to that effect and upon condition that the inflation factor referred to in paragraph 1 has exceeded 30 per cent since the previous revision or since the date of entry into force of this Convention if there has been no previous revision. Subsequent reviews using the procedure described in paragraph 1 of this Article will take place at five-year intervals starting at the end of the fifth year following the date of the reviews under the present paragraph.
+- (1.) Without prejudice to the provisions of Article 25 of this Convention and subject to paragraph 2 below, the limits of liability prescribed in Articles 21, 22 and 23 shall be reviewed by the Depositary at five-year intervals, the first such review to take place at the end of the fifth year following the date of entry into force of this Convention, or if the Convention does not enter into force within five years of the date it is first open for signature, within the first year of its entry into force, by reference to an inflation factor which corresponds to the accumulated rate of inflation since the previous revision or in the first instance since the date of entry into force of the Convention. The measure of the rate of inflation to be used in determining the inflation factor shall be the weighted average of the annual rates of increase or decrease in the Consumer Price Indices of the States whose currencies comprise the Special Drawing Right mentioned in paragraph 1 of Article 23.
+- (2.) If the review referred to in the preceding paragraph concludes that the inflation factor has exceeded 10 per cent, the Depositary shall notify States Parties of a revision of the limits of liability. Any such revision shall become effective six months after its notification to the States Parties. If within three months after its notification to the States Parties a majority of the States Parties register their disapproval, the revision shall not become effective and the Depositary shall refer the matter to a meeting of the States Parties. The Depositary shall immediately notify all States Parties of the coming into force of any revision.
+- (3.) Notwithstanding paragraph 1 of this Article, the procedure referred to in paragraph 2 of this Article shall be applied at any time provided that one-third of the States Parties express a desire to that effect and upon condition that the inflation factor referred to in paragraph 1 has exceeded 30 per cent since the previous revision or since the date of entry into force of this Convention if there has been no previous revision. Subsequent reviews using the procedure described in paragraph 1 of this Article will take place at five-year intervals starting at the end of the fifth year following the date of the reviews under the present paragraph.
 
-<a id="DLM2794940"></a>
+<a id="DLM3688486"></a>
 
-##### **Article 25—Stipulation on Limits**
+#### Article 25 Stipulation on limits
 
-- A carrier may stipulate that the contract of carriage shall be subject to higher limits of liability than those provided for in this Convention or to no limits of liability whatsoever.
+A carrier may stipulate that the contract of carriage shall be subject to higher limits of liability than those provided for in this Convention or to no limits of liability whatsoever.
 
-<a id="DLM2794941"></a>
+<a id="DLM3688487"></a>
 
-##### **Article 26—Invalidity of Contractual Provisions**
+#### Article 26 Invalidity of contractual provisions
 
-- Any provision tending to relieve the carrier of liability or to fix a lower limit than that which is laid down in this Convention shall be null and void, but the nullity of any such provision does not involve the nullity of the whole contract, which shall remain subject to the provisions of this Convention.
+Any provision tending to relieve the carrier of liability or to fix a lower limit than that which is laid down in this Convention shall be null and void, but the nullity of any such provision does not involve the nullity of the whole contract, which shall remain subject to the provisions of this Convention.
 
-<a id="DLM2794942"></a>
+<a id="DLM3688488"></a>
 
-##### **Article 27—Freedom to Contract**
+#### Article 27 Freedom to contract
 
-- Nothing contained in this Convention shall prevent the carrier from refusing to enter into any contract of carriage, from waiving any defences available under the Convention, or from laying down conditions which do not conflict with the provisions of this Convention.
+Nothing contained in this Convention shall prevent the carrier from refusing to enter into any contract of carriage, from waiving any defences available under the Convention, or from laying down conditions which do not conflict with the provisions of this Convention.
 
-<a id="DLM2794943"></a>
+<a id="DLM3688489"></a>
 
-##### **Article 28—Advance Payments**
+#### Article 28 Advance payments
 
-- In the case of aircraft accidents resulting in death or injury of passengers, the carrier shall, if required by its national law, make advance payments without delay to a natural person or persons who are entitled to claim compensation in order to meet the immediate economic needs of such persons. Such advance payments shall not constitute a recognition of liability and may be offset against any amounts subsequently paid as damages by the carrier.
+In the case of aircraft accidents resulting in death or injury of passengers, the carrier shall, if required by its national law, make advance payments without delay to a natural person or persons who are entitled to claim compensation in order to meet the immediate economic needs of such persons. Such advance payments shall not constitute a recognition of liability and may be offset against any amounts subsequently paid as damages by the carrier.
 
-<a id="DLM2794944"></a>
+<a id="DLM3688490"></a>
 
-##### **Article 29—Basis of Claims**
+#### Article 29 Basis of claims
 
-- In the carriage of passengers, baggage and cargo, any action for damages, however founded, whether under this Convention or in contract or in tort or otherwise, can only be brought subject to the conditions and such limits of liability as are set out in this Convention without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights. In any such action, punitive, exemplary or any other non-compensatory damages shall not be recoverable.
+In the carriage of passengers, baggage and cargo, any action for damages, however founded, whether under this Convention or in contract or in tort or otherwise, can only be brought subject to the conditions and such limits of liability as are set out in this Convention without prejudice to the question as to who are the persons who have the right to bring suit and what are their respective rights. In any such action, punitive, exemplary or any other non-compensatory damages shall not be recoverable.
 
-<a id="DLM2794945"></a>
+<a id="DLM3688491"></a>
 
-##### **Article 30—Servants, Agents—Aggregation of Claims**
+#### Article 30 Servants, agents—Aggregation of claims
 
-- 1. If an action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment, shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
-- 2. The aggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
-- 3. Save in respect of the carriage of cargo, the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
+- (1.) If an action is brought against a servant or agent of the carrier arising out of damage to which the Convention relates, such servant or agent, if they prove that they acted within the scope of their employment, shall be entitled to avail themselves of the conditions and limits of liability which the carrier itself is entitled to invoke under this Convention.
+- (2.) The aggregate of the amounts recoverable from the carrier, its servants and agents, in that case, shall not exceed the said limits.
+- (3.) Save in respect of the carriage of cargo, the provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the servant or agent done with intent to cause damage or recklessly and with knowledge that damage would probably result.
 
-<a id="DLM2794946"></a>
+<a id="DLM3688492"></a>
 
-##### **Article 31—Timely Notice of Complaints**
+#### Article 31 Timely notice of complaints
 
-- 1. Receipt by the person entitled to delivery of checked baggage or cargo without complaint is *prima facie* evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article 3 and paragraph 2 of Article 4.
-- 2. In the case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within seven days from the date of receipt in the case of checked baggage and fourteen days from the date of receipt in the case of cargo. In the case of delay, the complaint must be made at the latest within twenty-one days from the date on which the baggage or cargo have been placed at his or her disposal.
-- 3. Every complaint must be made in writing and given or dispatched within the times aforesaid.
-- 4. If no complaint is made within the times aforesaid, no action shall lie against the carrier, save in the case of fraud on its part.
+- (1.) Receipt by the person entitled to delivery of checked baggage or cargo without complaint is *prima facie* evidence that the same has been delivered in good condition and in accordance with the document of carriage or with the record preserved by the other means referred to in paragraph 2 of Article 3 and paragraph 2 of Article 4.
+- (2.) In the case of damage, the person entitled to delivery must complain to the carrier forthwith after the discovery of the damage, and, at the latest, within seven days from the date of receipt in the case of checked baggage and fourteen days from the date of receipt in the case of cargo. In the case of delay, the complaint must be made at the latest within twenty-one days from the date on which the baggage or cargo have been placed at his or her disposal.
+- (3.) Every complaint must be made in writing and given or dispatched within the times aforesaid.
+- (4.) If no complaint is made within the times aforesaid, no action shall lie against the carrier, save in the case of fraud on its part.
 
-<a id="DLM2794947"></a>
+<a id="DLM3688493"></a>
 
-##### **Article 32—Death of Person Liable**
+#### Article 32 Death of person liable
 
-- In the case of the death of the person liable, an action for damages lies in accordance with the terms of this Convention against those legally representing his or her estate.
+In the case of the death of the person liable, an action for damages lies in accordance with the terms of this Convention against those legally representing his or her estate.
 
-<a id="DLM2794948"></a>
+<a id="DLM3688494"></a>
 
-##### **Article 33—Jurisdiction**
+#### Article 33 Jurisdiction
 
-- 1. An action for damages must be brought, at the option of the plaintiff, in the territory of one of the States Parties, either before the court of the domicile of the carrier or of its principal place of business, or where it has a place of business through which the contract has been made or before the court at the place of destination.
-- 2. In respect of damage resulting from the death or injury of a passenger, an action may be brought before one of the courts mentioned in paragraph 1 of this Article, or in the territory of a State Party in which at the time of the accident the passenger has his or her principal and permanent residence and to or from which the carrier operates services for the carriage of passengers by air, either on its own aircraft, or on another carrier's aircraft pursuant to a commercial agreement, and in which that carrier conducts its business of carriage of passengers by air from premises leased or owned by the carrier itself or by another carrier with which it has a commercial agreement.
-- 3. For the purposes of paragraph 2,
+- (1.) An action for damages must be brought, at the option of the plaintiff, in the territory of one of the States Parties, either before the court of the domicile of the carrier or of its principal place of business, or where it has a place of business through which the contract has been made or before the court at the place of destination.
+- (2.) In respect of damage resulting from the death or injury of a passenger, an action may be brought before one of the courts mentioned in paragraph 1 of this Article, or in the territory of a State Party in which at the time of the accident the passenger has his or her principal and permanent residence and to or from which the carrier operates services for the carriage of passengers by air, either on its own aircraft, or on another carrier's aircraft pursuant to a commercial agreement, and in which that carrier conducts its business of carriage of passengers by air from premises leased or owned by the carrier itself or by another carrier with which it has a commercial agreement.
+- (3.) For the purposes of paragraph 2,
   - (a) “commercial agreement” means an agreement, other than an agency agreement, made between carriers and relating to the provision of their joint services for carriage of passengers by air;
   - (b) “principal and permanent residence” means the one fixed and permanent abode of the passenger at the time of the accident. The nationality of the passenger shall not be the determining factor in this regard.
-- 4. Questions of procedure shall be governed by the law of the court seised of the case.
+- (4.) Questions of procedure shall be governed by the law of the court seised of the case.
 
-<a id="DLM2794949"></a>
+<a id="DLM3688495"></a>
 
-##### **Article 34—Arbitration**
+#### Article 34 Arbitration
 
-- 1. Subject to the provisions of this Article, the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under this Convention shall be settled by arbitration. Such agreement shall be in writing.
-- 2. The arbitration proceedings shall, at the option of the claimant, take place within one of the jurisdictions referred to in [Article 33](#DLM219680).
-- 3. The arbitrator or arbitration tribunal shall apply the provisions of this Convention.
-- 4. The provisions of paragraphs 2 and 3 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
+- (1.) Subject to the provisions of this Article, the parties to the contract of carriage for cargo may stipulate that any dispute relating to the liability of the carrier under this Convention shall be settled by arbitration. Such agreement shall be in writing.
+- (2.) The arbitration proceedings shall, at the option of the claimant, take place within one of the jurisdictions referred to in Article 33.
+- (3.) The arbitrator or arbitration tribunal shall apply the provisions of this Convention.
+- (4.) The provisions of paragraphs 2 and 3 of this Article shall be deemed to be part of every arbitration clause or agreement, and any term of such clause or agreement which is inconsistent therewith shall be null and void.
 
-<a id="DLM2794950"></a>
+<a id="DLM3688496"></a>
 
-##### **Article 35—Limitation of Actions**
+#### Article 35 Limitation of actions
 
-- 1. The right to damages shall be extinguished if an action is not brought within a period of two years, reckoned from the date of arrival at the destination, or from the date on which the aircraft ought to have arrived, or from the date on which the carriage stopped.
-- 2. The method of calculating that period shall be determined by the law of the court seised of the case.
+- (1.) The right to damages shall be extinguished if an action is not brought within a period of two years, reckoned from the date of arrival at the destination, or from the date on which the aircraft ought to have arrived, or from the date on which the carriage stopped.
+- (2.) The method of calculating that period shall be determined by the law of the court seised of the case.
 
-<a id="DLM2794951"></a>
+<a id="DLM3688497"></a>
 
-##### **Article 36—Successive Carriage**
+#### Article 36 Successive carriage
 
-- 1. In the case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
-- 2. In the case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
-- 3. As regards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passenger or to the consignor or consignee.
+- (1.) In the case of carriage to be performed by various successive carriers and falling within the definition set out in paragraph 3 of Article 1, each carrier which accepts passengers, baggage or cargo is subject to the rules set out in this Convention and is deemed to be one of the parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under its supervision.
+- (2.) In the case of carriage of this nature, the passenger or any person entitled to compensation in respect of him or her can take action only against the carrier which performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
+- (3.) As regards baggage or cargo, the passenger or consignor will have a right of action against the first carrier, and the passenger or consignee who is entitled to delivery will have a right of action against the last carrier, and further, each may take action against the carrier which performed the carriage during which the destruction, loss, damage or delay took place. These carriers will be jointly and severally liable to the passenger or to the consignor or consignee.
 
-<a id="DLM2794952"></a>
+<a id="DLM3688498"></a>
 
-##### **Article 37—Right of Recourse against Third Parties**
+#### Article 37 Right of recourse against third parties
 
-- Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
+Nothing in this Convention shall prejudice the question whether a person liable for damage in accordance with its provisions has a right of recourse against any other person.
 
 <a id="DLM219685"></a>
 
-### Chapter IV Combined Carriage
+### Chapter IV Combined carriage
 
-<a id="DLM2794953"></a>
+<a id="DLM3688499"></a>
 
-##### **Article 38—Combined Carriage**
+#### Article 38 Combined carriage
 
-- 1. In the case of combined carriage performed partly by air and partly by any other mode of carriage, the provisions of this Convention shall, subject to paragraph 4 of Article 18, apply only to the carriage by air, provided that the carriage by air falls within the terms of [Article 1](#DLM219646).
-- 2. Nothing in this Convention shall prevent the parties in the case of combined carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
+- (1.) In the case of combined carriage performed partly by air and partly by any other mode of carriage, the provisions of this Convention shall, subject to paragraph 4 of Article 18, apply only to the carriage by air, provided that the carriage by air falls within the terms of Article 1.
+- (2.) Nothing in this Convention shall prevent the parties in the case of combined carriage from inserting in the document of air carriage conditions relating to other modes of carriage, provided that the provisions of this Convention are observed as regards the carriage by air.
 
 <a id="DLM219687"></a>
 
-### Chapter V Carriage by Air Performed by a Person other than the Contracting Carrier
+### Chapter V Carriage by air performed by a person other than the contracting carrier
 
-<a id="DLM2794954"></a>
+<a id="DLM3688500"></a>
 
-##### **Article 39—Contracting Carrier—Actual Carrier**
+#### Article 39 Contracting carrier—Actual carrier
 
-- The provisions of this Chapter apply when a person (hereinafter referred to as “the contracting carrier”) as a principal makes a contract of carriage governed by this Convention with a passenger or consignor or with a person acting on behalf of the passenger or consignor, and another person (hereinafter referred to as “the actual carrier”) performs, by virtue of authority from the contracting carrier, the whole or part of the carriage, but is not with respect to such part a successive carrier within the meaning of this Convention. Such authority shall be presumed in the absence of proof to the contrary.
+The provisions of this Chapter apply when a person (hereinafter referred to as “the contracting carrier”) as a principal makes a contract of carriage governed by this Convention with a passenger or consignor or with a person acting on behalf of the passenger or consignor, and another person (hereinafter referred to as “the actual carrier”) performs, by virtue of authority from the contracting carrier, the whole or part of the carriage, but is not with respect to such part a successive carrier within the meaning of this Convention. Such authority shall be presumed in the absence of proof to the contrary.
 
-<a id="DLM2794955"></a>
+<a id="DLM3688501"></a>
 
-##### **Article 40—Respective Liability of Contracting and Actual Carriers**
+#### Article 40 Respective liability of contracting and actual carriers
 
-- If an actual carrier performs the whole or part of carriage which, according to the contract referred to in [Article 39](#DLM219688), is governed by this Convention, both the contracting carrier and the actual carrier shall, except as otherwise provided in this Chapter, be subject to the rules of this Convention, the former for the whole of the carriage contemplated in the contract, the latter solely for the carriage which it performs.
+If an actual carrier performs the whole or part of carriage which, according to the contract referred to in Article 39, is governed by this Convention, both the contracting carrier and the actual carrier shall, except as otherwise provided in this Chapter, be subject to the rules of this Convention, the former for the whole of the carriage contemplated in the contract, the latter solely for the carriage which it performs.
 
-<a id="DLM2794956"></a>
+<a id="DLM3688502"></a>
 
-##### **Article 41—Mutual Liability**
+#### Article 41 Mutual liability
 
-- 1. The acts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
-- 2. The acts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in [Articles 21](#DLM219668), [22](#DLM219669), [23](#DLM219670) and [24](#DLM219671). Any special agreement under which the contracting carrier assumes obligations not imposed by this Convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in [Article 22](#DLM219669) shall not affect the actual carrier unless agreed to by it.
+- (1.) The acts and omissions of the actual carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the contracting carrier.
+- (2.) The acts and omissions of the contracting carrier and of its servants and agents acting within the scope of their employment shall, in relation to the carriage performed by the actual carrier, be deemed to be also those of the actual carrier. Nevertheless, no such act or omission shall subject the actual carrier to liability exceeding the amounts referred to in Articles 21, 22, 23 and 24. Any special agreement under which the contracting carrier assumes obligations not imposed by this Convention or any waiver of rights or defences conferred by this Convention or any special declaration of interest in delivery at destination contemplated in Article 22 shall not affect the actual carrier unless agreed to by it.
 
-<a id="DLM2794957"></a>
+<a id="DLM3688503"></a>
 
-##### **Article 42—Addressee of Complaints and Instructions**
+#### Article 42 Addressee of complaints and instructions
 
-- Any complaint to be made or instruction to be given under this Convention to the carrier shall have the same effect whether addressed to the contracting carrier or to the actual carrier. Nevertheless, instructions referred to in [Article 12](#DLM219658) shall only be effective if addressed to the contracting carrier.
+Any complaint to be made or instruction to be given under this Convention to the carrier shall have the same effect whether addressed to the contracting carrier or to the actual carrier. Nevertheless, instructions referred to in Article 12 shall only be effective if addressed to the contracting carrier.
 
-<a id="DLM2794958"></a>
+<a id="DLM3688504"></a>
 
-##### **Article 43—Servants and Agents**
+#### Article 43 Servants and agents
 
-- In relation to the carriage performed by the actual carrier, any servant or agent of that carrier or of the contracting carrier shall, if they prove that they acted within the scope of their employment, be entitled to avail themselves of the conditions and limits of liability which are applicable under this Convention to the carrier whose servant or agent they are, unless it is proved that they acted in a manner that prevents the limits of liability from being invoked in accordance with this Convention.
+In relation to the carriage performed by the actual carrier, any servant or agent of that carrier or of the contracting carrier shall, if they prove that they acted within the scope of their employment, be entitled to avail themselves of the conditions and limits of liability which are applicable under this Convention to the carrier whose servant or agent they are, unless it is proved that they acted in a manner that prevents the limits of liability from being invoked in accordance with this Convention.
 
-<a id="DLM2794959"></a>
+<a id="DLM3688505"></a>
 
-##### **Article 44—Aggregation of Damages**
+#### Article 44 Aggregation of damages
 
-- In relation to the carriage performed by the actual carrier, the aggregate of the amounts recoverable from that carrier and the contracting carrier, and from their servants and agents acting within the scope of their employment, shall not exceed the highest amount which could be awarded against either the contracting carrier or the actual carrier under this Convention, but none of the persons mentioned shall be liable for a sum in excess of the limit applicable to that person.
+In relation to the carriage performed by the actual carrier, the aggregate of the amounts recoverable from that carrier and the contracting carrier, and from their servants and agents acting within the scope of their employment, shall not exceed the highest amount which could be awarded against either the contracting carrier or the actual carrier under this Convention, but none of the persons mentioned shall be liable for a sum in excess of the limit applicable to that person.
 
-<a id="DLM2794960"></a>
+<a id="DLM3688506"></a>
 
-##### **Article 45—Addressee of Claims**
+#### Article 45 Addressee of claims
 
-- In relation to the carriage performed by the actual carrier, an action for damages may be brought, at the option of the plaintiff, against that carrier or the contracting carrier, or against both together or separately. If the action is brought against only one of those carriers, that carrier shall have the right to require the other carrier to be joined in the proceedings, the procedure and effects being governed by the law of the court seised of the case.
+In relation to the carriage performed by the actual carrier, an action for damages may be brought, at the option of the plaintiff, against that carrier or the contracting carrier, or against both together or separately. If the action is brought against only one of those carriers, that carrier shall have the right to require the other carrier to be joined in the proceedings, the procedure and effects being governed by the law of the court seised of the case.
 
-<a id="DLM2794961"></a>
+<a id="DLM3688507"></a>
 
-##### **Article 46—Additional Jurisdiction**
+#### Article 46 Additional jurisdiction
 
-- Any action for damages contemplated in [Article 45](#DLM219694) must be brought, at the option of the plaintiff, in the territory of one of the States Parties, either before a court in which an action may be brought against the contracting carrier, as provided in [Article 33](#DLM219680), or before the court having jurisdiction at the place where the actual carrier has its domicile or its principal place of business.
+Any action for damages contemplated in Article 45 must be brought, at the option of the plaintiff, in the territory of one of the States Parties, either before a court in which an action may be brought against the contracting carrier, as provided in Article 33, or before the court having jurisdiction at the place where the actual carrier has its domicile or its principal place of business.
 
-<a id="DLM2794962"></a>
+<a id="DLM3688508"></a>
 
-##### **Article 47—Invalidity of Contractual Provisions**
+#### Article 47 Invalidity of contractual provisions
 
-- Any contractual provision tending to relieve the contracting carrier or the actual carrier of liability under this Chapter or to fix a lower limit than that which is applicable according to this Chapter shall be null and void, but the nullity of any such provision does not involve the nullity of the whole contract, which shall remain subject to the provisions of this Chapter.
+Any contractual provision tending to relieve the contracting carrier or the actual carrier of liability under this Chapter or to fix a lower limit than that which is applicable according to this Chapter shall be null and void, but the nullity of any such provision does not involve the nullity of the whole contract, which shall remain subject to the provisions of this Chapter.
 
-<a id="DLM2794963"></a>
+<a id="DLM3688509"></a>
 
-##### **Article 48—Mutual Relations of Contracting and Actual Carriers**
+#### Article 48 Mutual relations of contracting and actual carriers
 
-- Except as provided in [Article 45](#DLM219694), nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
+Except as provided in Article 45, nothing in this Chapter shall affect the rights and obligations of the carriers between themselves, including any right of recourse or indemnification.
 
 <a id="DLM219698"></a>
 
-### Chapter VI Other Provisions
+### Chapter VI Other provisions
 
-<a id="DLM2794964"></a>
+<a id="DLM3688510"></a>
 
-##### **Article 49—Mandatory Application**
+#### Article 49 Mandatory application
 
-- Any clause contained in the contract of carriage and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void.
+Any clause contained in the contract of carriage and all special agreements entered into before the damage occurred by which the parties purport to infringe the rules laid down by this Convention, whether by deciding the law to be applied, or by altering the rules as to jurisdiction, shall be null and void.
 
-<a id="DLM2794965"></a>
+<a id="DLM3688511"></a>
 
-##### **Article 50—Insurance**
+#### Article 50 Insurance
 
-- States Parties shall require their carriers to maintain adequate insurance covering their liability under this Convention. A carrier may be required by the State Party into which it operates to furnish evidence that it maintains adequate insurance covering its liability under this Convention.
+States Parties shall require their carriers to maintain adequate insurance covering their liability under this Convention. A carrier may be required by the State Party into which it operates to furnish evidence that it maintains adequate insurance covering its liability under this Convention.
 
-<a id="DLM2794966"></a>
+<a id="DLM3688512"></a>
 
-##### **Article 51—Carriage Performed in Extraordinary Circumstances**
+#### Article 51 Carriage performed in extraordinary circumstances
 
-- The provisions of [Articles 3 to 5](#DLM219649), [7](#DLM219653) and [8](#DLM219654) relating to the documentation of carriage shall not apply in the case of carriage performed in extraordinary circumstances outside the normal scope of a carrier's business.
+The provisions of Articles 3 to 5, 7 and 8 relating to the documentation of carriage shall not apply in the case of carriage performed in extraordinary circumstances outside the normal scope of a carrier's business.
 
-<a id="DLM2794967"></a>
+<a id="DLM3688513"></a>
 
-##### **Article 52—Definition of Days**
+#### Article 52 Definition of days
 
-- The expression **days** when used in this Convention means calendar days, not working days.
+The expression “days” when used in this Convention means calendar days, not working days.
 
 <a id="DLM219704"></a>
 
-### Chapter VII Final Clauses
+### Chapter VII Final clauses
 
-<a id="DLM2794968"></a>
+<a id="DLM3688514"></a>
 
-##### **Article 53—Signature, Ratification and Entry Into Force**
+#### Article 53 Signature, ratification and entry into force
 
-- 1. This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999. After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
-- 2. The Convention shall similarly be open for signature by Regional Economic Integration Organisations. For the purpose of this Convention, a “Regional Economic Integration Organisation” means any organisation which is constituted by sovereign States of a given region which has competence in respect of certain matters governed by this Convention and has been duly authorized to sign and to ratify, accept, approve or accede to this Convention. A reference to a “State Party” or States Parties in this Convention, otherwise than in paragraph 2 of Article 1, paragraph 1(b) of Article 3, paragraph (b) of Article 5, [Articles 23](#DLM219670), [33](#DLM219680), [46](#DLM219695) and paragraph (b) of Article 57, applies equally to a Regional Economic Integration Organisation. For the purpose of [Article 24](#DLM219671), the references to “a majority of the States Parties” and “one-third of the States Parties” shall not apply to a Regional Economic Integration Organisation.
-- 3. This Convention shall be subject to ratification by States and by Regional Economic Integration Organisations which have signed it.
-- 4. Any State or Regional Economic Integration Organisation which does not sign this Convention may accept, approve or accede to it at any time.
-- 5. Instruments of ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization, which is hereby designated the Depositary.
-- 6. This Convention shall enter into force on the sixtieth day following the date of deposit of the thirtieth instrument of ratification, acceptance, approval or accession with the Depositary between the States which have deposited such instrument. An instrument deposited by a Regional Economic Integration Organisation shall not be counted for the purpose of this paragraph.
-- 7. For other States and for other Regional Economic Integration Organisations, this Convention shall take effect sixty days following the date of deposit of the instrument of ratification, acceptance, approval or accession.
-- 8. The Depositary shall promptly notify all signatories and States Parties of:
+- (1.) This Convention shall be open for signature in Montreal on 28 May 1999 by States participating in the International Conference on Air Law held at Montreal from 10 to 28 May 1999. After 28 May 1999, the Convention shall be open to all States for signature at the Headquarters of the International Civil Aviation Organization in Montreal until it enters into force in accordance with paragraph 6 of this Article.
+- (2.) The Convention shall similarly be open for signature by Regional Economic Integration Organisations. For the purpose of this Convention, a “Regional Economic Integration Organisation” means any organisation which is constituted by sovereign States of a given region which has competence in respect of certain matters governed by this Convention and has been duly authorized to sign and to ratify, accept, approve or accede to this Convention. A reference to a “State Party” or “States Parties” in this Convention, otherwise than in paragraph 2 of Article 1, paragraph 1(b) of Article 3, paragraph (b) of Article 5, Articles 23, 33, 46 and paragraph (b) of Article 57, applies equally to a Regional Economic Integration Organisation. For the purpose of Article 24, the references to “a majority of the States Parties” and “one-third of the States Parties” shall not apply to a Regional Economic Integration Organisation.
+- (3.) This Convention shall be subject to ratification by States and by Regional Economic Integration Organisations which have signed it.
+- (4.) Any State or Regional Economic Integration Organisation which does not sign this Convention may accept, approve or accede to it at any time.
+- (5.) Instruments of ratification, acceptance, approval or accession shall be deposited with the International Civil Aviation Organization, which is hereby designated the Depositary.
+- (6.) This Convention shall enter into force on the sixtieth day following the date of deposit of the thirtieth instrument of ratification, acceptance, approval or accession with the Depositary between the States which have deposited such instrument. An instrument deposited by a Regional Economic Integration Organisation shall not be counted for the purpose of this paragraph.
+- (7.) For other States and for other Regional Economic Integration Organisations, this Convention shall take effect sixty days following the date of deposit of the instrument of ratification, acceptance, approval or accession.
+- (8.) The Depositary shall promptly notify all signatories and States Parties of:
   - (a) each signature of this Convention and date thereof;
   - (b) each deposit of an instrument of ratification, acceptance, approval or accession and date thereof;
   - (c) the date of entry into force of this Convention;
   - (d) the date of the coming into force of any revision of the limits of liability established under this Convention;
-  - (e) any denunciation under [Article 54](#DLM219706).
+  - (e) any denunciation under Article 54.
 
-<a id="DLM2794969"></a>
+<a id="DLM3688515"></a>
 
-##### **Article 54—Denunciation**
+#### Article 54 Denunciation
 
-- 1. Any State Party may denounce this Convention by written notification to the Depositary.
-- 2. Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
+- (1.) Any State Party may denounce this Convention by written notification to the Depositary.
+- (2.) Denunciation shall take effect one hundred and eighty days following the date on which notification is received by the Depositary.
 
-<a id="DLM2794970"></a>
+<a id="DLM3688516"></a>
 
-##### **Article 55—Relationship With Other Warsaw Convention Instruments**
+#### Article 55 Relationship with other Warsaw Convention Instruments
 
-- This Convention shall prevail over any rules which apply to international carriage by air:
-- 1. between State Parties to this Convention by virtue of those States commonly being Party to
-  - (a) the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
-  - (b) the Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
-  - (c) the Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
-  - (d) the Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955 Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
-  - (e) Additional Protocol Nos 1 to 3 and Montreal Protocol No 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol Signed at Montreal on 25 September 1975 (hereinafter called the Montreal Protocols); or
-- 2. within the territory of any single State Party to this Convention by virtue of that State being Party to one or more of the instruments referred to in subparagraphs (a) to (e) above.
+This Convention shall prevail over any rules which apply to international carriage by air:
 
-<a id="DLM2794971"></a>
+- (1.) between State Parties to this Convention by virtue of those States commonly being Party to
+  - (a) the *Convention for the Unification of Certain Rules Relating to International Carriage by Air* Signed at Warsaw on 12 October 1929 (hereinafter called the Warsaw Convention);
+  - (b) the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929*, Done at The Hague on 28 September 1955 (hereinafter called The Hague Protocol);
+  - (c) the *Convention, Supplementary to the Warsaw Convention, for the Unification of Certain Rules Relating to International Carriage by Air Performed by a Person Other than the Contracting Carrier*, signed at Guadalajara on 18 September 1961 (hereinafter called the Guadalajara Convention);
+  - (d) the *Protocol to Amend the Convention for the Unification of Certain Rules Relating to International Carriage by Air Signed at Warsaw on 12 October 1929 as Amended by the Protocol Done at The Hague on 28 September 1955* Signed at Guatemala City on 8 March 1971 (hereinafter called the Guatemala City Protocol);
+  - (e) Additional Protocol Nos. 1 to 3 and Montreal Protocol No. 4 to amend the Warsaw Convention as amended by The Hague Protocol or the Warsaw Convention as amended by both The Hague Protocol and the Guatemala City Protocol Signed at Montreal on 25 September 1975 (hereinafter called the Montreal Protocols); or
+- (2.) within the territory of any single State Party to this Convention by virtue of that State being Party to one or more of the instruments referred to in sub-paragraphs (a) to (e) above.
 
-##### **Article 56—States With More Than One System of Law**
+<a id="DLM3688517"></a>
 
-- 1. If a State has two or more territorial units in which different systems of law are applicable in relation to matters dealt with in this Convention, it may at the time of signature, ratification, acceptance, approval or accession declare that this Convention shall extend to all its territorial units or only to one or more of them and may modify this declaration by submitting another declaration at any time.
-- 2. Any such declaration shall be notified to the Depositary and shall state expressly the territorial units to which the Convention applies.
-- 3. In relation to a State Party which has made such a declaration:
-  - (a) references in [Article 23](#DLM219670) to “national currency” shall be construed as referring to the currency of the relevant territorial unit of that State; and
-  - (b) the reference in [Article 28](#DLM219675) to “national law” shall be construed as referring to the law of the relevant territorial unit of that State.
+#### Article 56 States with more than one System of Law
 
-<a id="DLM2794972"></a>
+- (1.) If a State has two or more territorial units in which different systems of law are applicable in relation to matters dealt with in this Convention, it may at the time of signature, ratification, acceptance, approval or accession declare that this Convention shall extend to all its territorial units or only to one or more of them and may modify this declaration by submitting another declaration at any time.
+- (2.) Any such declaration shall be notified to the Depositary and shall state expressly the territorial units to which the Convention applies.
+- (3.) In relation to a State Party which has made such a declaration:
+  - (a) references in Article 23 to “national currency” shall be construed as referring to the currency of the relevant territorial unit of that State; and
+  - (b) the reference in Article 28 to “national law” shall be construed as referring to the law of the relevant territorial unit of that State.
 
-##### **Article 57—Reservations**
+<a id="DLM3688518"></a>
 
-- No reservation may be made to this Convention except that a State Party may at any time declare by a notification addressed to the Depositary that this Convention shall not apply to:
-  - (a) international carriage by air performed and operated directly by that State Party for non-commercial purposes in respect to its functions and duties as a sovereign State; and/or
-  - (b) the carriage of persons, cargo and baggage for its military authorities on aircraft registered in or leased by that State Party, the whole capacity of which has been reserved by or on behalf of such authorities.
+#### Article 57 Reservations
+
+No reservation may be made to this Convention except that a State Party may at any time declare by a notification addressed to the Depositary that this Convention shall not apply to:
+
+- (a) international carriage by air performed and operated directly by that State Party for non-commercial purposes in respect to its functions and duties as a sovereign State; and/or
+- (b) the carriage of persons, cargo and baggage for its military authorities on aircraft registered in or leased by that State Party, the whole capacity of which has been reserved by or on behalf of such authorities.
 
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Convention.
 
@@ -12444,20 +12588,101 @@ Despite section 9 of this Act, which substitutes a new incorporation by referenc
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Act 1990. The eprint incorporates all the amendments to the Act as at 1 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Civil Aviation Act 1990. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Civil Aviation (Montreal Convention) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) (SR 2010/367)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) (2010 No 42)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
+Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iii), (v), (vii)](../2008/72-policing-act-2008.md#DLM1102349)
+
 [Civil Aviation Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) (2007 No 89)
+
+Summary Proceedings Amendment Act 2006 (2006 No 13): [section 32](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372295)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
+
+[Civil Aviation Amendment Act (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) (2004 No 95)
+
+[Civil Aviation Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) (2004 No 8)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+[Civil Aviation Amendment Act 2002](../2002/15-civil-aviation-amendment-act-2002.md#DLM143133) (2002 No 15)
+
+[Civil Aviation (Medical Certification) Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) (2001 No 87)
+
+Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113): [section 10](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43062)
+
+Sale of Liquor Amendment Act 1999 (1999 No 92): [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md)
+
+[Civil Aviation Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) (1999 No 70)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Civil Aviation Amendment Act 1996 (1996 No 91)
+
+Customs and Excise Act 1996 (1996 No 27) [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+[Civil Aviation Amendment Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) (1993 No 90)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
+
+[Civil Aviation Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) (1992 No 75)
+
+[Civil Aviation Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) (1991 No 116)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
