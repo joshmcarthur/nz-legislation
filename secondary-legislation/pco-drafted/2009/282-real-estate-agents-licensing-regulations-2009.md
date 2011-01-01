@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 January 2011
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -196,18 +196,13 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
   - (i) a National Diploma in Real Estate (Agent) (Level 5); or
   - (ii) a Graduate Diploma in Business Studies (Real Estate) conferred by Massey University on or after 1 January 1992.
 
-(2) Before the close of 31 December 2010, a person may also apply for a licence in reliance on the following prescribed qualifications:
+(2) *\[Expired\]*
 
-- (a) in the case of a person applying to be licensed as a branch manager, either—
-  - (i) the successful completion of the following 5 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Appraisal 127.263, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, and Land Law for Real Estate Agents 155.216; or
-  - (ii) the successful completion of—
-    - (A) the following 3 modules at a polytechnic: real estate law, accounting and administration, and real estate appraisal; and
-    - (B) the following 4 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, and Advanced Real Estate Management 127.363:
-- (b) in the case of a person applying to be licensed as an agent, either—
-  - (i) the successful completion of the following 6 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Appraisal 127.263, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, Advanced Real Estate Management 127.363, and Land Law for Real Estate Agents 155.216; or
-  - (ii) the successful completion of—
-    - (A) the following 3 modules at a polytechnic: real estate law, accounting and administration, and real estate appraisal; and
-    - (B) the following 4 papers toward a Graduate Diploma in Business Studies (Real Estate) at Massey University: Real Estate Studies 127.261, Real Estate Management 127.361, Planning Studies and Property Structures 127.362, and Advanced Real Estate Management 127.363.
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
+
+</details>
 
 <a id="DLM2377612"></a>
 
@@ -1131,7 +1126,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Real Estate Agents (Licensing) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1172,4 +1167,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4(1), (2)](#DLM2377628)
+Real Estate Agents (Licensing) Regulations 2009 (SR 2009/282): [regulation 4](#DLM2377628)
