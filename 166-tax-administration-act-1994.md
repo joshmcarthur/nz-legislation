@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 January 2011
 
 **Assent:** 20 December 1994
 
@@ -17819,9 +17819,18 @@ No action instituted by the Commissioner for the recovery of tax, and no proceed
 
 #### 163 No limitation of action to recover tax
 
-No statute of limitations shall bar or affect any action or remedy for the recovery of tax.
+No relief in respect of a claim for recovery of tax is barred or otherwise affected by the following:
+
+- (a) the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100):
+- (b) any other enactment that prescribes a limitation period or other limitation defence.
 
 1976 No 65 s 406
+
+<details><summary>Amendment history</summary>
+
+- Section 163: substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+
+</details>
 
 <a id="DLM357430"></a>
 
@@ -22233,7 +22242,7 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -22244,6 +22253,8 @@ This eprint has not been officialised. For more information about eprints and of
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 143](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562), [145–147](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566), [150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569), [151](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123570), [156](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123571), [157](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832), [159–161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123572), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
+
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [section 126–131](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379), [134–172](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955216)
 
