@@ -10,9 +10,9 @@ gazetted: "2009-11-26"
 
 # Tariff (Specified AANZFTA Parties) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/351/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/351-tariff-specified-aanzfta-parties-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/351/en/2011-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 4 January 2011
 
 Anand Satyanand, Governor-General
 
@@ -52,7 +52,8 @@ The following countries that are parties to the AANZFTA are declared to be speci
 
 - (a) Australia:
 - (b) Brunei Darussalam:
-- (baa) the Lao People's Democratic Republic (also known as Lao PDR or Laos):
+- (baa) Cambodia:
+- (bab) the Lao People's Democratic Republic (also known as Lao PDR or Laos):
 - (ba) Malaysia:
 - (c) Myanmar:
 - (d) Philippines:
@@ -62,7 +63,8 @@ The following countries that are parties to the AANZFTA are declared to be speci
 
 <details><summary>Amendment history</summary>
 
-- Clause 3(baa): inserted, on 1 January 2011, by[clause 4(1)](../2010/480-tariff-specified-aanzfta-partieslao-peoples-democratic-republic-and-cambodia.md#DLM3451501) of the Tariff (Specified AANZFTA Parties—Lao People's Democratic Republic and Cambodia) Amendment Order 2010 (SR 2010/480).
+- Clause 3(baa): substituted, on 4 January 2011, by[clause 4(2)](../2010/480-tariff-specified-aanzfta-partieslao-peoples-democratic-republic-and-cambodia.md#DLM3451501) of the Tariff (Specified AANZFTA Parties—Lao People's Democratic Republic and Cambodia) Amendment Order 2010 (SR 2010/480).
+- Clause 3(bab): inserted, on 4 January 2011, by[clause 4(2)](../2010/480-tariff-specified-aanzfta-partieslao-peoples-democratic-republic-and-cambodia.md#DLM3451501) of the Tariff (Specified AANZFTA Parties—Lao People's Democratic Republic and Cambodia) Amendment Order 2010 (SR 2010/480).
 - Clause 3(ba): inserted, on 1 January 2010, by [clause 4](422-tariff-specified-aanzfta-parties-amendment-order-2009.md#DLM2630507) of the Tariff (Specified AANZFTA Parties) Amendment Order 2009 (SR 2009/422).
 - Clause 3(ea): inserted, on 12 March 2010, by [clause 4](../2010/18-tariff-specified-aanzfta-partiesthailand-amendment-order-2010.md#DLM2740454) of the Tariff (Specified AANZFTA Parties—Thailand) Amendment Order 2010 (SR 2010/18).
 
@@ -78,9 +80,9 @@ Date of notification in *Gazette*: 26 November 2009.
 
 ### 1 General
 
-This is a reprint of the Tariff (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tariff (Specified AANZFTA Parties) Order 2009. The reprint incorporates all the amendments to the order as at 4 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -90,7 +92,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
