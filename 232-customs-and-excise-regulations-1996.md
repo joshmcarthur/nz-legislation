@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 13 January 2011
 
 Michael Hardie Boys, Governor General
 
@@ -763,7 +763,15 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 - (d) goods exported by diplomatic missions:
 - (e) film and video tape exported for use overseas and return to New Zealand:
 - (f) commercial documents and newspapers:
-- (g) ships and aircraft leaving New Zealand under their own power, other than those departing for sale overseas:
+- (g) ships and aircraft leaving New Zealand under their own power, other than those—
+  - (i) that—
+    - (A) were imported under the authority of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
+    - (B) on importation, were entered on a temporary import entry; or
+  - (ii) that—
+    - (A) were imported for a charter or lease in New Zealand; and
+    - (B) on importation, were entered on a standard import entry; or
+  - (iii) that have been sold, and are leaving for delivery outside New Zealand; or
+  - (iv) that are leaving for sale outside New Zealand:
 - (h) goods sent by parcel post for repair and return:
 - (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
 - (j) any goods having an FOB value not exceeding $1,000 and not being—
@@ -774,6 +782,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29(1)(g): substituted, on 13 January 2011, by [regulation 4](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424507) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
 - Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
@@ -3468,9 +3477,22 @@ The authority of the chief executive under [section 113(1)(a)](https://github.co
 
 #### 61 Goods destroyed, pillaged, or lost
 
-(1) The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised unless the chief executive is satisfied that the destruction, pillage, or loss was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee.
+The chief executive must not under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act refund or remit duty on any goods unless satisfied—
 
-(2) Notwithstanding subclause (1), the authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods destroyed, pillaged, or lost prior to their release from the control of the Customs shall not be exercised where the destruction, pillage, or loss has occurred while the goods were being transported between Customs controlled areas.
+- (a) that the goods were destroyed, pillaged, or lost before their release from the control of the Customs; and
+- (b) that the destruction, pillage, or loss of the goods was not caused by the wilful act or negligence of their importer, the licensee of any Customs controlled area where they had been stored, or any employee of or person acting on behalf of their importer or any such licensee; and
+- (c) in the case of goods destroyed, pillaged, or lost after being removed from one customs controlled area (the **first area**) and before being delivered to another (the **second area**),—
+  - (i) that the chief executive had, before they were removed from the first area, given their importer or the licensee of the first area (as the case may be) written permission to remove them; and
+  - (ii) if the permission had been given subject to conditions, that—
+    - (A) their importer or the licensee of the first area (as the case may be) has kept a written record of the steps taken to comply with the conditions; and
+    - (B) the conditions have been fully complied with; and
+  - (iii) that the destruction, pillage, or loss of the goods was not caused by the wilful act or negligence of any person involved in their removal from the first area, transport from the first area to the second area, or delivery to the second area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61: substituted, on 13 January 2011, by [regulation 5](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424508) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+
+</details>
 
 <a id="DLM221256"></a>
 
@@ -4366,6 +4388,10 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (3) **Goods that must be declared**
   - (a) **All goods in your possession or custody** other than those covered by paragraph 2:
   - (b) Firearms and ammunition.
+  - (c) Cash totalling $10,000 or more.
+
+    **Note**: Under the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010, cash includes not only New Zealand currency but also foreign currency and bearer-negotiable instruments (such as bills of exchange, cheques, promissory notes, bearer bonds, traveller’s cheques, money orders, postal orders, and other similar orders). Cash must be declared on the appropriate form prescribed by those regulations.
+
 - (4) **Landing of goods in New Zealand**
 
   No goods shall be landed without the written authority of a Customs officer.
@@ -4392,10 +4418,10 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 |  |  |  |  |  |  | |
 | of: \_\_\_\_  \_\_\_\_  Ship: \_\_\_\_  \_\_\_\_ from: \_\_\_\_  \_\_\_\_ arrived: |
 | I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a duty free source in New Zealand which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs officer. |
-| NOTE: ALL GOODS EX NEW ZEALAND MUST BE EITHER: (1) listed in your Seaman's Book, or (2) accounted for on a Certificate of Export. |
+| NOTE: ALL GOODS EX NEW ZEALAND MUST BE ACCOUNTED FOR ON A CERTIFICATE OF EXPORT |
 | |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods | Purchase<br> price | Port of<br>landing | Customs use only |
+| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods<br>(including New Zealand currency, foreign currency, and bearer-negotiable instruments) | Purchase<br> price<br>(or, in the case of currency or bearer-negotiable instruments, the amount of the currency or value (stated in the appropriate currency) of the instruments) | Port of<br>landing | Customs use only |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
@@ -4417,7 +4443,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods | Purchase<br> price | Port of<br>landing | Customs use only |
+| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods<br>(including New Zealand currency, foreign currency, and bearer-negotiable instruments) | Purchase<br> price<br>(or, in the case of currency or bearer-negotiable instruments, the amount of the currency or value (stated in the appropriate currency) of the instruments) | Port of<br>landing | Customs use only |
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
@@ -4430,6 +4456,15 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |
 | \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer  \_\_\_\_ |  |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(1)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(2)(a)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(2)(b)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(3)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+
+</details>
 
 <a id="DLM221646"></a>
 
@@ -4452,6 +4487,10 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
   - (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ$100.):
   - (c) All quantities of tobacco and alcohol products in your possession:
   - (d) Firearms and ammunition.
+  - (e) Cash totalling $10,000 or more.
+
+    **Note**: Under the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010, cash includes not only New Zealand currency but also foreign currency and bearer-negotiable instruments (such as bills of exchange, cheques, promissory notes, bearer bonds, traveller’s cheques, money orders, postal orders, and other similar orders). Cash must be declared on the appropriate form prescribed by those regulations.
+
 - (4) **Landing of goods in New Zealand**
 
   No goods shall be landed without the written authority of a Customs officer.
@@ -4480,9 +4519,7 @@ I certify that all goods shown as remaining under seal and all articles shown as
 
 Signature of Customs officer:
 
-|  |  |  |
-| --- | --- | --- |
-| (Stamp) | Port: | Date: |
+(Stamp) \_\_\_\_ Port: \_\_\_\_ Date:
 
 |  |
 | --- |
@@ -4495,45 +4532,53 @@ Signature of Customs officer:
 | Port of \[*place*\] Ship: \[*name*\] from \[*place*\] arrived \[*date*\] |
 | I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer. |
 |  |
-| |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  | |
+| |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Currency (amount and kind) | Bearer-negotiable instruments (value, and currency in which valued) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Currency (amount and kind) | Bearer-negotiable instruments (value, and currency in which valued) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(4)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(5)(a)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(5)(b)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+
+</details>
 
 <a id="DLM221650"></a>
 
@@ -12316,7 +12361,7 @@ Date of notification in *Gazette*: 22 August 1996.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12356,6 +12401,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Customs and Excise Amendment Regulations (No 3) 2010](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424500) (SR 2010/465)
 
 [Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369634) (SR 2010/430)
 
