@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Health and Safety in Employment (Mining Administration) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/220/en/2003-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/220/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2003
+**Version as at:** 13 January 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -255,14 +255,19 @@ Every employer shall take all practicable steps to ensure, in relation to every 
 
 #### 11 Certificate of competence of manager of underground coal mine
 
-(1) Subject to subclauses (2) and (3), every manager appointed to an operation in which an underground coal mine is worked shall be the holder of a certificate of competence as a first-class coal mine manager.
+(1) Subject to subclause (2), every manager appointed to an operation in which an underground coal mine is worked shall be the holder of a certificate of competence as a first-class coal mine manager.
 
-(2) A manager appointed to an operation in which an underground coal mine is worked may, where more than 8 people but not more than 15 people ordinarily work underground in that mine at any one time, be the holder of a certificate of competence as a coal mine underviewer.
+(2) A manager appointed to an operation in which an underground coal mine is worked may, where not more than 15 people ordinarily work underground in that mine at any one time, be the holder of a certificate of competence as a coal mine underviewer.
 
-(3) A manager appointed to an operation in which an underground coal mine is worked may, where not more than 8 people ordinarily work underground in that mine at any one time, be the holder of—
+(3) *\[Revoked\]*
 
-- (a) a certificate of competence as a coal mine underviewer; or
-- (b) a certificate of competence as a coal mine deputy.
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 13 January 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) of the Health and Safety in Employment (Mining Administration) Amendment Regulations 2010 (SR 2010/464).
+- Regulation 11(2): amended, on 13 January 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) of the Health and Safety in Employment (Mining Administration) Amendment Regulations 2010 (SR 2010/464).
+- Regulation 11(3): revoked, on 13 January 2011, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) of the Health and Safety in Employment (Mining Administration) Amendment Regulations 2010 (SR 2010/464).
+
+</details>
 
 <a id="DLM217397"></a>
 
@@ -637,7 +642,7 @@ Date of notification in *Gazette*: 15 August 1996.
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Mining Administration) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 16 October 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment (Mining Administration) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -677,5 +682,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health and Safety in Employment (Mining Administration) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) (SR 2010/464)
 
 [Health and Safety in Employment (Mining Administration) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/258-health-and-safety-in-employment-mining-administration-amendment-regulations-2003.md) (SR 2003/258)
