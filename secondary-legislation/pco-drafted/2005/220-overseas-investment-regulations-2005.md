@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2009-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2009
+**Version as at:** 13 January 2011
 
 Silvia Cartwright, Governor-General
 
@@ -445,11 +445,25 @@ The other factors that are referred to in [section 17(2)(g)](../../../act/public
 - (e) whether the relevant overseas person has previously undertaken investments that have been, or are, of benefit to New Zealand:
 - (f) whether the overseas investment will, or is likely to, give effect to or advance a significant Government policy or strategy:
 - (g) whether the overseas investment will, or is likely to, enhance the ongoing viability of other overseas investments undertaken by the relevant overseas person:
-- (h) whether the overseas investment will, or is likely to, assist New Zealand to maintain New Zealand control of strategically important infrastructure on sensitive land.
+- (h) whether the overseas investment will, or is likely to, assist New Zealand to maintain New Zealand control of strategically important infrastructure on sensitive land:
+- (i) whether New Zealand's economic interests will be adequately promoted by the overseas investment, including, for example, matters such as all or any of the following:
+  - (i) whether New Zealand will become a more reliable supplier of primary products in the future:
+  - (ii) whether New Zealand's ability to supply the global economy with a product that forms an important part of New Zealand's export earnings will be less likely to be controlled by a single overseas person or its associates:
+  - (iii) whether New Zealand's strategic and security interests are or will be enhanced:
+  - (iv) whether New Zealand's key economic capacity is or will be improved:
+- (j) the extent to which persons who are not overseas persons (**New Zealanders**) will be, or are likely to be, able to oversee, or participate in, the overseas investment and any relevant overseas person, including, for example, matters such as all or any of the following:
+  - (i) whether there is or will be any requirement that 1 or more New Zealanders must be part of a relevant overseas person's governing body:
+  - (ii) whether a relevant overseas person is or will be incorporated in New Zealand:
+  - (iii) whether a relevant overseas person has or will have its head office or principal place of business in New Zealand:
+  - (iv) whether a relevant overseas person is or will be a party to a listing agreement with NZX Limited or any other registered exchange that operates a securities market in New Zealand:
+  - (v) the extent to which New Zealanders have or will have any partial ownership or controlling stake in the overseas investment or in a relevant overseas person:
+  - (vi) the extent to which ownership or control of the overseas investment or of a relevant overseas person is or will be dispersed amongst a number of non-associated overseas persons.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28(h): added, on 4 March 2008, by [regulation 5](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181208) of the Overseas Investment Amendment Regulations 2008 (SR 2008/48).
+- Regulation 28(i): added, on 13 January 2011, by [regulation 5](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410108) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
+- Regulation 28(j): added, on 13 January 2011, by [regulation 5](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410108) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
 
 </details>
 
@@ -776,18 +790,11 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 
 [r 34](#DLM341947)
 
-Asteron Life Limited
-
 Citicorp Services Limited
-
-Munich Reinsurance Company Limited
-
-National Mutual Life Association of Australasia Limited
-
-Vero Insurance New Zealand Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 13 January 2011, by [regulation 6](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410109) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
 - Schedule 3 Asteron Retirement Investment Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Schedule 3 Australia Reinsurance Company Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Schedule 3 Citicorp New Zealand Limited: revoked, on 1 September 2006, by [regulation 15(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
@@ -851,6 +858,12 @@ These regulations are the [Overseas Investment Amendment Regulations (No 2) 2006
 
 These regulations come into force on the day after the date of their notification in the *Gazette*.
 
+<a id="DLM3519211"></a>
+
+#### 3 Principal regulations amended
+
+These regulations amend the Overseas Investment Regulations 2005.
+
 #### 17 Transitional provision for offers in relation to special land that have not yet been decided
 
 Every notice or offer relating to special land given in accordance with regulations 13 to 26 in respect of which there has not been a Crown decision before the commencement of these regulations must be decided by the relevant Ministers as if the notice or offer had been given after the commencement of these regulations.
@@ -880,6 +893,12 @@ These regulations are the Overseas Investment Amendment Regulations 2008.
 #### 2 Commencement
 
 These regulations come into force on 4 March 2008.
+
+<a id="DLM3519210"></a>
+
+#### 3 Principal regulations amended
+
+These regulations amend the Overseas Investment Regulations 2005.
 
 #### 4 Application
 
@@ -915,6 +934,12 @@ These regulations are the [Overseas Investment Amendment Regulations (No 2) 2009
 
 These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
 
+<a id="DLM3519209"></a>
+
+#### 3 Principal regulations amended
+
+These regulations amend the Overseas Investment Regulations 2005.
+
 <a id="DLM2337603"></a>
 
 #### 6 Transitional provision
@@ -925,13 +950,55 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 3 August 2009.
 
+**Overseas Investment Amendment Regulations 2010**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 13th day of December 2010
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 61(1)(d) of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3519201"></a>
+
+#### 1 Title
+
+These regulations are the [Overseas Investment Amendment Regulations 2010](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410100).
+
+<a id="DLM3519206"></a>
+
+#### 2 Commencement
+
+These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
+
+<a id="DLM3519203"></a>
+
+#### 3 Principal regulations amended
+
+These regulations amend the Overseas Investment Regulations 2005.
+
+<a id="DLM3519207"></a>
+
+#### 4 Application
+
+These regulations apply to all applications for consent under the Overseas Investment Act 2005 that are received by the regulator after the date on which these regulations come into force.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 16 December 2010.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 3 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -941,7 +1008,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -969,6 +1036,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Overseas Investment Amendment Regulations 2010](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410109) (SR 2010/455)
 
 [Overseas Investment Amendment Regulations (No 2) 2009](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242414) (SR 2009/210)
 
