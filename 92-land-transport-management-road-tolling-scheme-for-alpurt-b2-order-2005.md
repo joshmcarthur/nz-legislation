@@ -10,9 +10,9 @@ gazetted: "2005-04-14"
 
 # Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2011-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 21 January 2011
 
 Silvia Cartwright, Governor-General
 
@@ -220,14 +220,21 @@ If, after reviewing the report or amended report (as the case may be), the Minis
 - (d) different methods of payment:
 - (e) any combination of the above.
 
-(5) To avoid doubt, the power to set a toll under this clause includes power to alter an existing toll.
+(5) To avoid doubt, the power to set a toll under this clause includes the power to alter an existing toll.
 
 (6) The relevant toll applies every time a vehicle uses ALPURT B2.
+
+(7) A toll that is adjusted under subclause (3) must be rounded as follows:
+
+- (a) if the cents portion of the toll ends in 6, 7, 8, or 9, the toll must be rounded up to the nearest 10 cents:
+- (b) if the cents portion of the toll ends in 1, 2, 3, 4, or 5, the toll must be rounded down to the nearest 10 cents.
 
 <details><summary>Amendment history</summary>
 
 - Clause 9(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 9(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 9(5): amended, on 21 January 2011, by [clause 4(2)](../2010/463-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2010.md#DLM3419407) of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2010 (SR 2010/463).
+- Clause 9(7): added, on 21 January 2011, by [clause 4(1)](../2010/463-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2010.md#DLM3419407) of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2010 (SR 2010/463).
 
 </details>
 
@@ -434,9 +441,9 @@ Date of notification in *Gazette*: 14 April 2005.
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005. The reprint incorporates all the amendments to the order as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005. The reprint incorporates all the amendments to the order as at 21 January 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -446,7 +453,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -474,6 +481,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2010](../2010/463-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2010.md#DLM3419400) (SR 2010/463)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
