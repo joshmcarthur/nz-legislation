@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/448/en/2007-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/448/en/2011-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2007
+**Version as at:** 21 January 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,13 +44,13 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 
 #### 2 Fees
 
-(1) For the purposes of [section 212](../../../act/public/1998/110-land-transport-act-1998.md#DLM435648) of the Land Transport Act 1998, the prescribed Assessment Centre fee is $710 (inclusive of any goods and services tax payable).
+(1) For the purposes of [section 212](../../../act/public/1998/110-land-transport-act-1998.md#DLM435648) of the Land Transport Act 1998, the prescribed Assessment Centre fee is $726 (inclusive of any goods and services tax payable).
 
 (2) For the purposes of [section 211(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435645) of the Land Transport Act 1998, the prescribed fee for obtaining a copy of any traffic accident report is $55 (inclusive of any goods and services tax payable).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1): amended, on 6 July 2007, by [regulation 4](../2007/182-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md#DLM442211) of the Land Transport (Assessment Centre and Accident Report Fees) Amendment Regulations 2007 (SR 2007/182).
+- Regulation 2(1): amended, on 21 January 2011, by [regulation 4](../2010/462-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md#DLM3419107) of the Land Transport (Assessment Centre and Accident Report Fees) Amendment Regulations 2010 (SR 2010/462).
 - Regulation 2(1): amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -65,7 +65,7 @@ Date of notification in *Gazette*: 17 December 1998.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 6 July 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 21 January 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -106,6 +106,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Land Transport (Assessment Centre and Accident Report Fees) Amendment Regulations 2007](../2007/182-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md#DLM442202) (SR 2007/182)
+[Land Transport (Assessment Centre and Accident Report Fees) Amendment Regulations 2010](../2010/462-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md#DLM3419100) (SR 2010/462)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
