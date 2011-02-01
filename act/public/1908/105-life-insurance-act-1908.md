@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 February 2011
 
 **Assent:** 4 August 1908
 
@@ -1602,9 +1602,15 @@ A company may, subject to any bylaws or regulations made by it or affecting it, 
 
 #### 64 Policies to be kept in force by surrender value
 
-No policy shall become void by non-payment of premiums so long as the premiums and interest in arrear are not in excess of the surrender value as declared by the company issuing the same in the answer of such company given to the tenth question of Schedule [7](#DLM170736) hereto.
+No policy shall become void by non-payment of premiums so long as the premiums and interest in arrear are not in excess of the surrender value as declared by the company issuing the same.
 
 1884 No 31 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 64: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM170337"></a>
 
@@ -2397,17 +2403,114 @@ Section [3](#DLM169574)
 
 ![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_fourth_gph.167_v1.jpg)
 
+**Public Finance Amendment Act 2004**
+
+2004-12-21
+
+<a id="DLM3524509"></a>
+
+#### 1 Title
+
+(1) This Act is the Public Finance Amendment Act 2004.
+
+(2) In this Act, the Public Finance Act 1989 is called “the principal Act”.
+
+<a id="DLM3524510"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 25 January 2005.
+
+<a id="DLM3524511"></a>
+
+## Part Transitional provisions
+
+<a id="DLM3524512"></a>
+
+#### 32 Application of provisions relating to financial year
+
+(1) Despite the enactment of this Act, any existing provisions of the principal Act that relate to a financial year continue to apply only in respect of—
+
+- (a) either of the following:
+  - (i) the financial year ending on 30 June 2005; or
+  - (ii) a later financial year specified by the Governor-General by Order in Council made on the recommendation of the Minister of Finance; and
+- (b) each previous financial year.
+
+(2) Any provisions of the principal Act (as amended by this Act) that relate to a financial year must be read as if those provisions apply only in respect of—
+
+- (a) either of the following:
+  - (i) the financial year commencing on 1 July 2005; or
+  - (ii) if a later financial year is specified by the Governor-General by Order in Council made under subsection (1)(a)(ii), the next financial year; and
+- (b) each subsequent financial year.
+
+(3) The Minister of Finance may make a recommendation under subsection (1)(a)(ii) only if he or she is satisfied that doing so is reasonably necessary to maintain the integrity of the preparation of the Budget.
+
+(4) In this section, existing provisions of the principal Act means the provisions of the principal Act that were in force immediately before the commencement of this Act.
+
+<a id="DLM3524513"></a>
+
+#### 33 Reporting obligations in respect of financial year
+
+(1) The reporting requirements and provisions that would have applied if this Act had not been enacted continue to apply, in respect of the financial year specified in subsection (3), to a department and an Office of Parliament, rather than the reporting requirements and provisions enacted by this Act or any other Act.
+
+(2) Therefore, for example, a department and an Office of Parliament must comply with the requirements relating to annual financial statements, annual reports, and audits that were in the principal Act immediately before the commencement of this Act.
+
+(3) The financial year referred to in subsection (1) is—
+
+- (a) the financial year ending on 30 June 2005; or
+- (b) if a later financial year is specified by the Governor-General by Order in Council made under section 32(1)(a)(ii), that financial year.
+
+(4) To avoid doubt, this section does not limit section 32.
+
+(5) Section 198 of the Crown Entities Act 2004 applies to an organisation named or described in Schedule 4.
+
+<a id="DLM3524514"></a>
+
+#### 34 Existing bank accounts, investments, borrowing, guarantees, and derivatives
+
+(1) This section applies to any bank account, investment, borrowing, guarantee, or derivative transaction of an organisation that is named or described in Schedule 4 of the principal Act at the date of commencement of this Act that the organisation would be restricted from acquiring, giving, or entering into under this Act.
+
+(2) The bank account, investment, borrowing, guarantee, or derivative transaction is not affected by the enactment of this Act.
+
+(3) However, the terms of the investment, borrowing, guarantee, or derivative transaction may be amended, or any options resulting from the investment, borrowing, or derivative transaction, may be taken up, only if permitted by the Minister of Finance.
+
+<a id="DLM3524515"></a>
+
+#### 35 Regulations for transitional and savings purposes
+
+(1) The Governor-General may, by Order in Council, make regulations prescribing transitional or savings provisions relating to the coming into force of this Act.
+
+(2) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of sections 32 to 34.
+
+<a id="DLM3524516"></a>
+
+#### 36 References in trust deeds to section 25 of principal Act
+
+Every reference to section 25 of the principal Act that is in a trust deed at the date of commencement of this section must be read as a reference to section 161 of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Cities of Takapuna and Waitemata (Upper Harbour Bridge) Empowering Act 1976: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 3(2): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 99(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. It incorporates all the amendments to the Life Insurance Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
