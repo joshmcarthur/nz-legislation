@@ -9,9 +9,15 @@ assent: "1920-11-11"
 
 # Life Insurance Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/84-life-insurance-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/84-life-insurance-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/84/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2011
 
 **Assent:** 11 November 1920
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -158,7 +164,13 @@ No company shall forfeit any policy excepting upon the following conditions:
 
 #### 11 Application of provisions of principal Act to industrial insurance companies
 
-Sections [16](../1908/105-life-insurance-act-1908.md#DLM169748), [17](../1908/105-life-insurance-act-1908.md#DLM169750), [18](../1908/105-life-insurance-act-1908.md#DLM169755), [19](../1908/105-life-insurance-act-1908.md#DLM169757), [20](../1908/105-life-insurance-act-1908.md#DLM169759), [21](../1908/105-life-insurance-act-1908.md#DLM169761), [78](../1908/105-life-insurance-act-1908.md#DLM170705), and [79](../1908/105-life-insurance-act-1908.md#DLM170708) of the principal Act shall apply to every company carrying on industrial insurance in the same manner as if industrial insurance were the only insurance carried on by such company, and the statements and accounts therein respectively referred to, except the balance sheets mentioned in Schedules [3](../1908/105-life-insurance-act-1908.md#DLM170724) and [5](../1908/105-life-insurance-act-1908.md#DLM170730) to the principal Act, shall be made and kept separately from any other insurance business carried on by such company.
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193442"></a>
 
@@ -193,3 +205,19 @@ Every person who signs or deposits any statement or prepares any balance sheet r
 #### 16 Fines recoverable summarily
 
 All fines imposed by this Act shall be recoverable in a summary way.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Life Insurance Amendment Act 1920. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
