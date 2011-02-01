@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 1 February 2011
 
 **Assent:** 5 May 2003
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the National Library of New Zealand Te Puna Mātauranga o Aotearoa.
+This Act is administered by the Department of Internal Affairs.
 
 <a id="DLM191965"></a>
 
@@ -50,15 +50,19 @@ The purpose of this Act is to provide for the preservation, protection, developm
 
 - (a) maintain and enhance the National Library; and
 - (b) maintain and enhance the Alexander Turnbull Library, as part of the National Library; and
-- (c) continue the mutually supportive roles of—
-  - (i) the National Librarian, as Chief Executive of the National Library; and
-  - (ii) the Chief Librarian of the Alexander Turnbull Library, as an employee of the National Library; and
+- (c) continue the mutually supportive roles of the National Librarian and the Chief Librarian; and
 - (d) establish an unincorporated body called the Guardians Kaitiaki of the Alexander Turnbull Library for the purpose, among other things, of providing assurance to the people of New Zealand that the collections of the Alexander Turnbull Library are held in perpetuity; and
 - (e) establish an unincorporated body called the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero for the purpose of providing advice to the Minister on library and information issues, including mātauranga Māori; and
 - (f) dissolve the incorporated body called the Trustees of the National Library, which was established by the National Library Act 1965; and
 - (g) enable the Minister to notify requirements that copies of public documents be provided to the National Library, for the purposes of assisting in preserving New Zealand's documentary heritage; and
 - (h) ensure that the power to require public documents referred to in paragraph (g) extends to Internet documents and authorises the National Librarian to copy such documents; and
 - (i) provide for other related matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(c): substituted, on 1 February 2011, by [section 4](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430008) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM191969"></a>
 
@@ -68,9 +72,13 @@ In this Act, unless the context otherwise requires,—
 
 **Alexander Turnbull Library** means the Alexander Turnbull Library continued by [section 11](#DLM192211)
 
+**chief executive** means the chief executive of the department
+
 **Chief Librarian** means the Chief Librarian of the Alexander Turnbull Library referred to in [section 13](#DLM192214)
 
 **Commission** means the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero established by [section 22](#DLM192226)
+
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **document** means a document in any form; and includes—
 
@@ -86,13 +94,22 @@ In this Act, unless the context otherwise requires,—
 
 **information** includes information in the form of a document, data, text, images, sound, or speech
 
-**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **National Librarian** means the National Librarian referred to in [section 8](#DLM191998)
 
-**National Library** means the department of State known as the National Library of New Zealand Te Puna Mātauranga o Aotearoa that is continued by [section 6](#DLM191996)
+**National Library** means the National Library of New Zealand Te Puna Mātauranga o Aotearoa that is continued by [section 6](#DLM191996)
 
 **year** means a year ending on 30 June.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **chief executive**: inserted, on 1 February 2011, by [section 5(3)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430009) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 **department**: inserted, on 1 February 2011, by [section 5(3)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430009) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 **Minister**: substituted, on 1 February 2011, by [section 5(1)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430009) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 4 **National Library**: amended, on 1 February 2011, by [section 5(2)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430009) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM191992"></a>
 
@@ -136,13 +153,22 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 (1) There is an office of National Librarian.
 
-(2) The National Librarian is also the Chief Executive of the National Library.
+(2) The National Librarian is the person for the time being appointed to that office by the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(3) The person holding office as National Librarian immediately before the commencement of this Act continues to hold that office on the commencement of this Act on the same terms and conditions.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): substituted, on 1 February 2011, by [section 6](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430018) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 8(3): repealed, on 1 February 2011, by [section 6](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430018) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM191999"></a>
 
 #### 9 Functions and powers of National Librarian
+
+(1AA) The National Librarian has all the powers necessary to perform and carry out the functions and duties imposed on the National Librarian by or under this Act.
 
 (1) The functions of the National Librarian, in achieving the purpose of the National Library, are—
 
@@ -156,12 +182,10 @@ The purpose of the National Library is to enrich the cultural and economic life 
 (2) The National Librarian must take reasonable steps to—
 
 - (a) make the documents in the National Library available to institutions and other persons, subject to any regulations made under this Act and to any conditions the Minister may determine; and
-- (b) continue to provide—
-  - (i) separate and suitable accommodation in a national library building for the collections of the Alexander Turnbull Library; and
-  - (ii) for the development of the research collections and the services of the Alexander Turnbull Library, particularly in the fields of New Zealand and Pacific studies and rare books; and
+- (b) *\[Repealed\]*
 - (c) provide assistance in the development of libraries to institutions and persons in New Zealand, subject to any regulations made under this Act and to any conditions the Minister may determine.
 
-(3) The National Librarian must not transfer the ownership, custody, or use of any documents owned by the National Library to any authority or other person without the approval of the Minister.
+(3) The National Librarian must not transfer the custody or use of any documents held by the National Library to any authority or other person, or remove any documents from the collections, without the approval of the Minister.
 
 (4) Subsection (3)—
 
@@ -170,7 +194,35 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1AA): inserted, on 1 February 2011, by [section 7(1)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430019) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 9(2)(b): repealed, on 1 February 2011, by [section 7(2)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430019) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 9(3): substituted, on 1 February 2011, by [section 7(3)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430019) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 9(4)(a): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+
+</details>
+
+<a id="DLM3529940"></a>
+
+#### 9A Delegations by National Librarian
+
+(1) The National Librarian may, either generally or particularly, delegate to an employee in the department all or any of the National Librarian's functions, duties, or powers under this Act except the power to delegate.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) may be made subject to any restrictions and conditions the National Librarian thinks fit; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the National Librarian.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) This section is subject to the limitations specified in [sections 13(3)](#DLM192214) and [14](#DLM192215).
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 1 February 2011, by [section 8](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430020) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 
 </details>
 
@@ -216,12 +268,18 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 (2) The Crown must continue to own the collections of the Alexander Turnbull Library in perpetuity.
 
+(2A) The chief executive, in consultation with the National Librarian, must provide—
+
+- (a) separate and suitable accommodation in a national library building for the collections of the Alexander Turnbull Library; and
+- (b) for the development of the research collections and the services of the Alexander Turnbull Library, particularly in the fields of New Zealand and Pacific studies and rare books.
+
 (3) Except to the extent provided by [section 15](#DLM192216), the collections of the Alexander Turnbull Library must remain in the custody of the National Library at all times.
 
 (4) Subsection (2) does not limit [section 26](../2005/40-public-records-act-2005.md#DLM345745) of the Public Records Act 2005.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(2A): inserted, on 1 February 2011, by [section 9](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430022) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 11(4): substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 
 </details>
@@ -242,26 +300,42 @@ The purposes of the Alexander Turnbull Library are—
 
 (1) There is an office of Chief Librarian of the Alexander Turnbull Library.
 
-(2) The Chief Librarian is the person for the time being appointed to that office by the National Librarian under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) The Chief Librarian is the person for the time being appointed to that office by the chief executive, on the recommendation of the National Librarian, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 (3) The Chief Librarian must not, at the same time, hold—
 
 - (a) the position of National Librarian; or
-- (b) any other position in the National Library that would, in the opinion of the National Librarian, adversely impact on the ability of the Chief Librarian adequately to perform the functions and exercise the powers delegated to the Chief Librarian.
+- (b) any other position in the department that would, in the opinion of the chief executive, in consultation with the National Librarian, adversely impact on the ability of the Chief Librarian adequately to perform the functions and exercise the powers delegated to the Chief Librarian in accordance with [section 9A](#DLM3529940).
 
-(4) The person holding office as Chief Librarian immediately before the commencement of this Act continues to hold that office on the commencement of this Act on the same terms and conditions.
+(4) The person holding office as Chief Librarian immediately before the commencement of the [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430002) continues to hold that office on the commencement of that Act on the same terms and conditions, to the extent that those terms and conditions are consistent with the Chief Librarian being an employee in the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): amended, on 1 February 2011, by [section 10(1)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430023) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)(b): amended, on 1 February 2011, by [section 10(2)(a)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430023) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)(b): amended, on 1 February 2011, by [section 10(2)(b)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430023) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(3)(b): amended, on 1 February 2011, by [section 10(2)(c)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430023) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 13(4): substituted, on 1 February 2011, by [section 10(3)](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430023) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192215"></a>
 
-#### 14 Functions and powers of Chief Librarian
+#### 14 Functions, duties, and powers of Chief Librarian
 
-The Chief Librarian must perform the functions and exercise the powers delegated to him or her by the National Librarian under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 for preserving, protecting, developing, and making accessible the collections of the Alexander Turnbull Library.
+The Chief Librarian must perform any functions or duties, and exercise any powers, delegated to him or her under [section 9A](#DLM3529940) for preserving, protecting, developing, and making accessible the collections of the Alexander Turnbull Library.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: substituted, on 1 February 2011, by [section 11](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430024) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192216"></a>
 
 #### 15 Documents may be made available for public exhibition
 
-(1) The Chief Librarian may, to the extent that the power is delegated in accordance with [section 14](#DLM192215), make 1 or more documents from the collections of the Alexander Turnbull Library available on a temporary basis for public exhibition in New Zealand or elsewhere, on terms and conditions that the Chief Librarian thinks fit.
+(1) The Chief Librarian may, to the extent that the power is delegated in accordance with [section 9A](#DLM3529940), make 1 or more documents from the collections of the Alexander Turnbull Library available on a temporary basis for public exhibition in New Zealand or elsewhere, on terms and conditions that the Chief Librarian thinks fit.
 
 (2) In determining whether to exercise the power under subsection (1), the Chief Librarian must have regard to the following matters:
 
@@ -270,7 +344,14 @@ The Chief Librarian must perform the functions and exercise the powers delegated
 - (c) the physical condition and rarity of the document; and
 - (d) the physical environment in which the document will be exhibited; and
 - (e) any risks to which the document is likely to be exposed while in transit to, or in the custody of, the person or authority responsible for the exhibition of the document; and
-- (f) terms and conditions imposed by the National Librarian in a delegation made under [section 14](#DLM192215).
+- (f) terms and conditions imposed by the National Librarian in a delegation made under [section 9A](#DLM3529940).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 1 February 2011, by [section 12](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430026) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 15(2)(f): amended, on 1 February 2011, by [section 12](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430026) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192217"></a>
 
@@ -327,11 +408,11 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 
 #### 19 Reports
 
-(1) The Chief Librarian must report to the National Librarian each year on his or her performance of the functions and exercise of the powers delegated in accordance with [section 14](#DLM192215).
+(1) The Chief Librarian must report to the National Librarian each year on his or her performance of the functions and exercise of the powers delegated in accordance with [section 9A](#DLM3529940).
 
 (2) The National Librarian must each year—
 
-- (a) report to the Guardians on the performance of the functions and exercise of the powers delegated to the Chief Librarian in accordance with [section 14](#DLM192215) and on other matters that the National Librarian thinks fit; and
+- (a) report to the Guardians on the performance of the functions and exercise of the powers delegated to the Chief Librarian in accordance with [section 9A](#DLM3529940) and on other matters that the National Librarian thinks fit; and
 - (b) attach to that report a copy of the latest report received by him or her from the Chief Librarian under subsection (1).
 
 (3) The Guardians must report to the Minister each year, which report must include—
@@ -345,6 +426,8 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 February 2011, by [section 13](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430027) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 19(2)(a): amended, on 1 February 2011, by [section 13](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430027) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 19(5): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -364,7 +447,13 @@ The Guardians are entitled to be paid, out of money appropriated by Parliament f
 
 (1) The Guardians must meet at least 3 times in each year.
 
-(2) The National Library must provide administrative services for the Guardians.
+(2) The department must provide administrative services for the Guardians.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 1 February 2011, by [section 14](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430028) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192225"></a>
 
@@ -433,7 +522,13 @@ The members of the Commission, and the members of any advisory body established 
 
 #### 28 Administration
 
-The National Library must provide administrative services for the Commission and any advisory body established under [section 25](#DLM192229).
+The department must provide administrative services for the Commission and any advisory body established under [section 25](#DLM192229).
+
+<details><summary>Amendment history</summary>
+
+- Section 28: amended, on 1 February 2011, by [section 15](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430029) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192233"></a>
 
@@ -546,13 +641,19 @@ The purpose of this Part is to assist in preserving New Zealand's documentary he
 
 (1) In this section, **deposited document** means a public document of which 1 or more copies have been given to, or made by, the National Librarian under a requirement.
 
-(2) For the purposes of carrying out his or her duties, the National Librarian and any employee, contractor, or agent of the National Library may possess, copy, store in electronic form (whether off-line or on-line), and use any copy of a deposited document.
+(2) For the purposes of carrying out his or her duties, the National Librarian and any employee, contractor, or agent of the chief executive may possess, copy, store in electronic form (whether offline or online), and use any copy of a deposited document.
 
 (3) The National Librarian may provide not more than 3 copies of a deposited document for use by members of the public (whether at the premises of the National Library or elsewhere) but, except as provided in subsection (4) or with the publisher's agreement, must not make the document available on the Internet.
 
 (4) If a deposited document is made publicly available on the Internet by the publisher without restriction on its access or use by members of the public, the National Librarian may make the document available for access and use by members of the public on the Internet (as well as in the manner permitted by subsection (3)).
 
 (5) Except as provided in subsections (2) to (4), the law relating to copyright applies to every deposited document.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): substituted, on 1 February 2011, by [section 16](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430030) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+</details>
 
 <a id="DLM192261"></a>
 
@@ -758,13 +859,35 @@ I desire (but without imposing any trust)—
 
 *Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64790).*
 
+**National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010**
+
+2010-12-20
+
+see section 2
+
+#### 1 Title
+
+This Act is the [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430002).
+
+#### 2 Commencement
+
+This Act comes into force on 1 February 2011.
+
+### Transfer of employees of National Library and related matters
+
+#### 17 Transfer of National Library employees to department
+
+(1) Sections 30E, 30F, and 30G of the State Sector Act 1988 apply to every person who was, immediately before the commencement of this Act, an employee in the National Library.
+
+(2) For the purposes of subsection (1), sections 30E, 30F, and 30G of the State Sector Act 1988 apply as if they had been declared to apply by Order in Council under section 30C of that Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -802,6 +925,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430002) (2010 No 132)
 
 Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
