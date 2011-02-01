@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2010-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2010
+**Version as at:** 1 February 2011
 
 Anand Satyanand, Governor-General
 
@@ -2621,13 +2621,19 @@ All terms of the offer, and all terms of the life insurance policies being offer
   - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under subclause (1) or paragraph (a); and
   - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
 
-(4) The date of the latest actuarial report in respect of the life insurance company that has been deposited with the chief executive of the Ministry of Economic Development under the [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md#DLM169542), and the period to which the report relates.
+(4) The date of the latest appointed actuary's report in respect of the life insurance company that has been prepared under [section 78](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478371) of the Insurance (Prudential Supervision) Act 2010, and the period to which the report relates.
 
 (5) A copy of a report by a qualified auditor, signed by him or her (either in his or her own name or that of his or her firm), stating whether the amounts stated under [clauses 5](#DLM1859664) and [7(2)](#DLM1859666) and (3) have been taken from audited financial statements and whether or not the amounts have been correctly taken.
 
 (6) If the prospectus contains prospective financial information, the auditor's report must contain a statement in the following form:
 
 In our (*or* my) opinion, the prospective financial information, so far as the accounting policies and calculations are concerned, has been properly compiled on the footing of the assumptions made or adopted by the issuer set out on \[*specify pages*\] of this prospectus and is presented on a basis consistent with the accounting policies normally adopted by the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12(4): substituted, on 1 February 2011, by [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM1859672"></a>
 
@@ -2636,9 +2642,15 @@ In our (*or* my) opinion, the prospective financial information, so far as the a
 The times and places where copies of the following documents may, on payment of any fee, be inspected by a person who so requests:
 
 - (a) a specimen policy document for any of the life insurance policies to which the prospectus relates:
-- (b) the financial statements and actuarial report referred to in [clause 12](#DLM1859671):
+- (b) the financial statements and appointed actuary's report referred to in [clause 12](#DLM1859671):
 - (c) any material contract disclosed under [clause 9](#DLM1859668):
 - (d) the latest annual report of the life insurance company.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13(b): amended, on 1 February 2011, by [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM1859673"></a>
 
@@ -4652,9 +4664,9 @@ Date of notification in *Gazette*: 27 August 2009.
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 31 January 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -4664,7 +4676,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -4692,5 +4704,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Securities (Moratorium) Regulations 2009 (SR 2009/395): [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/395-securities-moratorium-regulations-2009.md)
