@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency (Cross-border) Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2008-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 July 2008
+**Version as at:** 1 February 2011
 
 **Assent:** 7 November 2006
 
@@ -195,13 +195,19 @@ For the purposes of this Schedule:
 - (f) **establishment** means any place of operations where the debtor carries out a non-transitory economic activity with human means and goods or services;
 - (g) **High Court** or **Court** means the High Court of New Zealand;
 - (h) **insolvency administrator** means—
-  - (i) a judicial manager appointed under [section 40A](../1908/105-life-insurance-act-1908.md#DLM170038) of the Life Insurance Act 1908; or
+  - (i) a statutory manager appointed under [subpart 4](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478529) of Part 4 of the Insurance (Prudential Supervision) Act 2010; or
   - (ii) the Official Assignee within the meaning of [section 3](55-insolvency-act-2006.md#DLM385805) of the Insolvency Act 2006; or
   - (iii) a statutory manager appointed under [section 38](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144942) of the Corporations (Investigation and Management) Act 1989; or
   - (iv) a receiver within the meaning of [section 2(1)](../1993/122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993; or
   - (v) a liquidator appointed under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 or under any other Act; or
   - (vi) an administrator within the meaning of [section 239B](../1993/105-companies-act-1993.md#DLM321194) of the Companies Act 1993;
 - (i) **New Zealand insolvency proceeding** means a collective judicial or administrative proceeding pursuant to the law in New Zealand relating to the bankruptcy, liquidation, receivership, judicial management, statutory management, or voluntary administration of a debtor, or the reorganisation of the debtor’s affairs, under which the assets and affairs of the debtor are administered, or the assets of the debtor are or will be realised, for the benefit of secured or unsecured creditors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 article 2 paragraph (h)(i): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 ### *Article 3. International obligations of New Zealand*
 
@@ -491,9 +497,9 @@ Schedule 2: insert after [rule 458D(1)(a)(vii)](https://github.com/joshmcarthur/
 
 ### 1 General
 
-This is a reprint of the Insolvency (Cross-border) Act 2006. The reprint incorporates all the amendments to the Insolvency (Cross-border) Act 2006 as at 24 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency (Cross-border) Act 2006. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -503,7 +509,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -531,5 +537,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 [Insolvency (Cross-border) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md#DLM1390500) (SR 2008/171)
