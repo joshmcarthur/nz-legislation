@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 1 November 2007
 
@@ -6963,11 +6963,30 @@ income , levy , statutory producer board
 
 #### CV 6 Crown Research Institutes
 
-An amount that a Crown Research Institute derives is income of the institute if the amount is for the purpose of producing outputs relating to public good science and technology, as defined in section 2 of the Foundation for Research, Science, and Technology Act 1990.
+**Income**
+
+(1) An amount that a Crown Research Institute derives is income of the institute if the amount is provided to the institute for the purposes of—
+
+- (a) any 1 or more of the activities listed in [section 7](../2010/131-research-science-and-technology-act-2010.md#DLM3431030) of the Research, Science, and Technology Act 2010; or
+- (b) producing outputs relating to public good science and technology.
+
+**Meaning**
+
+(2) In this section, **public good science and technology** means science or technology—
+
+- (a) that is likely to increase knowledge or understanding of the physical, biological, or social environment; or
+- (b) that is likely to develop, maintain, or increase skills or scientific or technological expertise that is of particular importance to New Zealand; or
+- (c) that may be of benefit to New Zealand, but is unlikely to be funded, or adequately funded, from non-governmental sources.
 
 amount , Crown Research Institute , income
 
 2004 No 35 s [CV 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CV 6: substituted, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
+
+</details>
 
 <a id="DLM1513099"></a>
 
@@ -11456,7 +11475,7 @@ amount , Commissioner deductible output tax, deduction , depreciable property , 
 
 - Section DB 2(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008-09 and later income years), by [section 37(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section DB 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 10](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DB 2 list of defined terms **deductible output tax**: inserted, on 21 December 2010, by [section 37(4)(a](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489)) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DB 2 list of defined terms **deductible output tax**: inserted, on 21 December 2010, by [section 37(4)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489)of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section DB 2 list of defined terms **taxable supply**: repealed, on 21 December 2010, by [section 37(4)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 
 </details>
@@ -36805,13 +36824,13 @@ business , discontinuance profit formula , income , life insurance , life insura
 
 <details><summary>Amendment history</summary>
 
-- Section EY 42(2) heading: substituted, on 21 December 2010, by [section 60(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 42(2): amended, on 21 December 2010, by [section 60(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48(2) heading: substituted, on 21 December 2010, by [section 60(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48(2): amended, on 21 December 2010, by [section 60(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EY 48(3) heading: substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(3): substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(4): amended, on 1 July 2010, by [section 193(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 42 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 60(3)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 42 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 60(3)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 60(3)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 60(3)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 
 </details>
 
@@ -81555,10 +81574,10 @@ amount , amount of tax , associated person , business , Commissioner , company ,
 
 <details><summary>Amendment history</summary>
 
+- Section RF 2(1): amended, on 21 December 2010, by [section 130(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 531(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)(c): added (with effect on 1 April 2008), on 6 October 2009, by [section 531(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 2(1): amended, on 21 December 2010, by [section 130(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RF 2(2)(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 130(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RF 2(2)(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 531(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 531(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401098) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -88182,7 +88201,7 @@ In this Act, unless the context requires otherwise,—
 
 **sound recording** is defined in the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
-**source in New Zealand**, for income, means a source described in [section YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) and [section YZ 1](#DLM1523170) (Source rule for interest))
+**source in New Zealand**, for income, means a source described in [section YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) and [section YZ 1](#DLM1523170) (Source rule for interest)
 
 **special account** means a special home ownership account
 
@@ -112621,7 +112640,7 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -112630,6 +112649,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 27](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123482), [28](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123483), [30](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123484), [32–34](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123486), [35](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425512), [37(1), (4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489), [38](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123490), [41–44](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353306), [47–52](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123493), [55](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500), [56(1), (3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425549), [57–60](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502), [64–66](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123504), [72](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565), [75](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425571), [80](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123507), [82–95](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425616), [97–103](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521), [105–110](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353315), [113](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532), [114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123534), [116–125](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425645), [126(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123539), [127–129](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540), [130(2), (3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123543), [131](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425653), [132(3), (10), (13), (17), (18), (20), (22), (29), (30)–(32), (35), (39), (43), (46)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544), [133](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353325), [139(1)(a), (1)(e)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556), [141](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123557), [189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
