@@ -9,9 +9,9 @@ assent: "1994-12-09"
 
 # Finance Act (No 2) 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/134-finance-act-no-2-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/134-finance-act-no-2-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/134/en/1995-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/134-finance-act-no-2-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/134-finance-act-no-2-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/134/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 1995
+**Version as at:** 1 February 2011
 
 **Assent:** 9 December 1994
 
@@ -39,50 +39,13 @@ This Act may be cited as the Finance Act (No 2) 1994.
 
 #### 2 Foundation for Research, Science, and Technology
 
-(1) In this section, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**the empowering Act** means the [Foundation for Research, Science, and Technology Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md)
+- Section 2: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 
-**the Foundation** means the Foundation for Research, Science, and Technology established by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the empowering Act
+</details>
 
-**member** means member of the Foundation.
-
-(2) Notwithstanding that notice of their appointment was not published in the *Gazette* as required by [clause 1(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of Schedule 1 of the empowering Act, each of the following persons is hereby (for the avoidance of doubt) deemed to have been on 13 September 1990 lawfully appointed as a member for the term, commencing on that day, specified:
-
-- (a) Ronald Hugh Arbuckle, of Wellington, retired, for a term of 3 years:
-- (b) Brian Douglas Chamberlin, of Auckland, farmer, for a term of 2 years:
-- (c) Allan James Kerr, of Auckland, manager, for a term of 3 years:
-- (d) Ian Douglas Watson, of Palmerston North, university professor, for a term of 3 years:
-- (e) Patricia Rose Bergquist, of Auckland, university professor, for a term of 3 years:
-- (f) Michael William Dunbier, of Christchurch, civil servant, for a term of 3 years:
-- (g) Judith Anne Davey, of Wellington, social scientist, for a term of 2 years.
-
-(3) The said Ronald Hugh Arbuckle is hereby deemed to have been appointed Presiding Member.
-
-(4) Each of the following persons is hereby deemed to have been on 26 March 1992 lawfully appointed as a member for a term commencing on that day and expiring with the close of 25 March 1995:
-
-- (a) John Suffield Parker, of Wellington, manager:
-- (b) Ian William Axford, of Napier, scientist.
-
-(5) The said Ronald Hugh Arbuckle is hereby deemed to have resigned office as a member at the close of 30 June 1992.
-
-(6) The said Ian William Axford is hereby deemed to have been appointed as Presiding Member on 1 July 1992.
-
-(7) Notwithstanding subsections (4) to (6), for the purpose only of the making of payments to him under [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of Schedule 1 of the empowering Act, the said Ian William Axford is hereby deemed to have been appointed both as a member and as Presiding Member on 1 March 1992.
-
-(8) Roger Curtis Green, of Auckland, university professor, is hereby deemed to have been lawfully appointed as a member on 26 October 1992 as successor to the said Judith Anne Davey, for a term commencing on that day and expiring with the close of 25 October 1995; and the term of the said Judith Anne Davey as a member shall be deemed to have expired accordingly.
-
-(9) Each of the following persons is hereby deemed to have been on 26 October 1992 lawfully appointed to be a member for a term commencing on that day and expiring with the close of 25 October 1995:
-
-- (a) Margaret Elizabeth Lawton, of Auckland, civil servant:
-- (b) Richard Gordon Maxwell Christie, of Wellington, manager.
-
-(10) The validity of—
-
-- (a) every purported meeting of the Foundation held before 26 October 1993; and
-- (b) every action and decision of the Foundation taken before that day,—
-
-shall be determined having regard to subsections (2) to (9).
+*\[Repealed\]*
 
 <a id="DLM345280"></a>
 
@@ -246,7 +209,7 @@ by all the persons who were then members of the Board is hereby deemed to have b
 
 ### 1 General
 
-This is a reprint of the Finance Act (No 2) 1994. The reprint incorporates all the amendments to the Act as at 19 December 1995, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Finance Act (No 2) 1994. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -286,5 +249,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
 Subordinate Legislation (Confirmation and Validation) Act 1995 (1995 No 92): section 10
