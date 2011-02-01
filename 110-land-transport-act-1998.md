@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 8 December 1998
 
@@ -493,7 +493,7 @@ and **positive**, in relation to an evidential breath test, has a corresponding 
 
 **the rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in [section 220](#DLM435664)
 
-**Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Foundation for Research, Science, and Technology Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md)
+**Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910)
 
 **Secretary** means the chief executive of the Ministry
 
@@ -738,6 +738,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rental service licence**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **Science Minister**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2(1) **service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **service charter**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **small passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -9918,13 +9919,9 @@ So much of the Schedule as relates to the [Transport Act 1962](https://github.co
 
 see section 2
 
-<a id="DLM2612147"></a>
-
 #### 1 Title
 
 This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095500).
-
-<a id="DLM2612148"></a>
 
 #### 2 Commencement
 
@@ -9938,8 +9935,6 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 ## Part 2 Transitional provision and consequential amendments
 
-<a id="DLM2612163"></a>
-
 #### 37 Transitional provision in relation to Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
 In the period commencing on the commencement of this section and ending immediately before the commencement of section 32(2) of the Land Transport Amendment Act 2009, any reference to a registered person in sections 96(2A), 98(1), and 98A(2) of the Land Transport Act 1998 (as inserted or substituted by this Act) must be read as a reference to a registered owner within the meaning of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
@@ -9948,7 +9943,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 3 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9960,7 +9955,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -9988,6 +9983,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
