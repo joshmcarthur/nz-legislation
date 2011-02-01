@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 1 December 1982
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Treasury
+This Act is administered in the Treasury.
 
 An Act to consolidate and amend the law relating to friendly and certain other societies, to make better provision for the formation and administration of credit unions, and to provide for matters related thereto
 
@@ -78,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any interest in land
 
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
 **meeting** includes (where the rules of a society or branch so allow) a meeting of delegates appointed by members
 
 **Minister** means the Minister of the Crown having for the time being charge of the administration of this Act
@@ -116,6 +118,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **bank**: amended, on 10 September 1993, pursuant to [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 1 May 1988, pursuant to section 40(1) of the Trustee Bank Restructuring Act 1988 (1988 No 90).
 - Section 2 **bank**: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -293,12 +296,20 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 (3) No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in [section 42](#DLM59866) of this Act.
 
+(3A) Subsection (3) does not apply to a licensed insurer.
+
 (4) In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d) of this section—
 
 - (a) the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 - (b) all money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.
 
 1909 No 12 ss 11, 18(2); 1915 No 64 s 6; 1975 No 21 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 11(3A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM59830"></a>
 
@@ -774,6 +785,8 @@ Friendly Societies Act 1974, s 61 (UK)
 
 (3) In this section, the term **assurance** includes all life and endowment assurance, and any assurance payable on the member's death provided by the society or branch in respect of any shares in or loans by a credit union.
 
+(4) This section does not apply to a licensed insurer.
+
 1909 No 12 s 51; 1972 No 61 s 2(1); 1975 No 21 s 4
 
 <details><summary>Amendment history</summary>
@@ -783,6 +796,7 @@ Friendly Societies Act 1974, s 61 (UK)
 - Section 42(1): amended, on 9 April 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) of the Friendly Societies and Credit Unions Order 1998 (SR 1998/41).
 - Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1990 (SR 1990/144).
 - Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1987 (SR 1987/30).
+- Section 42(4): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -1481,9 +1495,15 @@ cause its assets and liabilities (including the assets and liabilities of its br
 
 (4) Notwithstanding subsection (1) of this section, the Registrar, may at any time, or at such time or times as he may specify, require any registered society to have a report or reports prepared by an actuary in respect of such business of the society and its branches or any of them as he may specify, and to send a copy of that report to him within such time as he may specify.
 
-(5) The requirements of this Act relating to the actuarial valuation shall not apply to benevolent societies or working men's clubs.
+(5) The requirements of this Act relating to the actuarial valuation shall not apply to benevolent societies or working men's clubs or licensed insurers.
 
 1909 No 12 s 37; 1915 No 64 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 74(5): amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM60236"></a>
 
@@ -1510,15 +1530,31 @@ It shall be the duty of every branch of a registered society to supply the secre
 
 (4) A registered branch of any registered society may, in accordance with subsection (1) or subsection (2) of this section, transfer so much of any surplus of a branch fund as can be safely and equitably used to any deficient fund of the society of which it is a branch.
 
+(5) This section does not apply to a licensed insurer.
+
 1909 No 12 ss 41, 41A; 1977 No 152 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(5): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM60238"></a>
 
 #### 77 Registrar may advise society on financial position
 
-If, after consideration of the actuarial valuation or any report made in respect of any registered society or branch under [section 74](#DLM60235) of this Act or pursuant to [section 7(3)(a)](#DLM59820) of this Act, it appears to the Registrar to be necessary or desirable that the financial structure of the business or activities or any part of them of that society or branch should be amended or improved, he may advise the society or branch of his opinion and require them to submit to him such proposals (whether by way of increase in the rate of contribution or otherwise) as will effect that financial amendment or improvement.
+(1) If, after consideration of the actuarial valuation or any report made in respect of any registered society or branch under [section 74](#DLM60235) of this Act or pursuant to [section 7(3)(a)](#DLM59820) of this Act, it appears to the Registrar to be necessary or desirable that the financial structure of the business or activities or any part of them of that society or branch should be amended or improved, he may advise the society or branch of his opinion and require them to submit to him such proposals (whether by way of increase in the rate of contribution or otherwise) as will effect that financial amendment or improvement.
+
+(2) This section does not apply to a licensed insurer.
 
 Friendly Societies Act 1912, s 31 (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(2): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 ### Disputes
 
@@ -3595,7 +3631,7 @@ So much of [Schedule 1](../1950/54-crown-proceedings-act-1950.md#DLM262405) as r
 
 ### 1 General
 
-This is an eprint of the Friendly Societies and Credit Unions Act 1982. The eprint incorporates all the amendments to the Act as at 30 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Friendly Societies and Credit Unions Act 1982. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3604,6 +3640,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Friendly Societies and Credit Unions (Threshold for Obligation to Appoint Auditors) Order 2010 (SR 2010/278): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/278-friendly-societies-and-credit-unions-threshold-for-obligation-to-appoint.md)
 
