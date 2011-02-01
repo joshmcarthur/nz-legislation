@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2010-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 1 April 1996
 
@@ -110,7 +110,7 @@ and to provide for matters incidental thereto
 
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
-**life insurance policy** means a policy within the meaning of [section 2](../1908/105-life-insurance-act-1908.md#DLM169550) of the Life Insurance Act 1908
+**life insurance policy** means a life policy within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
 **money laundering offence** means an offence against [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961
 
@@ -176,6 +176,7 @@ and to provide for matters incidental thereto
 - Section 2(1) **incorporated conveyancing firm**: inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) **incorporated law firm**: inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) **life insurance policy**: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **money laundering offence**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **real estate agent**: substituted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
@@ -195,7 +196,7 @@ and to provide for matters incidental thereto
   - (i) a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); or
   - (ii) the Reserve Bank of New Zealand continued by the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); or
   - (iii) any other person, partnership, corporation, or company carrying on in New Zealand the business of banking:
-- (b) a life insurance company, being a company as defined in [section 2](../1908/105-life-insurance-act-1908.md#DLM169550) of the Life Insurance Act 1908:
+- (b) an insurer that issues, or is liable under, life insurance policies:
 - (c) a building society as defined in [section 2](../1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965:
 - (d) a friendly society or credit union registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (e) the holder of a casino operator's licence under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
@@ -222,6 +223,7 @@ and to provide for matters incidental thereto
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1)(b): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 3(1)(e): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 3(1)(j): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)(l): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
@@ -1475,7 +1477,7 @@ The Minister of Justice is not required to comply with [section 56(2)](#DLM37419
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 16 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1515,6 +1517,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [sections 161(1), (2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072), [163](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353140)
 
