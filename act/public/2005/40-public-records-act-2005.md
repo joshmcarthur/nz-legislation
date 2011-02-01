@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 20 April 2005
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by Archives New Zealand (Te Rua Mahara o te Kāwanatanga).
+This Act is administered by the Department of Internal Affairs.
 
 <a id="DLM345532"></a>
 
@@ -78,9 +78,11 @@ In this Act, unless the context otherwise requires,—
 
 **Archives Council** and **Council** mean the Archives Council established by [section 14](#DLM345724)
 
-**Archives New Zealand** means the department of State called Archives New Zealand (Te Rua Mahara o te Kāwanatanga) and the national repository, both of which are continued by [section 9](#DLM345717)
+**Archives New Zealand** means the repository referred to in [section 9](#DLM345717)
 
 **Chief Archivist** means the Chief Archivist referred to in [section 10](#DLM345719)
+
+**chief executive** means the chief executive of the department
 
 **controlling local authority**, in relation to a local authority record,—
 
@@ -93,6 +95,8 @@ In this Act, unless the context otherwise requires,—
   - (i) in relation to a public record, the public office that controls the public record:
   - (ii) in relation to a public archive, the public office that has power to determine conditions of access to the public archive; and
 - (b) includes any successor to that public office
+
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **discharge register** means the register referred to in [section 19(1)(b)](#DLM345733)
 
@@ -131,7 +135,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority record** means a record or class of records in any form, in whole or in part, created or received (whether before or after the commencement of this Act) by a local authority in the conduct of its affairs
 
-**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Minister’s papers** means records created or received (whether before or after the commencement of this Act) by a Minister while holding office as a Minister of the Crown
 
@@ -212,6 +216,15 @@ In this Act, unless the context otherwise requires,—
 
 **tikanga Māori** means Māori customary values and practices.
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **Archives New Zealand**: substituted, on 1 February 2011, by [section 4(1)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 **chief executive**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 **department**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 **Minister**: substituted, on 1 February 2011, by [section 4(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
+
 <a id="DLM345711"></a>
 
 #### 5 Variations to application of Act
@@ -289,7 +302,13 @@ This Act binds the Crown.
 
 (1) The repository called the National Archives that was established by section 5 of the Archives Act 1957 is continued with the name Archives New Zealand (Te Rua Mahara o te Kāwanatanga).
 
-(2) The department of State known as Archives New Zealand is continued under the name Archives New Zealand (Te Rua Mahara o te Kāwanatanga).
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): repealed, on 1 February 2011, by [section 5](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431121) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Chief Archivist
 
@@ -299,9 +318,16 @@ This Act binds the Crown.
 
 (1) There is an office of the Chief Archivist.
 
-(2) The Chief Archivist is also the chief executive of Archives New Zealand.
+(2) The Chief Archivist is the person for the time being appointed to that office by the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(3) The person holding office as the Chief Archivist immediately before the commencement of this Act continues to hold that office on the commencement of this Act on the same terms and conditions.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): substituted, on 1 February 2011, by [section 6](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431122) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 10(3): repealed, on 1 February 2011, by [section 6](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431122) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 <a id="DLM345720"></a>
 
@@ -341,16 +367,22 @@ This Act binds the Crown.
 
 #### 12 Chief Archivist to act independently
 
-In relation to the disposal of public records under [section 20(1)](#DLM345735), the Chief Archivist—
+In relation to the performance of his or her functions and duties and to the exercise of his or her powers under [sections 11(1)(b) and (d)](#DLM345720), [20(1)](#DLM345735), and [30](#DLM345751), the Chief Archivist—
 
-- (a) must act independently in the performance of his or her functions; and
-- (b) is not subject to directions from the Minister.
+- (a) must act independently in exercising his or her professional judgement; and
+- (b) is not subject to direction from either the Minister or the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: substituted, on 1 February 2011, by [section 7](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431123) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 <a id="DLM345722"></a>
 
 #### 13 Delegations by Chief Archivist
 
-(1) The Chief Archivist may, either generally or particularly, delegate to an employee of Archives New Zealand all or any of the Chief Archivist’s functions, duties, or powers under this Act except—
+(1) The Chief Archivist may, either generally or particularly, delegate to an employee in the department all or any of the Chief Archivist’s functions, duties, or powers under this Act except—
 
 - (a) the power to authorise the disposal of—
   - (i) public records; or
@@ -367,6 +399,12 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
 (3) A person to whom any functions, duties, or powers are delegated may perform and exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
 (4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 February 2011, by [section 8](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431125) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Archives Council
 
@@ -405,7 +443,7 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
   - (ii) the Orders in Council that may be made under [section 5](#DLM345711):
   - (iii) authorisations to dispose of public records under [section 20(3)](#DLM345735):
   - (iv) the approval of repositories under [section 26](#DLM345745):
-  - (v) appropriate criteria for the independent audit of Archives New Zealand conducted under [section 34](#DLM345755):
+  - (v) appropriate criteria for the independent audit of the recordkeeping practices of the Chief Archivist conducted under [section 34](#DLM345755):
 - (b) recommendations under [section 55](#DLM345788) on appeals to the Minister.
 
 (2) For the purpose of performing its functions under this Act, the Council has full powers, rights, and privileges.
@@ -414,18 +452,30 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
 
 (4) The Minister must, as soon as practicable after receiving a report under subsection (3), present the report to the House of Representatives.
 
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(a)(v): amended, on 1 February 2011, by [section 9](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431126) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
+
 <a id="DLM345726"></a>
 
 #### 16 Administrative matters
 
 (1) The Archives Council may regulate its own procedure.
 
-(2) Archives New Zealand must provide administrative services for the Council.
+(2) The department must provide administrative services for the Council.
 
 (3) The members of the Council are entitled to be paid, out of money appropriated by Parliament for the purpose,—
 
 - (a) fees determined by the Minister in accordance with government policy; and
 - (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 1 February 2011, by [section 10](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431127) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 <a id="DLM345727"></a>
 
@@ -474,7 +524,13 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
   - (iii) the grounds for the prohibitions and restrictions recorded under this paragraph; and
   - (iv) the conditions agreed to under [section 40(4)(a)](#DLM345765) as to public access for protected records transferred to the control of the Chief Archivist.
 
-(2) The Chief Archivist must make the registers available for public inspection at Archives New Zealand.
+(2) The Chief Archivist must make the registers available for public inspection.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2): amended, on 1 February 2011, by [section 11](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431128) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Disposal
 
@@ -495,9 +551,16 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
 - (a) the intention to dispose of the public record, with a general description of the public record concerned; and
 - (b) the place where additional information may be obtained on the public record concerned and the person to whom any comments may be sent.
 
-(3) The Chief Archivist must not, without the Minister’s written authorisation, dispose of a public record created or received by Archives New Zealand (except if [section 21](#DLM345737) or [section 23](#DLM345740) applies).
+(3) The Chief Archivist must not, without the Minister’s written authorisation, dispose of a public record created or received by the Chief Archivist in relation to his or her functions, duties, and powers under this Act (except if [section 21](#DLM345737) or [section 23](#DLM345740) applies).
 
-(4) The Minister may, on the advice of the Archives Council given on the recommendation of the Chief Archivist, authorise in writing the disposal of a public record of Archives New Zealand.
+(4) The Minister may, on the advice of the Archives Council given on the recommendation of the Chief Archivist, authorise in writing the disposal of a public record referred to in subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 February 2011, by [section 12(1)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431129) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 20(4): amended, on 1 February 2011, by [section 12(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431129) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Transfer
 
@@ -546,7 +609,7 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
 (5) An instruction issued under subsection (1)(c)—
 
 - (a) must identify the public records to which the instruction relates; and
-- (b) must direct Archives New Zealand to make payments to the controlling public office for the maintenance, preservation, and public use of any such public records at a rate agreed by the Chief Archivist and the controlling public office; and
+- (b) must direct the department to make payments to the controlling public office for the maintenance, preservation, and public use of any such public records at a rate agreed by the Chief Archivist and the controlling public office; and
 - (c) may contain conditions relating to the preservation and use of the public records concerned; and
 - (d) may specify a date for the transfer of the records to the control of the Chief Archivist.
 
@@ -562,6 +625,12 @@ In relation to the disposal of public records under [section 20(1)](#DLM345735),
 (7) A deferral permitted under subsection (1)(d) may be renewed by the responsible Minister, after consultation with the Minister.
 
 (8) Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with [section 19(1)(a)](#DLM345733).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(5)(b): amended, on 1 February 2011, by [section 13](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431130) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 <a id="DLM345740"></a>
 
@@ -598,7 +667,7 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 - (c) the release of the public record is consistent with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
 - (d) the public record is not subject to a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
 - (e) the administrative head of the controlling public office agrees to the public record being discharged; and
-- (f) the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee of Archives New Zealand, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
+- (f) the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee in the department, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
 
 (2) The Chief Archivist may authorise in writing the discharge of a class of public records that contains information about identified persons only if—
 
@@ -614,6 +683,12 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 - (b) ceases to have status as a public record or to be subject to this Act.
 
 (4) A public record discharged under this section must be noted in the discharge register, in accordance with [section 19(1)(b)](#DLM345733).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(f): amended, on 1 February 2011, by [section 14](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431131) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Approved repositories
 
@@ -725,9 +800,9 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 <a id="DLM345755"></a>
 
-#### 34 Audit of Archives New Zealand
+#### 34 Audit of recordkeeping practices of Chief Archivist
 
-(1) The Minister must commission an independent audit of Archives New Zealand—
+(1) The Minister must commission an independent audit of the recordkeeping practices of the Chief Archivist—
 
 - (a) as soon as is reasonably practicable after the date that is 5 years from the commencement of this Act; and
 - (b) at intervals of not less than 5 years and not more than 10 years after the date of the previous audit.
@@ -736,6 +811,13 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 - (a) cover the aspects of recordkeeping practices specified for the purpose of the audit by the Minister; and
 - (b) be based on criteria specified by the Minister on the advice of the Archives Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 34 heading: amended, on 1 February 2011, by [section 15(1)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431132) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 34(1): amended, on 1 February 2011, by [section 15(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431132) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 <a id="DLM345756"></a>
 
@@ -918,11 +1000,17 @@ Despite [section 66(b)](#DLM346104) (which repeals [Part 17](../1974/66-local-go
 
 (5) A public record subject to a restriction under subsection (3)(a)(i) becomes an open access record on the withdrawal of the restriction.
 
-(6) Archives New Zealand and the Chief Archivist must comply with conditions of public access imposed under subsection (3)(b).
+(6) The department and the Chief Archivist must comply with conditions of public access imposed under subsection (3)(b).
 
 (7) A restriction on public access to a public record must be noted in the public access register, in accordance with [section 19(1)(d)](#DLM345733).
 
 (8) Every controlling public office is responsible for dealing with requests for official information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and requests for personal information under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(6): amended, on 1 February 2011, by [section 16](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431133) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Access status of local authority records
 
@@ -1141,10 +1229,16 @@ To avoid doubt, public records transferred under this Act to the possession of A
 - (e) Te Whare Tohu Tuhituhinga o Aotearoa:
 - (f) another name that so resembles the names in any of paragraphs (a) to (e) as to be likely to mislead a person.
 
-(2) No person other than Archives New Zealand may, either alone or with another person, trade or carry on business or exercise the functions for which it was formed—
+(2) No person other than the department may, either alone or with another person, trade or carry on business or exercise the functions for which it was formed—
 
 - (a) under a name specified in subsection (1); or
 - (b) under a name that so resembles a name specified in that subsection as to be likely to mislead a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2): amended, on 1 February 2011, by [section 17](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431134) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+</details>
 
 ### Offences and penalties
 
@@ -1438,11 +1532,33 @@ The following enactments are repealed:
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/2001/248-new-zealand-public-health-and-disability-archives-regulations-2001.md#DLM73684)*.
 
+**Public Records Amendment Act (No 2) 2010**
+
+2010-12-20
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Public Records Amendment Act (No 2) 2010](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431105).
+
+#### 2 Commencement
+
+This Act comes into force on 1 February 2011.
+
+### Transfer of employees of Archives New Zealand and related matters
+
+#### 18 Transfer of Archives New Zealand employees to department
+
+(1) Sections 30E, 30F, and 30G of the State Sector Act 1988 apply to every person who was, immediately before the commencement of this Act, an employee in Archives New Zealand.
+
+(2) For the purposes of subsection (1), sections 30E, 30F, and 30G of the State Sector Act 1988 apply as if they had been declared to apply by Order in Council under section 30C of that Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Public Records Act 2005. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Records Act 2005. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1482,5 +1598,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Public Records Amendment Act (No 2) 2010](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431105) (2010 No 133)
 
 [Public Records Amendment Act 2010](../2010/79-public-records-amendment-act-2010.md#DLM3043600) (2010 No 79)
