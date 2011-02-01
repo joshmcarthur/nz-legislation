@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 28 September 1993
 
@@ -117,6 +117,8 @@ and includes a preference share, company stock, and any renewal or variation of 
 
 **issuer** has the meaning given to it by [section 4](#DLM324887)
 
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -180,6 +182,7 @@ the financial statements or group financial statements may be delivered on the n
 - Section 2(1) **infringement fee**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) **infringement notice**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) **infringement offence**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **reporting entity**: substituted, on 7 August 1996, by section 2 of the Financial Reporting Amendment Act 1996 (1996 No 86).
@@ -214,6 +217,7 @@ For the purposes of this Act, financial statements and group financial statement
 - (ba) every recipient of money from a conduit issuer (within the meaning of [section 4A](#DLM324894)):
 - (c) every person who is a party to a listing agreement with a stock exchange in New Zealand and who has issued securities which are quoted on such an exchange:
 - (d) every insurer to whom [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Accident Compensation Act 2001 applies:
+- (da) every licensed insurer (other than a Lloyd's underwriter within the meaning of the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) or an insurer that is included in a class of insurers that is the subject of an exemption under [section 238(1)(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM3005141) of that Act):
 - (e) every operator within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (other than a receiver or liquidator, or a person who has no financial interest in the village).
 
 (2) Every registered bank (within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989) that has allotted securities to the public within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is an issuer for the purposes of this Act.
@@ -228,6 +232,7 @@ For the purposes of this Act, financial statements and group financial statement
 - Section 4(1)(ba): inserted, on 11 August 2007, by [section 5](../2006/64-financial-reporting-amendment-act-2006.md#DLM392420) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 4(1)(d): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 4(1)(d): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 4(1)(da): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 4(1)(e): added, on 1 May 2007, by [section 109(1)](../2003/112-retirement-villages-act-2003.md#DLM220980) of the Retirement Villages Act 2003 (2003 No 112).
 
 </details>
@@ -694,10 +699,13 @@ those financial statements shall be taken to comply with this section and every 
 - (f) whether, in the auditor's opinion, the financial statements and any group financial statements comply with generally accepted accounting practice, and if they do not, the respects in which they fail to comply; and
 - (g) whether, in the auditor's opinion and having regard to any information or explanations that may have been added by the reporting entity pursuant to [section 11(2)](#DLM324938) or [section 14(2)](#DLM324947), the financial statements and any group financial statements give a true and fair view of the matters to which they relate, and, if they do not, the respects in which they fail to give such a view.
 
+(1A) [Section 79](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478372) of the Insurance (Prudential Supervision) Act 2010 applies in respect of a reporting entity that is a licensed insurer.
+
 (2) Where the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements and any group financial statements to which it relates, to the Registrar who must, in turn, forthwith send copies of the report and statements to the Board and, if the reporting entity or group to which the report and statements relate is an issuer, to the Securities Commission.
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 16(2): substituted, on 28 July 1997, by [section 3](../1997/45-financial-reporting-amendment-act-no-2-1997.md#DLM410363) of the Financial Reporting Amendment Act (No 2) 1997 (1997 No 45).
 
 </details>
@@ -1185,9 +1193,12 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 (5) Each notice published in the *Gazette* under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
+(6) The Securities Commission must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
+
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35A(6): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -1820,7 +1831,7 @@ This Act amends the Financial Reporting Act 1993.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1860,6 +1871,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
