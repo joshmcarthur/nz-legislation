@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 February 2011
 
 **Assent:** 24 October 1957
 
@@ -8788,7 +8788,6 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
 |  |  | 61(1), (2) |  | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
 |  |  | 62(1) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](../1998/110-land-transport-act-1998.md#DLM434807)) |
-| Life Insurance Act 1908 |  | [29](../1908/105-life-insurance-act-1908.md#DLM169793) |  | Falsifying statements, etc |
 | [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
 | [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) |  | 58 |  | Unlawful solemnisation of marriage |
@@ -8864,6 +8863,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 1 Part 2: amended, on 1 January 2011, by [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010 (2010 No 139).
 - Schedule 1 Part 2: amended, on 1 January 2011, by [section 41(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383782) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Schedule 1 Part 2: amended, on 1 January 2011, by [section 41(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383782) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -9745,7 +9745,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9754,6 +9754,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Electoral Referendum Act 2010 (2010 No 139): [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
 
