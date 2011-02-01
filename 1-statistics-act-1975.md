@@ -9,9 +9,9 @@ assent: "1975-04-24"
 
 # Statistics Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 24 April 1975
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in Statistics New Zealand
+This Act is administered in Statistics New Zealand.
 
 An Act to consolidate and amend the Statistics Act 1955; and to make provision for official statistics; for a Department having the name Statistics New Zealand and the office of Government Statistician; and for the independence of the Statistician in the execution of his duties
 
@@ -446,7 +446,7 @@ I,  \_\_\_\_ , solemnly and sincerely declare that I will faithfully and honestl
 
 (2) Any employee of any Government Department, if engaged in the collection and processing of official statistics, and if the information so collected is primarily for statistical purposes and the respondent has been so informed shall, subject to agreement with an appropriate officer of the Department concerned, if required to do so by the Statistician, make a similar statutory declaration of secrecy, regardless of whether he has made a declaration of secrecy under any other Act.
 
-(2A) An employee of Archives New Zealand who has access to public records that are subject to the restriction of [section 37(2)](#DLM430919), must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
+(2A) An employee in the department responsible for the administration of the Public Records Act 2005 who has access to public records that are subject to the restriction of [section 37(2)](#DLM430919) must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
 
 (3) An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)(b) of [section 37C](#DLM430928) of this Act shall be deemed to be an employee of the Department for the purposes of—
 
@@ -471,6 +471,7 @@ I,  \_\_\_\_ , solemnly and sincerely declare that I will faithfully and honestl
 - Subsection (1) was substituted, as from 1 July 1983, by section 2 Statistics Amendment Act (No 2) 1982 (1982 No 163).
 - Subsection (1) was amended, as from 15 December 1994, by [section 2(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) Statistics Amendment Act 1994 (1994 No 159) by substituting the words “Statistics New Zealand” for the words “the Department of Statistics”.
 - Subsection (2A) was inserted, as from 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+- Section 21(2A): amended, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Subsection (3) was substituted, and subsection (3A) inserted, as from 6 November 1986, by section 2 Statistics Amendment Act 1986 (1986 No 110).
 - Subsections (3B) and (3C) were inserted, as from 16 December 1988, by section 2 Statistics Amendment Act 1988 (1988 No 213).
 
@@ -1178,7 +1179,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 ### 1 General
 
-This is an eprint of the Statistics Act 1975. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Statistics Act 1975. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1187,5 +1188,7 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
 [Statistics Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/86-statistics-amendment-act-2010.md) (2010 No 86)
