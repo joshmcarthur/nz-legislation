@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 29 September 1989
 
@@ -12568,7 +12568,7 @@ The money of an institution shall be applied only—
 
 - (a) in payment or discharge of the expenses, charges, obligations or liabilities incurred or undertaken by or on behalf of the institution; or
 - (b) *\[Repealed\]*
-- (c) in making grants to the Foundation for Research, Science, and Technology; or
+- (c) *\[Repealed\]*
 - (d) in payment of any remuneration or allowances payable to members of the council or of committees of the council or to the chief executive or members of the staff of the institution; or
 - (e) in making any other payments that are required or permitted by this Act or any other enactment to be made out of the money of the institution.
 
@@ -12576,6 +12576,7 @@ The money of an institution shall be applied only—
 
 - Section 202: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 202(b): repealed, on 1 January 2003, by [section 45(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 202(c): repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 </details>
 
@@ -20389,11 +20390,11 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 (1) In this Act, unless the context otherwise requires,—
 
-**board** means a board of trustees constituted under [Part 9](#DLM180448) of the Education Act 1989
+**board** means a board of trustees constituted under Part 9 of the Education Act 1989
 
 **Chief Review Officer** means the chief executive of the Education Review Office
 
-**community college** means an educational institution established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) to provide continuing education and related advisory and guidance services, and other educational services designed to meet the particular circumstances of the local community
+**community college** means an educational institution established under Part 3 to provide continuing education and related advisory and guidance services, and other educational services designed to meet the particular circumstances of the local community
 
 **composite school** means a State school that provides primary education and secondary education
 
@@ -20407,23 +20408,23 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **Director-General** means the chief executive of the Ministry of Education
 
-**Disciplinary Board** means the Teachers' Disciplinary Board established by [section 158A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**Disciplinary Board** means the Teachers' Disciplinary Board established by section 158A
 
-**disciplinary offence** means a disciplinary offence specified in [section 158(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**disciplinary offence** means a disciplinary offence specified in section 158(1)
 
 **domestic student**, at any time, means a person who is then—
 
 - (a) a New Zealand citizen; or
-- (b) the holder of a residence permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (c) by virtue of paragraph (a) or paragraph (b) or paragraph (f) of [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-- (d) exempted under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act from the requirement to hold a permit granted under that Act; or
+- (b) the holder of a residence permit under the Immigration Act 1987; or
+- (c) by virtue of paragraph (a) or paragraph (b) or paragraph (f) of section 11(1) of that Act, exempt from the requirement to hold a permit granted under that Act; or
+- (d) exempted under section 12 of that Act from the requirement to hold a permit granted under that Act; or
 - (e) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
 **education authority** means a body that is a board, or the governing body of a college of education, a polytechnic, or a wananga, established under the Education Amendment Act 1990
 
-**education centre** means an education centre established under [section 107A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**education centre** means an education centre established under section 107A(1)
 
-**education centre council** means an education centre council constituted under [section 107B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**education centre council** means an education centre council constituted under section 107B(2)
 
 **employing authority**, in relation to any teacher, means the education board, board of governors, or other body or person, that controls the kindergarten, school, institute, or college, in which the teacher is employed
 
@@ -20467,39 +20468,39 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **public notice** means a notice published in some newspaper circulating in the district, and **publicly notified** means notified by means of a public notice
 
-**registered school** means a school established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), or a school registered in accordance with [section 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**registered school** means a school established under Part 3, or a school registered in accordance with section 186
 
 **review officer** means an employee of the Education Review Office, and includes the Chief Review Officer
 
 **salary order** means any decision fixing any salary or salaries in the education service
 
-**school age**, in relation to any child, means any age between the age of 5 years and the age of 15 years or any earlier age at which the child ceases to be required to have his name enrolled on the register of a school in accordance with [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); or, in the case of any child who is deemed by the Director-General (after special examination by a medical officer or other officer appointed for the purpose) to require special tuition, between such ages as the Director-General may from time to time determine, but in no case shall any person who has attained the age of 21 years be deemed to be of school age
+**school age**, in relation to any child, means any age between the age of 5 years and the age of 15 years or any earlier age at which the child ceases to be required to have his name enrolled on the register of a school in accordance with Part 4; or, in the case of any child who is deemed by the Director-General (after special examination by a medical officer or other officer appointed for the purpose) to require special tuition, between such ages as the Director-General may from time to time determine, but in no case shall any person who has attained the age of 21 years be deemed to be of school age
 
 **school year** means the period of 12 months ending with 27 January in any year
 
 **secondary education** means full-time education for pupils in a secondary school or department or in a private secondary school
 
-**secondary school or department** means a school or department established, or deemed to have been established, as a secondary school under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), and providing full-time and part-time courses beyond the primary school course, and also, in circumstances approved by the Director-General, continuing education and related guidance services
+**secondary school or department** means a school or department established, or deemed to have been established, as a secondary school under Part 3, and providing full-time and part-time courses beyond the primary school course, and also, in circumstances approved by the Director-General, continuing education and related guidance services
 
 **secondary teacher** means a teacher classified in accordance with regulations made under this Act as a secondary teacher
 
 **senior division**, in relation to a State primary school, includes such classes or forms therein as may from time to time be prescribed by regulations
 
-**Senior Inspector** or **District Senior Inspector** means an Inspector of Schools appointed under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) to discharge the duties of the Senior Inspector of Primary Schools for an education district; and where appropriate, includes an Inspector of Schools so appointed to discharge the duties of the Senior Inspector of Secondary Schools for an area specified by the Director-General
+**Senior Inspector** or **District Senior Inspector** means an Inspector of Schools appointed under section 7 to discharge the duties of the Senior Inspector of Primary Schools for an education district; and where appropriate, includes an Inspector of Schools so appointed to discharge the duties of the Senior Inspector of Secondary Schools for an area specified by the Director-General
 
 **special education** means education for children who, because of physical or mental handicap or of some educational difficulty, require educational treatment beyond that normally obtained in an ordinary class in a school providing primary, secondary, or continuing education
 
-**State primary school** means any school providing primary education established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) by an education board; and includes any intermediate school or district high school subject to the control and management of an education board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
+**State primary school** means any school providing primary education established under Part 3 by an education board; and includes any intermediate school or district high school subject to the control and management of an education board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
 
-**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a college of education, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in [sections 157 to 161B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a college of education
+**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a college of education, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in sections 157 to 161B, includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a college of education
 
-**teacher appointed by the Director-General** means a teacher placed under the control of the Director-General by an Order in Council made under [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**teacher appointed by the Director-General** means a teacher placed under the control of the Director-General by an Order in Council made under section 164
 
-**technical institute** means an educational institution established, or deemed to have been established, as a technical institute under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), and providing continuing education and related advisory and guidance services; and includes any correspondence school so far as it is deemed to be a technical institute within the meaning of that Part
+**technical institute** means an educational institution established, or deemed to have been established, as a technical institute under Part 3, and providing continuing education and related advisory and guidance services; and includes any correspondence school so far as it is deemed to be a technical institute within the meaning of that Part
 
-**working day** means a working day within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
+**working day** means a working day within the meaning of the Public Works Act 1981.
 
-(1A) Except as provided in subsection (1), in this Act, unless the context otherwise requires, words and expressions defined in the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) shall have the meanings so defined.
+(1A) Except as provided in subsection (1), in this Act, unless the context otherwise requires, words and expressions defined in the Private Schools Conditional Integration Act 1975 shall have the meanings so defined.
 
 (2) Unless the context otherwise requires, every reference in any other enactment or document existing at the commencement of this Act to—
 
@@ -20573,7 +20574,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 Except to the extent that—
 
 - (a) a school term commences on any day other than a Monday or ends with any day other than a Friday; or
-- (b) a school is lawfully closed pursuant to [section 129C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md),—
+- (b) a school is lawfully closed pursuant to section 129C,—
 
 every State primary school shall be kept open 5 days in each week for at least 4 hours each day, of which hours 2 in the morning and 2 in the afternoon shall be; and the teaching shall be entirely of a secular character.
 
@@ -20731,7 +20732,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 - (a) establish any special school:
 - (b) establish, or authorise the establishment of, any special class, clinic, or service, either as a separate unit or in connection with any State primary school, secondary school, technical institute, community college or integrated school, or in connection with any public institution approved for the purpose by him:
-- (c) make provision for special educational facilities to be provided by any correspondence school established under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
+- (c) make provision for special educational facilities to be provided by any correspondence school established under section 105:
 
 provided that any special school established under paragraph (a) may be placed under the control of the education board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the education board and with the approval of the Minister, be placed under the control of any person or persons appointed by the education board for the purpose instead of a school's board.
 
@@ -20781,11 +20782,11 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 #### 187 Exemptions from taxation
 
-(1) Every education board and secondary schools council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
+(1) Every education board and secondary schools council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
 
 (2) Nothing in subsection (1) exempts an education board, a secondary schools council, the governing body of a secondary school, college of education, technical institute, or community college, or an education centre council, from—
 
-- (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
+- (a) the payment of goods and services tax under the Goods and Services Tax Act 1985; or
 - (b) any obligation imposed by that Act.
 
 1934 No 31 s 29
@@ -20818,7 +20819,7 @@ see section 1(2)
 
 #### 16 Part to be read with Education Act 1964
 
-This Part shall be read together with and deemed part of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (in this Part referred to as “the principal Act”).
+This Part shall be read together with and deemed part of the Education Act 1964 (in this Part referred to as “the principal Act”).
 
 #### 20 Foreign students at tertiary institutions
 
@@ -20954,7 +20955,7 @@ out of money appropriated by Parliament for the purpose.
 
 (6) Subject to subsection (5), a governing body to which a grant is paid under subsection (2) shall apply the grant in doing whatever it thinks will best achieve the purposes the institution or institutions concerned were established for.
 
-(7) Every institution that was, immediately before the commencement of this Part, recognised pursuant to regulations made under [section 70(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the principal Act shall be deemed on that commencement to have been recognised under paragraph (a) of subsection (1); and paragraph (b) of that subsection shall apply accordingly.
+(7) Every institution that was, immediately before the commencement of this Part, recognised pursuant to regulations made under section 70(1)(b) of the principal Act shall be deemed on that commencement to have been recognised under paragraph (a) of subsection (1); and paragraph (b) of that subsection shall apply accordingly.
 
 (8) *\[Repealed\]*
 
@@ -20978,15 +20979,15 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the [Education Amendment Act (No 4) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), and shall be read together with and deemed part of the [Education Act 1989](#DLM175958) (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Education Amendment Act (No 4) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), and shall be read together with and deemed part of the Education Act 1989 (hereinafter referred to as “the principal Act”).
 
-(2) Except as provided in [sections 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), and [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), this Act shall come into force on 1 January 1992.
+(2) Except as provided in sections 5(5), 16(2), 17(2), 18(2), and 34, this Act shall come into force on 1 January 1992.
 
 #### 9 National education guidelines
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
 
-(5) All national education guidelines under [section 60](#DLM179206) of the principal Act that were in force immediately before the commencement of this Act shall continue in force as if they are national administration guidelines; but may be amended or revoked accordingly.
+(5) All national education guidelines under section 60 of the principal Act that were in force immediately before the commencement of this Act shall continue in force as if they are national administration guidelines; but may be amended or revoked accordingly.
 
 (6) *Amendment(s) incorporated in the Act(s)*.
 
@@ -20998,11 +20999,11 @@ see section 1(2), (3)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Education Amendment Act (No 2) 1998, and is part of the [Education Act 1989](#DLM175958) (“the principal Act”).
+(1) This Act may be cited as the Education Amendment Act (No 2) 1998, and is part of the Education Act 1989 (“the principal Act”).
 
 (2) Except as provided in subsection (3), this Act comes into force on the day after the date on which it receives the Royal assent.
 
-(3) [Sections 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) and [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) come into force on a date to be appointed by the Governor-General by Order in Council.
+(3) Sections 7 and 64 come into force on a date to be appointed by the Governor-General by Order in Council.
 
 ### Repeals, amendments, and transitional and savings provisions
 
@@ -21010,11 +21011,11 @@ see section 1(2), (3)
 
 (1) Despite anything in the principal Act or in the enrolment schemes concerned, every enrolment scheme in place under the principal Act when this section comes into force (**an old scheme**) continues in force and ceases to have effect on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made under this subsection appointing different dates for different classes of schools or different locations.
 
-(2) A new enrolment scheme (whether or not it is to have effect in place of an old scheme) may be prepared in accordance with [Part 2](#DLM177480) of the principal Act (as amended by this Act) at any time after this section comes into force.
+(2) A new enrolment scheme (whether or not it is to have effect in place of an old scheme) may be prepared in accordance with Part 2 of the principal Act (as amended by this Act) at any time after this section comes into force.
 
 #### 63 Saving of syllabuses in force under Education Act 1964
 
-Every statement (such as a syllabus) corresponding to a national curriculum statement under [section 60A](#DLM179254) of the principal Act that was issued in the form of a notice and was, immediately before the commencement of this section, in force under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) continues in force until revoked under section 60A(2) of the principal Act.
+Every statement (such as a syllabus) corresponding to a national curriculum statement under section 60A of the principal Act that was issued in the form of a notice and was, immediately before the commencement of this section, in force under the Education Act 1964 continues in force until revoked under section 60A(2) of the principal Act.
 
 **Education Standards Act 2001**
 
@@ -21026,7 +21027,7 @@ see section 2
 
 (1) This Act is the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md).
 
-(2) In this Act, the [Education Act 1989](#DLM175958) is called “the principal Act”.
+(2) In this Act, the Education Act 1989 is called “the principal Act”.
 
 #### 2 Commencement
 
@@ -21034,12 +21035,12 @@ see section 2
 
 (2) The following sections come into force on a date or dates to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions:
 
-- (a) [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md):
-- (b) [sections 25 to 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md):
-- (c) [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md):
-- (d) [sections 69 to 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md):
-- (e) [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md):
-- (f) [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md).
+- (a) section 18:
+- (b) sections 25 to 37:
+- (c) section 60:
+- (d) sections 69 to 77:
+- (e) section 82(2):
+- (f) section 83.
 
 <details><summary>Amendment history</summary>
 
@@ -21055,9 +21056,9 @@ see section 2
 
 (1) In this section,—
 
-**new national administration guidelines** means national administration guidelines issued under [section 60A(1)(c)](#DLM179254) of the principal Act as substituted by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
+**new national administration guidelines** means national administration guidelines issued under section 60A(1)(c) of the principal Act as substituted by section 12
 
-**old national administration guidelines** means national administration guidelines that were issued under [section 60A(1)(c)](#DLM179254) of the principal Act, as it read immediately before the date of commencement of [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md), and had effect immediately before that date.
+**old national administration guidelines** means national administration guidelines that were issued under section 60A(1)(c) of the principal Act, as it read immediately before the date of commencement of section 12, and had effect immediately before that date.
 
 (2) The provisions of old national administration guidelines continue to have effect until replaced or superseded by new national administration guidelines.
 
@@ -21065,28 +21066,28 @@ see section 2
 
 #### 67 Transitional arrangements for financial managers
 
-(1) This section applies to every person who, at the close of the day before the commencement of this section, is a financial manager appointed under [section 81B](#DLM180143) of the principal Act (before its repeal by this Act).
+(1) This section applies to every person who, at the close of the day before the commencement of this section, is a financial manager appointed under section 81B of the principal Act (before its repeal by this Act).
 
-(2) On the date of commencement of this section, a person to whom this section applies is deemed to be a limited statutory manager appointed under [section 78M](#DLM180112) of the principal Act by a notice that states—
+(2) On the date of commencement of this section, a person to whom this section applies is deemed to be a limited statutory manager appointed under section 78M of the principal Act by a notice that states—
 
 - (a) that the person has and may exercise all the functions, powers, and duties of the board that are necessary to enable him or her to manage the board's financial management system; and
 - (b) that no cheque drawn on the board's accounts is valid unless signed by the person.
 
-(3) The conditions in a notice under subsection (2) may be amended under [section 78M(6)](#DLM180112) of the principal Act as if they were contained in a notice issued under section 78M(1).
+(3) The conditions in a notice under subsection (2) may be amended under section 78M(6) of the principal Act as if they were contained in a notice issued under section 78M(1).
 
 #### 68 Transitional arrangements for commissioners
 
-(1) On the date of commencement of this section, a commissioner appointed under [section 106](#DLM180831) of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under [section 78N(3)](#DLM180114) of the principal Act (as inserted by this Act).
+(1) On the date of commencement of this section, a commissioner appointed under section 106 of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under section 78N(3) of the principal Act (as inserted by this Act).
 
-(2) On the date of commencement of this section, a commissioner appointed under [section 107](#DLM180834) of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under [section 78N(2)](#DLM180114) of the principal Act (as inserted by this Act).
+(2) On the date of commencement of this section, a commissioner appointed under section 107 of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under section 78N(2) of the principal Act (as inserted by this Act).
 
 ### Transitional provisions relating to teacher registration
 
 #### 69 Delayed application of teacher registration provisions
 
-(1) [Part 10](#DLM180871) of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
+(1) Part 10 of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in [section 120](#DLM180872) of the principal Act) under [Part 10](#DLM180871) of the principal Act, including regulations—
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in section 120 of the principal Act) under Part 10 of the principal Act, including regulations—
 
 - (a) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of Part 10 of the principal Act:
 - (b) setting a date or dates on which, or a period or periods within which, specified provisions of Part 10 of the principal Act apply to—
@@ -21123,7 +21124,7 @@ In this section and sections 71 to 76,—
 
 (3) On and from the date of commencement of this section, every reference in an enactment (other than this Act), or in any instrument or register, to the Teacher Registration Board (or Registration Board) must, if the context requires, be construed as a reference to the Teachers Council.
 
-(4) An application for teacher registration, a practising certificate, or a limited authority to teach that was properly made before this section commences must be treated as if it were properly made under [Part 10](#DLM180871) of the principal Act as amended by this Act.
+(4) An application for teacher registration, a practising certificate, or a limited authority to teach that was properly made before this section commences must be treated as if it were properly made under Part 10 of the principal Act as amended by this Act.
 
 #### 73 Transfer of employees
 
@@ -21152,33 +21153,33 @@ A transferred employee is not entitled to receive any compensation for redundanc
 
 (2) Until the date on which the first elected members take office, the Teachers Council may not—
 
-- (a) exercise its functions under [section 139AE(g), (h), (i), or (j)](#DLM181735) of the principal Act; and
-- (b) prepare a code of ethics under [section 139AI](#DLM181749) of the principal Act; and
-- (c) make the rules referred to in [section 139AJ(1)(b) to (e)](#DLM181751) of the principal Act (which relate to disciplinary functions and mandatory reporting).
+- (a) exercise its functions under section 139AE(g), (h), (i), or (j) of the principal Act; and
+- (b) prepare a code of ethics under section 139AI of the principal Act; and
+- (c) make the rules referred to in section 139AJ(1)(b) to (e) of the principal Act (which relate to disciplinary functions and mandatory reporting).
 
-(3) After the date on which the elected members take office, the Teachers Council may do any of the things specified in subsection (2), except exercise its functions under [section 139AE(h)](#DLM181735) of the principal Act (which relates to disciplinary functions).
+(3) After the date on which the elected members take office, the Teachers Council may do any of the things specified in subsection (2), except exercise its functions under section 139AE(h) of the principal Act (which relates to disciplinary functions).
 
-(4) The Teachers Council must advise the Minister when it has made rules under [section 139AJ(1)(b) to (e)](#DLM181751) of the principal Act.
+(4) The Teachers Council must advise the Minister when it has made rules under section 139AJ(1)(b) to (e) of the principal Act.
 
-(5) The Governor-General must make an Order in Council bringing the following provisions into force as soon as practicable after the date on which the Teachers Council advises the Minister that it has made rules under [section 139AJ(1)(b) to (e)](#DLM181751) of the principal Act:
+(5) The Governor-General must make an Order in Council bringing the following provisions into force as soon as practicable after the date on which the Teachers Council advises the Minister that it has made rules under section 139AJ(1)(b) to (e) of the principal Act:
 
-- (a) [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) (which substitutes a new [section 129](#DLM181308) of the principal Act dealing with deregistration) and [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) (which repeals [section 130G](#DLM181345) of the principal Act (cancellation of authorisation)):
-- (b) [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) and [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) (which repeal sections of the principal Act relating to deregistration and mandatory reporting):
-- (c) [sections 139AK to 139AZB](#DLM181760) of the principal Act (as inserted by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)) (which relate to mandatory reporting and disciplinary provisions):
-- (d) [section 139AZC](#DLM182014) of the principal Act (as inserted by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)) (which relates to complaints about competence).
+- (a) section 29 (which substitutes a new section 129 of the principal Act dealing with deregistration) and section 32 (which repeals section 130G of the principal Act (cancellation of authorisation)):
+- (b) sections 35 and 36 (which repeal sections of the principal Act relating to deregistration and mandatory reporting):
+- (c) sections 139AK to 139AZB of the principal Act (as inserted by section 37) (which relate to mandatory reporting and disciplinary provisions):
+- (d) section 139AZC of the principal Act (as inserted by section 37) (which relates to complaints about competence).
 
-(6) On and from the date on which the provisions listed in subsection (5) come into force, the Teachers Council may exercise its functions under [section 139AE(h)](#DLM181735) of the principal Act.
+(6) On and from the date on which the provisions listed in subsection (5) come into force, the Teachers Council may exercise its functions under section 139AE(h) of the principal Act.
 
 #### 77 Transitional provision relating to inquiries
 
 (1) Until the disciplinary bodies of the Teachers Council are established, the Teachers Council may continue or commence, and may complete,—
 
-- (a) any inquiries into notifications received under [sections 138A](#DLM181391) or [138B](#DLM181395) of the principal Act, whether the notification is received by the Teacher Registration Board before the commencement date, or by the Teachers Council after the commencement date; and
-- (b) any inquiry in connection with the possible deregistration of a teacher under [section 129](#DLM181308) of the principal Act or the possible cancellation of an authorisation under [section 130G](#DLM181345) of the principal Act, whether the inquiry is commenced by the Teacher Registration Board before the commencement date, or by the Teachers Council after the commencement date.
+- (a) any inquiries into notifications received under sections 138A or 138B of the principal Act, whether the notification is received by the Teacher Registration Board before the commencement date, or by the Teachers Council after the commencement date; and
+- (b) any inquiry in connection with the possible deregistration of a teacher under section 129 of the principal Act or the possible cancellation of an authorisation under section 130G of the principal Act, whether the inquiry is commenced by the Teacher Registration Board before the commencement date, or by the Teachers Council after the commencement date.
 
 (2) Before the disciplinary bodies are established, when doing any of the things described in subsection (1), the Teachers Council must (as far as reasonably practicable) follow the procedures, and apply the standards, that were used by the Teacher Registration Board for those purposes.
 
-(3) After the disciplinary bodies of the Teachers Council are established, those bodies must deal with any matter arising under any of [sections 139AK to 139AP](#DLM181760), [section 139AR](#DLM181777), or [section 139AZC](#DLM182014) of the principal Act in accordance with the relevant rules.
+(3) After the disciplinary bodies of the Teachers Council are established, those bodies must deal with any matter arising under any of sections 139AK to 139AP, section 139AR, or section 139AZC of the principal Act in accordance with the relevant rules.
 
 (4) However, in relation to an inquiry referred to in subsection (1) that is incomplete on the date when the disciplinary bodies are established,—
 
@@ -21599,7 +21600,7 @@ This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmca
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -21611,7 +21612,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -21641,6 +21642,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Education Amendment Act (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) (2010 No 134)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
 [Education Amendment Act (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) (2010 No 103)
 
