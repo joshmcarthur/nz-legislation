@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 22 March 1989
 
@@ -150,21 +150,21 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or any other
 
 (1) For the purposes of this section—
 
-**registered bank** means a registered bank within the meaning of [section 2](157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**licensed insurer** means a licensed insurer within the meaning of the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
 
-**specified institution** means a person that continues to be subject to Part 5C of the Reserve Bank of New Zealand Act 1964 by virtue of [section 190](157-reserve-bank-of-new-zealand-act-1989.md#DLM202451) of the Reserve Bank of New Zealand Act 1989.
+**registered bank** means a registered bank within the meaning of [section 2(1)](157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
 
-(2) The Registrar shall consult with the Reserve Bank before—
+(2) The Registrar must consult the Reserve Bank of New Zealand before—
 
-- (a) giving a written notice requiring any registered bank or specified institution to supply any information under [section 9](#DLM144907):
-- (b) appointing any person to carry out an investigation of the affairs of any registered bank or specified institution under [section 19](#DLM144920):
-- (c) giving a written notice to any registered bank or specified institution that it is considered to be a corporation at risk.
+- (a) giving a written notice requiring any licensed insurer or registered bank to supply any information under [section 9](#DLM144907):
+- (b) appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under [section 19](#DLM144920):
+- (c) giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-(3) The Securities Commission shall consult with the Reserve Bank before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any registered bank or specified institution.
+(3) The Securities Commission must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer or registered bank.
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 1 February 1990, by [section 185](157-reserve-bank-of-new-zealand-act-1989.md#DLM202445) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 8: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -1441,7 +1441,7 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Corporations (Investigation and Management) Act 1989. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1450,6 +1450,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
