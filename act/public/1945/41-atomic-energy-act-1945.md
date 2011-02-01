@@ -9,11 +9,19 @@ assent: "1945-12-07"
 
 # Atomic Energy Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2011
 
 **Assent:** 7 December 1945
 
-This Act is administered in the Ministry of Energy.
+**Commencement:** 7 December 1945
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to make provision for the control in New Zealand of the means of producing atomic energy and for that purpose to provide for the control of the mining and treatment of the ores of uranium and other elements which may be used for the production of atomic energy, and to provide for the vesting of such substances in the Crown
 
@@ -29,55 +37,30 @@ This Act may be cited as the Atomic Energy Act 1945.
 
 In this Act, unless the context otherwise requires,—
 
-**Atomic energy** means the energy released from atomic nuclei as a result of any process, including the fission process; but does not include energy released in any process of natural transmutation or radioactive decay which is not accelerated or influenced by external means
-
-<details><summary>Amendment history</summary>
-
-- Atomic energy this definition was substituted by section 2(1) Atomic Energy Amendment Act 1957.
-
-</details>
+**atomic energy** means the energy released from atomic nuclei as a result of any process, including the fission process; but does not include energy released in any process of natural transmutation or radioactive decay which is not accelerated or influenced by external means
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-<details><summary>Amendment history</summary>
-
-- Minister: this definition was substituted, as from 1 April 1978; by section 24 Ministry of Energy Act 1977. *See* the Ministry of Energy Act Commencement Order 1978 (SR 1978/66)
-- Minister: this definition was substituted, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
-
-</details>
-
-**Minister of Research, Science, and Technology** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Foundation for Research, Science, and Technology Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md)
-
-<details><summary>Amendment history</summary>
-
-- Minister for Scientific and Industrial Research: the Scientific and Industrial Research Act 1974, being the corresponding enactment in force, as from 1 April 1974, was substituted for the repealed Scientific and Industrial Research Act 1926.
-- Minister for Scientific and Industrial Research: this definition was substituted (by new definition of Minister of Research, Science, and Technology), as from 1 July 1992, by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
-
-</details>
+**Minister of Research, Science, and Technology** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910)
 
 **New Zealand** includes any territory subject to the protection, mandate, trusteeship, or authority of the Government of the Dominion of New Zealand, including the Cook Islands
 
-**Prescribed substance** means uranium, thorium, plutonium, neptunium, or any of their respective compounds, or any such other substance as the Minister may prescribe by notice in the *Gazette*, being a substance which in his opinion is or may be used for the production of atomic energy or research into matters connected therewith
-
-<details><summary>Amendment history</summary>
-
-- Prescribed substance: this definition was inserted by section 2(3) Atomic Energy Amendment Act 1957.
-
-</details>
+**prescribed substance** means uranium, thorium, plutonium, neptunium, or any of their respective compounds, or any such other substance as the Minister may prescribe by notice in the *Gazette*, being a substance which in his opinion is or may be used for the production of atomic energy or research into matters connected therewith
 
 **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-<details><summary>Amendment history</summary>
-
-- Secretary: this definition was inserted, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
-
-</details>
-
-**Uranium** includes thorium and all natural substances, chemical compounds, and physical combinations of uranium or thorium.
+**uranium** includes thorium and all natural substances, chemical compounds, and physical combinations of uranium or thorium.
 
 <details><summary>Amendment history</summary>
 
-- Uranium: this definition was substituted by section 2(2) Atomic Energy Amendment Act 1957.
+- Section 2 **atomic energy**: replaced, on 4 October 1957, by section 2(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2 **Minister**: replaced, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 2 **Minister for Scientific and Industrial Research**: repealed, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 2 **Minister of Research, Science, and Technology**: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 2 **Minister of Research, Science, and Technology**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Section 2 **prescribed substance**: inserted, on 4 October 1957, by section 2(3) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 2 **Secretary**: inserted, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 2 **uranium**: replaced, on 4 October 1957, by section 2(2) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -85,11 +68,11 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Application of Act in Cook Islands
 
-This Act shall extend to and be in force in the Cook Islands
+This Act shall extend to and be in force in the Cook Islands.
 
 <details><summary>Amendment history</summary>
 
-- The words “and Western Samoa” were omitted by section [9](../1961/68-western-samoa-act-1961.md#DLM336822) Western Samoa Act 1961.
+- Section 3: amended, at 11 pm on 1 January 1962, by [section 9](../1961/68-western-samoa-act-1961.md#DLM336822) of the Western Samoa Act 1961 (1961 No 68).
 
 </details>
 
@@ -97,28 +80,27 @@ This Act shall extend to and be in force in the Cook Islands
 
 #### 4 Notification of discovery of uranium
 
-(1) Every person who, whether before or after the passing of this Act, has discovered that any prescribed substance occurs at any place in New Zealand shall, within 3 months after the passing of this Act or after making the discovery, whichever is the later, report the discovery by written notice (which shall specify the place where the discovery took place and the date of the discovery) to the Secretary .
+(1) Every person who, whether before or after the passing of this Act, has discovered that any prescribed substance occurs at any place in New Zealand shall, within 3 months after the passing of this Act or after making the discovery, whichever is the later, report the discovery by written notice (which shall specify the place where the discovery took place, and the date of the discovery) to the Secretary.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 4 October 1957, by section 2(4)(a) Atomic Energy Amendment Act 1957 (1957 No 12) by substituting the words “any prescribed substance” for the word “uranium”.
-- Subsection (1) was amended, as from 4 October 1957, by section 2(4)(b) Atomic Energy Amendment Act 1957 (1957 No 12) by substituting the words “the place where the discovery took place” for the words “the ore, the place of its occurrence”.
-- Subsection (1) was amended, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140) by omitting the words “of Energy”.
-- Subsection (2) was repealed by section 3(2) Atomic Energy Amendment Act 1957.
+- Section 4(1): amended, on 2 January 1990, by [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 4(1): amended, on 1 April 1978, by section 24 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 4(1): amended, on 4 October 1957, by section 2(4)(a) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 4(1): amended, on 4 October 1957, by section 2(4)(b) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 4(2): repealed, on 4 October 1957, by section 3(2) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
 <a id="DLM239248"></a>
 
-#### 4A Grant of rewards in respect of the discovery of prescribed substances
+#### 4A Grants of rewards in respect of the discovery of prescribed substances
 
 <details><summary>Amendment history</summary>
 
-- Section 4A was inserted by section 3(1) Atomic Energy Amendment Act 1957.
-- Subsection (2) was amended, as from 1 April 1978, by section 24 Ministry of Energy Act 1977 by substituting the words “Secretary of Energy” for the words “Under-Secretary of the Mines Department”. *See* the Ministry of Energy Act Commencement Order 1978 (SR 1978/66)
-- Sections 4A and 4B were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 4A: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -130,10 +112,7 @@ This Act shall extend to and be in force in the Cook Islands
 
 <details><summary>Amendment history</summary>
 
-- Ssection 4B was inserted by section 4 Atomic Energy Amendment Act 1957.
-- Subsection (3) was amended, as from 1 April 1978, by section 24 Ministry of Energy Act 1977 by substituting the words “Secretary of Energy” for the words “Under-Secretary of the Mines Department”. *See* the Ministry of Energy Act Commencement Order 1978 (SR 1978/66)
-- Subsection (6) was substituted, as from 1 April 1973, by section 245 Mining Act 1971. *See* the [Mining Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/80-mining-act-commencement-order-1973.md) (SR 1973/80)
-- Sections 4A and 4B were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 4B: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -141,7 +120,7 @@ This Act shall extend to and be in force in the Cook Islands
 
 <a id="DLM239257"></a>
 
-#### 5 Minister may control mining or concentrating of prescribed substances
+#### 5 Minister may control mining or concentrating of substances containing uranium
 
 (1) If the Minister is satisfied that any person is mining or is about to mine any prescribed substance or is engaged or about to engage in carrying out any physical, chemical, or metallurgical process as a result of which, in the opinion of the Minister, any prescribed substance may reasonably be expected to be isolated or extracted, the Minister may, by notice in writing given to that person, require him in conducting the mining operations or in carrying out any process as aforesaid to comply with and observe such terms and conditions as the Minister may in the notice think fit to impose for the purpose of public health and safety.
 
@@ -149,9 +128,9 @@ This Act shall extend to and be in force in the Cook Islands
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 4 October 1957, by section 5 Atomic Energy Amendment Act 1957 (1957 No 12).
-- Subsection (1) was amended, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by inserting the words “for the purpose of public health and safety”.
-- Subsection (2) was amended, as from 4 October 1957, by section 2(4)(c) Atomic Energy Amendment Act 1957 (1957 No 12) by substituting the words “prescribed substance” for the word “uranium”.
+- Section 5(1): replaced, on 4 October 1957, by section 5 of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 5(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 5(2): amended, on 4 October 1957, by section 2(4)(c) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -161,9 +140,7 @@ This Act shall extend to and be in force in the Cook Islands
 
 <details><summary>Amendment history</summary>
 
-- Section 5A was inserted by section 6 Atomic Energy Amendment Act 1957.
-- Section 5A was substituted, as from 1 April 1973, by section 245 Mining Act 1971.
-- Section 5A was repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 5A: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -175,8 +152,7 @@ This Act shall extend to and be in force in the Cook Islands
 
 <details><summary>Amendment history</summary>
 
-- Section 5B was inserted by section 2 Atomic Energy Amendment Act 1959.
-- Section 5B was repealed, as from 1 April 1973, by section 245 Mining Act 1971. *See* the [Mining Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/80-mining-act-commencement-order-1973.md) (SR 1973/80).
+- Section 5B: repealed, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 
 </details>
 
@@ -190,11 +166,11 @@ This Act shall extend to and be in force in the Cook Islands
 
 (2) The Minister may serve notice on any person who has produced any mineral, concentrate, or other material containing any prescribed substance that he proposes to acquire, on behalf of Her Majesty, the mineral, concentrate, or other material, and upon the service of the notice and the payment of purchase price in accordance with this section, the mineral, concentrate, or material shall become the property of the Crown and shall be delivered to the Minister or as he shall direct.
 
-(3) There shall be payable out of money appropriated by Parliament for the purpose in respect of the acquisition of any substance under this section a sum equal to the price which the owner thereof might reasonably have been expected to obtain upon a sale thereof effected by him immediately before the date of the service of the notice referred to in subsection [(2)](#DLM239268) of this section.
+(3) There shall be payable out of money appropriated by Parliament for the purpose in respect of the acquisition of any substance under this section a sum equal to the price which the owner thereof might reasonably have been expected to obtain upon a sale thereof effected by him immediately before the date of the service of the notice referred to in subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted by section 7(1) Atomic Energy Amendment Act 1957.
+- Section 6: replaced, on 4 October 1957, by section 7(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -204,11 +180,11 @@ This Act shall extend to and be in force in the Cook Islands
 
 No person shall, without the prior written consent of the Minister, import any prescribed substance:
 
-Provided that samples of any minerals containing any prescribed substance may be imported without the consent of the Minister if the weight of those samples does not exceed 5 pounds.
+provided that samples of any minerals containing any prescribed substance may be imported without the consent of the Minister if the weight of those samples does not exceed 5 pounds.
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was substituted for the original section 7 by section 8 of the Atomic Energy Amendment Act 1957.
+- Section 7: replaced, on 4 October 1957, by section 8 of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -218,8 +194,7 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) proviso was inserted, as from 24 September 1957, by section 8 Atomic Energy Amendment Act 1957 (1957 No 13).
-- Sections 8 to 11 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 8: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -231,7 +206,7 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 <details><summary>Amendment history</summary>
 
-- Sections 8 to 11 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 9: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -243,8 +218,7 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was substituted, as from 24 September 1957, by section 9 Atomic Energy Amendment Act 1957 (1957 No 13).
-- Sections 8 to 11 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 9: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -256,7 +230,7 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 <details><summary>Amendment history</summary>
 
-- Sections 8 to 11 were repealed, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Section 11: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -274,7 +248,9 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was amended by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(1): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(2): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(3): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 </details>
 
@@ -282,18 +258,22 @@ Provided that samples of any minerals containing any prescribed substance may be
 
 #### 13 Universities and schools empowered to carry on certain experimental work
 
-(1) Notwithstanding anything to the contrary in the foregoing provisions of this Act, uranium and thorium of natural isotope composition of an amount not exceeding the appropriate amount mentioned in the next succeeding subsection may be possessed and used for the purpose of instruction and of investigation as to the properties and effects of radioactive and like radiations at any University in New Zealand, at any school providing secondary instruction, at any laboratory under the control of any Department of State, and at any other laboratory for the time being approved by the Minister of Research, Science, and Technology.
+(1) Notwithstanding anything to the contrary in the foregoing provisions of this Act, uranium and thorium of natural isotope composition of an amount not exceeding the appropriate amount mentioned in the next succeeding subsection may be possessed and used for the purpose of instruction and of investigation as to the properties and effects of radioactive and like radiations at any university in New Zealand, at any school providing secondary instruction, at any laboratory under the control of any department of State, and at any other laboratory for the time being approved by the Minister of Research, Science, and Technology.
 
-(2) The amount of uranium and of thorium that may be possessed and used as provided in the last preceding subsection shall be one pound each of uranium and of thorium, calculated by metal content, in the case of a school providing secondary instruction, and 20 pounds each of uranium and of thorium, calculated by metal content, in any other case:
+(2) The amount of uranium and of thorium that may be possessed and used as provided in the last preceding subsection shall be 1 pound each of uranium and of thorium, calculated by metal content, in the case of a school providing secondary instruction, and 20 pounds each of uranium and of thorium, calculated by metal content, in any other case:
 
-Provided that the Minister of Research, Science, and Technology may from time to time by notice in the *Gazette* increase or reduce the amounts that may be possessed and used as aforesaid.
+provided that the Minister of Research, Science, and Technology may from time to time by notice in the *Gazette* increase or reduce the amounts that may be possessed and used as aforesaid.
 
-(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any University in New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1,000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
+(3) Notwithstanding anything to the contrary in the foregoing provisions of this Act any constituent institution of the University of New Zealand, any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology, may import, purchase, construct, have possession and control of, and operate any machine, pile, or apparatus capable of the production of atomic energy at a rate not exceeding 1 000 watts, or at such other rate and under such conditions as may from time to time be fixed by the Minister of Research, Science, and Technology by notice in the *Gazette*, and may retain and use for experimental purposes the products produced thereby.
 
 <details><summary>Amendment history</summary>
 
-- Section 13 was amended by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
-- Subsection (1) was amended by section 59(1) Universities Act 1961 by substituting the words “University in New Zealand” for the words “constituent institution of the University of New Zealand”. For consistency the same amendment has been made in subsection (3).
+- Section 13 heading: amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
+- Section 13(1): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 13(1): amended, on 1 January 1962, by section 59(1) of the Universities Act 1961 (1961 No 54).
+- Section 13(2) proviso: amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 13(3): amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 13(3): amended, on 16 October 1957, pursuant to section 3(1) of the New Zealand University Amendment Act 1957 (1957 No 23).
 
 </details>
 
@@ -305,7 +285,7 @@ No person shall, without the prior written consent of the Minister of Research, 
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was amended by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
+- Section 14: amended, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 </details>
 
@@ -313,16 +293,14 @@ No person shall, without the prior written consent of the Minister of Research, 
 
 #### 15 Entry on land and premises
 
-(1) Without prejudice to the provisions of section 39 of the Mining Act 1971, it is hereby declared that any person authorised either specially or generally by the Minister may enter on any premises on which any mining operations are carried on or on which the person or officer so authorised has reasonable grounds to suspect that there may be found minerals, concentrates, or other materials which have been mined, extracted, isolated, or concentrated and which contain any prescribed substance, for the purpose of ascertaining whether or not there is any prescribed substance on the premises or in any minerals, concentrates, or other materials thereon, and for that purpose the person or officer so authorised as aforesaid may make observations and tests and may extract and remove samples for further testing.
+(1) Without prejudice to the provisions of section 4 of the Mining Amendment Act 1934, it is hereby declared that any person authorised either specially or generally by the Minister may enter on any premises on which any mining operations are carried on or on which the person or officer so authorised has reasonable grounds to suspect that there may be found minerals, concentrates, or other materials which have been mined, extracted, isolated, or concentrated and which contain any prescribed substance, for the purpose of ascertaining whether or not there is any prescribed substance on the premises or in any minerals, concentrates, or other materials thereon, and for that purpose the person or officer so authorised as aforesaid may make observations and tests and may extract and remove samples for further testing.
 
 (2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100 or to imprisonment for a term not exceeding 3 months who wilfully obstructs or interferes with any person exercising or attempting to exercise his powers under this section.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1), section 39 of the Mining Act 1971 was substituted for section 4 of the repealed Mining Amendment Act 1934.
-- Subsection (1) was amended by section 10 Atomic Energy Amendment Act 1957 by omitting the words “and any officer of the Department of Scientific and Industrial Research specially authorised in that behalf by the Permanent Secretary of that Department”.
-- Subsection (1) was amended by section 2(4)(d) Atomic Energy Amendment Act 1957 by substituting the words “contain any prescribed substance” for the words “contain uranium”.
-- Subsection (1) was amended by section 2(4)(d) Atomic Energy Amendment Act 1957 by substituting the words “any prescribed substance” for the words “any uranium”.
+- Section 15(1): amended, on 4 October 1957, by section 2(4)(d) of the Atomic Energy Amendment Act 1957 (1957 No 12).
+- Section 15(1): amended, on 4 October 1957, by section 10 of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -334,9 +312,7 @@ In granting any consent or approval or imposing any requirement under this Act, 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1978, by section 24 Ministry of Energy Act 1977.
-- Subsection (2) was repealed, as from 24 September 1957, by section 11 Atomic Energy Amendment Act 1957 (1957 No 13).
-- Section 16 was substituted, as from 1 July 1992, by section [46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) Crown Research Institutes Act 1992 (1992 No 47).
+- Section 16: replaced, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 
 </details>
 
@@ -356,7 +332,7 @@ Any person who fails to comply with, or contravenes, any provision, prohibition,
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was amended by section 12(1)Atomic Energy Amendment Act 1957 by substituting the words “shall be liable on summary conviction to a fine not exceeding $1,000, or to imprisonment for a term not exceeding 6 months” for the words “shall be liable on indictment to a fine not exceeding £1,000, or to imprisonment for a term not exceeding 5 years”.
+- Section 18: amended, on 4 October 1957, by section 12(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).
 
 </details>
 
@@ -365,3 +341,68 @@ Any person who fails to comply with, or contravenes, any provision, prohibition,
 #### 19 Regulations
 
 The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Atomic Energy Act 1945. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
+
+Crown Research Institutes Act 1992 (1992 No 47): [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Energy (Fuels, Levies, and References) Act 1989 (1989 No 140): [section 5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767)
+
+Ministry of Energy Act 1977 (1977 No 33): section 24
+
+Mining Act 1971 (1971 No 25): section 245
+
+Western Samoa Act 1961 (1961 No 68): [section 9](../1961/68-western-samoa-act-1961.md#DLM336822)
+
+Universities Act 1961 (1961 No 54): section 59(1)
+
+New Zealand University Amendment Act 1957 (1957 No 23): section 3(1), (2)(b)
+
+Atomic Energy Amendment Act 1957 (1957 No 12)
