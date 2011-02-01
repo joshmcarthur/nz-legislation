@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2011-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2011
+**Version as at:** 1 February 2011
 
 Silvia Cartwright, Governor-General
 
@@ -539,7 +539,9 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
   - (ii) if the total value of consideration provided for that portfolio or bundle is $100 million or less:
 - (k) the acquisition of securities or rights or interests in securities or property from the investment of funds by an overseas person carrying on in New Zealand the business of life insurance if—
   - (i) the investment of the funds is made for the benefit of policy holders at least 75% of whom are New Zealand citizens or persons ordinarily resident in New Zealand; and
-  - (ii) the investment is of funds held in the overseas person’s Life Insurance Fund within the meaning of [section 15](../../../act/public/1908/105-life-insurance-act-1908.md#DLM169746) of the Life Insurance Act 1908 if the overseas person carries on any other business:
+  - (ii) the investment is of funds held in the overseas person's—
+    - (A) Life Insurance Fund within the meaning of [section 15](../../../act/public/1908/105-life-insurance-act-1908.md#DLM169746) of the Life Insurance Act 1908 if the overseas person carries on any other business; or
+    - (B) statutory fund or funds (within the meaning of [section 6(1)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010):
 - (l) the acquisition of securities or rights or interests in securities or property by or on behalf of an overseas person that is the trustee of a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) from the investment of all or part of the assets of the scheme for the benefit of members at least 75% of whom are New Zealand citizens or persons ordinarily resident in New Zealand:
 - (m) the acquisition by an overseas person of securities or rights or interests in securities or property if—
   - (i) the securities or rights or interests are, or will be as a result of the acquisition, relationship property (as defined in [section 8](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441170) of the Property (Relationships) Act 1976) of the overseas person and the overseas person’s spouse, civil union partner, or de facto partner; and
@@ -564,6 +566,7 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 - Regulation 33(1)(a)(ii): amended, on 9 July 2009, by [regulation 4(2)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
 - Regulation 33(1)(b)(ii): amended, on 17 September 2008, by [section 13(2)](../../../act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036539) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Regulation 33(1)(ja): inserted, on 9 July 2009, by [regulation 4(3)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
+- Regulation 33(1)(k)(ii): substituted, on 1 February 2011, by [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Regulation 33(1)(o): added, on 9 July 2009, by [regulation 4(4)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
 - Regulation 33(1)(p): added, on 9 July 2009, by [regulation 4(4)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
 - Regulation 33(2): revoked, on 9 July 2009, by [regulation 4(5)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
@@ -996,7 +999,7 @@ Date of notification in *Gazette*: 16 December 2010.
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 13 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1036,6 +1039,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 [Overseas Investment Amendment Regulations 2010](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410109) (SR 2010/455)
 
