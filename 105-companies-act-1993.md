@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 February 2011
 
 **Assent:** 28 September 1993
 
@@ -128,6 +128,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **interests register** means the register kept under [section 189(1)(c)](#DLM320862)
 
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
 **major transaction** has the meaning set out in [section 129(2)](#DLM320644)
 
 **New Zealand register** means the register of companies incorporated in New Zealand kept pursuant to [section 360(1)(a)](#DLM323203)
@@ -226,6 +228,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **exempt company**: substituted, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -4805,8 +4808,15 @@ For the purpose of effecting an amalgamation the following documents must be del
 - (b) any certificates required under [section 221(2)](#DLM321145) or [section 222(5)](#DLM321146); and
 - (c) a certificate signed by the board of each amalgamating company stating that the amalgamation has been approved in accordance with this Act and the constitution of the company, if it has one; and
 - (d) if the amalgamated company is a new company or the amalgamation proposal provides for a change of the name of the amalgamated company, a copy of the notice reserving the name of the company; and
+- (da) if an amalgamating company is a licensed insurer, a copy of the written approval of the Reserve Bank of New Zealand given under [section 44](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478320) of the Insurance (Prudential Supervision) Act 2010; and
 - (e) a certificate signed by the board, or proposed board, of the amalgamated company stating that, where the proportion of the claims of creditors of the amalgamated company in relation to the value of the assets of the company is greater than the proportion of the claims of creditors of an amalgamating company in relation to the value of the assets of that amalgamating company, no creditor will be prejudiced by that fact; and
 - (f) a document in the prescribed form signed by each of the persons named in the amalgamation proposal as a director of the amalgamated company containing his or her consent to be a director and a certificate that he or she is not disqualified from being appointed or holding office as a director of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 223(da): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM321152"></a>
 
@@ -5072,11 +5082,19 @@ In this Part, unless the context otherwise requires,—
 - (d) an order as to the payment of the costs incurred in the preparation of any such report:
 - (e) an order specifying the persons who shall be entitled to appear and be heard on the application to approve the arrangement or amalgamation or compromise.
 
+(2A) If the arrangement or amalgamation or compromise involves a transfer or amalgamation that requires the written approval of the Reserve Bank of New Zealand under [section 44](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478320) of the Insurance (Prudential Supervision) Act 2010, the court may not make an order under this section unless that approval has been given.
+
 (3) An order made under this section has effect on and from the date specified in the order.
 
 (4) Within 10 working days of an order being made by the court, the board of the company must ensure that a copy of the order is delivered to the Registrar for registration.
 
 (5) If the board of a company fails to comply with subsection (4), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
+
+<details><summary>Amendment history</summary>
+
+- Section 236(2A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM321188"></a>
 
@@ -5238,6 +5256,18 @@ Corporations Act 2001 s 435C(2), (3) (Aust)
 
 </details>
 
+<a id="DLM3522910"></a>
+
+#### 239EA Voluntary administration of licensed insurers
+
+If a company is a licensed insurer, this Part applies in respect of the insurer subject to [subpart 3](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478496) of Part 4 of the Insurance (Prudential Supervision) Act 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 239EA: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
 <a id="DLM321198"></a>
 
 ### Subpart 2 Appointment of administrator
@@ -5384,9 +5414,15 @@ Corporations Act 2001 s 436C (Aust)
 - (a) the court is satisfied that the company is or may become insolvent and that an administration is likely to result in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company; or
 - (b) it is just and equitable to do so.
 
+(3) In the case of a licensed insurer, the court may appoint an administrator on the application of the Reserve Bank of New Zealand or a person referred to in subsection (1) if—
+
+- (a) subsection (2)(a) or (b) apply; or
+- (b) the insurer is failing to maintain a solvency margin (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010).
+
 <details><summary>Amendment history</summary>
 
 - Section 239L: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239L(3): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -8399,6 +8435,18 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 </details>
 
+<a id="DLM3522915"></a>
+
+#### 240A Liquidation of licensed insurers
+
+If a licensed insurer may be put into liquidation under or in accordance with this Part, this Part applies in respect of the insurer subject to [subpart 3](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478496) of Part 4 of the Insurance (Prudential Supervision) Act 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 240A: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
 <a id="DLM321678"></a>
 
 #### 241 Commencement of liquidation
@@ -8416,6 +8464,7 @@ For the purposes of the single administration of a pool, the pool companies may 
   - (iv) a creditor (including any contingent or prospective creditor); or
   - (v) if the company is in administration, the administrator; or
   - (vi) the Registrar; or
+  - (vii) in the case of a licensed insurer, the Reserve Bank of New Zealand; or
 - (d) a resolution of the creditors passed at the watershed meeting held under [section 239AT](#DLM321545).
 
 (3) An Official Assignee may be appointed liquidator of a company only—
@@ -8437,6 +8486,7 @@ For the purposes of the single administration of a pool, the pool companies may 
 <details><summary>Amendment history</summary>
 
 - Section 241(2): substituted, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 241(2)(c)(vii): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 241(5): substituted, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -8957,25 +9007,28 @@ on such terms and conditions as the court thinks fit.
 
 <a id="DLM321916"></a>
 
-#### 258A Duty to notify suspected offences
+#### 258A Duty to report suspected offences
 
 (1) A liquidator of a company who considers that an offence that is material to the liquidation has been committed by the company or any director of the company against this Act or any of the following Acts must report that fact to the Registrar:
 
-- (a) the Companies Act 1955:
-- (b) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
-- (c) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (ca) the Securities Markets Act 1988:
+- (a) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+- (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (c) the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
 - (d) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
-- (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
+- (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
+- (f) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
 (2) A report made under subsection (1), and any communications between the liquidator and Registrar relating to that report, are protected by absolute privilege.
 
-(3) A liquidator who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+(3) If the company is a licensed insurer, a copy of the report made under subsection (1) must be sent to the Reserve Bank of New Zealand.
+
+(4) A copy of a report sent under subsection (3), and any communications between the liquidator and Reserve Bank of New Zealand relating to that report, are protected by absolute privilege.
+
+(5) A liquidator who fails to comply with subsection (1) or (3) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Section 258A: inserted, on 3 May 2001, by [section 12](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90187) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
-- Section 258A(1)(ca): inserted, on 1 November 2007, by [section 20](../2006/56-companies-amendment-act-2006.md#DLM389231) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 258A: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -11171,9 +11224,17 @@ For the purposes of this Part,—
   - (vi) creates evidence of a debt or creates a charge on property; or
   - (vii) secures or collects any of its debts or enforces its rights in relation to securities relating to those debts; or
   - (viii) conducts an isolated transaction that is completed within a period of 31 days, not being one of a number of similar transactions repeated from time to time; or
-  - (ix) invests its funds or holds property.
+  - (ix) invests its funds or holds property; or
+  - (x) enters into a contract of insurance as an insurer with a New Zealand policyholder (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010).
 
 Corporations Act 1989 s 21(2), (3) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 332(b)(ix): amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 332(b)(x): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
 
 <a id="DLM322863"></a>
 
@@ -12052,7 +12113,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (k) [section 215(2)(a)](#DLM321136) (which relates to public inspection of company records):
 - (l) [section 216(2)(a)](#DLM321137) (which relates to inspection of company records by shareholders):
 - (m) [section 250(7)](#DLM321699) (which relates to the termination of the liquidation of a company):
-- (ma) [section 258A(2)](#DLM321916) (which relates to the duty of liquidators to notify suspected offences):
+- (ma) [section 258A(5)](#DLM321916) (which relates to the duty of liquidators to report suspected offences):
 - (n) [section 280(3)](#DLM321952) (which relates to the qualifications of liquidators):
 - (o) [section 333(5)(a)](#DLM322865) (which relates to name reservation by overseas companies):
 - (p) [section 334(6)(a)](#DLM322866) (which relates to the registration of overseas companies):
@@ -12086,7 +12147,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 373(1)(27B): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 373(2)(ma): inserted, on 3 May 2001, by [section 14(1)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(2)(ma): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 373(3)(a): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): added, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -12382,7 +12443,7 @@ while that person was so acting.
 - (c) in respect of which execution is returned unsatisfied in whole or in part:
 - (d) in respect of the property of which a receiver, or a receiver and manager, has been appointed by a court or pursuant to the powers contained in an instrument, whether or not the appointment has been terminated:
 - (e) in respect of which, or the property of which, a person has been appointed as a receiver and manager, or a judicial manager, or a statutory manager, or as a manager, or to exercise control, under or pursuant to any enactment, whether or not the appointment has been terminated:
-- (f) that has entered into a compromise or arrangement with its creditors.
+- (f) that has entered into a compromise or arrangement with its creditors:
 - (g) that is in voluntary administration under [Part 15A](#DLM321191).
 
 (2) This section also applies in relation to a company the liquidation of which has been completed whether or not the company has been removed from the New Zealand register.
@@ -13789,7 +13850,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13829,6 +13890,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625)
 
