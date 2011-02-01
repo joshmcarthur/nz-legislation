@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 February 2011
 
 **Assent:** 17 May 1993
 
@@ -373,23 +373,23 @@ The information privacy principles are as follows:
 | Principle 11 |  |  |  |
 | *Limits on disclosure of personal information* |  |  |  |
 | An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,— |  |  |  |
-|  | (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |
-|  | (b) | that the source of the information is a publicly available publication; or |  |
-|  | (c) | that the disclosure is to the individual concerned; or |  |
-|  | (d) | that the disclosure is authorised by the individual concerned; or |  |
-|  | (e) | that non-compliance is necessary— |  |
-|  |  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |
-|  |  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |
-|  |  | (iii) | for the protection of the public revenue; or |
-|  |  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |
-|  | (f) | that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to— |  |
-|  |  | (i) | public health or public safety; or |
-|  |  | (ii) | the life or health of the individual concerned or another individual; or |
-|  | (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |
-|  | (h) | that the information— |  |
-|  |  | (i) | is to be used in a form in which the individual concerned is not identified; or |
-|  |  | (ii) | is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
-|  | (i) | that the disclosure of the information is in accordance with an authority granted under [section 54](#DLM297419). |  |
+| (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |  |
+| (b) | that the source of the information is a publicly available publication; or |  |  |
+| (c) | that the disclosure is to the individual concerned; or |  |  |
+| (d) | that the disclosure is authorised by the individual concerned; or |  |  |
+| (e) | that non-compliance is necessary— |  |  |
+|  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |  |
+|  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |  |
+|  | (iii) | for the protection of the public revenue; or |  |
+|  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |  |
+| (f) | that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to— |  |  |
+|  | (i) | public health or public safety; or |  |
+|  | (ii) | the life or health of the individual concerned or another individual; or |  |
+| (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |  |
+| (h) | that the information— |  |  |
+|  | (i) | is to be used in a form in which the individual concerned is not identified; or |  |
+|  | (ii) | is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |  |
+| (i) | that the disclosure of the information is in accordance with an authority granted under [section 54](#DLM297419). |  |  |
 |  |  |  |  |
 | Principle 12 |  |  |  |
 | *Unique identifiers* |  |  |  |
@@ -397,7 +397,6 @@ The information privacy principles are as follows:
 | (2) | An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007. |  |  |
 | (3) | An agency that assigns unique identifiers to individuals shall take all reasonable steps to ensure that unique identifiers are assigned only to individuals whose identity is clearly established. |  |  |
 | (4) | An agency shall not require an individual to disclose any unique identifier assigned to that individual unless the disclosure is for one of the purposes in connection with which that unique identifier was assigned or for a purpose that is directly related to one of those purposes. |  |  |
-|  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -406,7 +405,7 @@ The information privacy principles are as follows:
 - Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 12(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 6 principle 12(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -414,14 +413,14 @@ The information privacy principles are as follows:
 
 #### 7 Savings
 
-(1) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision that is contained in any enactment and that authorises or requires personal information to be made available.
+(1) Nothing in [principle 6 or principle 11](#DLM297038) derogates from any provision that is contained in any enactment and that authorises or requires personal information to be made available.
 
-(2) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision that is contained in any other Act of Parliament and that—
+(2) Nothing in [principle 6 or principle 11](#DLM297038) derogates from any provision that is contained in any other Act of Parliament and that—
 
 - (a) imposes a prohibition or restriction in relation to the availability of personal information; or
 - (b) regulates the manner in which personal information may be obtained or made available.
 
-(3) Nothing in [principle 6](#DLM297038) or [principle 11](#DLM297038) derogates from any provision—
+(3) Nothing in [principle 6 or principle 11](#DLM297038) derogates from any provision—
 
 - (a) that is contained in any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council and in force—
   - (i) in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in [section 2(1)](#DLM296645)) that is established for the purposes of assisting or advising, or performing functions connected with, a department, a Minister, or an organisation, immediately before 1 July 1983; and
@@ -431,7 +430,7 @@ The information privacy principles are as follows:
   - (i) imposes a prohibition or restriction in relation to the availability of personal information; or
   - (ii) regulates the manner in which personal information may be obtained or made available.
 
-(4) An action is not a breach of any of [principles 1 to 5](#DLM297038), [7 to 10](#DLM297038), and [12](#DLM297053) if that action is authorised or required by or under law.
+(4) An action is not a breach of any of [principles 1 to 5, 7 to 10, and 12](#DLM297038) if that action is authorised or required by or under law.
 
 (5) Nothing in [principle 7](#DLM297038) applies in respect of any information held by the Department of Statistics, where that information was obtained pursuant to the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
@@ -443,7 +442,7 @@ The information privacy principles are as follows:
 
 (1) Subject to subsection (4), [principles 1 to 4](#DLM297038) apply only in relation to information collected after the commencement of this section.
 
-(2) Subject to [section 9](#DLM297048), [principles 5 to 9](#DLM297038) and [principle 11](#DLM297038) apply in relation to information held by an agency, whether the information was obtained before, or is obtained after, the commencement of this section.
+(2) Subject to [section 9](#DLM297048), [principles 5 to 9 and principle 11](#DLM297038) apply in relation to information held by an agency, whether the information was obtained before, or is obtained after, the commencement of this section.
 
 (3) [Principle 10](#DLM297038) applies only in relation to information obtained after the commencement of this section.
 
@@ -474,9 +473,9 @@ by means of—
 
 #### 10 Application of principles to information held overseas
 
-(1) For the purposes of [principle 5](#DLM297038) and [principles 8 to 11](#DLM297038), information held by an agency includes information that is held outside New Zealand by that agency, where that information has been transferred out of New Zealand by that agency or any other agency.
+(1) For the purposes of [principle 5 and principles 8 to 11](#DLM297038), information held by an agency includes information that is held outside New Zealand by that agency, where that information has been transferred out of New Zealand by that agency or any other agency.
 
-(2) For the purposes of [principles 6](#DLM297038) and [7](#DLM297038), information held by an agency includes information held outside New Zealand by that agency.
+(2) For the purposes of [principles 6 and 7](#DLM297038), information held by an agency includes information held outside New Zealand by that agency.
 
 (3) Nothing in this section shall apply to render an agency in breach of any of the information privacy principles in respect of any action that the agency is required to take by or under the law of any place outside New Zealand.
 
@@ -837,7 +836,7 @@ The provisions of [Schedule 1](#DLM298445) shall have effect in relation to the 
 
 (4) In subsection (1)(c), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
-1982 No 156 [ss 18(c)(ii)](../1982/156-official-information-act-1982.md#DLM65600), (e), (g), (h), [27(1)(b) to (h)](../1982/156-official-information-act-1982.md#DLM65646), (2); 1987 No 8 [s 15(1)](../1987/8-official-information-amendment-act-1987.md#DLM101342); 1987 No 174 [ss 17(c)(ii)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123005), (e), (g), (h), [26(1)(b)–(h)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123028), (2)
+1982 No 156 [ss 18(c)(ii), (e), (g), (h)](../1982/156-official-information-act-1982.md#DLM65600), [27(1)(b)–(h), (2)](../1982/156-official-information-act-1982.md#DLM65646); 1987 No 8 [s 15(1)](../1987/8-official-information-amendment-act-1987.md#DLM101342); 1987 No 174 [ss 17(c)(ii), (e), (g), (h)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123005), [26(1)(b)–(h), (2)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123028)
 
 <details><summary>Amendment history</summary>
 
@@ -887,7 +886,7 @@ This Part applies to the following requests (in this Act referred to as informat
 
 - (a) a request made pursuant to subclause (1)(a) of [principle 6](#DLM297038) to obtain confirmation of whether or not an agency holds personal information:
 - (b) a request made pursuant to subclause (1)(b) of [principle 6](#DLM297038) to be given access to personal information:
-- (c) a request made pursuant to subclause (1) of principle 7 for correction of personal information.
+- (c) a request made pursuant to subclause (1) of [principle 7](#DLM297038) for correction of personal information.
 
 <a id="DLM297094"></a>
 
@@ -923,7 +922,7 @@ An information privacy request may be made only by an individual.
 - (c) the transfer of the request to any other agency; or
 - (d) the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
 
-(3) An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of [principle 6](#DLM297038) or pursuant to [principle 7](#DLM297038), of a charge in respect of—
+(3) An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of [principle 6](#DLM297038) or pursuant to principle 7, of a charge in respect of—
 
 - (a) the making available of information in compliance, in whole or in part, with the request; or
 - (b) in the case of a request made pursuant to subclause (1) of [principle 7](#DLM297038),—
@@ -936,7 +935,7 @@ An information privacy request may be made only by an individual.
 
 (6) The provisions of subsections (3) to (5), in so far as they relate to the fixing, by any agency that is not a public sector agency, of any charge in respect of any information privacy request, shall apply subject to any provisions to the contrary in any code of practice issued under [section 46](#DLM297408) and for the time being in force.
 
-1982 No 156 [ss 15(1A)](../1982/156-official-information-act-1982.md#DLM65390), (2), [24(1)](../1982/156-official-information-act-1982.md#DLM65637); 1989 No 122 [s 2](../1989/122-official-information-amendment-act-1989.md#DLM194217)
+1982 No 156 [ss 15(1A), (2)](../1982/156-official-information-act-1982.md#DLM65390), [24(1)](../1982/156-official-information-act-1982.md#DLM65637); 1989 No 122 [s 2](../1989/122-official-information-amendment-act-1989.md#DLM194217)
 
 <a id="DLM297096"></a>
 
@@ -1054,7 +1053,7 @@ the agency to which the request is made shall promptly, and in any case not late
 
 - (a) impair efficient administration; or
 - (b) be contrary to any legal duty of the agency in respect of the document; or
-- (c) prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) and (in the case of the interests protected by [section 28](#DLM297082)) there is no countervailing public interest.
+- (c) prejudice the interests protected by [section 27](#DLM297081) or [section 28](#DLM297082) or [section 29](#DLM297083) and (in the case of the interests protected by section 28) there is no countervailing public interest.
 
 (3) Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to [section 32](#DLM297091), give to that individual—
 
@@ -1171,7 +1170,7 @@ Where an information privacy request is made pursuant to subclause (1)(b) of [pr
 
 (3) An application may be made pursuant to subsection (2) only—
 
-- (a) by a body the purpose of which, or 1 of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
+- (a) by a body the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
 - (b) where the code of practice sought by the applicant is intended to apply in respect of the class or classes of agency, or the industry, profession, or calling, that the applicant represents, or any activity of any such class or classes of agency or of any such industry, profession, or calling.
 
 (4) Where an application is made to the Commissioner pursuant to subsection (2), the Commissioner shall give public notice that the application has been received by the Commissioner, which notice shall contain a statement that—
@@ -1250,7 +1249,7 @@ Where a code of practice issued under [section 46](#DLM297408) is in force,—
 
 #### 54 Commissioner may authorise collection, use, or disclosure of personal information
 
-(1) The Commissioner may authorise an agency to collect, use, or disclose personal information, even though that collection, use, or disclosure would otherwise be in breach of principle 2 or principle 10 or principle 11, if the Commissioner is satisfied that, in the special circumstances of the case,—
+(1) The Commissioner may authorise an agency to collect, use, or disclose personal information, even though that collection, use, or disclosure would otherwise be in breach of [principle 2 or principle 10 or principle 11](#DLM297038), if the Commissioner is satisfied that, in the special circumstances of the case,—
 
 - (a) the public interest in that collection or, as the case requires, that use or that disclosure outweighs, to a substantial degree, any interference with the privacy of the individual that could result from that collection or, as the case requires, that use or that disclosure; or
 - (b) that collection or, as the case requires, that use or that disclosure involves a clear benefit to the individual concerned that outweighs any interference with the privacy of the individual that could result from that collection or, as the case requires, that use or that disclosure.
@@ -1263,7 +1262,7 @@ Where a code of practice issued under [section 46](#DLM297408) is in force,—
 
 #### 55 Certain personal information excluded
 
-Nothing in principle 6 or principle 7 applies in respect of—
+Nothing in [principle 6 or principle 7](#DLM297038) applies in respect of—
 
 - (a) personal information in the course of transmission by post, telegram, cable, telex, facsimile transmission, electronic mail, or other similar means of communication; or
 - (b) evidence given or submissions made to—
@@ -1293,7 +1292,7 @@ Data Protection Act 1984 s 33(1) (UK)
 
 #### 57 Intelligence organisations
 
-Nothing in [principles 1 to 5](#DLM297038) or [principles 8 to 11](#DLM297038) applies in relation to information collected, obtained, held, used, or disclosed by, or disclosed to, an intelligence organisation.
+Nothing in [principles 1 to 5 or principles 8 to 11](#DLM297038) applies in relation to information collected, obtained, held, used, or disclosed by, or disclosed to, an intelligence organisation.
 
 <a id="DLM297423"></a>
 
@@ -1312,7 +1311,7 @@ In this Part, unless the context otherwise requires,—
 
 **public register privacy principle** means any of the principles set out in [section 59](#DLM297431)
 
-**public register provision** means a provision specified in the second column of [Part 1](#DLM298477) of Schedule 2 as a public register provision of an enactment specified in the first column of that part of that schedule.
+**public register provision** means a provision specified in the second column of [Part 1](#DLM298477) of Schedule 2 as a public register provision of an enactment specified in the first column of that Part.
 
 <a id="DLM297431"></a>
 
@@ -1338,7 +1337,6 @@ The public register privacy principles are as follows:
 | Principle 4 |
 | *Charging for access to public register* |
 | Personal information shall be made available from a public register for no charge or for no more than a reasonable charge. |
-|  |
 
 <a id="DLM297433"></a>
 
@@ -1445,11 +1443,11 @@ Where a code of practice issued under [section 63](#DLM297436) is in force,—
   - (vi) a refusal to correct personal information; and
 - (b) the Commissioner or, as the case may be, the Tribunal is of the opinion that there is no proper basis for that decision.
 
-(3) If, in relation to any information privacy request, any agency fails within the time limit fixed by [section 40(1)](#DLM297400) (or, where that time limit has been extended under this Act, within that time limit as so extended) to comply with paragraph (a) or paragraph (b) of [section 40(1)](#DLM297400), that failure shall be deemed, for the purposes of subsection (2)(a)(i) of this section, to be a refusal to make available the information to which the request relates.
+(3) If, in relation to any information privacy request, any agency fails within the time limit fixed by [section 40(1)](#DLM297400) (or, where that time limit has been extended under this Act, within that time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 40(1), that failure shall be deemed, for the purposes of subsection (2)(a)(i) of this section, to be a refusal to make available the information to which the request relates.
 
 (4) Undue delay in making information available in response to an information privacy request for that information shall be deemed, for the purposes of subsection (2)(a)(i), to be a refusal to make that information available.
 
-1982 No 156 [s 28(1)](../1982/156-official-information-act-1982.md#DLM65654), (2), (4), (5); 1987 No 8 [s 16(1)](../1987/8-official-information-amendment-act-1987.md#DLM101343); 1987 No 174 [s 27(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123034), (2), (4), (5)
+1982 No 156 [s 28(1), (2), (4), (5)](../1982/156-official-information-act-1982.md#DLM65654); 1987 No 8 [s 16(1)](../1987/8-official-information-amendment-act-1987.md#DLM101343); 1987 No 174 [s 27(1), (2), (4), (5)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123034)
 
 ### Complaints
 
@@ -1651,7 +1649,7 @@ Where any investigation is made following a complaint, the Commissioner shall co
 
 the Commissioner may refer the matter to the Director of Human Rights Proceedings for the purpose of deciding whether proceedings under [section 82](#DLM297469) should be instituted against the person against whom the complaint was made or in respect of whom the investigation was conducted.
 
-(3) Where a matter is referred to the Director of Human Rights Proceedings under subsection (2), it shall, subject to [section 82(3)](#DLM297469), be for the Director of Human Rights Proceedings to determine, in his or her discretion, both whether a matter justifies the institution of proceedings under [section 82](#DLM297469) and whether proceedings should be instituted under [section 82](#DLM297469) in respect of that matter.
+(3) Where a matter is referred to the Director of Human Rights Proceedings under subsection (2), it shall, subject to [section 82(3)](#DLM297469), be for the Director of Human Rights Proceedings to determine, in his or her discretion, both whether a matter justifies the institution of proceedings under section 82 and whether proceedings should be instituted under section 82 in respect of that matter.
 
 1977 No 49 s 37; 1983 No 56 s 11
 
@@ -1674,7 +1672,7 @@ the Commissioner may refer the matter to the Director of Human Rights Proceeding
 
 #### 79 Breaches of certain principles occurring before 1 July 1996
 
-(1) This section applies to any interference with the privacy of an individual involving a breach of any of [principles 1](#DLM297038), [2](#DLM297038), [3](#DLM297038), [4](#DLM297038), [8](#DLM297038), [9](#DLM297038), [10](#DLM297038), and [11](#DLM297038), in any case where the action that constitutes the breach occurs before 1 July 1996.
+(1) This section applies to any interference with the privacy of an individual involving a breach of any of [principles 1, 2, 3, 4, 8, 9, 10, and 11](#DLM297038), in any case where the action that constitutes the breach occurs before 1 July 1996.
 
 (2) Notwithstanding anything in this Part, but subject to subsection (3), where—
 
@@ -1683,7 +1681,7 @@ the Commissioner may refer the matter to the Director of Human Rights Proceeding
 
 then, in so far as the complaint or investigation relates to an interference with the privacy of an individual (being an interference to which this section applies), the following provisions shall apply:
 
-- (c) nothing in [section 77(2)](#DLM297459) or [section 77(3)](#DLM297459) or [sections 82 to 89](#DLM297469) shall apply in relation to the complaint or the investigation:
+- (c) nothing in [section 77(2)](#DLM297459) or section 77(3) or [sections 82 to 89](#DLM297469) shall apply in relation to the complaint or the investigation:
 - (d) the Commissioner may make such recommendations as the Commissioner thinks fit to the agency against which the complaint was made or, as the case requires, in respect of which the investigation was conducted, including (without limitation) a recommendation that the agency develop a code of practice in relation to all or any of its activities:
 - (e) where the Commissioner makes a recommendation to an agency pursuant to paragraph (d), the Commissioner may request the agency to notify the Commissioner, within a specified time, of the steps (if any) that the agency proposes to take to give effect to the Commissioner's recommendation.
 
@@ -1701,7 +1699,7 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted (with effect on 1 July 1993), on 1 July 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Heading: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
 
 </details>
 
@@ -1723,7 +1721,7 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted (with effect on 1 July 1993), on 1 July 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 81: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
 
 </details>
 
@@ -1829,7 +1827,7 @@ In any proceedings before the Human Rights Review Tribunal, the Director of Huma
 
 <a id="DLM297482"></a>
 
-#### 86 Right of Proceedings Commissioner to appear in proceedings
+#### 86 Right of Director of Human Rights Proceedings to appear in proceedings
 
 (1) Whether or not the Director of Human Rights Proceedings is or was a party to the proceedings before the Human Rights Review Tribunal, the Director may appear and be heard, in person or by counsel,—
 
@@ -1910,9 +1908,9 @@ Where, by any provision of the information privacy principles or of this Act or 
 - Section 88(2): amended, on 19 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) of the Privacy Amendment Act 2002 (2002 No 73).
 - Section 88(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 88(2): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 88(3): amended, on 19 December 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) of the Privacy Amendment Act 2002 (2002 No 73).
 - Section 88(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 88(3)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 88(3)(b): amended, on 19 December 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) of the Privacy Amendment Act 2002 (2002 No 73).
 - Section 88(3)(b): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -1980,7 +1978,7 @@ Where, by any provision of the information privacy principles or of this Act or 
 
 (3) If any agency (being a department or a Minister or an organisation) fails, within the time limit fixed by subsection (2) (or, where that time limit has been extended under [section 93](#DLM297906), within that time limit as so extended), to comply with any requirement to which subsection (1) applies, the Commissioner may report such failure to the Prime Minister.
 
-1982 No 156 [s 29A(1)](../1982/156-official-information-act-1982.md#DLM65659), (6); 1987 No 8 [s 17(3)](../1987/8-official-information-amendment-act-1987.md#DLM101344); 1987 No 174 [s 29(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123039); 1991 No 126 s 25(1), (6)
+1982 No 156 [s 29A(1), (6)](../1982/156-official-information-act-1982.md#DLM65659); 1987 No 8 [s 17(3)](../1987/8-official-information-amendment-act-1987.md#DLM101344); 1987 No 174 [s 29(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123039); 1991 No 126 s 25(1), (6)
 
 <a id="DLM297906"></a>
 
@@ -2031,7 +2029,7 @@ for the purpose of determining whether the information, document, or thing would
 
 (2) No person shall be liable to prosecution for an offence against any enactment, other than [section 127](#DLM298435), by reason of that person's compliance with any requirement of the Commissioner or any employee of the Commissioner under [section 91](#DLM297904).
 
-1975 No 9 [s 19(5)](../1975/9-ombudsmen-act-1975.md#DLM431148), (7); 1977 No 49 s 73(3), (6); 1991 No 126 s 26(1), (4)
+1975 No 9 [s 19(5), (7)](../1975/9-ombudsmen-act-1975.md#DLM431148); 1977 No 49 s 73(3), (6); 1991 No 126 s 26(1), (4)
 
 <details><summary>Amendment history</summary>
 
@@ -2062,7 +2060,7 @@ for the purpose of determining whether the information, document, or thing would
 
 neither the Commissioner nor any employee of the Commissioner shall require the information to be given or, as the case may be, the document or thing to be produced.
 
-1975 No 9 [ss 19(3)](../1975/9-ombudsmen-act-1975.md#DLM431148), (4), [20(1)](../1975/9-ombudsmen-act-1975.md#DLM431156); 1977 No 49 s 74; 1987 No 8 [s 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352); 1991 No 126 ss 26(2), (3), 27
+1975 No 9 [ss 19(3), (4)](../1975/9-ombudsmen-act-1975.md#DLM431148), [20(1)](../1975/9-ombudsmen-act-1975.md#DLM431156); 1977 No 49 s 74; 1987 No 8 [s 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352); 1991 No 126 ss 26(2), (3), 27
 
 <a id="DLM297912"></a>
 
@@ -2133,13 +2131,13 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a benefit within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (b) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (c) any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or (da) of that Act:
-- (d) any monetary entitlement payable under [Part 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105425), [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120), or [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Injury Prevention, Rehabilitation, and Compensation Act 2001
+- (c) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
+- (d) any monetary entitlement payable under [Part 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105425), [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120), or [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Accident Compensation Act 2001
 
 **specified agency** means any of the following agencies:
 
 - (a) the Accident Compensation Corporation:
-- (aa) the Regulator, as defined by [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- (aa) the Regulator, as defined by [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Accident Compensation Act 2001:
 - (b) the Chief Registrar of Electors:
 - (ba) the company within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992:
 - (bb) the Board of the Government Superannuation Fund Authority:
@@ -2167,9 +2165,12 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 97 **adverse action** paragraph (g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 97 **monetary payment** paragraph (c): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 97 **monetary payment** paragraph (d): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 97 **monetary payment** paragraph (d): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 **specified agency**: substituted, on 15 November 2000, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 **specified agency** paragraph (aa): inserted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 97 **specified agency** paragraph (aa): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 **specified agency** paragraph (ba): inserted, on 1 July 2006, by [section 8(1)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (bb): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (bc): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2269,12 +2270,12 @@ the agency cannot reasonably be required to meet the time limit.
 
 #### 103 Notice of adverse action proposed
 
-(1) Subject to subsections (1A) to (2A) of this section and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+(1) Subject to subsections (1A) to (2A) and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
 - (a) unless that agency has given that individual written notice—
   - (i) specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
   - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
-- (b) Until the expiration of those 5 working days.
+- (b) until the expiration of those 5 working days.
 
 (1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
@@ -2332,13 +2333,11 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 - Section 103(1): amended, on 9 April 2008, by [section 7(2)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
-- Section 103(1): amended, on 1 April 2005, by [section 24(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(1): amended, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 103(1A): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): inserted, on 1 April 2005, by [section 24(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(1B): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 103(1C): inserted, on 8 August 2008, by [section 297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 103(2): amended, on 1 April 2005, by [section 24(3)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
@@ -2424,7 +2423,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 (1) For the purposes of this Part, the Governor-General may from time to time, by Order in Council, make such amendments to [Schedule 4](#DLM298789) as the Governor-General thinks fit.
 
-(2) The power conferred by subsection (1) includes the power to revoke [Schedule 4](#DLM297986)  and substitute a new schedule.
+(2) The power conferred by subsection (1) includes the power to revoke [Schedule 4](#DLM297986) and substitute a new schedule.
 
 (3) No order that amends [Schedule 4](#DLM297986) shall be made otherwise than in accordance with the recommendations of the Commissioner.
 
@@ -2434,7 +2433,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 #### 108 Avoidance of controls on information matching through use of exceptions to information privacy principles
 
-Where the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of principle 2 or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of—
+Where the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of [principle 2](#DLM297038) or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of—
 
 - (a) any authorised information matching programme; or
 - (b) any information matching programme the objective of which is similar in nature to any authorised information matching programme.
@@ -2455,9 +2454,9 @@ Notwithstanding anything in the [Official Information Act 1982](../1982/156-offi
 
 In this Part, unless the context otherwise requires,—
 
-**accessing agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798)  as an agency to which law enforcement information held by a holder agency is available
+**accessing agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798) as an agency to which law enforcement information held by a holder agency is available
 
-**holder agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798)  as an agency the records of which are available to an accessing agency or agencies
+**holder agency** means any public sector agency for the time being specified in [Schedule 5](#DLM298798) as an agency the records of which are available to an accessing agency or agencies
 
 **law enforcement information** means any information that—
 
@@ -2729,7 +2728,7 @@ Data Protection Act 1998 ss 48, 49 (UK)
 
 (2) Notwithstanding anything in subsection (1), the Commissioner may disclose such matters as in the Commissioner's opinion ought to be disclosed for the purposes of giving effect to this Act.
 
-(3) Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to [section 77(2)](#DLM297459) of this section, the power conferred by subsection (2) of this section shall not extend to—
+(3) Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to [section 77(2)](#DLM297459), the power conferred by subsection (2) of this section shall not extend to—
 
 - (a) any matter that might prejudice—
   - (i) the security, defence, or international relations of New Zealand (including New Zealand's relations with the government of any other country or with any international organisation); or
@@ -2738,7 +2737,7 @@ Data Protection Act 1998 ss 48, 49 (UK)
 - (b) any matter that might involve the disclosure of the deliberations of Cabinet; or
 - (c) any information, answer, document, or thing obtained by the Commissioner by reason only of compliance with a requirement made pursuant to [section 95(1)](#DLM297911).
 
-1975 No 9 [s 21(2)](../1975/9-ombudsmen-act-1975.md#DLM431157), (4), (5); 1987 No 8 [s 24(2)](../1987/8-official-information-amendment-act-1987.md#DLM101352); 1991 No 126 s 30
+1975 No 9 [s 21(2), (4), (5)](../1975/9-ombudsmen-act-1975.md#DLM431157); 1987 No 8 [s 24(2)](../1987/8-official-information-amendment-act-1987.md#DLM101352); 1991 No 126 s 30
 
 <details><summary>Amendment history</summary>
 
@@ -3081,7 +3080,7 @@ The person who, immediately before the commencement of this section, was holding
 
 (2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or the Deputy Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Commissioner or the Deputy Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person's service as the Commissioner or the Deputy Commissioner or, as the case may be, as such an employee were Government service.
 
-(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
 (4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who holds office as the Commissioner or the Deputy Commissioner or, as the case may be, is in the service of the Commissioner as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
 
@@ -3208,7 +3207,7 @@ The income of the Commissioner shall be exempt from income tax.
 | [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) | [Sections 18](../1999/93-animal-products-act-1999.md#DLM34340), [52](../1999/93-animal-products-act-1999.md#DLM34815), [73](../1999/93-animal-products-act-1999.md#DLM34895), and [112](../1999/93-animal-products-act-1999.md#DLM35711) |
 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | [Sections 216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
-| Building Societies Act 1965 | [Section121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
+| Building Societies Act 1965 | [Section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
 | [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) | [Sections 16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
 | [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) | [Section 29](../2004/102-civil-union-act-2004.md#DLM323445) |
 | [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) | [Sections 18](../2002/40-climate-change-response-act-2002.md#DLM159540), [20](../2002/40-climate-change-response-act-2002.md#DLM159547), [26](../2002/40-climate-change-response-act-2002.md#DLM159555), [27](../2002/40-climate-change-response-act-2002.md#DLM159556), and [28](../2002/40-climate-change-response-act-2002.md#DLM159557) |
@@ -3228,8 +3227,8 @@ The income of the Commissioner shall be exempt from income tax.
 | Immigration Advisers Licensing Act 2007 | [Section 77](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407389) |
 | [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
 | [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) | [Section 3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
-|  |  |
 | Insolvency Act 2006 | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [354](../2006/55-insolvency-act-2006.md#DLM387599), and [368](../2006/55-insolvency-act-2006.md#DLM387717) |
+| [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) | [Section 226](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478596) |
 | [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | [Sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |
 | Land Transfer Regulations 2002 | [Regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) |
 | [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | [Section 199](../1998/110-land-transport-act-1998.md#DLM435603) |
@@ -3257,6 +3256,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 2 Part 1: amended, on 1 January 2011, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010 (2010 No 139).
 - Schedule 2 Part 1: amended, on 1 January 2011, by [section 40(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926459) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
 - Schedule 2 Part 1: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
@@ -3270,8 +3270,8 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Schedule 2 Part 1: amended, on 20 September 2007, by [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Schedule 2 Part 1: amended, on 14 November 2006, by [section 33](../2006/59-climate-change-response-amendment-act-2006.md#DLM390751) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Schedule 2 Part 1: amended, on 1 July 2006, by [section 83](../2005/38-registered-architects-act-2005.md#DLM344098) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Part 1: amended, on 22 December 2005, by [section 102](../2005/126-veterinarians-act-2005.md#DLM364670) of the Veterinarians Act 2005 (2005 No 126).
+- Schedule 2 Part 1: amended, on 1 July 2005, by [section 83](../2005/38-registered-architects-act-2005.md#DLM344098) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Part 1: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Schedule 2 Part 1: amended, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 - Schedule 2 Part 1: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -3284,17 +3284,16 @@ The income of the Commissioner shall be exempt from income tax.
 - Schedule 2 Part 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 2 Part 1: amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Schedule 2 Part 1: amended, on 1 January 2003, by [section 72](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145120) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Schedule 2 Part 1: amended, on 22 August 2002, pursuant to [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) of the Land Transfer Regulations 2002 (SR 2002/213).
+- Schedule 2 Part 1: amended, on 26 August 2002, pursuant to [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) of the Land Transfer Regulations 2002 (SR 2002/213).
 - Schedule 2 Part 1: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Schedule 2 Part 1: amended, on 12 October 2001, by [section 61](../2000/8-radiocommunications-amendment-act-2000.md#DLM54349) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Schedule 2 Part 1: amended, on 1 October 2001, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Schedule 2 Part 1: amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Schedule 2 Part 1: amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Schedule 2 Part 1: amended, on 1 September 1999, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Schedule 2 Part 1: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Schedule 2 Part 1: amended, on 19 November 1998, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - Schedule 2 Part 1: amended, on 19 November 1998, by [clause 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - Schedule 2 Part 1: amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
-- Schedule 2 Part 1: amended, on 1 October 1996, by [section 316](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Schedule 2 Part 1: amended, on 3 September 1996, by section 7 of the Privacy Amendment Act 1996 (1996 No 142).
 - Schedule 2 Part 1: amended, on 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) of the Dog Control Act 1996 (1996 No 13).
 - Schedule 2 Part 1: amended, on 6 December 1995, by [section 96](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371026) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
@@ -3312,55 +3311,54 @@ Documents held by local authorities and containing authorities for the carrying 
 
 ## Schedule 3 Information matching provisions
 
-[Section 97](#DLM297916)
+[s 97](#DLM297916)
 
-|  |  |
-| --- | --- |
 | **Enactment** | **Information matching provision** |
-| Accident Insurance Act 1998 | Sections 370 and 371 (as saved by [section 343](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104134) of the Injury Prevention, Rehabilitation, and Compensation Act 2001) |
+| --- | --- |
+| [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) | [Sections 246](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103110), [280](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103199), and [281](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) |
+| Accident Insurance Act 1998 | Sections 370 and 371 (as saved by [section 343](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104134) of the Accident Compensation Act 2001) |
 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [Section 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
 | [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | [Sections 280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Sections [128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md),  and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
-| [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) | [Section 263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
+| [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | [Sections 128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) | [Sections 263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
 | [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
-| [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) | [Sections 246](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103110), [280](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103199), and [281](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103402) |
 | [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | [Sections 120](../2003/12-motor-vehicle-sales-act-2003.md#DLM188912) to [123](../2003/12-motor-vehicle-sales-act-2003.md#DLM188915) |
 | [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) | [Section 62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) |
-| [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [83](../1994/166-tax-administration-act-1994.md#DLM352608), [84](../1994/166-tax-administration-act-1994.md#DLM352639), [85](../1994/166-tax-administration-act-1994.md#DLM352681), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), and [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830) and, [85G](../1994/166-tax-administration-act-1994.md#DLM352853), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
+| [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [83](../1994/166-tax-administration-act-1994.md#DLM352608), [84](../1994/166-tax-administration-act-1994.md#DLM352639), [85](../1994/166-tax-administration-act-1994.md#DLM352681), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), [85G](../1994/166-tax-administration-act-1994.md#DLM352853), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 3: amended, on 20 May 2010, by [section 78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Schedule 3: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 3: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 3: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 3: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
-- Schedule 3: amended, on 8 August 2007, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 3: amended, on 1 April 2007, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 1 April 2007, by [section 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 28 March 2007, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 28 March 2007, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 1 July 2006, by [section 9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Schedule 3: amended, on 17 May 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Schedule 3: amended, on 1 April 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Schedule 3: amended, on 21 June 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) of the Privacy Amendment Act 2005 (2005 No 80).
 - Schedule 3: amended, on 1 June 2005, by[section 205(2)(a)](../2004/50-corrections-act-2004.md#DLM297131) of the Corrections Act 2004 (2004 No 50).
 - Schedule 3: amended, on 1 April 2005, by [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Schedule 3: amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Schedule 3: amended, on 19 December 2002, by [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886) of the Citizenship Amendment Act 2002 (2002 No 62).
-- Schedule 3: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001  (2001 No 49).
+- Schedule 3: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Schedule 3: amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Schedule 3: amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 3: amended, on 23 November 2000, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Schedule 3: amended, on 23 November 2000, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Schedule 3: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Schedule 3: amended, on 15 November 2000, by section 4(1) of the Privacy Amendment Act 2000 (2000 No 76).
 - Schedule 3: amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Schedule 3: amended, on 1 April 1997 by section 44 of the Social Security Amendment Act 1996 (1996 No 20).
 - Schedule 3: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Schedule 3: amended, on 3 September 1996, by section 8(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Schedule 3: amended, on 3 September 1996, by section 8(2) of the Privacy Amendment Act 1996 (1996 No 142).
 
@@ -3378,7 +3376,7 @@ Documents held by local authorities and containing authorities for the carrying 
 
 (1) Agencies involved in an authorised information matching programme shall take all reasonable steps (which may consist of or include public notification) to ensure that the individuals who will be affected by the programme are notified of the programme.
 
-(2) Nothing in subclause (1) of this clause requires an agency to notify any individual about an authorised information matching programme if to do so would be likely to frustrate the objective of the programme.
+(2) Nothing in subclause (1) requires an agency to notify any individual about an authorised information matching programme if to do so would be likely to frustrate the objective of the programme.
 
 <a id="DLM298791"></a>
 
@@ -3477,21 +3475,64 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 ## Schedule 5 Law enforcement information
 
-[Sections 111](#DLM298400), [113](#DLM298402)
+[ss 111](#DLM298400), [113](#DLM298402)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5: substituted, on 27 June 1997, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
+
+</details>
+
+| *Ministry of Justice records*<br>**Subject** | **Description** | **Access available to** |
+| --- | --- | --- |
+| Court document processing | Particulars of proceedings in respect of which informations are to be laid; the acceptance of data for and the preparations of associated documents | Police<br>Serious Fraud Office<br>Department of Corrections<br>Legal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
+| Details of hearings | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>New Zealand Transport Agency (access is limited to traffic cases only)<br>Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)<br>Department of Corrections<br>Legal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
+| Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police<br>Department of Corrections<br>Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
+| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section [38(3)](../2000/38-bail-act-2000.md#DLM68962) or section [63(3)](../2000/38-bail-act-2000.md#DLM69610) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) | Police |
+
+| *Police records*<br>**Subject** | **Description** | **Access available to** |
+| --- | --- | --- |
+| Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice<br>Ministry of Transport<br>Department of Corrections<br>Serious Fraud Office |
+| Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to—<br>- (a) obtaining information about parties to offences for the purpose of processing cases before a court:<br>- (b) updating Police records)<br>Ministry of Transport |
+| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of—<br>- (a) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (b) research conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)<br>Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned)<br>Ministry of Transport |
+| Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820))<br>Ministry of Transport |
+| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998; or<br>- (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998<br>Department of Corrections<br>Ministry of Justice<br>Ministry of Transport |
+| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency<br>Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court)<br>Ministry of Transport<br>Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
+| Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
+| Vehicles impounded under [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
+| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998:<br>- (b) carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003:<br>- (c) carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Ministry of Justice (access is limited to persons wanted in connection with fines enforcement)<br>Ministry of Transport |
+| Missing persons | Particulars concerning persons missing or required to be located | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case)<br>Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement)<br>Ministry of Transport |
+| Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md))<br>Ministry of Transport |
+| Protection orders | Details of protection orders made under the Domestic Violence Act 1995 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions).<br>Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |
+| Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions).<br>Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any restraining order.) |
+
+| *New Zealand Transport Agency records*<br>**Subject** | **Description** | **Access available to** |
+| --- | --- | --- |
+| Driver licence register (except photographic images on driver licences) | A national register of all driver licences | Department of Corrections<br>Ministry of Justice<br>Ministry of Transport<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—<br>- (a) registered as owners of vehicles on the motor vehicles register; or<br>- (b) holders of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) |
+| Transport services licensing register | A national register of all transport service licences | Police |
+| Demerit points | The recording of demerit points in relation to traffic offences | Police |
+| Rail licensing register | A national register of all licences under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) | Police |
+
+| *Registrar of Motor Vehicles records*<br>**Subject** | **Description** | **Access available to** |
+| --- | --- | --- |
+| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice<br>Ministry of Transport<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by—<br>- (a) [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
+| Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md))<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by—<br>- (a) [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
+
+| *Department of Corrections records*<br>**Subject** | **Description** | **Access available to** |
+| --- | --- | --- |
+| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons—<br>- (a) released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or<br>- (b) released on parole, home detention, or compassionate release under [subpart 2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002 or sentenced to supervision, intensive supervision, community work, community detention, or home detention. | Police (access is limited to—<br>- (a) the person's area of reporting:<br>- (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer)<br>Ministry of Justice<br>Ministry of Transport |
+| Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner)<br>Ministry of Justice<br>Ministry of Transport |
+
+<details><summary>Amendment history</summary>
+
 - Schedule 5: amended, on 1 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/39-privacy-amendment-act-2009.md) of the Privacy Amendment Act 2009 (2009 No 39).
 - Schedule 5: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 5: amended, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by [section 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5: amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 5: amended, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5: amended, on 20 September 2007, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5: amended, on 20 September 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Schedule 5: amended, on 4 June 2005, by [section 75(a)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351722) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
 - Schedule 5: amended, on 4 June 2005, by [section 75(b)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351722) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
@@ -3507,138 +3548,6 @@ that information shall be destroyed by that agency as soon as practicable after 
 - Schedule 5: amended, on 3 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/57-privacy-amendment-act-1998.md) of the Privacy Amendment Act 1998 (1998 No 57).
 
 </details>
-
-| *Ministry of Justice records*<br>**Subject** | **Description** | **Access available to** |
-| --- | --- | --- |
-| Court document processing | Particulars of proceedings in respect of which informations are to be laid; the acceptance of data for and the preparations of associated documents | Police |
-|  |  | Serious Fraud Office |
-|  |  | Department of Corrections |
-|  |  |  |
-|  |  | Legal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
-| Details of hearings | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-|  |  | New Zealand Transport Agency (access is limited to traffic cases only) |
-|  |  | Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-|  |  | Department of Corrections |
-|  |  | Legal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-| Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police |
-|  |  | Department of Corrections |
-|  |  | Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
-|  |  |  |
-|  |  |  |
-| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section [38(3)](../2000/38-bail-act-2000.md#DLM68962) or section [63(3)](../2000/38-bail-act-2000.md#DLM69610) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) | Police |
-
-| *Police records*<br>**Subject** | **Description** | **Access available to** |  |
-| --- | --- | --- | --- |
-| Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice |  |
-|  |  | Ministry of Transport |  |
-|  |  | Department of Corrections |  |
-|  |  | Serious Fraud Office |  |
-| Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to— |  |
-|  |  | (a) | obtaining information about parties to offences for the purpose of processing cases before a court: |
-| (b) |  |  | updating Police records) |
-|  |  | Ministry of Transport |  |
-| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of— |  |
-|  | (a) |  | entering information relating to prosecutions initiated otherwise than by the Police; or |
-|  | (ab) |  | undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or |
-|  | (b) |  | research conducted by the department, and with the limitation that Schedule information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned) |
-|  |  | Ministry of Justice (access is limited to— |  |
-|  | (a) |  | identity details for the purposes of— |
-|  |  | (i) | entering information relating to prosecutions initiated otherwise than by the Police; or |
-|  |  | (ii) | providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md). the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or |
-|  |  | (iii) | updating an existing database of court proceedings; or |
-|  | (b) |  | obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned) |
-|  |  | Ministry of Transport |  |
-| Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |  |
-|  |  | Ministry of Transport |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-| Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of— |  |
-| (a) |  |  | subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998; or |
-| (b) |  |  | [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998 |
-|  |  | Department of Corrections |  |
-|  |  | Ministry of Justice |  |
-|  |  | Ministry of Transport |  |
-| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency |  |
-|  |  | Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court) |  |
-|  |  | Ministry of Transport |  |
-|  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |  |
-| Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |  |
-|  |  |  |  |
-| Vehicles imported under Land Transport Act 1998 | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |  |
-| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |  |
-|  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |  |
-| (a) |  |  | subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998: |
-| (b) |  |  | carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
-| (c) |  |  | carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
-|  |  | Ministry of Transport |  |
-|  |  |  |  |
-| Missing persons | Particulars concerning persons missing or required to be located | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case) |  |
-|  |  | Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement) |  |
-|  |  | Ministry of Transport |  |
-| Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |  |
-|  |  | Ministry of Transport |  |
-| Protection orders | Details of protection orders made under the Domestic Violence Act 1995 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to— |  |
-| (a) |  |  | a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
-| (b) |  |  | a sentence of supervision,  community work, or community detention; or |
-| (c) |  |  | a non-association order; or |
-| (d) |  |  | a sentence of home detention (including while subject to post-detention conditions). |
-|  |  | Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |  |
-| Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |  |
-| (a) |  |  | a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
-| (b) |  |  | a sentence of supervision, community work, or community detention; or |
-| (c) |  |  | a non-association order; or |
-| (d) |  |  | a sentence of home detention (including while subject to post-detention conditions). |
-|  |  | Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any restraining order.) |  |
-
-| *New Zealand Transport Agency records*<br>**Subject** | **Description** | **Access available to** |  |
-| --- | --- | --- | --- |
-| Driver Licence register (except photographic images on driver licences) | A national register of all driver licences | Department of Corrections |  |
-|  |  | Ministry of Justice |  |
-|  |  | Ministry of Transport |  |
-|  |  | Police |  |
-|  |  | Local authorities authorised under section [112](#DLM298401) |  |
-|  |  | Serious Fraud Office |  |
-|  |  | Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be— |  |
-|  |  | (a) | registered as owners of vehicles on the motor vehicles register; or |
-|  |  | (b) | holders of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) |
-| Transport services licensing register | A national register of all transport service licences | Police |  |
-| Demerit points | The recording of demerit points in relation to traffic offences | Police |  |
-| Rail licensing register | A national register of all licences under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) | Police |  |
-
-| *Registrar of Motor Vehicles records*<br>**Subject** | **Description** | **Access available to** |  |
-| --- | --- | --- | --- |
-| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice |  |
-|  |  | Ministry of Transport |  |
-|  |  | Police |  |
-|  |  | Local authorities authorised under section [112](#DLM298401) |  |
-|  |  | Serious Fraud Office |  |
-|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |  |
-|  |  | (a) | [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
-|  |  | (b) | the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
-|  |  | Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |  |
-|  |  | An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |  |
-| Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)) |  |
-|  |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |  |
-|  |  | (a) | section 69(1) of the Land Transport Management Act 2003: |
-|  |  | (b) | the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
-
-| *Department of Corrections records*<br>**Subject** | **Description** |  | **Access available to** |
-| --- | --- | --- | --- |
-| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons— |  | Police (access is limited to— |
-| (a) | released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or . | (a) | the person's area of reporting: |
-| (b) | in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
-| (b) | released on parole, home detention, or compassionate release under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or sentenced to supervision, or community work |  | Ministry of Justice |
-|  |  |  | Ministry of Transport |
-|  |  |  |  |
-|  |  |  |  |
-| Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison |  | Police (access is limited to the location and the date of release of the prisoner) |
-|  |  |  | Ministry of Justice |
-|  |  |  | Ministry of Transport |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
 
 <a id="DLM3242847"></a>
 
@@ -3726,19 +3635,19 @@ A data controller should be accountable for complying with measures which give e
 
 <a id="DLM2536300"></a>
 
-#### Goods and Services Tax Act 1985 (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141) (RS Vol 27, p 425)
 
 *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)*.
 
 <a id="DLM3466636"></a>
 
-#### Higher Salaries Commission Act 1977 (1977 No 110)
+#### Higher Salaries Commission Act 1977 (1977 No 110) (RS Vol 19, p 623)
 
 *Amendment(s) incorporated in the Acts(s)*.
 
 <a id="DLM2536301"></a>
 
-#### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
+#### New Zealand Security Intelligence Service Act 1969 (1969 No 24) (RS Vol 21, p 559)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)*.
 
@@ -3750,25 +3659,25 @@ A data controller should be accountable for complying with measures which give e
 
 <a id="DLM2536302"></a>
 
-#### Race Relations Act 1971 (1971 No 150)
+#### Race Relations Act 1971 (1971 No 150) (RS Vol 14, p 479)
 
 *Amendment(s) incorporated in the Acts(s)*.
 
 <a id="DLM2536303"></a>
 
-#### Securities Act 1978 (1978 No 103)
+#### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)*.
 
 <a id="DLM2536304"></a>
 
-#### Summary Proceedings Act 1957 (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742)*.
 
 <a id="DLM2536305"></a>
 
-#### Transport Act 1962 (1962 No 135)
+#### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)*.
 
@@ -3824,8 +3733,6 @@ A data controller should be accountable for complying with measures which give e
 
 #### Privacy Commissioner Act 1991 (1991 No 126)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2536314"></a>
 
 #### Public Finance Amendment Act 1992 (1992 No 142)
@@ -3854,49 +3761,33 @@ A data controller should be accountable for complying with measures which give e
 
 #### Wanganui Computer Centre Act 1976 (1976 No 19)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2536319"></a>
 
 #### Wanganui Computer Centre Amendment Act 1977 (1977 No 83)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2536320"></a>
 
 #### Wanganui Computer Centre Amendment Act 1979 (1979 No 118)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2536321"></a>
 
 #### Wanganui Computer Centre Amendment Act 1980 (1980 No 52)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2536322"></a>
 
 #### Wanganui Computer Centre Amendment Act 1983 (1983 No 122)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2536323"></a>
 
 #### Wanganui Computer Centre Amendment Act 1985 (1985 No 52)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2536324"></a>
 
 #### Wanganui Computer Centre Amendment Act 1986 (1986 No 10)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2536325"></a>
 
 #### Wanganui Computer Centre Amendment Act 1989 (1989 No 5)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM299179"></a>
 
@@ -3908,33 +3799,23 @@ A data controller should be accountable for complying with measures which give e
 
 #### Wanganui Computer Centre Act Commencement Order 1977 (SR 1977/8)
 
-*Amendment(s) incorporated in the regulations.*
-
-Section 1
-
 <a id="DLM2536327"></a>
 
 #### Wanganui Computer Centre Order 1981 (SR 1981/13)
-
-*Amendment(s) incorporated in the regulations.*
 
 <a id="DLM2536328"></a>
 
 #### Wanganui Computer Centre Order 1987 (SR 1987/403)
 
-*Amendment(s) incorporated in the regulations.*
-
 <a id="DLM2536329"></a>
 
 #### Wanganui Computer Centre Order 1992 (SR 1992/104)
-
-*Amendment(s) incorporated in the regulations.*
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3946,7 +3827,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3981,7 +3862,11 @@ Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): 
 
 [Privacy (Cross-border Information) Amendment Act 2010](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362800) (2010 No 113)
 
-Education Amendment Act 2010 (2010 No 25): [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md)
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
+
+Education Amendment Act 2010 (2010 No 25): [section 78(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 Insolvency Amendment Act 2009 (2009 No 52): [section 21(2)](../2009/52-insolvency-amendment-act-2009.md#DLM2098106)
 
@@ -4003,11 +3888,11 @@ Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../20
 
 Criminal Disclosure Act 2008 (2008 No 38): [section 39](../2008/38-criminal-disclosure-act-2008.md#DLM1378899)
 
-Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
+Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7(2), (3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 296–298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172335)
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172335), [298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
@@ -4019,7 +3904,7 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615)
 
-Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 43(2)-(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
+Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 43(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
@@ -4029,7 +3914,7 @@ Climate Change Response Amendment Act 2006 (2006 No 59): [section 33](../2006/59
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [sections 8,](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699)[9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000)
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [sections 8](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699), [9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000)
 
 Education Amendment Act 2006 (2006 No 19): [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
@@ -4061,9 +3946,9 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677)
 
-Taxation (Working for Families) Act 2004 (2004 No 52): [sections 24](../2004/52-taxation-working-for-families-act-2004.md#DLM299809), [25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810)
+Taxation (Working for Families) Act 2004 (2004 No 52): [sections 24(2)–(4)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809), [25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810)
 
-Corrections Act 2004 (2004 No 50): [sections 205(2)(a), (3),](../2004/50-corrections-act-2004.md#DLM297131)[206](../2004/50-corrections-act-2004.md#DLM297136)
+Corrections Act 2004 (2004 No 50): [sections 205(2)(a), (3)](../2004/50-corrections-act-2004.md#DLM297131), [206](../2004/50-corrections-act-2004.md#DLM297136)
 
 Wine Act 2003 (2003 No 114): [section 126](../2003/114-wine-act-2003.md#DLM223295)
 
@@ -4097,7 +3982,7 @@ Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 
 
 Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
 
-Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500))
+Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
 
 Electoral Amendment Act 2002 (2002 No 1): [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138)
 
@@ -4129,33 +4014,31 @@ Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [
 
 Sale of Liquor Amendment Act 1999 (1999 No 92): [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md)
 
-Accident Insurance Act 1998 (1998 No 114): section 415(1)
-
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+[Privacy (Second Schedule) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) (SR 1998/327)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
-Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) :[section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
+Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
 
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
 Privacy Amendment Act 1998 (1998 No 57)
 
-Privacy (Second Schedule) Order 1998 (SR 1998/327): [clauses 2(2), 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md)
-
 Privacy Amendment Act 1997 (1997 No 71)
 
-Privacy (Fifth Schedule) Order 1997 (SR 1997/86): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md)
+[Privacy (Fifth Schedule) Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) (SR 1997/86)
+
+Social Security Amendment Act (No 4) 1996 (1996 No 145): section 3
 
 Privacy Amendment Act 1996 (1996 No 142)
 
-Fisheries Act 1996 (1996 No 88): [section 316](../1996/88-fisheries-act-1996.md#DLM399975)
+Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
 Inspector-General of Intelligence and Security Act 1996 (1996 No 47): [sections 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
 Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
-
-Social Security Amendment Act 1996 (1996 No 20): section 44
 
 Dog Control Act 1996 (1996 No 13): [section 79](../1996/13-dog-control-act-1996.md#DLM375484)
 
@@ -4165,10 +4048,12 @@ Radio New Zealand Act (No 2) 1995 (1995 No 53): [section 2](../1995/53-radio-new
 
 Births, Deaths and Marriages Registration Act 1995 (1995 No 16): [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
-Health and Disability Commissioner Act 1994 (1994 No 88): [section 77(2)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334178), [81(1), (2), (3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334184)
+Health and Disability Commissioner Act 1994 (1994 No 88): [section 81(1)–(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334184)
 
 Privacy Amendment Act 1994 (1994 No 70)
 
 Human Rights Act 1993 (1993 No 82): [section 145](82-human-rights-act-1993.md#DLM305710)
 
 Privacy Amendment Act 1993 (1993 No 59)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
