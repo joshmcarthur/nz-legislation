@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2011-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 11 February 2011
 
 Silvia Cartwright, Governor-General
 
@@ -229,7 +229,14 @@ In these regulations, unless the context otherwise requires,—
 
 (3A) *\[Revoked\]*
 
-(4) Subclause (2) does not limit the generality of subclause (1); but subclause (3) overrides subclauses (1) and (2).
+(3B) Also, **cash assets** does not include any money paid to a person by the Earthquake Commission continued in existence by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993, or by an insurance company,—
+
+- (a) in respect of the destruction of or any damage to any property caused by the Canterbury earthquake; or
+- (b) for or towards the costs of renting accommodation in place of residential premises destroyed or made uninhabitable by the Canterbury earthquake.
+
+(3C) In subclause (3B), **Canterbury earthquake** means the earthquake that occurred on 4 September 2010 in Canterbury, and includes all of its aftershocks.
+
+(4) Subclause (2) does not limit the generality of subclause (1); but subclauses (3) and (3B) override subclauses (1) and (2).
 
 <details><summary>Amendment history</summary>
 
@@ -252,6 +259,9 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3A): revoked, on 29 June 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
+- Regulation 8(3B): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(3C): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(4): substituted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
 
 </details>
 
@@ -955,7 +965,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 11 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -995,6 +1005,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Temporary Additional Support) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) (SR 2011/5)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) (SR 2010/320)
 
