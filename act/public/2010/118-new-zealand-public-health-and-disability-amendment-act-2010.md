@@ -9,9 +9,9 @@ assent: "2010-10-23"
 
 # New Zealand Public Health and Disability Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/118/en/2010-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/118/en/2011-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2010
+**Version as at:** 24 February 2011
 
 **Assent:** 23 October 2010
 
@@ -40,6 +40,7 @@ This Act is the New Zealand Public Health and Disability Amendment Act 2010.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2010/390).
+- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7).
 
 </details>
 
@@ -556,7 +557,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Amendment Act 2010. The reprint incorporates all the amendments to the Act as at 9 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Amendment Act 2010. The reprint incorporates all the amendments to the Act as at 24 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -568,7 +569,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -597,4 +598,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md)(SR 2010/390)
+[New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7)
+
+[New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2010/390)
