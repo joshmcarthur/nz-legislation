@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2011-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 25 February 2011
 
 **Assent:** 4 May 2007
 
@@ -231,12 +231,13 @@ The following persons are exempt from the requirement to be licensed:
 - (g) persons employed by or working as volunteers for citizens advice bureaux:
 - (h) persons who provide—
   - (i) immigration advice offshore; and
-  - (ii) advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
+  - (ii) advice only in respect of applications made under the Immigration Act 2009 for a temporary entry class visa—temporary visa—student visa:
 - (i) persons exempted by regulations made under [section 12](#DLM407313).
 
 <details><summary>Amendment history</summary>
 
 - Section 11(h): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 11(h)(ii): substituted, on 25 February 2011, by [regulation 3](../../../secondary-legislation/pco-drafted/2011/19-immigration-advisers-licensing-partial-removal-of-exemption-regulations-2011.md#DLM3547906) of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).
 
 </details>
 
@@ -1666,7 +1667,7 @@ The Tribunal must have a seal, which must be judicially noticed in all courts an
 
 ### 1 General
 
-This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Immigration Advisers Licensing Act 2007. The reprint incorporates all the amendments to the Act as at 25 February 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1706,6 +1707,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/29): [regulation 3](../../../secondary-legislation/pco-drafted/2011/19-immigration-advisers-licensing-partial-removal-of-exemption-regulations-2011.md#DLM3547906)
 
 [Immigration Advisers Licensing Amendment Act 2010](../2010/67-immigration-advisers-licensing-amendment-act-2010.md#DLM3042300) (2010 No 67)
 
