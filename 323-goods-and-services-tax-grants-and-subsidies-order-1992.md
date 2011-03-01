@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Goods and Services Tax (Grants and Subsidies) Order 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2011-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 1 March 2011
 
 Catherine A Tizard, Governor-General
 
@@ -20,7 +20,7 @@ Catherine A Tizard, Governor-General
 
 At Wellington this 16th day of November 1992
 
-Present: <br>Her Excellency the Governor-General in Council
+Present:<br>Her Excellency the Governor-General in Council
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -87,6 +87,14 @@ The Goods and Services Tax (Non-Taxable Grants or Subsidies) Order 1991 (SR 1991
 
 </details>
 
+- (7) Any earthquake support subsidy payment made on or before 30 June 2011 on behalf of the Crown in relation to the Canterbury earthquake aftershock centred in Lyttelton on 22 February 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: added, on 1 March 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/28-goods-and-services-tax-grants-and-subsidies-amendment-order-2011.md) of the Goods and Services Tax (Grants and Subsidies) Amendment Order 2011 (SR 2011/28).
+
+</details>
+
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -97,7 +105,7 @@ Date of notification in *Gazette*: 19 November 1992.
 
 ### 1 General
 
-This is a reprint of the Goods and Services Tax (Grants and Subsidies) Order 1992. It incorporates all the amendments to the order as at 6 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Goods and Services Tax (Grants and Subsidies) Order 1992. It incorporates all the amendments to the order as at 1 March 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -137,6 +145,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Goods and Services Tax (Grants and Subsidies) Amendment Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/28-goods-and-services-tax-grants-and-subsidies-amendment-order-2011.md) (SR 2011/28)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 865](../../../act/public/2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401906)
 
