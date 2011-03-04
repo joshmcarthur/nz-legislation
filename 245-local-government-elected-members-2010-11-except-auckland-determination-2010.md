@@ -10,9 +10,15 @@ gazetted: "2010-08-19"
 
 # Local Government Elected Members (2010/11) (Except Auckland) Determination 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/245/en/2010-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/245/en/2011-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [clause 6 of Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+**Version as at:** 4 March 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
 **Determination**
 
@@ -242,77 +248,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Bay of Plenty Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 122,085 |
-| Councillor | 36,800 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Hawke's Bay Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 105,715 |
-| Councillor | 34,700 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Manawatu–Wanganui Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 112,635 |
-| Councillor | 23,040 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Northland Regional Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Chair | 103,150 |
-| Councillor | 41,650 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Otago Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 113,652 |
-| Councillor | 29,100 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
 | **Southland Regional Council** |
 
 | **Office** | **Annual salary ($)** |
@@ -325,191 +260,25 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | **Chair car** |
 | N/A |
 
-|  |
-| --- |
-| **Taranaki Regional Council** |
+<details><summary>Amendment history</summary>
 
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 83,413 |
-| Councillor | 21,800 |
+- Schedule 1: amended (with effect on 11 November 2010), on 4 March 2011, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 3 November 2010), on 4 March 2011, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 26 October 2010), on 4 March 2011, by [clause 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 7 December 2010), on 4 March 2011, by [clause 4(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 3 November 2010), on 4 March 2011, by [clause 4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 2 November 2010), on 4 March 2011, by [clause 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 28 October 2010), on 4 March 2011, by [clause 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 19 January 2011), on 4 March 2011, by [clause 4(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: amended (with effect on 26 October 2010), on 4 March 2011, by [clause 4(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
 
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Waikato Regional Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Chair | 137,228 |
-| Councillor | 34,650 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **Wellington Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 147,838 |
-| Councillor | 43,000 |
-
-|  |
-| --- |
-| **Chair car** |
-| Full private use |
-
-|  |
-| --- |
-| **West Coast Regional Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Chair | 66,990 |
-| Councillor | 20,800 |
-
-|  |
-| --- |
-| **Chair car** |
-| N/A |
+</details>
 
 <a id="DLM3162181"></a>
 
 ## Schedule 2 Remuneration, expenses, and allowances of members of district councils, city councils, and community boards
 
 [cl 6](#DLM3162133)
-
-|  |
-| --- |
-| **Ashburton District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 79,200 |
-| Councillor | 14,030 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Methven Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,660 |
-
-|  |
-| --- |
-| **Buller District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 62,300 |
-| Councillor | 11,350 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Inangahua Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,420 |
-
-|  |
-| --- |
-| **Carterton District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 55,200 |
-| Councillor | 11,300 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Central Hawke's Bay District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 67,900 |
-| Councillor | 17,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Central Otago District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 70,818 |
-| Councillor | 4,900 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Cromwell Community Board*<br>*Vincent Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 6,000 |
-
-|  |
-| --- |
-| *Maniototo Community Board*<br>*Roxburgh Community Board* |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Member | 3,050 |
-
-|  |
-| --- |
-| **Chatham Islands Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 44,600 |
-| Councillor | 5,750 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
 
 |  |
 | --- |
@@ -546,224 +315,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Clutha District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 74,500 |
-| Councillor | 5,800 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Lawrence/Tuapeka Community Board*<br>*West Otago Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,300 |
-
-|  |
-| --- |
-| **Dunedin City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 131,516 |
-| Councillor | 32,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Chalmers Community Board*<br>*Mosgiel Taieri Community Board*<br>*Otago Peninsula Community Board*<br>*Saddle Hill Community Board*<br>*Strath Taieri Community Board*<br>*Waikouaiti Coast Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 7,350 |
-
-|  |
-| --- |
-| **Far North District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 103,957 |
-| Councillor | 34,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Private use |
-
-|  |
-| --- |
-| *Eastern Community Board*<br>*Northern Community Board*<br>*Western Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 9,200 |
-
-|  |
-| --- |
-| **Gisborne District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 102,853 |
-| Councillor | 22,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Gore District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 58,346 |
-| Councillor | 8,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Mataura Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 800 |
-
-|  |
-| --- |
-| **Grey District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 64,700 |
-| Councillor | 13,300 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Hamilton City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 134,107 |
-| Councillor | 56,300 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Hastings District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 104,857 |
-| Councillor | 24,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Private use |
-
-|  |
-| --- |
-| *Hastings District Rural Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,100 |
-
-|  |
-| --- |
-| **Hauraki District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 67,040 |
-| Councillor | 10,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Horowhenua District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 78,300 |
-| Councillor | 14,640 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Foxton Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 4,600 |
-
-|  |
-| --- |
-| **Hurunui District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 65,700 |
-| Councillor | 11,650 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Hanmer Springs Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,450 |
-
-|  |
-| --- |
 | **Hutt City Council** |
 
 | **Office** | **Annual salary ($)** |
@@ -787,44 +338,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Invercargill City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 88,037 |
-| Councillor | 18,700 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Bluff Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,450 |
-
-|  |
-| --- |
-| **Kaikoura District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 47,880 |
-| Councillor | 12,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
 | **Kaipara District Council** |
 
 |  |  |
@@ -837,214 +350,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | --- |
 | **Mayoral car** |
 | N/A |
-
-|  |
-| --- |
-| **Kapiti Coast District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 87,051 |
-| Councillor | 18,800 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Otaki Community Board*<br>*Paraparaumu/Raumati Community Board*<br>*Waikanae Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,800 |
-
-|  |
-| --- |
-| *Paekakariki Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,500 |
-
-|  |
-| --- |
-| **Kawerau District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 57,167 |
-| Councillor | 9,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Mackenzie District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 52,900 |
-| Councillor | 12,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Fairlie Community Board*<br>*Tekapo Community Board*<br>*Twizel Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,500 |
-
-|  |
-| --- |
-| **Manawatu District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 78,300 |
-| Councillor | 19,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| **Marlborough District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 102,023 |
-| Councillor | 20,200 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Masterton District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 74,500 |
-| Councillor | 16,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Matamata–Piako District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 74,957 |
-| Councillor | 16,650 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Matamata Community Board*<br>*Morrinsville Community Board*<br>*Te Aroha Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,750 |
-
-|  |
-| --- |
-| **Napier City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 99,308 |
-| Councillor | 24,800 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Private use |
-
-|  |
-| --- |
-| **Nelson City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 100,283 |
-| Councillor | 24,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **New Plymouth District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 111,600 |
-| Councillor | 25,700 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Clifton Community Board*<br>*Inglewood Community Board*<br>*Kaitake Community Board*<br>*Waitara Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,650 |
-
-|  |
-| --- |
-| **Opotiki District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 57,200 |
-| Councillor | 13,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Coast Community Board* |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Member | 4,400 |
 
 |  |
 | --- |
@@ -1078,198 +383,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Palmerston North City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 103,699 |
-| Councillor | 27,700 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Porirua City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 93,294 |
-| Councillor | 21,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| **Queenstown Lakes District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 91,900 |
-| Councillor | 22,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Wanaka Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 15,900 |
-
-|  |
-| --- |
-| **Rangitikei District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 68,500 |
-| Councillor | 13,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Ratana Community Board*<br>*Taihape Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,030 |
-
-|  |
-| --- |
-| **Rotorua District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 103,688 |
-| Councillor | 29,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Private use |
-
-|  |
-| --- |
-| *Rotorua Lakes Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | Nil |
-
-|  |
-| --- |
-| **Ruapehu District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 67,300 |
-| Councillor | 4,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *National Park Community Board*<br>*Waimarino–Waiouru Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,750 |
-
-|  |
-| --- |
-| **Selwyn District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 91,700 |
-| Councillor | 25,700 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Malvern Area Community Board*<br>*Selwyn Central Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 7,280 |
-
-|  |
-| --- |
-| **South Taranaki District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 77,590 |
-| Councillor | 11,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Egmont Plains Community Board*<br>*Eltham Community Board*<br>*Hawera–Tangahoe Community Board*<br>*Patea Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 4,150 |
-
-|  |
-| --- |
-| **South Waikato District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 68,983 |
-| Councillor | 15,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Tirau Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,900 |
-
-|  |
-| --- |
 | **South Wairarapa District Council** |
 
 | **Office** | **Annual salary ($)** |
@@ -1293,83 +406,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Southland District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 87,500 |
-| Councillor | 15,300 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| *Balfour Community Board*<br>*Lumsden Community Board*<br>*Riversdale Community Board*<br>*Wyndham Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 200 |
-
-|  |
-| --- |
-| *Edendale Community Board*<br>*Wallacetown Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 400 |
-
-|  |
-| --- |
-| *Riverton Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,800 |
-
-|  |
-| --- |
-| *Stewart Island Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 800 |
-
-|  |
-| --- |
-| *Te Anau Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 4,100 |
-
-|  |
-| --- |
-| *Tuatapere Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,100 |
-
-|  |
-| --- |
-| *Wallace Community Board*<br>*Winton Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,700 |
-
-|  |
-| --- |
 | **Stratford District Council** |
 
 |  |  |
@@ -1382,54 +418,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | --- |
 | **Mayoral car** |
 | N/A |
-
-|  |
-| --- |
-| **Tararua District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 72,900 |
-| Councillor | 12,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Dannevirke Community Board*<br>*Eketahuna Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,240 |
-
-|  |
-| --- |
-| **Tasman District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 101,441 |
-| Councillor | 21,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Golden Bay Community Board*<br>*Motueka Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 4,800 |
 
 |  |
 | --- |
@@ -1456,20 +444,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |
 | --- |
-| **Tauranga City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 121,940 |
-| Councillor | 55,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
 | **Thames–Coromandel District Council** |
 
 | **Office** | **Annual salary ($)** |
@@ -1490,291 +464,6 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | --- | --- |
 | **Office** | **Annual salary ($)** |
 | Member | 5,500 |
-
-|  |
-| --- |
-| **Timaru District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 85,904 |
-| Councillor | 18,800 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Geraldine Community Board*<br>*Pleasant Point Community Board*<br>*Temuka Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,350 |
-
-|  |
-| --- |
-| **Upper Hutt City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 84,000 |
-| Councillor | 19,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| **Waikato District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 96,000 |
-| Councillor | 18,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| *Huntly Community Board*<br>*Ngaruawahia Community Board*<br>*Onewhero/Tuakau Community Board*<br>*Raglan Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,200 |
-
-|  |
-| --- |
-| *Taupiri Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 540 |
-
-|  |
-| --- |
-| **Waimakariri District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 92,700 |
-| Councillor | 22,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Kaiapoi Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 6,100 |
-
-|  |
-| --- |
-| **Waimate District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 57,800 |
-| Councillor | 8,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Waipa District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 85,748 |
-| Councillor | 19,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Cambridge Community Board*<br>*Te Awamutu Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,800 |
-
-|  |
-| --- |
-| **Wairoa District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 60,700 |
-| Councillor | 18,200 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Waitaki District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 76,900 |
-| Councillor | 14,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| *Ahuriri Community Board*<br>*Waihemo Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,200 |
-
-|  |
-| --- |
-| **Waitomo District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 61,400 |
-| Councillor | 19,100 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Wanganui District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 85,142 |
-| Councillor | 20,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Wanganui Rural Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 3,600 |
-
-|  |
-| --- |
-| **Wellington City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 159,100 |
-| Councillor | 55,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| *Makara/Ohariu Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 4,500 |
-
-|  |
-| --- |
-| *Tawa Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 7,100 |
-
-|  |
-| --- |
-| **Western Bay of Plenty District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 87,617 |
-| Councillor | 18,200 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Katikati Community Board*<br>*Omokoroa Community Board*<br>*Te Puke Community Board*<br>*Waihi Beach Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,850 |
-
-|  |
-| --- |
-| *Maketu Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,150 |
-
-|  |
-| --- |
-| **Westland District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 60,500 |
-| Councillor | 8,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
 
 |  |
 | --- |
@@ -1799,19 +488,67 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | **Office** | **Annual salary ($)** |
 | Member | 2,200 |
 
-|  |
-| --- |
-| **Whangarei District Council** |
+<details><summary>Amendment history</summary>
 
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 112,600 |
-| Councillor | 32,000 |
+- Schedule 2: amended (with effect from 1 November 2010), on 4 March 2011, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 4 November 2010), on 4 March 2011, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 11 November 2010), on 4 March 2011, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 25 November 2010), on 4 March 2011, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 4 November 2010), on 4 March 2011, by [clause 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 15 November 2010), on 4 March 2011, by [clause 5(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 26 November 2010), on 4 March 2011, by [clause 5(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 7 December 2010), on 4 March 2011, by [clause 5(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 21 October 2010), on 4 March 2011, by [clause 5(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 15 December 2010), on 4 March 2011, by [clause 5(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 5 November 2010), on 4 March 2011, by [clause 5(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 21 October 2010), on 4 March 2011, by [clause 5(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 3 December 2010), on 4 March 2011, by [clause 5(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 December 2010), on 4 March 2011, by [clause 5(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 25 November 2010), on 4 March 2011, by [clause 5(36)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(37)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 22 November 2010), on 4 March 2010, by [clause 5(38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(39)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 30 November 2010), on 4 March 2011, by [clause 5(40)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 5 November 2010), on 4 March 2011, by [clause 5(41)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(42)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 17 November 2010), on 4 March 2011, by [clause 5(43)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 6 December 2010), on 4 March 2011, by [clause 5(44)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(45)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 16 November 2010), on 4 March 2011, by [clause 5(46)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(47)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 19 October 2010), on 4 March 2011, by [clause 5(48)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 17 December 2010), on 4 March 2011, by [clause 5(49)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(50)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 2 November 2010), on 4 March 2011, by [clause 5(51)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 20 October 2010), on 4 March 2011, by [clause 5(52)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(53)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 18 November 2010), on 4 March 2011, by [clause 5(54)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 2 December 2010), on 4 March 2011, by [clause 5(55)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 9 December 2010), on 4 March 2011, by [clause 5(56)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(57)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
 
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
+</details>
 
 Dated at Wellington this 11th day of August 2010.
 
@@ -1824,6 +561,10 @@ A Foulkes,<br>Member.
 <a id="DLM3162490"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -1855,6 +596,57 @@ Furthermore, an amendment made to the [Remuneration Authority Act 1977](../../..
 
 For these reasons, the level of remuneration for mayors and regional council chairs has been set lower than the Authority might otherwise have determined. It is also unlikely that the governance pools for the remuneration of local government elected members, from the establishment of the new structures following the election until 30 June 2011, will provide for any increase in the remuneration of elected representatives over 2009/10, other than for mayors and regional council chairs.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 August 2010.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010. The reprint incorporates all the amendments to the determination as at 4 March 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) (SR 2011/30)
