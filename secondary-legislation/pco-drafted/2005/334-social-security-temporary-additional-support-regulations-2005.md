@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2011-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2011-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2011
+**Version as at:** 11 March 2011
 
 Silvia Cartwright, Governor-General
 
@@ -74,6 +74,15 @@ In these regulations, unless the context otherwise requires,—
 
 **beneficiary** means a person who is being paid a specified benefit
 
+**Canterbury earthquake** means the earthquake that occurred on 4 September 2010 in Canterbury, and includes all of its aftershocks
+
+**Canterbury earthquake-related temporary accommodation costs** means, in relation to a person, any accommodation costs that the person pays or incurs only or mainly because—
+
+- (a) the person has been required to vacate any affected premises (as defined in clause 5(1) of the Canterbury Earthquake TAA Programme) because the premises are uninhabitable and the person cannot reoccupy the premises until remediation work is carried out; or
+- (b) the person is or has been required to vacate any affected premises (as so defined) temporarily to enable remediation work to be carried out
+
+**Canterbury Earthquake TAA Programme** means the Temporary Accommodation Assistance (Canterbury Earthquake) Programme established and approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
+
 **cash assets** has the meaning given to it by [regulation 8](#DLM363239)
 
 **chargeable income** has the meaning given to it by [Schedule 1](#DLM363282)
@@ -127,6 +136,9 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4 **ACC earner levies**: amended, on 3 March 2010, by [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Regulation 4 **Canterbury earthquake**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
+- Regulation 4  **Canterbury earthquake-related temporary accommodation costs**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
+- Regulation 4  **Canterbury Earthquake TAA Programme**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **standard costs**: amended, on 1 April 2006, by[regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Regulation 4 **upper limit**: substituted, on 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
 
@@ -222,7 +234,7 @@ In these regulations, unless the context otherwise requires,—
 - (k) for the first 12 months after the payment concerned is made, any payment made to the person—
   - (i) by the trust established under the trust deed dated 4 December 1993 and known, on that date, as the EVSA Youth Development Trust, but known immediately before the commencement of this paragraph as the EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust; and
   - (ii) on or after 17 August 2007; or
-- (ka) for the first 12 months after the payment concerned is made, any payment made in relation to the effects of the Canterbury earthquake of 4 September 2010 to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources); or
+- (ka) for the first 12 months after the payment concerned is made, any payment made in relation to the effects of the Canterbury earthquake to a person on or after 13 September 2010 by the Canterbury Earthquake Commission (a body set up by the National Board of New Zealand Red Cross Incorporated in consultation with the Mayors of Christchurch City, the Waimakariri District, and the Selwyn District, and proposed to be incorporated as a charitable trust under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795)) out of the fund created by donations made to the Canterbury Earthquake Appeal of New Zealand Red Cross Incorporated (and by money from other sources); or
 - (l) for the first 12 months after any payment of a kind referred to in paragraph (k) is made, any amount of income derived from that payment; or
 - (m) for the first 12 months after the payment concerned is made, any payment made by or on behalf of the Crown to the person because the person is a victim; or
 - (n) for the first 12 months after any payment of a kind referred to in paragraph (m) is made, any amount of income derived by the person from that payment.
@@ -234,7 +246,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) in respect of the destruction of or any damage to any property caused by the Canterbury earthquake; or
 - (b) for or towards the costs of renting accommodation in place of residential premises destroyed or made uninhabitable by the Canterbury earthquake.
 
-(3C) In subclause (3B), **Canterbury earthquake** means the earthquake that occurred on 4 September 2010 in Canterbury, and includes all of its aftershocks.
+(3C) *\[Revoked\]*
 
 (4) Subclause (2) does not limit the generality of subclause (1); but subclauses (3) and (3B) override subclauses (1) and (2).
 
@@ -255,12 +267,13 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(j): amended, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(k): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(ka): inserted, on 16 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/320-social-security-temporary-additional-support-amendment-regulations-no-3-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2010 (SR 2010/320).
+- Regulation 8(3)(ka): amended, on 11 March 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
 - Regulation 8(3)(l): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3A): revoked, on 29 June 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3B): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
-- Regulation 8(3C): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(3C): revoked, on 11 March 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
 - Regulation 8(4): substituted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
 
 </details>
@@ -702,12 +715,14 @@ The programmes referred to in [clause 4(b)](#DLM363282) are—
 - (c) the Home Help Programme:
 - (d) the Social Rehabilitation Assistance Programme:
 - (e) the Special Transfer Allowance Programme 2000:
+- (ea) the Canterbury Earthquake TAA Programme (as defined in [regulation 4](#DLM362490)):
 - (f) the Temporary GST Assistance Programme:
 - (g) the Tax Transitional Supplement Programme.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5(e): substituted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/290-social-security-temporary-additional-support-amendment-regulations-no-2-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2010 (SR 2010/290).
+- Schedule 1 clause 5(ea): inserted, on 11 March 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the  Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Schedule 1 clause 5(f): substituted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/290-social-security-temporary-additional-support-amendment-regulations-no-2-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2010 (SR 2010/290).
 - Schedule 1 clause 5(g): added, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/290-social-security-temporary-additional-support-amendment-regulations-no-2-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2010 (SR 2010/290).
 
@@ -835,7 +850,10 @@ An item is acquired in accordance with this clause for the purposes of [clauses 
 
 For the purposes of [clause 3(a)](#DLM363283), a person’s **accommodation costs** are that person’s accommodation costs as defined in [regulation 4](#DLM362490) but—
 
-- (a) do not include any costs of residential care services in respect of which temporary additional support must not be granted under [section 61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; and
+- (a) do not include the following costs:
+  - (i) any costs of residential care services in respect of which temporary additional support must not be granted under [section 61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; and
+  - (ii) any Canterbury earthquake-related temporary accommodation costs (as defined in [regulation 4](#DLM362490)) of the person if he or she is eligible for, and he or she and any members of his or her family who usually reside with him or her are granted (or the chief executive has not yet declined to grant them), assistance under the Canterbury Earthquake TAA Programme (as so defined), even if those costs exceed the rate of, or are paid or incurred after the ending of, or are otherwise not met or not to be met by, assistance of that kind; and
+  - (iii) any Canterbury earthquake-related temporary accommodation costs (as defined in [regulation 4](#DLM362490)) of the person if he or she and any members of his or her family who usually reside with him or her are not granted assistance under the Canterbury Earthquake TAA Programme (as so defined) because he or she is not eligible for, or the chief executive has in his or her discretion declined to grant them, assistance of that kind; and
 - (b) include arrears except any that were incurred while the person or his or her spouse or partner was in receipt of—
   - (i) an accommodation benefit under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350); or
   - (ii) an accommodation supplement, a rent rebate allowance, or a tenure protection allowance under the Act; or
@@ -843,6 +861,7 @@ For the purposes of [clause 3(a)](#DLM363283), a person’s **accommodation cost
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 5(a): substituted, on 11 March 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the  Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Schedule 2 clause 5(b)(iii): amended, on 1 July 2006, by [section 5(2)(i)](../../../act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 </details>
@@ -965,7 +984,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 11 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 11 March 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1005,6 +1024,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Temporary Additional Support— Canterbury Earthquake TAA Programme) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) (SR 2011/42)
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) (SR 2011/41)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) (SR 2011/5)
 
