@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2011
+**Version as at:** 24 March 2011
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -600,6 +600,28 @@ The allocation factor for electricity used to determine—
 
 </details>
 
+<a id="DLM3618905"></a>
+
+#### 30 Production of reconstituted wood panels
+
+(1) The production of reconstituted wood panels is an eligible industrial activity.
+
+(2) The product produced by the production of reconstituted wood panels that must be used as the basis of allocation is the total tonnes of reconstituted wood panels that are—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the Schedule, production of reconstituted wood panels means the physical and chemical transformation of wood particles (for example, wood flakes, chips, shavings, sawdust, and strands) and adhesives (for example, resins), where—
+
+- (a) the output of the activity is reconstituted wood panels (for example, particleboard, fibreboard, strandboard, and triboard) with a density that exceeds 400 kg/m<sup>3</sup>; and
+- (b) the individual wood particles have no dimension that exceeds 100 mm.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: added, on 24 March 2011, by [regulation 4](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011 (SR 2011/55).
+
+</details>
+
 <a id="DLM3075143"></a>
 
 ## Schedule Prescribed emissions intensity and allocative baselines
@@ -630,10 +652,12 @@ The allocation factor for electricity used to determine—
 | Production of newsprint |  | High |  | Product A:<br>0.4911<br>Product B:<br>1.323 |
 | Production of packaging and industrial paper |  | High |  | Product A:<br>0.4558<br>Product B: <br>0.5100<br>Product C:<br>0.09337 |
 | Production of protein meal |  | Moderate |  | 0.9183 |
+| Production of reconstituted wood panels |  | Moderate |  | 0.2066 |
 | Production of tissue paper |  | Moderate |  | Product A:<br>1.197<br>Product B:<br>0.7646 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 24 March 2011, by [regulation 5](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584609) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011 (SR 2011/55).
 - Schedule: amended, on 1 January 2011, by [regulation 6(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 2 December 2010, by [regulation 6(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 23 September 2010, by [regulation 6](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
@@ -651,7 +675,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 17 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 24 March 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -691,6 +715,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584600) (SR 2011/55)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2011](../2011/48-climate-change-eligible-industrial-activities-amendment-regulations-2011.md#DLM3584500) (SR 2011/48)
 
