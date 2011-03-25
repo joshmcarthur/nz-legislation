@@ -10,9 +10,9 @@ gazetted: "2005-09-15"
 
 # Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/266/en/2005-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/266/en/2011-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2005
+**Version as at:** 25 March 2011
 
 Silvia Cartwright, Governor-General
 
@@ -132,11 +132,20 @@ To prescribe a nurse practitioner medicine, a nurse practitioner must have—
 
 #### 10 Prohibition on prescribing without meeting requirement
 
-(1) A nurse practitioner must not prescribe a nurse practitioner medicine if he or she fails to comply with a requirement in [regulation 6](#DLM350341), [7](#DLM350342), or [8](#DLM350343) relating to the medicine.
+(1) A nurse practitioner must not prescribe a nurse practitioner medicine unless he or she—
+
+- (a) complies with the requirements in [regulations 6](#DLM350341), [7](#DLM350342), and [8](#DLM350343); or
+- (b) prescribes that medicine under and in accordance with another enactment.
 
 (2) A person commits an offence if he or she contravenes or fails to comply with subclause (1).
 
 (3) The offence is punishable on summary conviction by a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): substituted, on 25 March 2011, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) of the Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011 (SR 2011/54).
+
+</details>
 
 <a id="DLM350346"></a>
 
@@ -1566,30 +1575,6 @@ Substances listed in this schedule are nurse practitioner medicines only if, and
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM350361"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 November 2005.
-
-They authorise nurse practitioners registered with the Nursing Council of New Zealand to prescribe certain prescription medicines if the nurse practitioners meet certain requirements relating to competence, qualifications, and training. The details of most of those requirements will be specified by the Council by notice in the *Gazette*.
-
-Nurse practitioners who do not meet those requirements—
-
-- must not prescribe prescription medicines; and
-- commit an offence if they do.
-
-These regulations also—
-
-- amend the [Medicines Regulations 1984](../1984/143-medicines-regulations-1984.md#DLM95667) so that they prohibit prescribing of prescription medicines by authorised nurse practitioners for use outside, or contrary to a condition stated in, their personal scopes of practice determined by the Council under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311); and
-- revoke and replace the Medicines (Designated Prescriber: Nurses Practising in Aged Care and Child Family Health) Regulations 2001; and
-- make consequential amendments to the [Medicines Regulations 1984](../1984/143-medicines-regulations-1984.md#DLM95667); and
-- continue, for a 3-year transitional period, and if those nurses meet specified requirements, existing designated prescriber nurses' authority under the revoked regulations to prescribe specified prescription medicines.
-
-Designated prescriber nurses are also authorised, in certain circumstances, to prescribe certain controlled drugs: *see* [section 8(2A)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Misuse of Drugs Act 1975 and [regulations 12A](../1977/37-misuse-of-drugs-regulations-1977.md#DLM55345) and [21(4B)](../1977/37-misuse-of-drugs-regulations-1977.md#DLM55366) of the Misuse of Drugs Regulations 1977. (Those regulations also regulate the issue by those nurses of prescriptions for the supply of controlled drugs.)
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 September 2005.
@@ -1598,9 +1583,9 @@ Date of notification in *Gazette*: 15 September 2005.
 
 ### 1 General
 
-This is a reprint of the Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 16 September 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 25 March 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1610,7 +1595,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1638,3 +1623,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011 (SR 2011/54): [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md)
