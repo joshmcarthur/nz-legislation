@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 29 March 2011
 
 **Assent:** 26 June 1975
 
@@ -874,9 +874,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 ### Part 1 Government departments
 
-Archives New Zealand
-
-Archives New Zealand (Te Rua Mahara o te Kawanatanga)
+Canterbury Earthquake Recovery Authority
 
 The Crown Law Office.
 
@@ -924,15 +922,11 @@ The Ministry of Maori Development.
 
 The Ministry of Pacific Island Affairs.
 
-The Ministry of Research, Science, and Technology.
-
 Ministry of Science and Innovation
 
 The Ministry of Transport.
 
 The Ministry of Women's Affairs.
-
-The National Library Department.
 
 The National Provident Fund Department.
 
@@ -954,6 +948,10 @@ The Treasury.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 29 March 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
+- Schedule 1 Part 1: amended, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Schedule 1 Part 1: amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Schedule 1 Part 1: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 1: amended, on 1 November 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) of the Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010 (SR 2010/246).
 - Schedule 1 Part 1: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894891) of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 - The Ministry of Agriculture: this item was inserted, as from 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -1128,8 +1126,6 @@ Energy Efficiency and Conservation Authority
 The Environmental Risk Management Authority
 
 Families Commission
-
-The Foundation for Research, Science, and Technology
 
 The Gambling Commission
 
@@ -1329,6 +1325,7 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 2: amended, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 - Schedule 1 Part 2: amended, on 9 November 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Schedule 1 Part 2: amended, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
@@ -1923,7 +1920,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 21 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 29 March 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1933,7 +1930,15 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) (SR 2011/66)
+
 New Zealand Productivity Commission Act 2010 (2010 No 136): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md)
+
+Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
+
+National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132):[section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
+
+Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md)
 
