@@ -10,9 +10,9 @@ gazetted: "2000-03-30"
 
 # Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/48/en/2010-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/48-fisheries-southern-blue-whiting-total-allowable-catch-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/48/en/2011-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2010
+**Version as at:** 31 March 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -67,14 +67,14 @@ The total allowable catch for each quota management area in respect of the speci
 | --- | --- | --- | --- | --- |
 | Southern blue whiting (*Micromesistius australis*) | SBW1 |  | SBW1 | 8 |
 | SBW6A |  | SBW6A | 1 640 |  |
-| SBW6B |  | SBW6B | 15 000 |  |
-| SBW6I |  | SBW6I | 23 460 |  |
+| SBW6B |  | SBW6B | 7 000 |  |
+| SBW6I |  | SBW6I | 30 000 |  |
 |  | SBW6R |  | SBW6R | 5 500 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5](../2010/55-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2010.md#DLM2821613) of the Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2010 (SR 2010/55).
-- Schedule: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5](../2009/57-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2009.md#DLM1915013) of the Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2009 (SR 2009/57).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(a)](../2011/68-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2011.md#DLM3613213) of the Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2011 (SR 2011/68).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(b)](../2011/68-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2011.md#DLM3613213) of the Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2011 (SR 2011/68).
 
 </details>
 
@@ -90,9 +90,9 @@ Date of notification in *Gazette*: 30 March 2000.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000. The reprint incorporates all the amendments to the notice as at 31 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000. The reprint incorporates all the amendments to the notice as at 31 March 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -102,7 +102,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -131,8 +131,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2010](../2010/55-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2010.md#DLM2821605) (SR 2010/55)
-
-[Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2009](../2009/57-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2009.md#DLM1915005) (SR 2009/57)
+[Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2011](../2011/68-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2011.md#DLM3613205) (SR 2011/68)
 
 Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment Notice 2003 (No F244) (*Gazette* 2003, p 841)
