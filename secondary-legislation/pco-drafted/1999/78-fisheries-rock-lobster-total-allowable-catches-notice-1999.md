@@ -10,9 +10,9 @@ gazetted: "1999-03-25"
 
 # Fisheries (Rock Lobster Total Allowable Catches) Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/78/en/2010-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/78/en/2011-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2010
+**Version as at:** 31 March 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -60,18 +60,18 @@ The Fisheries (Total Allowable Catches) Notice 1998 (SR 1998/38) is revoked.
 | --- | --- | --- | --- |
 | Spiny rock lobster | Bay of Plenty | CRA 2 | 452.583 |
 |  | Gisborne | CRA 3 | 293.000 |
-|  | Wellington/<br>Hawkes Bay | CRA 4 | 610.625 |
+|  | Wellington/<br>Hawkes Bay | CRA 4 | 661.900 |
 |  | Canterbury/<br>Marlborough | CRA 5 | 467.000 |
 |  | Chatham Islands | CRA 6 | 370.000 |
-|  | Otago | CRA 7 | 104.500 |
-|  | Southern | CRA 8 | 1 110.000 |
+|  | Otago | CRA 7 | 95.700 |
+|  | Southern | CRA 8 | 1 053.000 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5(a)](../2010/57-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2010.md#DLM2825713) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2010 (SR 2010/57).
-- Schedule: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5(b)](../2010/57-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2010.md#DLM2825713) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2010 (SR 2010/57).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(a)](../2011/69-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2011.md#DLM3619566) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2011 (SR 2011/69).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(b)](../2011/69-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2011.md#DLM3619566) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2011 (SR 2011/69).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(c)](../2011/69-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2011.md#DLM3619566) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2011 (SR 2011/69).
 - Schedule: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5(a)](../2009/44-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2009.md#DLM1881014) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2009 (SR 2009/44).
-- Schedule: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5(d)](../2009/44-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2009.md#DLM1881014) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2009 (SR 2009/44).
 
 </details>
 
@@ -87,9 +87,9 @@ Date of notification in *Gazette*: 25 March 1999.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Rock Lobster Total Allowable Catches) Notice 1999. The reprint incorporates all the amendments to the notice as at 31 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Rock Lobster Total Allowable Catches) Notice 1999. The reprint incorporates all the amendments to the notice as at 31 March 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -99,7 +99,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -128,6 +128,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2010](../2010/57-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2010.md#DLM2825705) (SR 2010/57)
+[Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2011](../2011/69-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2011.md#DLM3619558) (SR 2011/69)
 
 [Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2009](../2009/44-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2009.md#DLM1881006) (SR 2009/44)
