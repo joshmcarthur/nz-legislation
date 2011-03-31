@@ -10,9 +10,9 @@ gazetted: "2003-09-25"
 
 # Fisheries (Interim and Annual Deemed Values) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2011-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2010
+**Version as at:** 31 March 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -103,8 +103,8 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 <details><summary>Amendment history</summary>
 
 - Clause 6(a): substituted, on 30 September 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
-- Clause 6(a)(i): amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Clause 6(a)(i): amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Clause 6(a)(i): amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Clause 6(a)(i): amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
 - Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
@@ -258,15 +258,15 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | COC7C | 1.90 | 3.80 |
 | COC8 | 1.90 | 3.80 |
 | COC9 | 1.90 | 3.80 |
-| CRA1 | 75.00 | 100.00 |
-| CRA2 | 75.00 | 100.00 |
-| CRA3 | 75.00 | 100.00 |
-| CRA4 | 75.00 | 100.00 |
-| CRA5 | 75.00 | 100.00 |
-| CRA6 | 75.00 | 100.00 |
-| CRA7 | 75.00 | 100.00 |
-| CRA8 | 75.00 | 100.00 |
-| CRA9 | 75.00 | 100.00 |
+| CRA1 | 99.00 | 110.00 |
+| CRA2 | 99.00 | 110.00 |
+| CRA3 | 99.00 | 110.00 |
+| CRA4 | 99.00 | 110.00 |
+| CRA5 | 99.00 | 110.00 |
+| CRA6 | 99.00 | 110.00 |
+| CRA7 | 99.00 | 110.00 |
+| CRA8 | 99.00 | 110.00 |
+| CRA9 | 99.00 | 110.00 |
 | CRA10 | 40.00 | 80.00 |
 | ELE1 | 0.24 | 0.48 |
 | ELE2 | 0.84 | 1.67 |
@@ -458,7 +458,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | PAU6A | 30.00 | 60.00 |
 | PAU7 | 50.00 | 66.00 |
 | PAU10 | 50.00 | 66.00 |
-| PHC1 | 75.00 | 100.00 |
+| PHC1 | 99.00 | 110.00 |
 | PIL1 | 0.30 | 0.60 |
 | PIL2 | 0.30 | 0.60 |
 | PIL3 | 0.30 | 0.60 |
@@ -716,9 +716,10 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1: amended, on 31 March 2010 (applies on and from the fishing year commencing on 1 April 2010), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
+- Schedule 1: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/71-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2011.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2011 (SR 2011/71).
+- Schedule 1: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
 - Schedule 1: amended, on 30 September 2009, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Schedule 1: amended, on 17 October 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/387-fisheries-interim-and-annual-deemed-values-amendment-notice-no-4-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 4) 2008 (SR 2008/387).
 - Schedule 1: amended, on 30 September 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/339-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2008 (SR 2008/339).
@@ -872,13 +873,13 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1A: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1A: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1A: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 7(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1A: amended, on 30 September 2010 (applies on and from the fishing year commencing on 1 October 2010), by [clause 7(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
-- Schedule 1A: amended, on 31 March 2010 (applies on and from the fishing year commencing on 1 April 2010), by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
-- Schedule 1A: amended, on 31 March 2010 (applies on and from the fishing year commencing on 1 April 2010), by [clause 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
+- Schedule 1A: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1A: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1A: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1A: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 7(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1A: amended, on 30 September 2010 (applying on and from the fishing year commencing on 1 October 2010), by [clause 7(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010 (SR 2010/342).
+- Schedule 1A: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
+- Schedule 1A: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010 (SR 2010/53).
 - Schedule 1A: amended, on 30 September 2009, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Schedule 1A: amended, on 31 March 2009, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/55-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2009.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2009 (SR 2009/55).
 - Schedule 1A: amended, on 30 September 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/339-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2008 (SR 2008/339).
@@ -932,7 +933,7 @@ Date of notification in *Gazette*: 25 September 2003.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. The reprint incorporates all the amendments to the notice as at 30 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. The reprint incorporates all the amendments to the notice as at 31 March 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -973,9 +974,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/71-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2011.md) (SR 2011/71)
+
 [Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/342-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) (SR 2010/342)
 
-[Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) (2010/53)
+[Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/60-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2010.md) (SR 2010/53)
 
 [Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) (SR 2009/276)
 
