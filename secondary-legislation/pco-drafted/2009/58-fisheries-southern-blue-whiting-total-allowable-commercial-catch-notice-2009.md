@@ -10,9 +10,9 @@ gazetted: "2009-03-26"
 
 # Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/58/en/2010-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/58-fisheries-southern-blue-whiting-total-allowable-commercial-catch-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/58/en/2011-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2010
+**Version as at:** 31 March 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -65,12 +65,14 @@ The total allowable commercial catch for the quota management area in respect of
 
 | **Species** | **Quota management area** | **Fishstock code** | **Total allowable commercial catch (greenweight tonnes)** |
 | --- | --- | --- | --- |
-| Southern blue whiting (*Micromesistius australis*) | SBW6B | SBW6B | 14 700 |
-|  | SBW6I | SBW6I | 23 000 |
+| Southern blue whiting (*Micromesistius australis*) | SBW6B | SBW6B | 6 860 |
+|  | SBW6I | SBW6I | 29 400 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 31 March 2010 (applies on and from the fishing year commencing on 1 April 2010), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/56-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/56).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/67-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2011 (SR 2011/67).
+- Schedule: amended, on 31 March 2011 (applying on and from the fishing year commencing on 1 April 2011), by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/67-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2011 (SR 2011/67).
+- Schedule: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/56-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/56).
 
 </details>
 
@@ -86,9 +88,9 @@ Date of notification in *Gazette*: 26 March 2009.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Notice 2009. The reprint incorporates all the amendments to the notice as at 31 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Notice 2009. The reprint incorporates all the amendments to the notice as at 31 March 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -98,7 +100,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -126,5 +128,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2011 (SR 2011/67): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/67-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md)
 
 [Fisheries (Southern Blue Whiting Total Allowable Commercial Catch) Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/56-fisheries-southern-blue-whiting-total-allowable-commercial-catch-amendment.md) (SR 2010/56)
