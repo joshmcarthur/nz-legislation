@@ -10,9 +10,9 @@ gazetted: "2007-08-02"
 
 # Commodity Levies (Mussel, Oyster, and Salmon) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/212/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/212/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 1 April 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Commodity Levies (Mussel, Oyster, and Salmon) Order 2007 is administered by the Ministry of Fisheries.
+This order is administered by the Ministry of Fisheries.
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -61,6 +61,8 @@ In this order, unless the context otherwise requires,—
 **aquaculture industry** means aquaculture activities concerned with the farming of mussels, oysters, or salmon
 
 **company** means the industry organisation that, on the commencement of this order, is registered as New Zealand Aquaculture Limited and trades as Aquaculture New Zealand
+
+**customary marine title** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **declared port price** means the price determined for each species under [clause 8(2)](#DLM444237)
 
@@ -105,6 +107,12 @@ In this order, unless the context otherwise requires,—
 
 - (a) means fish of the species *Oncorhynchus tshawytscha* (chinook or quinnat salmon); but
 - (b) does not include salmon fingerlings that are harvested, whether or not on-sold, for the purpose of transferring them in their live state to another fish farm or location.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **customary marine title**: inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 ### Levy imposed
 
@@ -262,11 +270,17 @@ The company must spend the levy money for the purposes of developing and managin
 - (f) developing and maintaining 1 or more codes of practice; and
 - (g) protection of property rights, including by making submissions in relation to—
   - (i) regional coastal plans and coastal tendering processes under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and
-  - (ii) foreshore and seabed claims under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md); and
+  - (ii) claims made under [section 94](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213429) of the Marine and Coastal Area (Takutai Moana) Act 2011 for recognition of a protected customary right or customary marine title; and
   - (iii) applications or claims under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) relating to a part of the seabed that is the subject of an application for a coastal permit for aquaculture activities or to exploration or mining of the seabed in an area where aquaculture activities are permitted; and
 - (h) administering the company's approved annual activities and legal responsibilities, including the collection and management of levies; and
 - (i) quality assurance and water quality; and
 - (j) environmental risk management and biosecurity.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(g)(ii): substituted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 ### Record-keeping and information requirements
 
@@ -469,18 +483,6 @@ Each party to a dispute must pay its own costs in relation to a mediation entere
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1304400"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on 1 September 2007. It replaces the Commodity Levies (Green-lipped Mussels) Order 2001, which, but for the revocation, would have expired at the close of 16 September 2007. However, levies imposed under that order up to and including 31 August 2007 continue to be payable.
-
-This order imposes a levy on certain farmed species, namely the specified species of mussels, oysters, and salmon that are farmed, harvested, and sold in the course of an aquaculture activity, whether sold to a licensed fish receiver or otherwise sold by the fish farmer. The levy is payable to New Zealand Aquaculture Limited.
-
-By virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990, the order expires 6 years after it is made, unless it is revoked or extended before then.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 August 2007.
@@ -489,9 +491,9 @@ Date of notification in *Gazette*: 2 August 2007.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Mussel, Oyster, and Salmon) Order 2007. The reprint incorporates all the amendments to the Commodity Levies (Mussel, Oyster, and Salmon) Order 2007 as at 2 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Mussel, Oyster, and Salmon) Order 2007. The reprint incorporates all the amendments to the order as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -501,7 +503,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -529,3 +531,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
