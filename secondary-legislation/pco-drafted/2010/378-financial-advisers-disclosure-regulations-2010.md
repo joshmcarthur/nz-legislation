@@ -10,7 +10,9 @@ gazetted: "2010-10-28"
 
 # Financial Advisers (Disclosure) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/378/en/2010-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/378/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2011
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 26th day of October 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [sections 23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting the Securities Commission, makes the following regulations.
 
@@ -142,6 +150,59 @@ These regulations come into force on 1 July 2011.
 - (b) be prominently identified, with a clear heading that includes the term “disclosure statement”; and
 - (c) be printed in a font and font size that are easily readable by most people; and
 - (d) set out the prescribed information clearly, concisely, and in a manner likely to bring the information to the attention of the client.
+
+<a id="DLM3664000"></a>
+
+#### 9 Exemptions for personalised service provided over telephone or by video conference in respect of category 2 product
+
+(1) A financial adviser is, in respect of a personalised service provided to a retail client over the telephone or by video conference in respect of a category 2 product, exempt from the application of—
+
+- (a) [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (requirement to disclose prescribed information); and
+- (b) [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (requirement to provide new disclosure statement); and
+- (c) [regulations 4 to 6](#DLM3306723), or [regulation 7](#DLM3306731), as the case may be.
+
+(2) A QFE and a member of a QFE group acting through a QFE adviser is, in respect of a personalised service provided to a retail client over the telephone or by video conference by a QFE adviser in respect of a category 2 product, exempt from the application of—
+
+- (a) [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (requirement to ensure disclosure of prescribed information); and
+- (b) [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (requirement to provide new disclosure statement); and
+- (c) [regulation 8](#DLM3306766).
+
+(3) Subclauses (1) and (2) are subject to [regulation 10](#DLM3664001).
+
+(4) To avoid doubt, nothing in this regulation or in [regulation 10](#DLM3664001) prevents an adviser from choosing to comply with [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) or [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, as the case may be, and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: added, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) of the Financial Advisers (Disclosure) Amendment Regulations 2011 (SR 2011/51).
+
+</details>
+
+<a id="DLM3664001"></a>
+
+#### 10 Conditions of exemptions in regulation 9
+
+(1) The exemptions in [regulation 9](#DLM3664000) are subject to the condition that, before providing the personalised service to the retail client, the adviser, the QFE, or the member of the QFE group (as the case may be) has ensured that the following information has been orally disclosed to that client:
+
+- (a) that the adviser is a registered financial adviser, an authorised financial adviser, or a QFE adviser, as the case may be; and
+- (b) that the adviser or the adviser's employer or principal belongs to an approved dispute resolution scheme or the reserve scheme, as the case may be; and
+- (c) the name of that scheme; and
+- (d) any other oral disclosure that the Commission requires to be made, in relation to a personalised service provided over the telephone or by video conference in respect of a category 2 product, under terms and conditions imposed under—
+  - (i) [section 23(2)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (in the case of an authorised financial adviser); or
+  - (ii) [section 25(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (in the case of a QFE); and
+- (e) that the adviser will, if requested by the client, provide the client with full disclosure, in accordance with the Act and these regulations.
+
+(2) The exemptions in [regulation 9](#DLM3664000) are subject to the condition that if a client requests full disclosure, as provided for in subclause (1)(e),—
+
+- (a) the adviser must comply with that request (whether the request is made before, during, or at any time after the provision of the personalised service); and
+- (b) the exemptions from the application of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (in [regulation 9(1)(b) and (2)(b)](#DLM3664000)) do not apply.
+
+(3) For the purposes of this regulation, oral disclosure may be made directly by the adviser, or by way of a pre-recorded message or other electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: added, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) of the Financial Advisers (Disclosure) Amendment Regulations 2011 (SR 2011/51).
+
+</details>
 
 <a id="DLM3306707"></a>
 
@@ -408,53 +469,53 @@ You need not set out the disclosure statement in the same format as in this pres
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3306774"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2011, prescribe, for the purposes of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (the **Act**), information that authorised financial advisers, QFEs, and other financial advisers who provide a personalised service to a retail client must disclose to those clients. The regulations also specify the form in which disclosure must be made.
-
-For authorised financial advisers, disclosure occurs in 2 processes, as follows:
-
-- the adviser must provide the client with the primary disclosure information (the information required to complete the form set out in Schedule 1), all of which must be disclosed at the same time in a single document (although there is a limited exception if, due to circumstances beyond the adviser's control, it is not practicable for the adviser to comply). The document containing the primary disclosure information is known as the primary disclosure statement, which is the completed form set out in [Schedule 1](#DLM3306707), and which includes a declaration signed by the adviser. The primary disclosure statement includes the fundamental information that a client might require in making a decision on whether or not to use the services of the adviser. The information that must be included in the primary disclosure statement is—
-  - the name and contact details of the adviser; and
-  - the date on which the statement was prepared; and
-  - the services that the adviser is authorised to provide; and
-  - how the adviser gets paid for the services; and
-  - any adverse finding against the adviser in the last 5 years, including any bankruptcies, admissions to the no asset procedure under [Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM387545) of the Insolvency Act 2006, disciplinary proceeding, and criminal convictions; and
-  - what the client may do if the client has a problem, concern, or complaint about the adviser's service (including recourse to the adviser's internal complaints procedure (if any) and the relevant dispute resolution scheme of which the adviser, or the adviser's employer or principal, is a member); and
-  - how the adviser is regulated by the Government:
-- the remainder of the disclosure information (the secondary disclosure information) must be disclosed to the client in 1 or more secondary disclosure statements. The secondary disclosure information is prescribed in [Schedule 2](#DLM3306709). In summary, the secondary disclosure information comprises information about the types of financial adviser services to be provided, any limitations on those services, the fees payable by the client, any material conflicts of interest, remuneration, and any matters that the adviser is required to disclose in accordance with the adviser's terms and conditions (if any) of authorisation. Although no form of disclosure is specified for secondary disclosure statements, each statement must, in addition to containing 1 or more of the matters listed in Schedule 2, meet the following requirements:
-  - it must contain the information required by [section 24(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and (c) of the Act (when the statement was prepared and the adviser's name and contact details); and
-  - it must have a clear heading, including the term “disclosure statement”; and
-  - it must be printed in a font and font size that are easily readable by most people; and
-  - it must set out the information clearly and concisely and in a manner likely to bring the information to the attention of the client.
-
-Financial advisers (advisers who are not authorised financial advisers or QFEs) must provide the client with the disclosure information (the information required to complete the form set out in [Schedule 3](#DLM3306717)), all of which must be disclosed at the same time in a single document. The document containing the disclosure information is known as the disclosure statement, which is the completed form set out in Schedule 3, and which includes a declaration signed by the adviser. The information that must be included in the disclosure statement is—
-
-- the name and contact details of the adviser; and
-- the date on which the statement was prepared; and
-- the advice that the adviser may provide; and
-- what the client may do if the client has a problem, concern, or complaint about the adviser's service (including recourse to the adviser's internal complaints procedure (if any) and the relevant dispute resolution scheme of which the adviser, or the adviser's employer or principal, is a member); and
-- how the adviser is regulated by the Government.
-
-For QFEs, the required disclosure comprises the QFEs contact details, information about its internal and external complaints schemes, any services provided other than as a QFE, and every matter that the QFE is required to disclose in accordance with its terms and conditions of grant of QFE status.
-
-Unless a QFE's client requests disclosure in writing, the QFE may provide disclosure by any means that is consistent with [section 3(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, these regulations, and the QFE's terms and conditions. If a QFE's client makes a request to receive disclosure in writing, the QFE must provide the client with a disclosure statement that meets the following requirements:
-
-- it must specify when the statement was prepared; and
-- it must have a clear heading, including the term “disclosure statement”; and
-- it must be printed in a font and font size that are easily readable by most people; and
-- it must set out the disclosure information clearly and concisely and in a manner likely to bring the information to the attention of the client.
-
-In all cases, further obligations are imposed on advisers and QFEs by the Act. In particular, disclosure must be made before the advice is provided or, if that is not practicable, as soon as practicable after the service is provided ([section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) imposes that obligation on financial advisers other than QFEs, and [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) imposes a corresponding obligation on QFEs). This means, for example, that an adviser or QFE providing telephone advice to a client could comply with the disclosure requirements by providing written disclosure as soon as practicable after the service was provided or, in the case of a QFE (unless the client requests written disclosure), by providing the required disclosure verbally, over the telephone. In the case of the primary and secondary disclosure information that is required to be provided by authorised financial advisers, the adviser must comply with section 22(1): that is, the adviser must disclose the prescribed information (both primary and secondary) before providing the service unless it impractical to do so, in which case the information must be provided as soon as practicable after providing the service. In the majority of cases, it is likely that all the prescribed information will be provided at the same time.
-
-A financial adviser must, in accordance with [section 24(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), either provide disclosure statements to the client or deliver or send the statements to the client at the client's last known address or an address (including an electronic address) specified by the client for that purpose. In addition, authorised financial advisers and QFEs must comply with any terms and conditions imposed on them by the Commission under the Act.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 October 2010.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers (Disclosure) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Advisers (Disclosure) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) (SR 2011/51)
