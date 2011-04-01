@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 22 July 1991
 
@@ -53,9 +53,9 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 **abatement notice** means a notice served under [section 322](#DLM238562)
 
-**access rights** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
-
 **access strip** means a strip of land created by the registration of an easement in accordance with [section 237B](#DLM237280) for the purpose of allowing public access to or along any river, or lake, or the coast, or to any esplanade reserve, esplanade strip, other reserve, or land owned by the local authority or by the Crown (but excluding all land held for a public work except land held, administered, or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and the Acts named in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act)
+
+**accommodated activity** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **accredited** means to hold a qualification approved and notified under [section 39A](#DLM233070)
 
@@ -73,6 +73,8 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 - (a) any agent in New Zealand of the owner of the ship; or
 - (b) any agent of the ship
+
+**agreement** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by reactions of the air against the surface of the earth
 
@@ -129,8 +131,6 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 **biological diversity** means the variability among living organisms, and the ecological complexes of which they are a part, including diversity within species, between species, and of ecosystems
 
-**board**, in relation to a foreshore and seabed reserve, has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
-
 **certificate of compliance** means a certificate granted by a consent authority or the Environmental Protection Authority under [section 139](#DLM235278)
 
 **change** has the meaning given in [section 43AA](#DLM2412743)
@@ -152,6 +152,8 @@ An Act to restate and reform the law relating to the use of land, air, and water
 - (b) seawater in estuaries, fiords, inlets, harbours, or embayments
 
 **commercial fishing** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
+
+**common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **company lease** means a lease or licence or other right of occupation of any building or part of any building on, or to be erected on, any land—
 
@@ -191,7 +193,11 @@ and includes a licence within the meaning of section 121A of the Land Transfer A
 
 **Crown organisation** has the same meaning as in [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
-**customary rights order** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
+**customary marine title area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title order** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **designation** has the meaning set out in [section 166](#DLM236206)
 
@@ -266,8 +272,6 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 **foreshore** means any land covered and uncovered by the flow and ebb of the tide at mean spring tides and, in relation to any such land that forms part of the bed of a river, does not include any area that is not part of the coastal marine area
 
-**foreshore and seabed reserve** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
-
 **fresh water** means all water except coastal water and geothermal water
 
 **geothermal energy** means energy derived or derivable from and produced within the earth by natural heat phenomena; and includes all geothermal water
@@ -300,8 +304,6 @@ but does not include the disposal of waste or other matter incidental to, or der
   - (ii) archaeological sites; and
   - (iii) sites of significance to Māori, including wāhi tapu; and
   - (iv) surroundings associated with the natural and physical resources
-
-**holder**, in relation to a customary rights order, has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
 
 **incineration**, in relation to waste or other matter, means its deliberate combustion for the purpose of its thermal destruction; and **to incinerate** and **incinerated** have corresponding meanings
 
@@ -374,7 +376,7 @@ but does not include any production land
 
 **mana whenua** means customary authority exercised by an iwi or hapu in an identified area
 
-**management plan**, in relation to a foreshore and seabed reserve, has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
+**marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **marine incineration facility** has the same meaning as in [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352) of the Maritime Transport Act 1994
 
@@ -454,6 +456,8 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **plan** has the meaning given in [section 43AA](#DLM2412743)
 
+**planning document** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **policy statement** has the meaning given in [section 43AA](#DLM2412743)
 
 **prescribed** means prescribed by regulations made under this Act
@@ -479,6 +483,14 @@ and **production** has a corresponding meaning
 
 **prospecting** has the same meaning as in the [Crown Minerals Act 1991](70-crown-minerals-act-1991.md#DLM242535)
 
+**protected customary right** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**protected customary rights area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**protected customary rights group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**protected customary rights order** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **public authority**,—
 
 - (a) in [section 33](#DLM232593), has the meaning given to it by [section 33(2)](#DLM232593); and
@@ -486,8 +498,6 @@ and **production** has a corresponding meaning
   - (i) a local authority; and
   - (ii) a statutory body; and
   - (iii) the Crown
-
-**public foreshore and seabed** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
 
 **public notice**—
 
@@ -497,8 +507,6 @@ and **production** has a corresponding meaning
 **public work** has the same meaning as in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and includes any existing or proposed public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and any national park purposes under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
 **raft** means any moored floating platform which is not self-propelled; and includes platforms that provide buoyancy support for the surfaces on which fish or marine vegetation are cultivated or for any cage or other device used to contain or restrain fish or marine vegetation; but does not include booms situated on lakes subject to artificial control which have been installed to ensure the safe operation of electricity generating facilities
-
-**recognised customary activity** is an activity, use, or practice carried on, exercised, or followed under a customary rights order
 
 **region**, in relation to a regional council, means the region of the regional council as determined in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -530,6 +538,8 @@ and **production** has a corresponding meaning
 **restricted discretionary activity** means an activity described in [section 87A(3)](#DLM2414711)
 
 **river** means a continually or intermittently flowing body of fresh water; and includes a stream and modified watercourse; but does not include any artificial watercourse (including an irrigation canal, water supply race, canal for the supply of water for electricity power generation, and farm drainage canal)
+
+**RMA permission right** means the right provided for a customary marine title group by [sections 66](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213382) and [68](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213386) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a motorway as defined in section 2(1) of the Government Roading Powers Act 1989
 
@@ -630,12 +640,14 @@ and **production** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **access rights**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **access rights**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **access strip**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **accommodated activity**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **accredited**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **adverse effects assessment**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 2(1) **adverse effects report**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 2(1) **agent** or **agent of the ship**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 2(1) **agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **aircraft**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **airport**: inserted, on 7 July 1993, by [section 2(1)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **amendment**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -646,13 +658,14 @@ and **production** has a corresponding meaning
 - Section 2(1) **bed**: substituted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **benefits and costs**: inserted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **biological diversity**: inserted, on 1 August 2003, by [section 3(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 2(1) **board**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **board**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **board of inquiry**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **certificate of compliance**: amended, on 1 October 2009, by [section 4(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **change**: substituted, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **climate change**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **coastal marine area**: amended, on 7 July 1993, by [section 2(6)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **commercial fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **company lease**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2(1) **consent authority**: substituted, on 7 July 1993, by [section 2(7)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **consent authority**: amended, on 1 October 2009, by [section 4(7)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -663,7 +676,10 @@ and **production** has a corresponding meaning
 - Section 2(1) **controlled activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **costs and benefits**: repealed, on 7 July 1993, by [section 2(9)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **Crown organisation**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **customary rights order**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary marine title order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary rights order**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **declaration**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **determination**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **Director of Maritime New Zealand** or **Director**: substituted, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -683,14 +699,14 @@ and **production** has a corresponding meaning
 - Section 2(1) **fish**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fisheries resources**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **foreshore and seabed reserve**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **foreshore and seabed reserve**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **Government road**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **greenhouse gas**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **harmful substance**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **harvestable spat**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **hazardous substance**: inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 2(1) **historic heritage**: inserted, on 1 August 2003, by [section 3(7)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 2(1) **holder**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **holder**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **incineration**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **industrial or trade premises**: amended, on 17 December 1997, by [section 2(3)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **infrastructure**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -700,7 +716,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **kaitiakitanga**: substituted, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **land**: substituted, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **management plan**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **management plan**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine farming**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **marine incineration facility**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **Maritime New Zealand**: substituted, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -722,6 +739,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **permitted activity**: substituted, on 1 August 2003, by [section 3(9)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **permitted activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **plan**: substituted, on 1 October 2009, by [section 4(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **planning document**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **Planning Tribunal** and **Tribunal**: repealed, on 17 December 1997, by [section 2(6)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **policy statement**: substituted, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **production land** paragraph (b): amended, on 17 December 1997, by [section 2(7)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -730,11 +748,15 @@ and **production** has a corresponding meaning
 - Section 2(1) **proposed plan**: substituted, on 1 October 2009, by [section 4(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **proposed policy statement**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **prospecting**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 2(1) **protected customary right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **protected customary rights area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **protected customary rights group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **protected customary rights order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public authority**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 2(1) **public foreshore and seabed**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public notice**: substituted, on 1 October 2009, by [section 4(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **raft**: inserted, on 7 July 1993, by [section 2(15)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 2(1) **recognised customary activity**: inserted, on 25 November 2004, by [section 3(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 2(1) **recognised customary activity**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **regional coastal plan**: substituted, on 1 October 2009, by [section 4(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **regional council**: substituted, on 25 November 2004, by [section 3(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320717) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
@@ -748,6 +770,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **restricted discretionary activity**: inserted, on 1 August 2003, by [section 3(13)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **restricted discretionary activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **river**: substituted, on 7 July 1993, by [section 2(16)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 2(1) **RMA permission right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **road**: amended, on 7 July 1993, by [section 2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **rule**: substituted, on 1 October 2009, by [section 4(22)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -788,11 +811,9 @@ and **production** has a corresponding meaning
 
 (2) In this Act, unless the context requires another meaning,—
 
-**affected order holder** means the holder of a customary rights order who, under [section 95F](#DLM2416414), is decided to be an affected order holder in relation to the application or matter
-
 **affected person** means a person who, under [section 95E](#DLM2416413), is decided to be an affected person in relation to the application or matter
 
-**limited notification** means serving notice of the application or matter on any affected person or affected order holder within the time limit specified by [section 95](#DLM234326)
+**limited notification** means serving notice of the application or matter on any affected person  within the time limit specified by [section 95](#DLM234326)
 
 **notification** means public notification or limited notification of the application or matter
 
@@ -804,6 +825,8 @@ and **production** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2AA: inserted, on 1 October 2009, by [section 5](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285913) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2AA(2) **affected order holder**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2AA(2) **limited notification**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -981,12 +1004,12 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (d) the maintenance and enhancement of public access to and along the coastal marine area, lakes, and rivers:
 - (e) the relationship of Maori and their culture and traditions with their ancestral lands, water, sites, waahi tapu, and other taonga:
 - (f) the protection of historic heritage from inappropriate subdivision, use, and development:
-- (g) the protection of recognised customary activities.
+- (g) the protection of protected customary rights.
 
 <details><summary>Amendment history</summary>
 
 - Section 6(f): added, on 1 August 2003, by [section 4](../2003/23-resource-management-amendment-act-2003.md#DLM195930) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 6(g): added, on 17 January 2005, by [section 4](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320740) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 6(g): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1215,12 +1238,10 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 unless expressly allowed by a national environmental standard, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
 
-(2) No person may, in relation to land of the Crown in the coastal marine area, or land in the coastal marine area vested in the regional council,—
+(2) No person may, unless expressly allowed by a national environmental standard, a rule in a regional coastal plan or in any proposed regional coastal plan for the same region, or a resource consent,—
 
-- (a) occupy any part of the coastal marine area; or
-- (b) remove any sand, shingle, shell, or other natural material from the land—
-
-unless expressly allowed by a national environmental standard, a rule in a regional coastal plan as well as a rule in a proposed regional coastal plan for the same region (if there is one), or a resource consent.
+- (a) occupy any part of the common marine and coastal area; or
+- (b) remove any sand, shingle, shell, or other natural material from that area.
 
 (3) Without limiting subsection (1), no person may carry out any activity—
 
@@ -1245,9 +1266,7 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 - Section 12(1): amended, on 7 July 1993, by [section 10(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 12(1)(f): amended, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 12(1)(g): added, on 1 August 2003, by [section 6](../2003/23-resource-management-amendment-act-2003.md#DLM195933) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 12(2): substituted, on 7 July 1993, by [section 10(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303309) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 12(2): amended, on 1 October 2009, by [section 12(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 12(2)(a): substituted, on 17 December 1997, by [section 4(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 12(2): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 12(3): amended, on 1 October 2009, by [section 12(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218494) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 12(3): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 12(4): amended, on 17 December 1997, by [section 4(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421703) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -1267,8 +1286,8 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 
 (1) No person may occupy a coastal marine area for the purpose of an aquaculture activity—
 
-- (a) except in an aquaculture management area in a regional coastal plan; and
-- (b) if the coastal marine area is vested in the Crown or a regional council, unless expressly authorised by a coastal permit.
+- (a) except in an aquaculture management area provided for in a regional coastal plan; or
+- (b) if that part of the coastal marine area is in the common marine and coastal area, unless expressly authorised by a coastal permit.
 
 (1A) No person may apply for a coastal permit to occupy a coastal marine area for the purpose of an aquaculture activity except in an aquaculture management area in a regional coastal plan.
 
@@ -1283,6 +1302,7 @@ in a manner that contravenes a national environmental standard, a rule in a regi
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 1 January 2005, by [section 6](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323917) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 12A(1): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 12A(1A): inserted, on 28 September 2008, by [section 5(1)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
 - Section 12A(3): repealed, on 28 September 2008, by [section 5(2)](../2008/95-resource-management-amendment-act-2008.md#DLM1629420) of the Resource Management Amendment Act 2008 (2008 No 95).
 
@@ -1543,7 +1563,7 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 17 January 2005, by [section 5](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320741) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Heading: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1551,41 +1571,25 @@ unless the dumping or incineration is expressly allowed by a resource consent.
 
 #### 17A Recognised customary activity may be exercised in accordance with any controls
 
-(1) A recognised customary activity may be carried out despite—
-
-- (a) [sections 9 to 17](#DLM231918); or
-- (b) a rule in a plan or a proposed plan.
-
-(2) Subsection (1) applies to a recognised customary activity only if that activity is carried out—
-
-- (a) in accordance with any controls imposed by the Minister of Conservation under [Schedule 12](#DLM242515); and
-- (b) by any member of the whānau, hapū, or iwi or of the group, as the case may be, entitled to do so under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; or
-- (c) by a person authorised by the holder of the customary rights order to carry out the activity under [section 53(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 77(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 17A: inserted, on 17 January 2005, by [section 5](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320741) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 17A: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM232510"></a>
 
 #### 17B Adverse effects assessment
 
-(1) For the purposes of any controls that may be imposed on a recognised customary activity under [Part 1](#DLM242519) of Schedule 12, a regional council must, if directed by the Minister of Conservation at any time, and may of its own initiative in the circumstances set out in [clause 6(2)](#DLM242002) of Schedule 12,—
-
-- (a) carry out an adverse effects assessment of the effects on the environment of a recognised customary activity in its region; and
-- (b) complete, and give to the Minister an adverse effects report based on that assessment.
-
-(2) [Part 2](#DLM242524) of Schedule 12 applies to the assessment carried out and to the report prepared under this section.
-
-(3) In this section, **regional council** includes the Chatham Islands Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 17B: inserted, on 17 January 2005, by [section 5](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320741) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 17B: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 ### Emergencies
 
@@ -1885,15 +1889,15 @@ The Minister of Conservation shall have the following functions under this Act:
 - (a) the preparation and recommendation of New Zealand coastal policy statements under [section 57](#DLM233379):
 - (b) the approval of regional coastal plans in accordance with [Schedule 1](#DLM240686):
 - (c) *\[Repealed\]*
-- (d) the monitoring of the effect and implementation of New Zealand coastal policy statements and coastal permits for restricted coastal activities:
-- (e) carrying out his or her functions under [Schedule 12](#DLM242515).
+- (d) the monitoring of the effect and implementation of New Zealand coastal policy statements and coastal permits for restricted coastal activities.
+- (e) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 28(c): repealed, on 1 October 2009, by [section 25(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 28(d): substituted, on 7 July 1993, by [section 19(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303322) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 28(d): amended, on 1 October 2009, by [section 25(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218509) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 28(e): substituted, on 17 January 2005, by [section 6](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320746) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 28(e): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1905,7 +1909,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 - (a) a coastal permit relating to its region; or
 - (b) its regional coastal plan; or
-- (c) the exercise of a recognised customary activity in its region.
+- (c) the exercise of a protected customary right in its region.
 
 (2) The Minister of Conservation must request the required information by giving a written and dated notice to the regional council.
 
@@ -1919,6 +1923,7 @@ The Minister of Conservation shall have the following functions under this Act:
 <details><summary>Amendment history</summary>
 
 - Section 28A: substituted, on 1 October 2009, by [section 26](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285926) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 28A(1)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1949,7 +1954,7 @@ The Minister of Conservation shall have the following functions under this Act:
 - (m) recommending the appointment of an Environment Commissioner or Deputy Environment Commissioner under [section 254](#DLM237669):
 - (n) recommending the making of regulations under [section 360](#DLM239372):
 - (o) approving a regional coastal plan under [clause 19](#DLM241501) of Schedule 1:
-- (p) making a decision on any controls to be imposed on a recognised customary activity under [Schedule 12](#DLM242515):
+- (p) *\[Repealed\]*
 - (q) this power of delegation.
 
 (2) A chief executive may, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, subdelegate any function, power, or duty delegated to him or her by a Minister under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act.
@@ -1987,7 +1992,7 @@ The Minister of Conservation shall have the following functions under this Act:
 - Section 29(1)(m): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(n): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(o): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 29(1)(p): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(1)(p): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 29(1)(q): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(5): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -2014,7 +2019,7 @@ The Minister of Conservation shall have the following functions under this Act:
 - (ca) the investigation of land for the purposes of identifying and monitoring contaminated land:
 - (d) in respect of any coastal marine area in the region, the control (in conjunction with the Minister of Conservation) of—
   - (i) land and associated natural and physical resources:
-  - (ii) the occupation of space on land of the Crown or land vested in the regional council, that is foreshore or seabed, and the extraction of sand, shingle, shell, or other natural material from that land:
+  - (ii) the occupation of space in, and the extraction of sand, shingle, shell, or other natural material from, the coastal marine area, to the extent that it is within the common marine and coastal area:
   - (iii) the taking, use, damming, and diversion of water:
   - (iv) discharges of contaminants into or onto land, air, or water and discharges of water into water:
   - (iva) the dumping and incineration of waste or other matter and the dumping of ships, aircraft, and offshore installations:
@@ -2066,7 +2071,7 @@ The Minister of Conservation shall have the following functions under this Act:
 - Section 30 heading: amended, on 20 August 1998, by [section 9](../1994/105-resource-management-amendment-act-1994.md#DLM341408) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 30(1)(c)(iiia): inserted, on 1 August 2003, by [section 9(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195940) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 30(1)(ca): inserted, on 10 August 2005, by [section 11(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 30(1)(d)(ii): substituted, on 7 July 1993, by [section 21(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303324) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 30(1)(d)(ii): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 30(1)(d)(iva): inserted, on 20 August 1998, by [section 9](../1994/105-resource-management-amendment-act-1994.md#DLM341408) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 30(1)(fa): inserted, on 10 August 2005, by [section 11(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 30(1)(fb): inserted, on 10 August 2005, by [section 11(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359935) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -2196,7 +2201,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 - (a) a local authority; and
 - (b) an iwi authority; and
-- (c) a board of a foreshore and seabed reserve; and
+- (c) *\[Blank\]*
 - (d) a government department; and
 - (e) a statutory authority; and
 - (f) a joint committee set up for the purposes of section 80; and
@@ -2227,6 +2232,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 - Section 33(1): substituted, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(2): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 33(2)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 33(4)(a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2318,7 +2324,7 @@ The Minister of Conservation shall have the following functions under this Act:
 - (b) the efficiency and effectiveness of policies, rules, or other methods in its policy statement or its plan; and
 - (c) the exercise of any functions, powers, or duties delegated or transferred by it; and
 - (d) the exercise of the resource consents that have effect in its region or district, as the case may be; and
-- (e) in the case of a regional council, the exercise of a recognised customary activity in its region, including any controls imposed under [Schedule 12](#DLM242515) on that activity,—
+- (e) in the case of a regional council, the exercise of a protected customary right in its region, including any controls imposed on the exercise of that right under [Part 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
 and take appropriate action (having regard to the methods available to it under this Act) where this is shown to be necessary.
 
@@ -2348,7 +2354,7 @@ and take appropriate action (having regard to the methods available to it under 
 - (i) a summary of all written complaints received by it during the preceding 5 years concerning alleged breaches of the Act or a plan, and information on how it dealt with each such complaint; and
 - (j) records of natural hazards to the extent that the local authority considers appropriate for the effective discharge of its functions; and
 - (ja) in the case of a territorial authority, the location and area of all esplanade reserves, esplanade strips, and access strips in the district; and
-- (jb) in the case of a regional council, records of every customary rights order relating to its region; and
+- (jb) in the case of a regional council, records of every protected customary rights order or agreement relating to a part of the common marine and coastal area within its region; and
 - (k) any other information gathered under subsections (1) and (2).
 
 (6) In subsections (2)(e) and (5)(jb), **regional council** includes the Chatham Islands Council.
@@ -2358,7 +2364,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35(1): amended, on 1 October 2009, by [section 29(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(2)(b): substituted, on 1 August 2003, by [section 15(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(2)(d): amended, on 17 January 2005, by [section 10(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 35(2)(e): added, on 17 January 2005, by [section 10(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 35(2)(e): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 35(2A): inserted, on 1 August 2003, by [section 15(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(aa): inserted, on 10 August 2005, by [section 15](../2005/87-resource-management-amendment-act-2005.md#DLM359939) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 35(5)(f): amended, on 1 October 2009, by [section 29(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -2369,7 +2375,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35(5)(gc): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(h): repealed, on 1 October 2009, by [section 29(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(ja): inserted, on 7 July 1993, by [section 24](../1993/65-resource-management-amendment-act-1993.md#DLM303328) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 35(5)(jb): inserted, on 17 January 2005, by [section 10(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 35(5)(jb): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 35(6): added, on 17 January 2005, by [section 10(3)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 
 </details>
@@ -2705,8 +2711,8 @@ The following bodies have the powers of a consent authority under [sections 37](
 - (a) the Minister, while carrying out any of his or her functions under [Part 6AA](#DLM2418625):
 - (b) a board of inquiry appointed under [section 149J](#DLM2417778), while carrying out its functions under [Part 6AA](#DLM2418625), except in respect of the time periods and requirements under [section 149R](#DLM2417786):
 - (ba) the EPA, while carrying out its functions under [Part 6AA](#DLM2418625), except in respect of the time periods and requirements under [section 146(1)](#DLM235411):
-- (c) a special tribunal appointed under [section 202](#DLM236756), for all matters while carrying out its functions:
-- (d) the Minister of Conservation, for all matters while carrying out his or her functions under [Schedule 12](#DLM242515).
+- (c) a special tribunal appointed under [section 202](#DLM236756), for all matters while carrying out its functions.
+- (d) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -2714,7 +2720,7 @@ The following bodies have the powers of a consent authority under [sections 37](
 - Section 37B(a): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(b): substituted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 37B(ba): inserted, on 1 October 2009, by [section 34](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218517) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 37B(d): added, on 17 January 2005, by [section 11](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320752) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 37B(d): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -2733,7 +2739,7 @@ to carry out all or any of the functions and powers as an enforcement officer un
 
 (2) A local authority may authorise any person who is—
 
-- (a) the holder of a security guard's licence issued under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974; or
+- (a) the holder of a licence as a property guard issued under [section 34](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594545) of the Private Security Personnel and Private Investigators Act 2010; or
 - (b) employed by a person authorised under paragraph (a) and who is—
   - (i) the holder of a certificate of approval issued under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act; or
   - (ii) a person in respect of whom permission granted under [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of that Act is in force—
@@ -2744,7 +2750,7 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 
 - (a) compliance with a resource consent issued by that Minister under [section 31A](#DLM232580):
 - (b) *\[Repealed\]*
-- (c) compliance with controls imposed under [Schedule 12](#DLM242515) on a recognised customary activity.
+- (c) *\[Repealed\]*
 
 (4) Any authorisation under subsection (3) to an officer of a local authority is subject to such terms and conditions as to payment of salary and expenses and as to appointment of his or her duties as may be agreed between the Minister and the local authority.
 
@@ -2760,11 +2766,12 @@ to exercise or carry out all or any of the functions and powers of an enforcemen
 - Section 38(1)(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997  (1997 No 100).
 - Section 38(1)(b): amended, on 17 December 1997, by [section 9(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(2): amended, on 7 July 1993, by [section 26](../1993/65-resource-management-amendment-act-1993.md#DLM303331) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 38(2)(a): substituted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Section 38(2)(b): substituted, on 17 December 1997, by [section 9(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421710) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 38(3): amended, on 17 January 2005, by [section 12(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320753) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 38(3)(a): substituted, on 1 October 2009, by [section 35(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218518) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 38(3)(b): repealed, on 1 October 2009, by [section 35(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218518) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 38(3)(c): added, on 17 January 2005, by [section 12(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320753) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 38(3)(c): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -3947,22 +3954,24 @@ A New Zealand coastal policy statement may state objectives and policies about a
 - (a) national priorities for the preservation of the natural character of the coastal environment of New Zealand, including protection from inappropriate subdivision, use, and development:
 - (b) the protection of the characteristics of the coastal environment of special value to the tangata whenua including waahi tapu, tauranga waka, mahinga maataitai, and taonga raranga:
 - (c) activities involving the subdivision, use, or development of areas of the coastal environment:
-- (d) the Crown's interests in land of the Crown in the coastal marine area:
+- (d) the Crown's interests in the coastal marine area:
 - (e) the matters to be included in 1 or more regional coastal plans in regard to the preservation of the natural character of the coastal environment, including the activities that are required to be specified as restricted coastal activities because the activities—
   - (i) have or are likely to have significant or irreversible adverse effects on the coastal marine area; or
   - (ii) relate to areas in the coastal marine area that have significant conservation value:
 - (f) the implementation of New Zealand's international obligations affecting the coastal environment:
 - (g) the procedures and methods to be used to review the policies and to monitor their effectiveness:
 - (ga) national priorities for maintaining and enhancing public access to and along the coastal marine area:
-- (gb) the protection of recognised customary activities:
+- (gb) the protection of protected customary rights:
 - (h) any other matter relating to the purpose of a New Zealand coastal policy statement.
 
 <details><summary>Amendment history</summary>
 
 - Section 58: amended, on 10 August 2005, by [section 37](../2005/87-resource-management-amendment-act-2005.md#DLM359986) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 58(d): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 58(e): substituted, on 1 October 2009, by [section 54](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285935) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 58(ga): inserted, on 25 November 2004, by [section 13](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320754) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 58(gb): inserted, on 25 November 2004, by [section 13](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320754) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 58(gb): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -4013,10 +4022,12 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 - (b) the extent to which the regional policy statement needs to be consistent with the policy statements and plans of adjacent regional councils.
 
-(2A) A regional council, when preparing or changing a regional policy statement, must—
+(2A) When a regional council is preparing or changing a regional policy statement, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
-- (a) take into account any relevant planning document recognised by an iwi authority, and lodged with the council, to the extent that its content has a bearing on resource management issues of the region; and
-- (b) recognise and provide for the management plan for a foreshore and seabed reserve located in whole or in part within its region, once the management plan has been lodged with the council.
+- (a) the council must take into account any relevant planning document recognised by an iwi authority; and
+- (b) in relation to a planning document prepared by a customary marine title group under [section 85](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597401) of the Marine and Coastal Area (Takutai Moana) Act 2011, the council must, in accordance with [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of that Act,—
+  - (i) recognise and provide for the matters in that document, to the extent that they relate to the relevant customary marine title area; and
+  - (ii) take into account the matters in that document, to the extent that they relate to a part of the common marine and coastal area outside the customary marine title area of the relevant group.
 
 (3) In preparing or changing any regional policy statement, a regional council must not have regard to trade competition or the effects of trade competition.
 
@@ -4027,7 +4038,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 61(2)(a)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 61(2)(a)(iv): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 61(2A): substituted, on 17 January 2005, by [section 14](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320755) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 61(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(3): added, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 61(3): amended, on 1 October 2009, by [section 55](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218582) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -4040,9 +4051,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 (1) A regional policy statement must state—
 
 - (a) the significant resource management issues for the region; and
-- (b) the resource management issues of significance to—
-  - (i) iwi authorities in the region; and
-  - (ii) the board of a foreshore and seabed reserve, to the extent that those issues relate to that reserve; and
+- (b) the resource management issues of significance to iwi authorities in the region; and
 - (c) the objectives sought to be achieved by the statement; and
 - (d) the policies for those issues and objectives and an explanation of those policies; and
 - (e) the methods (excluding rules) used, or to be used, to implement the policies; and
@@ -4063,7 +4072,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 <details><summary>Amendment history</summary>
 
 - Section 62: substituted, on 1 August 2003, by [section 25](../2003/23-resource-management-amendment-act-2003.md#DLM195976) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 62(1)(b): substituted, on 17 January 2005, by [section 15](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320756) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 62(1)(b): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -4106,7 +4115,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 - (a) the extent to which public benefits from the coastal marine area are lost or gained; and
 - (b) the extent to which private benefit is obtained from the occupation of the coastal marine area,—
 
-whether or not a coastal occupation charging regime applying to persons who occupy any part of the coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council) should be included.
+whether or not a coastal occupation charging regime applying to persons who occupy any part of the common marine and coastal area should be included.
 
 (2) Where the regional council considers that a coastal occupation charging regime should not be included, a statement to that effect must be included in the regional coastal plan.
 
@@ -4119,14 +4128,15 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 (4) No coastal occupation charge may be imposed on any person occupying the coastal marine area unless the charge is provided for in the regional coastal plan.
 
-(4A) A coastal occupation charge must not be imposed on any person occupying the coastal marine area if the person is carrying out a recognised customary activity in accordance with [section 17A(2)](#DLM232508).
+(4A) A coastal occupation charge must not be imposed on a protected customary rights group or customary marine title group exercising a right under [Part 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 (5) Any money received by the regional council from a coastal occupation charge must be used only for the purpose of promoting the sustainable management of the coastal marine area.
 
 <details><summary>Amendment history</summary>
 
 - Section 64A: inserted, on 17 December 1997, by [section 12](../1997/104-resource-management-amendment-act-1997.md#DLM421714) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 64A(4A): inserted, on 17 January 2005, by [section 16](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320757) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 64A(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 64A(4A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -4194,7 +4204,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 (2) In addition to the requirements of [section 67(3) and (4)](#DLM233630), when preparing or changing any regional plan, the regional council shall have regard to—
 
 - (a) any proposed regional policy statement in respect of the region; and
-- (b) the Crown's interests in land of the Crown in the coastal marine area; and
+- (b) the Crown's interests in the coastal marine area; and
 - (c) any—
   - (i) management plans and strategies prepared under other Acts; and
   - (ii) *\[Repealed\]*
@@ -4206,10 +4216,12 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 - (d) the extent to which the regional plan needs to be consistent with the regional policy statements and plans, or proposed regional policy statements and proposed plans, of adjacent regional councils.
 
-(2A) A regional council, when preparing or changing a regional plan, must—
+(2A) When a regional council is preparing or changing a regional plan, it must deal with the following documents, if they are lodged with the council, in the manner specified, to the extent that their content has a bearing on the resource management issues of the region:
 
-- (a) take into account any relevant planning document recognised by an iwi authority and lodged with the council, to the extent that its content has a bearing on resource management issues of the region; and
-- (b) recognise and provide for the management plan for a foreshore and seabed reserve located in whole or in part within its region, once the management plan has been lodged with the council.
+- (a) the council must take into account any relevant planning document recognised by an iwi authority; and
+- (b) in relation to a planning document prepared by a customary marine title group under [section 85](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597401) of the Marine and Coastal Area (Takutai Moana) Act 2011, the council must, in accordance with [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of that Act,—
+  - (i) recognise and provide for the matters in that document, to the extent that they relate to the relevant customary marine title area; and
+  - (ii) take into account the matters in that document, to the extent that they relate to a part of the common marine and coastal area outside the customary marine title area of the relevant group.
 
 (3) In preparing or changing any regional plan, a regional council must not have regard to trade competition or the effects of trade competition.
 
@@ -4218,11 +4230,12 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Section 66 heading: amended, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(1): amended, on 10 August 2005, by [section 40(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2): amended, on 10 August 2005, by [section 40(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 66(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Subsection (2)(c)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 66(2)(c)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 66(2A): substituted, on 17 January 2005, by [section 17](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320758) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 66(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(3): added, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 66(3): amended, on 1 October 2009, by [section 56](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218583) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -4521,10 +4534,7 @@ The purpose of the preparation, implementation, and administration of district p
 
 - (c) the extent to which the district plan needs to be consistent with the plans or proposed plans of adjacent territorial authorities.
 
-(2A) A territorial authority, when preparing or changing a district plan, must—
-
-- (a) take into account any relevant planning document recognised by an iwi authority and lodged with the territorial authority, to the extent that its content has a bearing on resource management issues of the district; and
-- (b) recognise and provide for the management plan for a foreshore and seabed reserve adjoining its district, once the management plan has been lodged with the territorial authority, to the extent that its contents have a bearing on the resource management issues of the district.
+(2A) A territorial authority, when preparing or changing a district plan, must take into account any relevant planning document recognised by an iwi authority and lodged with the territorial authority, to the extent that its content has a bearing on the resource management issues of the district.
 
 (3) In preparing or changing any district plan, a territorial authority must not have regard to trade competition or the effects of trade competition.
 
@@ -4536,7 +4546,7 @@ The purpose of the preparation, implementation, and administration of district p
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 74(2)(b)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 74(2)(b)(iii): substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
-- Section 74(2A): substituted, on 17 January 2005, by [section 18](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320759) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 74(2A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 74(3): added, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(3): amended, on 1 October 2009, by [section 58](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218584) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -4831,37 +4841,25 @@ A local authority may make a rule specifying the activities for which the consen
 
 #### 79A Circumstance when further review required
 
-(1) [Section 79B](#DLM233818) applies if, after a foreshore and seabed reserve has been set apart and established under [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004, a management plan for the foreshore and seabed reserve is—
-
-- (a) prepared and approved by the board of the foreshore and seabed reserve in accordance with [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; and
-- (b) lodged with the regional council.
-
-(2) The regional council that has responsibility for the area where the reserve is located must review its regional policy statement and each regional plan to the extent necessary to ensure that they recognise and provide for the management plan. It must start the review within 6 months of the management plan being lodged under subsection (1)(b).
-
-(3) [Section 79(5), (8), and (9)](#DLM233814) applies to a review required by this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 79A: inserted, on 17 January 2005, by [section 19](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320760) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 79A(2): substituted, on 10 August 2005, by [section 49](../2005/87-resource-management-amendment-act-2005.md#DLM360102) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 79A(3): amended, on 1 October 2009, by [section 65](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349104) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 79A: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233818"></a>
 
 #### 79B Consequence of review under section 79A
 
-If a regional council, after reviewing a policy statement or plan under [section 79A](#DLM233815), considers that the policy statement or plan—
-
-- (a) requires change in order to recognise and provide for all or part of a management plan for a foreshore and seabed reserve, it must change the policy statement or plan in the manner set out in [Schedule 1](#DLM240686) and this Part:
-- (b) can remain without change, it must give public notice of that decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 79B: inserted, on 17 January 2005, by [section 19](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320760) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 79B: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233820"></a>
 
@@ -4970,20 +4968,13 @@ If a regional council, after reviewing a policy statement or plan under [section
 
 #### 82A Dispute relating to review under section 79A
 
-(1) This section applies if there is a dispute between a local authority and the board of a foreshore and seabed reserve as to whether a policy statement or plan reviewed under [section 79A(2)](#DLM233815) should be changed in order to recognise and provide for the management plan for the reserve.
-
-(2) The board may refer a dispute to the Environment Court for a decision resolving the matter.
-
-(3) If, after considering the matter referred to it under subsection (2), the Environment Court considers that there should be a change to the policy statement or plan to recognise and provide for the relevant management plan for the foreshore and seabed reserve,—
-
-- (a) the Environment Court must order the regional council responsible for the policy statement or plan to initiate a change to that policy statement or plan in the manner set out in [Schedule 1](#DLM240686); or
-- (b) if the Environment Court considers that the dispute relates to a matter of minor significance that does not affect the general intent and purpose of the policy statement or plan, the Environment Court may allow that policy statement or plan to remain unchanged.
-
 <details><summary>Amendment history</summary>
 
-- Section 82A: inserted, on 17 January 2005, by [section 20](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320763) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 82A: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233829"></a>
 
@@ -5035,11 +5026,12 @@ A policy statement or plan that is held out by a local authority as being operat
 
 </details>
 
-### Plan must not allow activity that prevents recognised customary activities
+### Plan must not allow activity that prevents protected customary rights
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 17 January 2005, by [section 21](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320765) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -5047,11 +5039,12 @@ A policy statement or plan that is held out by a local authority as being operat
 
 #### 85A Plan or proposed plan must not include certain rules
 
-A plan or proposed plan must not include a rule that describes an activity as a permitted activity if that activity will, or is likely to, have a significant adverse effect on a recognised customary activity carried out under [section 17A(2)](#DLM232508).
+A plan or proposed plan must not include a rule that describes an activity as a permitted activity if that activity will, or is likely to, have an adverse effect that is more than minor on a protected customary right carried out under [Part 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 17 January 2005, by [section 21](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320765) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 85A: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -5059,7 +5052,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 #### 85B Process to apply if plan or proposed plan does not comply with section 85A
 
-(1) If the holder of a customary rights order considers that a rule in a plan or proposed plan does not comply with [section 85A](#DLM233840), the holder may—
+(1) If a protected customary rights group considers that a rule in a plan or proposed plan does not comply with [section 85A](#DLM233840), the holder may—
 
 - (a) make a submission to the local authority concerned under [clause 6](#DLM241221) of Schedule 1; or
 - (b) request a change under [clause 21](#DLM241515) of Schedule 1; or
@@ -5067,16 +5060,21 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 (2) A local authority or the Environment Court, as the case may be, in determining whether or not a rule in a plan or proposed plan complies with [section 85A](#DLM233840), must consider the following matters:
 
-- (a) the effects of the proposed activity on the recognised customary activity; and
-- (b) the area that the proposed activity would have in common with the recognised customary activity; and
+- (a) the effects of the proposed activity on the exercise of a protected customary right; and
+- (b) the area that the proposed activity would have in common with the protected customary right; and
 - (c) the degree to which the proposed activity must be carried out to the exclusion of other activities; and
-- (d) the degree to which the recognised customary activity must be carried out to the exclusion of other activities; and
-- (e) whether the recognised customary activity can be exercised only in a particular area.
+- (d) the degree to which the exercise of a protected customary right must be carried out to the exclusion of other activities; and
+- (e) whether the protected customary right can be exercised only in a particular area.
 
 <details><summary>Amendment history</summary>
 
 - Section 85B: inserted, on 17 January 2005, by [section 21](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320765) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 85B(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 85B(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 85B(2)(a): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 85B(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 85B(2)(d): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 85B(2)(e): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -5291,7 +5289,9 @@ In this Act, the term **resource consent** means any of the following:
 
 (2) If an activity is described in this Act, regulations (including any national environmental standard), a plan, or a proposed plan as a controlled activity, a resource consent is required for the activity and—
 
-- (a) the consent authority must grant a resource consent (except if [section 106](#DLM234389) applies); and
+- (a) the consent authority must grant a resource consent except if—
+  - (i) [section 106](#DLM234389) applies; or
+  - (ii) [section 55(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213366) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies; and
 - (b) the consent authority's power to impose conditions on the resource consent is restricted to the matters over which control is reserved (whether in its plan or proposed plan, a national environmental standard, or otherwise); and
 - (c) the activity must comply with the requirements, conditions, and permissions, if any, specified in the Act, regulations, plan, or proposed plan.
 
@@ -5318,6 +5318,7 @@ In this Act, the term **resource consent** means any of the following:
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87A(2)(a): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -6086,15 +6087,20 @@ A consent authority must, within 10 working days after the day an application fo
 
 #### 95B Limited notification of consent application
 
-(1) If a consent authority does not publicly notify an application for a resource consent for an activity, it must decide (under [sections 95E](#DLM2416413) and [95F](#DLM2416414)) if there are any affected persons or affected order holders in relation to the activity.
+(1) If a consent authority does not publicly notify an application for a resource consent for an activity, it must decide (under [sections 95E](#DLM2416413) and [95F](#DLM2416414)) if there are any affected persons, an affected protected customary rights group, or affected customary marine title group in relation to the activity.
 
 (2) The consent authority must give limited notification of the application to any affected person unless a rule or national environmental standard precludes limited notification of the application.
 
-(3) The consent authority must give limited notification of the application to any affected order holder even if a rule or national environmental standard precludes public or limited notification of the application.
+(3) The consent authority must give limited notification of the application to an affected protected customary rights group or affected customary title group even if a rule or national environmental standard precludes public or limited notification of the application.
+
+(4) In subsections (1) and (3), the requirements relating to an affected customary marine title group apply only in the case of applications for accommodated activities.
 
 <details><summary>Amendment history</summary>
 
 - Section 95B: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95B(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95B(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95B(4): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -6170,17 +6176,31 @@ A consent authority that is deciding, for the purpose of [section 95A(2)(a)](#DL
 
 <a id="DLM2416414"></a>
 
-#### 95F Consent authority decides if person is affected order holder
+#### 95F Status of protected customary rights group
 
-A consent authority must decide that a person is an affected order holder, in relation to an activity, if—
+A consent authority must decide that a protected customary rights group is an affected protected customary rights group, in relation to an activity in the protected customary rights area relevant to that group, if—
 
-- (a) the person is the holder of a customary rights order; and
-- (b) the activity may have any adverse effects on a recognised customary activity carried out under the order in accordance with [section 17A(2)](#DLM232508); and
-- (c) the person has not given written approval to the activity or has withdrawn approval to the activity in a written notice received by the authority before the authority has decided whether there are any affected order holders.
+- (a) the activity may have adverse effects on a protected customary right carried out in accordance with the requirements of [Part 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
+- (b) the protected customary rights group has not given written approval for the activity or has withdrawn approval for the activity in a written notice received by the consent authority before the authority has made a decision under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 95F: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95F: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="DLM3688785"></a>
+
+#### 95G Status of customary marine title group
+
+A consent authority must decide that a customary marine title group is an affected customary marine title group, in relation to an accommodated activity in the customary marine title area relevant to that group, if—
+
+- (a) the activity may have adverse effects on the exercise of the rights applying to a customary marine title group under [subpart 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213370) of Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011; and
+- (b) the customary marine title group has not given written approval for the activity in a written notice received by the consent authority before the authority has made a decision under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 95G: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -6500,6 +6520,10 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (2A) When considering an application affected by [section 124](#DLM235206), the consent authority must have regard to the value of the investment of the existing consent holder.
 
+(2B) When considering a resource consent application for an activity in an area within the scope of a planning document, a consent authority must have regard to any resource management matters set out in that planning document.
+
+(2C) Subsection (2B) applies until such time as the regional council, in the case of a consent authority that is a regional council, has completed its obligations in relation to its regional planning documents under [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
 (3) A consent authority must not,—
 
 - (a) when considering an application, have regard to—
@@ -6510,7 +6534,8 @@ and any consent shall be issued by the relevant consent authority accordingly.
   - (i) [section 107](#DLM234392), [107A](#DLM234801), [107E](#DLM1649220), or [217](#DLM236782):
   - (ii) an Order in Council in force under [section 152](#DLM235468):
   - (iii) any regulations:
-  - (iv) a *Gazette* notice referred to in [section 26(1), (2), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004:
+  - (iv) wāhi tapu conditions included in a customary marine title order or agreement:
+  - (v) [section 55(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213366) of the Marine and Coastal Area (Takutai Moana) Act 2011:
 - (d) grant a resource consent if the application should have been notified and was not.
 
 (4) A consent authority considering an application must ignore subsection (3)(a)(ii) if the person withdraws the approval in a written notice received by the consent authority before the date of the hearing, if there is one, or, if there is not, before the application is determined.
@@ -6527,11 +6552,15 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(1)(b): substituted, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): substituted, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(c): substituted, on 17 January 2005, by [section 24](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320771) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 104(3)(c)(i): substituted, on 28 September 2008, by [section 6](../2008/95-resource-management-amendment-act-2008.md#DLM1629421) of the Resource Management Amendment Act 2008 (2008 No 95).
+- Section 104(3)(c)(iv): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(3)(c)(v): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(4): substituted, on 1 October 2009, by [section 83(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(6): added, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6743,92 +6772,49 @@ and that it is consistent with the purpose of this Act to do so.
 
 #### 107A Restrictions on grant of resource consents
 
-(1) A consent authority must not grant an application for a resource consent to do something that will, or is likely to, have a significant adverse effect on a recognised customary activity carried out in accordance with [section 17A(2)](#DLM232508), unless written approval is given for the proposed activity by the holder of the relevant customary rights order.
-
-(2) In determining whether a proposed activity will, or is likely to, have a significant adverse effect on a recognised customary activity, a consent authority must consider the following matters:
-
-- (a) the effects of the proposed activity on the recognised customary activity; and
-- (b) the area that the proposed activity would have in common with the recognised customary activity; and
-- (c) the degree to which the proposed activity must be carried out to the exclusion of other activities; and
-- (d) the degree to which the recognised customary activity must be carried out to the exclusion of other activities; and
-- (e) whether the recognised customary activity can be exercised only in a particular area; and
-- (f) whether an alternative location or method would avoid, remedy, or mitigate any significant adverse effects of the proposed activity on the recognised customary activity; and
-- (g) whether any conditions could be included in a resource consent for the proposed activity that would avoid, remedy, or mitigate any significant adverse effects of the proposed activity on the recognised customary activity.
-
-(3) Despite [sections 87A(2)(a)](#DLM2414711) and [104A](#DLM234363), subsection (1) may prevent the grant of an application for a resource consent for a controlled activity.
-
 <details><summary>Amendment history</summary>
 
-- Section 107A: inserted, on 17 January 2005, by [section 25](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320772) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 107A(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 107A: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM234803"></a>
 
 #### 107B Provision for certain infrastructure works and related operations
 
-(1) [Section 107A](#DLM234801) does not prevent the grant of a resource consent to carry out—
-
-- (a) an infrastructure work and its associated operations if—
-  - (i) the infrastructure work and its associated operations were lawfully established before the commencement of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; and
-  - (ii) any significant adverse effects of the proposed activity on the recognised customary activity will be, or are likely to be, the same or similar in character, intensity, and scale to those that existed before the application for the resource consent was made:
-- (b) maintenance work on, to, or in respect of an infrastructure work and its associated operations that were lawfully established before the commencement of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004, so long as any significant adverse effects of the maintenance work on the recognised customary activity are temporary in nature.
-
-(2) In this section, **infrastructure work and its associated operations** is limited to any infrastructure works and associated operations that are owned, operated, or carried out by 1 or more of the following:
-
-- (a) the Crown, as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989:
-- (b) a local authority:
-- (c) a network utility operator:
-- (d) an electricity generator as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992:
-- (e) a port company as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988 or a port operator as defined in [section 650J(6)](../1974/66-local-government-act-1974.md#DLM423551) of the Local Government Act 1974:
-- (f) the Maritime Safety Authority of New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Section 107B: inserted, on 17 January 2005, by [section 25](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320772) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 107B(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 107B: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM234806"></a>
 
 #### 107C Circumstances when written approval for resource consent required from holder of customary rights order
 
-(1) This section applies if—
-
-- (a) the holder of a customary rights order gives written approval under [section 107A(1)](#DLM234801) for a resource consent for a proposed activity; and
-- (b) the carrying out of the proposed activity under the resource consent would have the effect of suspending or cancelling, in whole or in part, the relevant customary rights order.
-
-(2) The holder of the customary rights order must acknowledge in writing that the effect described in subsection (1)(b) will occur.
-
-(3) Both the written approval given under [section 107A(1)](#DLM234801) and the written acknowledgement given under subsection (2)—
-
-- (a) form part of the application for a resource consent for the proposed activity; and
-- (b) if a resource consent is granted, form part of the resource consent for that activity.
-
 <details><summary>Amendment history</summary>
 
-- Section 107C: inserted, on 17 January 2005, by [section 25](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320772) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 107C: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM234808"></a>
 
 #### 107D Process to apply if grant of resource consent has effect of cancelling customary rights order
 
-(1) If the effect of carrying out the proposed activity under a resource consent granted in the circumstances contemplated by [section 107C](#DLM234806) would be permanently to cancel the customary rights order, in whole or in part,—
-
-- (a) the holder of the customary rights order must apply to cancel the order, in whole or in part, under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) or [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004; and
-- (b) a decision by the consent authority to grant a resource consent for the proposed activity is of no effect until the application referred to in paragraph (a) has been determined in accordance with the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) and all appeal rights have been pursued.
-
-(2) However, if an application to cancel a customary rights order is declined, the relevant resource consent must be treated as if it were declined by the consent authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 107D: inserted, on 17 January 2005, by [section 25](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320772) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 107D: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 ### Decisions on applications relating to non-aquaculture activities
 
@@ -6867,7 +6853,7 @@ and that it is consistent with the purpose of this Act to do so.
 - (e) subject to subsection (8), in respect of a discharge permit or a coastal permit to do something that would otherwise contravene [section 15](#DLM231978) (relating to the discharge of contaminants) or [section 15B](#DLM231985), a condition requiring the holder to adopt the best practicable option to prevent or minimise any actual or likely adverse effect on the environment of the discharge and other discharges (if any) made by the person from the same site or source:
 - (f) in respect of a subdivision consent, any condition described in [section 220](#DLM237201) (notwithstanding any limitation on the imposition of conditions provided for by [section 87A(2)(b) or (3)(a)](#DLM2414711)):
 - (g) in respect of any resource consent for reclamation granted by the relevant consent authority, a condition requiring an esplanade reserve or esplanade strip of any specified width to be set aside or created under [Part 10](#DLM236786):
-- (h) in respect of any coastal permit to occupy any part of the coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council), a condition—
+- (h) in respect of any coastal permit to occupy any part of the common marine and coastal area, a condition—
   - (i) detailing the extent of the exclusion of other persons:
   - (ii) specifying any coastal occupation charge.
 
@@ -6913,6 +6899,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 - Section 108(2): substituted, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(2)(b): substituted, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(2)(f): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 108(2)(h): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 108(3): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 108(4): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 108(5): substituted, on 7 July 1993, by [section 58(6)](../1993/65-resource-management-amendment-act-1993.md#DLM303377) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -7177,6 +7164,8 @@ commences on the date on which the decision on the application is notified under
 
 (5) Where a board of inquiry grants a resource consent under [section 149R](#DLM2417786), the consent commences on the date of the decision or such later date as the board states in its decision.
 
+(6) If a resource consent is granted for an activity in a part of the common marine and coastal area where a customary marine title order or agreement is in effect, [section 68(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213386) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies.
+
 <details><summary>Amendment history</summary>
 
 - Section 116(1): amended, on 1 October 2009, by [section 88(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -7193,6 +7182,7 @@ commences on the date on which the decision on the application is notified under
 - Section 116(3): repealed, on 1 October 2009, by [section 88(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 116(4): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 116(5): added, on 1 October 2009, by [section 88(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285966) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 116(6): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -7344,7 +7334,7 @@ commences on the date on which the decision on the application is notified under
 
 no coastal permit shall be regarded as—
 
-- (c) an authority for the holder to occupy a coastal marine area which is land of the Crown or land vested in a regional council to the exclusion of all or any class of persons; or
+- (c) an authority for the holder to occupy a coastal marine area to the exclusion of all or any class of persons; or
 - (d) conferring on the holder the same rights in relation to the use and occupation of the area against those persons as if he or she were a tenant or licensee of the land.
 
 (6) Except to the extent—
@@ -7357,6 +7347,7 @@ no coastal permit shall be regarded as an authority for the holder to remove san
 <details><summary>Amendment history</summary>
 
 - Section 122(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 122(5)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 122(6): amended, on 7 July 1993, by [section 70](../1993/65-resource-management-amendment-act-1993.md#DLM303390) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -9729,7 +9720,7 @@ together with such other public notice (if any) as the person giving it thinks d
 
 #### 152 Order in Council may be made requiring holding of authorisation
 
-(1) The Governor-General may, by Order in Council, on the advice of the Minister, in respect of any specified part of the coastal marine area, direct that a consent authority shall not grant a coastal permit in respect of any land of the Crown in that specified part which would authorise the holder of the permit (if granted) to—
+(1) The Governor-General may, by Order in Council, on the advice of the Minister, direct that a consent authority must not grant a coastal permit, in respect of a specified part of the marine and coastal area (other than in respect of any specified freehold land) that would, if granted, authorise the permit holder—
 
 - (a) *\[Repealed\]*
 - (b) remove any sand, shingle, shell, or other natural material, within the meaning of [section 12(4)](#DLM231949), from any such land; or
@@ -9741,10 +9732,7 @@ unless the applicant for the coastal permit is the holder of an authorisation au
 
 (3) The Minister shall not advise the making of an Order in Council under subsection (1) or subsection (2) which relates to any activity described in subsection (1)(c) in the coastal marine area of any region until a proposed regional coastal plan has been both prepared and notified under this Act in respect of that region.
 
-(4) The Minister shall not advise the making of an Order in Council under subsection (1) or subsection (2) unless the Minister considers—
-
-- (a) that there is, or is likely to be, in respect of any area to which it is proposed that the Order in Council relate, competing demands for the use of that area for all or any of the activities referred to in subsection (1); and
-- (b) that it is appropriate to do so after having regard to the Crown's interests in land of the Crown in the coastal marine area.
+(4) The Minister shall not advise the making of an Order in Council under subsection (1) or (2) unless the Minister considers that there is, or is likely to be, in respect of any area to which it is proposed that the Order in Council relate, competing demands for the use of that area for all or any of the activities referred to in subsection (1).
 
 (5) Every Order in Council made under subsection (1), and every Order in Council made under subsection (2) amending a previous Order in Council, shall expire on the second anniversary of the date on which—
 
@@ -9753,10 +9741,12 @@ unless the applicant for the coastal permit is the holder of an authorisation au
 
 <details><summary>Amendment history</summary>
 
+- Section 152(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 152(1): amended, on 1 January 2005, by [section 14(1)(b)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 152(1)(a): repealed, on 1 January 2005, by [section 14(1)(a)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 152(1)(b): amended, on 7 July 1993, by [section 80](../1993/65-resource-management-amendment-act-1993.md#DLM303501) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 152(3): amended, on 1 January 2005, by [section 14(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323928) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 152(4): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -9821,7 +9811,7 @@ On receipt of a copy of an Order in Council under [section 154](#DLM235481), the
 
 #### 156 Effect of Order in Council
 
-Except as otherwise provided in [section 153](#DLM235473), where an Order in Council is in force in respect of any part of the coastal marine area, a consent authority shall not grant a coastal permit to do any of the following in respect of any land of the Crown in that part:
+Except as otherwise provided in [section 153](#DLM235473), where an Order in Council is in force in respect of any part of the coastal marine area, a consent authority shall not grant a coastal permit to do any of the following in that part:
 
 - (a) *\[Repealed\]*
 - (b) remove any sand, shingle, shell, or other natural material, within the meaning of [section 12(4)](#DLM231949), from any such land; or
@@ -9831,6 +9821,7 @@ unless the applicant for that permit is the holder of an authorisation authorisi
 
 <details><summary>Amendment history</summary>
 
+- Section 156: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 156: amended, on 1 January 2005, by [section 16(b)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323930) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 156(a): repealed, on 1 January 2005, by [section 16(a)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323930) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 156(b): amended, on 7 July 1993, by [section 82](../1993/65-resource-management-amendment-act-1993.md#DLM303503) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -10256,11 +10247,12 @@ A regional council may, by public notice and in accordance with its regional coa
 
 #### 165H Plan may specify allocation methods
 
-A regional coastal plan or proposed regional coastal plan may provide for a rule in relation to a method of allocating space vested in the Crown or a regional council in a coastal marine area.
+A regional coastal plan or proposed regional coastal plan may provide for a rule in relation to a method of allocating space in the common marine and coastal area.
 
 <details><summary>Amendment history</summary>
 
 - Section 165H: inserted, on 1 January 2005, by [section 20](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323934) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 165H: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 165H: amended, on 10 August 2005, by [section 85](../2005/87-resource-management-amendment-act-2005.md#DLM360172) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -13293,22 +13285,23 @@ the territorial authority, after consultation with the Registrar-General of Land
 
 <a id="DLM237276"></a>
 
-#### 237A Vesting of ownership of land in coastal marine area or bed of lake or river in the Crown or territorial authority
+#### 237A Vesting of land in common marine and coastal area or bed of lake or river
 
 (1) Where a survey plan is submitted to a territorial authority in accordance with [section 223](#DLM237213), and any part of the allotment being subdivided is the bed of a river or lake or is within the coastal marine area, the survey plan shall—
 
 - (a) show as vesting in the territorial authority—
   - (i) such part of the allotment as forms part of the bed of a river or lake and adjoins an esplanade reserve shown as vesting in the territorial authority; or
   - (ii) such part of the allotment as forms part of the bed of a river or lake and is required to be so vested as a condition of a resource consent:
-- (b) show as vesting in the Crown any part of the allotment that is in the coastal marine area.
+- (b) show any part of the allotment that is in the coastal marine area as part of the common marine and coastal area.
 
-(2) Any requirement to vest the bed under subsection (1)(a)(i) or subsection (1)(b) shall be subject to any rule in a district plan or any resource consent which provides otherwise.
+(2) Any requirement to vest the bed under subsection (1)(a)(i) shall be subject to any rule in a district plan or any resource consent which provides otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 237A: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 237A(1)(b): substituted, on 25 November 2004, by [section 27](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320779) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 237A(2): amended, on 10 August 2005, by [section 93](../2005/87-resource-management-amendment-act-2005.md#DLM360180) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 237A heading: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 237A(1)(b): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 237A(2): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -13419,18 +13412,24 @@ Where any esplanade reserve or esplanade strip of any width is required to be se
 
 <a id="DLM237291"></a>
 
-#### 237G Compensation for taking of land below mean high water springs or of bed of lake or river
+#### 237G Compensation
 
-Where—
+(1) This section applies if—
 
-- (a) land is vested in the Crown or a territorial authority in accordance with [section 237A](#DLM237276); and
-- (b) the land vested under [section 237A](#DLM237276) adjoins, or would adjoin if it were not for an esplanade reserve, any allotment of 4 hectares or more created when land is subdivided,—
+- (a) the bed of a river or lake—
+  - (i) is vested in the Crown in accordance with [section 237A(1)(a)](#DLM237276); and
+  - (ii) adjoins, or would adjoin if it were not for an esplanade reserve, any allotment of 4 hectares or more when land is subdivided; or
+- (b) land that is within the coastal marine area—
+  - (i) becomes part of the common marine and coastal area in accordance with [section 237A(1)(b)](#DLM237276); and
+  - (ii) adjoins, or would adjoin if it were not for an esplanade reserve, any allotment of 4 hectares or more created when land is subdivided.
 
-the Crown or territorial authority, as the case may be, shall pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
+(2) In the case of land referred to in subsection (1)(a), the Crown or territorial authority, as the case may be, must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
+
+(3) In the case of land referred to in subsection (1)(b), the Crown must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 237G: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 237G: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -13494,14 +13493,12 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 
 - (a) any land shown on the survey plan as reserve to be vested in the territorial authority or the Crown, vests in the territorial authority or the Crown, as the case may be, free from all interests in land, including any encumbrances (without the necessity of any instrument of release or discharge or otherwise) for the purposes shown on the survey plan, and subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) any land shown on the survey plan as land to be vested in the territorial authority or in the Crown in lieu of reserves, shall vest in the territorial authority or in the Crown, as the case may be, free from all interests in land, including any encumbrances (without the necessity of an instrument of release or discharge or otherwise); and
-- (c) any land in the coastal marine area or any part of the bed of a river or lake, shown on the survey plan as land to be vested in the territorial authority or the Crown, shall vest in the territorial authority or the Crown, as the case may be, free from all interests in land, including any encumbrances (without the necessity of an instrument of release or discharge or otherwise).
+- (c) any land or any part of the bed of a river (not being part of the coastal marine area) or lake, shown on the survey plan as land to be vested in the territorial authority or the Crown, shall vest in the territorial authority or the Crown, as the case may be, free from all interests in land, including any encumbrances (without the necessity of an instrument of release or discharge or otherwise); and
+- (d) to avoid doubt, any land shown on the survey plan as land in the coastal marine area becomes part of the marine and coastal area.
 
 (2) Notwithstanding subsection (1), the land may be vested subject to any specified interest which the territorial authority has certified, on the survey plan, shall remain with the land.
 
-(3) Any land vested in the Crown shall, unless this Act provides otherwise,—
-
-- (a) in the case of land to which [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 applies, be vested in the Crown subject to that section:
-- (b) in any other case, be vested under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+(3) Any land vested in the Crown vests under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) unless this Act provides otherwise.
 
 <details><summary>Amendment history</summary>
 
@@ -13509,10 +13506,10 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 - Section 239(1)(a): amended, on 7 July 1993, by [section 126(1)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 239(1)(b): amended, on 7 July 1993, by [section 126(1)(c)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 239(1)(c): added, on 7 July 1993, by [section 126(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 239(1)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 239(1)(d): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 239(2): added, on 7 July 1993, by [section 126(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303551) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 239(3): substituted, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
-- Section 239(3)(a): amended, on 25 November 2004, by [section 28](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320780) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 239(3): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -15027,7 +15024,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 
 <a id="DLM238254"></a>
 
-#### 293A Determinations relating to customary rights orders made under Foreshore and Seabed Act 2004
+#### 293A Determinations on recognition orders and agreements made under Marine and Coastal Area (Takutai Moana) Act 2011
 
 (1) This section applies to a determination made by the Environment Court on—
 
@@ -15049,6 +15046,7 @@ In determining an appeal or inquiry, the Environment Court must have regard to t
 <details><summary>Amendment history</summary>
 
 - Section 293A: inserted, on 17 January 2005, by [section 29](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320781) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 293A heading: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -15527,9 +15525,9 @@ Person C must tell the court if person C—
 - (a) in the District Court; and
 - (b) except where otherwise directed by the Chief District Court Judge, by a District Court Judge who is also an Environment Judge.
 
-(4) This Part does not apply to a recognised customary activity carried out in accordance with [section 17A(2)](#DLM232508).
+(4) This Part does not apply to a protected customary right.
 
-(5) However, [sections 310 to 313](#DLM238510) and [sections 330 to 337](#DLM239003) apply to the exercise of a recognised customary activity.
+(5) However, [sections 310 to 313](#DLM238510) and [sections 330 to 331](#DLM239003) apply to the exercise of a protected customary right.
 
 <details><summary>Amendment history</summary>
 
@@ -15540,7 +15538,9 @@ Person C must tell the court if person C—
 - Section 309(2)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 309(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 309(4): added, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 309(4): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 309(5): added, on 17 January 2005, by [section 30](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320783) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 309(5): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -16301,8 +16301,8 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 - (a) this Act, any regulations, a rule of a plan, a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 10A](#DLM231936) (certain existing activities allowed), or [section 20A](#DLM232526) (certain lawful existing activities allowed) is being complied with; or
 - (b) an enforcement order, interim enforcement order, abatement notice, or water shortage direction is being complied with; or
-- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2)](#DLM231978), and 15(2A); or
-- (d) any control imposed under [Schedule 12](#DLM242515) on a recognised customary activity is being complied with.
+- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2)](#DLM231978), and 15(2A).
+- (d) *\[Repealed\]*
 
 (2) For the purposes of subsection (1), an enforcement officer may take samples of water, air, soil, or organic matter.
 
@@ -16320,9 +16320,9 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 - Section 332(1)(a): amended, on 1 August 2003, by [section 95](../2003/23-resource-management-amendment-act-2003.md#DLM196396) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 332(1)(a): amended, on 7 July 1993, by [section 153(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 332(1)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 332(1)(c): amended, on 1 October 2009, by [section 137](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349366) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 332(1)(c): amended, on 17 January 2005, by [section 31](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320784) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 332(1)(d): added, on 17 January 2005, by [section 31](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320784) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 332(1)(d): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 332(2): amended, on 7 July 1993, by [section 153(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 332(2A): inserted, on 7 July 1993, by [section 153(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303581) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -16340,7 +16340,7 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 at any reasonable time, with or without such assistance, vehicles, appliances, machinery, and equipment as is reasonably necessary for that purpose.
 
-(1A) Subsection (1) applies for the purpose of assessing the effects on the environment of a recognised customary activity.
+(1A) *\[Repealed\]*
 
 (2) Reasonable written notice shall be given to the occupier of land to be entered under subsection (1)—
 
@@ -16352,7 +16352,7 @@ at any reasonable time, with or without such assistance, vehicles, appliances, m
 
 <details><summary>Amendment history</summary>
 
-- Section 333(1A): inserted, on 17 January 2005, by [section 32](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320785) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 333(1A): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -17065,15 +17065,17 @@ shall not affect any right, interest, or title, to any land or water acquired, a
 
 (2) Any person may take, use, dam, divert, or discharge into, any water in which the Crown has an interest, without obtaining the consent of the Crown, if the taking, use, damming, diversion, or discharge by that person does not contravene this Act or regulations.
 
-(3) Any person may use or occupy any land and any related part of the coastal marine area in which the Crown has a right, interest, or title, without obtaining the consent of the Crown under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the Foreshore and Seabed Endowment Revesting Act 1991 or the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md), if the use or occupation by that person does not contravene this Act or regulations.
+(3) Any person may use or occupy any part of the common marine and coastal area without obtaining consent, unless consent must be obtained under—
+
+- (a) this Act; or
+- (b) any other enactment; or
+- (c) any instrument or order made under an enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 354(1): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)of the Interpretation Act 1999 (1999 No 85).
 - Section 354(2): substituted, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 354(3): added, on 7 July 1993, by [section 159](../1993/65-resource-management-amendment-act-1993.md#DLM303588) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 354(3): amended, on 25 November 2004, by [section 33](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320786) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Section 354(3): amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
+- Section 354(3): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -17081,7 +17083,7 @@ shall not affect any right, interest, or title, to any land or water acquired, a
 
 #### 355 Vesting of reclaimed land
 
-(1) Any person or local authority may apply to the Minister of Conservation for any right, title, or interest in any land in the coastal marine area which is land of the Crown and which has been reclaimed or is proposed to be reclaimed to be vested in that person.
+(1) *\[Repealed\]*
 
 (2) Any person may apply to the Minister of Lands for any right, title, or interest in any land—
 
@@ -17090,7 +17092,7 @@ shall not affect any right, interest, or title, to any land or water acquired, a
 
 to be vested in that person.
 
-(3) Without limiting [section 355AA](#DLM239326), the relevant Minister may, if he or she thinks fit, by notice in the *Gazette*, vest in the applicant any right, title, or interest in any area of reclaimed land which is land of the Crown after—
+(3) The Minister of Lands may, if he or she thinks fit, by notice in the *Gazette*, vest in the applicant any right, title, or interest in any area of reclaimed land that forms part of a riverbed or lakebed that is not within the coastal marine area and which is land of the Crown after—
 
 - (a) determining an appropriate price (if any) to be paid by the applicant in respect thereof; and
 - (b) ensuring that the consent authority has issued a certificate under [section 245(5)(a)(ii) or (5)(b)(ii)](#DLM237630).
@@ -17105,16 +17107,18 @@ to be vested in that person.
 
 (5) The Registrar-General of Land shall, in accordance with a request made under subsection (4)(c), issue an appropriate certificate of title in respect of the right, title, or interest in the land vested by the *Gazette* notice.
 
-(6) For the purposes of this section, references to **land in the coastal marine area**, or **land which forms part of a riverbed or lakebed**, include land which was in that area or part of that bed before it was reclaimed.
+(6) For the purposes of this section, references to land that forms part of a riverbed or lakebed include land which was part of that bed before it was reclaimed.
 
 <details><summary>Amendment history</summary>
 
+- Section 355(1): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 355(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 355(3): amended, on 25 November 2004, by [section 34(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320787) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 355(4)(ab): inserted, on 25 November 2004, by [section 34(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320787) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 355(4)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 355(4)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 355(5): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 355(6): added, on 7 July 1993, by [section 160](../1993/65-resource-management-amendment-act-1993.md#DLM303589) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 355(6): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -17122,53 +17126,25 @@ to be vested in that person.
 
 #### 355AA Effect of Foreshore and Seabed Act 2004 on vesting of reclamations
 
-(1) If an application is made under [section 355(1)](#DLM239322) that relates to land reclaimed from the public foreshore and seabed, the Minister of Conservation may vest in the applicant a right, title, or interest in the relevant land under [section 355(3)](#DLM239322).
-
-(2) However, subsection (1) applies only if, before the commencement of [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004,—
-
-- (a) a coastal permit has been granted to carry out the reclamation; or
-- (b) the Minister of Conservation has entered into a written agreement with the applicant to vest a right, title, or interest in the relevant land; or
-- (c) an enactment has provided for a right, title, or interest in the relevant land to be vested in the applicant.
-
-(3) If subsection (1) does not apply, the Minister of Conservation—
-
-- (a) must not vest an estate in fee simple in the relevant land; but
-- (b) may vest in the applicant a lesser right, title, or interest in the reclaimed land.
-
-(4) Subsection (3)(b) applies,—
-
-- (a) in the case of a port company or port operator referred to in [section 107B(2)(e)](#DLM234803),—
-  - (i) for a leasehold interest granted to it, so long as that interest does not exceed 50 years (though it may include a perpetual right of renewal on the same terms as the original lease, to the extent that the land continues to be used for port facilities):
-  - (ii) for any other interest granted to it, so long as that interest, together with any rights of renewal, does not exceed 50 years; and
-- (b) in the case of any other entity, so long as the interest granted to it, together with any rights of renewal, does not exceed 50 years.
-
-(5) In vesting an interest in reclaimed land under subsection (4), the Minister of Conservation may impose encumbrances or restrictions on the right, title, or interest in order to—
-
-- (a) control the use to which the land may be put:
-- (b) protect access rights in the coastal marine area, subject to any limits imposed by or under any enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 355AA: inserted, on 25 November 2004, by [section 35](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320788) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 355AA: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239328"></a>
 
 #### 355AB Application for renewals
 
-(1) The holder of a right, title, or interest granted under [section 355AA(3)(b)](#DLM239326)—
-
-- (a) may apply to the Minister of Conservation, not later than 3 months before the expiry of the existing right, title, or interest, for a renewal of the right, title, or interest in the same, or part of the same, relevant land; and
-- (b) has the right to have the application considered and determined before any other application may be considered for a right, title, or interest in the same land.
-
-(2) If an application is made under subsection (1), the holder may continue to operate under the existing right, title, or interest until the application is determined.
-
 <details><summary>Amendment history</summary>
 
-- Section 355AB: inserted, on 25 November 2004, by [section 35](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320788) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Section 355AB: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239330"></a>
 
@@ -17438,7 +17414,11 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (ba) prescribing those offences under this Act that constitute infringement offences against this Act:
 - (bb) prescribing forms of infringement notices, and any other particulars to be contained in infringement notices, and prescribing the infringement fee (not exceeding $1,000) for each infringement offence, which may be different fees for different offences:
 - (bc) prescribing forms of reminder notices to be used in respect of infringement offences against this Act:
-- (c) prescribing the amount, methods for calculating the amount, and circumstances and manner in which holders of resource consents shall be liable to pay for the occupation of the coastal marine area, the bed of any river or lake which is land of the Crown, and the extraction of sand, shingle, shell, and other natural materials from lands of the Crown, and the use of geothermal energy:
+- (c) prescribing the amount, methods for calculating the amount, and circumstances and manner in which holders of resource consents are liable to pay for—
+  - (i) the occupation of the coastal marine area, to the extent that it is within the common marine and coastal area; and
+  - (ii) the occupation of the bed of any river or lake that is land of the Crown; and
+  - (iii) the extraction of any sand, shingle, shell, and other natural materials from an area described in subparagraph (i) or (ii); and
+  - (iv) the use of geothermal energy:
 - (d) requiring the holders of water permits, discharge permits, coastal permits, or land use consents granted for any activity that would otherwise contravene [section 13](#DLM231970), to keep records for any purpose under this Act, and prescribing the nature of records, information, and returns, and the form, manner, and times in or at which they shall be kept or furnished:
 - (e) providing for any project or work to be a network utility operation for the purpose of [section 166](#DLM236206):
 - (f) prescribing the practice and procedure of the Environment Court and the form of proceedings, both under this Act and in relation to the exercise of any jurisdiction conferred on the court by any other Act:
@@ -17490,8 +17470,7 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(ba): inserted, on 2 September 1996, by [section 19](../1996/160-resource-management-amendment-act-1996.md#DLM407478) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(bb): inserted, on 2 September 1996, by [section 19](../1996/160-resource-management-amendment-act-1996.md#DLM407478) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(bc): inserted, on 9 October 2006, by [section 36(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372700) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 360(1)(c): amended, on 7 July 1993, by [section 163(2)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 360(1)(c): amended, on 7 July 1993, by [section 163(2)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 360(1)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 360(1)(f): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 360(1)(h): amended, on 7 July 1993, by [section 163(3)(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 360(1)(h): amended, on 7 July 1993, by [section 163(3)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303592) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -19821,11 +19800,12 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 - (a) the Minister of Conservation; and
 - (b) iwi authorities of the region; and
-- (c) the board of any foreshore and seabed reserve in the region.
+- (c) any customary marine title group in the region.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(2): substituted, on 17 January 2005, by [section 36(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 1 clause 2(2)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -19839,7 +19819,7 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 - (b) those other Ministers of the Crown who may be affected by the policy statement or plan; and
 - (c) local authorities who may be so affected; and
 - (d) the tangata whenua of the area who may be so affected, through iwi authorities; and
-- (e) the board of any foreshore and seabed reserve in the area.
+- (e) any customary marine title group in the area.
 
 (2) A local authority may consult anyone else during the preparation of a proposed policy statement or plan.
 
@@ -19855,7 +19835,7 @@ All charges fixed by special order made under section 24K of the Water and Soil 
 
 - Schedule 1 clause 3(1)(d): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 3(1)(d): amended, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 3(1)(e): added, on 17 January 2005, by [section 36(2)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 1 clause 3(1)(e): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1 clause 3(3)(b): amended, on 20 August 1998, by [section 27](../1994/105-resource-management-amendment-act-1994.md#DLM341428) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Schedule 1 clause 3(4): added, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 
@@ -20013,8 +19993,8 @@ and shall send a copy of the public notice to any other person who, in the terri
 - (c) in the case of a regional coastal plan, the Minister of Conservation and the appropriate regional conservator for the Department of Conservation; and
 - (d) in the case of a district plan, the regional council and adjacent local authorities; and
 - (e) in the case of a policy statement or regional plan, constituent territorial authorities, and adjacent regional councils; and
-- (f) the tangata whenua of the area, through iwi authorities; and
-- (g) the board of any foreshore and seabed reserve in the area.
+- (f) the tangata whenua of the area, through iwi authorities.
+- (g) *\[Repealed\]*
 
 (5) A local authority shall make any proposed policy statement or plan prepared by it available in every public library in its area and in every other place in its area that it considers appropriate.
 
@@ -20030,9 +20010,9 @@ and shall send a copy of the public notice to any other person who, in the terri
 - Schedule 1 clause 5(1C): inserted, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(3)(b): amended, on 7 July 1993, by [section 211(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(4)(b): repealed, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Schedule 1 clause 5(4)(f): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1 clause 5(4)(f): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Schedule 1 clause 5(4)(f): amended, on 17 January 2005, by [section 36(3)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 5(4)(g): added, on 17 January 2005, by [section 36(3)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 1 clause 5(4)(g): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -20503,8 +20483,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - (c) in the case of a regional coastal plan, the Minister of Conservation and the appropriate regional conservator for the Department of Conservation; and
 - (d) in the case of a district plan, the regional council and adjacent territorial authorities; and
 - (e) in the case of a policy statement or regional plan, constituent territorial authorities and adjacent regional councils; and
-- (f) the tangata whenua of the area, through iwi authorities; and
-- (g) the board of any foreshore and seabed reserve in the area.
+- (f) the tangata whenua of the area, through iwi authorities.
+- (g) *\[Repealed\]*
 
 (5) The local authority shall provide 1 copy of its operative policy statement or plan to every public library in its area.
 
@@ -20516,9 +20496,9 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - Schedule 1 clause 20(2): substituted, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 20(3): repealed, on 7 July 1993, by [section 219](../1993/65-resource-management-amendment-act-1993.md#DLM303752) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 20(4)(b): repealed, on 1 October 2009, by [section 149(15)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 20(4)(f): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1 clause 20(4)(f): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Schedule 1 clause 20(4)(f): amended, on 17 January 2005, by [section 36(4)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-- Schedule 1 clause 20(4)(g): added, on 17 January 2005, by [section 36(4)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320791) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 1 clause 20(4)(g): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -21383,13 +21363,13 @@ To avoid doubt, [clause 1(h)](#DLM242009) obliges an applicant to report as to t
 
 <a id="DLM242016"></a>
 
-#### 1A Matters that must be included in an assessment of effects on the environment
+#### 1A Matters to be included in assessment of effects on environment
 
-An assessment of effects on the environment for the purposes of [section 88](#DLM233858) must include, in a case where a recognised customary activity is, or is likely to be, adversely affected, a description of possible alternative locations or methods for the proposed activity (unless written approval for that activity is given by the holder of the customary rights order).
+An assessment of effects on the environment for the purposes of [section 88](#DLM233858) must include, in a case where the activity for which a resource consent is sought will, or is likely to, have adverse effects that are more than minor on the exercise of a protected customary right, a description of possible alternative locations or methods for the exercise of the proposed activity (unless written approval for the proposed activity is given by the protected customary rights group).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1A: inserted, on 17 January 2005, by [section 37](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320792) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 4 clause 1A: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -22455,323 +22435,7 @@ Te Uri o Hau Claims Settlement Act 2002
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242517"></a>
-
-#### 1 Application and interpretation
-
-(1) This schedule applies if a customary rights order has been made and appeals (if any) have been disposed of.
-
-(2) In this schedule, **regional council** includes the Chatham Islands Council.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 1: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242519"></a>
-
-### Part 1 Controls by the Minister of Conservation
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 Part 1: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242520"></a>
-
-#### 2 Power to impose controls
-
-The Minister of Conservation may impose controls (including terms, standards, and restrictions) on a recognised customary activity only if he or she considers that—
-
-- (a) the activity has, or may have, a significant adverse effect on the environment; and
-- (b) the controls—
-  - (i) will not prevent the activity; and
-  - (ii) are reasonable and, in the circumstances, not unduly restrictive; and
-  - (iii) are necessary to avoid, remedy, or mitigate any significant adverse effects of the activity on the environment.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 2: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242521"></a>
-
-#### 3 Prerequisites before controls may be imposed
-
-(1) The Minister of Conservation must not impose controls on a recognised customary activity under [clause 2](#DLM242520) unless—
-
-- (a) the Minister has either—
-  - (i) received, under [clause 11](#DLM242530), a copy of an adverse effects report in relation to that activity; or
-  - (ii) carried out his or her own adverse effects assessment and completed his or her own adverse effects report; and
-- (b) the Minister has consulted with the holder of the customary rights order and the Minister of Māori Affairs.
-
-(2) In addition to the consultation required by subclause (1)(b), the Minister of Conservation may seek any relevant information and views before imposing controls on a recognised customary activity.
-
-(3) The Minister of Conservation must not undertake an assessment under subclause (1)(a)(ii) if, before he or she has begun an assessment, the relevant regional council notifies the Minister of Conservation under [clause 7](#DLM242526) that it is carrying out an adverse effects assessment of the recognised customary activity in accordance with [clause 6](#DLM242525).
-
-(4) The Minister of Conservation must give written notice of his or her decision to carry out an adverse effects assessment under subclause (1)(a)(ii) not later than 5 working days after making that decision, to—
-
-- (a) the relevant regional council; and
-- (b) the holder of the relevant customary rights order.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 3: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242522"></a>
-
-#### 4 Matters to be considered
-
-The Minister of Conservation, when considering whether to impose controls on a recognised customary activity,—
-
-- (a) must have regard to—
-  - (i) the effects on the environment of the activity; and
-  - (ii) any adverse effects report received by the Minister in relation to that recognised customary activity; and
-  - (iii) the views expressed by the persons with whom the Minister has consulted; and
-  - (iv) any other relevant information and views that the Minister has received; and
-- (b) may have regard to—
-  - (i) any relevant national policy statement:
-  - (ii) the New Zealand coastal policy statement:
-  - (iii) the relevant regional policy statement or proposed regional policy statement:
-  - (iv) any relevant plan or proposed plan:
-  - (v) any relevant planning document lodged with the regional council and recognised by an iwi authority, to the extent that the content of the document has a bearing on the resource management issues of the region.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 4: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242523"></a>
-
-#### 5 Timing and notification
-
-The Minister of Conservation must—
-
-- (a) decide whether to impose controls on a recognised customary activity no later than 60 working days after—
-  - (i) receiving an adverse effects report on the activity from the regional council; or
-  - (ii) giving notice under [clause 3(4)](#DLM242521) that the Minister will be carrying out his or her own assessment of that activity; and
-- (b) give written notice of his or her decision, and the reasons for it, to—
-  - (i) the relevant regional council; and
-  - (ii) the holder of the customary rights order; and
-  - (iii) the Minister of Māori Affairs; and
-  - (iv) the chief executive of the Ministry of Justice.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 5: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242524"></a>
-
-### Part 2 Adverse effects assessment and report by regional council
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 Part 2: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242525"></a>
-
-#### 6 Adverse effects assessment
-
-(1) A regional council must, not later than 5 working days after being so directed by the Minister of Conservation under [section 17B](#DLM232510), begin an adverse effects assessment of a recognised customary activity that may be carried out in its region.
-
-(2) If a regional council has not been notified by the Minister of Conservation under [clause 3(4)](#DLM242521) that the Minister intends to carry out his or her own adverse effects assessment, the regional council may, of its own initiative, carry out an adverse effects assessment of, and prepare an adverse effects report on, the recognised customary activity.
-
-(3) However, the regional council may only carry out an assessment under subclause (2) if—
-
-- (a) it begins the assessment, for any reason, not later than 20 working days after the customary rights order is made; or
-- (b) at any time after the expiry of the 20-working day period referred to in paragraph (a), it considers that the effects of the activity on the environment are, or are likely to be, materially different from those effects considered when, whichever is the latest,—
-  - (i) the customary rights order was made; or
-  - (ii) controls were last imposed; or
-  - (iii) the controls were last reviewed under [Part 3](#DLM242531) of this schedule.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 6: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242526"></a>
-
-#### 7 Notice regarding adverse effects assessment
-
-(1) A regional council must give written notice regarding an adverse effects assessment in relation to a recognised customary activity if—
-
-- (a) it decides to carry out an adverse effects assessment under [clause 6(2)](#DLM242525); or
-- (b) in the period between the date the relevant customary rights order was made and 20 working days after that date, it decides not to carry out an adverse effects assessment; or
-- (c) it is directed by the Minister of Conservation under [clause 6(1)](#DLM242525) to begin an adverse effects assessment.
-
-(2) The written notice required by subclause (1) must be given to—
-
-- (a) the Minister of Conservation; and
-- (b) the holder of the relevant customary rights order.
-
-(3) Written notice given under subclause (1) must be given,—
-
-- (a) for an assessment required by the Minister of Conservation under [clause 6(1)](#DLM242525), not later than 5 working days after receiving a direction from that Minister:
-- (b) for an assessment under [clause 6(3)(a) or (b)](#DLM242525), not later than 5 working days after deciding to carry out an adverse effects assessment:
-- (c) for a decision referred to in subclause (1)(b), not later than 25 working days after the customary rights order was made.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 7: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242527"></a>
-
-#### 8 Process
-
-A regional council, in carrying out an adverse effects assessment of a recognised customary activity,—
-
-- (a) must seek the views of the holder of the customary rights order; and
-- (b) may seek any relevant information.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 8: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242528"></a>
-
-#### 9 Matters to be considered
-
-A regional council, in carrying out an adverse effects assessment of a recognised customary activity,—
-
-- (a) must have regard to—
-  - (i) the effects on the environment of the activity; and
-  - (ii) any relevant information and views it has received; and
-- (b) may have regard to—
-  - (i) any relevant national policy statement:
-  - (ii) the New Zealand coastal policy statement:
-  - (iii) its regional policy statement or proposed regional policy statement:
-  - (iv) any relevant plan or proposed plan:
-  - (v) any relevant planning document lodged with the regional council and recognised by an iwi authority, to the extent that the content of the document has a bearing on the resource management issues of the region.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 9: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242529"></a>
-
-#### 10 Adverse effects report
-
-(1) A regional council must complete its adverse effects assessment and adverse effects report no later than 40 working days after giving notice of the assessment under [clause 7](#DLM242526).
-
-(2) The regional council must include in its adverse effects report—
-
-- (a) details of the recognised customary activity and the effects on the environment of the recognised customary activity; and
-- (b) an outline of the information received and any views expressed by the holder of the customary rights order; and
-- (c) whether it considers the recognised customary activity has, or may have, a significant adverse effect on the environment; and
-- (d) its recommendations (if any) to the Minister of Conservation on any controls it considers the Minister of Conservation should impose under [clause 2](#DLM242520); and
-- (e) the reasons for any recommendations.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 10: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242530"></a>
-
-#### 11 Report to be given to Minister of Conservation and holder
-
-No later than 5 working days after completing an adverse effects report, a regional council must give a copy to—
-
-- (a) the Minister of Conservation; and
-- (b) the holder of a customary rights order.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 11: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242531"></a>
-
-### Part 3 Review of controls by the Minister of Conservation
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 Part 3: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242532"></a>
-
-#### 12 Review
-
-The Minister of Conservation may—
-
-- (a) review, in accordance with [clauses 13](#DLM242533) and [14](#DLM242534), controls imposed on a recognised customary activity; and
-- (b) after reviewing the controls,—
-  - (i) confirm them; or
-  - (ii) revoke them; or
-  - (iii) revoke them and impose new controls (which may include some or all of the reviewed controls).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 12: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242533"></a>
-
-#### 13 Procedure for review
-
-(1) If the Minister of Conservation reviews controls under [clause 12](#DLM242532), he or she must either—
-
-- (a) request, under [section 17B](#DLM232510), the regional council—
-  - (i) to carry out an adverse effects assessment; and
-  - (ii) prepare an adverse effects report under [clauses 6 to 11](#DLM242525); or
-- (b) notify the regional council that the Minister will carry out an adverse effects assessment under [clause 3(4)](#DLM242521).
-
-(2) [Clauses 2 to 5](#DLM242520)—
-
-- (a) apply (with all necessary changes) to a review of controls by the Minister of Conservation; and
-- (b) are to be read, in relation to a review, as if all references in those clauses to controls imposed by the Minister of Conservation on a recognised customary activity were references to controls on a recognised customary activity imposed or confirmed by the Minister after a review.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 13: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
-
-</details>
-
-<a id="DLM242534"></a>
-
-#### 14 Timing of review
-
-(1) The Minister of Conservation—
-
-- (a) may review the controls imposed on a recognised customary activity at any time; and
-- (b) must carry out a review of those controls if the holder of the customary rights order requests a review in writing.
-
-(2) The holder of a customary rights order may request a review under subclause (1)(b) only if—
-
-- (a) at least 2 years have passed since the controls were imposed or since they were last reviewed; or
-- (b) the holder considers, on reasonable grounds, that the effects of the activity on the environment are, or are likely to be, materially different from those effects considered when, whichever is the later,—
-  - (i) the controls were last imposed; or
-  - (ii) the controls were last reviewed under [Part 3](#DLM242531) of this schedule.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 12 clause 14: added, on 17 January 2005, by [section 38](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320794) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Schedule 12: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -23754,7 +23418,7 @@ This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23795,7 +23459,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
+
 Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 41(2)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
