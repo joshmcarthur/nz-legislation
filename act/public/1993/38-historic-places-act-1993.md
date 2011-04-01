@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Historic Places Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 1 April 2011
 
 **Assent:** 17 May 1993
 
@@ -59,6 +59,8 @@ In this Act, unless the context otherwise requires,—
 
 **Council** means the Maori Heritage Council established by [section 84(1)](#DLM301196)
 
+**customary marine title area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **Environment Court** means the Environment Court continued by [section 247](../1991/69-resource-management-act-1991.md#DLM237638) of the Resource Management Act 1991
 
 **financial year** means the 12 months ending on the close of 30 June or any other date determined for the Trust by the Minister of Finance
@@ -94,6 +96,8 @@ In this Act, unless the context otherwise requires,—
 **Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **occupier** means the inhabitant occupier of any property
+
+**planning document** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **public notice** means a notice published in—
 
@@ -131,6 +135,7 @@ together with such other public notice (if any) as the Trust thinks desirable in
 <details><summary>Amendment history</summary>
 
 - Section 2 **chief executive**: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2 **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **Director-General**: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 2 **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **financial year**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -139,6 +144,7 @@ together with such other public notice (if any) as the Trust thinks desirable in
 - Section 2 **historic place** paragraph (a)(iv): inserted, on 1 August 2006, by [section 4(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) of the Historic Places Amendment Act 2006 (2006 No 33).
 - Section 2 **Minister**: substituted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 2 **occupier**: substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 **planning document**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **regional council** paragraph (b): repealed, on 1 August 2006, by [section 4(3)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) of the Historic Places Amendment Act 2006 (2006 No 33).
@@ -328,6 +334,8 @@ Where the Trust has reasonable cause to believe that work that will destroy, dam
 
 (3A) In exercising a power under any of subsections (1) to (3), the Trust must have regard (in accordance with the provisions of the relevant Act) to a statutory acknowledgement that relates to the site or sites concerned.
 
+(3B) The Trust must comply with [section 89](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213418) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
 (4) The Trust shall make its decision within 3 months after an application in respect of a site is lodged with the Trust under [section 11](#DLM300607) or [section 12](#DLM300608), unless the Trust, by written notice to the applicant, requires the applicant to provide further information relating to the application.
 
 (5) Subject to subsections (6) and (7) or where the Trust requires further information under subsection (4), the Trust may extend the time period specified in subsection (4).
@@ -351,6 +359,7 @@ Where the Trust has reasonable cause to believe that work that will destroy, dam
 <details><summary>Amendment history</summary>
 
 - Section 14(3A): inserted, on 1 October 1998, by [section 228](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430073) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 14(3B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 14(10): substituted, on 1 August 2003, by [section 102(1)](../2003/23-resource-management-amendment-act-2003.md#DLM197006) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -487,6 +496,8 @@ may appeal against that declaration, decision, condition, or review to the Envir
 
 (6A) For the purposes of subsection (6)(e), if the court has regard to a statutory acknowledgement, the court must have regard to the statutory acknowledgement in accordance with the provisions of the relevant Act.
 
+(6B) In determining an appeal in respect of a decision made under [section 14(1)(a) or (b)](#DLM300610) that relates to a customary marine title area, the court must have particular regard to any planning documents lodged with the New Zealand Historic Places Trust under [section 89](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213418) of the Marine and Coastal Area (Takutai Moana) Act 2011 that are relevant to an archaeological site within the customary marine title area.
+
 (7) Nothing in this section limits or affects the powers of the Trust to issue a requirement for a heritage order.
 
 <details><summary>Amendment history</summary>
@@ -501,6 +512,7 @@ may appeal against that declaration, decision, condition, or review to the Envir
 - Section 20(6)(e): added, on 1 October 1998, by [section 229(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430074) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 20(6)(f): added, on 1 August 2006, by [section 5](../2006/33-historic-places-amendment-act-2006.md#DLM374635) of the Historic Places Amendment Act 2006 (2006 No 33).
 - Section 20(6A): inserted, on 1 October 1998, by [section 229(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430074) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 20(6B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -2465,7 +2477,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ### 1 General
 
-This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 27 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Historic Places Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2505,6 +2517,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 [Historic Places Amendment Act 2008](../2008/12-historic-places-amendment-act-2008.md#DLM1209000) (2008 No 12)
 
