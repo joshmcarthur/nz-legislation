@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2010-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 19 August 2000
 
@@ -236,6 +236,8 @@ In this Act, unless the context otherwise requires,—
 
 **individual employment agreement** means an employment agreement entered into by 1 employer and 1 employee who is not bound by a collective agreement that binds the employer
 
+**intended agreement** includes part of an intended agreement
+
 **Judge** means a Judge of the court; and includes a temporary Judge
 
 **Labour Inspector** means an employee of the department designated under [section 223](#DLM61444) to be a Labour Inspector
@@ -248,6 +250,8 @@ In this Act, unless the context otherwise requires,—
 
 **member of the Authority** means a member of the Authority who holds office under [section 166(1)](#DLM60949); and includes a temporary member who holds office under [section 172](#DLM60956)
 
+**minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386)
+
 **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
 **person intending to work** means a person who has been offered, and accepted, work as an employee; and **intended work** has a corresponding meaning
@@ -259,6 +263,11 @@ In this Act, unless the context otherwise requires,—
 **Registrar of the court** means any employee of the department designated under [section 198](#DLM60997) to act as the Registrar of the court
 
 **Registrar of Unions** means the employee of the department appointed under [section 27](#DLM58654) to be the Registrar of Unions
+
+**relevant Acts**—
+
+- (a) in [sections 223A](#DLM3642204) and [223B](#DLM3642205), means the Acts specified in [section 223(1)](#DLM61444):
+- (b) in [sections 223D](#DLM3641367) to [223F](#DLM3642207), means the Acts specified in [section 223(1)](#DLM61444), except [Part 5](#DLM58658) of this Act
 
 **strike** has the meaning given to it by [section 81](#DLM59966)
 
@@ -273,6 +282,9 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 5 **minimum entitlements**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 5 **relevant Acts**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -537,7 +549,7 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 
 #### 20 Access to workplaces
 
-(1) A representative of a union is entitled, in accordance with this section and [section 21](#DLM58646), to enter a workplace—
+(1) A representative of a union is entitled, in accordance with this section and [sections 20A](#DLM3640629) and [21](#DLM58646), to enter a workplace—
 
 - (a) for purposes related to the employment of its members; or
 - (b) for purposes related to the union's business; or
@@ -558,7 +570,7 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 - (b) to seek to recruit employees as union members:
 - (c) to provide information on the union and union membership to any employee on the premises.
 
-(4) A discussion in a workplace between an employee and a representative of a union, who is entitled under this section and [section 21](#DLM58646) to enter the workplace for the purpose of the discussion,—
+(4) A discussion in a workplace between an employee and a representative of a union, who is entitled under this section and [sections 20A](#DLM3640629) and [21](#DLM58646) to enter the workplace for the purpose of the discussion,—
 
 - (a) must not exceed a reasonable duration; and
 - (b) is not to be treated as a union meeting for the purposes of [section 26](#DLM58652).
@@ -569,8 +581,32 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): amended, on 1 April 2011, by [section 5](../2010/125-employment-relations-amendment-act-2010.md#DLM3172519) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 20(4): added, on 1 December 2004, by [section 9](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315924) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 20(4): amended, on 1 April 2011, by [section 5](../2010/125-employment-relations-amendment-act-2010.md#DLM3172519) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 20(5): added, on 1 December 2004, by [section 9](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315924) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+<a id="DLM3640629"></a>
+
+#### 20A Representative of union must obtain consent to enter workplace
+
+(1) Before entering a workplace under [section 21](#DLM58646), a representative of a union must request and obtain the consent of the employer or a representative of the employer.
+
+(2) If a representative of a union makes a request under subsection (1),—
+
+- (a) the employer or representative of the employer must not unreasonably withhold consent; and
+- (b) the employer or representative of the employer must advise the representative of the union of the employer's or representative of the employer's decision as soon as is reasonably practicable but no later than the working day after the date on which the request was received; and
+- (c) the consent of the employer or representative of the employer (as the case may be) must be treated as having been obtained if the employer or representative of the employer does not respond to the request within 2 working days after the date on which the request was received.
+
+(3) If an employer or a representative of an employer withholds consent under subsection (2), the employer or representative of the employer must, as soon as is reasonably practicable but no later than the working day after the date of the decision, give reasons in writing for that decision to the representative of the union who made the request.
+
+(4) This section is subject to [sections 22](#DLM58647) and [23](#DLM58648) (which specify when access to workplaces may be denied).
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 1 April 2011, by [section 6](../2010/125-employment-relations-amendment-act-2010.md#DLM3172520) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -605,9 +641,15 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 - (c) the date and time of entry; and
 - (d) the purpose or purposes of the entry.
 
-(5) Nothing in subsections (1) to (4) allows an employer to unreasonably deny a representative of a union access to a workplace.
+(5) *\[Repealed\]*
 
 1991 No 22 s 14(2)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(5): repealed, on 1 April 2011, by [section 7](../2010/125-employment-relations-amendment-act-2010.md#DLM3172522) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM58647"></a>
 
@@ -657,11 +699,19 @@ A representative of a union may be denied access to a workplace if—
 
 Every person is liable to a penalty, imposed by the Authority, who, without lawful excuse,—
 
-- (a) refuses to allow a representative of a union to enter a workplace; or
+- (a) contravenes [section 20A(2)(a)](#DLM3640629) by unreasonably withholding consent in relation to a request by a representative of a union under [section 20A(1)](#DLM3640629) to enter a workplace; or
+- (ab) fails to give reasons in writing for withholding consent to access to a workplace in accordance with [section 20A(3)](#DLM3640629); or
 - (b) obstructs a representative of a union in entering a workplace or in doing anything reasonably necessary for or incidental to the purpose for entering the workplace; or
 - (c) wilfully fails to comply with [section 21](#DLM58646).
 
 1991 No 22 s 14(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(a): substituted, on 1 April 2011, by [section 8](../2010/125-employment-relations-amendment-act-2010.md#DLM3172523) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 25(ab): inserted, on 1 April 2011, by [section 8](../2010/125-employment-relations-amendment-act-2010.md#DLM3172523) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 ### Union meetings
 
@@ -787,9 +837,12 @@ The object of this Part is—
 
 (5) This section does not limit the application of the duty of good faith in [section 4](#DLM58328) in relation to bargaining for a collective agreement.
 
+(6) To avoid doubt, this section does not prevent an employer from communicating with the employer's employees during collective bargaining (including, without limitation, the employer's proposals for the collective agreement) as long as the communication is consistent with subsection (1)(d) of this section and the duty of good faith in [section 4](#DLM58328).
+
 <details><summary>Amendment history</summary>
 
 - Section 32(1)(ca): inserted, on 1 December 2004, by [section 11](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315926) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 32(6): added, on 1 April 2011, by [section 9](../2010/125-employment-relations-amendment-act-2010.md#DLM3172524) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -1755,8 +1808,8 @@ The object of this Part is—
 
 (2) The employer must do at least the following things:
 
-- (a) provide to the employee a copy of the intended agreement, or the part of the intended agreement, under discussion; and
-- (b) advise the employee that he or she is entitled to seek independent advice about the intended agreement or any part of the intended agreement; and
+- (a) provide to the employee a copy of the intended agreement under discussion; and
+- (b) advise the employee that he or she is entitled to seek independent advice about the intended agreement; and
 - (c) give the employee a reasonable opportunity to seek that advice; and
 - (d) consider any issues that the employee raises and respond to them.
 
@@ -1773,6 +1826,8 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 1 December 2004, by [section 23](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315959) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 63A(2)(a): amended, on 1 April 2011, by [section 10(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331907) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 63A(2)(b): amended, on 1 April 2011, by [section 10(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331907) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -1812,9 +1867,12 @@ The object of this Part is—
 
 (3) To determine for the purposes of subsection (1) whether the work of an employee is covered by a collective agreement that binds the employer, a collective agreement that includes a coverage clause referring to named employees, or the work or type of work done by named employees, to whom the collective agreement applies, must be treated as covering the work or type of work done by the named employees (whether done by those employees or any other employees).
 
+(4) An employer who fails to comply with this section is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+
 <details><summary>Amendment history</summary>
 
 - Section 65(3): added, on 1 December 2004, by [section 25](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315963) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 65(4): added, on 1 April 2011, by [section 12](../2010/125-employment-relations-amendment-act-2010.md#DLM3172527) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -1904,7 +1962,7 @@ The object of this Part is—
 
 #### 67A When employment agreement may contain provision for trial period for 90 days or less
 
-(1) An employment agreement containing a trial provision, as defined in subsection (2), may be entered into by an employee, as defined in subsection (3), and an employer as defined in subsection (4).
+(1) An employment agreement containing a trial provision, as defined in subsection (2), may be entered into by an employee, as defined in subsection (3), and an employer.
 
 (2) **Trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
 
@@ -1914,7 +1972,7 @@ The object of this Part is—
 
 (3) **Employee** means an employee who has not been previously employed by the employer.
 
-(4) **Employer** means an employer who, at the beginning of the day on which the employment agreement is entered into, employs fewer than 20 employees.
+(4) *\[Repealed\]*
 
 (5) To avoid doubt, a trial provision may be included in an employment agreement under—
 
@@ -1924,6 +1982,8 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 67A: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 67A(1): amended, on 1 April 2011, by [section 13(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172528) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 67A(4): repealed, on 1 April 2011, by [section 13(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172528) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -3686,13 +3746,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 79 Eligible employee taking employment relations education leave entitled to ordinary pay
 
-(1) An employer must pay to an eligible employee the employee's relevant daily pay (as defined in [section 9](../2003/129-holidays-act-2003.md#DLM236856) of the Holidays Act 2003) for every day or part of a day taken by the employee as employment relations education leave.
+(1) An employer must pay to an eligible employee the employee's relevant daily pay as defined in [section 9](../2003/129-holidays-act-2003.md#DLM236856) of the Holidays Act 2003 or average daily pay calculated in accordance with [section 9A](../2003/129-holidays-act-2003.md#DLM3635918) of that Act (as the case may be) for every day or part of a day taken by the employee as employment relations education leave.
 
 (2) However, an employer is not required to comply with subsection (1) in respect of any day for which the eligible employee is paid weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 <details><summary>Amendment history</summary>
 
-- Section 79(1): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 79(1): substituted, on 1 April 2011, by [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 79(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
 </details>
@@ -4290,12 +4350,13 @@ The object of this Part is—
 - (a) to recognise that, in resolving employment relationship problems, access to both information and mediation services is more important than adherence to rigid formal procedures; and
 - (ab) to recognise that employment relationship problems are more likely to be resolved quickly and successfully if the problems are first raised and discussed directly between the parties to the relationship; and
 - (b) to continue to give special attention to personal grievances, and to facilitate the raising of personal grievances with employers; and
-- (c) to recognise the importance of reinstatement as a remedy; and
+- (c) *\[Repealed\]*
 - (d) to ensure that the role of the Authority and the court in resolving employment relationship problems is to determine the rights and obligations of the parties rather than to fix terms and conditions of employment.
 
 <details><summary>Amendment history</summary>
 
 - Section 101(ab): inserted, on 1 December 2004, by [section 37](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316433) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 101(c): repealed, on 1 April 2011, by [section 14](../2010/125-employment-relations-amendment-act-2010.md#DLM3172529) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -4346,11 +4407,27 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 #### 103A Test of justification
 
-For the purposes of [section 103(1)(a) and (b)](#DLM60322), the question of whether a dismissal or an action was justifiable must be determined, on an objective basis, by considering whether the employer's actions, and how the employer acted, were what a fair and reasonable employer would have done in all the circumstances at the time the dismissal or action occurred.
+(1) For the purposes of [section 103(1)(a)](#DLM60322) and (b), the question of whether a dismissal or an action was justifiable must be determined, on an objective basis, by applying the test in subsection (2).
+
+(2) The test is whether the employer's actions, and how the employer acted, were what a fair and reasonable employer could have done in all the circumstances at the time the dismissal or action occurred.
+
+(3) In applying the test in subsection (2), the Authority or the court must consider—
+
+- (a) whether, having regard to the resources available to the employer, the employer sufficiently investigated the allegations against the employee before dismissing or taking action against the employee; and
+- (b) whether the employer raised the concerns that the employer had with the employee before dismissing or taking action against the employee; and
+- (c) whether the employer gave the employee a reasonable opportunity to respond to the employer's concerns before dismissing or taking action against the employee; and
+- (d) whether the employer genuinely considered the employee's explanation (if any) in relation to the allegations against the employee before dismissing or taking action against the employee.
+
+(4) In addition to the factors described in subsection (3), the Authority or the court may consider any other factors it thinks appropriate.
+
+(5) The Authority or the court must not determine a dismissal or an action to be unjustifiable under this section solely because of defects in the process followed by the employer if the defects were—
+
+- (a) minor; and
+- (b) did not result in the employee being treated unfairly.
 
 <details><summary>Amendment history</summary>
 
-- Section 103A: inserted, on 1 December 2004, by [section 38](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316434) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 103A: substituted, on 1 April 2011, by [section 15](../2010/125-employment-relations-amendment-act-2010.md#DLM3172530) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -4727,16 +4804,20 @@ Where the Authority or the court determines that an employee has a personal grie
 
 <a id="DLM60368"></a>
 
-#### 125 Reinstatement to be primary remedy
+#### 125 Remedy of reinstatement
 
-(1) This section applies where—
+(1) This section applies if—
 
-- (a) the remedies sought by or on behalf of an employee in respect of a personal grievance include reinstatement (as described in [section 123(a)](#DLM60364)); and
-- (b) it is determined that the employee did have a personal grievance.
+- (a) it is determined that the employee has a personal grievance; and
+- (b) the remedies sought by or on behalf of an employee in respect of a personal grievance include reinstatement (as described in [section 123(1)(a)](#DLM60364)).
 
-(2) If this section applies the Authority must, whether or not it provides for any of the other remedies provided for in [section 123](#DLM60364), provide, wherever practicable, for reinstatement as described in section 123(a).
+(2) The Authority may, whether or not it provides for any of the other remedies specified in [section 123](#DLM60364), provide for reinstatement if it is practicable and reasonable to do so.
 
-1987 No 77 s 228(1)
+<details><summary>Amendment history</summary>
+
+- Section 125: substituted, on 1 April 2011, by [section 16](../2010/125-employment-relations-amendment-act-2010.md#DLM3172532) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60369"></a>
 
@@ -4894,6 +4975,23 @@ the whole or any part, as the case may require, of any such wages or other money
 
 1991 No 22 s 52
 
+<a id="DLM3640696"></a>
+
+#### 134A Penalty for obstructing or delaying Authority investigation
+
+(1) Every person is liable to a penalty under this Act who, without sufficient cause, obstructs or delays an Authority investigation, including failing to attend as a party before an Authority investigation (if required).
+
+(2) The power to award a penalty under subsection (1) may be exercised by the Authority—
+
+- (a) of its own motion; or
+- (b) on the application of any party to the investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 134A: inserted, on 1 April 2011, by [section 17](../2010/125-employment-relations-amendment-act-2010.md#DLM3172534) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
 <a id="DLM60382"></a>
 
 #### 135 Recovery of penalties
@@ -4906,14 +5004,16 @@ the whole or any part, as the case may require, of any such wages or other money
 
 (2) Every person who is liable to a penalty under this Act is liable,—
 
-- (a) in the case of an individual, to a penalty not exceeding $5,000:
-- (b) in the case of a company or other corporation, to a penalty not exceeding $10,000.
+- (a) in the case of an individual, to a penalty not exceeding $10,000:
+- (b) in the case of a company or other corporation, to a penalty not exceeding $20,000.
 
 (3) A claim for 2 or more penalties against the same person may be joined in the same action.
 
 (4) In any claim for a penalty the Authority or the court may give judgment for the total amount claimed, or any amount, not exceeding the maximum specified in subsection (2), or the Authority or the court may dismiss the action.
 
 (4A) The Authority or the court may order payment of a penalty by instalments, but only if the financial position of the person paying the penalty requires it.
+
+(4B) In determining whether to give judgment for a penalty, and the amount of that penalty, the Authority or the court must consider whether the person against whom the penalty is sought has previously failed to comply with an improvement notice issued under [section 223D](#DLM3641367).
 
 (5) An action for the recovery of a penalty under this Act must be commenced within 12 months after the earlier of—
 
@@ -4924,7 +5024,10 @@ the whole or any part, as the case may require, of any such wages or other money
 
 <details><summary>Amendment history</summary>
 
+- Section 135(2)(a): amended, on 1 April 2011, by [section 18(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172536) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 135(2)(b): amended, on 1 April 2011, by [section 18(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172536) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 135(4A): inserted, on 1 December 2004, by [section 44(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 135(4B): inserted, on 1 April 2011, by [section 18(3)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172536) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 135(5): substituted, on 1 December 2004, by [section 44(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -4957,6 +5060,8 @@ the whole or any part, as the case may require, of any such wages or other money
   - (i) any employment agreement; or
   - (ii) [Parts 1](#DLM58322), [3 to 6](#DLM58624), [6A](#DLM59172) (except [subpart 2](#DLM59657)), [6B](#DLM59913), [6C](#DLM1940657), [6D](#DLM1940668), [7](#DLM59935), and [9](#DLM60316); or
   - (iii) any terms of settlement or decision that [section 151](#DLM60926) provides may be enforced by compliance order; or
+  - (iiia) an enforceable undertaking that [section 223C(1)](#DLM3641391) provides may be enforced by compliance order; or
+  - (iiib) an improvement notice that [section 223D(6)](#DLM3641367) provides may be enforced by compliance order; or
   - (iv) a demand notice that [section 225(4)](#DLM61450) provides may be enforced by compliance order; or
   - (v) [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [77D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
   - (vi) [Parts 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
@@ -4982,6 +5087,8 @@ the whole or any part, as the case may require, of any such wages or other money
 
 - Section 137(1)(a)(ii): substituted, on 13 December 2006, by [section 8](../2006/41-employment-relations-amendment-act-2006.md#DLM380661) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
+- Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 137(1)(a)(xi): added, on 5 May 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 137(1)(a)(xi): amended, on 1 December 2004, by [section 45](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316442) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -4998,7 +5105,8 @@ the whole or any part, as the case may require, of any such wages or other money
 - (a) of its own motion; or
 - (b) on the application of—
   - (i) any party to the matter; or
-  - (ii) in the case of [section 137(4)(b)](#DLM60387), a health and safety inspector.
+  - (ii) in the case of [section 137(4)(b)](#DLM60387), a health and safety inspector, or
+  - (iii) in the case of [sections 223C](#DLM3641391), [223D(6)](#DLM3641367), and [225(4)(c)](#DLM61450), a Labour Inspector.
 
 (2) Before exercising its power under [section 137(2)](#DLM60387) in relation to a person who is not a party to the matter, the Authority must give that person an opportunity to appear or be represented before the Authority.
 
@@ -5020,6 +5128,8 @@ the whole or any part, as the case may require, of any such wages or other money
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(b): substituted, on 5 May 2003, by [section 33(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 138(1)(b)(ii): amended, on 1 April 2011, by [section 20](../2010/125-employment-relations-amendment-act-2010.md#DLM3172538) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 138(1)(b)(iii): added, on 1 April 2011, by [section 20](../2010/125-employment-relations-amendment-act-2010.md#DLM3172538) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 138(4A): inserted, on 1 December 2004, by [section 46](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316443) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -5235,6 +5345,7 @@ A person who wishes to access mediation services must contact an office of the d
 - (ab) may offer mediation services on the basis that, prior to the commencement of a mediation, the parties have agreed—
   - (i) that the services will be limited to a specified time; and
   - (ii) if the problem is not resolved within the specified time, the parties will resolve the problem by using the process in [section 150](#DLM60922) (with any necessary modifications); and
+- (ac) may assist the parties to resolve a problem at an early stage, including, at the request of a party, discussing the problem with that party without any representative of that party being present; and
 - (b) may receive any information, statement, admission, document, or other material, in any way that he or she thinks fit, whether or not it would be admissible in judicial proceedings.
 
 (3) To avoid doubt, the person who provides the services also decides the procedures that will be followed, which may include—
@@ -5250,6 +5361,7 @@ A person who wishes to access mediation services must contact an office of the d
 <details><summary>Amendment history</summary>
 
 - Section 147(2)(ab): inserted, on 1 December 2004, by [section 50(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316448) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 147(2)(ac): inserted, on 1 April 2011, by [section 21](../2010/125-employment-relations-amendment-act-2010.md#DLM3172539) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 147(3): added, on 1 December 2004, by [section 50(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316448) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -5285,6 +5397,23 @@ must keep confidential any statement, admission, or document created or made for
 - (c) prevents the disclosure by any person employed or engaged by the department to any other person employed or engaged by the department of matters that need to be disclosed for the purposes of giving effect to this Act; or
 - (d) applies in relation to the functions performed, or powers exercised, by any person under [section 149(2)](#DLM60919) or [section 150(2)](#DLM60922).
 
+<a id="DLM3640697"></a>
+
+#### 148A Minimum entitlements
+
+(1) Minimum entitlements may be the subject of—
+
+- (a) mediation under this Part; and
+- (b) agreed terms of settlement under [section 149(1)](#DLM60919).
+
+(2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's minimum entitlements.
+
+<details><summary>Amendment history</summary>
+
+- Section 148A: inserted, on 1 April 2011, by [section 22](../2010/125-employment-relations-amendment-act-2010.md#DLM3172540) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
 <a id="DLM60919"></a>
 
 #### 149 Settlements
@@ -5307,12 +5436,47 @@ may, at the request of the parties to the problem, and under that general author
 - (ab) the terms may not be cancelled under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979; and
 - (b) except for enforcement purposes, no party may seek to bring those terms before the Authority or the court, whether by action, appeal, application for review, or otherwise.
 
+(3A) For the purposes of subsection (3), a minor aged 16 years or over may be a party to agreed terms of settlement, and be bound by that settlement, as if the minor were a person of full age and capacity.
+
 (4) A person who breaches an agreed term of settlement to which subsection (3) applies is liable to a penalty imposed by the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 149(3)(ab): inserted, on 1 December 2004, by [section 51(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316449) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 149(3A): inserted, on 1 April 2011, by [section 23](../2010/125-employment-relations-amendment-act-2010.md#DLM3172542) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 149(4): added, on 1 December 2004, by [section 51(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316449) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+<a id="DLM3640698"></a>
+
+#### 149A Recommendation to parties
+
+(1) The parties to a problem may agree in writing—
+
+- (a) to confer the power to make a written recommendation in relation to the matters in issue on a person employed or engaged by the chief executive to provide mediation services; and
+- (b) on the date on which that person's recommendation will become final, unless the parties do not accept the recommendation.
+
+(2) The person on whom the power is conferred must, before making and signing a recommendation under that power,—
+
+- (a) explain to the parties the effect of subsections (4) and (5); and
+- (b) be satisfied that, knowing the effect of those subsections, the parties affirm their agreement.
+
+(3) Where, following the affirmation referred to in subsection (2) of an agreement made under subsection (1), a recommendation is made and signed by the person empowered to do so, a party has until the date agreed under subsection (1)(b) to give written notice to the person who made the recommendation that the party does not accept the recommendation.
+
+(4) If a party gives notice under subsection (3) that the party does not accept the recommendation,—
+
+- (a) further mediation services may be provided in order to attempt to resolve the problem; and
+- (b) either party to the problem may request those services be provided by a person other than the person who made the recommendation.
+
+(5) If a party does not give notice under subsection (3),—
+
+- (a) the recommendation becomes final and binding on, and enforceable by, the parties; and
+- (b) a party may not seek to bring that recommendation before the Authority or the court, whether by action, appeal, application for review, or otherwise, except for enforcement purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 149A: inserted, on 1 April 2011, by [section 24](../2010/125-employment-relations-amendment-act-2010.md#DLM3172543) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -5363,12 +5527,24 @@ may, at the request of the parties to the problem, and under that general author
 
 #### 151 Enforcement of terms of settlement agreed or authorised
 
-Any agreed terms of settlement that are, under [section 149(3)](#DLM60919), enforceable by the parties and any decision that, under [section 150(3)](#DLM60922), is enforceable by the parties, may be enforced—
+(1) This section applies to—
+
+- (a) any agreed terms of settlement that are enforceable by the parties under [section 149(3)](#DLM60919):
+- (b) any recommendation that is enforceable by the parties under [section 149A(5)](#DLM3640698):
+- (c) any decision that is enforceable by the parties under [section 150(3)](#DLM60922).
+
+(2) A matter referred to in subsection (1) may be enforced—
 
 - (a) by compliance order under [section 137](#DLM60387); or
 - (b) in the case of a monetary settlement, in one of the following ways:
   - (i) by compliance order under [section 137](#DLM60387):
-  - (ii) by using, as if the settlement or decision were an order enforceable under [section 141](#DLM60901), the procedure applicable under section 141.
+  - (ii) by using, as if the settlement, recommendation, or decision were an order enforceable under [section 141](#DLM60901), the procedure applicable under section 141.
+
+<details><summary>Amendment history</summary>
+
+- Section 151: substituted, on 1 April 2011, by [section 25](../2010/125-employment-relations-amendment-act-2010.md#DLM3172545) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60927"></a>
 
@@ -5453,13 +5629,18 @@ This section establishes an authority called the Employment Relations Authority.
 - (c) support successful employment relationships; and
 - (d) generally further the object of this Act.
 
-(2A) Subsection (2)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.
+(2A) *\[Repealed\]*
 
-(3) The Authority must act as it thinks fit in equity and good conscience, but may not do anything that is inconsistent with this Act or with the relevant employment agreement.
+(3) The Authority must act as it thinks fit in equity and good conscience, but may not do anything that is inconsistent with—
+
+- (a) this Act; or
+- (b) any regulations made under this Act; or
+- (c) the relevant employment agreement.
 
 <details><summary>Amendment history</summary>
 
-- Section 157(2A): inserted, on 14 November 2001, by [section 10](../2001/91-employment-relations-validation-of-union-registration-and-other-matters.md#DLM119943) of the Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001 (2001 No 91).
+- Section 157(2A): repealed, on 1 April 2011, by [section 26](../2010/125-employment-relations-amendment-act-2010.md#DLM3172547) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 157(3): substituted, on 1 April 2011, by [section 26](../2010/125-employment-relations-amendment-act-2010.md#DLM3172547) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -5479,10 +5660,35 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - (b) must direct that mediation or further mediation, as the case may require, be used before the Authority investigates the matter, unless the Authority considers that the use of mediation or further mediation—
   - (i) will not contribute constructively to resolving the matter; or
   - (ii) will not, in all the circumstances, be in the public interest; or
-  - (iii) will undermine the urgent or interim nature of the proceedings; and
+  - (iii) will undermine the urgent or interim nature of the proceedings; or
+  - (iv) will be otherwise impractical or inappropriate in the circumstances; and
 - (c) must, in the course of investigating any matter, consider from time to time, as the Authority thinks fit, whether to direct the parties to use mediation.
 
+(1A) If the matter before the Authority was brought by a Labour Inspector and relates to an employee's minimum entitlements, the Authority must, before giving a direction under subsection (1)(b) or (c), consider whether it is appropriate to direct that mediation or further mediation be used in order to prevent the matter being resolved in a manner that involves a reduction of those minimum entitlements.
+
 (2) Where the Authority gives a direction under subsection (1)(b) or subsection (1)(c), the parties must comply with the direction and attempt in good faith to reach an agreed settlement of their differences, and proceedings in relation to the request before the Authority are suspended until the parties have done so or the Authority otherwise directs (whichever first occurs).
+
+<details><summary>Amendment history</summary>
+
+- Section 159(1)(b)(iii): amended, on 1 April 2011, by [section 27(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 159(1)(b)(iv): added, on 1 April 2011, by [section 27(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 159(1A): inserted, on 1 April 2011, by [section 27(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642201"></a>
+
+#### 159A Duty of Authority to prioritise previously mediated matters
+
+(1) This section applies if a matter comes before the Authority for investigation and determination and an attempt has been made to resolve the matter by mediation.
+
+(2) The Authority must give priority to investigating and determining the matter referred to in subsection (1) over any other matters in which mediation has not been used unless the Authority considers that providing mediation services would be inappropriate having regard to [section 159(1)](#DLM60936) or (1A).
+
+<details><summary>Amendment history</summary>
+
+- Section 159A: inserted, on 1 April 2011, by [section 28](../2010/125-employment-relations-amendment-act-2010.md#DLM3172549) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60937"></a>
 
@@ -5499,11 +5705,17 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 
 (2) The Authority may take into account such evidence and information as in equity and good conscience it thinks fit, whether strictly legal evidence or not.
 
+(2A) The Authority must allow cross-examination of a party or a person to the extent that is consistent with subsection (2).
+
 (3) The Authority is not bound to treat a matter as being a matter of the type described by the parties, and may, in investigating the matter, concentrate on resolving the employment relationship problem, however described.
+
+(4) The Authority may not make a freezing order or search order as provided for in the High Court Rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 160(1)(c): amended, on 1 December 2004, by [section 54](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316453) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 160(2A): inserted, on 1 April 2011, by [section 29(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331908) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 160(4): added, on 1 April 2011, by [section 29(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331908) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -5619,12 +5831,39 @@ The provisions of [Schedule 2](#DLM61772) have effect in relation to the Authori
 
 (2) For the purposes of any matter within its jurisdiction, the Authority consists of 1 member of the Authority.
 
-(3) The Chief of the Authority is responsible for making such arrangements as are practicable to ensure that the members of the Authority discharge their functions—
-
-- (a) in an orderly and expeditious way; and
-- (b) in a way that meets the object of this Act.
+(3) *\[Repealed\]*
 
 1991 No 22 s 81(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 166(3): repealed, on 1 April 2011, by [section 30](../2010/125-employment-relations-amendment-act-2010.md#DLM3172552) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3641323"></a>
+
+#### 166A Role of Chief of Authority
+
+(1) In addition to deciding matters as a member of the Authority, the Chief of the Authority is responsible for—
+
+- (a) making any arrangements that are practicable to ensure that the members of the Authority discharge their functions—
+  - (i) in an orderly and expeditious way; and
+  - (ii) in a way that meets the objects of this Act; and
+- (b) directing the education, training, and professional development of members of the Authority.
+
+(2) Without limiting subsection (1), the Chief of the Authority may—
+
+- (a) issue instructions (not inconsistent with this Act or regulations made under it) that outline expectations in respect of the process, timeliness, or any other matter relating to the hearing and determination of matters before the Authority; and
+- (b) require particular members of the Authority to investigate particular matters.
+
+(3) For the purposes of [section 169(3)](#DLM60952), the Chief of the Authority may provide a report to the Minister in respect of any member of the Authority in regard to the member's adherence to and compliance with any instructions issued under subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 166A: inserted, on 1 April 2011, by [section 31](../2010/125-employment-relations-amendment-act-2010.md#DLM3172553) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60950"></a>
 
@@ -5650,7 +5889,15 @@ Each member of the Authority must, before entering on the exercise of any of his
 
 (2) A member of the Authority is eligible for reappointment from time to time.
 
+(3) Before recommending the reappointment of a member of the Authority under [section 167](#DLM60950), the Minister must, if the Chief of the Authority has provided a report in respect of the member under [section 166A(3)](#DLM3641323), consider that report.
+
 1991 No 22 s 83
+
+<details><summary>Amendment history</summary>
+
+- Section 169(3): added, on 1 April 2011, by [section 32](../2010/125-employment-relations-amendment-act-2010.md#DLM3172555) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60953"></a>
 
@@ -5715,36 +5962,58 @@ Each member of the Authority must, before entering on the exercise of any of his
 
 #### 173 Procedure
 
-(1) The Authority, in exercising its powers and functions, must—
+(1) The Authority, in exercising its powers and performing its functions, must—
 
 - (a) comply with the principles of natural justice; and
-- (b) act in a manner that is reasonable having regard to its investigative role.
+- (b) act in a manner that is reasonable, having regard to its investigative role.
 
-(1A) Subsection (1)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.
+(2) The Authority may exercise its powers under [section 160](#DLM60937) in the absence of 1 or more of the parties.
 
-(2) The Authority may meet with the parties at such times and places as are from time to time fixed by a member of the Authority or an officer of the Authority.
-
-(2A) The Authority may exercise its powers under [section 160(1)](#DLM60937) in the absence of 1 or more of the parties.
-
-(2B) However, if the Authority acts under subsection (2A), the Authority must provide to an absent party—
+(3) However, if the Authority acts under subsection (2), the Authority must provide an absent party with—
 
 - (a) any material it receives that is relevant to the case of the absent party; and
 - (b) an opportunity to comment on the material before the Authority takes it into account.
 
-(2C) To avoid doubt, subsections (2A) and (2B) do not limit the powers of the Authority to make *ex parte* orders.
+(4) To avoid doubt, subsections (2) and (3) do not limit the powers of the Authority to make *ex parte* orders (except a freezing order or search order as provided for in the High Court Rules).
 
-(3) Meetings of the Authority may be adjourned from time to time and from place to place by a member of the Authority or an officer of the Authority designated for the purpose by the chief executive, whether at any meeting or at any time before the time fixed for the meeting.
+(5) The Authority may meet with the parties at the times and places fixed by a member of the Authority or an officer of the Authority.
 
-(4) The Chief of the Authority may require particular members of the Authority to investigate particular matters.
-
-1991 No 22 s 88(4)–(6)
+(6) Meetings of the Authority may be adjourned from time to time and from place to place by a member of the Authority or an officer of the Authority designated for the purpose by the chief executive, whether at any meeting or at any time before the time fixed for the meeting.
 
 <details><summary>Amendment history</summary>
 
-- Section 173(1A): inserted, on 14 November 2001, by [section 11](../2001/91-employment-relations-validation-of-union-registration-and-other-matters.md#DLM119943) of the Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001 (2001 No 91).
-- Section 173(2A): inserted, on 1 December 2004, by [section 56](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316455) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 173(2B): inserted, on 1 December 2004, by [section 56](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316455) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 173(2C): inserted, on 1 December 2004, by [section 56](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316455) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 173: substituted, on 1 April 2011, by [section 33](../2010/125-employment-relations-amendment-act-2010.md#DLM3172556) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642202"></a>
+
+#### 173A Recommendation to parties
+
+(1) The parties to an employment relationship problem may agree in writing—
+
+- (a) to confer the power to make a written recommendation in relation to the matters in issue on a member of the Authority; and
+- (b) on the date on which the member's recommendation will become final, unless the parties do not accept the recommendation.
+
+(2) The member must, before making and signing a recommendation under that power,—
+
+- (a) explain to the parties the effect of subsections (4) and (5); and
+- (b) be satisfied that, knowing the effect of those subsections, the parties affirm their agreement.
+
+(3) Where, following the affirmation referred to in subsection (2) of an agreement made under subsection (1), a recommendation is made and signed by the member empowered to do so, a party has until the date agreed under subsection (1)(b) to give written notice to the member who made the recommendation that the party does not accept the recommendation.
+
+(4) If a party gives notice under subsection (3) that the party does not accept the recommendation,—
+
+- (a) the Authority must continue to investigate and determine the matter; and
+- (b) either party to the problem may request that the matter be further investigated and determined by a member other than the member who made the recommendation.
+
+(5) If a party does not give notice under subsection (3), the recommendation becomes final and must be treated as the Authority's determination of the matter.
+
+(6) However, a recommendation under subsection (5) need not comply with [section 174(a)](#DLM60960) (which relates to the content of a determination made by the Authority).
+
+<details><summary>Amendment history</summary>
+
+- Section 173A: inserted, on 1 April 2011, by [section 33](../2010/125-employment-relations-amendment-act-2010.md#DLM3172556) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -5813,7 +6082,7 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 #### 178 Removal to court
 
-(1) Where a matter comes before the Authority, any party may apply to the Authority to have the matter, or part of it, removed to the court for the court to hear and determine it without the Authority investigating the matter.
+(1) The Authority may, on its own motion or on the application of a party to a matter, order the removal of the matter, or any part of it, to the court to hear and determine the matter without the Authority investigating it.
 
 (2) The Authority may order the removal of the matter, or any part of it, to the court if—
 
@@ -5822,7 +6091,7 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 - (c) the court already has before it proceedings which are between the same parties and which involve the same or similar or related issues; or
 - (d) the Authority is of the opinion that in all the circumstances the court should determine the matter.
 
-(3) Where the Authority declines to remove any matter, or a part of it, to the court, the party applying for the removal may seek the special leave of the court for an order of the court that the matter or part be removed to the court, and in any such case the court must apply the criteria set out in paragraphs (a) to (c) of subsection (2).
+(3) Where the Authority declines to remove any matter on application under subsection (1), or a part of it, to the court, the party applying for the removal may seek the special leave of the court for an order of the court that the matter or part be removed to the court, and in any such case the court must apply the criteria set out in paragraphs (a) to (c) of subsection (2).
 
 (4) An order for removal to the court under this section may be made subject to such conditions as the Authority or the court, as the case may be, thinks fit.
 
@@ -5837,7 +6106,27 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 <details><summary>Amendment history</summary>
 
+- Section 178(1): substituted, on 1 April 2011, by [section 34(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172559) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 178(3): amended, on 1 April 2011, by [section 34(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172559) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 178(6): added, on 1 December 2004, by [section 58](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316457) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+<a id="DLM3642203"></a>
+
+#### 178A Challenge in respect of dismissal of frivolous or vexatious proceedings
+
+(1) A party to a matter before the Authority that was dismissed because the Authority determined it was frivolous or vexatious under [clause 12A](#DLM3641398) of Schedule 2 may challenge that determination in the court.
+
+(2) A challenge under this section must be made in the prescribed manner within 28 days after the date that the matter is dismissed by the Authority.
+
+(3) The court must determine whether it considers the matter to be frivolous or vexatious.
+
+(4) If the court does not determine that the matter is frivolous or vexatious, it must order the Authority to investigate and determine the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 178A: inserted, on 1 April 2011, by [section 35](../2010/125-employment-relations-amendment-act-2010.md#DLM3172560) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -6102,6 +6391,14 @@ the court must direct, in relation to the issues involved in the matter, the nat
 - (a) as if, for the word “Authority”, there were substituted the word “court”; and
 - (b) as if, for the word “member”, there were substituted the word “Judge”; and
 - (c) with all other necessary modifications.
+
+(3) In addition to the powers described in subsection (1), the court has the same powers of the High Court to make a freezing order and a search order as provided for in the High Court Rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 190(3): added, on 1 April 2011, by [section 36](../2010/125-employment-relations-amendment-act-2010.md#DLM3172562) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM60987"></a>
 
@@ -6680,6 +6977,151 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 
 </details>
 
+<a id="DLM3642204"></a>
+
+#### 223A Functions of Labour Inspector
+
+The functions of a Labour Inspector include—
+
+- (a) determining whether the provisions of the relevant Acts have been complied with; and
+- (b) taking all reasonable steps to ensure that the relevant Acts are complied with; and
+- (c) supporting employers, employees, and other persons in complying with the relevant Acts by providing information and education; and
+- (d) preventing non-compliance with the relevant Acts by assisting employers to implement systems and practices that comply with the provisions of the relevant Acts; and
+- (e) providing any other services that assist employers and employees to resolve, promptly and effectively, employment relationship problems arising under the relevant Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 223A: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+### Enforceable undertakings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642205"></a>
+
+#### 223B Enforceable undertakings
+
+(1) A Labour Inspector and an employer may agree in writing that the employer will undertake by a specified date (an **enforceable undertaking**) to—
+
+- (a) rectify the breach of any provision of the relevant Acts; or
+- (b) pay money owed to an employee under a provision of the relevant Acts; or
+- (c) take any other action that the Labour Inspector determines is appropriate having regard to the nature of the breach of the provision of the relevant Act.
+
+(2) The employer may withdraw or vary an enforceable undertaking agreed under subsection (1) at any time, but only with the consent of the Labour Inspector.
+
+<details><summary>Amendment history</summary>
+
+- Section 223B: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3641391"></a>
+
+#### 223C Enforcement of undertakings
+
+(1) An enforceable undertaking may be enforced by the Authority making a compliance order under [section 137](#DLM60387).
+
+(2) An employer who fails to comply with an enforceable undertaking that remains in force is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+
+(3) If the enforceable undertaking relates to a monetary settlement, the enforceable undertaking may be enforced by using, as if the undertaking were an order enforceable under [section 141](#DLM60901), the procedure applicable under section 141.
+
+<details><summary>Amendment history</summary>
+
+- Section 223C: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+### Improvement notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3641367"></a>
+
+#### 223D Labour Inspector may issue improvement notice
+
+(1) A Labour Inspector who believes on reasonable grounds that any employer is failing, or has failed, to comply with any provision of the relevant Acts may issue the employer with an improvement notice that requires the employer to comply with the provision.
+
+(2) An improvement notice issued under subsection (1) must state—
+
+- (a) the provision that the Labour Inspector reasonably believes that the employer is failing, or has failed, to comply with; and
+- (b) the Labour Inspector's reasons for believing that the employer is failing, or has failed, to comply with the provision; and
+- (c) the nature and extent of the employer's failure to comply with the provision; and
+- (d) the steps that the employer could take to comply with the provision; and
+- (e) the date before which the employer must comply with the provision.
+
+(3) An improvement notice may state the nature and extent of any loss suffered by any employee as a result of the employer's failure to comply with the provision (if applicable).
+
+(4) An improvement notice may be issued—
+
+- (a) by giving it to the employer concerned; or
+- (b) if the employer does not accept the improvement notice, by leaving it in the employer’s presence and drawing the employer’s attention to it.
+
+(5) An improvement notice may not be issued in the period commencing on 17 December and ending with the close of 8 January in the following year.
+
+(6) An improvement notice may be enforced by the making by the Authority of a compliance order under [section 137](#DLM60387).
+
+<details><summary>Amendment history</summary>
+
+- Section 223D: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642206"></a>
+
+#### 223E Objection to improvement notice
+
+(1) An employer may, within 28 days after the improvement notice is issued to the employer, lodge with the Authority an objection to the notice.
+
+(2) The function of the Authority in respect of an objection is to determine—
+
+- (a) whether the employer is failing, or has failed, to comply with the specified provision of the relevant Acts; and
+- (b) the nature and extent of the employer's failure to comply with the provision; and
+- (c) the nature and extent of any loss suffered by any employee as a result of the employer's failure to comply with the provision (if applicable).
+
+(3) The Authority may confirm, vary, or rescind the improvement notice as the Authority thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 223E: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642207"></a>
+
+#### 223F Penalty
+
+(1) An employer who fails to comply with an improvement notice issued under [section 223D](#DLM3641367) is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+
+(2) If subsection (1) applies, a Labour Inspector may not also bring an action seeking a penalty in respect of the same matter under any of the relevant Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 223F: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
+<a id="DLM3642208"></a>
+
+#### 223G Withdrawal of improvement notice
+
+An improvement notice may be withdrawn at any time by a Labour Inspector, but the withdrawal of an improvement notice does not prevent another improvement notice being served in relation to the same matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 223G: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
 ### Demand notices
 
 <a id="DLM61448"></a>
@@ -6750,13 +7192,14 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 (1) A Labour Inspector may commence an action in the name and on behalf of an employee to recover any wages or holiday pay or other money payable by an employer to that employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386).
 
-(2) If a Labour Inspector commences an action under subsection (1), the Labour Inspector must not issue a demand notice under [section 224](#DLM61448) in respect of the same wages or holiday pay or other money.
+(2) If a Labour Inspector commences an action under subsection (1), the Labour Inspector must not issue an improvement notice under [section 223D](#DLM3641367) or serve a demand notice under [section 224](#DLM61448) in respect of the same wages or holiday pay or other money.
 
 (3) [Sections 131](#DLM60376) and [132](#DLM60378) apply, with the necessary modifications, to actions commenced under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 228(1): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 228(2): substituted, on 1 April 2011, by [section 38](../2010/125-employment-relations-amendment-act-2010.md#DLM3172574) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
 
@@ -8072,9 +8515,17 @@ Any party to a matter before the Authority is competent to give evidence in the 
 
 #### 11 Power to award interest
 
-(1) Subject to subclause (2), in any matter involving the recovery of any money, the Authority may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at such rate not exceeding the 90-day bill rate (as at the date of the order), plus 2%, as the Authority thinks fit, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the determination of the Authority.
+(1) In any matter involving the recovery of any money, the Authority may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the determination of the Authority.
 
-(2) Subclause (1) does not authorise the giving of interest upon interest.
+(2) Without limiting the Authority's discretion under subclause (1), in deciding whether to order the inclusion of interest, the Authority must consider whether there has been long-standing and repeated non-compliance with a demand notice.
+
+(3) Subclause (1) does not authorise the giving of interest upon interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: substituted, on 1 April 2011, by [section 39(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM61787"></a>
 
@@ -8083,6 +8534,20 @@ Any party to a matter before the Authority is competent to give evidence in the 
 If, without good cause shown, any party to a matter before the Authority fails to attend or be represented, the Authority may act as fully in the matter before it as if that party had duly attended or been represented.
 
 1991 No 22 s 100
+
+<a id="DLM3641398"></a>
+
+#### 12A Power to dismiss frivolous or vexatious proceedings
+
+(1) The Authority may, at any time in any proceedings before it, dismiss a matter or defence that the Authority considers to be frivolous or vexatious.
+
+(2) In any such case, the order of the Authority may include an order for payment of costs and expenses against the party bringing the matter or defence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12A: inserted, on 1 April 2011, by [section 39(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM61788"></a>
 
@@ -8096,9 +8561,17 @@ No determination or order of the Authority, and no matter before the Authority, 
 
 #### 14 Withdrawal of matter
 
-Where any matter is before the Authority, it may at any time be withdrawn by the applicant or appellant.
+(1) Where any matter is before the Authority, it may at any time be withdrawn by the applicant or appellant.
+
+(2) For the purposes of subclause (1), a matter before the Authority must be treated as having been withdrawn if no action on the matter has been taken by a party or the Authority for at least 3 years.
 
 1991 No 22 s 88(8)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14(2): added, on 1 April 2011, by [section 39(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM61790"></a>
 
@@ -8306,29 +8779,45 @@ In any proceedings the court may, if it thinks fit, dispense with any evidence o
 
 #### 13 Discovery
 
-(1) The court may, in relation to discovery, make any order that a District Court may make under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and those sections apply accordingly with all necessary modifications.
+(1) The court may, in relation to discovery that relates to proceedings brought or intended to be brought in the court, or intended to be brought in the Authority, make any order that a District Court may make under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and those sections apply accordingly with all necessary modifications.
 
 (2) Every application for an order under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
 
 (3) Nothing in subclauses (1) and (2) limits the making of rules under [section 212](#DLM61421) or regulations under [section 237](#DLM61481).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 13(1): substituted, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
 <a id="DLM62211"></a>
 
 #### 14 Power to award interest
 
-(1) Subject to subclause (2), in any proceedings for the recovery of any money, the court may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at such rate not exceeding the 90-day bill rate (as at the date of the order), plus 2%, as the court thinks fit, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
+(1) Subject to subclause (2), in any proceedings for the recovery of any money, the court may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
 
 (2) Subclause (1) does not authorise the giving of interest upon interest.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14(1): amended, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
+
 <a id="DLM62212"></a>
 
-#### 15 Power to dismiss frivolous cases
+#### 15 Power to dismiss frivolous or vexatious proceedings
 
-(1) The court may, in any proceedings, at any time dismiss any matter or defence before it which it thinks frivolous or trivial.
+(1) The court may, at any time in any proceedings before it, dismiss a matter or defence that the court considers to be frivolous or vexatious.
 
-(2) In any such case the order of the court may be limited to an order against the party bringing the matter or defence before the Authority for payment of costs and expenses.
+(2) In any such case, the order of the court may include an order for payment of costs and expenses against the party bringing the matter or defence before the Authority.
 
-1991 No 22 s 121
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15: substituted, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM62213"></a>
 
@@ -8350,9 +8839,17 @@ No decision or order of the court, and no proceedings before the court, are to b
 
 #### 18 Withdrawal of proceedings
 
-Where any matter is before the court, it may at any time be withdrawn by the applicant or appellant.
+(1) Where any matter is before the court, it may at any time be withdrawn by the applicant or appellant.
+
+(2) To avoid doubt, if a matter is withdrawn under subclause (1), it does not affect any other matters before the court that form part of the same proceedings.
 
 1991 No 22 s 106
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 18(2): added, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM62216"></a>
 
@@ -9179,7 +9676,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 30 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Relations Act 2000. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9219,6 +9716,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
+
+[Employment Relations Amendment Act 2010](../2010/125-employment-relations-amendment-act-2010.md#DLM3172502) (2010 No 125)
 
 [Employment Relations (Film Production Work) Amendment Act 2010](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329600) (2010 No 120)
 
