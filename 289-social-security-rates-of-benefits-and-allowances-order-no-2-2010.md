@@ -10,9 +10,9 @@ gazetted: "2010-09-02"
 
 # Social Security (Rates of Benefits and Allowances) Order (No 2) 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/289/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/289/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 April 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order (No 2) 2010: revoked, on 1 April 2011, by [clause 8(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+
+</details>
 
 Pursuant to [section 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -101,7 +107,7 @@ Date of notification in *Gazette*: 2 September 2010.
 
 ### 1 General
 
-This is a reprint of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010. The reprint incorporates all the amendments to the order as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010. The reprint incorporates all the amendments to the order as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -141,5 +147,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): [clause 8(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/16-social-security-rates-of-benefits-and-allowances-order-2011.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2010 (2010 No 127): [section 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md)
