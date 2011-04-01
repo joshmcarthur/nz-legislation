@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 17 May 1993
 
@@ -3240,6 +3240,7 @@ The income of the Commissioner shall be exempt from income tax.
 | [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) | [Sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) |
 | [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) | [Sections 139](../1999/126-personal-property-securities-act-1999.md#DLM47156) and [171 to 174](../1999/126-personal-property-securities-act-1999.md#DLM47608) |
 | [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) | [Section 70](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397162) |
+| [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) | [Section 97](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594629) |
 | [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | [Section 5](../1989/148-radiocommunications-act-1989.md#DLM196500), [6](../1989/148-radiocommunications-act-1989.md#DLM196502), and [28](../1989/148-radiocommunications-act-1989.md#DLM196559) |
 | [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) | [Section 7](../1998/69-rating-valuations-act-1998.md#DLM427608) |
 | [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) | [Sections 63 to 70](../2008/66-real-estate-agents-act-2008.md#DLM1152044) |
@@ -3256,6 +3257,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Schedule 2 Part 1: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 2 Part 1: amended, on 1 January 2011, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010 (2010 No 139).
 - Schedule 2 Part 1: amended, on 1 January 2011, by [section 40(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926459) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -3815,7 +3817,7 @@ A data controller should be accountable for complying with measures which give e
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3859,6 +3861,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Electoral Referendum Act 2010 (2010 No 139): [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [section 40(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926459)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 [Privacy (Cross-border Information) Amendment Act 2010](../2010/113-privacy-cross-border-information-amendment-act-2010.md#DLM1362800) (2010 No 113)
 
