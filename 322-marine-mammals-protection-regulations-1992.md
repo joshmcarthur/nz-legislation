@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Marine Mammals Protection Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/322/en/2008-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/322/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 September 2008
+**Version as at:** 1 April 2011
 
 Catherine A Tizard, Governor-General
 
@@ -60,6 +60,8 @@ In these regulations, unless the context otherwise requires,—
 
 **contact**, in relation to a marine mammal, includes any interaction involving a person and the mammal that is likely to produce an effect on the mammal
 
+**customary marine title area** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **Director-General** means the Director-General of Conservation
 
 **dolphin** means—
@@ -82,6 +84,12 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **customary marine title area**: inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM168820"></a>
 
@@ -117,7 +125,7 @@ No commercial operator shall carry on any commercial operation, except pursuant 
 
 #### 6 Criteria for issuing permits
 
-Before issuing a permit, the Director-General shall be satisfied that there is substantial compliance with the following criteria:
+(1) Before issuing a permit, the Director-General shall be satisfied that there is substantial compliance with the following criteria:
 
 - (a) that the commercial operation should not be contrary to the purposes and provisions of the Act:
 - (b) that the commercial operation should not be contrary to the purposes and provisions of general policy statements approved under [section 3B](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25196) of the Act, conservation management strategies approved under [section 3C](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25199) of the Act, or conservation management plans approved under [section 3D](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25304) of the Act:
@@ -127,6 +135,14 @@ Before issuing a permit, the Director-General shall be satisfied that there is s
 - (f) that the proposed operator, and such of the operator's staff who may come into contact with marine mammals, should have sufficient knowledge of the local area and of sea and weather conditions:
 - (g) that the proposed operator, and such of the operator's staff who may come into contact with marine mammals, should not have convictions for offences involving the mistreatment of animals:
 - (h) that the commercial operation should have sufficient educational value to participants or to the public.
+
+(2) [Section 76](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213397) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies to any application under these regulations for a permit to watch marine mammals within a customary marine title area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): added, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM168825"></a>
 
@@ -454,7 +470,7 @@ Date of notification in *Gazette*: 14 August 2008.
 
 ### 1 General
 
-This is a reprint of the Marine Mammals Protection Regulations 1992. The reprint incorporates all the amendments to the regulations as at 11 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Mammals Protection Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -494,5 +510,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 [Marine Mammals Protection Amendment Regulations 2008](../2008/255-marine-mammals-protection-amendment-regulations-2008.md#DLM1494300) (SR 2008/255)
