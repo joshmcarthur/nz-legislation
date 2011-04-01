@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 30 March 2002
 
@@ -119,6 +119,10 @@ In this Act, unless the context otherwise requires,—
 
 **capital value** has the meaning set out in [section 2(1)](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
+**common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **district** means the district of a local authority; and includes a region
 
 **district valuation roll** means,—
@@ -202,6 +206,8 @@ In this Act, unless the context otherwise requires,—
 
 **special consultative procedure** means the procedure set out in [section 83](84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002
 
+**structure** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **targeted rate** means a rate set under [section 16](#DLM132224) or [section 19](#DLM132231)
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872)
@@ -214,6 +220,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **annual plan**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **capital project**: inserted, on 28 June 2006, by [section 4(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 5 **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **funding impact statement**: inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **funding impact statement** paragraph (a): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -227,6 +235,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **regional council**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **remission policy**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **special consultative procedure**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5 **structure**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 **territorial authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -3310,9 +3319,16 @@ Land forming part of—
 Land vested in the Crown and forming part of—
 
 - (a) a flood ponding area:
-- (b) any foreshore:
-- (c) the bed of the territorial sea:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) the bed of any navigable lake or navigable river.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 2(b): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 Part 1 clause 2(c): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM1733708"></a>
 
@@ -3488,6 +3504,45 @@ Land used or occupied by, or for the purposes of, an institution that is carried
 #### 22
 
 Land on which any vice-regal residence or Parliament building is situated.
+
+<a id="DLM3682514"></a>
+
+#### 23
+
+The common marine and coastal area, including any customary marine title area, within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 23: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="DLM3682515"></a>
+
+#### 24
+
+The bed of Te Whaanga Lagoon in the Chatham Islands.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 24: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="DLM3682516"></a>
+
+#### 25
+
+Structures that are—
+
+- (a) fixed to, or under, or over any part of the common marine and coastal area; and
+- (b) owned, or deemed to be owned, by the Crown under [section 18](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213290) or [19](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213291) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 25: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM1733728"></a>
 
@@ -4636,7 +4691,7 @@ Any amendments made by this Act that have the effect of requiring an amendment t
 
 ### 1 General
 
-This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Rating) Act 2002. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4676,6 +4731,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
