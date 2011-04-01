@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Social Security (Income Exemption: Home-based Care) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/363/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/363/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 April 2011
 
 Silvia Cartwright, Governor-General
 
@@ -90,14 +90,14 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The amount, in respect of each child for whom the caregiver receives payment, is the greater of—
 
-- (a) $3.15 per hour:
+- (a) $3.27 per hour:
 - (b) the caregiver's actual expenses per hour of providing home-based education and care to that child in accordance with the code of practice, verified by receipts and supporting documents needed to calculate those expenses provided by the caregiver in a form acceptable to the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1): amended, on 1 April 2010, by [regulation 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/24-social-security-income-exemption-home-based-care-amendment-regulations-2010.md) of the Social Security (Income Exemption: Home-based Care) Amendment Regulations 2010 (SR 2010/24).
 - Regulation 5(1): amended, on 1 April 2010, by [regulation 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/24-social-security-income-exemption-home-based-care-amendment-regulations-2010.md) of the Social Security (Income Exemption: Home-based Care) Amendment Regulations 2010 (SR 2010/24).
-- Regulation 5(2)(a): amended, on 1 April 2010, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/24-social-security-income-exemption-home-based-care-amendment-regulations-2010.md) of the Social Security (Income Exemption: Home-based Care) Amendment Regulations 2010 (SR 2010/24).
+- Regulation 5(2)(a): amended, on 1 April 2011 (applying to payments for home-based education and care received by a caregiver on or after 1 April 2011), by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/14-social-security-income-exemption-home-based-care-amendment-regulations-2011.md) of the Social Security (Income Exemption: Home-based Care) Amendment Regulations 2011 (SR 2011/14).
 - Regulation 5(2)(b): amended, on 1 April 2010, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/24-social-security-income-exemption-home-based-care-amendment-regulations-2010.md) of the Social Security (Income Exemption: Home-based Care) Amendment Regulations 2010 (SR 2010/24).
 
 </details>
@@ -112,7 +112,7 @@ Date of notification in *Gazette*: 21 October 2004.
 
 ### 1 General
 
-This is a reprint of the Social Security (Income Exemption: Home-based Care) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Income Exemption: Home-based Care) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -152,5 +152,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Income Exemption: Home-based Care) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/14-social-security-income-exemption-home-based-care-amendment-regulations-2011.md) (SR 2011/14)
 
 [Social Security (Income Exemption: Home-based Care) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/24-social-security-income-exemption-home-based-care-amendment-regulations-2010.md) (SR 2010/24)
