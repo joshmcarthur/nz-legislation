@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 17 December 2003
 
@@ -84,9 +84,20 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 **authorised representative**, in relation to an employee, means a person who is authorised under [section 236](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000 to represent the employee
 
+**average daily pay** means a rate of pay calculated in accordance with [section 9A(2)](#DLM3635918)
+
 **average weekly earnings** means 1/52 of an employee’s gross earnings
 
 **bereavement leave** means paid bereavement leave provided under [subpart 4](#DLM237155) of Part 2
+
+**closedown period** has the meaning given to it by [section 29](#DLM236897)
+
+**discretionary payment**—
+
+- (a) means a payment that the employer is not bound, by the employee’s employment agreement, to pay the employee; but
+- (b) does not include a payment that the employer is bound, by the employee's employment agreement, to pay the employee, even though—
+  - (i) the amount to be paid is not specified in that employment agreement and the employer may determine the amount to be paid; or
+  - (ii) the employer is required under that employment agreement to make the payment only if certain conditions are met
 
 **employee** has the same meaning as in [section 6](../2000/24-employment-relations-act-2000.md#DLM58619) (except subsection (1)(b)(ii)) of the Employment Relations Act 2000
 
@@ -128,9 +139,9 @@ The purpose of this Act is to promote balance between work and other aspects of 
 **public holiday**—
 
 - (a) means a day specified in [section 44(1)](#DLM237120); and
-- (b) if there is a written agreement under [section 44A](#DLM1655207),—
-  - (i) includes a period of 24 hours agreed to be treated as a public holiday; but
-  - (ii) excludes a part of a day specified in [section 44(1)](#DLM237120) agreed to be treated as not part of a public holiday
+- (b) if there is a written agreement under [section 44A](#DLM1655207) or [44B](#DLM3635933),—
+  - (i) includes a calendar day or period of 24 hours agreed to be treated as a public holiday; but
+  - (ii) excludes the day (or part of a day) specified in [section 44(1)](#DLM237120) agreed not to be treated as a public holiday
 
 **relevant daily pay** has the meaning given to it by [section 9](#DLM236856)
 
@@ -148,10 +159,13 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **average daily pay**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 5(1) **closedown period**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 5(1) **discretionary payment**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 5(1) **existing collective agreement**: inserted, on 22 October 2004, by [section 3](../2004/85-holidays-amendment-act-2004.md#DLM315688) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 5(1) **existing individual employment agreement**: inserted, on 22 October 2004, by [section 3](../2004/85-holidays-amendment-act-2004.md#DLM315688) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 5(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5(1) **public holiday**: substituted, on 30 September 2008, by [section 5](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242413) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
+- Section 5(1) **public holiday**: substituted, on 1 April 2011, by [section 4(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 5(1) **spouse**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -230,18 +244,35 @@ where—
 
 #### 9 Meaning of relevant daily pay
 
-(1) In this Act, unless the context otherwise requires, **relevant daily pay**, for the purposes of calculating payment for a public holiday, alternative holiday, sick leave, or bereavement leave,—
+(1) In this Act, unless the context otherwise requires, **relevant daily pay**, for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, or bereavement leave,—
 
 - (a) means the amount of pay that the employee would have received had the employee worked on the day concerned; and
 - (b) includes—
-  - (i) productivity or incentive-based payments (including commission) if those payments would have otherwise been received on the day concerned:
-  - (ii) payments for overtime if those payments would have otherwise been received on the day concerned:
+  - (i) productivity or incentive-based payments (including commission) if those payments would have otherwise been received had the employee worked on the day concerned:
+  - (ii) payments for overtime if those payments would have otherwise been received had the employee worked on the day concerned:
   - (iii) the cash value of any board or lodgings provided by the employer to the employee; but
 - (c) excludes any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
 
-(2) To avoid doubt, if subsection (1)(a) is to be applied in the case of a public holiday, the amount of pay does not include any amount that would be added by virtue of [section 50(1)(a)](#DLM237128) (which relates to the requirement to pay time and a half).
+(2) However, an employment agreement may specify a special rate of relevant daily pay for the purpose of calculating payment for a public holiday, an alternative holiday, sick leave, or bereavement leave if the rate is equal to, or greater than, the rate that would otherwise be calculated under subsection (1).
 
-(3) If it is not possible to determine an employee’s relevant daily pay under subsection (1), the pay must be calculated in accordance with the following formula:
+(3) To avoid doubt, if subsection (1)(a) is to be applied in the case of a public holiday, the amount of pay does not include any amount that would be added by virtue of [section 50(1)(a)](#DLM237128) (which relates to the requirement to pay time and a half).
+
+<details><summary>Amendment history</summary>
+
+- Section 9: substituted, on 1 April 2011, by [section 5](../2010/126-holidays-amendment-act-2010.md#DLM3172323) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635918"></a>
+
+#### 9A Average daily pay
+
+(1) An employer may use an employee's average daily pay for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, or bereavement leave if—
+
+- (a) it is not possible or practicable to determine an employee's relevant daily pay under [section 9(1)](#DLM236856); or
+- (b) the employee's daily pay varies within the pay period when the holiday or leave falls.
+
+(2) The employee's average daily pay must be calculated in accordance with the following formula:
 
 |  |
 | --- |
@@ -250,17 +281,15 @@ where—
 
 where—
 
-*a* is the employee’s gross earnings for—<br>- (i) the 4 calendar weeks before the end of the pay period immediately before the calculation is made; or<br>- (ii) if, the employee’s normal pay period is longer than 4 weeks, that pay period immediately before the calculation is made
+*a* is the employee's gross earnings for the 52 calendar weeks before the end of the pay period immediately before the calculation is made
 
-*b* is the number of whole or part days during which the employee earned those earnings in the 4 calendar weeks, or longer period (as the case may be) including any day on which the employee was on a paid holiday or paid leave; but excluding any other day on which the employee did not actually work.
+*b* is the number of whole or part days during which the employee earned those gross earnings, including any day on which the employee was on a paid holiday or paid leave; but excluding any other day on which the employee did not actually work.
 
-(4) However, an employment agreement may specify a special rate of relevant daily pay for the purpose of calculating payment for a public holiday, alternative holiday, sick leave, or bereavement leave if the rate is equal to, or greater than, what would otherwise be calculated under subsection (1) or subsection (3).
+(3) To avoid doubt, if subsection (2) is to be applied in the case of a public holiday, the amount of pay does not include any amount that would be added by virtue of [section 50(1)(a)](#DLM237128) (which relates to the requirement to pay time and a half).
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1)(b)(iii): amended (with effect on 17 May 2007), on 19 December 2007, by [section 120](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107384) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 9(1)(c): added (with effect on 17 May 2007), on 19 December 2007, by [section 120](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107384) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 9(2): amended, on 22 October 2004, by [section 4](../2004/85-holidays-amendment-act-2004.md#DLM315693) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 9A: inserted, on 1 April 2011, by [section 5](../2010/126-holidays-amendment-act-2010.md#DLM3172323) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -282,16 +311,23 @@ where—
 
 <a id="DLM236862"></a>
 
-#### 11 Labour Inspector may determine ordinary weekly pay or relevant daily pay
+#### 11 Labour Inspector may determine ordinary weekly pay, relevant daily pay, and average daily pay
 
-(1) This section applies if an employer and employee cannot agree on the amount of the employee’s—
+(1) This section applies if an employer and employee cannot agree on the amount of the employee's—
 
 - (a) ordinary weekly pay under [section 8](#DLM236852); or
-- (b) relevant daily pay under [section 9](#DLM236856).
+- (b) relevant daily pay under [section 9](#DLM236856); or
+- (c) average daily pay under [section 9A](#DLM3635918).
 
-(2) A Labour Inspector may determine the amount of the employee’s ordinary weekly pay or relevant daily pay, as the case may be.
+(2) A Labour Inspector may determine the amount of the employee's ordinary weekly pay, relevant daily pay, or average daily pay (as the case may be).
 
-(3) In making a determination, a Labour Inspector must apply the provisions of [section 8](#DLM236852) or [section 9](#DLM236856) (as the case may be) to the circumstances of the employee as determined by the Labour Inspector.
+(3) In making a determination, a Labour Inspector must apply the provisions of [section 8](#DLM236852), [9](#DLM236856), or [9A](#DLM3635918) (as the case may be) to the circumstances of the employee as determined by the Labour Inspector.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: substituted, on 1 April 2011, by [section 6](../2010/126-holidays-amendment-act-2010.md#DLM3172329) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 ### Determination of what would otherwise be working day
 
@@ -311,6 +347,7 @@ where—
   - (i) whether the employee works for the employer only when work is available:
   - (ii) the employer’s rosters or other similar systems:
   - (iii) the reasonable expectations of the employer and the employee that the employee would work on the day concerned.
+- (d) whether, but for the day being a public holiday, an alternative holiday, or a day on which the employee was on sick leave or bereavement leave, the employee would have worked on the day concerned.
 
 (3A) If the public holiday, alternative holiday, or day on which the employee was on sick leave or bereavement leave falls during a closedown period, the factors listed in subsection (3) must be taken into account as if the closedown period were not in effect.
 
@@ -318,6 +355,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 12(3)(d): added, on 1 April 2011, by [section 7(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172331) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 12(3A): inserted, on 27 November 2010, by [section 7(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172331) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
@@ -340,7 +378,7 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 
 - (a) means all payments that the employer is required to pay to the employee under the employee’s employment agreement, including, for example—
   - (i) salary or wages:
-  - (ii) allowances:
+  - (ii) allowances (except non-taxable payments to reimburse the employee for any actual costs incurred by the employee related to his or her employment):
   - (iii) payment for an annual holiday, a public holiday, an alternative holiday, sick leave, or bereavement leave taken by the employee during the period:
   - (iv) productivity or incentive-based payments (including commission):
   - (v) payments for overtime:
@@ -353,14 +391,17 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 - (c) also excludes—
   - (i) any payment to reimburse the employee for any actual costs incurred by the employee related to his or her employment:
   - (ii) any payment of a reasonably assessed amount to reimburse the employee for any costs incurred by the employee related to his or her employment:
-  - (iii) any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
+  - (iii) any payment of any employer contribution to a superannuation scheme for the benefit of the employee:
+  - (iv) any payment made in accordance with [section 28B](#DLM3635924).
 
 1981 No 15 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 14(a)(ii): amended, on 1 April 2011, by [section 8(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172332) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 14(b)(iii): amended, on 1 April 2004, by [section 15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 14(c)(iii): added (with effect on 17 May 2007), on 19 December 2007, by [section 121](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107385) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 14(c)(iv): added, on 1 April 2011, by [section 8(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172332) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -378,14 +419,14 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 
 The purpose of this subpart is to—
 
-- (a) provide all employees with a minimum of 3 weeks’ annual holidays to be paid at the time the holidays are taken; and
-- (b) require employers to pay employees at the end of their employment for annual holidays not taken; and
-- (c) enable employers to manage their businesses, taking into account the annual holiday entitlements of their employees.
-- (d) to ensure that, on and from 1 April 2007, when an employee next becomes entitled to annual holidays, the employee’s minimum entitlement is increased from 3 weeks’ annual holidays to 4 weeks’ annual holidays.
+- (a) provide all employees with a minimum of 4 weeks’ annual holidays to be paid at the time the holidays are taken; and
+- (b) enable an employee to request that up to 1 week of his or her annual holidays entitlement be paid out; and
+- (c) require employers to pay employees at the end of their employment for annual holidays not taken or paid out; and
+- (d) enable employers to manage their businesses, taking into account the annual holiday entitlements of their employees.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(d): added, on 1 April 2007, by [section 42](#DLM237117).
+- Section 15: substituted, on 1 April 2011, by [section 9](../2010/126-holidays-amendment-act-2010.md#DLM3172333) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -410,7 +451,10 @@ The purpose of this subpart is to—
 
 (3) If, for the purposes of subsection (2)(b), an employer and employee agree that any period of unpaid leave of more than 1 week is to be included in the employee’s 12 months of continuous employment, the divisor of 52 to be used for the purposes of calculating the employee’s average weekly earnings must be reduced by the number of whole or part weeks greater than 1 week that the employee was on the unpaid leave.
 
-(4) An employee’s entitlement to annual holidays remains in force until the employee has taken all of the entitlement as paid holidays.
+(4) An employee's entitlement to annual holidays remains in force until the employee has—
+
+- (a) taken all of the entitlement as paid holidays; or
+- (b) been paid out under [section 28B](#DLM3635924) for the entitlement in the entitlement year.
 
 1981 No 15 s 11
 
@@ -418,6 +462,7 @@ The purpose of this subpart is to—
 
 - Section 16(1): amended, on 1 April 2007, by [section 42](#DLM237117).
 - Section 16(2)(a)(iii): substituted, on 1 April 2004, by [section 15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 16(4): substituted, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -607,6 +652,132 @@ To avoid doubt,—
 
 </details>
 
+### Portion of annual holidays may be paid out
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635923"></a>
+
+#### 28A Employee may request portion of annual holidays be paid out
+
+(1) An employee may request that his or her employer pay out a portion of the employee's entitlement to annual holidays.
+
+(2) A request under subsection (1)—
+
+- (a) must be in writing; and
+- (b) may be made on 1 or more separate occasions until a maximum of 1 week of the employee's annual holidays is paid out in each entitlement year.
+
+(3) If an employee makes a request under subsection (1), an employer must—
+
+- (a) consider the request within a reasonable time; and
+- (b) advise the employee in writing as to whether the employer agrees to the request; and
+- (c) if the employer agrees to the request, comply with [section 28B](#DLM3635924).
+
+(4) An employer—
+
+- (a) may decline an employee's request; and
+- (b) is not required to provide the employee with a reason for declining the request.
+
+(5) In this section, **entitlement year**—
+
+- (a) means a period of 12 months continuous employment beginning on the anniversary of the employee's employment; and
+- (b) includes a period of 12 months continuous employment described in [section 16(2)](#DLM236874).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635924"></a>
+
+#### 28B Payment for annual holidays paid out
+
+(1) If an employer agrees to pay out a portion of the employee's annual holidays under [section 28A(3)(c)](#DLM3635923), the employer must pay the employee for that portion—
+
+- (a) in accordance with [section 21(2)](#DLM236884); and
+- (b) as soon as practicable after the employer has agreed to the employee's request under that provision.
+
+(2) If an employer has incorrectly paid out a portion of the employee's annual holidays where the employee did not make a request for the payment, the employee's entitlement to take the portion of annual holidays concerned remains in force as if the payment had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635925"></a>
+
+#### 28C Requirement to request payout prohibited
+
+(1) A requirement that an employee must make a request under [section 28A](#DLM3635923) for a portion of his or her annual holidays entitlement to be paid out must not be a term or condition of the employee's employment (whether contained in an employment agreement or otherwise).
+
+(2) Despite subsection (1), an employment agreement may set out the process for making a request under [section 28A](#DLM3635923).
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635926"></a>
+
+#### 28D Requirement to make payout prohibited
+
+A requirement for an employer to pay out a portion of an employee's entitlement to annual holidays must not be—
+
+- (a) a term or condition of the employee's employment (whether contained in a written employment agreement or otherwise); or
+- (b) raised in negotiations between the employer and employee about the employee's terms and conditions relating to salary or wages.
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635927"></a>
+
+#### 28E Employer may have policy preventing payout
+
+(1) An employer may adopt a policy that allows the employer to not consider a request under [section 28A](#DLM3635923) for a portion of an employee's annual holidays to be paid out.
+
+(2) A policy under subsection (1) may apply to—
+
+- (a) the whole of the employer’s business; or
+- (b) some parts of the employer's business but not to others.
+
+(3) If an employer has a policy under subsection (1), [section 28A](#DLM3635923) does not apply in relation to any part of the employer's business to which the policy applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 28E: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635928"></a>
+
+#### 28F Labour Inspector may determine payout
+
+(1) This section applies if an employer has agreed to an employee's request to pay out a portion of the employee's annual holidays under [section 28A](#DLM3635923), but the employer and employee cannot agree on—
+
+- (a) the portion of annual holidays that are to be, or have been, paid out; or
+- (b) the amount that the employer is required to pay the employee for the annual holidays that are to be, or have been, paid out.
+
+(2) A Labour Inspector may determine either or both of the following:
+
+- (a) the portion of annual holidays paid out or to be paid out:
+- (b) the amount payable for the annual holidays paid out or to be paid out.
+
+<details><summary>Amendment history</summary>
+
+- Section 28F: inserted, on 1 April 2011, by [section 10](../2010/126-holidays-amendment-act-2010.md#DLM3172335) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
 ### Closedown periods
 
 <a id="DLM236897"></a>
@@ -699,11 +870,17 @@ To avoid doubt, an employer may have different closedown periods for each separa
 
 #### 35 Effect of closedown period on anniversary date of employee not entitled to annual holidays
 
-(1) If an employee is required under [section 32(2)](#DLM237101) to discontinue his or her work during a closedown period, the employee’s 12 months of continuous employment must, for the purposes of [section 16(1)](#DLM236874), be treated as commencing on the date on which the closedown began.
+(1) If an employee is required under [section 32(2)](#DLM237101) to discontinue his or her work during a closedown period, the employee’s 12 months of continuous employment must, for the purposes of [section 16(1)](#DLM236874) or [28A(5)](#DLM3635923), be treated as commencing on the date on which the closedown began.
 
 (2) However, to avoid having a different date in each year on which the employee becomes entitled to annual holidays, the employer may nominate a date which must be treated as the date on which the closedown begins provided that the date nominated is reasonably proximate to the actual beginning of the closedown period.
 
 1981 No 15 s 18(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 ### Relationship between annual holidays and other entitlements
 
@@ -800,17 +977,35 @@ To avoid doubt, an employer may have different closedown periods for each separa
 
 ### Subpart 2 Entitlement to 4 weeks’ annual holidays from 1 April 2007
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
 <a id="DLM237116"></a>
 
 #### 41 Purpose of this subpart
 
-The purpose of this subpart is to ensure that, on and from 1 April 2007, when an employee next becomes entitled to annual holidays the employee’s minimum entitlement is increased from 3 weeks’ annual holidays to 4 weeks’ annual holidays.
+<details><summary>Amendment history</summary>
+
+- Section 41: repealed, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM237117"></a>
 
 #### 42 Increase in minimum annual holiday entitlement
 
-[Subpart 1](#DLM236870) of this Part is amended in the manner indicated in [Schedule 1](#DLM237503).
+<details><summary>Amendment history</summary>
+
+- Section 42: repealed, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM237118"></a>
 
@@ -823,12 +1018,12 @@ The purpose of this subpart is to ensure that, on and from 1 April 2007, when an
 The purpose of this subpart is—
 
 - (a) to provide employees with an entitlement to 11 public holidays if the holidays fall on days that would otherwise be working days for the employee:
-- (b) to provide for the transfer of public holidays in limited circumstances:
+- (b) to provide for the transfer of public holidays (whether in whole or in part):
 - (c) to specify the entitlements of employees in relation to public holidays.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(b): substituted, on 30 September 2008, by [section 6](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242417) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
+- Section 43(b): substituted, on 1 April 2011, by [section 11](../2010/126-holidays-amendment-act-2010.md#DLM3172344) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 43(c): added, on 30 September 2008, by [section 6](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242417) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
 
 </details>
@@ -868,14 +1063,14 @@ The purpose of this subpart is—
 
 <a id="DLM1655207"></a>
 
-#### 44A Transfer of public holiday
+#### 44A Transferring part of public holiday
 
 (1) This section applies if—
 
 - (a) an employee is to start work on a day and finish work on the following day; and
 - (b) one or both of those days are specified in [section 44(1)](#DLM237120).
 
-(2) The employee and his or her employer may agree in writing (whether in an employment agreement or otherwise)—
+(2) If the criterion in subsection (3) is met, the employee and his or her employer may agree in writing (whether in an employment agreement or otherwise)—
 
 - (a) that part of one or both days specified in [section 44(1)](#DLM237120) is to be treated as not part of a public holiday; and
 - (b) that,—
@@ -886,9 +1081,11 @@ The purpose of this subpart is—
     - (A) is to start or finish during the days specified in [section 44(1)](#DLM237120); and
     - (B) includes the period from when the employee is to start work to when the employee is to finish work.
 
-(3) To avoid doubt, a period of 24 hours agreed under this section to be treated as a public holiday is a public holiday whether or not the employee works during that period.
+(3) The criterion is that the purpose of the transfer is not to avoid the employee's entitlements under [sections 50](#DLM237128) and [56](#DLM237143) for working on a public holiday, although the transfer may have that effect.
 
-(4) An agreement under subsection (2) must not diminish the total number of paid public holidays that would otherwise be available to the employee in any year.
+(4) Where an agreement to transfer part of a public holiday applies, the employee’s entitlements under [sections 50](#DLM237128) and [56](#DLM237143) apply only if the employee works during the period of 24 hours or 2 separate periods of 24 hours (as the case may be) to which that part of the public holiday has been transferred.
+
+(5) To avoid doubt, an agreement under this section must not reduce the total number of paid public holidays that the employee is otherwise entitled to in any year.
 
 **Example**
 
@@ -900,7 +1097,59 @@ The employer and employee can agree to treat 10 pm to midnight on Anzac Day as n
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 30 September 2008, by [section 8](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242419) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
+- Section 44A: substituted, on 1 April 2011, by [section 12](../2010/126-holidays-amendment-act-2010.md#DLM3172345) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635933"></a>
+
+#### 44B Transferring whole of public holiday
+
+(1) An employer and employee may agree in writing (whether in an employment agreement or otherwise)—
+
+- (a) that a public holiday specified in [section 44(1)](#DLM237120) is to be observed by the employee on another calendar day or during a period of 24 hours (a **transfer**), if the criteria in subsection (2) are met; and
+- (b) the calendar day or period of 24 hours to which the public holiday is transferred is to be treated as the employee's public holiday for the purposes of this subpart.
+
+(2) The criteria are that—
+
+- (a) the public holiday specified in [section 44(1)](#DLM237120) to be transferred—
+  - (i) is identified; and
+  - (ii) would otherwise be a working day for the employee; and
+- (b) the calendar day or period of 24 hours to which the public holiday is to be transferred—
+  - (i) is identified or identifiable; and
+  - (ii) would otherwise be a working day for the employee; and
+  - (iii) is not another public holiday or part of a public holiday; and
+- (c) the purpose of the transfer is not to avoid the employee’s entitlements under sections 50 and 56 for working on a public holiday, although the transfer may have that effect.
+
+(3) Where an agreement to transfer a public holiday applies, the employee’s entitlements under [sections 50](#DLM237128) and [56](#DLM237143) apply only if the employee works on the identified or identifiable calendar day or period of 24 hours to which the public holiday has been transferred.
+
+(4) To avoid doubt, an agreement under this section—
+
+- (a) may be made in relation to 1 or more of the public holidays specified in [section 44(1)](#DLM237120); but
+- (b) must not reduce the total number of paid public holidays that the employee is otherwise entitled to in any year.
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 1 April 2011, by [section 12](../2010/126-holidays-amendment-act-2010.md#DLM3172345) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+<a id="DLM3635934"></a>
+
+#### 44C Employer may have policy preventing transfer
+
+(1) An employer may adopt a policy that allows the employer to not enter into agreements that enable all or part of a public holiday being transferred under [section 44A](#DLM1655207) or [44B](#DLM3635933).
+
+(2) A policy under subsection (1) may apply to—
+
+- (a) the whole of the employer’s business; or
+- (b) some parts of the employer's business but not to others.
+
+(3) If an employer adopts a policy under subsection (1), [sections 44A](#DLM1655207) and [44B](#DLM3635933) do not apply in relation to any parts of the employer's business to which the policy applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: inserted, on 1 April 2011, by [section 12](../2010/126-holidays-amendment-act-2010.md#DLM3172345) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -963,7 +1212,13 @@ An employer may require an employee to work on a public holiday if—
 
 #### 49 Payment if employee does not work on public holiday
 
-If an employee does not work on a public holiday and the day would otherwise be a working day for the employee, the employer must pay the employee not less than the employee’s relevant daily pay for that day.
+If an employee does not work on a public holiday and the day would otherwise be a working day for the employee, the employer must pay the employee not less than the employee’s relevant daily pay or average daily pay for that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237128"></a>
 
@@ -971,7 +1226,7 @@ If an employee does not work on a public holiday and the day would otherwise be 
 
 (1) If an employee works (in accordance with his or her employment agreement) on any part of a public holiday, the employer must pay the employee the greater of—
 
-- (a) the portion of the employee’s relevant daily pay (less any penal rates) that relates to the time actually worked on the day plus half that amount again; or
+- (a) the portion of the employee’s relevant daily pay or average daily pay (less any penal rates) that relates to the time actually worked on the day plus half that amount again; or
 - (b) the portion of the employee’s relevant daily pay that relates to the time actually worked on the day.
 
 (2) In subsection (1)(a), **penal rates**—
@@ -984,6 +1239,7 @@ If an employee does not work on a public holiday and the day would otherwise be 
 <details><summary>Amendment history</summary>
 
 - Section 50: substituted, on 22 October 2004, by [section 5](../2004/85-holidays-amendment-act-2004.md#DLM315694) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 50(1)(a): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -1020,12 +1276,13 @@ If an employee does not work on a public holiday and the day would otherwise be 
 
 (2) The employment agreement must include a provision that confirms the right of the employee to be paid in accordance with [section 50](#DLM237128) for working on a public holiday.
 
-(3) To avoid doubt, the employment agreement may not state that the relevant daily pay of the employee already includes an amount that is calculated to comply with [section 50](#DLM237128).
+(3) To avoid doubt, the employment agreement may not state that the relevant daily pay or average daily pay of the employee already includes an amount that is calculated to comply with [section 50](#DLM237128).
 
 <details><summary>Amendment history</summary>
 
 - Section 52 heading: amended, on 22 October 2004, by [section 7(1)](../2004/85-holidays-amendment-act-2004.md#DLM315698) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 52(2): amended, on 22 October 2004, by [section 7(2)](../2004/85-holidays-amendment-act-2004.md#DLM315698) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 52(3): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -1047,13 +1304,14 @@ If an employee does not work on a public holiday and the day would otherwise be 
   - (i) the date on which the existing employment agreement is next amended; or
   - (ii) 1 April 2005.
 
-(4) To avoid doubt, an existing employment agreement may not state that the relevant daily pay of the employee already includes an amount that is calculated to comply with [section 50](#DLM237128).
+(4) To avoid doubt, an existing employment agreement may not state that the relevant daily pay or average daily pay of the employee already includes an amount that is calculated to comply with [section 50](#DLM237128).
 
 <details><summary>Amendment history</summary>
 
 - Section 53 heading: amended, on 22 October 2004, by [section 8(1)](../2004/85-holidays-amendment-act-2004.md#DLM315699) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 53(2): amended, on 22 October 2004, by [section 8(2)](../2004/85-holidays-amendment-act-2004.md#DLM315699) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 53(3): substituted, on 22 October 2004, by [section 8(3)](../2004/85-holidays-amendment-act-2004.md#DLM315699) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 53(4): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -1106,24 +1364,33 @@ An employer must pay an employee for a public holiday in the pay that relates to
 
 - (a) be taken by the employee on a day that is agreed between the employer and employee; and
 - (b) be a day that would otherwise be a working day for the employee; and
-- (c) be a whole working day off work for the employee, regardless of the amount of time the employee actually worked on the public holiday.
+- (c) be a whole working day off work for the employee, regardless of the amount of time the employee actually worked on the public holiday; and
+- (d) not be taken on a public holiday.
 
-(2) If an employer and employee cannot agree under subsection (1)(a) on when an alternative holiday is to be taken, then the day may be taken—
+(2) If an employer and employee cannot agree under subsection (1)(a) on when an alternative holiday is to be taken, the day must be taken on a date determined, on a reasonable basis, by the employer.
 
-- (a) on a date determined by the employee, taking into account the employer’s view as to when it is convenient for the employee to take the day; and
-- (b) within 12 months of the employee’s entitlement to the alternative holiday having arisen.
+(3) If subsection (2) applies, the employer must give the employee at least 14 days' notice of the requirement to take the alternative holiday.
 
-(3) An employee must give an employer at least 14 days’ notice of his or her intention to take the alternative holiday.
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(c): amended, on 1 April 2011, by [section 13(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172350) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 57(1)(d): added, on 1 April 2011, by [section 13(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172350) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 57(2): substituted, on 1 April 2011, by [section 13(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172350) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 57(3): substituted, on 1 April 2011, by [section 13(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172350) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237146"></a>
 
 #### 58 When employee may be required to take alternative holiday
 
-An employer may require an employee to take an alternative holiday on a date determined by the employer only if—
+<details><summary>Amendment history</summary>
 
-- (a) 12 months have passed since the employee’s entitlement to the alternative holiday arose; and
-- (b) the employer and employee have not been able to agree under [section 57(1)(a)](#DLM237145) on a date on which the employee will take the day; and
-- (c) the employer has given the employee at least 14 days’ notice of the date on which the employer requires the alternative holiday to be taken.
+- Section 58: repealed, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM237147"></a>
 
@@ -1144,14 +1411,21 @@ An employer may require an employee to take an alternative holiday on a date det
 
 #### 60 Payment for alternative holiday
 
-(1) An employer must pay an employee not less than the employee’s relevant daily pay for the day which is taken as the alternative holiday.
+(1) An employer must pay an employee not less than the employee’s relevant daily pay or average daily pay for the day which is taken as the alternative holiday.
 
 (2) Payment for an alternative holiday must be made—
 
 - (a) in the pay that relates to the pay period in which the alternative holiday is taken; or
 - (b) if the employee has not taken the alternative holiday before the date on which his or her employment ends,—
-  - (i) at the rate of the employee’s relevant daily pay for his or her last day of employment; and
+  - (i) at the rate of the employee’s relevant daily pay or average daily pay for his or her last day of employment; and
   - (ii) in the pay that relates to the employee’s final period of employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 60(2)(b)(i): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237149"></a>
 
@@ -1162,11 +1436,17 @@ An employer may require an employee to take an alternative holiday on a date det
 (2) A request under subsection (1)—
 
 - (a) may be made only if 12 months have passed since the employee’s entitlement to the alternative holiday arose; and
-- (b) may be made whether or not the employee has been required to take the alternative holiday under [section 58](#DLM237146).
+- (b) may be made whether or not the employee has been required to take the alternative holiday under [section 57(2)](#DLM237145).
 
 (3) If the employer agrees to the employee’s request, the employer must pay the employee the amount agreed between the employer and the employee in exchange for the alternative holiday.
 
 (4) The employer must make the payment for the alternative holiday as soon as practicable after the employer has agreed under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2)(b): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 ### Relationship between public holidays and other entitlements
 
@@ -1297,13 +1577,12 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 (1A) Despite subsection (1), the employer may require proof of sickness or injury within 3 consecutive calendar days if the employer—
 
-- (a) has reasonable grounds to suspect that the sick leave being taken by the employee is not genuine because none of the grounds in [section 65(1)](#DLM237161) are met; and
-- (b) informs the employee, as early as possible after forming the suspicion that the sick leave being taken is not genuine, that the proof is required; and
-- (c) agrees to meet the employee’s reasonable expenses in obtaining the proof.
+- (a) informs the employee as early as possible that the proof is required; and
+- (b) agrees to meet the employee's reasonable expenses in obtaining the proof.
 
 (2) Subsection (1) does not prevent an employer and employee from agreeing that the employee will produce proof of sickness or injury for sick leave provided to the employee in addition to the entitlement set out in [section 65](#DLM237161).
 
-(3) For the purposes of this section, **proof of sickness or injury** may include a certificate from a medical practitioner (within the meaning of the Medical Practitioners Act 1995) that—
+(3) For the purposes of this section, **proof of sickness or injury** may include a certificate from a medical practitioner that—
 
 - (a) the employee is not fit to attend work because of sickness or injury; or
 - (b) the employee cannot attend work—
@@ -1315,11 +1594,15 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - (a) this section does not prevent an employer who is otherwise legally authorised to so require, from requiring an employee to establish that there are no relevant health and safety reasons or hygiene reasons that would prevent the employee from working:
 - (b) subsection (1) or subsection (1A) does not give the employer the right to require the employee to obtain the proof from a person specified by the employer.
 
+(5) In this section, **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+
 <details><summary>Amendment history</summary>
 
-- Section 68(1A): inserted, on 22 October 2004, by [section 10(1)](../2004/85-holidays-amendment-act-2004.md#DLM315904) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 68(1A): substituted, on 1 April 2011, by [section 14(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 68(3): amended, on 1 April 2011, by [section 14(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 68(3)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 68(4): substituted, on 22 October 2004, by [section 10(2)](../2004/85-holidays-amendment-act-2004.md#DLM315904) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 68(5): added, on 1 April 2011, by [section 14(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
 
 </details>
 
@@ -1375,7 +1658,7 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 #### 71 Payment for sick leave and bereavement leave
 
-(1) An employer must pay an employee an amount that is equivalent to the employee’s relevant daily pay for each day of sick leave or bereavement leave taken by the employee that would otherwise be a working day for the employee.
+(1) An employer must pay an employee an amount that is equivalent to the employee’s relevant daily pay or average daily pay for each day of sick leave or bereavement leave taken by the employee that would otherwise be a working day for the employee.
 
 (2) Despite subsection (1), an employer is not required to pay an employee for any time for which the employee is paid weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or former Act.
 
@@ -1387,6 +1670,12 @@ An employee is not entitled to be paid for any sick leave that has not been take
 (4) However, if an employer pays the difference between the employee’s first week compensation or weekly compensation and ordinary weekly pay, the employer may agree with the employee that he or she may deduct from the employee’s current sick leave entitlement 1 day for every 5 whole days that the employer makes that payment.
 
 1981 No 15 s 30A(4), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(1): amended, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237177"></a>
 
@@ -1443,18 +1732,27 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 (1) An employer who fails to comply with any of the provisions listed in subsection (2) is liable,—
 
-- (a) if the employer is an individual, to a penalty not exceeding $5,000:
-- (b) if the employer is a company or other body corporate, to a penalty not exceeding $10,000.
+- (a) if the employer is an individual, to a penalty not exceeding $10,000:
+- (b) if the employer is a company or other body corporate, to a penalty not exceeding $20,000.
 
 (2) The provisions are—
 
 - (a) [section 16](#DLM236874) and [sections 21 to 28](#DLM236884) (which relate to an employee’s entitlement to, and payment for, annual holidays):
 - (b) [section 40(3)](#DLM237114) (which relates to an employee’s entitlement to be paid for a public holiday that would have occurred during the employee’s annual holidays):
+- (ba) [sections 28A](#DLM3635923) and [28B](#DLM3635924) (which relate to a request by an employee for a portion of his or her annual holidays to be paid out and payment for that portion):
 - (c) [section 46](#DLM237123), [sections 49 to 56](#DLM237127), [section 60](#DLM237148), and [section 61(3)](#DLM237149) (which relate to an employee’s entitlement to, and payment for, public holidays and alternative holidays):
 - (d) [section 63](#DLM237158), [section 65](#DLM237161), and [sections 69 to 72](#DLM237171) (which relate to an employee’s entitlement to, and payment for, sick leave and bereavement leave):
 - (e) [section 83](#DLM237192) (which relates to the failure to keep or provide access to a holiday and leave record).
 
 1981 No 15 s 34(1)(a)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(a): amended, on 1 April 2011, by [section 15(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 75(1)(b): amended, on 1 April 2011, by [section 15(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 75(2)(ba): inserted, on 1 April 2011, by [section 15(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237184"></a>
 
@@ -1540,8 +1838,11 @@ Before making a determination under this Act, a Labour Inspector must—
 - (f) the employee’s current entitlement to sick leave:
 - (g) the dates on which any annual holiday, sick leave, or bereavement leave has been taken:
 - (h) the amount of payment for any annual holiday, sick leave, or bereavement leave that has been taken:
+- (ha) the portion of any annual holidays that have been paid out in each entitlement year (if applicable):
+- (hb) the date and amount of payment, in each entitlement year, for any annual holidays paid out under [section 28B](#DLM3635924) (if applicable):
 - (i) the dates of, and payments for, any public holiday on which the employee worked:
 - (j) the number of hours that the employee worked on any public holiday:
+- (ja) the day or part of any public holiday specified in [section 44(1)](#DLM237120) agreed to be transferred under [section 44A](#DLM1655207) or [44B](#DLM3635933) and the calendar day or period of 24 hours to which it has been transferred (if applicable):
 - (k) the date on which the employee became entitled to any alternative holiday:
 - (l) the details of the dates of, and payments for, any public holiday or alternative holiday on which the employee did not work, but for which the employee had an entitlement to holiday pay:
 - (m) the cash value of any board or lodgings, as agreed or determined under [section 10](#DLM236861):
@@ -1560,6 +1861,14 @@ Before making a determination under this Act, a Labour Inspector must—
 (5) The holiday and leave record may be kept so as to form part of the wages and time record required to be kept under [section 130](../2000/24-employment-relations-act-2000.md#DLM60375) of the Employment Relations Act 2000.
 
 1981 No 15 s 31
+
+<details><summary>Amendment history</summary>
+
+- Section 81(2)(ha): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 81(2)(hb): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 81(2)(ja): inserted, on 1 April 2011, by [section 16(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237191"></a>
 
@@ -1586,7 +1895,10 @@ Before making a determination under this Act, a Labour Inspector must—
 - (a) to recover holiday pay or leave pay from an employer; or
 - (b) to enforce an entitlement to annual holidays, public holidays, sick leave, or bereavement leave against an employer.
 
-(2) To avoid doubt, for the purposes of subsection (1), an action before the Authority includes the determination of an objection to a holiday pay demand notice under [section 224](../2000/24-employment-relations-act-2000.md#DLM61448) of the Employment Relations Act 2000.
+(2) To avoid doubt, for the purposes of subsection (1), an action before the Authority includes the determination of an objection to—
+
+- (a) an improvement notice issued under section 223D of the Employment Relations Act 2000 that relates to holiday pay; or
+- (b) a demand notice served under [section 224](../2000/24-employment-relations-act-2000.md#DLM61448) of the Employment Relations Act 2000 that relates to holiday pay.
 
 (3) If, after hearing the evidence, the Authority is satisfied that the employer failed to comply with [section 81](#DLM237190) or [section 82](#DLM237191) and that the failure prevented the claimant from bringing an accurate claim, the Authority may make a finding to that effect.
 
@@ -1594,6 +1906,12 @@ Before making a determination under this Act, a Labour Inspector must—
 
 - (a) holiday pay or leave pay actually paid to the employee:
 - (b) annual holidays, public holidays, sick leave, or bereavement leave actually taken by the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): substituted, on 1 April 2011, by [section 40](../2010/125-employment-relations-amendment-act-2010.md#DLM3172577) of the Employment Relations Amendment Act 2010 (2010 No 125).
+
+</details>
 
 <a id="DLM237193"></a>
 
@@ -1696,7 +2014,11 @@ Any holiday to which an employee had, before the commencement of this section, b
 
 [s 42](#DLM237117)
 
-*Amendment(s) incorporated in the [Act(s)](#DLM236871)*.
+<details><summary>Amendment history</summary>
+
+- Schedule 1: repealed, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
+
+</details>
 
 <a id="DLM237511"></a>
 
@@ -1878,11 +2200,47 @@ Any holiday to which an employee had, before the commencement of this section, b
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md#DLM278688)*.
 
+**Holidays Amendment Act 2010**
+
+2010-11-26
+
+see section 2
+
+<a id="DLM3638701"></a>
+
+#### 1 Title
+
+This Act is the [Holidays Amendment Act 2010](../2010/126-holidays-amendment-act-2010.md#DLM3172302).
+
+<a id="DLM3638702"></a>
+
+#### 2 Commencement
+
+(1) Section 7(2) and Schedule 1 as far as it relates to section 29 of the principal Act come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on 1 April 2011.
+
+<a id="DLM3638703"></a>
+
+#### 3 Principal Act amended
+
+This Act amends the Holidays Act 2003.
+
+<a id="DLM3638710"></a>
+
+## Part 2 Amendments to other Acts and transitional provision
+
+<a id="DLM3638712"></a>
+
+#### 19 Transitional provision
+
+To avoid doubt, a request under section 28A of the principal Act (as inserted by section 10 of this Act) may be made only in relation to an entitlement year that begins on or after the commencement of this Act.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Holidays Act 2003. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Holidays Act 2003. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1924,6 +2282,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Holidays Amendment Act 2010](../2010/126-holidays-amendment-act-2010.md#DLM3172302) (2010 No 126)
+
+Employment Relations Amendment Act 2010 (2010 No 125): [section 40](../2010/125-employment-relations-amendment-act-2010.md#DLM3172577)
 
 [Holidays (Transfer of Public Holidays) Amendment Act 2008](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242400) (2008 No 103)
 
