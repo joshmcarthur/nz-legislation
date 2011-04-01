@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 21 March 1993
 
@@ -118,6 +118,8 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
 
+**common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
 
 **Crown land** means land that, in terms of [Part 6](#DLM291286), has the status of Crown land
@@ -139,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means—
   - (i) Māori land, General land, and Crown land that is on the landward side of mean high water springs; and
   - (ii) Māori freehold land that is on the seaward side of mean high water springs; but
-- (b) does not include the public foreshore and seabed
+- (b) does not include the common marine and coastal area
 
 **lease** includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity; and the terms **sublease**, **lessee**, and **sublessee** have corresponding meanings
 
@@ -235,10 +237,12 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **alienation** paragraph (a)(vii): added, on 1 July 2002, by [section 5(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **alienation** paragraph (b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **alienation** paragraph (c)(iv): amended, on 11 April 2001, by [section 3(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **forestry right**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **General land owned by Maori**: amended, on 1 July 2002, by [section 5(3)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **kaitiaki**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **land**: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 **land** paragraph (b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **long-term lease**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **Maori reserve**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **Māori Trustee**: substituted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -1872,14 +1876,14 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 (6) When a rehearing has been granted, the period allowed for an appeal to the Maori Appellate Court shall not commence to run until the rehearing has been disposed of by a final order of the court.
 
-(7) Subsection (6) applies, with the necessary modifications, to appeals to the High Court under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004.
+(7) *\[Repealed\]*
 
 SR 1948/197 r 230(1), (3), (8); 1953 No 94 s 28; 1961 No 129 [s 4](../1961/129-maori-purposes-act-1961.md#DLM338458); 1974 No 73 s 46
 
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 43(7): added, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 43(7): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -2362,7 +2366,7 @@ Without limiting anything in the [Maori Language Act 1987](https://github.com/jo
 
 #### 72 Case may be stated for High Court
 
-(1) The Maori Appellate Court or, with the leave of the Chief Judge, the Maori Land Court, may, in any proceedings before it (other than proceedings under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)), state a case for the opinion of the High Court on any point of law that arises in those proceedings.
+(1) The Maori Appellate Court or, with the leave of the Chief Judge, the Maori Land Court, may, in any proceedings before it, state a case for the opinion of the High Court on any point of law that arises in those proceedings.
 
 (2) The Chief Judge may withdraw any such case at any time before it has been considered by the High Court.
 
@@ -2374,7 +2378,7 @@ Without limiting anything in the [Maori Language Act 1987](https://github.com/jo
 
 <details><summary>Amendment history</summary>
 
-- Section 72(1): amended, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 72(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 72(4): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -2805,10 +2809,10 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 (3) The court may from time to time make orders for the payment from the Fund of the reasonable legal costs or the reasonable out-of-pocket expenses or both of—
 
 - (a) any person or class of person heard or represented in any proceedings before the court:
-- (b) any barrister or solicitor appointed to assist the court under [section 70(3)(a)](#DLM290959):
-- (c) an amicus curiae appointed under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+- (b) any barrister or solicitor appointed to assist the court under [section 70(3)(a)](#DLM290959).
+- (c) *\[Repealed\]*
 
-(3A) Before making an order for payment under subsection (3)(a) in relation to a proceeding under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md), the court must take into account the financial position of the whānau, hapū, or iwi on whose behalf the order is made.
+(3A) *\[Repealed\]*
 
 (4) A duplicate of any order made by the court under subsection (3) shall be forwarded by post to the Legal Services Agency as soon as practicable after the making of the order.
 
@@ -2834,8 +2838,8 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 
 <details><summary>Amendment history</summary>
 
-- Section 98(3)(c): added, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 98(3A): inserted, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 98(3)(c): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 98(3A): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(4): amended, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Section 98(5): amended, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Section 98(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -8886,7 +8890,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of Te Ture Whenua Maori Act 1993. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8926,6 +8930,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
