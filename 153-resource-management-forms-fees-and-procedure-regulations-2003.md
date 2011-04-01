@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 April 2011
 
 Silvia Cartwright, Governor-General
 
@@ -214,7 +214,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 - (g) the New Zealand Historic Places Trust, if the application or review—
   - (i) relates to land that is subject to a heritage order or a requirement for a heritage order or that is otherwise identified in the plan or proposed plan as having heritage value; or
   - (ii) affects any historic place, historic area, wahi tapu, or wahi tapu area registered under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
-- (h) the holder of a customary rights order who, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent or the review of consent conditions:
+- (h) a protected customary rights group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent or the review of consent conditions:
+- (ha) a customary marine title group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent for an accommodated activity:
 - (i) Transpower New Zealand, if the application or review may affect the national grid.
 
 (3) *\[Revoked\]*
@@ -228,6 +229,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 - Regulation 10(2)(a): substituted, on 1 November 2010, by [regulation 6(3)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 10(2)(f): substituted, on 1 January 2005, by [section 34](../../../act/public/2004/103-resource-management-amendment-act-no-2-2004.md#DLM324106) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Regulation 10(2)(h): added, on 17 January 2005, by [section 39](../../../act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320795) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
+- Regulation 10(2)(h): amended, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Regulation 10(2)(ha): inserted, on 1 April 2011, by [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Regulation 10(2)(i): added, on 11 January 2007, by [regulation 4(1)](../2006/376-resource-management-forms-fees-and-procedure-amendment-regulations-no-2-2006.md#DLM420966) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations (No 2) 2006 (SR 2006/376).
 - Regulation 10(3): revoked, on 1 November 2010, by [regulation 6(4)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 10(4): added, on 11 January 2007, by [regulation 4(2)](../2006/376-resource-management-forms-fees-and-procedure-amendment-regulations-no-2-2006.md#DLM420966) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations (No 2) 2006 (SR 2006/376).
@@ -4465,7 +4468,7 @@ Date of notification in *Gazette*: 3 July 2003.
 
 ### 1 General
 
-This is a reprint of the Resource Management (Forms, Fees, and Procedure) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management (Forms, Fees, and Procedure) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4505,6 +4508,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134100) (SR 2010/279)
 
