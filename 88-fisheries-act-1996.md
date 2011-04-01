@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 13 August 1996
 
@@ -141,6 +141,8 @@ An Act—
 - (c) the development of population management plans under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) and the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
 **court** means a District Court or, where proceedings are commenced in the High Court, the High Court
+
+**customary marine title group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **deemed value** means an interim deemed value or an annual deemed value
 
@@ -406,6 +408,8 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **Permit Register** means the Permit Register kept under [section 98](#DLM396955)
 
+**planning document** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **port**—
 
 - (a) means any area of land and water intended or designed to be used either wholly or partly for the berthing, unloading, departure, movement, and servicing of vessels:
@@ -419,6 +423,10 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 **premises** means any land or building; and includes any vessel, or any vehicle or conveyance of any kind whatever
 
 **processing** includes cutting, shelling, freezing, and the use of all other methods of manufacture and preservation
+
+**protected customary right** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**protected customary rights order** and **agreement** have the meanings given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **protected species** means—
 
@@ -612,6 +620,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **chief executive**: amended, on 9 September 1999, by [section 2(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **commercial fisher**: substituted, on 1 October 2004, by [section 3(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **conservation services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **deemed value**: inserted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **deemed value amount**: substituted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **deemed value rate**: substituted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -658,7 +667,10 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **overseas investment fishing provisions**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **overseas investment in fishing quota**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **overseas person**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **planning document**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **port**: inserted, on 1 October 2004, by [section 3(7)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) **protected customary right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **protected customary rights order** and **agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **publicly notify**: amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **quota weight equivalent**: amended, on 1 April 1998, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **Registrar**: repealed, on 9 September 1999, by [section 2(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -834,7 +846,8 @@ All persons exercising or performing functions, duties, or powers under this Act
 
 - (a) any regional policy statement, regional plan, or proposed regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) any management strategy or management plan under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
-- (c) [sections 7](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53131) and [8](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53132) of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act)—
+- (c) [sections 7](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53131) and [8](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53132) of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
+- (d) a planning document lodged with the Minister of Fisheries by a customary marine title group under [section 91](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213422) of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
 that apply to the coastal marine area and are considered by the Minister to be relevant.
 
@@ -864,7 +877,8 @@ that apply to the coastal marine area and are considered by the Minister to be r
 <details><summary>Amendment history</summary>
 
 - Section 11(2)(b): amended, on 27 February 2000, by [section 12](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53148) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
-- Section 11(2)(c): added, on 27 February 2000, by [section 12](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53148) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
+- Section 11(2)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 11(2)(d): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by [section 5(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)(b): substituted, on 9 September 1999, by [section 5(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(5): amended, on 23 June 1998, by [section 3](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427236) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
@@ -4412,16 +4426,19 @@ under the authority of a fishing permit unless that person is the holder of that
 
 <a id="DLM396920"></a>
 
-#### 89B Exemption relating to customary rights orders
+#### 89B Exemption relating to protected customary rights
 
 [Section 89(1)](#DLM396909) does not apply to the taking of fish, aquatic life, or seaweed if—
 
-- (a) the fish, aquatic life, or seaweed is taken from a site at which fish farming is being undertaken under a customary rights order under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md); and
-- (b) the fish, aquatic life, or seaweed has been lawfully acquired and transferred to that site and ongrown, or bred or cultivated at that site, in accordance with the customary rights order.
+- (a) the fish, aquatic life, or seaweed is taken from a site at which fish farming is being undertaken under a protected customary rights order or an agreement; and
+- (b) the fish, aquatic life, or seaweed has been lawfully acquired and transferred to that site and ongrown, or bred or cultivated at that site, in accordance with the protected customary rights order or an agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 1 January 2005, by [section 6](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324149) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 89B heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 89B(a): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 89B(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -8040,13 +8057,13 @@ This subpart does not—
 
 <a id="DLM398342"></a>
 
-#### 186ZB Subpart does not apply to fish farming under customary rights order
+#### 186ZB Subpart does not apply to fish farming under protected customary rights order or agreement
 
-This subpart does not apply to fish farming undertaken in accordance with a customary rights order made under the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+This subpart does not apply to fish farming undertaken in accordance with a protected customary rights order or an agreement.
 
 <details><summary>Amendment history</summary>
 
-- Section 186ZB: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZB: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -18071,7 +18088,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 16 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -18111,6 +18128,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 [Fisheries (Schedule 6) Order 2010](../../../secondary-legislation/pco-drafted/2010/408-fisheries-schedule-6-order-2010.md#DLM3346800) (SR 2010/408)
 
