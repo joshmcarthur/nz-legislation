@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 8 November 1974
 
@@ -11571,7 +11571,7 @@ Provided also that, in exercising the powers conferred by this subsection in rel
 - (c) grant a lease of that part, or any part thereof, for such term and on such conditions as it thinks fit for use for any purpose to which the council may apply land, either under this Act or any other enactment; or
 - (d) transfer that part, or any part thereof, to the Crown for a public reserve or for addition to a public reserve or for any purpose of public convenience or utility or as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(1A) To avoid doubt, this section does not apply to the public foreshore and seabed within the meaning of the [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md).
+(1A) To avoid doubt, this section does not apply to the common marine and coastal area within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
 
 (2) Where the council pursuant to subsection (1)(a)(i) sells the land to the owner or owners of any adjoining land, it may require, notwithstanding the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 certificate of title. The District Land Registrar may, if he thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a certificate of title under this section, and may issue a certificate of title limited as to parcels.
 
@@ -11601,7 +11601,7 @@ whichever is the lesser.
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
 - Subsection (1)(a) was amended, as from 7 July 2004, by [section 11](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303997) Local Government Act 1974 Amendment Act 2004 (2004 No 64) by omitting the words “, pursuant to a special order,”.
-- Subsection (1A) was inserted, as from 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 345(1A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Subsections (2A) and (2B) were inserted, as from 14 January 1983, by section 22 Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - The proviso to the original subsection (3) was amended, as from 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65) by substituting the word “Conservation” for the word “Lands”.
 - The original subsection (3) was substituted, and subsections (4) to (6) were inserted, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
@@ -23437,7 +23437,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -23446,6 +23446,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
