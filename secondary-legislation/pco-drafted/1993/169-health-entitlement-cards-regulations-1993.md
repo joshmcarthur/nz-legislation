@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 April 2011
 
 Catherine A Tizard, Governor-General
 
@@ -390,17 +390,17 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
-- (a) for a single person living in shared accommodation, $23,576 per annum:
-- (b) for a single person living alone, $24,995 per annum:
-- (c) for a married or partnered person, $37,336 per annum.
+- (a) for a single person living in shared accommodation, $24,461 per annum:
+- (b) for a single person living alone, $25,933 per annum:
+- (c) for a married or partnered person, $38,737 per annum.
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) for a 2-person family, $45,078 per annum:
-- (b) for a 3-person family, $54,589 per annum:
-- (c) for a 4-person family, $62,154 per annum:
-- (d) for a 5-person family, $69,563 per annum:
-- (e) for a family with 6 or more persons, $77,843 for the first 6 people, plus a further $7,295 per annum for each additional person.
+- (a) for a 2-person family, $46,769 per annum:
+- (b) for a 3-person family, $56,637 per annum:
+- (c) for a 4-person family, $64,485 per annum:
+- (d) for a 5-person family, $72,172 per annum:
+- (e) for a family with 6 or more persons, $80,763 for the first 6 people, plus a further $7,569 per annum for each additional person.
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -426,19 +426,19 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 8(5): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(5)(a): amended, on 1 April 2010, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
+- Regulation 8(5)(a): amended, on 1 April 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
 - Regulation 8(5)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(b): amended, on 1 April 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
+- Regulation 8(5)(b): amended, on 1 April 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
 - Regulation 8(5)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(c): amended, on 1 April 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
+- Regulation 8(5)(c): amended, on 1 April 2011, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
 - Regulation 8(5)(c): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(6): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(6)(a): amended, on 1 April 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
-- Regulation 8(6)(b): amended, on 1 April 2010, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
-- Regulation 8(6)(c): amended, on 1 April 2010, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
-- Regulation 8(6)(d): amended, on 1 April 2010, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
+- Regulation 8(6)(a): amended, on 1 April 2011, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
+- Regulation 8(6)(b): amended, on 1 April 2011, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
+- Regulation 8(6)(c): amended, on 1 April 2011, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
+- Regulation 8(6)(d): amended, on 1 April 2011, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(6)(e): amended, on 1 April 2010, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) of the Health Entitlement Cards Amendment Regulations 2010 (SR 2010/20).
+- Regulation 8(6)(e): amended, on 1 April 2011, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) of the Health Entitlement Cards Amendment Regulations 2011 (SR 2011/8).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 
 </details>
@@ -908,7 +908,7 @@ Date of notification in *Gazette*: 17 June 1993.
 
 ### 1 General
 
-This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health Entitlement Cards Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -920,7 +920,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -948,6 +948,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health Entitlement Cards Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/8-health-entitlement-cards-amendment-regulations-2011.md) (SR 2011/8)
 
 [Health Entitlement Cards Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/20-health-entitlement-cards-amendment-regulations-2010.md) (SR 2010/20)
 
