@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 3 October 1981
 
@@ -45,6 +45,8 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
+**common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **construction** and **execution**, in relation to a work, include the establishment, constitution, operation, maintenance and undertaking of the work; and **construct** and **execute** have corresponding meanings
 
 **Crown land** means all land included within that term in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
@@ -61,7 +63,7 @@ In this Act, unless the context otherwise requires,—
 
 **Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the public foreshore and seabed), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
+**Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
 **intellectual property** includes all property rights constituted by the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the Plant Varieties Act 1973, and includes any trade secret; but does not include any property rights constituted by the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
@@ -74,8 +76,6 @@ In this Act, unless the context otherwise requires,—
 **motorway** means a motorway declared as such by the Governor-General in Council under [section 138](#DLM47389); and includes all bridges, drains, culverts, or other structures or works forming part of any motorway so declared; but does not include any local road, access way, or service lane (or the supports of any such road, way, or lane) that crosses over or under a motorway on a different level
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
-
-**public foreshore and seabed** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
 
 **public notice** means a notice published in a newspaper circulating in the area in which the subject-matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
@@ -113,9 +113,11 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **airport authority**: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **essential work**: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **Government work**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **Government work**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 2 **Government work**: amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - Section 2 **Government work**: amended, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -129,7 +131,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Ministry**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2 **public foreshore and seabed**: inserted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2 **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1324,7 +1326,7 @@ Every power conferred by this Act on the Minister or a local authority, as the c
 (1) Subject to subsections (2) and (3), if the whole or any part of—
 
 - (a) a public reserve is required for any public work; or
-- (b) any Crown land, or public foreshore and seabed, is required for any public work; or
+- (b) any Crown land, or common marine and coastal area, is required for any public work; or
 - (c) any wildlife management reserve, wildlife refuge, or wildlife sanctuary within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) is required for any public work; or
 - (d) any land held for a Government work is required for another Government work—
 
@@ -1335,7 +1337,7 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 (3) Land shall not be set apart under subsection (1) without the consent of—
 
 - (a) the Minister of Conservation, if it is a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or is managed by the Department of Conservation under [section 61](../1987/65-conservation-act-1987.md#DLM106966) or [section 62](../1987/65-conservation-act-1987.md#DLM106977) of that Act:
-- (b) the Minister of Transport or the Minister of Conservation, as may be appropriate, if it is part of the public foreshore and seabed:
+- (b) the Minister of Transport or the Minister of Conservation, as may be appropriate, if it is part of the common marine and coastal area:
 - (c) the Minister of Conservation, if it is a wildlife management reserve, wildlife refuge, or wildlife sanctuary within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
 (4) Subject to subsections (6) to (8), if the whole or any part of any land held by a local authority (other than a road, access way, or service lane) is required for another local work to be undertaken by that local authority, the Minister, on receiving a written request by the local authority signed by its chief executive, may by notice in the *Gazette* declare the land to be set apart for that other local work.
@@ -1353,11 +1355,13 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 <details><summary>Amendment history</summary>
 
 - Section 52(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 52(1)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 52(1)(b): amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(a): substituted, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(aa): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(ab): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 52(3)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 52(3)(b): amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(3)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(c): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -3618,13 +3622,19 @@ In this Part of this Act, unless the context otherwise requires, **Minister** me
 
 #### 165 Presumption as to area of Crown land or reserves used for railway, revesting of land not used, etc
 
-(1) If out of any Crown land or public reserve on which any railway has been constructed, no definite area or part of the land or reserve has been or may be set apart or acquired for railway purposes, it shall be presumed that a width of 40 metres of the land or reserve (comprising 20 metres on each side of the centre line of the railway) has been set apart or acquired for the purposes of that railway, and shall be included within the limits of it and for all purposes be deemed to be part of the railway.
+(1) If out of any Crown land or public reserve or any land situated in the common marine and coastal area on which any railway has been constructed, no definite area or part of the land or reserve has been or may be set apart or acquired for railway purposes, it shall be presumed that a width of 40 metres of the land or reserve (comprising 20 metres on each side of the centre line of the railway) has been set apart or acquired for the purposes of that railway, and shall be included within the limits of it and for all purposes be deemed to be part of the railway.
 
 (2) If at any time it is desired that any portion of Crown land or reserve so presumed to be part of any railway, cease to be part of the railway, the Minister may from time to time, by notice in the *Gazette* defining accurately the portion desired to be retained as part of the railway, declare that the residue of it shall again become Crown land or a part of the public reserve from which it was originally taken; and such notice shall take effect accordingly, and the residue shall return to its original status as Crown land or public reserve, as the case may be.
 
 (3) Nothing in this section shall affect or interfere with any public road on any Crown land or reserve within the area so included in the railway, and lying along, adjacent to, or crossed by any such railway, except under and subject to this Act.
 
 1928 No 21 s 218
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM47751"></a>
 
@@ -6013,7 +6023,7 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 ### 1 General
 
-This is an eprint of the Public Works Act 1981. The eprint incorporates all the amendments to the Act as at 1 January 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Public Works Act 1981. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6022,6 +6032,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
