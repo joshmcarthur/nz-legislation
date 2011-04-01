@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 2 May 1996
 
@@ -137,7 +137,7 @@ but does not include any person who has seized or taken custody of the dog under
   - (iva) kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
   - (ivb) kept by the Aviation Security Service established under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
   - (ivc) certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-  - (v) owned by a security guard as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
+  - (v) owned by a property guard as defined in [section 9](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in [section 17](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of that Act, and kept solely or principally for the purpose of doing the things specified in [section 9(1)(a) to (c)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of that Act; or
   - (vi) declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
 
 1982 No 42 s 2; 1990 No 27 s 42
@@ -162,6 +162,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **working dog** paragraph (b)(iva): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(ivb): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 **working dog** paragraph (b)(ivc): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 **working dog** paragraph (b)(v): substituted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
 </details>
 
@@ -3014,7 +3015,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Dog Control Act 1996. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3054,6 +3055,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 [Dog Control Amendment Act 2010](../2010/62-dog-control-amendment-act-2010.md#DLM3041800) (2010 No 62)
 
