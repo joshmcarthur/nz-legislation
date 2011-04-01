@@ -9,9 +9,21 @@ assent: "2000-11-14"
 
 # Private Investigators and Security Guards Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/77/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/77/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2011
 
 **Assent:** 14 November 2000
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Private Investigators and Security Guards Amendment Act 2000: repealed, on 1 April 2011, pursuant to [section 119](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594655) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,12 +45,22 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Renewal of licence
 
-Section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the principal Act is amended by repealing subsections [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) and [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md), and substituting the following subsections:
+[Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the principal Act is amended by repealing subsections (7) and (8), and substituting the following subsections:
 
 > (7) The police may, before the expiry of 1 month after subsection (5) has been complied with, file with the Registrar a notice of objection to the application in the same way as if it were an application for a licence.
 >
 > (8) Any person other than a member of the police may, before the expiry of 1 month after subsection (5) has been complied with, file with the Registrar a notice of objection to the application, on the same grounds and in the same way as if it were an application for a licence.
 
-**Legislative history**
+**Consolidation notes**
 
-9 November 2000 Divided from the Statutes Amendment Bill (No 7) as reported from the Justice and Electoral Committee (Bill 334-A2), third reading
+### 1 General
+
+This is a consolidation of the Private Investigators and Security Guards Amendment Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 119](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594655)
