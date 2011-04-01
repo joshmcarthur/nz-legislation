@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 1 April 2011
 
 **Assent:** 22 July 1991
 
@@ -45,7 +45,12 @@ An Act to restate and reform the law relating to the management of Crown owned m
 
 (1) In this Act, unless the context otherwise requires,—
 
-**access arrangement** and **arrangement** means an arrangement between a person desiring access to land for the purpose of carrying out mineral-related activities and the owner and occupier of the land, permitting such access, either entered into by way of agreement or determined by an arbitrator in accordance with this Act
+**access arrangement** and **arrangement** means an arrangement to permit access to land—
+
+- (a) entered into by way of arrangement or determined by an arbiter in accordance with this Act; and
+- (b) between a person desiring to carry out mineral-related activities and either—
+  - (i) the owner (and occupier, if any) of the land; or
+  - (ii) in the case of land in the common marine and coastal area that is not a customary marine title area, the appropriate Minister
 
 **bed** means—
 
@@ -56,6 +61,10 @@ An Act to restate and reform the law relating to the management of Crown owned m
 **change** includes amend, add to, delete from, and replace
 
 **coal** means anthracite, bituminous coal, sub-bituminous coal, lignite, peat, and oil shale; and includes every other substance worked or normally worked with coal
+
+**coastal marine area** has the meaning given in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **contravene** includes fail to comply with
 
@@ -77,6 +86,12 @@ An Act to restate and reform the law relating to the management of Crown owned m
 **Crown owned mineral** means any mineral that is the property of the Crown
 
 **current** means, in relation to a permit, that the permit has been granted and has not expired or been surrendered or revoked; and **currency** has a corresponding meaning
+
+**customary marine title agreement** has the meaning given to agreement in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title order** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **discovery** means the discovery of a deposit or occurrence of a mineral
 
@@ -200,8 +215,6 @@ and **to prospect** has a corresponding meaning
 
 **public bridge** means a bridge or culvert intended for public use or for use in connection with any public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) and under the control of the Government or any public authority
 
-**public foreshore and seabed** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
-
 **public notice**, when given by the Minister, means notice published in 1 or more daily newspapers circulating in the main metropolitan areas
 
 **railway** means a railway within the meaning of the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) and also within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981
@@ -251,10 +264,10 @@ and **to prospect** has a corresponding meaning
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-(2) **Appropriate Minister**, in relation to Crown land, means—
+(2) **Appropriate Minister**, in relation to Crown land or land in the common marine and coastal area, means—
 
 - (a) the Minister charged with the administration of the land or of the enactment (if any) that the land is subject to; and
-- (b) the Minister of Conservation, if the Crown land is public foreshore and seabed; or
+- (b) the Minister of Conservation, if the land is part of the common marine and coastal area; or
 - (c) the Minister of Lands if paragraphs (a) and (b) do not apply; or
 - (d) the Minister determined by the Governor-General in Council, if there is uncertainty as to who is the appropriate Minister.
 
@@ -272,6 +285,12 @@ and **to prospect** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **access arrangement** and **arrangement**: substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **coastal marine area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary marine title agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **customary marine title order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **enforcement officer**: inserted, on 28 September 1993, by section 2(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **exploration permit**: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **industrial rocks and building stones**: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
@@ -281,10 +300,12 @@ and **to prospect** has a corresponding meaning
 - Section 2(1) **occupier** paragraph (a): amended, on 21 August 2003, by [section 3](../2003/45-crown-minerals-amendment-act-2003.md#DLM201721) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) **owner** paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **prospecting permit**: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) **public foreshore and seabed**: inserted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **Secretary**: substituted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(2): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(2): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -608,14 +629,17 @@ the Minister may defer his or her consideration of the application until the pro
 
 (1) Subject to the provisions of this Act and to [section 5A(3)](../1964/28-continental-shelf-act-1964.md#DLM351675) of the Continental Shelf Act 1964, the Minister may grant to any person a permit in respect of any specified minerals and land, on such conditions as the Minister thinks fit.
 
-(1A) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned.
+(1A) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned, except in the case of minerals owned by customary marine title groups,—
+
+- (a) as provided for by [section 83(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213410) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
+- (b) subject to [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of that Act.
 
 (2) Without limiting the generality of subsection (1), the Minister may, on granting a permit, specify as a condition of the permit the terms on which the Minister, or any other person acting on behalf of the Crown, shall be entitled to participate in prospecting, exploration, or mining under the permit or under any subsequent permit.
 
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 1 August 1996, by section 2 of the Crown Minerals Amendment Act 1996 (1996 No 77).
-- Section 25(1A): inserted, on 28 September 1993, by section 4 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 25(1A): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -739,7 +763,7 @@ specified any condition to be included in such mining permit or in any subsequen
 - (a) an exploration permit shall be deemed to be an exploration permit and a prospecting permit; and
 - (b) a mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
 
-(7) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned.
+(7) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by customary marine title groups, as provided for in [section 83(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213410) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to [section 84](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597400) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -747,6 +771,7 @@ specified any condition to be included in such mining permit or in any subsequen
 - Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(5): substituted, on 28 September 1993, by section 6(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(7): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1157,21 +1182,36 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 
 (2) Subject to [sections 8](#DLM246306), [50](#DLM246397), [51](#DLM246398), and [62](#DLM246725), a permit holder (and employees, agents, and contractors of a permit holder authorised for that purpose) may enter land to which the permit relates and carry out minimum impact activity.
 
-(3) Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of the owner and occupier unless at least 10 working days' notice has been given to every owner and every occupier of the land of—
+(3) Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of each owner and occupier, and any customary marine title group unless at least 10 working days' notice has been given to each person or group whose consent is required of—
 
 - (a) the date of intended entry; and
 - (b) the type and duration of work to be carried out; and
 - (c) a telephone number in New Zealand of the person who intends to enter the land.
 
-(4) Every person who enters land under this section shall, if required by any owner or occupier to do so, produce a copy of the authorisation or permit which gives the right of entry under this section.
+(4) Every person who enters land under this section shall, if required by any owner or occupier or customary marine title group to do so, produce a copy of the authorisation or permit which gives the right of entry under this section.
 
 (5) A person who enters land under this section shall not carry out any activity other than a minimum impact activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 49(4): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM246397"></a>
 
 #### 50 Entry on special classes of land for minimum impact activity
 
-No person may, without the consent of the owner or occupier of the land, enter land of a class to which any of paragraphs (a) to (g) of [section 55(2)](#DLM246706) relate for the purpose of carrying out a minimum impact activity.
+(1) No person may, without the consent of the owner or occupier of the land, enter land of a class to which any of paragraphs (a) to (g) of [section 55(2)](#DLM246706) relate for the purpose of carrying out a minimum impact activity.
+
+(2) This section does not apply in the case of entry onto land that is in the common marine and coastal area.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM246398"></a>
 
@@ -1231,6 +1271,17 @@ Where a permit holder or other person authorised to enter on land under [section
 - (a) agreed in writing between the permit holder and each owner and occupier of the land; or
 - (b) determined by an arbitrator in accordance with this Act.
 
+(3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in [Schedule 4](#DLM247378), the permit holder may exercise the permit only—
+
+- (a) in respect of land that is not subject to a customary marine title order or agreement; and
+- (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
 <a id="DLM246704"></a>
 
 #### 54 Access to land for minerals other than petroleum
@@ -1242,10 +1293,16 @@ Where a permit holder or other person authorised to enter on land under [section
 - (a) agreed in writing between the permit holder and each owner and occupier of the land; or
 - (b) determined by an arbitrator in accordance with this Act.
 
+(3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in [Schedule 4](#DLM247378), the permit holder may exercise the permit only—
+
+- (a) in respect of land that is not subject to a customary marine title order or agreement; and
+- (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
+
 <details><summary>Amendment history</summary>
 
 - Section 54(2)(a): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 54(2)(b): substituted, on 28 September 1993, by section 10 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 54(3): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1265,10 +1322,13 @@ Where a permit holder or other person authorised to enter on land under [section
 - (f) land which is the site of or situated within 30 metres of any building, cemetery, burial ground, waterworks, race, or dam:
 - (g) land having an area of 4.05 hectares or less.
 
+(3) Land within the common marine and coastal area is deemed, for the purpose of subsection (2), not to be within any of the classes of land described in that subsection.
+
 <details><summary>Amendment history</summary>
 
 - Section 55(1): amended, on 28 September 1993, by section 11(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 55(2): amended, on 28 September 1993, by section 11(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 55(3): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -1342,11 +1402,11 @@ a party to the dispute may apply to a District Court for that court to determine
 
 <a id="DLM246714"></a>
 
-#### 61 Access arrangements in respect of Crown land
+#### 61 Access arrangements in respect of Crown land and land in common marine and coastal area
 
-(1) The appropriate Minister may, by agreement, enter into an access arrangement in respect of Crown land.
+(1) The appropriate Minister may, by agreement, enter into an access arrangement in respect of Crown land or the common marine and coastal area.
 
-(1A) The Minister of Conservation must not accept any application for an access arrangement or enter into any access arrangement relating to any Crown owned mineral in any Crown owned land or internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) described in [Schedule 4](#DLM247378), except in relation to any activities as follows:
+(1A) The Minister of Conservation must not accept any application for an access arrangement or enter into any access arrangement relating to any Crown owned mineral in any Crown owned land or internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) or land of the common marine and coastal area described in [Schedule 4](#DLM247378), except in relation to any activities as follows:
 
 - (a) that are necessary for the construction, use, maintenance, or rehabilitation, of an emergency exit or service shaft for an underground mining operation, where these cannot safely be located elsewhere, provided that it does not result in—
   - (i) any complete stripping of vegetation over an area exceeding 100 square metres; or
@@ -1390,7 +1450,10 @@ all situated in the Mercury Islands.
 
 <details><summary>Amendment history</summary>
 
+- Section 61 heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 61(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1A): inserted, on 26 November 1997, by [section 2(1)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(1A): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 61(4): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(5): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
@@ -2851,7 +2914,7 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 ### 1 General
 
-This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2892,6 +2955,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
+
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Crown Minerals Act (Schedule 4) Order 2008](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631800) (SR 2008/378)
@@ -2920,9 +2985,13 @@ Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/
 
 Crown Minerals Amendment Act 1996 (1996 No 77)
 
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
 Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): [sections 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618), [36](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370619)
 
 Crown Minerals Amendment Act 1993 (1993 No 139)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
 
 Health and Safety in Employment Act 1992 (1992 No 96): [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
 
