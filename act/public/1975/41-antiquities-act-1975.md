@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Protected Objects Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 19 September 1975
 
@@ -863,6 +863,18 @@ provided that in the case of any taonga tūturu found during the course of any a
 - Section 11(7): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(8): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(9): added, on 1 November 2006, by [section 16(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376280) of the Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+<a id="DLM3683205"></a>
+
+#### 11A Taonga tūturu found in customary marine title area
+
+If taonga tūturu are found in a part of the common marine and coastal area for which a customary marine title order has been awarded under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102), [section 82](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213407) of that Act applies to that finding instead of [section 11](#DLM432422) of this Act, except to the extent that section 11 is expressly applied by section 82 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -2175,7 +2187,7 @@ This category consists of any objects, assemblages, scientific samples, and orga
 
 ### 1 General
 
-This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2215,6 +2227,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
