@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 1 April 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -118,6 +118,22 @@ SR 1991/226 r 3
   - (ii) the provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) affecting any similar case; or
 - (b) if there are no such provisions, then in such manner as the court considers will best promote the object of the Act and the ends of justice.
 
+<a id="DLM3662902"></a>
+
+#### 6A Challenge in respect of dismissal of frivolous or vexatious proceedings
+
+(1) An election under [section 178A](../../../act/public/2000/24-employment-relations-act-2000.md#DLM3642203)of the Act is made by filing with the Registrar of the court, within the time prescribed by section 178A(2) of the Act, 3 copies of a statement of claim in [form 1AA](#DLM3662907).
+
+(2) The statement of claim must be accompanied by a copy of the determination to which the election relates.
+
+(3) The prescribed fee must be paid at or before the time at which the statement of claim is filed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 April 2011, by [regulation 4](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548007) of the Employment Court Amendment Regulations 2011 (SR 2011/25).
+
+</details>
+
 ### Proceedings
 
 <a id="DLM2034733"></a>
@@ -180,6 +196,30 @@ SR 1991/226 rr 16(4), 17(4)
 (2) Subclause (1) is subject to the other provisions of these regulations and to any rules made, or directions given, by the court.
 
 SR 1991/226 r 21(4)
+
+<a id="DLM3662911"></a>
+
+#### 10A Statement of claim: challenge in respect of dismissal of frivolous or vexatious proceedings
+
+(1) A statement of claim filed under [regulation 6A](#DLM3662902) must specify, in consecutively numbered paragraphs,—
+
+- (a) the general nature of the claim:
+- (b) the facts (but not the evidence of the facts) upon which the claim is based:
+- (c) any relevant employment agreement or employment contract or legislation and any provisions of the agreement or the contract or the legislation that are relied upon:
+- (d) the grounds of the claim.
+
+(2) The matters listed in subclause (1) must be specified with such reasonable particularity as to fully, fairly, and clearly inform the court and the defendant of—
+
+- (a) the nature and details of the claim; and
+- (b) the grounds upon which the relief set out in [section 178A(4)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM3642203) of the Act is sought.
+
+(3) Each paragraph of a statement of claim must be concise and confined to 1 topic.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 April 2011, by [regulation 5](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548009) of the Employment Court Amendment Regulations 2011 (SR 2011/25).
+
+</details>
 
 <a id="DLM2034739"></a>
 
@@ -1411,6 +1451,7 @@ Nothing in these regulations limits the powers of the court under [section 221](
 
 |  |  |
 | --- | --- |
+| Form 1AA | [Statement of claim: challenge in respect of dismissal of frivolous or vexatious proceedings](#DLM3662907) |
 | Form 1 | [Statement of claim (election to have matter heard in Employment Court)](#DLM2034854) |
 | Form 2 | [Statement of claim](#DLM2034856) |
 | Form 2A | [Application for leave](#DLM2034858) |
@@ -1432,6 +1473,116 @@ Nothing in these regulations limits the powers of the court under [section 221](
 | Form 15 | [Certificate of judgment](#DLM2034878) |
 | Form 16 | [Information](#DLM2034879) |
 | Form 17 | [Summons to defendant](#DLM2034881) |
+
+<a id="DLM3662907"></a>
+
+### 1AA Statement of claim: challenge in respect of dismissal of frivolous or vexatious proceedings
+
+[r 6A](#DLM3662902)
+
+[Section 178A](../../../act/public/2000/24-employment-relations-act-2000.md#DLM3642203), Employment Relations Act 2000
+
+In the Employment Court
+
+\[*Name of registry*\] Registry
+
+No: \[*number of proceeding*\]
+
+Election to have matter heard in the Employment Court
+
+Between \[*full name, address*\]
+
+(plaintiff)
+
+And \[*full name, address*\]
+
+(defendant)
+
+###### To the defendant
+
+and
+
+**To** the Registrar of the Employment Court
+
+###### Election
+
+- (1) I, the plaintiff, by filing this statement of claim, elect to have the Employment Court at \[*place*\] hear a matter dealt with in a determination of the Employment Relations Authority.
+
+###### Determination
+
+- (2) I attach a copy of the determination to which this election relates.
+
+###### Particulars of claim
+
+- (3, 4, 5 etc) \[*State, in consecutively numbered paragraphs, the particulars required by [regulation 10A](#DLM3662911) of the Employment Court Regulations 2000*.\]
+
+###### Hearing *de novo*
+
+- (6) I seek a full hearing of the entire matter (a hearing *de novo*).
+
+###### Prescribed fee
+
+- (7) The prescribed fee accompanies this statement of claim/has already been paid\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature (plaintiff):
+
+###### Notice to defendant
+
+- (1) If you intend to defend the proceedings, you must—
+  - (a) file a statement of defence with the Registrar of the Employment Court at \[*place*\] within—
+    - (i) 30 (*or the appropriate number if the court has given an extension for an overseas party*) days after the date on which you were served this statement of claim, if you were served in New Zealand or the Commonwealth of Australia; or
+    - (ii) 50 (*or the appropriate number if the court has given an extension for an overseas party*) days after the date on which you were served this statement of claim, if you were served outside New Zealand or the Commonwealth of Australia; and
+  - (b) without delay, serve 1 copy of that statement of defence on the plaintiff.
+- (2) If you fail to file a statement of defence within the time allowed, you may defend the proceedings only with the leave of the court.
+- (3) You will be notified of the place, date, and time of the hearing of the claim.
+
+Date:
+
+Registrar of the Employment Court:
+
+###### Details of person filing notice\*
+
+Filed by: \[*full name*\]
+
+Address for service:
+
+Telephone:
+
+Fax:
+
+Email:
+
+Document exchange box number:
+
+***or***
+
+Filed by \[*full name*\] on behalf of the plaintiff:
+
+Address for service:
+
+Telephone:
+
+Fax:
+
+Email:
+
+Document exchange box number:
+
+|  |
+| --- |
+| \*Although a full postal address must always be supplied, the supply of a telephone number and the supply for service of any fax number, document exchange box number, or email address is optional. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1AA: inserted, on 1 April 2011, by [regulation 6](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548011) of the Employment Court Amendment Regulations 2011 (SR 2011/25).
+
+</details>
 
 <a id="DLM2034854"></a>
 
@@ -2831,6 +2982,7 @@ The dismissal of an information for want of prosecution does not operate as a ba
 
 |  | **$** |
 | --- | --- |
+| - 1AA Filing statement of claim in [form 1AA](#DLM3662907) | 204.40 |
 | - 1 Filing statement of claim in [form 1](#DLM2034854) | 200 |
 | - 2 Filing statement of claim in [form 2](#DLM2034856) | 300 |
 | - 2A Filing application for leave to serve statement of claim on overseas party | 200 |
@@ -2842,6 +2994,7 @@ The dismissal of an information for want of prosecution does not operate as a ba
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 item 1AA: inserted, on 1 April 2011, by [regulation 7](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548012) of the Employment Court Amendment Regulations 2011 (SR 2011/25).
 - Schedule 3 item 2A: inserted, on 10 December 2004, by [regulation 13](../2004/422-employment-court-amendment-regulations-2004.md#DLM302124) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 
 </details>
@@ -2856,9 +3009,9 @@ Date of notification in *Gazette*: 23 November 2000.
 
 ### 1 General
 
-This is a reprint of the Employment Court Regulations 2000. The reprint incorporates all the amendments to the regulations as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Court Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2868,7 +3021,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2896,6 +3049,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Employment Court Amendment Regulations 2011](../2011/25-employment-court-amendment-regulations-2011.md#DLM3548000) (SR 2011/25)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
