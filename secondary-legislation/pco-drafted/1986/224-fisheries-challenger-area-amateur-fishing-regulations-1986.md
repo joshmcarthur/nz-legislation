@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 1 April 2011
 
 Paul Reeves, Governor-General
 
@@ -187,11 +187,15 @@ In these regulations, unless the context otherwise requires,—
 
 (3) No person may, on any day,—
 
-- (a) take from within the combined Challenger (East) Area and Marlborough Sounds Area more than 3 blue cod; or
-- (b) possess more than 3 blue cod in that combined area; or
-- (c) possess more than 3 blue cod taken from within that combined area.
+- (a) take from within the Marlborough Sounds Area more than 2 blue cod; or
+- (b) possess more than 2 blue cod in that area; or
+- (c) possess more than 2 blue cod taken from within that area.
 
-(3A) *\[Revoked\]*
+(3A) No person may, on any day,—
+
+- (a) take from within the Challenger (East) Area more than 3 blue cod; or
+- (b) possess more than 3 blue cod in that area; or
+- (c) possess more than 3 blue cod taken from within that area.
 
 (4) No person may, on any day,—
 
@@ -221,31 +225,35 @@ In these regulations, unless the context otherwise requires,—
 
 (9) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit of fish (as specified in this regulation).
 
+(10) However, subclauses (8) and (9) do not apply to the daily limit of fish under subclause (3).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2B: inserted by regulations 2 and 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
 - Regulation 2B: substituted, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-- Regulation 2B(3)(b): amended, on 7 November 1996, by clause 2 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/312).
 - Regulation 2B: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
-- Regulation 2B(3): amended, on 1 October 2003, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
-- Regulation 2B(3): substituted, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
-- Regulation 2B(3): substituted, on 1 October 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/194-fisheries-challenger-area-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2005 (SR 2005/194).
-- Regulation 2B(3A): revoked, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/333-fisheries-challenger-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/333).
+- Regulation 2B(3): substituted, on 1 April 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+- Regulation 2B(3A): inserted, on 1 April 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 2B(8): inserted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
 - Regulation 2B(9): inserted, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 2B(10): added, on 1 April 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Rock Lobster Total Allowable Catches) Amendment Notice 2011 (SR 2011/23).
 
 </details>
 
 <a id="DLM115558"></a>
 
-#### 2C Minimum size for blue cod in Marlborough Sounds Area
+#### 2C Minimum and maximum size for blue cod in Marlborough Sounds Area
 
-Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person shall take from or possess in the Marlborough Sounds Area any blue cod that is less than 30 cm in length.
+(1) No person may—
+
+- (a) take from or possess in the Marlborough Sounds Area any blue cod that is less than 30 cm, or more than 35 cm, in length; or
+- (b) possess any blue cod taken from the Marlborough Sounds Area that is less than 30 cm, or more than 35 cm, in length.
+
+(2) This regulation prevails over [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2C: inserted, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
-- Regulation 2C: amended, on 1 October 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/228-fisheries-challenger-area-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/228).
+- Regulation 2C: substituted, on 1 April 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
 
@@ -263,13 +271,33 @@ Despite [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM1657423"></a>
 
-#### 2E Blue cod must be landed in whole or gutted state
+#### 2E Blue cod must be possessed in whole or gutted state in certain areas
 
-All blue cod landed within the Marlborough Sounds Area must be landed in a whole or gutted state, except for blue cod that is to be used for immediate personal consumption on board the vessel during the trip in which that blue cod was taken.
+(1) A person must not possess any blue cod in the Marlborough Sounds Area or the Challenger (East) Area unless it is in a whole or gutted state.
+
+(2) However, a person may possess blue cod in another state if it is to be immediately eaten on the fishing vessel from which it was taken.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2E: inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
+- Regulation 2E: substituted, on 1 April 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+
+</details>
+
+<a id="DLM3655530"></a>
+
+#### 2F Closed season for blue cod in Marlborough Sounds Area
+
+(1) A person must not—
+
+- (a) take any blue cod from within the Marlborough Sounds Area during the closed season; or
+- (b) possess any blue cod in that area during the closed season; or
+- (c) possess any blue cod that was taken from within that area during the closed season.
+
+(2) In this regulation, **closed season** means the period starting on 1 September of any year and ending on 19 December of that year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2F: inserted, on 1 April 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
 
@@ -360,6 +388,27 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 - Regulation 4: amended, on 1 October 2008, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 4: amended, on 1 October 2008, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
+
+</details>
+
+<a id="DLM3663108"></a>
+
+#### 4AA Restriction on taking finfish in Maud Island closed area
+
+(1) A person must not take any finfish from within the Maud Island closed area.
+
+(2) In this regulation, **Maud Island closed area** means the area of New Zealand fisheries waters inside a line that—
+
+- (a) starts at 41°01.21′S and 173°51.75′E; and
+- (b) then proceeds in a generally southerly direction directly to a point at 41°02.21′S and 173°52.08′E; and
+- (c) then proceeds in a generally easterly direction directly to a point at 41°02.75′S and 173°54.75′E; and
+- (d) then proceeds in a generally north-easterly direction directly to a point at 41°01.70′S and 173°55.34′E; and
+- (e) then proceeds in a generally north-westerly direction directly to a point at 40°59.92′S and 173°54.14′E; and
+- (f) then proceeds along the mean high-water mark in a generally westerly direction to the starting point.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AA: inserted, on 1 April 2011, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
 
@@ -506,15 +555,15 @@ No person shall take any finfish from Double Cove, being those waters of Queen C
 
 <a id="DLM115578"></a>
 
-#### 4B Hook limit in Marlborough Sounds
+#### 4B Hook limit in Marlborough Sounds Area
+
+A person must not take any finfish from within the Marlborough Sounds Area using a rod and reel line, or a hand line, with more than 2 hooks attached to it.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4B: revoked, on 1 October 1994, by regulation 4 of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1994/182).
+- Regulation 4B: substituted, on 1 April 2011, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM115582"></a>
 
@@ -560,50 +609,52 @@ Notwithstanding anything in [regulation 19(1)](https://github.com/joshmcarthur/n
 
 #### 4F Marlborough Sounds blue cod restrictions
 
-(1) A person must not take blue cod from within the enclosed waters of the Marlborough Sounds during the period commencing on 1 October 2008 and ending on 1 October 2012.
-
-(2) A person contravenes this subclause if the person, on any day during the period referred to in subclause (1),—
-
-- (a) takes no more than 3 blue cod from within the enclosed waters of the Marlborough Sounds; or
-- (b) possesses no more than 3 blue cod taken from within those enclosed waters.
-
-(3) A person contravenes this subclause if the person, on any day during the period referred to in subclause (1),—
-
-- (a) takes more than 3 blue cod from within the enclosed waters of the Marlborough Sounds; or
-- (b) possesses more than 3 blue cod taken from within those enclosed waters.
-
-(4) For the purposes of this regulation, the **enclosed waters of the Marlborough Sounds** means all that area of New Zealand fisheries waters inside a line—
-
-- (a) between Te Akaroa Point/West Entry Point (at 40°56.83′S and 173°59.85′E) and the southern point of Duffers Reef (at 40°57.11′S and 174°03.05′E), and a line between the nearest 2 points of Allen Strait, Western Head (at 40°59.68′S and 174°03.77′E) and Eastern Head (at 40°59.77′S and 174°03.93′E); and
-- (b) between Kaikanohi (at 41°04.14′S and 174°16.26′E) and Paparoa Point (at 41°06.99′S and 174°20.94′E), and a line between East Head (at 41°12.60′S and 174°19.40′E) and West Head (at 41°12.79′S and 174°18.92′E) of Tory Channel.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4F: inserted, on 1 October 2008, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
+- Regulation 4F: revoked, on 1 April 2011, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM115588"></a>
 
 #### 5 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 2B(8)](#DLM115545), [2C to 2E](#DLM115558), [3A(1A)](#DLM115565), [(2)(a)](#DLM115565) and [(b)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4E](#DLM115586), or [4F(2)](#DLM1657442).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [2B(8)](#DLM115545), [2D](#DLM115561), [3A(1A) and (2)](#DLM115565), [3B](#DLM115570), [3C](#DLM2421409), [4](#DLM115573), [4A](#DLM115574), [4B](#DLM115578), and [4E](#DLM115586).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 2B(9)](#DLM115545), [3A(1B)](#DLM115565), [4AB](#DLM1657432), [4AD](#DLM1657435), and [4F(3)](#DLM1657442).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [2B(3)](#DLM115545) and (9), [2C](#DLM115558), [2E](#DLM1657423), [2F](#DLM3655530), [3A(1B)](#DLM115565), [4AA](#DLM3663108), [4AB](#DLM1657432), and [4AD](#DLM1657435).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
+
+(4) However, the defence does not apply to—
+
+- (a) a charge of possessing more than 2 blue cod in contravention of [regulation 2B(3)(b)](#DLM115545) or (c); or
+- (b) a charge of possessing more than 3 blue cod in contravention of [regulation 2B(3A)(b)](#DLM115545) or (c).
+
+(5) It is a defence to a charge of possessing more than 3 blue cod in contravention of [regulation 2B(3A)(b)](#DLM115545) or (c) if the defendant satisfies the court that—
+
+- (a) the defendant possessed no more than 6 blue cod; and
+- (b) the blue cod were not taken in breach of the regulations.
+
+(6) It is a defence to a charge of contravening, or failing to comply with, [regulation 2F(1)(b)](#DLM3655530) if the defendant satisfies the court that the blue cod to which the charge relates were taken from outside the Marlborough Sounds Area.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/267-fisheries-challenger-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/267).
+- Regulation 5(1): amended, on 1 April 2011, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 5(1): amended, on 16 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/402-fisheries-challenger-area-amateur-fishing-amendment-regulations-2010.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2010 (SR 2010/402).
 - Regulation 5(1): amended, on 20 November 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/406-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/406).
 - Regulation 5(1): amended, on 1 October 2008, by [regulation 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 5(1): amended, on 1 October 2008, by [regulation 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 5(1): amended, on 11 July 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/162-fisheries-challenger-area-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/162).
+- Regulation 5(2): amended, on 1 April 2011, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 - Regulation 5(2): amended, on 1 October 2008, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/270).
 - Regulation 5(2): inserted, on 15 July 1999, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
 - Regulation 5(3): inserted, on 15 July 1999, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/181-fisheries-challenger-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/181).
+- Regulation 5(4): added, on 1 April 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+- Regulation 5(5): added, on 1 April 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
+- Regulation 5(6): added, on 1 April 2011, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011 (SR 2011/23).
 
 </details>
 
@@ -626,7 +677,7 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The eprint incorporates all the amendments to the regulations as at 16 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. The eprint incorporates all the amendments to the regulations as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -635,6 +686,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/23-fisheries-challenger-area-amateur-fishing-amendment-regulations-2011.md) (SR 2011/23)
 
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/402-fisheries-challenger-area-amateur-fishing-amendment-regulations-2010.md) (SR 2010/402)
 
