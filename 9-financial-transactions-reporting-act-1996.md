@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 1 April 1996
 
@@ -219,7 +219,7 @@ and to provide for matters incidental thereto
   - (ii) for the purpose of settling real estate transactions:
 - (m) an accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
-(2) A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security guard within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974.
+(2) A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security technician, security consultant, confidential document destruction agent, or property guard within the meaning of the [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400).
 
 <details><summary>Amendment history</summary>
 
@@ -228,6 +228,7 @@ and to provide for matters incidental thereto
 - Section 3(1)(j): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)(l): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1)(la): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(2): amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
 </details>
 
@@ -1477,7 +1478,7 @@ The Minister of Justice is not required to comply with [section 56(2)](#DLM37419
 
 ### 1 General
 
-This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Transactions Reporting Act 1996. It incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1517,6 +1518,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
