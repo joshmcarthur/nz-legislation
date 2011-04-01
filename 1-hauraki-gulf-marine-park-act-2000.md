@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 27 February 2000
 
@@ -566,7 +566,7 @@ The purposes of the Hauraki Gulf Marine Park are—
 
 - (a) all conservation areas, wildlife refuges, wildlife sanctuaries, reserves, marine mammal sanctuaries, and marine reserves held, managed, or administered by the Crown from time to time in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any Act in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act within the Hauraki Gulf, its islands, and coastal area:
 - (b) any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
-- (c) all foreshore and seabed that is land owned by the Crown within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
+- (c) all the common marine and coastal area within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
 - (d) all seawater within the Hauraki Gulf:
 - (e) all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
 - (f) all land included in the Park in accordance with [section 34](#DLM53175) or [section 35](#DLM53176):
@@ -592,6 +592,12 @@ The purposes of the Hauraki Gulf Marine Park are—
 (7) Despite any provision of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in [Part 2](#DLM53408) of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.
 
 (8) For the purposes of subsection (7), **Commissioner** has the same meaning as in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2)(c): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM53175"></a>
 
@@ -646,7 +652,7 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 
 <a id="DLM53180"></a>
 
-#### 38 Removal of Crown-owned land from Park by Order in Council
+#### 38 Removal of land from Park by Order in Council
 
 (1) The Governor-General may, by Order in Council, and acting on the recommendation of the Minister, remove any land in [section 33(2)(a), (b), (c), and (e)](#DLM53174) from the Park.
 
@@ -656,9 +662,15 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 - (b) the purposes of the Act under which the land is held:
 - (c) the status or classification of the land.
 
+<details><summary>Amendment history</summary>
+
+- Section 38 heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
 <a id="DLM53181"></a>
 
-#### 39 Removal of Crown-owned land from Park by change of status of land
+#### 39 Removal of land with protected status from Park by change of status of land
 
 (1) Land, marine mammal sanctuaries, and marine reserves in [section 33(2)(a), (b), and (c)](#DLM53174) may be removed from the Park by any of the following actions:
 
@@ -675,6 +687,12 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 (3) A local authority or the administering body of a reserve must, before requesting the revocation of a reserve under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977, consider the purpose of the Park.
 
 (4) The notice, Order in Council, or other instrument that carries out the action in subsection (1), must state that the land, marine mammal sanctuary, or marine reserve has been removed from the Park.
+
+<details><summary>Amendment history</summary>
+
+- Section 39 heading: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM53182"></a>
 
@@ -835,8 +853,6 @@ Biosecurity Act 1993 ([Part 5](../1993/95-biosecurity-act-1993.md#DLM315367))
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-[Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
-
 [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777)
 
 [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
@@ -844,6 +860,8 @@ Biosecurity Act 1993 ([Part 5](../1993/95-biosecurity-act-1993.md#DLM315367))
 [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+[Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
 
 Marine Farming Act 1971
 
@@ -873,8 +891,8 @@ Marine Farming Act 1971
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Schedule 1: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Schedule 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -933,7 +951,7 @@ All that land comprising 8.2103 hectares, more or less, being Section 1 and Sect
 
 ### 1 General
 
-This is a reprint of the Hauraki Gulf Marine Park Act 2000. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hauraki Gulf Marine Park Act 2000. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -974,11 +992,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
+
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
-
-Foreshore and Seabed Act 2004 (2004 No 93): [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
