@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 29 September 2008
 
@@ -44,6 +44,7 @@ This Act is the Financial Service Providers (Registration and Dispute Resolution
 
 - Section 2(1)(a): Part 2 (except subpart 1) and section 48 brought into force, on 16 August 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 2(1)(b): subpart 1 of Part 2 brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 2(1)(b): subpart 1 of Part 2 brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 2(1): substituted, on 1 July 2010, by [section 5](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053609) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -349,7 +350,8 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Subpart 1: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Subpart 1: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 
 </details>
 
@@ -366,7 +368,8 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 11: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 11: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 11: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11(1): amended, on 1 July 2010, by [section 11](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053644) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -387,7 +390,8 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 12: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 12: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 12: brought into force (in respect of financial adviser services), on 1 April 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149929) of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12(1): substituted, on 1 July 2010, by [section 12](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053645) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -424,12 +428,12 @@ A person is qualified to be registered as a financial service provider if—
 (2) The following persons are disqualified:
 
 - (a) an undischarged bankrupt:
-- (b) a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the Companies Act 1993, the Securities Act 1978, the Securities Markets Act 1988, or the Takeovers Act 1993:
-- (c) a person subject to a management banning order under the Securities Act 1978, the Securities Markets Act 1988, the Takeovers Act 1993, or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
+- (b) a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) a person subject to a management banning order under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
 - (d) a person who has been convicted of an offence against [section 11](#DLM1109507), [12](#DLM1109508), or [41](#DLM1109550) within the past 5 years:
 - (e) a person who has been convicted of an offence under [sections 217 to 266](../1961/43-crimes-act-1961.md#DLM329886) of the Crimes Act 1961 within the past 5 years:
 - (f) a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism:
-- (g) a person who is subject to a confiscation order under the Proceeds of Crime Act 1991.
+- (g) a person who is subject to a confiscation order under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
 
 (3) A member of a local authority must be treated as if he or she is not disqualified.
 
@@ -629,7 +633,7 @@ The Registrar must establish and maintain a register of financial service provid
 - (a) if the Registrar considers that it is not practical to provide access to the register; or
 - (b) for any other reason that is prescribed by regulations made under this Act.
 
-2008 No 1 [s 55(1)](1-limited-partnerships-act-2008.md#DLM1139210), (2)
+2008 No 1 [s 55(1), (2)](1-limited-partnerships-act-2008.md#DLM1139210)
 
 <a id="DLM1109529"></a>
 
@@ -734,7 +738,7 @@ The register may be searched only by reference to the criteria specified in [sec
 
 The register may be searched for the following purposes:
 
-- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the Privacy Act 1993:
+- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
 - (b) by a person for a purpose referred to in [section 26](#DLM1109529):
 - (c) by a person for the purpose of advising another person in connection with any of the purposes referred to in this section.
 
@@ -776,9 +780,9 @@ A person who searches a public register for personal information for a purpose t
 
 #### 35 Appointment of Registrar
 
-(1) The chief executive must appoint a Registrar of Financial Service Providers under the State Sector Act 1988.
+(1) The chief executive must appoint a Registrar of Financial Service Providers under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) The person holding office as Registrar of Companies under the Companies Act 1993, immediately before the commencement of this Act, is deemed to have been appointed as the first Registrar of Financial Service Providers in accordance with this section.
+(2) The person holding office as Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), immediately before the commencement of this Act, is deemed to have been appointed as the first Registrar of Financial Service Providers in accordance with this section.
 
 1999 No 126 [s 136](../1999/126-personal-property-securities-act-1999.md#DLM47152)
 
@@ -824,7 +828,7 @@ A person who searches a public register for personal information for a purpose t
 
 (3) Any person who exercises powers under subsection (1) must make his or her authorisation from the Registrar available on request.
 
-(4) Nothing in this section limits or affects the Tax Administration Act 1994 or the Statistics Act 1975.
+(4) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
 (5) A person must not obstruct or hinder the exercise of a power conferred by subsection (1).
 
@@ -891,7 +895,7 @@ A person who searches a public register for personal information for a purpose t
 (3) If the appeal or application is allowed or granted,—
 
 - (a) the Registrar must ensure that, as soon as is reasonably practicable after the court’s decision is delivered, any copy of a document taken or retained under [section 37](#DLM1109544) is destroyed; and
-- (b) no information acquired under section 37 is admissible in evidence in any proceedings unless the court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
+- (b) no information acquired under [section 37](#DLM1109544) is admissible in evidence in any proceedings unless the court hearing the proceedings in which it is sought to adduce the evidence is satisfied it was not obtained unfairly.
 
 1993 No 105 [s 371](../1993/105-companies-act-1993.md#DLM323227)
 
@@ -1485,7 +1489,7 @@ The person responsible for an approved dispute resolution scheme must supply to 
 - (a) any further information requested by the Minister about the information that is required by regulations to be in an annual report; and
 - (b) any information requested by the Minister about the scheme's compliance with the principles listed in [section 52(2)](#DLM1109563).
 
-(2) In supplying the information to the Minister, the person must disclose personal information in accordance with the Privacy Act 1993 and protect information that is subject to an obligation of confidentiality.
+(2) In supplying the information to the Minister, the person must disclose personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protect information that is subject to an obligation of confidentiality.
 
 <a id="DLM1109585"></a>
 
@@ -1604,12 +1608,12 @@ The reserve scheme is a dispute resolution scheme that has been appointed by Ord
 
 #### 74 Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)
 
-(1) The Minister must notify the person responsible for the reserve scheme that the Minister intends, under [section 73(2)(a)](#DLM1109590) or (b), to recommend a revocation of the reserve scheme’s appointment.
+(1) The Minister must notify the person responsible for the reserve scheme that the Minister intends, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment.
 
 (2) The Minister’s notice must set out—
 
-- (a) that the Minister intends, under [section 73(2)(a)](#DLM1109590) or (b), to recommend a revocation of the reserve scheme’s appointment; and
-- (b) the reasons why the Minister considers that section 73(2)(a) or (b) apply; and
+- (a) that the Minister intends, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment; and
+- (b) the reasons why the Minister considers that [section 73(2)(a) or (b)](#DLM1109590) apply; and
 - (c) that there is a notice period during which the person responsible for the reserve scheme may object, under [section 75](#DLM1109592), to the intended recommendation.
 
 (3) For the purposes of this section and [section 75](#DLM1109592), **notice period** means 20 working days from the date of the Minister’s notification under subsection (1).
@@ -1618,9 +1622,9 @@ The reserve scheme is a dispute resolution scheme that has been appointed by Ord
 
 #### 75 Objection to intended recommendation for revocation
 
-(1) During the notice period, the person responsible for the reserve scheme may object (with reasons) to the Minster’s intention, under [section 73(2)(a)](#DLM1109590) or (b), to recommend a revocation of the reserve scheme’s appointment.
+(1) During the notice period, the person responsible for the reserve scheme may object (with reasons) to the Minster’s intention, under [section 73(2)(a) or (b)](#DLM1109590), to recommend a revocation of the reserve scheme’s appointment.
 
-(2) If the Minister has received an objection under subsection (1) within the notice period, the Minister must consider the objection and must not proceed with a recommendation for a revocation of the reserve scheme’s appointment under [section 73(2)(a)](#DLM1109590) or (b) unless the Minister is satisfied that section 73(2)(a) or (b) apply.
+(2) If the Minister has received an objection under subsection (1) within the notice period, the Minister must consider the objection and must not proceed with a recommendation for a revocation of the reserve scheme’s appointment under [section 73(2)(a) or (b)](#DLM1109590) unless the Minister is satisfied that section 73(2)(a) or (b) apply.
 
 <a id="DLM1585431"></a>
 
@@ -1628,7 +1632,7 @@ The reserve scheme is a dispute resolution scheme that has been appointed by Ord
 
 The person responsible for a reserve scheme must—
 
-- (a) co-operate with approved dispute resolution schemes if a complaint involves members of those schemes (disclosing personal information in accordance with the Privacy Act 1993 and protecting information that is subject to an obligation of confidence); and
+- (a) co-operate with approved dispute resolution schemes if a complaint involves members of those schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
 - (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Securities Commission.
@@ -1893,7 +1897,7 @@ This schedule identifies—
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1934,6 +1938,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231): [clauses 2](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149927), [3](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149928)
+[Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149922) (SR 2010/231)
 
 [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053600) (2010 No 41)
