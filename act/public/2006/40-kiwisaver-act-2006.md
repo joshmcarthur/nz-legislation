@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 6 September 2006
 
@@ -527,6 +527,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 - (a) if the person is an employee only because they are in receipt of payments of salary or wages of a type referred to in any of the following sections in the Income Tax Act 2007:
   - (i) [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to certain ACC payments):
   - (ii) [section RD 5(3)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working partners):
+  - (iib) [section RD 5(3B)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working owners):
   - (iii) [section RD 5(7)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987):
 - (b) if the new employment is as an election day worker or a private domestic worker as those terms are defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (c) if the employee is not required to have tax deductions made from his or her salary or wages under the PAYE rules:
@@ -537,6 +538,7 @@ The automatic enrolment rules apply to every employee who is not a secondee and�
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)(a)(iib): inserted, on 1 April 2011, by [section 172](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 14(1)(c): amended, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 14(1)(d): added, on 21 May 2007, by [section 60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408516) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -5593,7 +5595,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5634,7 +5636,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 173–180](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123589)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [sections 172–180](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428), [177–182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223), [185–187](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440)
 
