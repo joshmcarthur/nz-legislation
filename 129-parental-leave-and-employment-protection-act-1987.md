@@ -9,17 +9,21 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 April 2011
 
 **Assent:** 10 July 1987
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Labour
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Labour.
+
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -27,15 +31,13 @@ This Act is administered in the Department of Labour
 
 </details>
 
-Be it enacted by the Parliament of New Zealand as follows:
-
 <a id="DLM120112"></a>
 
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Parental Leave and Employment Protection Act 1987.
 
-(2) This Act shall come into force on the 1st day of October 1987.
+(2) This Act shall come into force on 1 October 1987.
 
 <a id="DLM120113"></a>
 
@@ -53,9 +55,7 @@ The purpose of this Act is to—
 
 </details>
 
-<a id="DLM120115"></a>
-
-## Part Interpretation
+### Interpretation
 
 <details><summary>Amendment history</summary>
 
@@ -73,7 +73,7 @@ The purpose of this Act is to—
 
 **company** has the same meaning as in the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be; and includes an overseas company within the meaning of the Companies Act 1993
 
-**Court** means the Employment Court constituted under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+**court** means the Employment Court constituted under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -90,20 +90,20 @@ The purpose of this Act is to—
 **extended leave**—
 
 - (a) means extended leave to which an employee is entitled in accordance with this Act; and
-- (b) includes, for the purposes of [Parts 6 to 7A](#DLM121019) of this Act, rights and benefits in the nature of extended leave to which an employee is entitled by virtue of—
+- (b) includes, for the purposes of [Parts 6 to 7A](#DLM121019), rights and benefits in the nature of extended leave to which an employee is entitled by virtue of—
   - (i) any Act other than this Act; or
-  - (ii) any employment agreement:
+  - (ii) any employment agreement
 
 **maternity leave**—
 
 - (a) means maternity leave to which a female employee is entitled in accordance with this Act; and
-- (b) includes, for the purposes of [Parts 6 to 7A](#DLM121019) of this Act, rights and benefits in the nature of maternity leave to which a female employee is entitled by virtue of—
+- (b) includes, for the purposes of [Parts 6 to 7A](#DLM121019), rights and benefits in the nature of maternity leave to which a female employee is entitled by virtue of—
   - (i) any Act other than this Act; or
-  - (ii) any employment agreement:
+  - (ii) any employment agreement
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery.
+**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -114,9 +114,9 @@ The purpose of this Act is to—
   - (ii) partner's/paternity leave to which the employee is entitled in accordance with this Act:
   - (iii) extended leave to which the employee is entitled in accordance with this Act:
 - (ab) means, for a self-employed person, a period during which the self-employed person temporarily does not work because of the birth of a child or the assumption of care of a child by the person or the person's spouse or partner (subject to [section 71CD](#DLM121547)):
-- (b) Includes, for the purposes of [Parts 6 to 7A](#DLM121019) of this Act, rights and benefits in the nature of any of the kinds of leave described in paragraph (a) of this definition to which an employee is entitled by virtue of—
+- (b) includes, for the purposes of [Parts 6 to 7A](#DLM121019), rights and benefits in the nature of any of the kinds of leave described in paragraph (a) to which an employee is entitled by virtue of—
   - (i) any Act other than this Act; or
-  - (ii) any employment agreement:
+  - (ii) any employment agreement
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or a de facto partner
 
@@ -127,83 +127,85 @@ The purpose of this Act is to—
   - (i) any Act other than this Act; or
   - (ii) any employment agreement
 
-**self-employed** means working in 1 or more of the following, other than as an employee
+**self-employed** means working in 1 or more of the following, other than as an employee:
 
 - (a) providing goods or services for hire or reward under a contract for services:
 - (b) carrying on a business (including a profession, trade, manufacture, or undertaking carried on for pecuniary profit), including in partnership with another person:
 - (c) working for a trust in a business (as defined in paragraph (b)) carried on by the trust
 
-**self-employed person** means a person who is self-employed.
+**self-employed person** means a person who is self-employed
 
 **spouse** means a husband or wife
 
 **union** means a union registered under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
-(2) Where it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), [24(1)(b)](#DLM120642), and [43](#DLM121003) of this Act, to ascertain, in relation to any of the circumstances mentioned in [clauses 1 to 5](#DLM121796) of the Schedule to this Act,—
+(2) Where it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), [24(1)(b)](#DLM120642), and [43](#DLM121003), to ascertain, in relation to any of the circumstances mentioned in [clauses 1 to 5](#DLM121796) of the Schedule,—
 
 - (a) whether any employee has remained in the employment of the same employer during any period of time; or
 - (b) whether any employee has resumed service with the same employer—
 
-the provisions of the Schedule to this Act shall apply.
+the provisions of the Schedule shall apply.
 
-(3) [Section 72A](#DLM121773) applies if it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), and [24(1)(b)](#DLM120642), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period or 6-month period, as the case may be.
+(3) [Section 72A](#DLM121773) applies if it is necessary, for the purpose of applying any of the provisions of [sections 7(b)](#DLM120458), [8(1)(b)](#DLM120461), [17(c)](#DLM120487), [18(1)(b)](#DLM120494), [23(b)](#DLM120639), and [24(1)(b)](#DLM120642), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period (or 6-month period, as the case may be).
+
+1980 No 162 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1): substituted, on 15 May 1991, by section 2(1) of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Section 2(1) **chief executive**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
-- Section 2(1) **contract of employment**: repealed, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **Court**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **department**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **employee**: substituted, on 1 July 2002, by [section 7(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **employment agreement**: inserted, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **Employment Relations Authority**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **chief executive**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **contract of employment**: repealed, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **court**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **department**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **employee**: substituted, on 1 July 2002, by [section 7(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **employment agreement**: inserted, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **Employment Relations Authority**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **Employment Tribunal**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **expected date of delivery**: substituted, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **extended leave**: amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **extended leave**: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002.
-- Section 2(1) **maternity leave**: amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **maternity leave**: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002.
-- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Section 2(1) **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Section 2(1) **Minister**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **parental leave**: amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **expected date of delivery**: substituted, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **extended leave** paragraph (b): amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **extended leave** paragraph (b)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **maternity leave** paragraph (b): amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **maternity leave** paragraph (b)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **Minister**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) **parental leave** paragraph (a): substituted, on 1 July 2006, by [section 8(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373235) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) **parental leave** paragraph (ab): inserted, on 1 July 2006, by [section 8(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373235) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 2(1) **parental leave** paragraph (b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002.
+- Section 2(1) **parental leave** paragraph (b): amended, on 1 July 2002, by [section 7(5)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **parental leave** paragraph (b)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) **partner**: inserted, on 26 April 2005, by [section 3(1)](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336373) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 2(1) **partner's/paternity leave**: inserted, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **paternity leave**: repealed, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **partner's/paternity leave**: inserted, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **paternity leave**: repealed, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) **self-employed**: inserted, on 1 July 2006, by [section 8(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373235) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) **self-employed person**: inserted, on 1 July 2006, by [section 8(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373235) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) **spouse**: substituted, on 26 April 2005, by [section 3(2)](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336373) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 2(1) **state employee**: repealed, on 1 July 2002, by [section 14(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **state services**: repealed, on 1 July 2002, by [section 14(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **union**: substituted, on 1 July 2002, by [section 7(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(3): inserted, on 1 July 2002, by [section 7(6)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(3): amended, on 1 December 2004, by [section 6](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316669) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 2(1) **State employee**: repealed, on 1 July 2002, by [section 14(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **State services**: repealed, on 1 July 2002, by [section 14(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) **union**: substituted, on 1 July 2002, by [section 7(3)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(3): added, on 1 July 2002, by [section 7(6)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(3): amended, on 1 December 2004, by [section 6](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316669) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 
 </details>
 
 <a id="DLM120409"></a>
 
-#### 2A multiple employments generally
+#### 2A Multiple employments generally
 
 An employee's entitlement to rights and benefits in respect of parental leave and parental leave payment must be determined by treating each of the employee's employments separately, if the employee has more than 1 employment.
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, on 1 July 2002, by [section 8(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2A heading: amended, on 1 December 2004, by [section 7](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316670) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 2A: inserted, on 1 July 2002, by [section 8(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2A heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2A heading: amended, on 1 December 2004, by [section 7](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316670) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 2A: amended, on 1 July 2006, by [section 9](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373240) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
 <a id="DLM120414"></a>
 
-#### 2AB multiple employments of certain medical practitioners
+#### 2AB Multiple employments of certain medical practitioners
 
 (1) This section applies to a medical practitioner who is an employee of a district health board and,—
 
@@ -218,24 +220,24 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 <details><summary>Amendment history</summary>
 
-- Section 2AB: inserted, on 9 November 2004, by [section 8](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316671) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
-- Section 2AB : amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2AB: inserted, on 9 November 2004, by [section 8](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316671) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 2AB heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
 <a id="DLM120417"></a>
 
-#### 2AC multiple employments of teachers
+#### 2AC Multiple employments of teachers
 
 (1) For the purposes of determining the entitlement of a teacher to rights and benefits in respect of parental leave and parental leave payment, if, during a 12-month period (or 6-month period as the case may be), the teacher is employed by more than 1 Board of Trustees to work in more than 1 State school or integrated school (whether concurrently or consecutively), those employments must be treated as 1 employment.
 
 (2) In subsection (1),—
 
-**Board of Trustees** means a Board of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**board of trustees** means a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **integrated school** has the same meaning as in [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**state school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**State school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **teacher** has the same meaning as in [section 91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
@@ -243,7 +245,7 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 <details><summary>Amendment history</summary>
 
-- Section 2AC: inserted, on 9 November 2004, by [section 8](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316671) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 2AC: inserted, on 9 November 2004, by [section 8](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316671) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 2AC heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -252,11 +254,11 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 #### 2AD Concurrent employment and self-employment
 
-(1) this section applies to a person who is an employee and a self-employed person.
+(1) This section applies to a person who is an employee and a self-employed person.
 
-(2) the person's entitlement to rights and benefits in respect of parental leave and parental leave payment must be determined by treating the person's employment and self-employment separately.
+(2) The person's entitlement to rights and benefits in respect of parental leave and parental leave payment must be determined by treating the person's employment and self-employment separately.
 
-(3) this section is subject to [sections 2A](#DLM120409) and [71CC](#DLM121545).
+(3) This section is subject to [sections 2A](#DLM120409) and [71CC](#DLM121545).
 
 <details><summary>Amendment history</summary>
 
@@ -266,12 +268,12 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 <a id="DLM120430"></a>
 
-#### 2B multiple births or adoptions
+#### 2B Multiple births or adoptions
 
 (1) This section applies for the purpose of—
 
 - (a) determining a person's entitlement to rights and benefits in respect of parental leave and parental leave payment; and
-- (b) ensuring that employees and self-employed persons do not receive both a parental leave payment under [Part 7A](#DLM121500) and a parental tax credit (within the meaning of the Income Tax Act 1994) in respect of the same children.
+- (b) ensuring that employees and self-employed persons do not receive both a parental leave payment under [Part 7A](#DLM121500) and a parental tax credit (within the meaning of the Income Tax Act 2007) in respect of the same children.
 
 (2) A person who gives birth to 2 or more children as a result of 1 pregnancy and assumes or intends to assume the care of those children must be treated as if the person had given birth to only 1 child as a result of the pregnancy and had assumed or intended to assume the care of only 1 of those children.
 
@@ -279,16 +281,15 @@ An employee's entitlement to rights and benefits in respect of parental leave an
 
 <details><summary>Amendment history</summary>
 
-- Section 2B: inserted, on 1 July 2002, by [section 8(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2B: inserted, on 1 July 2002, by [section 8(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2B heading: amended, on 1 July 2006, by [section 11(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373243) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2B(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 - Section 2B(1)(b): amended, on 1 July 2006, by [section 11(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373243) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2B(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
 </details>
 
-<a id="DLM120435"></a>
-
-## Part Application of Act
+### Application of Act
 
 <details><summary>Amendment history</summary>
 
@@ -327,13 +328,11 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 1 July 2002, by [section 9](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134928) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 4: substituted, on 1 July 2002, by [section 9](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134928) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
-<a id="DLM120442"></a>
-
-## Part Restrictions on parental leave
+### Restrictions on parental leave
 
 <details><summary>Amendment history</summary>
 
@@ -351,8 +350,8 @@ Nothing in this Act shall entitle an employee otherwise entitled to any period o
 
 - Section 5 heading: amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 5: amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 5: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 5: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 5: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 5: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 5: amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 
 </details>
@@ -366,12 +365,12 @@ An employee shall not be entitled to parental leave in respect of a child by vir
 - (a) that employee has previously taken, in respect of another child, a period of leave, being—
   - (i) parental leave under this Act; or
   - (ii) a period of leave in the nature of parental leave under any Act other than this Act, or any employment agreement; and
-- (b) less than 6 months have elapsed since the day after the date on which the most recent period of leave referred to in paragraph (a) of this section ended.
+- (b) less than 6 months have elapsed since the day after the date on which the most recent period of leave referred to in paragraph (a) ended.
 
 <details><summary>Amendment history</summary>
 
 - Section 6 heading: amended, on 1 July 2006, by [section 12(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373244) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 6(a)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 6(a)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 6(a)(ii): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 6(b): amended, on 1 July 2006, by [section 12(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373244) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -417,7 +416,7 @@ shall be entitled to maternity leave in accordance with this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(b): substituted, on 1 December 2004, by [section 9](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316682) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 7(b): substituted, on 1 December 2004, by [section 9](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316682) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 
 </details>
 
@@ -434,7 +433,7 @@ shall be entitled to maternity leave in accordance with this Act.
 
 shall be entitled to maternity leave in accordance with this Act.
 
-(2) A female employee shall not be entitled to maternity leave in respect of a child by virtue of subsection (1) of this section if she has previously taken, in respect of that child, a period of leave, being—
+(2) A female employee shall not be entitled to maternity leave in respect of a child by virtue of subsection (1) if she has previously taken, in respect of that child, a period of leave, being—
 
 - (a) maternity leave under this Act; or
 - (b) a period of leave in the nature of maternity leave under any Act other than this Act, or any employment agreement.
@@ -445,7 +444,7 @@ shall be entitled to maternity leave in accordance with this Act.
 
 - Section 8(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 8(1)(b): substituted, on 1 December 2004, by [section 10](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316683) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 8(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 8(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 8(2)(b): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 
 </details>
@@ -458,8 +457,8 @@ shall be entitled to maternity leave in accordance with this Act.
 
 (2) If a female employee begins her maternity leave—
 
-- (a) on a date specified, pursuant to [section 13(1)](#DLM120478) of this Act, in a certificate; or
-- (b) on a date appointed, pursuant to [section 14](#DLM120481) of this Act, by her employer,—
+- (a) on a date specified, pursuant to [section 13(1)](#DLM120478), in a certificate; or
+- (b) on a date appointed, pursuant to [section 14](#DLM120481), by her employer,—
 
 the female employee shall be entitled to take at least 8 weeks of her maternity leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her maternity leave.
 
@@ -470,8 +469,8 @@ the female employee shall be entitled to take at least 8 weeks of her maternity 
 <details><summary>Amendment history</summary>
 
 - Section 9(1): substituted, on 1 December 2005, by [section 28(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317210) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 9(2)(a): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 9(3): substituted, on 1 December 2004, by [section 11(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316684) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 9(2)(a): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 9(3): substituted, on 1 December 2004, by [section 11(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316684) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 9(3): amended, on 1 December 2005, by [section 28(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317210) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 9(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
@@ -486,8 +485,8 @@ Maternity leave shall begin—
 - (a) on the date of confinement; or
 - (b) in the case of adoption, on the date on which the female employee first assumes (with a view to adoption by her or by her and her spouse or partner jointly) the care of the child; or
 - (c) on such earlier date—
-  - (i) as is determined in accordance with [section 11](#DLM120476) or [section 12](#DLM120477) or [section 13](#DLM120478) of this Act; or
-  - (ii) as is appointed by the employer pursuant to [section 14](#DLM120481) of this Act.
+  - (i) as is determined in accordance with [section 11](#DLM120476) or [section 12](#DLM120477) or [section 13](#DLM120478); or
+  - (ii) as is appointed by the employer pursuant to [section 14](#DLM120481).
 
 1980 No 162 s 9
 
@@ -501,10 +500,10 @@ Maternity leave shall begin—
 
 #### 11 Right of employee to determine date of commencement of maternity leave
 
-Maternity leave may, at the option of the female employee and subject to compliance with [section 37](#DLM120689) of this Act, begin on a date which is earlier, by not more than 6 weeks,—
+Maternity leave may, at the option of the female employee and subject to compliance with [section 37](#DLM120689), begin on a date which is earlier, by not more than 6 weeks,—
 
 - (a) than the expected date of delivery; or
-- (b) in the case of adoption, than the date applicable under [section 10(b)](#DLM120474) of this Act.
+- (b) in the case of adoption, than the date applicable under [section 10(b)](#DLM120474).
 
 1980 No 162 s 10(1)
 
@@ -529,8 +528,8 @@ Maternity leave may, by agreement between the female employee and her employer, 
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 13(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 13: substituted, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 13(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -538,7 +537,7 @@ Maternity leave may, by agreement between the female employee and her employer, 
 
 #### 14 Right of employer to appoint date of commencement of maternity leave
 
-Where, by reason of pregnancy, a female employee is unable to perform her work to the safety of herself or others or is incapable of performing her work adequately, her employer, if no other suitable work is available, may, subject to [section 9(2)](#DLM120467) of this Act, direct her to commence her maternity leave on such date as the employer appoints (including a date that is earlier, by more than 6 weeks, than the expected date of delivery).
+Where, by reason of pregnancy, a female employee is unable to perform her work to the safety of herself or others or is incapable of performing her work adequately, her employer, if no other suitable work is available, may, subject to [section 9(2)](#DLM120467), direct her to commence her maternity leave on such date as the employer appoints (including a date that is earlier, by more than 6 weeks, than the expected date of delivery).
 
 1980 No 162 s 13
 
@@ -546,9 +545,9 @@ Where, by reason of pregnancy, a female employee is unable to perform her work t
 
 #### 15 Special leave
 
-(1) A female employee who is pregnant is entitled, before taking maternity leave, to take a total of up to 10 days special leave without pay for reasons connected with her pregnancy.
+(1) A female employee who is pregnant is entitled, before taking maternity leave, to take a total of up to 10 days' special leave without pay for reasons connected with her pregnancy.
 
-(2) No period of special leave taken under subsection (1) of this section by a female employee shall be taken into account in assessing the period of maternity leave or the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act.
+(2) No period of special leave taken under subsection (1) by a female employee shall be taken into account in assessing the period of maternity leave or the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act.
 
 1980 No 162 s 25
 
@@ -572,7 +571,7 @@ Where, by reason of pregnancy, a female employee is unable to perform her work t
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Part 2 heading: substituted, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -592,10 +591,10 @@ shall be entitled to partner's/paternity leave in accordance with this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 17 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 17: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 17 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 17: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 17(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 17(c): substituted, on 1 December 2004, by [section 12](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316685) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 17(c): substituted, on 1 December 2004, by [section 12](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316685) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 
 </details>
 
@@ -612,21 +611,23 @@ shall be entitled to partner's/paternity leave in accordance with this Act.
 
 shall be entitled to partner's/paternity leave in accordance with this Act.
 
-(2) An employee shall not be entitled to partner's/paternity leave in respect of a child by virtue of subsection (1) of this section if he or she has previously taken, in respect of that child, a period of leave, being—
+(2) An employee shall not be entitled to partner's/paternity leave in respect of a child by virtue of subsection (1) if he or she has previously taken, in respect of that child, a period of leave, being—
 
 - (a) partner's/paternity leave under this Act; or
 - (b) a period of leave in the nature of partner's/paternity leave under any Act other than this Act, or any employment agreement.
 
 <details><summary>Amendment history</summary>
 
-- Section 18 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 18: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 18(1): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18(1): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 18(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 18(1)(a): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) .
-- Section 18(1)(b): substituted, on 1 December 2004, by [section 13](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316686) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
-- Section 18(2): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 18(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18(1)(a): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) .
+- Section 18(1)(b): substituted, on 1 December 2004, by [section 13](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316686) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 18(2): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18(2)(a): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18(2)(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 18(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 18(2)(b): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 
 </details>
@@ -720,14 +721,15 @@ Partner's/paternity leave shall begin—
 
 - (a) on the date of confinement of the employee's spouse or partner; or
 - (b) in the case of adoption, on the date on which the employee first assumes (with a view to adoption by that employee or by that employee and that employee's spouse or partner jointly) the care of the child; or
-- (c) on such earlier or later date as is determined in accordance with [section 21](#DLM120630) or [section 22](#DLM120634) of this Act.
+- (c) on such earlier or later date as is determined in accordance with [section 21](#DLM120630) or [section 22](#DLM120634).
 
 <details><summary>Amendment history</summary>
 
-- Section 20 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 20: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 20 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 20: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 20(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 20(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 20(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 20(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -740,12 +742,12 @@ Partner's/paternity leave may, at the option of the employee, begin—
 - (a) on any date in the period—
   - (i) beginning on the 21st day before the expected date of delivery; and
   - (ii) ending with the close of the 21st day after the actual date of delivery or, where the child is discharged from a hospital or a similar establishment more than 21 days after the actual date of delivery, the close of the day on which the child is discharged from that hospital or establishment; or
-- (b) in the case of adoption, on any date in the period beginning on the 21st day before the date applicable under [section 18(1)(b)](#DLM120494) of this Act and ending with the close of the 21st day after the date so applicable.
+- (b) in the case of adoption, on any date in the period beginning on the 21st day before the date applicable under [section 18(1)(b)](#DLM120494) and ending with the close of the 21st day after the date so applicable.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 21: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 21 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 21: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -757,8 +759,8 @@ Partner's/paternity leave may, by agreement between the employee and his or her 
 
 <details><summary>Amendment history</summary>
 
-- Section 22 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 22: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 22 heading: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 22: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -770,7 +772,7 @@ Partner's/paternity leave may, by agreement between the employee and his or her 
 
 #### 23 Entitlement of employee to extended leave
 
-Except as otherwise provided in this Act, and subject to [sections 25 to 30](#DLM120647) of this Act, every employee—
+Except as otherwise provided in this Act, and subject to [sections 25 to 30](#DLM120647), every employee—
 
 - (a) who—
   - (i) gives birth to a child and assumes or intends to assume the care of that child; or
@@ -782,7 +784,7 @@ shall be entitled to extended leave in accordance with this Act.
 <details><summary>Amendment history</summary>
 
 - Section 23(a)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 23(b): amended, on 1 July 2002, by [section 11](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134932) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 23(b): amended, on 1 July 2002, by [section 11](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134932) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -790,14 +792,14 @@ shall be entitled to extended leave in accordance with this Act.
 
 #### 24 Entitlement of adoptive parent to extended leave
 
-(1) Except as otherwise provided in this Act, and subject to [sections 25 to 30](#DLM120647) of this Act, every employee—
+(1) Except as otherwise provided in this Act, and subject to [sections 25 to 30](#DLM120647), every employee—
 
 - (a) who assumes (with a view to adoption by that employee or by that employee and that employee's spouse or partner jointly) the care of a child who is not more than 5 years of age; and
 - (b) who, at the date on which that employee, with a view to adoption, first assumes the care of the child, has been for the immediately preceding 12 months in the employment of the same employer for at least an average of 10 hours a week during that period,—
 
 shall be entitled to extended leave in accordance with this Act.
 
-(2) An employee shall not be entitled to extended leave in respect of a child by virtue of subsection (1) of this section if that employee has previously taken, in respect of that child, a period of leave, being—
+(2) An employee shall not be entitled to extended leave in respect of a child by virtue of subsection (1) if that employee has previously taken, in respect of that child, a period of leave, being—
 
 - (a) extended leave under this Act; or
 - (b) a period of leave in the nature of extended leave under any Act other than this Act, or any employment agreement.
@@ -805,19 +807,19 @@ shall be entitled to extended leave in accordance with this Act.
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 24(1)(b): amended, on 1 July 2002, by [section 11](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134932) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 24(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 24(1)(b): amended, on 1 July 2002, by [section 11](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134932) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 24(2)(b): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 24(2)(b): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 
 </details>
 
 <a id="DLM120647"></a>
 
-#### 25 Restriction where two or more children born or adopted at one time
+#### 25 Restriction where 2 or more children born or adopted at one time
 
 <details><summary>Amendment history</summary>
 
-- Section 25: repealed, on 1 July 2002, by [section 8(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 25: repealed, on 1 July 2002, by [section 8(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134925) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -827,11 +829,11 @@ shall be entitled to extended leave in accordance with this Act.
 
 #### 26 Duration of extended leave
 
-(1) Subject to subsections (2) and (4) of this section and to [sections 27 to 30](#DLM120655) of this Act, extended leave may be taken by the employee and the employee's spouse or partner in no more than one continuous period each, the combined total of which does not exceed 52 weeks.
+(1) Subject to subsections (2) and (4) and to [sections 27 to 30](#DLM120655), extended leave may be taken by the employee and the employee's spouse or partner in no more than 1 continuous period each, the combined total of which does not exceed 52 weeks.
 
-(2) Where, on any occasion, a female employee takes maternity leave, the period of extended leave to which she or her spouse or partner is entitled in respect of the child shall be the period specified in subsection (1) of this section reduced by the total period of the maternity leave taken excluding any period of maternity leave in excess of 14 weeks taken pursuant to [section 9(2)](#DLM120467) of this Act.
+(2) Where, on any occasion, a female employee takes maternity leave, the period of extended leave to which she or her spouse or partner is entitled in respect of the child shall be the period specified in subsection (1) reduced by the total period of the maternity leave taken excluding any period of maternity leave in excess of 14 weeks taken pursuant to [section 9(2)](#DLM120467).
 
-(3) The taking by a female employee of any special leave pursuant to [section 15](#DLM120482) of this Act shall not reduce the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act.
+(3) The taking by a female employee of any special leave pursuant to [section 15](#DLM120482) shall not reduce the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act.
 
 (4) The taking by an employee of a period of partner's/paternity leave affects the period of extended leave to which the employee and his or her spouse or partner are entitled in accordance with this Act as follows:
 
@@ -841,11 +843,11 @@ shall be entitled to extended leave in accordance with this Act.
 <details><summary>Amendment history</summary>
 
 - Section 26(1): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 26(1): amended, on 1 December 2004, by [section 15(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316693) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 26(1): amended, on 1 December 2004, by [section 15(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316693) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 26(2): amended, on 1 July 2006, by [section 15](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373249) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 26(2): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 26(3): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 26(4): substituted, on 1 December 2004, by [section 15(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316693) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section [23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 26(4): substituted, on 1 December 2004, by [section 15(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316693) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 26(4): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
 </details>
@@ -854,13 +856,13 @@ shall be entitled to extended leave in accordance with this Act.
 
 #### 27 Extended leave to be shared between parents
 
-(1) Subject to the provisions of this Act, where an employee and that employee's spouse or partner are both entitled to extended leave pursuant to [section 23](#DLM120639) or [section 24](#DLM120642) of this Act, the combined entitlements of that employee and that employee's spouse or partner to extended leave under this Act shall be a total period or periods not exceeding 52 weeks which shall be shared between them in accordance with subsection (2) of this section.
+(1) Subject to the provisions of this Act, where an employee and that employee's spouse or partner are both entitled to extended leave pursuant to [section 23](#DLM120639) or [section 24](#DLM120642), the combined entitlements of that employee and that employee's spouse or partner to extended leave under this Act shall be a total period or periods not exceeding 52 weeks which shall be shared between them in accordance with subsection (2).
 
-(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649) of this Act shall be shared between an employee and that employee's spouse or partner in one of the following ways:
+(2) Subject to the provisions of this Act, the period or periods of extended leave provided by [section 26(1)](#DLM120649) shall be shared between an employee and that employee's spouse or partner in one of the following ways:
 
 - (a) by either the employee or the employee's spouse or partner taking the full period of extended leave, or any lesser period, in a continuous period not exceeding 52 weeks, and by the other of them not taking any period of maternity or extended leave under this Act:
-- (b) by both the employee and the employee's spouse or partner each taking one period of extended leave in such a manner that the total period formed by adding together the 2 periods of extended leave does not exceed 52 weeks, and by neither the employee nor the employee's spouse or partner taking any period of maternity leave under this Act:
-- (c) by either the employee or the employee's spouse or partner taking a period of maternity leave and by either or both of the employee and the employee's spouse or partner each taking one period of extended leave in such a manner that the total period formed by adding together the period or periods of extended leave and the period of maternity leave (excluding any period of maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467) of this Act) does not exceed 52 weeks:
+- (b) by both the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the 2 periods of extended leave does not exceed 52 weeks, and by neither the employee nor the employee's spouse or partner taking any period of maternity leave under this Act:
+- (c) by either the employee or the employee's spouse or partner taking a period of maternity leave and by either or both of the employee and the employee's spouse or partner each taking 1 period of extended leave in such a manner that the total period formed by adding together the period or periods of extended leave and the period of maternity leave (excluding any period of maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) does not exceed 52 weeks:
 - (d) in such a manner as may be agreed on by the employee and the employee's spouse or partner and their respective employers.
 
 <details><summary>Amendment history</summary>
@@ -878,14 +880,14 @@ shall be entitled to extended leave in accordance with this Act.
 
 #### 28 Extended leave may be taken consecutively or concurrently with other parent's leave or parental leave payments
 
-Subject to the provisions of this Act, where an employee takes a period of extended leave in accordance with [section 27](#DLM120655) of this Act, the period of leave so taken may be taken consecutively or concurrently with any period of maternity leave, partner's/paternity leave, or extended leave taken by the employee or the employee's spouse or partner or any period for which the employee's spouse or partner receives a parental leave payment, as the case may be, under this Act.
+Subject to the provisions of this Act, where an employee takes a period of extended leave in accordance with [section 27](#DLM120655), the period of leave so taken may be taken consecutively or concurrently with any period of maternity leave, partner's/paternity leave, or extended leave taken by the employee or the employee's spouse or partner, or any period for which the employee's spouse or partner receives a parental leave payment, as the case may be, under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 28 heading: substituted, on 1 July 2006, by [section 16(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373250) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 28: amended, on 1 July 2006, by [section 16(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373250) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 28: amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 28: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 28: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -893,7 +895,7 @@ Subject to the provisions of this Act, where an employee takes a period of exten
 
 #### 29 Date of commencement of extended leave
 
-Except as otherwise provided by [section 27](#DLM120655) or [section 30](#DLM120666) of this Act, extended leave shall begin,—
+Except as otherwise provided by [section 27](#DLM120655) or [section 30](#DLM120666), extended leave shall begin,—
 
 - (a) in the case of a female employee who has taken maternity leave in relation to the birth or adoption of the child, on any date in the period beginning with the expiry or earlier determination of the employee's maternity leave, and ending,—
   - (i) in the case of a child born to the employee, with the date on which the child attains the age of 12 months; or
@@ -907,10 +909,11 @@ Except as otherwise provided by [section 27](#DLM120655) or [section 30](#DLM120
 
 <details><summary>Amendment history</summary>
 
-- Section 29: amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 29(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 29(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 29(b)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 29(c): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 29(d): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 29(d): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -920,7 +923,7 @@ Except as otherwise provided by [section 27](#DLM120655) or [section 30](#DLM120
 
 Notwithstanding anything contained in any other provision of this Act, no employee shall be entitled to commence or continue any period of extended leave under this Act after—
 
-- (a) the date on which the child in respect of whom the extended leave is taken (other than a child to whom paragraph (b) of this section applies) attains the age of 12 months; or
+- (a) the date on which the child in respect of whom the extended leave is taken (other than a child to whom paragraph (b) applies) attains the age of 12 months; or
 - (b) in the case of an adopted child, the first anniversary of the date on which the employee first assumed the care of the child with a view to the adoption of that child by that employee, or by that employee and that employee's spouse or partner jointly; or
 - (c) the date on which the employee ceases to have care of the child in respect of whom the extended leave is taken.
 
@@ -940,9 +943,9 @@ Notwithstanding anything contained in any other provision of this Act, no employ
 
 (1) An employee who wishes to take parental leave under this Act shall give written notice to the employee's employer of the employee's wish to take that leave.
 
-(2) The notice under subsection (1) of this section shall state the proposed date on which the employee wishes to commence leave, and the duration of the leave.
+(2) The notice under subsection (1) shall state the proposed date on which the employee wishes to commence leave, and the duration of the leave.
 
-(3) Except where the employee is proposing to adopt a child, the notice under subsection (1) of this section—
+(3) Except where the employee is proposing to adopt a child, the notice under subsection (1)—
 
 - (a) shall be given at least 3 months before the expected date of delivery; and
 - (b) if given by a pregnant employee, shall be accompanied by a certificate from a medical practitioner or a midwife—
@@ -952,16 +955,18 @@ Notwithstanding anything contained in any other provision of this Act, no employ
   - (i) a certificate or a copy of a certificate from a medical practitioner or a midwife certifying that the woman named in the certificate is pregnant and stating the expected date of delivery; and
   - (ii) a written assurance from the woman named in the medical certificate that the employee is her spouse or partner and that the employee intends to assume care of the child to be born to her.
 
-1980, No 162, s 14(1), (3)
+1980 No 162 s 14(1), (3)
 
 <details><summary>Amendment history</summary>
 
-- Section 31B(3): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Section 31B(3)(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 31B(3)(c): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(c)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 31(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 31(3)(b): amended, on 1 July 2002, by [section 10](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134931) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(b): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 31(3)(c): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 31(3)(c)(i): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -969,7 +974,7 @@ Notwithstanding anything contained in any other provision of this Act, no employ
 
 #### 32 Requirements where extended leave sought
 
-Where any notice is given in accordance with [section 31](#DLM120669) of this Act by an employee wishing to take any period of extended leave under this Act, that notice shall, in addition to the matters required by that section or by [section 33](#DLM120684) of this Act,—
+Where any notice is given in accordance with [section 31](#DLM120669) by an employee wishing to take any period of extended leave under this Act, that notice shall, in addition to the matters required by that section or by [section 33](#DLM120684),—
 
 - (a) state whether the employee's spouse or partner is proposing to take any period of extended leave or maternity leave under this Act:
 - (b) state the name of the employee's spouse or partner and the name and address of the employer of the employee's spouse or partner:
@@ -980,7 +985,7 @@ Where any notice is given in accordance with [section 31](#DLM120669) of this Ac
   under this Act or under any provision contained in any Act other than this Act or in any employment agreement:
 
 - (d) contain an assurance by the employee that the aggregate periods of—
-  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467) of this Act) and extended leave under this Act; and
+  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) and extended leave under this Act; and
   - (ii) all leave (other than partner's/paternity leave) to which the employee or the employee's spouse or partner is entitled by or under any Act other than this Act or under any employment agreement,—
 
   that are proposed to be taken in respect of the child by the employee and the employee's spouse or partner will not exceed 52 weeks.
@@ -989,13 +994,12 @@ Where any notice is given in accordance with [section 31](#DLM120669) of this Ac
 
 - Section 32(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 32(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Section 32(c): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 32(c): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 32(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 32(d)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(d)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 32(d)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 32(d)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 32(d)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(d)(ii): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 
 </details>
@@ -1004,12 +1008,12 @@ Where any notice is given in accordance with [section 31](#DLM120669) of this Ac
 
 #### 33 Requirements where child to be adopted
 
-Where the employee is proposing to adopt a child, the notice required to be given by [section 31(1)](#DLM120669) of this Act shall,—
+Where the employee is proposing to adopt a child, the notice required to be given by [section 31(1)](#DLM120669) shall,—
 
-- (a) where the placing of the child in the home of the employee has been approved by a Social Worker under [section 6(1)(a)](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955,—
+- (a) where the placing of the child in the home of the employee has been approved by a social worker under [section 6(1)(a)](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955,—
   - (i) be given within 14 days after the date on which the employee receives notice that a child will be placed with the employee within the next 3 months with a view to adoption by the employee, or by the employee and the employee's spouse or partner jointly; and
-  - (ii) be accompanied by a letter from a Social Worker (as defined in section 2 of the Adoption Act 1955) stating that the employee is keeping or will be keeping a child in the employee's home with a view to adoption:
-- (b) where a Court has made an interim order under [section 6(1)(b)](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955,—
+  - (ii) be accompanied by a letter from a social worker (as defined in section 2 of the Adoption Act 1955) stating that the employee is keeping or will be keeping a child in the employee's home with a view to adoption:
+- (b) where a court has made an interim order under [section 6(1)(b)](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955,—
   - (i) be given within 14 days after the date on which the order is made; and
   - (ii) be accompanied by a certified copy of the order:
 - (c) where the child is otherwise lawfully in the employee's home under [section 6(4)](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955,—
@@ -1018,8 +1022,8 @@ Where the employee is proposing to adopt a child, the notice required to be give
 
 <details><summary>Amendment history</summary>
 
-- Section 34(a)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 34(c)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 33(a)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 33(c)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
 </details>
 
@@ -1027,28 +1031,28 @@ Where the employee is proposing to adopt a child, the notice required to be give
 
 #### 34 Incomplete notification
 
-(1) Where any employee gives a written notice to the employee's employer stating that the employee wishes to take parental leave under this Act and any of the provisions of [sections 31 to 33](#DLM120669) of this Act that apply in respect of any information or assurance to be stated or given in, or any document required to accompany, that notice are not complied with, that notice shall be an incomplete notice for the purposes of subsection (2) of this section and [sections 35(2)](#DLM120687) and [36(2)](#DLM120688) of this Act.
+(1) Where any employee gives a written notice to the employee's employer stating that the employee wishes to take parental leave under this Act and any of the provisions of [sections 31 to 33](#DLM120669) that apply in respect of any information or assurance to be stated or given in, or any document required to accompany, that notice are not complied with, that notice shall be an incomplete notice for the purposes of subsection (2) and [sections 35(2)](#DLM120687) and [36(2)](#DLM120688).
 
-(2) Where an employee gives an incomplete notice within the meaning of subsection (1) of this section, the employer of that employee shall, within 7 days after the date on which it comes to that employer's attention that the notice is an incomplete notice, give to the employee a written notice stating that the notice is an incomplete notice and specifying the additional information, documentation, or assurance that the employee is required by any provision of [sections 31 to 33](#DLM120669) of this Act to give to the employer.
+(2) Where an employee gives an incomplete notice within the meaning of subsection (1), the employer of that employee shall, within 7 days after the date on which it comes to that employer's attention that the notice is an incomplete notice, give to the employee a written notice stating that the notice is an incomplete notice and specifying the additional information, documentation, or assurance that the employee is required by any provision of [sections 31 to 33](#DLM120669) to give to the employer.
 
-(3) An employee to whom a notice is given under subsection (2) of this section shall, within 14 days after the date on which the employee receives the notice, give to the employer the additional information, documentation, or assurance specified in the notice and required by any provision of [sections 31 to 33](#DLM120669) of this Act to be given to the employer.
+(3) An employee to whom a notice is given under subsection (2) shall, within 14 days after the date on which the employee receives the notice, give to the employer the additional information, documentation, or assurance specified in the notice and required by any provision of [sections 31 to 33](#DLM120669) to be given to the employer.
 
 <a id="DLM120687"></a>
 
 #### 35 Failure to notify employer
 
-(1) Subject to [section 68](#DLM121064) of this Act, where an employee fails to give notice under [section 31(1)](#DLM120669) of this Act within the time required by section 31(3) or [section 33](#DLM120684) of this Act, that employee shall not be entitled to take extended leave under this Act unless—
+(1) Subject to [section 68](#DLM121064), where an employee fails to give notice under [section 31(1)](#DLM120669) within the time required by section 31(3) or [section 33](#DLM120684), that employee shall not be entitled to take extended leave under this Act unless—
 
-- (a) that employee gives a written notice under [section 31(1)](#DLM120669) of this Act to his or her employer and a period of 3 months beginning with the date of the giving of that notice has expired; or
+- (a) that employee gives a written notice under [section 31(1)](#DLM120669) to his or her employer and a period of 3 months beginning with the date of the giving of that notice has expired; or
 - (b) the employer of that employee agrees that the employee may take extended leave under this Act.
 
-(2) Nothing in subsection (1) of this section shall apply to an employee who gives an incomplete notice to that employee's employer within the time required by [section 31(3)](#DLM120669) or [section 33](#DLM120684) of this Act.
+(2) Nothing in subsection (1) shall apply to an employee who gives an incomplete notice to that employee's employer within the time required by [section 31(3)](#DLM120669) or [section 33](#DLM120684).
 
 <a id="DLM120688"></a>
 
 #### 36 Obligation to notify employee
 
-(1) Subject to subsection (2) of this section, every employer who receives a notice under [section 31(1)](#DLM120669) of this Act shall, within 21 days after the receipt of the notice, give to the employee who gave that notice a written notice in the prescribed form—
+(1) Subject to subsection (2), every employer who receives a notice under [section 31(1)](#DLM120669) shall, within 21 days after the receipt of the notice, give to the employee who gave that notice a written notice in the prescribed form—
 
 - (a) stating whether the employee is entitled to take parental leave; and
 - (b) where an employer states that the employee is not entitled to take parental leave, stating the reasons why the employee is not so entitled; and
@@ -1058,11 +1062,11 @@ Where the employee is proposing to adopt a child, the notice required to be give
 - (d) where the employer states that the employee's position cannot be kept open, informing the employee—
   - (i) that the employee may dispute the employer's statement that the employee's position cannot be kept open; and
   - (ii) that the employer will, for the period of 26 weeks beginning with the day after the date on which the parental leave ends, give the employee preference over other applicants for any position which is vacant and which is substantially similar to the position held by the employee at the beginning of the parental leave; and
-- (e) informing the employee of the substance of [Parts 1 to 3](#DLM120457) and of [section 45](#DLM121007) of this Act, and, in particular, of the employee's rights and obligations under [sections 11](#DLM120476), [21](#DLM120630), and [29](#DLM120662) of this Act.
+- (e) informing the employee of the substance of [Parts 1 to 3](#DLM120457) and of [section 45](#DLM121007), and, in particular, of the employee's rights and obligations under [sections 11](#DLM120476), [21](#DLM120630), and [29](#DLM120662).
 
-(2) Where an employer receives a notice that is an incomplete notice that employer shall, within 21 days after the date of the receipt by the employer of the additional information, documentation, or assurance specified in the notice given under [section 34(2)](#DLM120686) of this Act, give to the employee a notice complying with subsection (1) of this section.
+(2) Where an employer receives a notice that is an incomplete notice that employer shall, within 21 days after the date of the receipt by the employer of the additional information, documentation, or assurance specified in the notice given under [section 34(2)](#DLM120686), give to the employee a notice complying with subsection (1) of this section.
 
-(3) Where any employee receives a notice given under subsection (1) of this section or under subsection (1) of this section (as applied by subsection (2) of this section) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in [Part 7](#DLM121031) of this Act.
+(3) Where any employee receives a notice given under subsection (1) or under subsection (1) (as applied by subsection (2)) and the employee disputes any statement given in that notice, that employee may invoke any procedure set out in [Part 7](#DLM121031).
 
 1980 No 162 s 15
 
@@ -1073,7 +1077,7 @@ Where the employee is proposing to adopt a child, the notice required to be give
 A female employee,—
 
 - (a) who has given a notice that she wishes to take parental leave under this Act; and
-- (b) who intends to exercise the option conferred by [section 11](#DLM120476) of this Act by beginning her maternity leave early,—
+- (b) who intends to exercise the option conferred by [section 11](#DLM120476) by beginning her maternity leave early,—
 
 shall give to her employer not less than 21 days' notice in writing of the day on which she wishes her maternity leave to begin.
 
@@ -1089,8 +1093,8 @@ Within 21 days after the beginning of an employee's parental leave, the employer
 - (b) either—
   - (i) where the employer is able to keep the employee's position open until the end of the employee's parental leave, the date on which, if the employee decides to return to work at the end of the parental leave, the employee will be required to return to work, being the date of the next working day after the date on which the employee's parental leave ends; or
   - (ii) in any other case, the period of 26 weeks during which the employer will give the employee preference over other applicants for any position which is vacant and which is substantially similar to the position held by the employee at the beginning of the employee's parental leave; and
-- (c) where paragraph (b)(i) of this section applies, the employee's obligations under [section 39](#DLM120691) of this Act; and
-- (d) the employee's rights under [section 45](#DLM121007) of this Act.
+- (c) where paragraph (b)(i) applies, the employee's obligations under [section 39](#DLM120691); and
+- (d) the employee's rights under [section 45](#DLM121007).
 
 1980 No 162 s 17
 
@@ -1098,12 +1102,12 @@ Within 21 days after the beginning of an employee's parental leave, the employer
 
 #### 39 Employee's notice in relation to return to work
 
-(1) every employee who is on parental leave and whose position is being kept open by the employer, shall, not later than 21 days before the date on which the employee's parental leave ends, give to the employer written notice stating whether or not the employee will be returning to work at the end of the employee's parental leave.
+(1) Every employee who is on parental leave and whose position is being kept open by the employer, shall, not later than 21 days before the date on which the employee's parental leave ends, give to the employer written notice stating whether or not the employee will be returning to work at the end of the employee's parental leave.
 
-(2) where an employee chooses,—
+(2) Where an employee chooses,—
 
-- (a) pursuant to [section 45(1)(f)](#DLM121007) of this Act, to return to work before the date on which the employee is required to return to work at the end of the parental leave; or
-- (b) pursuant to [section 45(1)(g)](#DLM121007) of this Act, to end any period of parental leave and begin the period of preference before the date on which the period of preference would otherwise begin,—
+- (a) pursuant to [section 45(1)(f)](#DLM121007), to return to work before the date on which the employee is required to return to work at the end of the parental leave; or
+- (b) pursuant to [section 45(1)(g)](#DLM121007), to end any period of parental leave and begin the period of preference before the date on which the period of preference would otherwise begin,—
 
 the employee shall give to the employer not less than 21 days' notice in writing of the date on which the employee intends to return to work or begin the period of preference, as the case may be.
 
@@ -1133,29 +1137,29 @@ the employee shall give to the employer not less than 21 days' notice in writing
 
 - (a) that does not exceed 4 weeks (inclusive of any public or statutory holiday falling within the period); and
 - (b) that is the first period of parental leave taken by the employee in respect of the child; and
-- (c) of which the employee's employer has had no less notice than the period of notice required by [section 31(3)](#DLM120669) or [section 33](#DLM120684) of this Act, as the case may be,—
+- (c) of which the employee's employer has had no less notice than the period of notice required by [section 31(3)](#DLM120669) or [section 33](#DLM120684), as the case may be,—
 
 the employer shall be presumed, in any proceedings under this Act, to be able to keep open for the employee, until the end of that period of parental leave, the employee's position in the employment of the employer unless the employer proves that the employee's position cannot be kept open because of the occurrence of a redundancy situation.
 
-(2) For the purposes of determining under subsection (1) of this section whether an employer has had no less notice of a period of parental leave than the period of notice required by [section 31(3)](#DLM120669) or [section 33](#DLM120684) of this Act, as the case may be, it shall be sufficient if the employer had notice that a period of parental leave not exceeding 4 weeks would be taken by the employee, notwithstanding that the employer did not have the requisite notice of the exact date on which the period of parental leave would commence, and the exact date on which it would cease.
+(2) For the purposes of determining under subsection (1) whether an employer has had no less notice of a period of parental leave than the period of notice required by [section 31(3)](#DLM120669) or [section 33](#DLM120684), as the case may be, it shall be sufficient if the employer had notice that a period of parental leave not exceeding 4 weeks would be taken by the employee, notwithstanding that the employer did not have the requisite notice of the exact date on which the period of parental leave would commence, and the exact date on which it would cease.
 
-(3) The reference in subsection (1) of this section to the employee's position in the employment of the employer shall be a reference to the position ordinarily held by the employee, and shall not include any position to which the employee was temporarily transferred under [section 16](#DLM120484) of this Act.
+(3) The reference in subsection (1) to the employee's position in the employment of the employer shall be a reference to the position ordinarily held by the employee, and shall not include any position to which the employee was temporarily transferred under [section 16](#DLM120484).
 
 <a id="DLM120698"></a>
 
 #### 41 Presumption that employee's position can be kept open in the case of other periods of parental leave
 
-(1) Where an employee takes a period of parental leave (other than a period of parental leave referred to in [section 40](#DLM120697) of this Act) the employer shall be presumed in any proceedings under this Act, to be able to keep open for the employee, until the end of the employee's parental leave, the employee's position in the employment of the employer unless the employer proves that the employee's position cannot be kept open—
+(1) Where an employee takes a period of parental leave (other than a period of parental leave referred to in [section 40](#DLM120697)) the employer shall be presumed in any proceedings under this Act, to be able to keep open for the employee, until the end of the employee's parental leave, the employee's position in the employment of the employer unless the employer proves that the employee's position cannot be kept open—
 
 - (a) because a temporary replacement is not reasonably practicable due to the key position occupied within the employer's enterprise by the employee; or
 - (b) because of the occurrence of a redundancy situation.
 
-(2) In determining whether or not a position is a key position for the purposes of subsection (1)(a) of this section, regard may be had, among other things, to—
+(2) In determining whether or not a position is a key position for the purposes of subsection (1)(a), regard may be had, among other things, to—
 
 - (a) the size of the employer's enterprise; and
 - (b) the training period or skills required in the job.
 
-(3) The reference in subsection (1) of this section to the employee's position in the employment of the employer shall be a reference to the position ordinarily held by the employee, and shall not include any position to which the employee was temporarily transferred under [section 16](#DLM120484) of this Act.
+(3) The reference in subsection (1) to the employee's position in the employment of the employer shall be a reference to the position ordinarily held by the employee, and shall not include any position to which the employee was temporarily transferred under [section 16](#DLM120484).
 
 1980 No 162 s 16
 
@@ -1163,7 +1167,7 @@ the employer shall be presumed, in any proceedings under this Act, to be able to
 
 #### 42 Employer's obligations in respect of remuneration and holiday pay
 
-(1) Subject to subsections (2) and (3) of this section, the employer of an employee who takes any form of parental leave in accordance with this Act shall not be obliged to pay that employee any remuneration for—
+(1) Subject to subsections (2) and (3), the employer of an employee who takes any form of parental leave in accordance with this Act shall not be obliged to pay that employee any remuneration for—
 
 - (a) any period of the employee's parental leave under this Act; or
 - (b) any period during which the employee is entitled under this Act, following any period of parental leave, to preference in obtaining employment with the employer.
@@ -1174,7 +1178,7 @@ the employer shall be presumed, in any proceedings under this Act, to be able to
 - (b) a period of preference in obtaining employment; or
 - (c) the period of 12 months commencing with the date on which the employee returns to work after a period of parental leave under this Act or a period of preference in obtaining employment,—
 
-the employee is, despite anything in [section 21](../2003/129-holidays-act-2003.md#DLM236884) of the Holidays Act 2003, entitled to holiday pay for that holiday only at the rate of the employee's average weekly earnings for the 12 months immediately before the end of the last pay period before the annual holiday.
+the employee is, despite anything in [section 21](../2003/129-holidays-act-2003.md#DLM236884) of the Holidays Act 2003, entitled to holiday pay for that holiday only at the rate of the employee's average weekly earnings for the 12 months immediately before the end of the last pay period before the annual holiday is taken or paid out.
 
 (3) *\[Repealed\]*
 
@@ -1183,6 +1187,7 @@ the employee is, despite anything in [section 21](../2003/129-holidays-act-2003.
 <details><summary>Amendment history</summary>
 
 - Section 42(2): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 42(2): amended, on 1 April 2011, by [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 42(3): repealed, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 
 </details>
@@ -1198,14 +1203,14 @@ Where an employee resumes service with the same employer at the end of a period 
   - (ii) by the employee being without a position in the employer's service during part of the period of preference; or
   - (iii) by both; and
 - (b) any period during which the employee was on parental leave and any period during which the employee was entitled, following parental leave, to preference in obtaining employment with the employer shall count,—
-  - (i) subject to [section 42](#DLM120699) of this Act, as time served under the employee's employment agreement; and
-  - (ii) subject to [section 44](#DLM121006) of this Act, as service for the purpose of any superannuation scheme to which the employee belongs in the employee's capacity as an employee of the employer.
+  - (i) subject to [section 42](#DLM120699), as time served under the employee's employment agreement; and
+  - (ii) subject to [section 44](#DLM121006), as service for the purpose of any superannuation scheme to which the employee belongs in the employee's capacity as an employee of the employer.
 
 1980 No 162 s 22
 
 <details><summary>Amendment history</summary>
 
-- Section 43(b)(i): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 43(b)(i): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1213,7 +1218,7 @@ Where an employee resumes service with the same employer at the end of a period 
 
 #### 44 Contributions to superannuation schemes
 
-Nothing in [section 43(b)(ii)](#DLM121003) of this Act shall—
+Nothing in [section 43(b)(ii)](#DLM121003) shall—
 
 - (a) entitle an employee to have any period counted as service for the purposes of a superannuation scheme if the employee is required to pay contributions in respect of that period and has not done so; or
 - (b) relieve an employee from any obligation under a superannuation scheme to pay contributions in respect of any period during which the employee is on parental leave or during which the employee is entitled, following parental leave, to preference in obtaining employment with the employee's employer.
@@ -1224,7 +1229,7 @@ Nothing in [section 43(b)(ii)](#DLM121003) of this Act shall—
 
 #### 45 Early ending and extension of parental leave
 
-(1) Subject to compliance with [section 39(2)](#DLM120691) of this Act, an employee who is on parental leave may,—
+(1) Subject to compliance with [section 39(2)](#DLM120691), an employee who is on parental leave may,—
 
 - (a) if the employee or the employee's spouse or partner suffers a miscarriage; or
 - (b) if the child is stillborn or dies; or
@@ -1237,18 +1242,18 @@ choose—
 - (f) where the employee's position is being kept open by the employer, to end the parental leave by returning to work before the date on which the employee is required to return to work at the end of the parental leave; or
 - (g) in any other case, to end the parental leave and begin the period of preference.
 
-(2) Where a female employee is on maternity leave under [section 7](#DLM120458) of this Act, an employer may, in giving consent under subsection (1)(e) of this section, make it conditional on the female employee giving to the employer, before the female employee ends her maternity leave under subsection (1)(f) or subsection (1)(g) of this section, a certificate from a medical practitioner to the effect that the female employee is fit to return to work.
+(2) Where a female employee is on maternity leave under [section 7](#DLM120458), an employer may, in giving consent under subsection (1)(e), make it conditional on the female employee giving to the employer, before the female employee ends her maternity leave under subsection (1)(f) or subsection (1)(g), a certificate from a medical practitioner to the effect that the female employee is fit to return to work.
 
-(3) Subject to subsection (4) of this section, an employee who is on parental leave may, if the employer consents, extend the parental leave until a specified date which shall thereafter be the date on which the employee's parental leave will end.
+(3) Subject to subsection (4), an employee who is on parental leave may, if the employer consents, extend the parental leave until a specified date which shall thereafter be the date on which the employee's parental leave will end.
 
-(4) Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to [section 9(2)](#DLM120467) of this Act, nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
+(4) Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to [section 9(2)](#DLM120467), nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
 
 - (a) in the case of a period of maternity leave, the period of maternity leave exceeds 14 weeks:
 - (b) in the case of a period of partner's/paternity leave, the duration of partner's/paternity leave exceeds—
   - (i) 2 weeks if [section 17(c)(i)](#DLM120487) or [section 18(1)(b)(i)](#DLM120494) applies to the employee; or
-  - (ii) 1 week if [section 17(c)(ii)](#DLM120487) or [section 18(1)(b)(ii)](#DLM120494) applies to the employee.
+  - (ii) 1 week if [section 17(c)(ii)](#DLM120487) or [section 18(1)(b)(ii)](#DLM120494) applies to the employee:
 - (c) in the case of a period of extended leave, the period of extended leave, when aggregated with—
-  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467) of this Act) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
+  - (i) all maternity leave (other than maternity leave in excess of 14 weeks taken under [section 9(2)](#DLM120467)) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
   - (ii) all leave (excluding partner's/paternity leave) taken or proposed to be taken by the employee or the employee's spouse or partner under any other Act or under any employment agreement,—
 
   exceeds 52 weeks.
@@ -1259,13 +1264,14 @@ choose—
 
 - Section 45(1)(a): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(1)(c): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 45(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Section 45(4): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 45(4)(b): substituted, on 1 December 2004, by [section 16](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316694) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* [section 23](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317203) of that Act for the transitional provision relating to the giving of notice.
+- Section 45(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 45(4)(b): substituted, on 1 December 2004, by [section 16](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316694) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 45(4)(c)(i): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 45(4)(c)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 45(4)(c)(ii): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 45(4)(c)(ii): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 45(4)(c)(ii): amended, on 1 July 2002, by [section 21](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134956) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 45(4)(c)(ii): amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 45(4)(c)(ii): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
+-
 
 </details>
 
@@ -1297,7 +1303,7 @@ If an employee who has taken parental leave fails, without reasonable excuse, to
 Where a temporary employee is employed to replace an employee who is on parental leave, the employer shall, before employing the temporary employee, inform the temporary employee in writing—
 
 - (a) that the temporary employee is being employed on a temporary basis in the place of an employee who is on parental leave; and
-- (b) that the employee may return to work, in accordance with [section 45](#DLM121007) of this Act, before the date on which the employee is required to return to work at the end of the parental leave.
+- (b) that the employee may return to work, in accordance with [section 45](#DLM121007), before the date on which the employee is required to return to work at the end of the parental leave.
 
 1980 No 162 s 26
 
@@ -1314,19 +1320,19 @@ Where a temporary employee is employed to replace an employee who is on parental
 - (a) by reason of, in the case of a female employee,—
   - (i) her pregnancy; or
   - (ii) her state of health during her pregnancy, unless her state of health during her pregnancy is materially affected by causes not related to her pregnancy; or
-- (b) By reason of, in the case of any employee,—
+- (b) by reason of, in the case of any employee,—
   - (i) the employee indicating that the employee wishes to take parental leave under this Act or rights and benefits in the nature of parental leave under any provision other than this Act; or
   - (ii) the employee assuming, with a view to adoption by the employee or by the employee and the employee's spouse or partner jointly, the care of a child; or
 - (c) during the employee's absence on parental leave or during the period of 26 weeks beginning with the day after the date on which any period of parental leave ends.
 
-(2) It shall not be a contravention of subsection (1) of this section for an employer to terminate the employment of an employee—
+(2) It shall not be a contravention of subsection (1) for an employer to terminate the employment of an employee—
 
 - (a) with the employee's consent; or
 - (b) where solely on account of—
   - (i) the pregnancy of a female employee or the employee's spouse or partner; or
   - (ii) the employee assuming, with a view to adoption, the care of a child,—
 
-the employee absents himself or herself from work (other than with the agreement of the employee's employer or in accordance with [section 13](#DLM120478) or [section 14](#DLM120481) of this Act) for any period which the employee is not entitled to take as leave by reason of any provision of this Act or any entitlement to parental leave contained in any provision other than this Act.
+the employee absents himself or herself from work (other than with the agreement of the employee's employer or in accordance with [section 13](#DLM120478) or [section 14](#DLM120481)) for any period which the employee is not entitled to take as leave by reason of any provision of this Act or any entitlement to parental leave contained in any provision other than this Act.
 
 1980 No 162 s 27
 
@@ -1343,12 +1349,12 @@ the employee absents himself or herself from work (other than with the agreement
 
 Where—
 
-- (a) it is alleged in any proceedings under this Act that an employer has, in contravention of [section 49(1)](#DLM121020) of this Act, terminated the employment of an employee; and
+- (a) it is alleged in any proceedings under this Act that an employer has, in contravention of [section 49(1)](#DLM121020), terminated the employment of an employee; and
 - (b) it is proved in those proceedings that the employer terminated the employee's employment either—
   - (i) during the employee's absence on parental leave; or
   - (ii) during the period of 26 weeks beginning with the day after the date on which any period of the employee's parental leave ended,—
 
-the defences set out in [sections 51](#DLM121023) and [52](#DLM121024) of this Act shall be available to the employer.
+the defences set out in [sections 51](#DLM121023) and [52](#DLM121024) shall be available to the employer.
 
 1980 No 162 s 28
 
@@ -1359,8 +1365,8 @@ the defences set out in [sections 51](#DLM121023) and [52](#DLM121024) of this A
 Where the termination is proved to have taken place during the employee's absence on parental leave, it shall be a defence for the employer to prove—
 
 - (a) that—
-  - (i) in the case of a period of parental leave to which [section 40(1)](#DLM120697) of this Act applies, on the ground of the occurrence of a redundancy situation that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688) of this Act, the employer was unable to keep the employee's position open; or
-  - (ii) in the case of other periods of parental leave, on the ground of circumstances (of the type referred to in [section 41](#DLM120698) of this Act) that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688) of this Act, the employer was unable to keep the employee's position open; and
+  - (i) in the case of a period of parental leave to which [section 40(1)](#DLM120697) applies, on the ground of the occurrence of a redundancy situation that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688), the employer was unable to keep the employee's position open; or
+  - (ii) in the case of other periods of parental leave, on the ground of circumstances (of the type referred to in [section 41](#DLM120698)) that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688), the employer was unable to keep the employee's position open; and
 - (b) that the employer terminated the employee's employment on account of a redundancy situation of such nature that there was no prospect of the employer being able to appoint the employee to a position which was vacant and which was substantially similar to the position held by the employee at the beginning of the employee's parental leave; and
 - (c) that the employer had not, in the period commencing with the beginning of the employee's parental leave and ending with the termination of the employee's employment, prejudicially affected either the employee's seniority or the employee's superannuation rights.
 
@@ -1372,7 +1378,7 @@ Where the termination is proved to have taken place during the employee's absenc
 
 Where the termination of employment is proved to have taken place during the period of 26 weeks beginning with the day after the date on which any period of the employee's parental leave ended, it shall be a defence for the employer to prove—
 
-- (a) the matters set out in paragraphs (b) and (c) of [section 51](#DLM121023) of this Act; and
+- (a) the matters set out in paragraphs (b) and (c) of [section 51](#DLM121023); and
 - (b) that, during the period between the end of the period of the employee's parental leave and the termination of the employee's employment, the employer had (despite being prepared to accord the employee preference over other applicants) been unable to appoint the employee to a position which was vacant and which was substantially similar to the position held by the employee at the beginning of the employee's period of parental leave.
 
 1980 No 162 s 30
@@ -1383,12 +1389,12 @@ Where the termination of employment is proved to have taken place during the per
 
 Nothing in this Act shall affect any redundancy payment payable pursuant to the provisions of any Act or of any order or employment agreement.
 
-1980, No 162, s 31
+1980 No 162 s 31
 
 <details><summary>Amendment history</summary>
 
+- Section 53: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 53: amended, on 15 May 1991, by section 4 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Section 53: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1419,24 +1425,26 @@ Nothing in this Act shall affect any right of an employer to dismiss an employee
 
 #### 55 Interim order
 
-(1) Where any employee alleges that the employee's employer has, within the preceding 2 months and in contravention of [section 49(1)](#DLM121020) of this Act, terminated the employee's employment or given the employee notice terminating the employee's employment, the employee may apply ex parte to the Employment Relations Authority for an interim order reinstating the employee in the employee's position or cancelling the notice terminating the employee's employment.
+(1) Where any employee alleges that the employee's employer has, within the preceding 2 months and in contravention of [section 49(1)](#DLM121020), terminated the employee's employment or given the employee notice terminating the employee's employment, the employee may apply *ex parte* to the Employment Relations Authority for an interim order reinstating the employee in the employee's position or cancelling the notice terminating the employee's employment.
 
-(2) Subject to subsection (3) of this section, every interim order made under subsection (1) of this section shall expire on a date to be specified in the order, being the later of—
+(2) Subject to subsection (3), every interim order made under subsection (1) shall expire on a date to be specified in the order, being the later of—
 
 - (a) a date not later than 26 weeks after the date on which the order is made; or
 - (b) a date not later than 26 weeks after—
   - (i) the expected date of delivery; or
   - (ii) in the case of adoption, the date on which, with a view to adoption, the employee first assumes or expects to first assume the care of the child.
 
-(3) An interim order made under subsection (1) of this section may be renewed by the Employment Relations Authority from time to time on the *ex parte* application of the employee in whose favour it was made if the Employment Relations Authority is satisfied that the employee is taking reasonable steps to use the procedures available to the employee under [sections 57 to 67](#DLM121041) of this Act.
+(3) An interim order made under subsection (1) may be renewed by the Employment Relations Authority from time to time on the *ex parte* application of the employee in whose favour it was made if the Employment Relations Authority is satisfied that the employee is taking reasonable steps to use the procedures available to the employee under [sections 57 to 67](#DLM121041).
 
 (4) An officer of the Employment Relations Authority shall send a copy of the interim order and of every decision renewing the interim order to the employer by registered letter.
 
 <details><summary>Amendment history</summary>
 
 - Section 55: substituted, on 15 May 1991, by section 5 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Section 55: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 55(1): amended, on 1 July 2002, by [section 14(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 55(1): amended, on 1 July 2002, by [section 14(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 55(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 55(3): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 55(4): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
 
@@ -1446,16 +1454,16 @@ Nothing in this Act shall affect any right of an employer to dismiss an employee
 
 (1) Where any employee alleges that the employee's employer—
 
-- (a) is not justified in stating, in the notice given to the employee under [section 36](#DLM120688) of this Act, that the employee is not entitled to take any period of parental leave or that the employee's position cannot be kept open; or
-- (b) has, in contravention of [section 49(1)](#DLM121020) of this Act, terminated the employee's employment or given the employee notice terminating the employee's employment; or
+- (a) is not justified in stating, in the notice given to the employee under [section 36](#DLM120688), that the employee is not entitled to take any period of parental leave or that the employee's position cannot be kept open; or
+- (b) has, in contravention of [section 49(1)](#DLM121020), terminated the employee's employment or given the employee notice terminating the employee's employment; or
 - (c) has taken other action, or has omitted to do something, that affects, to the employee's disadvantage, the employee's rights and benefits in respect of parental leave or a parental leave payment; or
-- (d) has exercised, without reasonable justification, the powers conferred on the employer by [section 14](#DLM120481) or [section 16](#DLM120484) of this Act,—
+- (d) has exercised, without reasonable justification, the powers conferred on the employer by [section 14](#DLM120481) or [section 16](#DLM120484),—
 
-that allegation shall be a parental leave complaint to which this section applies, and the employee may use, in respect of that parental leave complaint, the procedures provided in [sections 57 to 67](#DLM121041) of this Act.
+that allegation shall be a parental leave complaint to which this section applies, and the employee may use, in respect of that parental leave complaint, the procedures provided in [sections 57 to 67](#DLM121041).
 
 (2) A parental leave complaint to which this section applies shall not be made—
 
-- (a) after the expiration of 26 weeks from the date on which the subject-matter of the complaint arose; or
+- (a) after the expiration of 26 weeks from the date on which the subject matter of the complaint arose; or
 - (b) after the expiration of 26 weeks from—
   - (i) the expected date of delivery; or
   - (ii) in the case of adoption, the date on which the employee, with a view to adoption, first assumed the care of the child; or
@@ -1463,7 +1471,7 @@ that allegation shall be a parental leave complaint to which this section applie
 
 whichever is the later.
 
-(3) The procedures provided in [sections 57 to 67](#DLM121041) of this Act may be used before or after the making of an interim order under [section 55](#DLM121032) of this Act.
+(3) The procedures provided in [sections 57 to 67](#DLM121041) may be used before or after the making of an interim order under [section 55](#DLM121032).
 
 (4) A parental leave complaint to which this section applies is not a personal grievance within the meaning of [section 103](../2000/24-employment-relations-act-2000.md#DLM60322) of the Employment Relations Act 2000.
 
@@ -1471,8 +1479,8 @@ whichever is the later.
 
 <details><summary>Amendment history</summary>
 
-- Section 56(1): amended, on 1 July 2002, by [section 14(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 56(1)(c): substituted, on 1 July 2002, by [section 15](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134937) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 56(1): amended, on 1 July 2002, by [section 14(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134936) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 56(1)(c): substituted, on 1 July 2002, by [section 15](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134937) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 56(4): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -1481,7 +1489,7 @@ whichever is the later.
 
 #### 57 Procedures for settlement of parental leave complaints
 
-(1) The procedures for the settlement of a parental leave complaint shall be in accordance with this section and [sections 58 to 67](#DLM121042) of this Act.
+(1) The procedures for the settlement of a parental leave complaint shall be in accordance with this section and [sections 58 to 67](#DLM121042).
 
 (2) As soon as practicable after a parental leave complaint arises, the employee shall submit the complaint to the employee's immediate supervisor, affording the immediate supervisor an opportunity to remedy the cause of the complaint, the intent being that it is desirable, if the circumstances permit it, to settle the complaint rapidly and as near as possible to the point of origin.
 
@@ -1490,7 +1498,7 @@ whichever is the later.
 - (a) notify the branch secretary or secretary or a duly authorised representative of any union to which the employee belongs or could belong; or
 - (b) where the employee elects to act on his or her own behalf or to appoint an agent or barrister or solicitor to act on his or her behalf, forthwith take the matter up, or arrange for that agent, barrister, or solicitor, as the case may be, to take up the matter on his or her behalf, with the employer or the representative of the employer.
 
-(4) Where the person notified under subsection (3)(a) of this section considers that there is some substance in the parental leave complaint, that person shall forthwith take the matter up with the employer or the representative of the employer.
+(4) Where the person notified under subsection (3)(a) considers that there is some substance in the parental leave complaint, that person shall forthwith take the matter up with the employer or the representative of the employer.
 
 (5) If the matter is not disposed of in discussion with the employer or the representative of the employer, the complaint shall be reduced to writing in a statement setting out all the facts relied on. The statement shall establish the nature of the employee's complaint, and of the issues, for all subsequent consideration of the case.
 
@@ -1580,7 +1588,7 @@ Where any parental leave complaint comes before the Employment Relations Authori
 
 It shall be the duty of every party to a parental leave complaint—
 
-- (a) to promote the settlement of the complaint under the procedures provided in [sections 57 to 67](#DLM121041) of this Act; and
+- (a) to promote the settlement of the complaint under the procedures provided in [sections 57 to 67](#DLM121041); and
 - (b) to abstain from any action that might impede the effective functioning of the procedures.
 
 1980 No 162 s 41
@@ -1589,7 +1597,7 @@ It shall be the duty of every party to a parental leave complaint—
 
 #### 65 Remedies
 
-In the case of any alleged breach of any of the provisions of this Act, any decision made for the purposes of this Act may, if it includes a finding that any of the provisions of this Act have been breached by the employer, provide for any one or more of the following:
+In the case of any alleged breach of any of the provisions of this Act, any decision made for the purposes of this Act may, if it includes a finding that any of the provisions of this Act have been breached by the employer, provide for any 1 or more of the following:
 
 - (a) the reinstatement of the employee in the employee's former position or in a position not less advantageous to the employee:
 - (b) the reimbursement to the employee of a sum equal to the whole or any part of any wages lost by the employee:
@@ -1599,7 +1607,7 @@ In the case of any alleged breach of any of the provisions of this Act, any deci
 
 <details><summary>Amendment history</summary>
 
-- Section 65: amended, on 1 July 2002, by [section 16](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134938) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 65: amended, on 1 July 2002, by [section 16](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134938) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1639,23 +1647,23 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 - (b) doing something required by or under this Act or the alternative provision under which the leave is taken before or after the time when it is required to be done; or
 - (c) otherwise doing anything irregularly in matter of form.
 
-(3) An employee, employer, or self-employed person, or a person acting on behalf of an employee, employer, or self-employed person, may apply to the Employment Relations Authority or the Court for relief in respect of an irregularity.
+(3) An employee, employer, or self-employed person, or a person acting on behalf of an employee, employer, or self-employed person, may apply to the Employment Relations Authority or the court for relief in respect of an irregularity.
 
-(4) The Employment Relations Authority or the Court must grant relief to an employee in respect of a failure to comply with the notice requirements of this Act or of the alternative provision under which the leave is taken if satisfied that—
+(4) The Employment Relations Authority or the court must grant relief to an employee in respect of a failure to comply with the notice requirements of this Act or of the alternative provision under which the leave is taken if satisfied that—
 
 - (a) the employee's failure to comply with the notice requirements was in good faith; and
 - (b) the extent to which the employee did or did not comply with the notice requirements was reasonable in all of the circumstances of the case.
 
-(5) The Employment Relations Authority or the Court may grant relief in respect of any other irregularity if it thinks it is reasonable to do so, having regard to the nature of the irregularity, the good faith or otherwise of the parties, and any other matters it thinks proper.
+(5) The Employment Relations Authority or the court may grant relief in respect of any other irregularity if it thinks it is reasonable to do so, having regard to the nature of the irregularity, the good faith or otherwise of the parties, and any other matters it thinks proper.
 
-(6) The Employment Relations Authority or the Court may grant relief—
+(6) The Employment Relations Authority or the court may grant relief—
 
 - (a) by amending or waiving the irregularity, extending the time within which anything is to be or may be done, confirming the right of an employee or self-employed person to exercise rights in respect of parental leave or a parental leave payment (as applicable), or granting other relief as is reasonable:
-- (b) subject to terms, if any, that the Authority or the Court, in the circumstances of each case, thinks fit.
+- (b) subject to terms, if any, that the Authority or the court, in the circumstances of each case, thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 68: substituted, on 1 July 2002, by [section 17](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134939) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 68: substituted, on 1 July 2002, by [section 17](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134939) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 68(3): substituted, on 1 July 2006, by [section 18(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373252) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 68(6): substituted, on 1 July 2006, by [section 18(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373252) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -1677,17 +1685,17 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 
 #### 70 Enforcement of judgments
 
-(1) A certificate under the hand of the Registrar of the Court, specifying the amount payable under any order for the payment of money made under this Act by the Court, and the persons by whom and to whom it is payable, may be filed in any District Court, and, subject to subsection (2) of this section, shall then be enforceable in the same manner as a judgment given by a District Court in an action for the recovery of a debt.
+(1) A certificate under the hand of the Registrar of the court, specifying the amount payable under any order for the payment of money made under this Act by the court, and the persons by whom and to whom it is payable, may be filed in any District Court, and, subject to subsection (2), shall then be enforceable in the same manner as a judgment given by a District Court in an action for the recovery of a debt.
 
 (2) No proceedings shall be taken under the [Imprisonment for Debt Limitation Act 1908](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143557) against any person for failing or refusing to pay any penalty imposed on that person under this Act.
 
 1980 No 162 s 46
 
-### Role of labour inspectors in relation to employees
+### Role of Labour Inspectors in relation to employees
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Heading: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Heading: amended, on 1 July 2006, by [section 46](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373515) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -1709,10 +1717,10 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 
 <details><summary>Amendment history</summary>
 
-- Section 70A: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70A: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 70A heading: substituted, on 1 July 2006, by [section 19(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373253) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 70(1)(a): amended, on 1 December 2004, by [section 17](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316695) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 70(1)(b): amended, on 1 July 2006, by [section 19(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373253) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 70A(1)(a): amended, on 1 December 2004, by [section 17](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316695) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 70A(1)(b): amended, on 1 July 2006, by [section 19(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373253) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -1734,11 +1742,11 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 - (a) by giving it to the employer concerned; or
 - (b) if the employer does not accept the demand notice, by leaving it in the employer's presence and drawing the employer's attention to it.
 
-2000 No 24 [ss 224(1), (2)](../2000/24-employment-relations-act-2000.md#DLM61448)
+2000 No 24 [s 224(1), (2)](../2000/24-employment-relations-act-2000.md#DLM61448)
 
 <details><summary>Amendment history</summary>
 
-- Section 70B: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70B: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1755,11 +1763,11 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 - (a) if no objection is lodged before the close of the period specified in subsection (2); or
 - (b) if any objection lodged before the close of the period specified in subsection (2) is withdrawn (whether before or after the close of that period).
 
-2000 No 24 [s 225(1)-(3)](../2000/24-employment-relations-act-2000.md#DLM61450)
+2000 No 24 [s 225(1)–(3)](../2000/24-employment-relations-act-2000.md#DLM61450)
 
 <details><summary>Amendment history</summary>
 
-- Section 70C: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70C: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1777,7 +1785,7 @@ The consequences of a demand notice are that it—
 
 <details><summary>Amendment history</summary>
 
-- Section 70D: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70D: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1791,7 +1799,7 @@ The function of the Employment Relations Authority in respect of an objection is
 
 <details><summary>Amendment history</summary>
 
-- Section 70E: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70E: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1805,7 +1813,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 <details><summary>Amendment history</summary>
 
-- Section 70F: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 70F: inserted, on 1 July 2002, by [section 18](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134942) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -1854,7 +1862,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 Nothing in this Act shall limit the procedures by which State employees may enforce their conditions of employment and those procedures may be used, where appropriate, to enforce the rights conferred on State employees by this Act.
 
-1980, No 162, s 47
+1980 No 162 s 47
 
 <a id="DLM121500"></a>
 
@@ -1862,11 +1870,17 @@ Nothing in this Act shall limit the procedures by which State employees may enfo
 
 <details><summary>Amendment history</summary>
 
-- Part 7A: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Part 7A: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
 ### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
 
 <a id="DLM121503"></a>
 
@@ -1876,7 +1890,7 @@ The purpose of this Part is to entitle certain employees and self-employed perso
 
 <details><summary>Amendment history</summary>
 
-- Section 71A: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71A: substituted, on 1 July 2006, by [section 21](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373257) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -1886,7 +1900,7 @@ The purpose of this Part is to entitle certain employees and self-employed perso
 
 (1) [Section 71A](#DLM121503) and this section are preliminary provisions relating to the parental leave scheme.
 
-(2) [Sections 71C to 71CD](#DLM121514)are interpretation provisions for this Part.
+(2) [Sections 71C to 71CD](#DLM121514) are interpretation provisions for this Part.
 
 (3) [Sections 71D](#DLM121550) and [71DA](#DLM121555) confer entitlements to parental leave payments, primarily on female employees and self-employed persons respectively.
 
@@ -1904,7 +1918,7 @@ The purpose of this Part is to entitle certain employees and self-employed perso
 
 <details><summary>Amendment history</summary>
 
-- Section 71B: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71B: substituted, on 1 July 2006, by [section 21](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373257) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -1926,7 +1940,7 @@ In this Part, unless the context otherwise requires,—
 
 **eligible self-employed person** has the meaning given in [section 71CB](#DLM121542)
 
-**employee's average weekly earnings** means the total of the amounts in respect of all the employments from which the employee takes parental leave as an eligible employee and is determined as follows
+**employee's average weekly earnings** means the total of the amounts in respect of all the employments from which the employee takes parental leave as an eligible employee and is determined as follows:
 
 - (a) for an employee to whom—
   - (i) [section 7(b)(i)](#DLM120458), [8(1)(b)(i)](#DLM120461), [17(c)(i)](#DLM120487), or [18(1)(b)(i)](#DLM120494) applies, it means one fifty-second of the employee's gross earnings during the year ending with the expected date of delivery (or, in the case of adoption, the date on which the employee assumes the care of the child with a view to adoption); or
@@ -1939,26 +1953,26 @@ In this Part, unless the context otherwise requires,—
 
 **ordinary weekly pay** means the total of the amounts of ordinary weekly pay in respect of all the employments from which the employee takes parental leave as an eligible employee and is determined on the basis of [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003
 
-**parental leave**, in relation to an employee, includes non-statutory parental leave.
+**parental leave**, in relation to an employee, includes non-statutory parental leave
 
-**self-employed person's average weekly earnings** means the total of the net income in respect of all the work from which the self-employed person takes parental leave as an eligible self-employed person and is determined as follows
+**self-employed person's average weekly earnings** means the total of the net income in respect of all the work from which the self-employed person takes parental leave as an eligible self-employed person and is determined as follows:
 
 - (a) for a self-employed person who has been self-employed for at least an average of 10 hours a week over—
   - (i) the 12 months immediately preceding the expected date of delivery (or, in the case of adoption, the date on which the self-employed person assumes the care of the child with a view to adoption), it means one fifty-second of the self-employed person's net income during that period; or
   - (ii) the 6 months immediately preceding the expected date of delivery (or, in the case of adoption, the date on which the self-employed person assumes the care of the child with a view to adoption), it means one twenty-sixth of the self-employed person's net income during that period; but
-- (b) the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in [section 71CB(lA)](#DLM121542)
+- (b) the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in [section 71CB(1A)](#DLM121542).
 
 <details><summary>Amendment history</summary>
 
-- Section 71C: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71C: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71C **eligible employee**: substituted, on 1 July 2006, by [section 22(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **eligible self-employed person**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **employee's average weekly earnings**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C **net income**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C **net income**: amended (effective for 2008–09 income year and later income years, except when the context requires otherwise), on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 71C **ordinary weekly pay**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **parental leave**: substituted, on 1 July 2006, by [section 22(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71C **self-employed person's average weekly earnings**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). The reference to section 71CB(1A) in paragraph (b) of this definition is apparently in error as there is no subsection (1A) in section [71CB](#DLM121542).
-- Section 71C **net income**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71C **net income**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71C **self-employed person's average weekly earnings**: added, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -1998,7 +2012,7 @@ In this Part, unless the context otherwise requires,—
 
 (2) For the purposes of subsection (1) and [section 71E(3) and (4)](#DLM121559), a person is treated as being self-employed for an hour, despite not working as a self-employed person for that hour, if the person is—
 
-- (a) entitled to a payment of weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
+- (a) entitled to a payment of weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
 - (b) on parental leave before the expected date of delivery of the child; or
 - (c) unable to work because of any other circumstances that are considered by a Labour Inspector not to disrupt the normal pattern of the person's self-employment.
 
@@ -2007,6 +2021,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 71CB: inserted, on 1 July 2006, by [section 23](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373275) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71CB(2)(a): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -2045,6 +2060,12 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 ### Entitlement to parental leave payment
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
+
 <a id="DLM121550"></a>
 
 #### 71D Entitlement to parental leave payment for employees
@@ -2063,7 +2084,7 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 <details><summary>Amendment history</summary>
 
-- Section 71D: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71D: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71D heading: amended, on 1 July 2006, by [section 24(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373282) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71D(2): substituted, on 1 July 2006, by [section 24(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373282) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71D(3): repealed, on 1 July 2006, by [section 24(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373282) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2093,6 +2114,7 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 <details><summary>Amendment history</summary>
 
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Heading: amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
 </details>
@@ -2148,6 +2170,12 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 ### Restrictions on parental leave payments
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
+
 <a id="DLM121568"></a>
 
 #### 71F Subsequent parental leave payments
@@ -2164,7 +2192,7 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 <details><summary>Amendment history</summary>
 
-- Section 71F: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71F: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71F(1)(a): amended, on 1 July 2006, by [section 27(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373288) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71F(2): added, on 1 July 2006, by [section 27(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373288) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -2174,13 +2202,14 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 #### 71G Parental tax credit
 
-(1) The purpose of this section is to ensure that an employee or a self-employed person does not receive both a parental leave payment under this Part and a parental tax credit (within the meaning of the Income Tax Act 1994) in respect of the same child.
+(1) The purpose of this section is to ensure that an employee or a self-employed person does not receive both a parental leave payment under this Part and a parental tax credit (within the meaning of the Income Tax Act 2007) in respect of the same child.
 
 (2) An employee or self-employed person loses his or her entitlement to a parental leave payment under this Part if the employee or self-employed person, or his or her spouse or partner, or both of them, has received any payment of parental tax credit in respect of the child.
 
 <details><summary>Amendment history</summary>
 
-- Section 71G: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71G: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71G(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 - Section 71G(1): amended, on 1 July 2006, by [section 28(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373289) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71G(2): substituted, on 1 July 2006, by [section 28(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373289) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -2192,15 +2221,16 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 (1) If 2 spouses or partners assume the care of a child with a view to adoption by them both jointly,—
 
-- (a) the spouses or partners must jointly nominate which 1 of them is to be primarily entitled to the parental leave payment; and
+- (a) the spouses or partners must jointly nominate which one of them is to be primarily entitled to the parental leave payment; and
 - (b) only the nominated spouse or partner is the eligible employee for the purpose of [section 71CA(1)(b)](#DLM121539) or the eligible self-employed person for the purpose of [section 71CB(1)(b)](#DLM121542) (as the case may be).
 
 (2) However, subsection (1) does not limit [section 71E](#DLM121559) (transfers of entitlement).
 
 <details><summary>Amendment history</summary>
 
-- Section 71H: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71H: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71H(1): amended, on 26 April 2005, by [section 7](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336381) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 71H(1)(a): amended, on 26 April 2005, by [section 7](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336381) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 71H(1)(b): amended, on 1 July 2006, by [section 29](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373290) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71H(1)(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
@@ -2233,11 +2263,11 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 <details><summary>Amendment history</summary>
 
-- Section 71I: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71I: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71I(1): amended, on 1 July 2006, by [section 30(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71I(2)(a): amended, on 1 July 2006, by [section 30(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71I(2)(d): amended, on 1 July 2006, by [section 30(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71I(4): inserted, on 1 July 2006, by [section 30(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I(4): added, on 1 July 2006, by [section 30(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373291) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -2272,6 +2302,12 @@ To the extent that an employee or a self-employed person transfers all or part o
 
 ### Duration of parental leave payment
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
+
 <a id="DLM121593"></a>
 
 #### 71J Duration of parental leave payment
@@ -2283,12 +2319,10 @@ A parental leave payment is payable—
 
 <details><summary>Amendment history</summary>
 
-- Section 71J: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71J: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71J(a): amended, on 1 December 2005, by [section 32(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317214) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 71J(a): amended, on 1 December 2004, by [section 19(1)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316697) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 71J(b): amended, on 1 July 2006, by [section 32](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373295) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71J(b): amended, on 1 December 2005, by [section 32(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317214) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89.
-- Section 71J(b): amended, on 1 December 2004, by [section 19(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316697) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 71J(b): amended, on 1 December 2005, by [section 32(2)](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317214) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 
 </details>
 
@@ -2306,8 +2340,8 @@ A parental leave payment is payable—
 
 <details><summary>Amendment history</summary>
 
-- Section 71K: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71K(2): inserted, on 1 July 2006, by [section 33](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373296) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71K: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71K(2): added, on 1 July 2006, by [section 33](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373296) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -2335,10 +2369,9 @@ A parental leave payment is payable—
 
 <details><summary>Amendment history</summary>
 
-- Section 71L: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71L: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71L heading: amended, on 1 July 2006, by [section 34(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71L(1)(a): amended, on 1 December 2005, by [section 33](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317215) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 71L(1)(a): amended, on 1 December 2004, by [section 20](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316698) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 71L(3)(b): amended, on 1 July 2006, by [section 34(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71L(3)(b): amended, on 26 April 2005, by [section 8](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336382) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 71L(4): amended, on 1 July 2006, by [section 34(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373297) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2373,6 +2406,12 @@ A parental leave payment is payable—
 
 ### Amount of parental leave payment
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
+
 <a id="DLM121714"></a>
 
 #### 71M Amount of parental leave payment
@@ -2397,10 +2436,10 @@ A parental leave payment is payable—
 
 <details><summary>Amendment history</summary>
 
-- Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 July 2006, by [section 36(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1)(b)(i): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129)
+- Section 71M(1)(b)(i): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2421,7 +2460,7 @@ A parental leave payment is payable—
 
 <details><summary>Amendment history</summary>
 
-- Section 71N: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71N: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71N(1): amended, on 17 May 2006, by [section 37](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373501) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -2430,13 +2469,13 @@ A parental leave payment is payable—
 
 #### 71O Discretionary increases in payment amount by Order in Council
 
-(1) The Governor-General may, at any time, by Order in Council made on the recommendation of the Minister, increase the rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714) and section 71M(1A)(a) and section 71M(1A)(a).
+(1) The Governor-General may, at any time, by Order in Council made on the recommendation of the Minister, increase the rate of parental leave payment that applies under [section 71M(1)(a)](#DLM121714) and section 71M(1A)(a).
 
 (2) The Minister, in making the recommendation, may base his or her decision on any factors that he or she thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 71O: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71O: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71O(1): amended, on 1 July 2006, by [section 38](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373502) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -2467,23 +2506,30 @@ The minimum rate of parental leave payment that applies under [section 71M(1A)(b
 
 <details><summary>Amendment history</summary>
 
-- Section 71P: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71P: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
 ### Administration
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+</details>
+
 <a id="DLM121736"></a>
 
 #### 71Q Payments must come out of public money
 
-There must, from time to time, be paid out of the Crown Bank Account, from money appropriated by Parliament for the purpose, all money required to be expended in providing parental leave payments under, and making other payments in connection with, this Part.
+There must, from time to time, be paid out of a Crown Bank Account, from money appropriated by Parliament for the purpose, all money required to be expended in providing parental leave payments under, and making other payments in connection with, this Part.
 
 1964 No 136 [s 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 71Q: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71Q: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71Q: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -2495,11 +2541,12 @@ There must, from time to time, be paid out of the Crown Bank Account, from money
 
 (2) Every instalment of the payment must be paid into the New Zealand bank account specified by the applicant for the purpose unless the chief executive in any particular case otherwise determines.
 
-(3) For the purpose of the PAYE rules under the Income Tax Act 1994, a pay period, in respect of an instalment of the payment, is the period for which the payment is made.
+(3) For the purpose of the PAYE rules under the Income Tax Act 2007, a pay period, in respect of an instalment of the payment, is the period for which the payment is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 71R: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71R: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71R(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), pursuant to [section ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -2511,7 +2558,7 @@ The first payment of a parental leave payment includes an amount in respect of t
 
 <details><summary>Amendment history</summary>
 
-- Section 71S: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71S: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2523,7 +2570,7 @@ Every employer who receives a notice of an employee's wish to take parental leav
 
 <details><summary>Amendment history</summary>
 
-- Section 71T: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71T: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2546,7 +2593,7 @@ Every employer who receives a notice of an employee's wish to take parental leav
 
 <details><summary>Amendment history</summary>
 
-- Section 71U: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71U: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71U(1A): inserted, on 1 July 2006, by [section 40](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373505) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
@@ -2564,7 +2611,7 @@ Every employer who receives a notice of an employee's wish to take parental leav
 
 <details><summary>Amendment history</summary>
 
-- Section 71V: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71V: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2580,7 +2627,7 @@ Every employer who receives a notice of an employee's wish to take parental leav
 
 <details><summary>Amendment history</summary>
 
-- Section 71W: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71W: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71W(1A): inserted, on 1 July 2006, by [section 41(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373506) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71W(2): amended, on 1 July 2006, by [section 41(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373506) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
@@ -2606,7 +2653,7 @@ Every employer who receives a notice of an employee's wish to take parental leav
 
 <details><summary>Amendment history</summary>
 
-- Section 71X: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71X: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2623,7 +2670,7 @@ The department may not recover any payment or part of a payment under this Part 
 
 <details><summary>Amendment history</summary>
 
-- Section 71XY: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71Y: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2649,9 +2696,9 @@ The department may not recover any payment or part of a payment under this Part 
 
 <details><summary>Amendment history</summary>
 
-- Section 71Z: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71Z: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71Z(1)(b): amended, on 1 July 2006, by [section 42(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373507) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71Z(4): inserted, on 1 July 2006, by [section 42(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373507) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71Z(4): added, on 1 July 2006, by [section 42(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373507) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 </details>
 
@@ -2673,8 +2720,8 @@ The department may not recover any payment or part of a payment under this Part 
 
 <details><summary>Amendment history</summary>
 
-- Section 71ZA: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71ZA(3): amended, on  (2004 No 114)25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004.
+- Section 71ZA: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71ZA(3): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
 
@@ -2711,14 +2758,14 @@ The department may not recover any payment or part of a payment under this Part 
 
 (1) Any employment agreement may, in addressing the matter of holiday pay for an employee who takes any period of parental leave otherwise than in accordance with this Act, provide that the employee is entitled to holiday pay,—
 
-- (a) in respect of annual holidays, at the same rate as, or at a higher rate than, the rate referred to in [section 42(2)](#DLM120699):
+- (a) in respect of annual holidays, at the same rate as, or at a higher rate than, the rate referred to in [section 42(2)](#DLM120699).
 - (b) *\[Repealed\]*
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 1 July 2002, by [section 19(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134950) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 72: substituted, on 1 July 2002, by [section 19(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134950) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 72(1)(b): repealed, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 72(2): repealed, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 
@@ -2737,7 +2784,7 @@ The department may not recover any payment or part of a payment under this Part 
 
 - (a) absent on leave with pay for that hour; or
 - (b) on leave without pay (other than parental leave) with the employer's agreement for that hour; or
-- (c) entitled to a payment of weekly compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) for that hour; or
+- (c) entitled to a payment of weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) for that hour; or
 - (d) on volunteers leave (within the meaning of the [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765)) for that hour; or
 - (e) on maternity leave before the expected date of delivery of the child for that hour (except in a case to which [section 6](#DLM120450) refers); or
 - (f) absent because of any other circumstances that are considered by a Labour Inspector not to disrupt the normal pattern of the employee's employment.
@@ -2747,12 +2794,13 @@ The department may not recover any payment or part of a payment under this Part 
 - (a) in accordance with the terms of the employee's employment; or
 - (b) by reference to the employee's hours of work before any period of leave without pay began, in the case of a period of leave without pay that started longer than 12 months ago.
 
-(4) **week** means the employee's ordinary working week.
+(4) **Week** means the employee's ordinary working week.
 
 <details><summary>Amendment history</summary>
 
-- Section 72A: inserted, on 1 July 2002, by [section 20](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134952) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 72A: inserted, on 1 July 2002, by [section 20](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134952) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 72A(1): amended, on 1 December 2004, by [section 22](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317202) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 72A(2)(c): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 72A(2)(d): substituted, on 1 April 2004, by [section 15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 </details>
@@ -2845,7 +2893,7 @@ The department may not recover any payment or part of a payment under this Part 
 
 (6) A failure to comply with subsection (3) does not affect the validity of any regulation made under this Act.
 
-1980, No 162, s 48
+1980 No 162 s 48
 
 2011-01-01
 
@@ -2855,18 +2903,18 @@ Order deemed expired on close of 31 December 2010 unless confirmed during 2010.
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1)(aa): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ab): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(aa): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(ab): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(1)(aba): inserted, on 17 May 2006, by [section 45(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373514) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)(ac): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ad): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(ac): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(ad): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(1)(ada): inserted, on 17 May 2006, by [section 45(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373514) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)(ae): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(2): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(3): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(4): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(5): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(6): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(ae): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(2): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(3): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(4): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(5): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(6): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2880,53 +2928,47 @@ The Maternity Leave and Employment Protection Act 1980 is hereby repealed.
 
 #### 75 Consequential amendments
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 75(1): repealed, on 16 October 1989, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md) of the Labour Department Act Repeal Act 1989 (1989 No 82).
-- Section 75(2): repealed, on 16 October 1989, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md) of the Labour Department Act Repeal Act 1989 (1989 No 82).
-- Section 75(3): repealed, on 1 April 2004, by [section 91(1)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 75: repealed, on 1 April 2004, pursuant to [section 91(1)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM121793"></a>
 
 #### 76 Transitional provisions
 
-(1) Notwithstanding any provision to the contrary in this Act, nothing in [section 7](#DLM120458) or [section 17](#DLM120487) or [section 23](#DLM120639) of this Act shall entitle an employee to take any parental leave under this Act in respect of a child the expected date of delivery of whom is before the 1st day of January 1988.
+(1) Notwithstanding any provision to the contrary in this Act, nothing in [section 7](#DLM120458) or [section 17](#DLM120487) or [section 23](#DLM120639)  shall entitle an employee to take any parental leave under this Act in respect of a child the expected date of delivery of whom is before 1 January 1988.
 
-(2) Notwithstanding any provision to the contrary in this Act, nothing in [section 8](#DLM120461) or [section 18](#DLM120494) or [section 24](#DLM120642) of this Act shall entitle an employee to take any parental leave under this Act in respect of a child of whom the employee assumed care before the 1st day of January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly.
+(2) Notwithstanding any provision to the contrary in this Act, nothing in [section 8](#DLM120461) or [section 18](#DLM120494) or [section 24](#DLM120642) shall entitle an employee to take any parental leave under this Act in respect of a child of whom the employee assumed care before 1 January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly.
 
 <a id="DLM121794"></a>
 
 #### 77 Savings provisions
 
-(1) Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789) of this Act a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
+(1) Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789) a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
 
-- (a) the expected date of delivery of whom is on or after the 1st day of October 1987 but before the 1st day of January 1988; or
-- (b) of whom the employee assumes care on or after the 1st day of October 1987 but before the 1st day of January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly,—
+- (a) the expected date of delivery of whom is on or after 1 October 1987 but before 1 January 1988; or
+- (b) of whom the employee assumes care on or after 1 October 1987 but before 1 January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly,—
 
 and the female employee shall be entitled to the same rights and benefits as the rights and benefits to which the female employee would have been entitled if the maternity leave had been taken before the repeal of the Maternity Leave and Employment Protection Act 1980.
 
-(2) The repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789) of this Act shall not affect, reduce, or extinguish—
+(2) The repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789) shall not affect, reduce, or extinguish—
 
 - (a) any rights or entitlements conferred, or any obligations imposed, by that Act on a female employee who—
-  - (i) is on maternity leave under that Act on the 1st day of October 1987; or
-  - (ii) is absent on the 1st day of October 1987 during a period of preference in obtaining employment in the employment of that employee's employer following any period of maternity leave taken under that Act; or
-  - (iii) commences, after the 1st day of October 1987, maternity leave under that Act in accordance with subsection (1) of this section:
-- (b) any obligations imposed, or any rights conferred, by that Act on an employer of a female employee referred to in paragraph (a) of this subsection.
+  - (i) is on maternity leave under that Act on 1 October 1987; or
+  - (ii) is absent on 1 October 1987 during a period of preference in obtaining employment in the employment of that employee's employer following any period of maternity leave taken under that Act; or
+  - (iii) commences, after 1 October 1987, maternity leave under that Act in accordance with subsection (1):
+- (b) any obligations imposed, or any rights conferred, by that Act on an employer of a female employee referred to in paragraph (a).
 
 (3) All matters and proceedings—
 
 - (a) commenced before the repeal of the Maternity Leave and Employment Protection Act 1980:
 - (b) commenced after the repeal of the Maternity Leave and Employment Protection Act 1980 in relation to—
-  - (i) the rights, entitlements, or obligations of any female employee to whom subsection (2)(a) of this section relates; or
-  - (ii) the obligations or rights of any employer to whom subsection (2)(b) of this section relates,—
+  - (i) the rights, entitlements, or obligations of any female employee to whom subsection (2)(a) relates; or
+  - (ii) the obligations or rights of any employer to whom subsection (2)(b) relates,—
 
 may be continued and determined in accordance with the provisions of the Maternity Leave and Employment Protection Act 1980.
 
@@ -2958,7 +3000,7 @@ If by or under any Act, whether passed before or after the date of the commencem
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 2: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Schedule clause 2: amended, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
 
@@ -2996,18 +3038,275 @@ If (whether before or after the commencement of this Act) an employee of an empl
 
 #### 6
 
-For the purposes of [clause 5](#DLM122201) of this Schedule, any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression **associated employer** shall be construed accordingly.
+For the purposes of [clause 5](#DLM122201), any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression **associated employer** shall be construed accordingly.
+
+**Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002**
+
+2002-03-30
+
+see section 2
+
+<a id="DLM3890211"></a>
+
+#### 1 Title
+
+(1) This Act is the [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349).
+
+(2) In this Act, the Parental Leave and Employment Protection Act 1987 is called “the principal Act”.
+
+<a id="DLM3890212"></a>
+
+#### 2 Commencement
+
+(1) Section 5 comes into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on 1 July 2002.
+
+<a id="DLM3890213"></a>
+
+#### 3 Application
+
+(1) This Act applies to an employee who takes parental leave from his or her employment in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 July 2002; or
+- (b) the child is born on or after 1 July 2002; or
+- (c) in the case of an adoption, the date on which the employee, with a view to adoption, first assumes the care of the child is on or after 1 July 2002.
+
+(2) An employee to whom this Act applies may, before 1 July 2002,—
+
+- (a) give notice of a wish to take parental leave, in which case the employee may begin his or her parental leave before 1 July 2002 as if this Act were already in force; and
+- (b) apply for a parental leave payment under Part 7A, in which case section 71S applies to the first payment of parental leave payment after 1 July 2002.
+
+(3) However, no person is obliged to comply with any obligation connected with the paid parental leave scheme under Part 7A until 1 July 2002.
+
+**Parental Leave and Employment Protection Amendment Act 2004**
+
+2004-11-08
+
+see section 2
+
+<a id="DLM3857865"></a>
+
+#### 1 Title
+
+(1) This Act is the [Parental Leave and Employment Protection Amendment Act 2004](#DLM120103).
+
+(2) In this Act, the Parental Leave and Employment Protection Act 1987 is called “the principal Act”.
+
+<a id="DLM3857868"></a>
+
+#### 2 Commencement
+
+(1) Sections 4, 8, 23, and 26 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) Part 2 (except for section 26) and Schedule 2 come into force on 1 December 2005.
+
+(3) The rest of this Act comes into force on 1 December 2004.
+
+## Part 1 Amendments that come into force on 1 December 2004
+
+<a id="DLM3857876"></a>
+
+#### 3 Purpose of this Part
+
+The purpose of this Part is—
+
+- (a) to clarify that the employment of a teacher in more than 1 State or integrated school (whether at the same time or consecutively) is 1 employment under the principal Act; and
+- (b) to provide that the employment of certain medical practitioners by more than 1 district health board is 1 employment under the principal Act; and
+- (c) to provide, for the period from 1 December 2004 to 30 November 2005, an entitlement to 13 weeks of maternity leave and parental leave payments for employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; however these employees are not entitled to extended leave; and
+- (d) to provide an entitlement to 1 week of unpaid partner's/paternity leave for employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; however these employees are not entitled to extended leave; and
+- (e) to allow extended partner's/paternity leave for the period of parental leave payments for certain employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; and
+- (f) to increase, for the period from 1 December 2004 to 30 November 2005, the duration of parental leave payments from 12 to 13 weeks.
+
+<a id="DLM3857877"></a>
+
+#### 4 Application of this Part
+
+(1) This Part applies to an employee who takes parental leave from his or her employment in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 December 2004; or
+- (b) the child is born on or after 1 December 2004; or
+- (c) in the case of adoption, the date on which the employee or the employee's spouse or partner, with a view to adoption, assumes the care of the child, is on or after 1 December 2004.
+
+(2) An employee to whom this Part applies may, before 1 December 2004,—
+
+- (a) give notice of a wish to take parental leave (under section 23 if applicable) in which case the employee may begin his or her parental leave before 1 December 2004 as if this Part were already in force; and
+- (b) take special leave in accordance with section 15 of the principal Act; and
+- (c) apply for a parental leave payment under Part 7A of the principal Act as if this Part were already in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(c): amended, on 26 April 2005, by [section 9(1)](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336384) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+
+</details>
+
+<a id="DLM3894000"></a>
+
+#### 23 Giving of notice: transitional provision
+
+(1) This section applies to an employee who is entitled to parental leave as a result of the commencement of this Part and who is unable to give the notice required under—
+
+- (a) section 31(1) of the principal Act because there is less than 3 months between the commencement of this Part and the expected date of delivery; or
+- (b) section 33(a) or (b) of the principal Act within 14 days of receiving the relevant notice or of the relevant order being made, because the notice was received or the order was made before the commencement of this Part.
+
+(2) An employee to whom this section applies:
+
+- (a) is not required to give notice under section 31 or section 33 within the time periods referred to in those sections, but must give the notice as soon as practicable:
+- (b) may give notice under section 31 or 33 (as applicable) before the commencement of this Part as if this Part were already in force.
+
+## Part 2 Amendments that come into force on 1 December 2005
+
+<a id="DLM3857883"></a>
+
+#### 25 Purpose of this Part
+
+The purpose of this Part is to increase, from 1 December 2005,—
+
+- (a) the duration of maternity leave from 13 to 14 weeks for employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; however, these employees are not entitled to extended leave; and
+- (b) the duration of parental leave payments from 13 to 14 weeks.
+
+<a id="DLM3857884"></a>
+
+#### 26 Application of this Part
+
+(1) This Part applies to an employee who takes parental leave from his or her employment in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 December 2005; or
+- (b) the child is born on or after 1 December 2005; or
+- (c) in the case of adoption, the date on which the employee, or the employee's spouse or partner, with a view to adoption, assumes the care of the child is on or after 1 December 2005.
+
+(2) An employee to whom this Part applies may, before 1 December 2005,—
+
+- (a) give notice of a wish to take parental leave (under section 23 if applicable) in which case the employee may begin his or her parental leave before 1 December 2005 as if this Part were already in force; and
+- (b) apply for a parental leave payment under Part 7A of the principal Act as if this Part were already in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(c): amended, on 26 April 2005, by [section 9(2)](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336384) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+
+</details>
+
+**Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006**
+
+2006-05-16
+
+see section 2
+
+<a id="DLM3890200"></a>
+
+#### 1 Title
+
+This Act is the [Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349).
+
+<a id="DLM3890201"></a>
+
+#### 2 Commencement
+
+(1) Sections 3, 5, 37, and 45 come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) The rest of this Act comes into force on 1 July 2006.
+
+<a id="DLM3890206"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM3890207"></a>
+
+#### 4 Purpose
+
+(1) The main purpose of this Act is to entitle certain self-employed persons to parental leave payments and provide for the administration of those payments.
+
+(2) This Act also makes other amendments including—
+
+- (a) reducing, from 12 months to 6 months, the minimum period before an employee is entitled to a subsequent period of parental leave and a parental leave payment; and
+- (b) adding a power for the department to accept an application for parental leave payments despite an irregularity in the application; and
+- (c) allowing a right of review by the Employment Relations Authority in respect of entitlement to a parental leave payment.
+
+<a id="DLM3890208"></a>
+
+#### 5 Application of this Act
+
+(1) This Act applies to an employee or a self-employed person who takes parental leave in respect of a child if—
+
+- (a) the expected date of delivery of the child is on or after 1 July 2006; or
+- (b) the child is born on or after 1 July 2006; or
+- (c) in the case of adoption, the date on which the person or the person's spouse or partner, with a view to adoption, assumes the care of the child is on or after 1 July 2006.
+
+(2) An employee or a self-employed person to whom this Act applies may, before 1 July 2006, apply for a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987 or apply to have an entitlement to a payment transferred to him or her, as if this Act were already in force.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Parental Leave and Employment Protection Act 1987. It incorporates all the amendments to the Act as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Parental Leave and Employment Protection Act 1987. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-amendment-act-2010.md#DLM3172356)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
+
+Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+[Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373221) (2006 No 20)
+
+[Parental Leave and Employment Protection Amendment Act 2005](../2005/18-parental-leave-and-employment-protection-amendment-act-2005.md#DLM336367) (2005 No 18)
+
+State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
+
+[Parental Leave and Employment Protection Amendment Act 2004](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316658) (2004 No 89)
+
+Volunteers Employment Protection Amendment Act 2004 (2004 No 12): [section 15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793)
+
+Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+[Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349) (2002 No 7)
+
+Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
+
+Labour Department Act Repeal Act 1989 (1989 No 82): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/82-labour-department-act-repeal-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
