@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 April 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -766,7 +766,7 @@ The holder of a driving instructor endorsement must—
 - (f) when the motor vehicle is being operated to escort a lawfully detained person to or from a Police station, court, or prison by—
   - (i) a constable; or
   - (ii) a security officer employed by the Department of Corrections; or
-  - (iii) a security guard under contract to the Department of Corrections; or
+  - (iii) a personal guard under contract to the Department of Corrections; or
 - (g) when the only person or persons being carried in the vehicle, in addition to the driver, is or are present—
   - (i) to service or test the vehicle; or
   - (ii) to instruct or test the driver; or
@@ -775,7 +775,7 @@ The holder of a driving instructor endorsement must—
 
 (3) In subclause (2)(f),—
 
-**security guard** has the meaning given to it in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) of the Private Investigators and Security Guards Act 1974
+**personal guard** has the meaning given to it in [section 10](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594507) of the Private Security Personnel and Private Investigators Act 2010
 
 **security officer** means a person appointed or engaged under [section 17](../../../act/public/2004/50-corrections-act-2004.md#DLM295415) of the Corrections Act 2004.
 
@@ -784,9 +784,12 @@ The holder of a driving instructor endorsement must—
 - Clause 26(1)(b): revoked, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 26(2)(f): substituted, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(2)(f)(i): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 26(2)(f)(iii): amended, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Clause 26(2)(g): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(2)(h): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(3): added, on 1 June 2006, by [clause 12(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 26(3) **personal guard**: inserted, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Clause 26(3) **security guard**: revoked, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Clause 26(3) **security officer**: substituted, on 16 June 2008, by [clause 9](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317912) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
 
 </details>
@@ -3730,7 +3733,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3770,6 +3773,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 [Land Transport (Driver Licensing) Amendment Rule 2010](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740170) (SR 2010/51)
 
