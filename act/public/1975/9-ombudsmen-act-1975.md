@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2011
+**Version as at:** 1 April 2011
 
 **Assent:** 26 June 1975
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1962
 
@@ -1265,6 +1265,8 @@ The Police
 
 Privacy Commissioner
 
+Private Security Personnel Licensing Authority
+
 Public Trust
 
 Quotable Value Limited
@@ -1325,6 +1327,7 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 - Schedule 1 Part 2: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 2: amended, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 - Schedule 1 Part 2: amended, on 9 November 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
@@ -1920,7 +1923,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 29 March 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1943,6 +1946,8 @@ Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/1
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md)
 
 Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 [Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) (SR 2010/246)
 
