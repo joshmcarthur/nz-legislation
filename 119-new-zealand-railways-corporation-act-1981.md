@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2010-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2010
+**Version as at:** 1 April 2011
 
 **Assent:** 23 October 1981
 
@@ -42,6 +42,8 @@ An Act to establish a corporation to maintain, operate, and develop the services
 **authorised representative**, in relation to any service organisation, means a person authorised in accordance with the rules of the service organisation, or by its committee of management, to act on its behalf
 
 **charges** includes rates and fares
+
+**common marine and coastal area** has the same meaning as in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **conditions of employment**—
 
@@ -90,7 +92,7 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 **railway** includes—
 
-- (a) all land belonging to the Crown, or forming part of any public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), upon which any Corporation railway is constructed, or which is or is reputed to be held or used in connection with or for the purposes of the Corporation, and all land which is under the control of the Corporation or which is held by the Corporation or under lease, licence, or otherwise for the purposes of the Corporation; and
+- (a) all land belonging to the Crown, or forming part of any public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or forming part of the common marine and coastal area, upon which any Corporation railway is constructed, or which is or is reputed to be held or used in connection with or for the purposes of the Corporation, and all land which is under the control of the Corporation or which is held by the Corporation or under lease, licence, or otherwise for the purposes of the Corporation; and
 - (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or movable property of every description or kind belonging to the Corporation and situate on any such land or held or used, or reputed to be held or used, in connection with or for the purposes of the Corporation:
 
 **railway line** means any set of rails; and includes the area within 3 metres of a line drawn midway between those rails
@@ -107,6 +109,7 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 - Section 2(1) **apprentice**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **authorised representative**: inserted, on 1 July 1985, by section 2(1) of the New Zealand Railways Corporation Act 1985 (1985 No 105).
+- Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **conditions of employment**: inserted, on 1 July 1985, by section 2(2) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 - Section 2(1) **Crown transferee company**: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -115,6 +118,7 @@ An Act to establish a corporation to maintain, operate, and develop the services
 - Section 2(1) **Minister**: substituted, on 6 August 2010, by [section 4](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925007) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 2(1) **officer**: repealed, on 10 November 1987, by section 20(3)(a) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 - Section 2(1) **promotion**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 2(1) **railway** paragraph (a): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **railway operator**: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **service organisation**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **service organisation membership clause**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
@@ -598,6 +602,7 @@ Subject to this Act, the Corporation may from time to time for the purposes of c
 
   provided also that no land shall be disposed of by way of sale, conveyance, transfer, or assignment without the prior written consent of the Minister, who shall have due regard to the future development of the railways:
 
+- (ab) occupy, use, or manage any railway that is located in the common marine and coastal area:
 - (b) purchase, take on lease, be granted, accept, or otherwise acquire any property, either by agreement or subject to [section 30](#DLM57654), compulsorily, whether by or on behalf of the Crown, or on its own behalf and to acquire in its own name without further payment any property vested in or held or occupied by the Crown for railway purposes:
 - (c) hold, furnish, equip, develop, improve, alter, extend, repair, and maintain any property:
 - (d) subdivide any land, whether by or on behalf of the Crown or on its own behalf and plan, design, construct, and provide buildings, facilities, amenities, works, and services on any land:
@@ -606,6 +611,12 @@ Subject to this Act, the Corporation may from time to time for the purposes of c
 - (g) except as otherwise provided in this or any other Act, sell, exchange, convey, transfer, assign, lease, dispose of, turn to account, or otherwise deal with any property:
 - (h) mortgage or otherwise charge any property held in its own name:
 - (i) except as otherwise provided in this or any other Act, generally exercise any rights or undertake any liabilities in respect of any property that could be carried on, exercised, or undertaken by any individual owning such property.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(ab): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM57643"></a>
 
@@ -2055,13 +2066,19 @@ that person commits an offence and shall, in respect of each offence, be liable 
 
 #### 117 Certificate by Corporation to be evidence of certain facts
 
-(1) A certificate under the seal of the Corporation that any specified land belonging to either Her Majesty or to the Corporation or forming part of a public reserve, or any specified fixed or movable property belonging to the Corporation, is in fact included as portion of a railway or of any service for the carriage of passengers or goods lawfully carried on by the Corporation, or that any railway is in fact open for traffic, shall for all purposes be sufficient evidence of the fact.
+(1) A certificate under the seal of the Corporation that any specified land belonging to either Her Majesty or to the Corporation or forming part of a public reserve or of the common marine and coastal area, or any specified fixed or movable property belonging to the Corporation, is in fact included as portion of a railway or of any service for the carriage of passengers or goods lawfully carried on by the Corporation, or that any railway is in fact open for traffic, shall for all purposes be sufficient evidence of the fact.
 
 (2) The land or property to which any such certificate relates may be specified therein by words of general or particular description, as the Corporation thinks fit.
 
 (3) A certificate under the seal of the Corporation, specifying the distance between any 2 points on a railway in accordance with the Corporation record, shall be conclusive evidence of the fact.
 
 1949 No 40 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
 
 <a id="DLM58269"></a>
 
@@ -2413,7 +2430,7 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is an eprint of the New Zealand Railways Corporation Act 1981. The eprint incorporates all the amendments to the Act as at 6 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the New Zealand Railways Corporation Act 1981. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -2422,6 +2439,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 [New Zealand Railways Corporation Amendment Act 2010](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925003) (2010 No 100)
 
