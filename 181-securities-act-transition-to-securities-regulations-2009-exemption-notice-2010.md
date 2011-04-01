@@ -10,15 +10,21 @@ gazetted: "2010-07-01"
 
 # Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/181/en/2010-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/181/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2010
+**Version as at:** 1 April 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010: expired, on 1 April 2011, by [clause 3](#DLM3061106).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -168,7 +174,7 @@ Date of notification in *Gazette*: 30 June 2010.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 17 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010. The reprint incorporates all the amendments to the notice as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -210,3 +216,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010 Amendment Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) (SR 2010/473)
+
+Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010 (SR 2010/181): [clause 3](#DLM3061106)
