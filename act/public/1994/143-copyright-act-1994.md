@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 19 April 2011
 
 **Assent:** 15 December 1994
 
@@ -2112,7 +2112,15 @@ Copyright, Designs and Patents Act 1988 s 62 (UK)
 
 (3) Where a patent that has ceased to have effect is restored by an order made under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, nothing done pursuant to subsection (1) in the period beginning with the day on which the patent ceased to have effect and ending with the close of the day on which the order is made shall constitute an infringement of copyright in any literary or artistic work or copy of the work forming part of the patent specification.
 
+(4) If the registered protection in New Zealand of a design that has ceased to have effect is restored by an order made under [section 41A](../1953/65-designs-act-1953.md#DLM3691405) of the Designs Act 1953, nothing done under subsection (1) in the period beginning with the day on which the protection ceased to have effect and ending with the close of the day on which the order is made constitutes an infringement of copyright in any literary or artistic work or copy of the work forming part of the design.
+
 1962 No 33 s 20A; 1985 No 134 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 74(4): added, on 19 April 2011, by [section 8](../2010/15-designs-amendment-act-2010.md#DLM2852861) of the Designs Amendment Act 2010 (2010 No 15).
+
+</details>
 
 <a id="DLM346217"></a>
 
@@ -7380,7 +7388,7 @@ Date of notification in *Gazette*: 23 October 2008.
 
 ### 1 General
 
-This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright Act 1994. The reprint incorporates all the amendments to the Act as at 19 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7422,6 +7430,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Copyright Amendment Act 2010](../2010/55-copyright-amendment-act-2010.md#DLM3040900) (2010 No 55)
+
+Designs Amendment Act 2010 (2010 No 15): [section 8](../2010/15-designs-amendment-act-2010.md#DLM2852861)
 
 [Copyright (New Technologies) Amendment Act 2008 Commencement Amendment Order (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/51-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-no-2.md#DLM1915300) (SR 2009/51)
 
