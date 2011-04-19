@@ -10,9 +10,9 @@ gazetted: "2010-09-16"
 
 # Canterbury Earthquake (Local Government Act 2002) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/317/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/317/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 19 April 2011
 
 Anand Satyanand, Governor-General
 
@@ -51,11 +51,17 @@ This order is deemed to have come into force on 4 September 2010.
 
 #### 3 Expiry
 
-This order expires on the close of 30 June 2011.
+This order expires on the close of 31 December 2011.
 
-2011-07-01
+2012-01-01
 
 [Canterbury Earthquake (Local Government Act 2002) Order 2010](#DLM3240817)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 19 April 2011, by [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 (2011 No 12).
+
+</details>
 
 <a id="DLM3240824"></a>
 
@@ -90,7 +96,7 @@ Date of notification in *Gazette*: 16 September 2010.
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake (Local Government Act 2002) Order 2010. The reprint incorporates all the amendments to the order as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake (Local Government Act 2002) Order 2010. The reprint incorporates all the amendments to the order as at 19 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -130,5 +136,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Canterbury Earthquake Recovery Act 2011 (2011 No 12): [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 Local Government Act 2002 Amendment Act 2010: [section 50](../../../act/public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
