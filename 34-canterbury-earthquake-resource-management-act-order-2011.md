@@ -10,9 +10,9 @@ gazetted: "2011-03-10"
 
 # Canterbury Earthquake (Resource Management Act) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/34/en/2011-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/34/en/2011-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2011
+**Version as at:** 19 April 2011
 
 Anand Satyanand, Governor-General
 
@@ -51,11 +51,17 @@ This order comes into force on 15 March 2011.
 
 #### 3 Expiry
 
-This order expires on the close of 31 March 2012.
+This order expires on the expiry of the Canterbury Earthquake Recovery Act 2011.
 
-2012-04-01
+2016-04-20
 
 [Canterbury Earthquake (Resource Management Act) Order 2011](#DLM3588900)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 19 April 2011, by [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 (2011 No 12).
+
+</details>
 
 <a id="DLM3588907"></a>
 
@@ -191,7 +197,7 @@ Date of notification in *Gazette*: 10 March 2011.
 
 ### 1 General
 
-This is a reprint of the Canterbury Earthquake (Resource Management Act) Order 2011. The reprint incorporates all the amendments to the order as at 18 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Canterbury Earthquake (Resource Management Act) Order 2011. The reprint incorporates all the amendments to the order as at 19 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -231,5 +237,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Canterbury Earthquake Recovery Act 2011 (2011 No 12): [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 [Canterbury Earthquake (Resource Management Act) Amendment Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/47-canterbury-earthquake-resource-management-act-amendment-order-no-2-2011.md) (SR 2011/47)
