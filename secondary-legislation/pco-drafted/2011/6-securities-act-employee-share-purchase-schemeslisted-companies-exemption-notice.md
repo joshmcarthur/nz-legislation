@@ -10,9 +10,9 @@ gazetted: "2011-02-24"
 
 # Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/6/en/2011-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/6-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/6/en/2011-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2011
+**Version as at:** 22 April 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -175,13 +175,14 @@ The [Securities Act (Employee Share Purchase Schemes—Listed Companies) Exempti
 (4) However, subclauses (2) and (3)—
 
 - (a) cease to apply to a prospectus on an amendment being made to the prospectus for the purpose of preventing it from being false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances; and
-- (b) cease to apply to a prospectus if an investment statement relating to the specified equity securities is distributed by, or on behalf of, the listed company after 30 June 2011 that does not comply with [clause 9](#DLM3560534); and
+- (b) cease to apply to a prospectus if an investment statement relating to the specified equity securities is distributed by, or on behalf of, the listed company after 31 October 2011 that does not comply with [clause 9](#DLM3560534); and
 - (c) apply after 31 October 2011 to a prospectus only if the prospectus is amended so that it contains the statement and description referred to in [clause 9](#DLM3560534).
 
 <details><summary>Amendment history</summary>
 
 - Clause 14(2): amended, on 25 March 2011, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md) of the Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011 (SR 2011/58).
 - Clause 14(3): amended, on 25 March 2011, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md) of the Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011 (SR 2011/58).
+- Clause 14(4)(b): amended, on 22 April 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/107-securities-act-employee-share-purchase-schemeslisted-companies-exemption.md) of the Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Amendment Notice 2011 (SR 2011/107).
 - Clause 14(4)(c): amended, on 25 March 2011, by [clause 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md) of the Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011 (SR 2011/58).
 
 </details>
@@ -200,7 +201,8 @@ J Diplock,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md)
+- Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Amendment Notice 2011
+- Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011
 
 This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 30 September 2012. It replaces the [Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Notice 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/12-securities-act-employee-share-purchase-schemeslisted-companies-exemption-notice.md) (the **2006 notice**).
 
@@ -219,13 +221,14 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md)
+- Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Amendment Notice 2011
+- Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 25 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Notice 2011. The reprint incorporates all the amendments to the notice as at 22 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -265,5 +268,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Employee Share Purchase Schemes—Listed Companies) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/107-securities-act-employee-share-purchase-schemeslisted-companies-exemption.md) (SR 2011/107)
 
 Securities Act (Employee Share Purchase Schemes—Unlisted Companies) Exemption Notice 2011 (SR 2011/58): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/58-securities-act-employee-share-purchase-schemesunlisted-companies-exemption.md)
