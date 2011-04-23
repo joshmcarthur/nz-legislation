@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2011-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2011-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2011
+**Version as at:** 23 April 2011
 
 **Assent:** 14 December 2000
 
@@ -376,7 +376,7 @@ This Act binds the Crown.
 - (b) appoint any person to be a member or chairperson of the committee; and
 - (c) terminate the committee or the appointment of a member or chairperson of the committee.
 
-(2) Every committee established under this section (other than the committees referred to in [sections 13 to 18](#DLM80495)) has the functions that the Minister determines by written notice to the committee.
+(2) Every committee established under this section (other than the committees referred to in [sections 13 to 16](#DLM80495)) has the functions that the Minister determines by written notice to the committee.
 
 (3) Every committee established under this section—
 
@@ -385,7 +385,14 @@ This Act binds the Crown.
 
 (4) Each member of a committee established under this section is appointed on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
-(5) Nothing in this section or in [sections 13 to 18](#DLM80495) limits any powers that the Minister has under any other enactment or rule of law.
+(5) Nothing in this section or in [sections 13 to 16](#DLM80495) limits any powers that the Minister has under any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 23 April 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 11(5): amended, on 23 April 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
 
 <a id="DLM80494"></a>
 
@@ -494,51 +501,25 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 #### 17 National health epidemiology and quality assurance advisory committee
 
-(1) The Minister must appoint a committee established under [section 11](#DLM80493) to advise the Minister on any health epidemiology and quality assurance matters.
+<details><summary>Amendment history</summary>
 
-(2) The advice given by the committee to the Minister under subsection (1) is to be formulated after consultation by the committee with DHBs and other persons involved in the provision of services and any other persons that the committee considers appropriate.
+- Section 17: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the  New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
-(3) The advice from the committee to the Minister may deal with any health epidemiology and quality assurance matter, but must specifically deal with morbidity and mortality issues concerning the following sectors:
+</details>
 
-- (a) perinatal:
-- (b) infant:
-- (c) child and adolescent.
-
-(4) The Minister may, by written notice to the committee from time to time, direct the committee to provide advice to the Minister on the matter specified in that notice.
-
-(5) The committee, in providing advice to the Minister, must ensure, to the maximum extent practicable, that there is national co-ordination in the reporting of relevant health epidemiology and quality assurance matters and that there is a capacity to improve health outcomes through quality assurance programmes directed to clinical providers.
-
-(6) In carrying out its functions under subsection (1), the committee must consider all reports from any mortality review committees established under [section 18](#DLM80800), and provide advice to the Minister as to appropriate quality assurance programmes to institute, and to respond to those and other relevant reports.
-
-(7) The committee must, at least once each year, deliver to the Minister a report setting out its advice on the matters referred to in subsections (1) to (6).
-
-(8) As soon as practicable after giving notice or receiving a report under this section, the Minister must present a copy of that notice or report to the House of Representatives.
+*\[Repealed\]*
 
 <a id="DLM80800"></a>
 
 #### 18 Mortality review committees
 
-(1) The Minister may appoint 1 or more committees established under [section 11](#DLM80493) to carry out any of the following functions that the Minister specifies by notice to the committee:
+<details><summary>Amendment history</summary>
 
-- (a) to review and report to the Minister or 1 or more other specified committees on specified classes of deaths of persons, or deaths of persons of specified classes, with a view to reducing the numbers of deaths of those classes or persons, and to continuous quality improvement through the promotion of ongoing quality assurance programmes:
-- (b) to advise on any other matters related to mortality that the Minister specifies in the notice.
+- Section 18: repealed, on 23 April 2011, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the  New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
-(2) A committee appointed under subsection (1) must develop strategic plans and methodologies that—
+</details>
 
-- (a) are designed to reduce morbidity and mortality; and
-- (b) are relevant to the committee's functions.
-
-(3) A committee appointed under subsection (1) must, at least annually, provide the Minister with a report on its progress in carrying out its functions; and the Ministry of Health must include each such report in the Ministry's next annual report.
-
-(4) As soon as practicable after appointing a committee under subsection (1), or receiving a report or advice from such a committee, the Minister must present to the House of Representatives a copy of the appointment, report, or advice.
-
-(5) The provisions of [Schedule 5](#DLM82811) apply in relation to a committee appointed under subsection (1).
-
-(6) Every person who fails, without reasonable excuse, to comply with a requirement imposed under [Schedule 5](#DLM82811) by the chairperson of a committee appointed under subsection (1) commits an offence and is liable to a fine not exceeding $10,000.
-
-(7) Every person who discloses information contrary to [Schedule 5](#DLM82811) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
-
-(8) Any member of a registered occupational profession who commits an offence under subsection (6) or subsection (7) is liable to any disciplinary proceedings of that profession in respect of the offence, whether or not he or she is fined under that subsection.
+*\[Repealed\]*
 
 <a id="DLM80801"></a>
 
@@ -1149,20 +1130,13 @@ The board of a DHB must, within 3 months of the commencement of this Act, establ
 
 #### 41 DHBs to operate in financially responsible manner
 
-(1) Every DHB must operate in a financially responsible manner and, for this purpose, must—
-
-- (a) *\[Repealed\]*
-- (b) endeavour to cover all its annual costs (including the cost of capital) from its net annual income; and
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
+(1) Every DHB must operate in a financially responsible manner and, for this purpose, must endeavour to cover all its annual costs (including the cost of capital) from its net annual income.
 
 (2) This section does not limit [section 51](../2004/115-crown-entities-act-2004.md#DLM329980) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 41(1)(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 41(1)(d): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 41(1): substituted, on 23 April 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 41(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -1923,12 +1897,18 @@ The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, N
 Before appointing an inquiry board under [section 72(1)](#DLM81267), the Minister must select a person as prospective sole or principal member of the proposed inquiry board, and discuss with the person—
 
 - (a) the content of the terms of reference for the proposed inquiry (including the time by which the inquiry board must finally report); and
-- (b) whether the inquiry should be conducted in an inquisitorial or in an adversarial manner, and any other instructions as to procedure to be given under [section 75(3)(b)](#DLM81272)); and
+- (b) whether the inquiry should be conducted in an inquisitorial or in an adversarial manner, and any other instructions as to procedure to be given under [section 75(3)(b)](#DLM81272); and
 - (c) the terms and conditions of appointment of the sole or principal member of the proposed inquiry board; and
 - (d) whether the inquiry board needs any additional member (or additional members) and, if so, who might be appointed as an additional member (or as additional members) of the inquiry board; and
 - (e) the support personnel, resources, and services that the proposed inquiry board is likely to need to be able to conduct the inquiry in accordance with—
   - (i) the instructions proposed to be given under [section 75(3)(b)](#DLM81272); and
   - (ii) the requirements stated in [sections 78](#DLM81275) and [79](#DLM81276).
+
+<details><summary>Amendment history</summary>
+
+- Section 74(b): amended, on 23 April 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
+</details>
 
 <a id="DLM81272"></a>
 
@@ -5615,7 +5595,7 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 
 ### 1 General
 
-This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 24 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Public Health and Disability Act 2000. The reprint incorporates all the amendments to the Act as at 23 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
