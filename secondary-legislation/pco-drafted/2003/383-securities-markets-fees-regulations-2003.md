@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Securities Markets (Fees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/383/en/2003-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/383/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2003
+**Version as at:** 1 May 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -56,47 +56,92 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM235748"></a>
 
-#### 4 Fees and costs payable to Commission for advice
+#### 4 Fees and costs payable to FMA for advice or decisions
 
-A person (**A**) must pay the fees set out in [regulation 6](#DLM235751) and the costs set out in [regulation 7](#DLM235752) on each occasion that advice is sought from the Commission in respect of—
+(1) A person (**A**) must pay the fees set out in [regulation 6](#DLM235751) and the costs set out in [regulation 7](#DLM235752) on each occasion that advice is sought from the FMA in respect of—
 
 - (a) an application by A for an exemption under [section 36E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
-- (b) a decision by the Minister under [section 36L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act whether to disallow all or part of a conduct rule or change proposed by A:
-- (c) a decision by the Minister under [section 36N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act whether to apply the approval process in [section 36O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) to a conduct rule or change proposed by A:
-- (d) a decision by the Minister under [section 36O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act whether to recommend the approval of a conduct rule or change proposed by A:
-- (e) an application by A for an exemption under [section 37C(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act.
+- (b) an application by A for an exemption under [section 37C(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act.
+
+(2) A person must pay the fees set out in [regulation 6](#DLM235751) and the costs set out in [regulations 7](#DLM235752) and [8](#DLM235753) for the following matters:
+
+- (a) for a decision by the FMA on whether or not to approve proposed market rules provided under [section 36F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (b) for a decision by the FMA on whether or not to approve changes to market rules for registered markets provided under [section 36J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (c) for an application for an authorisation to hold a market registration under [section 36ZY](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act (which relates to overseas exchanges):
+- (d) for an application for an authorisation to conduct a futures market under [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (e) for an application for an authorisation to carry on the business of dealing in futures contracts under [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM235750"></a>
 
-#### 5 Fees and costs payable to Commission for application for exemption under section 48 of Act
+#### 5 Fees and costs payable to FMA for application for exemption under section 48 of Act
 
 A person who applies for an exemption under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act must pay the fees set out in [regulation 6](#DLM235751) and the costs set out in [regulations 7](#DLM235752) and [8](#DLM235753).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM235751"></a>
 
 #### 6 Amount of fees
 
-For the purposes of [regulations 4](#DLM235748) and [5](#DLM235750), the Commission may require a person to pay—
+For the purposes of [regulations 4](#DLM235748) and [5](#DLM235750), the FMA may require a person to pay—
 
 - (a) an administrative fee of $112.50; and
 - (b) a fee calculated at the following hourly rates:
-  - (i) for work carried out by a member of the Commission, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Commission qualified in accountancy, business, commerce, economics, or law, an hourly rate of $163.
+  - (i) for work carried out by a member of the FMA, an hourly rate of $225:
+  - (ii) for work carried out by an officer or employee of the FMA qualified in accountancy, business, commerce, economics, or law, an hourly rate of $163.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 6(b)(i): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 6(b)(ii): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM235752"></a>
 
 #### 7 Cost of expert advice or assistance
 
-For the purposes of [regulations 4](#DLM235748) and [5](#DLM235750), the Commission may require a person to pay the costs incurred by the Commission in obtaining expert advice or assistance.
+For the purposes of [regulations 4](#DLM235748) and [5](#DLM235750), the FMA may require a person to pay the costs incurred by the FMA in obtaining expert advice or assistance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM235753"></a>
 
-#### 8 Cost of printing and publication
+#### 8 Costs of printing and publication
 
-For the purposes of [regulation 5](#DLM235750), the Commission may require a person who is granted an exemption under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act to pay the costs incurred by the Commission in—
+(1) For the purposes of [regulation 4(2)](#DLM235748), the FMA may require a person to pay the costs incurred by the FMA in—
 
-- (a) the printing and publication of the relevant exemption notice in the Statutory Regulations; and
-- (b) the publication in the *Gazette* of a notice under the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the exemption notice.
+- (a) the publication in the *Gazette* of a notice of market registration under [section 36F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (b) the publication in the *Gazette* of a notice of a decision to approve changes to market rules provided under [section 36J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (c) the publication in the *Gazette* of a notice of an authorisation to hold a market registration under [section 36ZY](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act (which relates to overseas exchanges):
+- (d) the publication in the *Gazette* of a notice of an authorisation to conduct a futures market under [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act:
+- (e) the publication in the *Gazette* of a notice of authorisation of a person or class of persons to carry on the business of dealing in futures contracts under [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act.
+
+(2) For the purposes of [regulation 5](#DLM235750), the FMA may require a person to pay the costs incurred by the FMA in—
+
+- (a) the printing and publication in the Statutory Regulations series of an exemption notice under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act; and
+- (b) the publication in the *Gazette* of a notice of an exemption under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM235754"></a>
 
@@ -106,28 +151,6 @@ The amounts specified in [regulation 6](#DLM235751) are inclusive of goods and s
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM235756"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on the 28th day after the date of their notification in the *Gazette*. They provide for the charging by the Securities Commission (the **Commission**) of fees and other costs in relation to—
-
-- advice that must be obtained from the Commission before certain steps are taken under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (the **Act**):
-- an application for an exemption under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act (which provides for exemptions from certain disclosure obligations).
-
-The steps for which the Commission's advice must be obtained relate to—
-
-- the exemption of a securities market from [Part 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act ([section 36E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- proposed new conduct rules or changes to existing conduct rules ([sections 36L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [36N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), and [36O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- an exemption from a declaration in relation to the operation of a futures market ([section 37C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)).
-
-The Commission may charge an initial administrative fee of $112.50, an hourly fee for work done of $225 if the work is done by a member of the Commission, or $163 if done by a suitably qualified officer or employee of the Commission. In relation to advice, the Commission may charge the costs of expert advice or assistance. In relation to an exemption under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the Commission may charge—
-
-- the costs of expert advice and assistance; and
-- certain printing and publication costs.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2003.
@@ -136,9 +159,9 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Fees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 19 December 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Fees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -148,7 +171,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -176,3 +199,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
