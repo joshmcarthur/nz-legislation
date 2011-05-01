@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 12 November 2003
 
@@ -43,7 +43,7 @@ This Act is the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 40 to 44, 92, and 103(1) and (2) brought into force, on 9 September 2004, by the [Land Transport Management Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/237-land-transport-management-act-commencement-order-2004.md#DLM276763) (SR 2004/237).
+- Section 2(1): sections 40–44, 92, and 103(1) and (2) brought into force, on 9 September 2004, by the [Land Transport Management Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/237-land-transport-management-act-commencement-order-2004.md#DLM276763) (SR 2004/237).
 
 </details>
 
@@ -161,11 +161,6 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-**fees and charges**, when used in [Part 2](#DLM227127),—
-
-- (a) means the fees and charges prescribed for the purposes of the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and the fees and charges prescribed for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; but
-- (b) does not include any infringement fee (whether recovered by an enforcement authority or under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)) or any other fine or penalty
-
 **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
 **GPS** means a government policy statement issued under [section 86](#DLM228032)
@@ -268,8 +263,6 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **regional transport committee** means a regional transport committee established under [section 105](#DLM228058)
 
-**registered owner**, in relation to a motor vehicle, means the person registered under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) as the owner of the vehicle
-
 **registered service** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
 
 **road**—
@@ -340,6 +333,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **collecting body**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **combination of activities**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **entity**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **fees and charges**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **financial year**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **GPS**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **impact**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -369,6 +363,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **regional public transport plan**: inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) **regional transport committee**: inserted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **regional transport committee**: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) **registered owner**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **registered service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) **road** first definition paragraph (a): amended, on 1 August 2008, by [section 6(8)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **road** second definition: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -398,13 +393,14 @@ In this Act, unless the context otherwise requires, **land transport revenue** m
 
 - (a) all road user charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) calculated in accordance with [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977, any additional charges under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of that Act, and any assessments under [section 18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or [18D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of that Act:
 - (b) all excise duty and excise-equivalent duty on motor spirits, compressed natural gas, or liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (excluding applicable refunds or drawbacks of duties, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)):
-- (c) all fees and charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) identified, in regulations made for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, as land transport revenue for the purposes of this Act:
+- (c) all fees and charges (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) identified, in regulations made for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998, as land transport revenue for the purposes of this Act:
 - (d) the amount of interest, calculated according to a formula determined by the Minister and the Minister of Finance, earned from the investment of cash held by the Crown from the revenues referred to in paragraphs (a) to (c):
 - (e) all other public money that is required by any enactment to be treated as land transport revenue for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 1 August 2008, by [section 7](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313379) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6(c): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -2130,11 +2126,11 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 (1) The driver of a motor vehicle is liable for payment of the toll to the toll operator when the vehicle reaches the toll payment point.
 
-(2) If the driver fails to pay the toll as required by subsection (1), the registered owner of the motor vehicle is liable for payment of the toll to the toll operator.
+(2) If the driver fails to pay the toll as required by subsection (1), the person registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the motor vehicle (the **registered person**) is liable for payment of the toll to the toll operator.
 
-(3) However, the registered owner of a motor vehicle is not liable under subsection (2) to pay a toll if, within 28 days after being notified of the non-payment of the toll, the registered owner supplies to the toll operator, in a sworn statement in writing or a statutory declaration,—
+(3) However, the registered person is not liable under subsection (2) to pay the toll if, within 28 days after being notified of the non-payment of the toll, the registered person supplies to the toll operator, in a sworn statement in writing or a statutory declaration,—
 
-- (a) the name and address of the driver of the vehicle or any other particulars within the knowledge of the registered owner that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+- (a) the name and address of the driver of the vehicle or any other particulars within the knowledge of the registered person that may lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
 - (b) a statement that the vehicle was a stolen vehicle at the relevant time.
 
 (4) Tolls (and the associated enforcement costs) are recoverable in a court of competent jurisdiction as a debt due to the toll operator.
@@ -2146,14 +2142,29 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 - (c) is an ambulance; or
 - (d) is exempt by virtue of an Order in Council made under [section 46(1)](#DLM227550).
 
+<details><summary>Amendment history</summary>
+
+- Section 52(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 52(3): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 52(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
 <a id="DLM227559"></a>
 
 #### 53 Enforcement of tolls
 
 A toll operator may deny a motor vehicle physical access to its toll road, or past the toll payment point, if—
 
-- (a) the vehicle is subject to a toll, or the driver or registered owner of the vehicle is liable to pay a toll; and
-- (b) the driver or registered owner of the vehicle has not paid the toll or made an acceptable payment arrangement with the toll operator.
+- (a) the vehicle is subject to a toll, or the driver or person registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle is liable to pay a toll; and
+- (b) the driver or person registered under that Part in respect of the vehicle has not paid the toll or made an acceptable payment arrangement with the toll operator.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 53(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM227560"></a>
 
@@ -5224,7 +5235,7 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5270,6 +5281,8 @@ Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
