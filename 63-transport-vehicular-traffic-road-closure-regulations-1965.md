@@ -2,6 +2,7 @@
 title: "Transport (Vehicular Traffic Road Closure) Regulations 1965"
 work: "secondary-legislation/pco-drafted/1965/63"
 number: "SR 1965/63"
+made: "1965-04-26"
 gazetted: "1965-04-29"
 ---
 
@@ -9,11 +10,25 @@ gazetted: "1965-04-29"
 
 # Transport (Vehicular Traffic Road Closure) Regulations 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/63/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/63/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2011
+
+Bernard Fergusson, Governor-General
+
+**Order in Council**
+
+At the Government Buildings at Wellington this 26th day of April 1965
+
+Present:<br>The Right Hon Keith Holyoake, CH, presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Transport Department.
 
-PURSUANT to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 <a id="DLM21325"></a>
 
@@ -27,46 +42,26 @@ These regulations may be cited as the Transport (Vehicular Traffic Road Closure)
 
 In these regulations, unless the context otherwise requires—
 
-**Accident compensation levy** means a levy payable pursuant to section 98 of the Accident Compensation Act 1972
+**accident compensation levy** means a levy payable pursuant to section 98 of the Accident Compensation Act 1972
+
+**controlling authority**, in relation to a road,—
+
+- (a) means the authority, body, or person having control of the road; and
+- (b) includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority
+
+**indemnity surcharge** means the indemnity surcharge payable pursuant to [Part 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 (as inserted by section 7 of the Transport Amendment Act 1973)
+
+**period of closure**, in any case where it is proposed to close a road for more than one period, means the first period of closure
+
+**road** does not include any foreshore (as defined in section 2(1) of the Harbours Act 1950).
 
 <details><summary>Amendment history</summary>
 
-- Accident compensation levy: this definition was inserted by regulation 2 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
-
-</details>
-
-**Controlling authority**, in relation to a road,—
-
-- (a) Means the authority, body, or person having control of the road; and
-- (b) Includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority:
-
-<details><summary>Amendment history</summary>
-
-- Controlling authority: this definition was substituted, as from 3 May 1999, by regulation [2(1)](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279041) Transport (Vehicular traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
-
-</details>
-
-**Indemnity surcharge** means the indemnity surcharge payable pursuant to Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (as inserted by section 7 of the Transport Amendment Act 1973)
-
-<details><summary>Amendment history</summary>
-
-- Indemnity surcharge: this definition was inserted by regulation 2 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
-
-</details>
-
-**Period of closure**, in any case where it is proposed to close a road for more than one period, means the first period of closure
-
-**Road** does not include any foreshore (as defined in section 2(1) of the Harbours Act 1950).
-
-<details><summary>Amendment history</summary>
-
-- Road: this definition was inserted by regulation 2 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 3 (SR 1975/280).
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- Regulation 2 was amended, as from 3 May 1999, by regulation [2(2)](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279041) Transport (Vehicular Traffic Road Closure) Amendment Regulations 1999 (SR 1999/89) by omitting the words “Expressions defined in the Transport Act 1962 have the meanings so defined.”
+- Regulation 2: amended, on 3 May 1999, by [regulation 2(2)](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279041) of the Transport (Vehicular traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
+- Regulation 2 **accident compensation levy**: inserted, on 1 April 1974, by regulation 2 of the Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
+- Regulation 2 **controlling authority**: substituted, on 3 May 1999, by [regulation 2(1)](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279041) of the Transport (Vehicular traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
+- Regulation 2 **indemnity surcharge**: inserted, on 1 April 1974, by regulation 2 of the Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
+- Regulation 2 **road**: inserted, on 28 November 1975, by regulation 2 of the Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 3 (SR 1975/280).
 
 </details>
 
@@ -107,7 +102,7 @@ A controlling authority shall not close any road under these regulations unless 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was substituted by regulation 3 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
+- Regulation 7: substituted, on 1 April 1974, by regulation 3 of the Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 2 (SR 1974/75).
 
 </details>
 
@@ -127,13 +122,13 @@ These regulations shall in no way restrict the power of the police to maintain p
 
 #### 10 Certain enactments suspended
 
-The provisions of the enactments and bylaws specified in Schedule [2](#DLM21361) to these regulations shall not apply to any motor vehicle while taking part in any vehicle races or trials, or any procession, carnival, celebration, sporting event, or other special event, as the case may be, on any road that is for the time being closed pursuant to these regulations.
+The provisions of the enactments and bylaws specified in [Schedule 2](#DLM21361) shall not apply to any motor vehicle while taking part in any vehicle races or trials, or any procession, carnival, celebration, sporting event, or other special event, as the case may be, on any road that is for the time being closed pursuant to these regulations.
 
 <a id="DLM21351"></a>
 
 #### 11 Offences
 
-(1) Every person commits an offence who otherwise than in terms of a permit duly issued under regulation [8](#DLM21348) hereof uses a road that is for the time being closed pursuant to these regulations.
+(1) Every person commits an offence who otherwise than in terms of a permit duly issued under [regulation 8](#DLM21348) hereof uses a road that is for the time being closed pursuant to these regulations.
 
 (2) In a prosecution for any offence against these regulations, the production of copy of a newspaper containing the relevant notice in form B in the [Schedule](#DLM21356) hereto shall be sufficient evidence that the requirements precedent to the closure of the road have been duly complied with by the controlling authority.
 
@@ -141,8 +136,7 @@ The provisions of the enactments and bylaws specified in Schedule [2](#DLM21361)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was substituted by regulation 2 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 1 (SR 1970/275), and amended by regulation 2 Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 4 (SR 1989/311) by substituting the expression “subsection (1)” for the expression “subsection (4)”.
-- Subclause (3) was further substituted, as from 3 May 1999, by regulation [3](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279044) Transport (Vehicular Traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
+- Regulation 11(3): substituted, on 3 May 1999, by [regulation 3](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279044) of the Transport (Vehicular Traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
 
 </details>
 
@@ -180,6 +174,7 @@ Reg [10](#DLM21350)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2, Item relating to section 52 of the Transport Act 1962 was amended by regulation 3(a) Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 3 (SR 1975/280) by substituting the expression “50 kilometres” for the expression “30 miles”.
 - Schedule 2, was amended by regulation [138(5)](../1976/227-traffic-regulations-1976.md#DLM52461) Traffic Regulations 1976 (SR 1976/227) by substituting the item relating to the “Traffic Regulations 1976” for an item relating to the “Traffic Regulations 1956”.
 - Schedule 2 was substituted, as from 3 May 1999, by regulation [4](../1999/89-transport-vehicular-traffic-road-closure-amendment-regulations-1999.md#DLM279045) Transport (Vehicular Traffic Road Closure) Amendment Regulations 1999 (SR 1999/89).
@@ -202,7 +197,7 @@ Reg [10](#DLM21350)
 |  | 21(3) | 70 kilometres an hour speed limit |
 |  | 21(4) | Limited speed zones |
 |  | 22 | Stopping and following distances |
-| [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | 5 | Motor vehicles to be registered and licensed |
+| [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) | 242 | motor vehicles to be registered and licensed |
 | Land Transport Rule: Vehicle Standards Compliance 1998 | 10.1(3) | Operation of motor vehicle that does not comply with certification requirements and that does not have required evidence of certification affixed to vehicle |
 
 T J SHERRARD,
@@ -219,11 +214,27 @@ These regulations re-enact, with some amendments, the Transport (Vehicular Road 
 
 The amendments are as follows:
 
-- (a) Regulation [4](#DLM21343) requires 42 days' notice of a proposed road closure to be given instead of 21 days' notice required by the existing regulations; and the period for lodging objections is extended from seven days to 14 days.
-- (b) Regulation [6](#DLM21345) omits the requirement for controlling authorities to obtain the consent of the Minister to the closures in cases where objections are received. This omission is consequential on the provisions of section 14 of the Transport Amendment Act 1964.
-- (c) Regulation [7](#DLM21346) provides that no road shall be closed unless the controlling authority is satisfied that the organisation applying for the closure has taken out adequate public risk and property damage insurance.
-- (d) Regulation [10](#DLM21350) exempts motor vehicles taking part in events on closed roads from certain rules of the road, speed restrictions, registration and licensing, and the requirements as to warrants of fitness.
+- (a) [regulation 4](#DLM21343) requires 42 days' notice of a proposed road closure to be given instead of 21 days' notice required by the existing regulations; and the period for lodging objections is extended from seven days to 14 days.
+- (b) [regulation 6](#DLM21345) omits the requirement for controlling authorities to obtain the consent of the Minister to the closures in cases where objections are received. This omission is consequential on the provisions of section 14 of the Transport Amendment Act 1964.
+- (c) [regulation 7](#DLM21346) provides that no road shall be closed unless the controlling authority is satisfied that the organisation applying for the closure has taken out adequate public risk and property damage insurance.
+- (d) [regulation 10](#DLM21350) exempts motor vehicles taking part in events on closed roads from certain rules of the road, speed restrictions, registration and licensing, and the requirements as to warrants of fitness.
 
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 29 April 1965.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Transport (Vehicular Traffic Road Closure) Regulations 1965. The eprint incorporates all the amendments to the regulations as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
