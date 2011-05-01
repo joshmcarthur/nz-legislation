@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 28 September 1993
 
@@ -114,7 +114,11 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **existing company** means a body corporate registered or deemed to be registered under Part 2 or Part 10 of the Companies Act 1955, or under the Companies Act 1933, the Companies Act 1908, the Companies Act 1903, the Companies Act 1882, or the Joint Stock Companies Act 1860
 
+**financial markets participant** has the same meaning as in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011
+
 **financial statements** has the meaning set out in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **group financial statements** has the meaning set out in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
@@ -228,6 +232,8 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **exempt company**: substituted, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -5407,7 +5413,7 @@ Corporations Act 2001 s 436C (Aust)
 
 #### 239L Appointment by court
 
-(1) The court may appoint an administrator on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar.
+(1) The court may appoint an administrator on the application of a creditor, the liquidator (if the company is in liquidation), the FMA (if the company is a financial markets participant), or the Registrar.
 
 (2) The court may appoint an administrator if—
 
@@ -5422,6 +5428,7 @@ Corporations Act 2001 s 436C (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239L: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239L(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 239L(3): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
@@ -5533,7 +5540,7 @@ Corporations Act 2001 s 449C(1)(c) (Aust)
 
 (1) The administrator may be removed—
 
-- (a) by the court, on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar; or
+- (a) by the court, on the application of a creditor, the liquidator (if the company is in liquidation), the FMA (if the company is a financial markets participant), or the Registrar; or
 - (b) by a resolution of creditors passed at the first creditors' meeting; or
 - (c) by a resolution of creditors at a meeting convened under [section 239T(1)](#DLM321514) to consider whether to remove a replacement administrator.
 
@@ -5549,6 +5556,7 @@ Corporations Act 2001 ss 436E(4), 449B (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239R: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239R(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7000,11 +7008,12 @@ The deed administrator may resign by giving written notice to the company.
 - (a) remove the deed administrator, and appoint a person in his or her place; or
 - (b) appoint a new deed administrator, if the deed of company arrangement has not yet terminated but for some reason no deed administrator is acting.
 
-(2) The court may make an order under subsection (1) on the application of a creditor of the company, a shareholder, the liquidator (if the company is in liquidation), or the Registrar.
+(2) The court may make an order under subsection (1) on the application of a creditor of the company, a shareholder, the liquidator (if the company is in liquidation), the FMA (if the company is a financial markets participant), or the Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 239ACJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACJ(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7035,11 +7044,12 @@ The deed administrator may resign by giving written notice to the company.
 - (a) with the consent of the shareholder in question; or
 - (b) if the shareholder does not consent, with the permission of the court given on an application of the deed administrator.
 
-(2) The shareholder concerned, a creditor, or the Registrar may oppose an application by the administrator for the court's permission.
+(2) The shareholder concerned, a creditor, the FMA (if the company is a financial markets participant), or the Registrar may oppose an application by the administrator for the court's permission.
 
 <details><summary>Amendment history</summary>
 
 - Section 239ACL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACL(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7302,6 +7312,7 @@ Corporations Act 2001 s 444H (Aust)
 
 - (a) the deed administrator; or
 - (b) a shareholder or creditor of the company; or
+- (ba) the FMA (if the company is a financial markets participant); or
 - (c) the Registrar.
 
 (3) On an application under this section,—
@@ -7318,6 +7329,7 @@ Corporations Act 2001 s 445G (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ACX: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACX(2)(ba): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7722,6 +7734,7 @@ Corporations Act 2001 s 443F (Aust)
 - (b) a creditor of the company; or
 - (c) the administrator; or
 - (d) the deed administrator; or
+- (da) the FMA (if the company is a financial markets participant); or
 - (e) the Registrar; or
 - (f) any other interested person.
 
@@ -7730,6 +7743,7 @@ Corporations Act 2001 s 447A (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADO(4)(da): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7737,7 +7751,7 @@ Corporations Act 2001 s 447A (Aust)
 
 #### 239ADP Orders to protect creditors during administration
 
-(1) On the application of the Registrar, the court may make any order that it thinks necessary to protect the interests of the company's creditors while the company is in administration.
+(1) On the application of the Registrar or, if the company is a financial markets participant, the FMA, the court may make any order that it thinks necessary to protect the interests of the company's creditors while the company is in administration.
 
 (2) On the application of a creditor of a company, the court may make any order that it thinks necessary to protect the interests of that creditor while the company is in administration.
 
@@ -7748,6 +7762,7 @@ Corporations Act 2001 s 447B (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADP(1): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -7847,6 +7862,7 @@ Corporations Act 2001 s 447E(1) (Aust)
 
 - (a) a creditor or shareholder of the company; or
 - (b) if the company is in liquidation, the liquidator; or
+- (ba) if the company is a financial markets participant, the FMA; or
 - (c) the Registrar.
 
 Corporations Act 2001 s 447E(2) (Aust)
@@ -7854,6 +7870,7 @@ Corporations Act 2001 s 447E(2) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADU(2)(ba): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -8463,8 +8480,9 @@ If a licensed insurer may be put into liquidation under or in accordance with th
   - (iii) a shareholder or other entitled person; or
   - (iv) a creditor (including any contingent or prospective creditor); or
   - (v) if the company is in administration, the administrator; or
+  - (va) if the company is a financial markets participant, the FMA; or
   - (vi) the Registrar; or
-  - (vii) in the case of a licensed insurer, the Reserve Bank of New Zealand; or
+  - (vii) if the company is a licensed insurer, the Reserve Bank of New Zealand; or
 - (d) a resolution of the creditors passed at the watershed meeting held under [section 239AT](#DLM321545).
 
 (3) An Official Assignee may be appointed liquidator of a company only—
@@ -8486,7 +8504,9 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 <details><summary>Amendment history</summary>
 
 - Section 241(2): substituted, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 241(2)(c)(va): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(2)(c)(vii): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 241(2)(c)(vii): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(5): substituted, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -8754,6 +8774,7 @@ as the case may be.
 - (c) a director or shareholder of the company; or
 - (d) any other entitled person; or
 - (e) a creditor of the company; or
+- (ea) if the company is a financial markets participant, the FMA; or
 - (f) the Registrar.
 
 (2A) On an application by a deed administrator, the court must have regard to—
@@ -8776,6 +8797,7 @@ as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 250(2): substituted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 250(2)(ea): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 250(2A): inserted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -9029,6 +9051,23 @@ on such terms and conditions as the court thinks fit.
 <details><summary>Amendment history</summary>
 
 - Section 258A: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+<a id="DLM3725381"></a>
+
+#### 258B Registrar may supply report to FMA
+
+(1) If a report is made under [section 258A](#DLM321916) in respect of a financial markets participant, the Registrar may supply a copy of the report to the FMA.
+
+(2) Any communications between—
+
+- (a) the Registrar and the FMA that relate to that report are protected by absolute privilege:
+- (b) the liquidator and the FMA that relate to that report are protected by absolute privilege.
+
+<details><summary>Amendment history</summary>
+
+- Section 258B: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -12028,6 +12067,29 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 1955 No 63 s 9B(4); 1973 No 13 s 5; 1977 No 94 s 3
 
+<a id="DLM3725382"></a>
+
+#### 371A Sharing of information with Financial Markets Authority
+
+(1) The Registrar may provide to the FMA any information, or a copy of any document, that the Registrar—
+
+- (a) holds in relation to the exercise or performance of the Registrar's functions, powers, or duties; and
+- (b) considers may assist the FMA in the exercise or performance of the FMA's functions, powers, or duties under this Act or any other enactment.
+
+(2) The Registrar may use any information, or a copy of any document, provided to him or her by the FMA under [section 30](../2011/5-financial-markets-authority-act-2011.md#DLM3231705) of the Financial Markets Authority Act 2011 in the Registrar's exercise or performance of the Registrar's functions, powers, or duties.
+
+(3) In this section, **Registrar's functions, powers, or duties** means his or her functions, powers, or duties under this Act or any other enactment (including functions, powers, or duties as the Registrar under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)).
+
+(4) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(5) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 371A: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 <a id="DLM323228"></a>
 
 #### 372 Fees
@@ -12139,7 +12201,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (f) [section 380](#DLM323247) (which relates to carrying on business fraudulently):
 - (g) [section 382(4)](#DLM323249) (which relates to persons prohibited from managing companies):
 - (h) [section 383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the court):
-- (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar):
+- (i) [section 385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar or the FMA):
 - (j) [section 386A(2)](#DLM323263) (which relates to acting as a director of a phoenix company).
 
 <details><summary>Amendment history</summary>
@@ -12151,6 +12213,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(3)(a): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): added, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(4)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 373(4)(j): added, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -12393,12 +12456,17 @@ the court may make an order that the person must not, without the leave of the c
 
 (2) A person intending to apply for an order under this section must give not less than 10 days' notice of that intention to the person against whom the order is sought, and on the hearing of the application the last-mentioned person may appear and give evidence or call witnesses.
 
-(3) An application for an order under this section may be made by the Registrar, the Official Assignee, or by the liquidator of the company, or by a person who is, or has been, a shareholder or creditor of the company; and on the hearing of—
+(3) An application for an order under this section may be made by the Registrar, the FMA, the Official Assignee, or by the liquidator of the company, or by a person who is, or has been, a shareholder or creditor of the company.
 
-- (a) an application for an order under this section by the Registrar or the Official Assignee or the liquidator; or
-- (b) an application for leave under this section by a person against whom an order has been made on the application of the Registrar, the Official Assignee, or the liquidator,—
+(3A) Subsection (3B) applies on the hearing of—
 
-the Registrar, Official Assignee, or liquidator must appear and call the attention of the court to any matters which seem to him or her to be relevant, and may give evidence or call witnesses.
+- (a) an application for an order under this section by the Registrar, the FMA, the Official Assignee, or the liquidator; or
+- (b) an application for leave under this section by a person against whom an order has been made on the application of the Registrar, the FMA, the Official Assignee, or the liquidator.
+
+(3B) The Registrar, the FMA, the Official Assignee, or the liquidator (as the case may be)—
+
+- (a) must appear and call the attention of the court to any matters that seem to him, her, or it to be relevant; and
+- (b) may give evidence or call witnesses.
 
 (4) An order may be made under this section even though the person concerned may be criminally liable in respect of the matters on the ground of which the order is to be made.
 
@@ -12417,6 +12485,9 @@ the Registrar, Official Assignee, or liquidator must appear and call the attenti
 - Section 383(1)(c)(i): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(3): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 383(3A): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 383(3B): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(4A): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -12434,7 +12505,7 @@ while that person was so acting.
 
 <a id="DLM323259"></a>
 
-#### 385 Registrar may prohibit persons from managing companies
+#### 385 Registrar or FMA may prohibit persons from managing companies
 
 (1) This section applies in relation to a company—
 
@@ -12448,25 +12519,25 @@ while that person was so acting.
 
 (2) This section also applies in relation to a company the liquidation of which has been completed whether or not the company has been removed from the New Zealand register.
 
-(3) The Registrar may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part, whether directly or indirectly, in the management of, a company during such period not exceeding 5 years after the date of the notice as is specified in the notice. Every notice shall be published in the *Gazette*.
+(3) The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part, whether directly or indirectly, in the management of, a company during such period not exceeding 5 years after the date of the notice as is specified in the notice. Every notice shall be published in the *Gazette*.
 
 (4) The power conferred by subsection (3) may be exercised in relation to—
 
-- (a) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, a company in relation to which this section applies if the Registrar is also satisfied that the manner in which the affairs of it were managed was wholly or partly responsible for the company being a company in relation to which this section applies; or
-- (b) any person who the Registrar is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, 2 or more companies to which this section applies, unless that person satisfies the Registrar—
+- (a) any person who the Registrar or the FMA is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, a company in relation to which this section applies if the Registrar or the FMA is also satisfied that the manner in which the affairs of it were managed was wholly or partly responsible for the company being a company in relation to which this section applies; or
+- (b) any person who the Registrar or the FMA is satisfied was, within a period of 5 years before a notice was given to that person under subsection (5) (whether that period commenced before or after the commencement of this section), a director of, or concerned in, or a person who took part in, the management of, 2 or more companies to which this section applies, unless that person satisfies the Registrar or the FMA—
   - (i) that the manner in which the affairs of all, or all but one, of those companies were managed was not wholly or partly responsible for them being companies in relation to which this section applies; or
   - (ii) that it would not be just or equitable for the power to be exercised.
 
-(5) The Registrar must not exercise the power conferred by subsection (3) unless—
+(5) The Registrar or the FMA must not exercise the power conferred by subsection (3) unless—
 
-- (a) not less than 10 working days' notice of the fact that the Registrar intends to consider the exercise of it is given to the person; and
-- (b) the Registrar considers any representations made by the person.
+- (a) not less than 10 working days' notice of the fact that the Registrar or the FMA intends to consider the exercise of it is given to the person; and
+- (b) the Registrar or the FMA considers any representations made by the person.
 
 (6) No person to whom a notice under subsection (3) applies shall be a director or promoter of a company, or be concerned or take part (whether directly or indirectly) in the management of a company.
 
-(7) Where a person to whom the Registrar has issued a notice under subsection (3) appeals against the issue of the notice under this Act or otherwise seeks judicial review of the notice, the notice remains in full force and effect pending the determination of the appeal or review, as the case may be.
+(7) Where a person to whom the Registrar or the FMA has issued a notice under subsection (3) appeals against the issue of the notice under this Act or otherwise seeks judicial review of the notice, the notice remains in full force and effect pending the determination of the appeal or review, as the case may be.
 
-(8) The Registrar may, by notice in writing to a person to whom a notice under subsection (3) has been given,—
+(8) The Registrar or the FMA may, by notice in writing to a person to whom a notice under subsection (3) has been given,—
 
 - (a) revoke that notice; or
 - (b) exempt that person from the notice in relation to a specified company or companies.
@@ -12481,8 +12552,33 @@ Every such notice shall be published in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
+- Section 385 heading: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(1)(g): added, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 385(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(4)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(4)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(5): substituted, on 3 May 2001, by [section 15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 385(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(5)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(5)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(7): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 385(8): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+<a id="DLM3725383"></a>
+
+#### 385A Appeals from FMA's exercise of power under section 385
+
+(1) A person who is aggrieved by the FMA's exercise of a power under [section 385](#DLM323259) may appeal to the court within 15 working days after the date that the notice is published in the *Gazette* under section 385(3), or within any further time as the court may allow.
+
+(2) On hearing the appeal, the court may approve the FMA's exercise of the power or may give any directions or make any determination in the matter that the court thinks fit.
+
+(3) [Section 370](#DLM323226) provides for appeals from the Registrar's acts or decisions under [section 385](#DLM323259).
+
+<details><summary>Amendment history</summary>
+
+- Section 385A: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -13850,7 +13946,7 @@ The amendments in Part 1 do not apply to any special resolution passed under sec
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13890,6 +13986,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
