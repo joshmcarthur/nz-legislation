@@ -9,17 +9,19 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 3 October 1981
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in Land Information New Zealand.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport (Part 14), the Ministry of Agriculture and Forestry (Part 19), and Land Information New Zealand.
 
 An Act to consolidate and amend the law relating to public works
 
@@ -39,9 +41,9 @@ An Act to consolidate and amend the law relating to public works
 
 In this Act, unless the context otherwise requires,—
 
-**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its adminstration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
+**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
 
-**Airport Authority** has the same meaning as in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)
+**airport authority** has the same meaning as in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
@@ -65,11 +67,11 @@ In this Act, unless the context otherwise requires,—
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
-**intellectual property** includes all property rights constituted by the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the Plant Varieties Act 1973, and includes any trade secret; but does not include any property rights constituted by the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
+**intellectual property** includes all property rights constituted by the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), and the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), and includes any trade secret; but does not include any property rights constituted by the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
 **land** includes any estate or interest in land
 
-**local authority** means any regional council, territorial authority, Catchment Authority or Regional Water Board, Harbour Board, Electric Power Board, Education Authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), Council of any University within the meaning of the Universities Act 1961, Airport Authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
+**local authority** means any regional council, territorial authority, catchment authority or regional water board, harbour board, electric power board, education authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), council of any university within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), airport authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
 
 **local work** means a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority
 
@@ -77,25 +79,25 @@ In this Act, unless the context otherwise requires,—
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
 
-**public notice** means a notice published in a newspaper circulating in the area in which the subject-matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
+**public notice** means a notice published in a newspaper circulating in the area in which the subject matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
 **public reserve** and **reserve** have the same meaning as in the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
 **public work** and **work** mean—
 
 - (a) every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use:
-- (b) every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any Education Authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and every use of land for any Government work or local work which such Education Authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
-- (c) any Government work or local work that is, or is required, for any university within the meaning of the Universities Act 1961
+- (b) every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any education authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and every use of land for any Government work or local work which such education authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
+- (c) any Government work or local work that is, or is required, for any university within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **railway** includes—
 
 - (a) the land upon which any railway is made or authorised to be made under this Act, and all buildings and erections of every kind thereon, and all land held for railway purposes; and
 - (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or moveable property of every description or kind capable of being used in respect of a railway, and situated or to be situated on any such land or held or used, or reputed to be held or used in connection with or for the purposes of a railway; and
-- (c) all telephone, electric telegraph, or other communications installations used in connection with a railway:
+- (c) all telephone, electric telegraph, or other communications installations used in connection with a railway
 
 **road** means a road as defined in [section 121](#DLM47338)
 
-**State highway** means a state highway declared as such under [section 60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the Government Roading Powers Act 1989
+**State highway** means a State highway declared as such under [section 60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the Government Roading Powers Act 1989
 
 **stopping**, in relation to a road, includes diverting
 
@@ -119,23 +121,25 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **Government work**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 2 **Government work**: amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - Section 2 **Government work**: amended, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **intellectual property**: inserted, on 31 March 1987, by section 2(3) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
-- Section 2 **intellectual property**: amended, on 1 January 1995, by [section 136(1)](../1994/143-copyright-act-1994.md#DLM346644) of the Copyright Act 1994 (1994 No 143).
+- Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
+- Section 2 **intellectual property**: amended, on 16 June 1988, pursuant to [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
 - Section 2 **local authority**: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **local authority**: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **local authority**: amended, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 **local authority**: amended, on 31 March 1987, by section 2(4) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Minister**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **Ministry**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **public work** and **work** paragraph (c): amended, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2 **State highway**: amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 2 **State highway**: amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 **urban area**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -413,7 +417,7 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 
 #### 15A Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
 
 <details><summary>Amendment history</summary>
 
@@ -445,7 +449,7 @@ In this Part of this Act, unless the context otherwise requires, **Minister** me
 
 (4) If the land sought is—
 
-- (a) Maori freehold land as defined in section 2 of the Maori Affairs Act 1953; and
+- (a) Maori freehold land as defined in section 2 of Te Ture Whenua Maori Act 1993; and
 - (b) beneficially owned by more than 4 persons; and
 - (c) not vested in any trustee or trustees—
 
@@ -466,6 +470,7 @@ the Minister, or any person authorised generally or particularly in writing by h
 
 - Section 17(1): substituted, on 1 April 1988, by section 7 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 17(3): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 17(4)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 17(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 17(7)(b): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
@@ -506,18 +511,18 @@ the Minister or local authority, as the case may require, shall give notice to t
 
 (5) If the land required is—
 
-- (a) Maori freehold land as defined in section 2 of the Maori Affairs Act 1953; and
+- (a) Maori freehold land as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993; and
 - (b) beneficially owned by more than 4 persons; and
 - (c) not vested in any trustee or trustees—
 
-the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, before complying with the provisions of subsection (1), may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 9 of the Maori Affairs Amendment Act 1974. The Maori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
+the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, before complying with the provisions of subsection (1), may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993. The Maori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
 
 (6) If an agent is appointed by the Maori Land Court, he shall, subject to the terms of the appointment, be deemed to be the owner of the land for the purposes of this section.
 
 (7) Where—
 
 - (a) after reasonable inquiry the owner of the land cannot be found or is absent from New Zealand without appearing to have appointed an attorney with power to act on his behalf, and a period of 3 months has elapsed since notification was attempted to be given under subsection (1); or
-- (b) in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the Court under that subsection; or
+- (b) in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the court under that subsection; or
 - (c) the owner of the land has indicated that he does not object to the acquisition but he has no power to sell the land; or
 - (d) the owner of the land is under a legal disability and he has no person to represent him; or
 - (e) the land is subject to a right of way by virtue of [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and the owner of the land has consented to the acquisition—
@@ -529,6 +534,8 @@ the Minister or local authority, as the case may be, may, without complying with
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 18(5): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 18(5)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(8): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -588,7 +595,7 @@ may issue a declaration in writing that, an agreement to that effect having been
 
 (4) Any land purchased and transferred or surrendered under this section shall be deemed to be land acquired under the authority of this Act.
 
-1928 No 21 s 32(4)-(6); 1962 No 41 s 4; 1970 No 145 s 5
+1928 No 21 s 32(4)–(6); 1962 No 41 s 4; 1970 No 145 s 5
 
 <a id="DLM45789"></a>
 
@@ -619,7 +626,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 (1) When land (other than land owned by the Crown) is required to be taken for any public work, the Minister in the case of a Government work, and the local authority in the case of a local work, shall—
 
 - (a) cause a survey to be made and a plan to be prepared, and lodged with the Chief Surveyor, showing the land required to be taken and the names of the owners of the land so far as they can be ascertained; and
-- (b) cause a notice to be published in the Gazette and twice publicly notified giving—
+- (b) cause a notice to be published in the *Gazette* and twice publicly notified giving—
   - (i) a general description of the land required to be taken (including the name of and number in the road or some other readily identifiable description of the place where the land is situated); and
   - (ii) a description of the purpose for which the land is to be used; and
   - (iii) the reasons why the taking of the land is considered reasonably necessary; and
@@ -679,9 +686,9 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 - (a) ascertain the objectives of the Minister or local authority, as the case may require:
 - (b) enquire into the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives:
-- (c) in its discretion, send the matter back to the Minister or local authority for further consideration in the light of any directions given by the Environment Court:
+- (c) in its discretion, send the matter back to the Minister or local authority for further consideration in the light of any directions given by the court:
 - (d) decide whether, in its opinion, it would be fair, sound, and reasonably necessary for achieving the objectives of the Minister or local authority, as the case may require, for the land of the objector to be taken:
-- (e) prepare a written report on the objection and on the Environment Court's findings:
+- (e) prepare a written report on the objection and on the court's findings:
 - (f) submit its report and findings to the Minister or local authority, as the case may require.
 
 (8) *\[Repealed\]*
@@ -690,15 +697,15 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (10) The report and findings of the Environment Court shall be binding on the Minister or, as the case may be, the local authority.
 
-(11) Any objection filed under [section 23](#DLM45793) may be withdrawn by the objector at any time before the Environment Court makes its report and findings under this section.
+(11) Any objection filed under [section 23](#DLM45793) may be withdrawn by the objector at any time before the court makes its report and findings under this section.
 
-(12) Where the objection is withdrawn by the objector pursuant to subsection (1), the Environment Court shall not be obliged to make a report and findings under this section.
+(12) Where the objection is withdrawn by the objector pursuant to subsection (11), the court shall not be obliged to make a report and findings under this section.
 
 (13) The Environment Court may award such costs as it considers just either in favour of or against the objector, the Crown, or the local authority.
 
-(14) Subject to [sections 299](../1991/69-resource-management-act-1991.md#DLM238272) and [308](../1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991 no appeal shall lie from any report or recommendation of the Environment Court under this section.
+(14) Subject to [sections 299](../1991/69-resource-management-act-1991.md#DLM238272) and [308](../1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
-1928 No 21 s 22A(3)-(10); 1973 No 44 s 7(1)
+1928 No 21 s 22A(3)–(10); 1973 No 44 s 7(1)
 
 <details><summary>Amendment history</summary>
 
@@ -724,6 +731,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(12): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(13): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 24(14): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -732,7 +740,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 #### 25 Environment Judge may conduct inquiry alone by agreement
 
-An Environment Judge or alternate Environment Judge, sitting alone or with any other member of the Environment Court shall, if both the Minister or local authority and the objector agree, have jurisdiction to conduct the inquiry under [section 24](#DLM45797) and to report on the inquiry and make recommendations in respect of it.
+An Environment Judge or alternate Environment Judge, sitting alone or with any other member of the court shall, if both the Minister or local authority and the objector agree, have jurisdiction to conduct the inquiry under [section 24](#DLM45797) and to report on the inquiry and make recommendations in respect of it.
 
 1928 No 21 s 22A(2)
 
@@ -772,9 +780,10 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 <details><summary>Amendment history</summary>
 
 - Section 26(1): substituted, on 31 March 1987, by section 9 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 26(1): amended, on 2 September 1996, by [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 26(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 26(1)(c)(ii): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 26(1)(c)(iii): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 26(1)(c)(iv): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 26(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 26(3): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
@@ -806,11 +815,13 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 - (f) a statement of the owner or occupier's rights under subsection (6); and
 - (g) a statement that the owner or occupier will be entitled to compensation under this Act.
 
-(6) The owner or occupier may, within 10 working days after receiving the notice and after giving notice to the Minister or local authority, as the case may be, of his intention to do so, object to the District Court nearest to the land concerned, and the Court may summon the Minister or local authority or his or its representative to appear before the Court at a time and place named in the summons.
+(6) The owner or occupier may, within 10 working days after receiving the notice and after giving notice to the Minister or local authority, as the case may be, of his intention to do so, object to the District Court nearest to the land concerned, and the court may summon the Minister or local authority or his or its representative to appear before the court at a time and place named in the summons.
 
-(7) If it appears to the Court that the taking proposed is unreasonable or unnecessary, the Court may order that natural material from the land in question shall not be taken, or shall not be taken in the manner proposed; or the Court may order that natural material be taken from such land in such manner and to such extent only and subject to such limitations and restrictions as the Court thinks fit; and all persons concerned shall be bound by any such order.
+(7) If it appears to the court that the taking proposed is unreasonable or unnecessary, the court may order that natural material from the land in question shall not be taken, or shall not be taken in the manner proposed; or the court may order that natural material be taken from such land in such manner and to such extent only and subject to such limitations and restrictions as the court thinks fit; and all persons concerned shall be bound by any such order.
 
 (8) Nothing in this section shall derogate from the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991.
+
+1928 No 21 s 17
 
 <details><summary>Amendment history</summary>
 
@@ -991,7 +1002,7 @@ Where a notice has been issued in the *Gazette* defining the middle line of a ro
 
 #### 39A Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
 
 <details><summary>Amendment history</summary>
 
@@ -1046,7 +1057,7 @@ shall offer to sell the land by private contract to the person from whom it was 
 
 #### 41 Disposal of former Maori land when no longer required
 
-Notwithstanding anything in [sections 40](#DLM46055) and [42](#DLM46073), where any land to which [section 40(2)](#DLM46055) applies was, immediately before its taking or acquisition,—
+Notwithstanding anything in [sections 40](#DLM46055) and [42](#DLM46073), where any land to which section 40(2) applies was, immediately before its taking or acquisition,—
 
 - (a) Maori freehold land or General land owned by Maori (as those terms are defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993); and
 - (b) beneficially owned by more than 4 persons; and
@@ -1060,8 +1071,8 @@ the chief executive of the department within the meaning of section 2 of the Sur
 <details><summary>Amendment history</summary>
 
 - Section 41: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 41(a): substituted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of the Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 41(e): amended, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of the Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(a): substituted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(e): amended, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
 </details>
 
@@ -1081,7 +1092,7 @@ the chief executive of the department within the meaning of section 2 of the Sur
 
 (2) The chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority shall ensure that public notice is given of every public auction or invitation for public tenders or applications under this section, and that written notice of it is served on the person from whom the land was acquired if he can be readily ascertained, and on every owner of land adjoining the land proposed to be sold, not later than 20 working days before the date fixed for the auction or for the closing of tenders or applications, as the case may be.
 
-(3) Subject to [section 40(2)](#DLM46055) , where any land held for a Government work—
+(3) Subject to [section 40(2)](#DLM46055), where any land held for a Government work—
 
 - (a) is not required for that work; or
 - (b) for any other reason the Minister considers it expedient to do so—
@@ -1120,18 +1131,18 @@ the Minister, without complying with any other requirements of this section, may
 
 <a id="DLM46085"></a>
 
-#### 42A *Solatium* payment for loss of opportunity to purchase
+#### 42A Solatium payment for loss of opportunity to purchase
 
 (1) Where—
 
 - (a) a recommendation made or deemed to have been made by the Waitangi Tribunal under [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 for the return to Maori ownership of any land that is held for a public work takes effect as a final recommendation; or
 - (b) any provision of an Act of Parliament returns to Maori ownership any land that immediately before being so returned was held for a public work,—
 
-any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for [section 8A(5)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Maori ownership, have received in respect of that land in the normal course of events an offer under [section 40](#DLM46055) or [section 41](#DLM46068) may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a *solatium* payment from the Crown for the loss of the opportunity to purchase the land.
+any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for [section 8A(5)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Maori ownership, have received in respect of that land in the normal course of events an offer under [section 40](#DLM46055) or [section 41](#DLM46068) may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a solatium payment from the Crown for the loss of the opportunity to purchase the land.
 
 (2) Every person who makes an application to the Land Valuation Tribunal under subsection (1) shall, as soon as practicable after making that application, serve a copy of that application on the chief executive of the department within the meaning of section 2 of the Survey Act 1986.
 
-(3) Subject to subsection (4), the Land Valuation Tribunal shall, in assessing the amount of any *solatium* payment payable under this section, take into account—
+(3) Subject to subsection (4), the Land Valuation Tribunal shall, in assessing the amount of any solatium payment payable under this section, take into account—
 
 - (a) the fact that the person from whom the land was acquired was paid, at the time of acquisition, the then market price as agreed or assessed; and
 - (b) any other payments made to the person from whom the land was acquired; and
@@ -1140,7 +1151,7 @@ any person (being the person from whom that land was acquired or the successor o
 - (e) the degree of attachment that the offeree has to the land, including, in particular, the degree of attachment that exists by reason of the offeree or members of the offeree's family or both having been associated with the land over a considerable period of time; and
 - (f) the likely market value of the opportunity to purchase the land.
 
-(4) No *solatium* payment payable under this section in respect of the loss of the opportunity to purchase any land shall exceed $20,000.
+(4) No solatium payment payable under this section in respect of the loss of the opportunity to purchase any land shall exceed $20,000.
 
 <details><summary>Amendment history</summary>
 
@@ -1151,14 +1162,14 @@ any person (being the person from whom that land was acquired or the successor o
 
 <a id="DLM46088"></a>
 
-#### 42B Notice of right to apply for *solatium* payment
+#### 42B Notice of right to apply for solatium payment
 
 (1) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 is advised by a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) that any land held by that State enterprise for a public work is no longer required for a public work, that chief executive shall ascertain—
 
 - (a) whether an offer under [section 40](#DLM46055) or [section 41](#DLM46068) is required to be made to any person in respect of that land; and
-- (b) whether, in his or her opinion, any person is entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a *solatium* payment for the loss of the opportunity to purchase that land.
+- (b) whether, in his or her opinion, any person is entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment for the loss of the opportunity to purchase that land.
 
-(2) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 ascertains, under subsection (1), that any person is, in the opinion of that chief executive, entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a *solatium* payment in respect of the loss of the opportunity to purchase that land, that chief executive shall advise that person in writing of that person's entitlement.
+(2) Where the chief executive of the department within the meaning of section 2 of the Survey Act 1986 ascertains, under subsection (1), that any person is, in the opinion of that chief executive, entitled to apply to the Land Valuation Tribunal under [section 42A](#DLM46085) for a solatium payment in respect of the loss of the opportunity to purchase that land, that chief executive shall advise that person in writing of that person's entitlement.
 
 <details><summary>Amendment history</summary>
 
@@ -1224,7 +1235,6 @@ as the case may require.
 - Section 45(3): repealed, on 29 July 1995, by [section 8(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368090) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 45(4): repealed, on 29 July 1995, by [section 8(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368090) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 45(5): substituted, on 8 August 1991, by section 3 of the Public Works Amendment Act 1991 (1991 No 87).
-- Section 45(5)(b): amended, on 21 December 1992, pursuant to [section 3(6)](../1992/142-public-finance-amendment-act-1992.md#DLM288895) of the Public Finance Amendment Act 1992 (1992 No 142).
 
 </details>
 
@@ -1337,6 +1347,8 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 (3) Land shall not be set apart under subsection (1) without the consent of—
 
 - (a) the Minister of Conservation, if it is a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or is managed by the Department of Conservation under [section 61](../1987/65-conservation-act-1987.md#DLM106966) or [section 62](../1987/65-conservation-act-1987.md#DLM106977) of that Act:
+- (aa) *\[Repealed\]*
+- (ab) *\[Repealed\]*
 - (b) the Minister of Transport or the Minister of Conservation, as may be appropriate, if it is part of the common marine and coastal area:
 - (c) the Minister of Conservation, if it is a wildlife management reserve, wildlife refuge, or wildlife sanctuary within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
@@ -1356,13 +1368,11 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 
 - Section 52(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 52(1)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 52(1)(b): amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(a): substituted, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(aa): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(ab): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 52(3)(b): amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(3)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(c): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 52(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1379,7 +1389,7 @@ the Minister may, by notice in the *Gazette*, declare the land to be set apart f
 
 #### 52A Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
 
 <details><summary>Amendment history</summary>
 
@@ -1473,7 +1483,7 @@ In the case of a Proclamation or declaration taking, acquiring, or setting apart
 
 #### 59 Interpretation
 
-In this Part of this Act and in [Part 6](#DLM46963), unless the context otherwise requires,—
+In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,—
 
 **claimant** means any person claiming compensation under this Act
 
@@ -1487,7 +1497,7 @@ In this Part of this Act and in [Part 6](#DLM46963), unless the context otherwis
 - (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 - (d) *\[Repealed\]*
-- (e) made the subject of negotiations under [section 17](#DLM45778) or a notice under [section 18(1)](#DLM45783) , in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be:
+- (e) made the subject of negotiations under [section 17](#DLM45778) or a notice under [section 18(1)](#DLM45783), in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be
 
 **notifying authority** means any person or local authority who or which has the financial responsibility for any public work in respect of which any land has been notified
 
@@ -1557,8 +1567,7 @@ has been declared Government road or motorway or acquired by the Crown for any p
 
 <details><summary>Amendment history</summary>
 
-- Section 61(2): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 61(2)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
@@ -1573,7 +1582,7 @@ has been declared Government road or motorway or acquired by the Crown for any p
   - (i) the assessment of compensation relates to any matter which is not directly based on the value of land and in respect of which a right to compensation is conferred under this or any other Act; or
   - (ii) only part of the land of an owner is taken or acquired under this Act and that part is of a size, shape, or nature for which there is no general demand or market, in which case the compensation for such land and the injurious affection caused by such taking or acquisition may be assessed by determining the market value of the whole of the owner's land and deducting from it the market value of the balance of the owner's land after the taking or acquisition:
 - (c) where the value of the land taken for any public work has, on or before the specified date, been increased or reduced by the work or the prospect of the work, the amount of that increase or reduction shall not be taken into account:
-- (d) the special suitability or adaptability of the land, or of any natural material acquired or taken under [section 27](#DLM46021), for any purpose shall not be taken into account if that purpose is a purpose to which it could be applied only pursuant to statutory powers, or a purpose for which there is no market apart from the special needs of a particular purchaser or the requirements of any Government department or of any local authority:
+- (d) the special suitability or adaptability of the land, or of any natural material acquired or taken under [section 27](#DLM46021), for any purpose shall not be taken into account if that purpose is a purpose to which it could be applied only pursuant to statutory powers, or a purpose for which there is no market apart from the special needs of a particular purchaser or the requirements of any government department or of any local authority:
 - (e) the Tribunal shall take into account by way of deduction from that part of the total amount of compensation that would otherwise be awarded on any claim in respect of a public work that comprises the market value of the land taken and any injurious affection to land arising out of the taking, any increase in the value of any land of the claimant that is injuriously affected, or in the value of any other land in which the claimant has an interest, caused before the specified date or likely to be caused after that date by the work or the prospect of the work:
 - (f) the Tribunal shall take into account, by way of deduction from the total amount of compensation that would otherwise be awarded, any increase in the value of the parcel of land in respect of which compensation is claimed that has occurred as a result of the exercise by the New Zealand Transport Agency of any power under [section 91](../1989/75-transit-new-zealand-act-1989.md#DLM175469) of the Government Roading Powers Act 1989.
 
@@ -1599,7 +1608,7 @@ has been declared Government road or motorway or acquired by the Crown for any p
 <details><summary>Amendment history</summary>
 
 - Section 62(1)(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 62(1)(f): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 62(1)(f): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 62(2)(e): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -1633,7 +1642,7 @@ the Crown (acting through the Minister) or local authority shall compensate that
 
 Where land is taken or acquired from any person for the purpose of constructing any public work which is to be situated partly on that land and partly on other land, compensation for injurious affection of the land retained by that person shall be assessed by reference to the effect of the whole of the public work on the land so retained and not only to the part situated on the land taken or acquired from that person.
 
-Land Compensation Act 1973, s 44(1) (UK)
+Land Compensation Act 1973 s 44(1) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -1652,7 +1661,7 @@ Land Compensation Act 1973, s 44(1) (UK)
 - (a) he was not a willing party to the taking or acquisition; or
 - (b) he was a willing party to the taking or acquisition principally because the land had been notified.
 
-Land Compensation Act 1961, s 5(5) (UK)
+Land Compensation Act 1961 s 5(5) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -1671,7 +1680,7 @@ Land Compensation Act 1961, s 5(5) (UK)
   - (ii) the reasonable valuation and legal fees or costs incurred in respect of the land taken or acquired:
   - (iii) the reasonable valuation and legal fees or costs incurred in respect of the land acquired in substitution, but not exceeding the reasonable valuation and legal fees or costs which would be incurred in respect of land with a market value equal to the land taken or acquired:
   - (iv) the actual and reasonable costs incurred by him in transporting his goods and chattels and those of his family from the land taken or acquired to the land acquired in substitution, but not exceeding the reasonable costs of such transport by road over a distance of 80 kilometres, or such greater distance as is necessary to reach the nearest land that reasonably could have been acquired in substitution:
-- (b) An allowance for any improvements not readily removable from the land taken or acquired which are of particular use to a disabled owner or any disabled member of an owner's family and which are not reflected in the market value of the land.
+- (b) an allowance for any improvements not readily removable from the land taken or acquired which are of particular use to a disabled owner or any disabled member of an owner's family and which are not reflected in the market value of the land.
 
 (2) No person shall be entitled to compensation under this section unless—
 
@@ -1738,7 +1747,7 @@ Land Compensation Act 1961, s 5(5) (UK)
 
 (5) If the extent of land to be taken cannot be accurately defined when the offer is made, the offer shall be deemed to be an offer by way of compensation without prejudice to the right of the Minister to make an application under [section 79](#DLM46919), or the right of the owner to bring a claim for compensation under this Act upon the issue of a Proclamation or declaration under this Act, and if the compensation so assessed is less than the amount paid to the owner by way of compensation, then the award of the Tribunal shall be for the payment by the claimant to the respondent of the amount of the difference and the costs of the inquiry.
 
-(6) Subject to subsection (5), the acceptance of any offer may at the option of the owner be in full and final settlement of compensation or without prejudice to the owner's right to have compensation determined under this Part of this Act.
+(6) Subject to subsection (5), the acceptance of any offer may at the option of the owner be in full and final settlement of compensation or without prejudice to the owner's right to have compensation determined under this Part.
 
 (7) Nothing in this section shall inhibit or delay the bringing of a claim for compensation under [section 80](#DLM46920).
 
@@ -1754,7 +1763,7 @@ Land Compensation Act 1961, s 5(5) (UK)
 
 (1) Subject to [sections 99 to 101](#DLM46956), where any land is taken under this Act, and no agreement for the payment or determination of compensation has been made, the owner of any estate or interest in the land taken shall, notwithstanding the provisions of [section 77](#DLM46916), be entitled on application to the Minister or local authority to be made a formal offer of compensation for his estate or interest in the land taken.
 
-(2) The provisions of subsections (2), (3), (4) and (6) of [section 69](#DLM46376) of this Act shall apply to the making of an offer under this section, and every reference in those subsections to the Minister shall be read as a reference to the Minister or the local authority, as the case may require.
+(2) The provisions of subsections (2), (3), (4) and (6) of [section 69](#DLM46376) shall apply to the making of an offer under this section, and every reference in those subsections to the Minister shall be read as a reference to the Minister or the local authority, as the case may require.
 
 <a id="DLM46379"></a>
 
@@ -1769,7 +1778,7 @@ as the case may be.
 
 (2) If the Land Valuation Tribunal considers that the claimant in respect of any land taken or acquired for a public work has at any time after the relevant date done anything on or under the land with the purpose and effect of rendering the execution of the work more difficult or costly, the Tribunal shall take into account, by way of deduction from the amount of compensation to be awarded, any increase in the cost of executing the work caused or likely to be caused thereby; and if the Tribunal considers such increase in cost exceeds the value of the land taken, the award shall be for the payment by the claimant to the respondent of the amount of such excess and the costs of the inquiry.
 
-(3) The carrying out of repairs or maintenance to any improvements on the land to a value not exceeding, in any 3-yearly period, 15 percent of the value of the improvements on that land as shown on the valuation roll for the district, shall for the purposes of this section be deemed not to have been done with the purpose and effect of rendering the execution of the work on that land more difficult or costly.
+(3) The carrying out of repairs or maintenance to any improvements on the land to a value not exceeding, in any 3-yearly period, 15% of the value of the improvements on that land as shown on the valuation roll for the district, shall for the purposes of this section be deemed not to have been done with the purpose and effect of rendering the execution of the work on that land more difficult or costly.
 
 (4) Where any such claimant has at any time after the relevant date done anything on or under the land with the effect of rendering the execution of the work more difficult or costly he shall be presumed to have done so with that purpose unless he proves that in so doing he took reasonable precautions to avoid that effect.
 
@@ -1805,10 +1814,10 @@ and for the purposes of subsection (7), the period between the date of any such 
 - Section 71(6)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(8): amended, on 2 September 1996, by [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(8): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(9): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 71(9): amended, on 2 September 1996, by [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 71(10): amended, on 2 September 1996, by [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(9): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(10): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
 
@@ -1964,7 +1973,7 @@ there may, in the discretion of the notifying authority, be paid to the tenant b
 
 (1) Subject to subsection (2), where—
 
-- (a) land has been notified in any of the ways described in paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of the definition of the term **notified** in [section 59](#DLM46331), and the notification has subsequently been cancelled or withdrawn; or
+- (a) land has been notified in any of the ways described in paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of the definition of the term notified in [section 59](#DLM46331), and the notification has subsequently been cancelled or withdrawn; or
 - (b) a Proclamation or declaration has been revoked under [section 54](#DLM46324); or
 - (c) the Minister or a local authority has initiated negotiations for the acquisition for a public work of any land not previously advertised or available for sale, and the Minister or local authority discontinues the negotiations—
 
@@ -2033,11 +2042,11 @@ A claim for compensation may be made by the owner of any land who claims to be e
 
 - (a) the Minister or the local authority has issued a notice under [section 18(1)(a)](#DLM45783) in respect of the land; or
 - (b) the execution has been completed of every portion of the work which will affect the amount of the land of that person which will have to be taken for the work or which will injuriously affect or damage the land of that person; or
-- (c) the Minister or local authority and the owner of the land to be taken for any work have agreed to the land being taken and to the compensation being assessed in accordance with this Part of this Act.
+- (c) the Minister or local authority and the owner of the land to be taken for any work have agreed to the land being taken and to the compensation being assessed in accordance with this Part.
 
 (2) In any case to which subsection (1)(a) applies, the claimant shall by notice in writing require the Minister or local authority to indicate whether the Minister or local authority intends to proceed with the acquisition of the claimant's land.
 
-(3) If the Minister or local authority confirms the intention to acquire the land or if paragraph (b) or paragraph (c) of subsection (1) applies, the claimant shall proceed with the claim under this section and the making of such a claim shall operate for the purposes of [section 17](#DLM45778) as an agreement by the claimant under [section 17](#DLM45778) to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act.
+(3) If the Minister or local authority confirms the intention to acquire the land or if paragraph (b) or paragraph (c) of subsection (1) applies, the claimant shall proceed with the claim under this section and the making of such a claim shall operate for the purposes of [section 17](#DLM45778) as an agreement by the claimant under section 17 to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part.
 
 (4) If at the expiration of a period of 3 months from the date on which the notice pursuant to subsection (2) was given to the Minister, or local authority—
 
@@ -2046,10 +2055,10 @@ A claim for compensation may be made by the owner of any land who claims to be e
 
 then the claimant may advise the Minister or local authority in writing that the notice given under subsection (2) is to constitute—
 
-- (c) an agreement by the claimant to the claimant's estate or interest in that land being taken, subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act; or
+- (c) an agreement by the claimant to the claimant's estate or interest in that land being taken, subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part; or
 - (d) a withdrawal of the notice given in respect of the claimant's land under [section 18(1)(a)](#DLM45783).
 
-(5) In any case to which subsection (1)(b) applies, the making of a claim under this section in respect of any land to be taken shall operate, for the purposes of [section 17](#DLM45778), as an agreement by the claimant to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act.
+(5) In any case to which subsection (1)(b) applies, the making of a claim under this section in respect of any land to be taken shall operate, for the purposes of [section 17](#DLM45778), as an agreement by the claimant to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part.
 
 (6) Any requirement or claim made under this section shall—
 
@@ -2059,8 +2068,6 @@ then the claimant may advise the Minister or local authority in writing that the
 (7) If a Proclamation or declaration taking or acquiring the land has not been issued when the Land Valuation Tribunal commences to hear any claim made under this section, the Minister or the local authority shall, at the commencement of the hearing, notify as nearly as may be what land (if any) is proposed to be taken; and the Tribunal shall hear the claim and assess compensation as if that land had been so taken.
 
 (8) For the purpose of any claim made under this section the forms prescribed in [Schedules 3](#DLM48622) and [4](#DLM48630) may be varied to such extent as may be necessary to express the circumstances of the claim.
-
-1952 No 58 s 7
 
 <details><summary>Amendment history</summary>
 
@@ -2082,7 +2089,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 (2) On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under [section 17](#DLM45778) or [section 18](#DLM45783) or for the payment of the purchase price or compensation.
 
-(3) If Public Trust is unable to reach agreement with the Minister or local authority on the compensation to be paid it may, on behalf of any person referred to in subsection (1), make and pursue a claim in accordance with the provisions of this Part of this Act for any compensation payable under this Act.
+(3) If Public Trust is unable to reach agreement with the Minister or local authority on the compensation to be paid it may, on behalf of any person referred to in subsection (1), make and pursue a claim in accordance with the provisions of this Part for any compensation payable under this Act.
 
 (4) In any case to which subsection (3) applies, any period of time prescribed by or under this Act in respect of any such claim shall not commence to run before the date on which the order was made under subsection (1).
 
@@ -2094,6 +2101,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 - Section 81 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
@@ -2123,7 +2131,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 (1) Claims for compensation under this Act shall be served as follows:
 
 - (a) where the Minister is the respondent, by being sent by registered letter addressed to the chief executive of the department within the meaning of the Survey Act 1986 at the chief executive's office in Wellington or by being delivered at the office of the solicitor to the department within the meaning of the Survey Act 1986 in the office of the chief executive:
-- (b) where the Minister of Railways is the respondent, by being sent by registered letter addressed to the General Manager of Railways at the New Zealand Railways Corporation Office at Wellington, or by being delivered at that office:
+- (b) where the Minister of Railways is the respondent, by being sent by registered letter addressed to the General Manager of Railways at the New Zealand Railways Corporation office at Wellington, or by being delivered at that office:
 - (c) where a local authority is the respondent, by being sent by registered letter addressed to the local authority at its principal office, or by being delivered at that office.
 
 (2) In any such case, the claimant shall be entitled on demand to receive from the officer for the time being in charge of any such office a receipt stating the day on which the claim was delivered or received.
@@ -2134,6 +2142,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 - Section 83(1)(a): substituted, on 1 April 1988, by section 24 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 83(1)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 83(1)(b): amended, on 1 April 1982, pursuant to [section 120(5)](119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 
 </details>
 
@@ -2141,7 +2150,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 
 #### 84 Filing claims in District Court
 
-At any time after the expiration of 30 working days after the service of any claim under [section 83](#DLM46928), either the claimant or the respondent may file in the District Court nearest to where the land is situated a copy of the claim together with a notice in the form set out in [Schedule 4](#DLM48630) that he requires the claim to be heard by the Tribunal; and unless both the claimant and the respondent consent, the Tribunal shall not hear the claim earlier than 45 working days after the date of filing in the Court of that notice.
+At any time after the expiration of 30 working days after the service of any claim under [section 83](#DLM46928), either the claimant or the respondent may file in the District Court nearest to where the land is situated a copy of the claim together with a notice in the form set out in [Schedule 4](#DLM48630) that he requires the claim to be heard by the Tribunal; and unless both the claimant and the respondent consent, the Tribunal shall not hear the claim earlier than 45 working days after the date of filing in the court of that notice.
 
 1928 No 21 s 53
 
@@ -2185,7 +2194,7 @@ At any time after the expiration of 30 working days after the service of any cla
 
 #### 88 Award to be in writing
 
-The Land Valuation Tribunal shall make its award in writing, which shall be drawn up and signed by the District Court Judge constituting the Tribunal or, as the case may be, who is the Chairman of the Tribunal, as soon as practicable after its making; and the District Court Judge shall deliver or transmit the award to the Registrar of the High Court in the district in which the land is situated who shall file it in that Court.
+The Land Valuation Tribunal shall make its award in writing, which shall be drawn up and signed by the District Court Judge constituting the Tribunal or, as the case may be, who is the chairman of the Tribunal, as soon as practicable after its making; and the District Court Judge shall deliver or transmit the award to the Registrar of the High Court in the district in which the land is situated who shall file it in that court.
 
 1928 No 21 s 90(1)
 
@@ -2201,7 +2210,7 @@ The Land Valuation Tribunal may not award a gross sum in respect of 2 or more it
 
 #### 90 Costs in claims for compensation
 
-(1) Subject to the provisions of this section, the costs of a hearing by the Land Valuation Tribunal under this Part of this Act shall be in the discretion of the Tribunal, which may direct to and by whom and in what manner those costs or any part of them shall be paid.
+(1) Subject to the provisions of this section, the costs of a hearing by the Land Valuation Tribunal under this Part shall be in the discretion of the Tribunal, which may direct to and by whom and in what manner those costs or any part of them shall be paid.
 
 (2) Where the respondent has made an offer of any amount for compensation and the compensation awarded is less than the amount so offered, the Tribunal may order the claimant to bear his own costs and to pay the costs of the respondent in so far as the costs of either party are incurred after the making of the offer.
 
@@ -2259,13 +2268,13 @@ The Land Valuation Tribunal may, if it thinks fit, order that there be included 
 
 <a id="DLM46945"></a>
 
-#### 96 When title doubtful compensation, etc, to be paid to Public Trust—
+#### 96 When title doubtful compensation, etc, to be paid to Public Trust
 
 If any doubt or dispute arises as to the right of any person to receive any compensation awarded under this Act, or any purchase money or compensation agreed to be paid by the Minister or a local authority under this Act,—
 
 - (a) in the case of compensation exceeding $1,000 awarded by the Land Valuation Tribunal, the respondent may, within the period of 45 working days after the award has been filed in the High Court, cause the sum awarded to be paid to Public Trust; and Public Trust shall deal with and apply the money in such manner and shall pay it to such persons as the High Court, upon the application of any of the parties interested, may order:
 - (b) in the case of purchase money or compensation exceeding $1,000 agreed to be paid, the Minister or local authority, as the case may be, may pay the money to Public Trust; and the High Court may make such order in relation to it, upon the application of any of the parties interested, as it thinks just and proper; and Public Trust shall deal with and pay such purchase money or compensation in accordance with that order:
-- (c) in any case which may be heard or disposed of by the High Court under this section, that Court may order that all or any costs incurred in or in relation to the case, either before the Tribunal or the High Court, shall be paid by such of the parties, whether claimant, respondent, or a person so interested, or that such costs be apportioned between such parties in such manner respectively as the High Court may order; and that Court may vary or revoke any order previously made by the Tribunal as to costs:
+- (c) in any case which may be heard or disposed of by the High Court under this section, that court may order that all or any costs incurred in or in relation to the case, either before the Tribunal or the High Court, shall be paid by such of the parties, whether claimant, respondent, or a person so interested, or that such costs be apportioned between such parties in such manner respectively as the High Court may order; and that court may vary or revoke any order previously made by the Tribunal as to costs:
 - (d) in the case of compensation not exceeding $1,000 awarded by the Tribunal, or purchase money, or compensation not exceeding $1,000 agreed to be paid, the Minister or local authority, as the case may be, may pay it to the parties entitled to the rents and profits of the land or to Public Trust to be disbursed by it as it thinks fit.
 
 1928 No 21 s 91
@@ -2290,7 +2299,7 @@ If any doubt or dispute arises as to the right of any person to receive any comp
 
 the compensation or purchase money shall be dealt with as follows:
 
-- (c) if the compensation or purchase money amounts to $5,000 or more it shall be paid to Public Trust; and Public Trust shall apply it, upon an order of the High Court made on the petition of any person claiming any estate or interest in the money, to one or more of the following purposes:
+- (c) if the compensation or purchase money amounts to $5,000 or more it shall be paid to Public Trust; and Public Trust shall apply it, upon an order of the High Court made on the petition of any person claiming any estate or interest in the money, to 1 or more of the following purposes:
   - (i) to the discharge of any debt or encumbrance affecting the land, or affecting any land settled therewith, or to the same or like uses, trusts, or purposes:
   - (ii) in the purchase of other land to be conveyed, limited, and settled upon the like uses, trusts, or purposes:
   - (iii) in removing any buildings on the land, or substituting others in their place:
@@ -2452,7 +2461,7 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (6) If the Tribunal is satisfied that the owner is a person to whom subsection (1) applies, and that it would be just and proper to do so, it may order the notifying authority to act in accordance with that subsection.
 
-1928 No 21 s 101H(1)-(3); 1976 No 165 s 4
+1928 No 21 s 101H(1)–(3); 1976 No 165 s 4
 
 <details><summary>Amendment history</summary>
 
@@ -2488,7 +2497,7 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (7) On completion of such surveys (if any) as may be necessary, there shall be registered in the office of the District Land Registrar a certificate by the Minister, Minister of Railways, or the local authority, as the case may require, in the form set out in [Schedule 5](#DLM48634).
 
-(8) If a certificate of title for the land has not been issued, the certificate issued under this section by the Minister or Minister of Railways shall have the same effect as a warrant issued under the hand of the Governor-General in accordance with [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and shall be deemed to be such a warrant; and the District Land Registrar shall without fee issue a certificate of title for the land in form No 1 in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) to that Act.
+(8) If a certificate of title for the land has not been issued, the certificate issued under this section by the Minister or Minister of Railways shall have the same effect as a warrant issued under the hand of the Governor-General in accordance with [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and shall be deemed to be such a warrant; and the District Land Registrar shall without fee issue a certificate of title for the land in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act.
 
 (8A) If a certificate of title for the land has been issued, the certificate issued under this section by the Minister or Minister of Railways shall be deemed to be a memorandum of transfer of the land described in it from the Crown to the person to whom the land is granted; and the District Land Registrar shall register it without fee.
 
@@ -2520,13 +2529,11 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (19) Within 1 month after the registration of a certificate under this section, the grantor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the grantee.
 
-1928 No 21 ss 99, 101H(5)-(10); 1976 No 165 s 4
+1928 No 21 ss 99, 101H(5)–(10); 1976 No 165 s 4
 
 <details><summary>Amendment history</summary>
 
 - Section 107(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 107(5): amended, on 1 April 1988, by section 26(a) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 107(5): amended, on 1 April 1988, by section 26(b) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 107(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 107(7): amended, on 16 December 1983, by section 4(1) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107(8): amended, on 16 December 1983, by section 4(2) of the Public Works Amendment Act 1983 (1983 No 150).
@@ -2561,10 +2568,10 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 
 (5) Subject to subsection (6), all rents and profits derived from any lease or licence granted under this section shall be paid into—
 
-- (a) the Crown Bank Account, where the notifying authority is a Minister of the Crown:
+- (a) a Crown Bank Account, where the notifying authority is a Minister of the Crown:
 - (b) the appropriate revenue account of the notifying authority, in any other case.
 
-(6) Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands, and shall be administered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+(6) Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, and shall be administered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 (7) Nothing in this section shall oblige the notifying authority to grant a lease or licence on terms more favourable to the lessee or licensee than the lease or licence taken or acquired by the notifying authority.
 
@@ -2572,7 +2579,8 @@ the notifying authority (unless the lessee or licensee is to be granted an estat
 
 - Section 107A: inserted, on 16 December 1983, by section 5 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107A(1)(a): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 107A(5)(a): substituted, on 1 July 1989, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+-
+- Section 107A(5)(a): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 107A(6): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
@@ -2586,8 +2594,6 @@ Without affecting the authority of any other person to execute documents made or
 <details><summary>Amendment history</summary>
 
 - Section 108: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 108: amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
-- Section 108: amended, on 1 April 1988, by section 27 of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -2611,7 +2617,7 @@ Except as otherwise specially provided, any certificate of grant of land by a lo
 
 #### 109A Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means any Minister of the Crown.
+In this Part, unless the context otherwise requires, **Minister** means any Minister of the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -2623,7 +2629,7 @@ In this Part of this Act, unless the context otherwise requires, **Minister** me
 
 #### 110 Powers of entry for certain survey purposes
 
-(1) Subject to subsections (2) to (4), any person authorised either specifically or generally by the Minister or local authority, as the case may require, may, for the purposes of carrying out any public work or any proposed public work, and subject to the limitations of any authorisation so granted, enter and re-enter any land at reasonable times, with or without such assistance, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any survey in accordance with survey regulations made under the Cadastral Survey Act 2002.
+(1) Subject to subsections (2) to (4), any person authorised either specifically or generally by the Minister or local authority, as the case may require, may, for the purposes of carrying out any public work or any proposed public work, and subject to the limitations of any authorisation so granted, enter and re-enter any land at reasonable times, with or without such assistance, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any survey in accordance with survey regulations made under the Survey Act 1986.
 
 (2) Before exercising any of the powers conferred by subsection (1), the Minister or local authority shall, where practicable, give reasonable notice to the owner or occupier of the land, as the case may require, of the intention to exercise those powers.
 
@@ -2635,12 +2641,6 @@ In this Part of this Act, unless the context otherwise requires, **Minister** me
 - (b) his identity.
 
 1928 No 21 s 107
-
-<details><summary>Amendment history</summary>
-
-- Section 110(1): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
-
-</details>
 
 <a id="DLM46998"></a>
 
@@ -2665,12 +2665,12 @@ In this Part of this Act, unless the context otherwise requires, **Minister** me
 - (a) his authority; and
 - (b) his identity.
 
-(4) The owner or occupier may, within 10 working days after receiving the notice and after giving notice to the Minister or local authority, as the case may be, of his intention to do so, object to the District Court nearest to the land concerned, and the Court may summon the Minister or local authority, or his or its representative, to appear before the Court at a time and place named in the summons.
+(4) The owner or occupier may, within 10 working days after receiving the notice and after giving notice to the Minister or local authority, as the case may be, of his intention to do so, object to the District Court nearest to the land concerned, and the court may summon the Minister or local authority, or his or its representative, to appear before the court at a time and place named in the summons.
 
-(5) If it appears to the Court that the proposed survey or investigation is unreasonable or unnecessary the Court may—
+(5) If it appears to the court that the proposed survey or investigation is unreasonable or unnecessary the court may—
 
 - (a) order that the survey or investigation shall not be undertaken, or shall not be undertaken in the manner proposed; or
-- (b) direct that the survey or investigation be undertaken in such manner and subject to such limitations and restrictions as the Court thinks fit—
+- (b) direct that the survey or investigation be undertaken in such manner and subject to such limitations and restrictions as the court thinks fit—
 
 and all persons concerned shall be bound by any such order.
 
@@ -2695,7 +2695,7 @@ and all persons concerned shall be bound by any such order.
 
 (2) Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
 
-(3) On being satisfied that the proposed survey or investigation is necessary for the purposes of the proposed development, that the proposed development may properly be undertaken by the developer, and that the developer has taken all reasonable steps to negotiate an agreement for entry, the Court may make an order authorising the developer to:
+(3) On being satisfied that the proposed survey or investigation is necessary for the purposes of the proposed development, that the proposed development may properly be undertaken by the developer, and that the developer has taken all reasonable steps to negotiate an agreement for entry, the court may make an order authorising the developer to:
 
 - (a) enter and re-enter the land at reasonable times, with or without such assistants, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any kind of survey or investigation:
 - (b) dig and bore into the land and remove samples of it.
@@ -2704,7 +2704,7 @@ and all persons concerned shall be bound by any such order.
 
 - (a) how and when entry is to be made; and
 - (b) the specific powers intended to be exercised; and
-- (c) such other conditions as the Court thinks fit to impose.
+- (c) such other conditions as the court thinks fit to impose.
 
 (5) Before exercising any powers authorised by an order made under this section, the developer shall serve the order on the owner and occupier of the land to which the order relates.
 
@@ -2732,7 +2732,7 @@ and all persons concerned shall be bound by any such order.
 
 (2) Every person who wilfully obstructs any authorised person exercising any powers conferred on him by [section 110](#DLM46996) or [section 111](#DLM46998), or his assistants, in carrying out any such survey or investigation commits an offence against this Act.
 
-(3) Where any person is convicted of an offence under subsection (1), the Court may, in addition to imposing any penalty, order the person so convicted to pay the cost of repairing, restoring, or reinstating any trigonometrical station, survey peg, mark, block, post, pole, or temporary building so destroyed, mutilated, defaced, taken away, or altered as to position.
+(3) Where any person is convicted of an offence under subsection (1), the court may, in addition to imposing any penalty, order the person so convicted to pay the cost of repairing, restoring, or reinstating any trigonometrical station, survey peg, mark, block, post, pole, or temporary building so destroyed, mutilated, defaced, taken away, or altered as to position.
 
 1928 No 21 s 108
 
@@ -2744,7 +2744,7 @@ and all persons concerned shall be bound by any such order.
 
 #### 113 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **Minister** means the Minister of Lands
 
@@ -2766,7 +2766,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - (a) the lessee or licensee, if the land is owned by the Crown and held under lease or licence:
 - (b) the body or persons in whom the land or its control is vested, and the lessee or licensee (if any), if the land is a reserve or an endowment or is held in trust. Notwithstanding anything to the contrary in any Act or rule of law, the body or persons in whom any land or its control is so vested shall have authority to give any consent that may be required for the purposes of this section:
-- (c) the owner or Minister in charge of the Department of State that administers the land, if the land is not of a class referred to in paragraph (a) or paragraph (b):
+- (c) the owner or Minister in charge of the department of State that administers the land, if the land is not of a class referred to in paragraph (a) or paragraph (b):
 - (d) the Minister of Railways, if the land is held for a railway:
 - (e) the Minister of Conservation if the land is a public reserve, part of a public reserve, a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), or is managed by the Department of Conservation under [section 61](../1987/65-conservation-act-1987.md#DLM106966) or [section 62](../1987/65-conservation-act-1987.md#DLM106977) of that Act:
 - (f) *\[Repealed\]*
@@ -2783,10 +2783,9 @@ In this Part of this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 114(2)(e): substituted, on 1 April 1988, by section 31 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 114(2)(f): repealed, on 1 April 1988, by section 31 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 114(2)(e): substituted, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 114(2)(f): repealed, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(g): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 114(2)(g): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
 
 </details>
 
@@ -2794,7 +2793,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 115 Certificate of consent may be registered
 
-(1) Where it is proposed that land shall be declared to be road pursuant to [section 114](#DLM47315), and any consents required under subsection (2) have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the title to all land affected.
+(1) Where it is proposed that land shall be declared to be road pursuant to [section 114](#DLM47315), and any consents required under subsection (2) of that section have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the title to all land affected.
 
 (2) Every certificate under this section shall set out—
 
@@ -2849,7 +2848,6 @@ the Minister or territorial authority may notify the District Land Registrar to 
 <details><summary>Amendment history</summary>
 
 - Section 116(2)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 116(2)(c): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
 - Section 116(2)(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 116(2)(e): repealed, on 1 April 1988, by section 32 of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -2880,12 +2878,11 @@ the Minister or territorial authority may notify the District Land Registrar to 
 
 (9) Any land incorporated in a lease or licence under subsection (6) shall, subject to any consequential adjustment of rent, be held on the same tenure and on the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
-1928 No 21 s 149; 1948 No 39 s 29(3B)-(3F), (4), (5)
+1928 No 21 s 149; 1948 No 39 s 29(3B)–(3F), (4), (5)
 
 <details><summary>Amendment history</summary>
 
-- Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 2) 1989 (1989 No 139).
-- Section 117(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
 
@@ -2893,10 +2890,10 @@ the Minister or territorial authority may notify the District Land Registrar to 
 
 #### 118 Application of other Acts to stopped roads
 
-(1) Notwithstanding [section 117](#DLM47324), where any road or any portion of a road along the mark of mean high water springs of the sea, or along the bank of any river, or the margin of any lake (as the case may be) is stopped under [section 116](#DLM47320)—
+(1) Notwithstanding [section 117](#DLM47324), where any road or any portion of a road along the mark of mean high-water springs of the sea, or along the bank of any river, or the margin of any lake (as the case may be) is stopped under [section 116](#DLM47320)—
 
-- (a) [section 345(3)](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 (relating to esplanade reserves) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a road vested in a local authority (including a state highway vested in a local authority):
-- (b) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a state highway or other road vested in the Crown.
+- (a) [section 345(3)](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 (relating to esplanade reserves) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a road vested in a local authority (including a State highway vested in a local authority):
+- (b) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a State highway or other road vested in the Crown.
 
 (2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
@@ -2924,10 +2921,10 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 (4) Any land taken under subsection (1) and vested under subsection (2) in—
 
-- (a) the territorial authority, may be dealt with by the territorial authority in all respects as if it had been comprised in a road stopped under [section 116](#DLM47320) of this Act:
+- (a) the territorial authority, may be dealt with by the territorial authority in all respects as if it had been comprised in a road stopped under [section 116](#DLM47320):
 - (b) the Crown, shall be deemed to be stopped Government road.
 
-1948 No 39 s 29(6), (6A)-(6C)
+1948 No 39 s 29(6), (6A)–(6C)
 
 <a id="DLM47333"></a>
 
@@ -2957,12 +2954,11 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 (12) The provisions of subsections (8) to (11) shall apply in respect of consents under [section 119(3)](#DLM47332) to the taking of any land under that section as if they were consents under paragraph (b) or paragraph (c) or paragraph (i) of [section 114(2)](#DLM47315) to the declaration of the land as road.
 
-1948 No 39 s 29(7)-(11), (13)-(17)
+1948 No 39 s 29(7)–(11), (13)–(17)
 
 <details><summary>Amendment history</summary>
 
-- Section 120(5): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 2) 1989 (1989 No 139).
-- Section 120(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 120(5): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
 
@@ -2976,7 +2972,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 121: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 121: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -2988,7 +2984,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 122: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 122: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -2996,11 +2992,11 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <a id="DLM47343"></a>
 
-#### 123 Certain roads vested in Crown
+#### 123 Provisions relating to construction of motorways to apply to roads constructed pursuant to middle line
 
 <details><summary>Amendment history</summary>
 
-- Section 123: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 123: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3008,11 +3004,11 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <a id="DLM47346"></a>
 
-#### 124 Certain roads vested in Crown
+#### 124 Minister may make roads and declare Government or district roads
 
 <details><summary>Amendment history</summary>
 
-- Section 124: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 124: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3020,11 +3016,11 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <a id="DLM47348"></a>
 
-#### 125 Certain roads vested in Crown
+#### 125 Roads in areas where no territorial authority exists, etc
 
 <details><summary>Amendment history</summary>
 
-- Section 125: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 125: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3036,7 +3032,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 126: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 126: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3048,7 +3044,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 127: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 127: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3062,7 +3058,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 128: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 128: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3074,7 +3070,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 129: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 129: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3086,7 +3082,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 130: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 130: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3098,7 +3094,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 131: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 131: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3110,7 +3106,7 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
-- Section 132: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 132: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3133,32 +3129,32 @@ and, in relation to a road, means the authority having control of the road
 
 **road** includes a motorway, access way, and service lane.
 
-(2) The Authority may require the owner or occupier of any land adjoining a road or public work to do any of the following things:
+(2) The authority may require the owner or occupier of any land adjoining a road or public work to do any of the following things:
 
 - (a) to cut down, lower, or trim any tree, hedge, or shrub that is overhanging or overshadowing a road to such an extent as to damage the road, or to endanger or obstruct the lawful use of the road, or to be detrimental to the maintenance of the road and any associated drainage system:
 - (b) to cut down, lower, or trim any tree, hedge, or shrub, or remove any debris, if parts of it may be blown on to any road or public work or if it may otherwise interfere with the lawful use of the road or any public work:
 - (c) to cut down, lower, or trim any tree, hedge, or shrub on any land that is in such a position that it interferes with or is damaging, or is likely to interfere with or damage, any road or public work or the construction, operation, or maintenance of any road or public work:
 - (d) to cut down or grub up, and remove any tree, hedge, or shrub that is obstructing a road or its drainage system owing to the growth of any vegetation or the spreading of roots upon or under the road up to its middle line:
-- (e) to cut down, lower, or trim any tree, hedge, or shrub, or to lower or remove any wall, fence, or other structure, that in the opinion of the Authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
+- (e) to cut down, lower, or trim any tree, hedge, or shrub, or to lower or remove any wall, fence, or other structure, that in the opinion of the authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
 - (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 129](#DLM47358) and notice of termination has not been issued.
 
 (3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
 
-(4) A copy of any such application shall be served on the Authority either before or immediately after it is lodged with the Court.
+(4) A copy of any such application shall be served on the authority either before or immediately after it is lodged with the court.
 
-(5) The Registrar of the Court shall give notice of the time and place fixed for the hearing of the application to the applicant and the Authority, and they shall be entitled to be present and to be heard, either personally or by their counsel or by an officer of the Authority.
+(5) The Registrar of the court shall give notice of the time and place fixed for the hearing of the application to the applicant and the authority, and they shall be entitled to be present and to be heard, either personally or by their counsel or by an officer of the authority.
 
-(6) On hearing the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+(6) On hearing the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
 (7) Every person on whom a notice has been served under this section commits an offence against this Act if he fails to comply with the requirement contained in the notice within 1 month after—
 
-- (a) the expiry of the time in which application may be made to a Court, if he has not exercised that right; or
-- (b) the date of the Court's order, if an application to set aside the notice has been made and it has not been set aside; or
-- (c) the date on which any application to the Court has been withdrawn by the applicant—
+- (a) the expiry of the time in which application may be made to a court, if he has not exercised that right; or
+- (b) the date of the court's order, if an application to set aside the notice has been made and it has not been set aside; or
+- (c) the date on which any application to the court has been withdrawn by the applicant—
 
-whichever is the later, and shall be liable on summary conviction to a fine not exceeding $5 for every day or part of a day during which the offence has continued; and the Authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
+whichever is the later, and shall be liable on summary conviction to a fine not exceeding $5 for every day or part of a day during which the offence has continued; and the authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
 
-(8) All costs and expenses incurred by an Authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the Authority.
+(8) All costs and expenses incurred by an authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the authority.
 
 (9) The power of entry conferred by subsection (7) may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
 
@@ -3174,7 +3170,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 134 Service of notice
 
-(1) If, under the provisions of [section 133](#DLM47366), a requirement is made by an Authority, the requirement shall be by notice in writing signed by any person appointed either generally or specially by the Authority for the purpose of giving such notices and shall be served in accordance with [section 4](#DLM45738).
+(1) If, under the provisions of [section 133](#DLM47366), a requirement is made by an authority, the requirement shall be by notice in writing signed by any person appointed either generally or specially by the authority for the purpose of giving such notices and shall be served in accordance with [section 4](#DLM45738).
 
 (2) If the notice is served by being published in a newspaper, the authority shall also affix a copy of the notice upon a conspicuous part of the property in respect of which the notice is issued, or on some public road adjacent to it.
 
@@ -3184,13 +3180,13 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 135 Emergency work on trees, etc
 
-(1) Notwithstanding anything in [section 133](#DLM47366), if there is imminent danger to life or property, or a likelihood of serious interference with any road or public work, arising from any tree, hedge, plant, or debris, the Authority may, on giving such oral notice to the occupier or (if there is no occupier) the owner of the land on which the tree, hedge, plant, or debris is situated as is practicable in the circumstances, enter on the land and do such work as is necessary and sufficient to remove the danger or serious interference for such period as will be sufficient to enable the Authority to take action under [section 133](#DLM47366) in respect of any further work that may be necessary.
+(1) Notwithstanding anything in [section 133](#DLM47366), if there is imminent danger to life or property, or a likelihood of serious interference with any road or public work, arising from any tree, hedge, plant, or debris, the authority may, on giving such oral notice to the occupier or (if there is no occupier) the owner of the land on which the tree, hedge, plant, or debris is situated as is practicable in the circumstances, enter on the land and do such work as is necessary and sufficient to remove the danger or serious interference for such period as will be sufficient to enable the authority to take action under section 133 in respect of any further work that may be necessary.
 
-(2) If any Authority exceeds the powers conferred by this section or causes any unnecessary damage to be done, the work shall be deemed not to have been authorised by this section.
+(2) If any authority exceeds the powers conferred by this section or causes any unnecessary damage to be done, the work shall be deemed not to have been authorised by this section.
 
 (3) If, under subsection (1), entry is made on any land without notice, advice that entry has been so made shall be given to the owner or occupier of the land as soon thereafter as is practicable, and if the owner or occupier cannot be found, the notice shall be displayed in a prominent place on the land.
 
-(4) All costs and expenses incurred by an Authority in lawfully carrying out any work under this section may be recovered as a debt due to the Authority from the person who would have been liable to pay if the work had been done under [section 133](#DLM47366).
+(4) All costs and expenses incurred by an authority in lawfully carrying out any work under this section may be recovered as a debt due to the authority from the person who would have been liable to pay if the work had been done under [section 133](#DLM47366).
 
 1928 No 21 s 172A; 1956 No 39 s 4
 
@@ -3198,13 +3194,19 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 ## Part 10 Access ways and service lanes
 
+<details><summary>Amendment history</summary>
+
+- Part 10: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+
+</details>
+
 <a id="DLM47377"></a>
 
 #### 136 Minister may construct access ways and service lanes
 
 <details><summary>Amendment history</summary>
 
-- Section 136: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 136: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3216,7 +3218,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 137: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 137: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3226,13 +3228,19 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 ## Part 11 Motorways
 
+<details><summary>Amendment history</summary>
+
+- Part 11: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+
+</details>
+
 <a id="DLM47387"></a>
 
 #### 137A Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Section 137A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 137A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3244,7 +3252,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 138: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 138: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3256,7 +3264,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 139: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 139: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3268,7 +3276,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 140: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 140: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3280,7 +3288,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 141: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 141: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3292,7 +3300,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 142: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 142: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3304,7 +3312,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 143: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 143: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3316,7 +3324,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 144: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 144: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3328,7 +3336,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 145: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 145: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3340,7 +3348,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 146: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 146: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3352,7 +3360,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 147: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 147: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3364,7 +3372,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 148: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 148: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3376,7 +3384,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 148A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 148A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3388,7 +3396,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 148B: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 148B: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3400,7 +3408,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 149: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 149: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3412,7 +3420,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 150: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 150: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3424,7 +3432,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 151: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 151: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3436,7 +3444,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 152: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 152: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3446,13 +3454,19 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 ## Part 12 Limited access roads
 
+<details><summary>Amendment history</summary>
+
+- Part 12: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+
+</details>
+
 <a id="DLM47720"></a>
 
 #### 152A Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Section 152A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 152A: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3464,7 +3478,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 153: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 153: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3476,7 +3490,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 154: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 154: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3488,7 +3502,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 155: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 155: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3500,7 +3514,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 156: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 156: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3512,7 +3526,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 157: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 157: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3524,7 +3538,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 158: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 158: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3536,7 +3550,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 159: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 159: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3548,7 +3562,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 160: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 160: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3560,7 +3574,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 161: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 161: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3572,7 +3586,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 162: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 162: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3584,7 +3598,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 <details><summary>Amendment history</summary>
 
-- Section 163: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 163: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -3598,7 +3612,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 163A Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means the Minister of Transport.
+In this Part, unless the context otherwise requires, **Minister** means the Minister of Transport.
 
 <details><summary>Amendment history</summary>
 
@@ -3714,7 +3728,7 @@ and the Minister has not provided access to the land so cut off or between the p
 
 (3) Where the Minister is satisfied that alternative access has become available to any land that has been granted an access under this section, the Minister may close any access provided under this section on giving not less than 3 months' notice in writing to the owner and occupier of the land affected.
 
-(4) If the owner or occupier of any land to which subsection (1) applies objects to any decision of the Minister under this section, the Minister shall appoint a competent person to confer with the owner and, if possible, to agree with him as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the Court thereon shall be final.
+(4) If the owner or occupier of any land to which subsection (1) applies objects to any decision of the Minister under this section, the Minister shall appoint a competent person to confer with the owner and, if possible, to agree with him as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the court thereon shall be final.
 
 1928 No 21 s 222
 
@@ -3735,7 +3749,7 @@ and the Minister has not provided access to the land so cut off or between the p
 
 (2) Before commencing any such alteration, the Minister shall cause a plan of it to be prepared and to be submitted to the local authority having the control of the work proposed to be altered, or to the owner of the water supply pipe or gas supply pipe, power supply, or link, or other work, as the case may be.
 
-(3) If the local authority or owner objects to the proposed alteration, the Minister shall appoint a competent person to confer with the authority or owner, and to agree with it or him as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the Court thereon shall be final.
+(3) If the local authority or owner objects to the proposed alteration, the Minister shall appoint a competent person to confer with the authority or owner, and to agree with it or him as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the court thereon shall be final.
 
 (4) The Minister may at any time interfere with any such road, public work, pipe, power supply, or link so far as is necessary to effect all necessary repairs on any railway lawfully constructed thereon, but shall give to such local authority or owner not less than 10 working days' notice of his intention to do so, except in the circumstances set out in subsection (5).
 
@@ -3797,9 +3811,9 @@ and the Minister has not provided access to the land so cut off or between the p
 - (g) a statement of the owner or occupier's rights under subsection (3); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this Act.
 
-(3) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the engineer or other person of his intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the engineer or other person to appear before the Court at a time and place to be named in the summons.
+(3) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the engineer or other person of his intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the engineer or other person to appear before the court at a time and place to be named in the summons.
 
-(4) If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+(4) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
 - (a) order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 - (b) direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit—
@@ -3846,6 +3860,8 @@ and that the railway and rolling stock are in good and efficient repair and may 
 <details><summary>Amendment history</summary>
 
 - Section 175: amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 175(a): amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 175(b): amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -3979,9 +3995,10 @@ The Crown is hereby empowered to construct and maintain any defence work in acco
 
 <details><summary>Amendment history</summary>
 
+- Section 184 heading: amended, on 1 April 1988, by section 46 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 184: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
-- Section 184: amended, on 1 July 1992, by section 46 of the Building Act 1991 (1991 No 150).
-- Section 184: amended, on 1 April 1988, by section 92(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 184: amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 184: amended, on 1 April 1988, by section 46 of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -3996,6 +4013,12 @@ Every person commits an offence and shall be liable on summary conviction to a f
 <a id="DLM47795"></a>
 
 ## Part 16 Protection of public works (including aerodromes)
+
+<details><summary>Amendment history</summary>
+
+- Part 16: repealed, on 1 October 1991, pursuant to [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
 
 <a id="DLM47796"></a>
 
@@ -4035,7 +4058,7 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 <a id="DLM48102"></a>
 
-#### 187A Control of use of land to be transferred to State enterprises
+#### 187A Control of use of land transferred to State enterprises
 
 <details><summary>Amendment history</summary>
 
@@ -4099,7 +4122,7 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 
 (2) Where a natural lake exists before the construction of a Government work, or a work acquired by the Crown, which increases the area of that lake, the whole of the lake as so increased in area shall be deemed to be a natural lake for the purposes of this section.
 
-(3) In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and subsection (4) of this section, the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
+(3) In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
 
 - (a) prohibiting, or permitting, regulating, and prescribing terms and conditions for, the use of the lake or its waters or any part of it or its waters:
 - (b) prohibiting, or permitting, regulating, and prescribing terms and conditions for, the discharge into or placing in the lake of any solid or liquid matter likely to settle in the lake, or cause an obstruction in it, or interfere with any authority or person lawfully using the lake, or its waters, or any part of it or its waters:
@@ -4107,7 +4130,7 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 
 (4) Any regulations made under subsection (3)(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
 
-(5) Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any one or more of such lakes.
+(5) Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any 1 or more of such lakes.
 
 (6) The power of making regulations under this section shall be exercisable in respect of such parts of any natural lake as lie within 350 metres from—
 
@@ -4146,7 +4169,7 @@ where a work designed for the control of the level of the waters of the lake is 
 
 (6) Any such licence, permit, or privilege may be immediately revoked upon the breach of any of the terms or conditions upon or subject to which it is granted, or if in the opinion of the Minister or local authority concerned the service of the public so requires.
 
-(7) If the secondary use authorised by any such notice includes the general characteristics of a reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or of a National Park within the meaning of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the Minister, by the same or another notice, may specify which (if any) of the provisions of either of those Acts shall apply to the land, and may vest the control of it in—
+(7) If the secondary use authorised by any such notice includes the general characteristics of a reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or of a national park within the meaning of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the Minister, by the same or another notice, may specify which (if any) of the provisions of either of those Acts shall apply to the land, and may vest the control of it in—
 
 - (a) any local authority;
 - (b) the Minister of Internal Affairs;
@@ -4159,6 +4182,8 @@ on such conditions as may be prescribed in the notice, and may make such other p
 (8) Any notice under this section may from time to time be amended or revoked by a subsequent notice.
 
 (9) Nothing in this section shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+1948 No 39 s 37
 
 <details><summary>Amendment history</summary>
 
@@ -4186,7 +4211,7 @@ on such conditions as may be prescribed in the notice, and may make such other p
 
 (1) All revenue arising out of the granting of licences, permits, or privileges under [section 191](#DLM48120) or under regulations in force under [section 190](#DLM48113), and all fees, dues, and charges received by virtue of section 191 or those regulations shall—
 
-- (a) in the case of works under the control of the Minister, be paid into the Account to which the cost of the public work has been charged:
+- (a) in the case of works under the control of the Minister, be paid into the account to which the cost of the public work has been charged:
 - (b) in the case of works under the control of a local authority, be paid into the general revenues of the local authority.
 
 (2) All expenditure arising out of the granting of licences, permits, or privileges under [section 191](#DLM48120) or under regulations in force under [section 190](#DLM48113), and all refunds of fees, dues, and charges made and all compensation paid by virtue of sections 191 and [192](#DLM48126) or those regulations shall—
@@ -4209,6 +4234,12 @@ on such conditions as may be prescribed in the notice, and may make such other p
 <a id="DLM48129"></a>
 
 ## Part 18 Government drains
+
+<details><summary>Amendment history</summary>
+
+- Part 18: repealed, on 1 April 1988, pursuant to section 52 of the Public Works Amendment Act 1988 (1988 No 43).
+
+</details>
 
 <a id="DLM48130"></a>
 
@@ -4254,7 +4285,7 @@ This Part shall apply only to irrigation schemes owned by the Crown, irrigation 
 
 #### 196 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **development period** means the initial seasons of supply as specified by Order in Council under [section 208](#DLM48181)
 
@@ -4262,13 +4293,13 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **irrigation district** means an irrigation district constituted by Order in Council under [section 208](#DLM48181)
 
-**land**, in relation to any occupier or ratepayer in any irrigation district or proposed irrigation district, means all land occupied by that person in the district or proposed district which aggregates not less than such area as may be specified by Order in Council under [section 208](#DLM48181) of this Act
+**land**, in relation to any occupier or ratepayer in any irrigation district or proposed irrigation district, means all land occupied by that person in the district or proposed district which aggregates not less than such area as may be specified by Order in Council under [section 208](#DLM48181)
 
 **Minister** means the Minister of Agriculture
 
 **occupier**, in relation to any land, means the person in actual possession of the land or, if there is no such person, means the owner in fee simple of the land
 
-**season** means such period, not exceeding one year, as may be specified by Order in Council under [section 208](#DLM48181) as commencing on a day specified in that order
+**season** means such period, not exceeding 1 year, as may be specified by Order in Council under [section 208](#DLM48181) as commencing on a day specified in that order
 
 **water supply works** means any water supply works constructed under this Act or any former Public Works Act relating to irrigation, including any races for the supply of water to any land in any irrigation district, whether or not such works are wholly in an irrigation district.
 
@@ -4301,7 +4332,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 198 Minister may appoint territorial authority or catchment board as his agent
 
-The Minister may, by agreement with any territorial authority or catchment board, appoint that territorial authority or catchment board as his agent to exercise on his behalf any of the powers or functions conferred upon him under this Part of this Act.
+The Minister may, by agreement with any territorial authority or catchment board, appoint that territorial authority or catchment board as his agent to exercise on his behalf any of the powers or functions conferred upon him under this Part.
 
 <a id="DLM48161"></a>
 
@@ -4329,7 +4360,7 @@ Public notification of an investigation by the Minister, territorial authority, 
 
 <details><summary>Amendment history</summary>
 
-- Section 201 was repealed, as from 1 April 1988, by section 55 Public Works Amendment Act 1988 (1988 No 43).
+- Section 201: repealed, on 1 April 1988, by section 55 of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -4354,7 +4385,7 @@ Public notification of an investigation by the Minister, territorial authority, 
   - (x) the general conditions of supply, including any proposed basis of allocation of water;
   - (xi) any factors which may have a bearing on supply generally or in particular cases;
   - (xii) the intended order of construction or availability of supply to any specified part of the scheme;
-  - (xiii) the minimum percentage, being not less than 60 percent, of valid votes cast at any poll under this Part of this Act required by the Minister to be in favour of the proposed irrigation scheme as a prerequisite to its construction;
+  - (xiii) the minimum percentage, being not less than 60%, of valid votes cast at any poll under this Part required by the Minister to be in favour of the proposed irrigation scheme as a prerequisite to its construction;
   - (xiv) the season; and
   - (xv) the minimum aggregate area of land occupied by any occupier that it is proposed to include in the proposed irrigation scheme:
 - (b) such other matters as the Minister considers relevant.
@@ -4367,12 +4398,12 @@ Public notification of an investigation by the Minister, territorial authority, 
 
 <details><summary>Amendment history</summary>
 
-- Section 201(1): amended, on 1 April 1988, by section 56(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 201(1)(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 201(1)(a)(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 201(1)(a)(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
-- Section 201(1)(a)(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 201(3): amended, on 1 April 1988, by section 56(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1): amended, on 1 April 1988, by section 56(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1)(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1)(a)(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(1)(a)(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
+- Section 202(1)(a)(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(3): amended, on 1 April 1988, by section 56(3) of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -4380,7 +4411,7 @@ Public notification of an investigation by the Minister, territorial authority, 
 
 #### 203 Poll for proposed irrigation scheme
 
-(1) Subject to [section 207](#DLM48179) and subsection (2) of this section, at the time of the public notification under [section 202](#DLM48166) of charges and of a description of the proposed scheme, or at any time thereafter, the Minister shall arrange for a poll to be taken on the question whether the proposed irrigation scheme should be undertaken.
+(1) Subject to [section 207](#DLM48179) and subsection (2), at the time of the public notification under [section 202](#DLM48166) of charges and of a description of the proposed scheme, or at any time thereafter, the Minister shall arrange for a poll to be taken on the question whether the proposed irrigation scheme should be undertaken.
 
 (2) If the Minister is of the opinion that the acceptability of any proposed irrigation scheme could be fairly ascertained by an inquiry in writing of all the persons who are ratepayers in respect of land in the proposed irrigation district, the Minister may dispense with a poll and arrange to notify by post the said ratepayers of the charges and the description of the proposed scheme as notified under [section 202](#DLM48166).
 
@@ -4402,7 +4433,7 @@ Public notification of an investigation by the Minister, territorial authority, 
 
 (2) Where the proposed irrigation district extends over the district of 2 or more such territorial authorities, the special rolls so prepared for the several districts may be taken together, and the rolls so taken shall be the special roll of electors for the purposes of the poll to be taken under this Part.
 
-(3) If, under this Part, a poll is to be taken of all or any of the ratepayers in the districts of 2 or more territorial authorities jointly, the Minister may select and appoint 1 of those territorial authorities to be the principal authority for the purposes of the poll.
+(3) If, under this Part, a poll is to be taken of all or any of the ratepayers in the districts of 2 or more territorial authorities jointly, the Minister may select and appoint one of those territorial authorities to be the principal authority for the purposes of the poll.
 
 1975 No 138 s 8
 
@@ -4439,7 +4470,7 @@ The Minister or the local authority intending to take any poll under this Part s
 
 (2) On the day so specified a poll shall be taken by each territorial authority whose district or part of it is included in the proposed irrigation district, and, subject to any necessary modifications and to any direction given by the Minister, the poll shall be taken in the manner provided under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
-(3) The reasonable cost of every poll under this Part that is not held simultaneously with the election of members of any local authority, and the reasonable additional costs incurred by a local authority for any poll under this Part of this Act that is held simultaneously with the election of members of the local authority, may be paid by the Crown out of money appropriated by Parliament for the purpose.
+(3) The reasonable cost of every poll under this Part that is not held simultaneously with the election of members of any local authority, and the reasonable additional costs incurred by a local authority for any poll under this Part that is held simultaneously with the election of members of the local authority, may be paid by the Crown out of money appropriated by Parliament for the purpose.
 
 (4) Any dispute arising as to the amount to be paid by the Crown to any local authority under this section shall be determined by the Controller and Auditor-General after such inquiry as he thinks fit to make, and the decision of the Controller and Auditor-General in any such dispute shall be final.
 
@@ -4447,7 +4478,7 @@ The Minister or the local authority intending to take any poll under this Part s
 
 <details><summary>Amendment history</summary>
 
-- Section 207(2): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 2001 No 35).
+- Section 207(2): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 
 </details>
 
@@ -4455,7 +4486,7 @@ The Minister or the local authority intending to take any poll under this Part s
 
 #### 208 Constitution of district, etc
 
-(1) If, of the valid votes cast at any poll taken under [section 207](#DLM48179), not less than the percentage of the valid votes stipulated in the public notification under [section 202(1)](#DLM48166) required to be in favour of the proposed irrigation scheme are so in favour, or if all the persons who are ratepayers in respect of land in the proposed irrigation district advise the Minister in writing under [section 203](#DLM48173) of their agreement to the proposed irrigation scheme and the charges and other matters relating to the proposed scheme as so notified to them, the Governor-General may by Order in Council constitute as an irrigation district the land the Minister has notified under [section 202](#DLM48166) to be a proposed irrigation district and specify the charges, conditions of supply, and any other relevant matters as notified under the said section 202.
+(1) If, of the valid votes cast at any poll taken under [section 207](#DLM48179), not less than the percentage of the valid votes stipulated in the public notification under [section 202(1)](#DLM48166) required to be in favour of the proposed irrigation scheme are so in favour, or if all the persons who are ratepayers in respect of land in the proposed irrigation district advise the Minister in writing under [section 203](#DLM48173) of their agreement to the proposed irrigation scheme and the charges and other matters relating to the proposed scheme as so notified to them, the Governor-General may by Order in Council constitute as an irrigation district the land the Minister has notified under section 202 to be a proposed irrigation district and specify the charges, conditions of supply, and any other relevant matters as notified under the said section 202.
 
 (2) Where the Minister is of the opinion that—
 
@@ -4510,7 +4541,7 @@ and the Governor-General may, by Order in Council amend accordingly the Order in
 
 #### 209 Basic charge
 
-Notwithstanding that a basic charge may have been notified under [section 202](#DLM48166) or adjusted under [section 210](#DLM48188) of this Act (before its repeal), the Governor-General may from time to time, by Order in Council, determine the basic charge for each hectare of irrigable land in any irrigation district.
+Notwithstanding that a basic charge may have been notified under [section 202](#DLM48166) or adjusted under [section 210](#DLM48188) (before its repeal), the Governor-General may from time to time, by Order in Council, determine the basic charge for each hectare of irrigable land in any irrigation district.
 
 <details><summary>Amendment history</summary>
 
@@ -4548,7 +4579,7 @@ Notwithstanding that a water availability charge may have been notified under [s
 
 <details><summary>Amendment history</summary>
 
-- Section 212: substituted, on 3 July 1990, by [section 21(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211858) of the Irrigation Schemes Act 1990 (1990 No 52).
+- Section 212: repealed, on 3 July 1990, by [section 21(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211858) of the Irrigation Schemes Act 1990 (1990 No 52).
 
 </details>
 
@@ -4558,7 +4589,7 @@ Notwithstanding that a water availability charge may have been notified under [s
 
 #### 212A Alternative to basic and water availability charges
 
-(1) Notwithstanding anything in this Act, the Minister may elect not to set a basic charge and a water availability charge, but instead to set one or more charges in substitution therefor to recover from the occupiers in the scheme their share of capital, operation, and maintenance costs on a basis appropriate to the scheme.
+(1) Notwithstanding anything in this Act, the Minister may elect not to set a basic charge and a water availability charge, but instead to set 1 or more charges in substitution therefor to recover from the occupiers in the scheme their share of capital, operation, and maintenance costs on a basis appropriate to the scheme.
 
 (2) The amount of any charge set under this section and the basis upon which it may subsequently be varied shall be included in the notice given under [section 202(1)(a)](#DLM48166) in place of the matters specified in subparagraphs (iii) to (v) and (vii) of that paragraph.
 
@@ -4580,16 +4611,16 @@ Notwithstanding that a water availability charge may have been notified under [s
 
 #### 213 Determination of interest
 
-For the purposes of [sections 209 to 212](#DLM48186), interest shall be calculated at yearly rests and the rate of interest shall be the standard rate chargeable at the relevant time by the The National Bank in respect of loans which may be made by the The National Bank for development works of a comparable nature on farm land.
+For the purposes of [sections 209 to 212](#DLM48186), interest shall be calculated at yearly rests and the rate of interest shall be the standard rate chargeable at the relevant time by The National Bank in respect of loans which may be made by The National Bank for development works of a comparable nature on farm land:
 
-Provided that the Minister may specify the addition of a further percentage to the interest rate to compensate for any deferral in the recovery of principal and interest when charges are set under [section 212A](#DLM48194).
+provided that the Minister may specify the addition of a further percentage to the interest rate to compensate for any deferral in the recovery of principal and interest when charges are set under [section 212A](#DLM48194).
 
 1975 No 138 s 17
 
 <details><summary>Amendment history</summary>
 
-- Section 213: amended, on 1 July 1994, pursuant to [section 5(1)(a)](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116917) of the National Bank of New Zealand Limited (1994 No 3).
-- Section 213 proviso: inserted, on 30 March 1987, by section 2(2) of the Public Works Amendment Act 1987 (1987 No 62).
+- Section 213: amended, on 1 July 1994, pursuant to [section 5(1)(a)](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116917) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).
+- Section 213 proviso: added, on 30 March 1987, by section 2(2) of the Public Works Amendment Act 1987 (1987 No 62).
 
 </details>
 
@@ -4597,7 +4628,7 @@ Provided that the Minister may specify the addition of a further percentage to t
 
 #### 214 Liability of occupier for annual charge
 
-(1) Except where a water availability agreement referred to in [section 216](#DLM48305) is entered into and the annual charge payable under that agreement is greater than the annual basic charge payable in respect of any land, every occupier of land in an irrigation district shall (subject to any deferments of charges for the development period as provided for in [section 202](#DLM48166) and the recovery of the deferred charges by approximately equal amounts) pay to the Minister an annual charge for each of the seasons in the period specified in the notice under [section 202(1)(a)(vi)](#DLM48166).
+(1) Except where a water availability agreement referred to in [section 216](#DLM48305) is entered into and the annual charge payable under that agreement is greater than the annual basic charge payable in respect of any land, every occupier of land in an irrigation district shall (subject to any deferments of charges for the development period as provided for in [section 202](#DLM48166) and the recovery of the deferred charges by approximately equal amounts) pay to the Minister an annual charge for each of the seasons in the period specified in the notice under section 202(1)(a)(vi).
 
 (2) The annual charge referred to in subsection (1) as the liability of an occupier shall be an amount calculated in accordance with the following formula:
 
@@ -4624,7 +4655,7 @@ where—
 
 (4) In determining from time to time the irrigable area of land, the Minister shall take into consideration any request made in writing by an occupier as to the irrigable area of any part of his land.
 
-(5) Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Authority shall each appoint an assessor to determine the matter, and, subject to subsection (6), the decision of the assessors shall be final.
+(5) Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Minister shall each appoint an assessor to determine the matter, and, subject to subsection (6), the decision of the assessors shall be final.
 
 (6) Where the assessors appointed under subsection (5) are unable to agree on the irrigable area of the land of any occupier the assessors shall—
 
@@ -4653,7 +4684,7 @@ and the decision of the adjudicator shall be final.
 
 (3) The Minister, for and on behalf of the Crown, may enter into a water availability agreement with the occupier of any land in the irrigation district. Every such agreement shall be in accordance with any allocations and conditions the Minister has determined under subsections (1) and (10).
 
-(4) Every occupier of land in respect of which a water availability agreement is entered into with the Minister shall, subject to the provisions of subsection (7) and subject to any deferments of charges for the development period as provided for in [section 202](#DLM48166) and the recovery of the deferred charges, pay to the Minister an annual water availability charge for each of the seasons in the period specified in the notice under [section 202(1)(a)(vi)](#DLM48166).
+(4) Every occupier of land in respect of which a water availability agreement is entered into with the Minister shall, subject to the provisions of subsection (7) and subject to any deferments of charges for the development period as provided for in [section 202](#DLM48166) and the recovery of the deferred charges, pay to the Minister an annual water availability charge for each of the seasons in the period specified in the notice under section 202(1)(a)(vi).
 
 (5) The annual water availability charge referred to in subsection (4) as the liability of an occupier shall be an amount calculated in accordance with the following formula:
 
@@ -4732,7 +4763,7 @@ where—
 
 #### 219 Penalty for late payment
 
-(1) Subject to subsection (2), if demand is made in writing after the end of any season for payment of any annual basic charge or annual water availability charge or any other charge payable under this Part for the immediately preceding season, and payment is not made within 28 days after the date of the demand, the occupier shall pay to the Minister, in addition, an amount equal to 10 percent of the amount not paid.
+(1) Subject to subsection (2), if demand is made in writing after the end of any season for payment of any annual basic charge or annual water availability charge or any other charge payable under this Part for the immediately preceding season, and payment is not made within 28 days after the date of the demand, the occupier shall pay to the Minister, in addition, an amount equal to 10% of the amount not paid.
 
 (2) The Minister may, if he considers the circumstances so warrant, reduce or waive the additional amount to be so paid.
 
@@ -4864,15 +4895,15 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 (13) *\[Repealed\]*
 
-(14) If default is made by a local authority for more than 14 days in payment of any amount due by it under an agreement entered into under this section, the amount in respect of which default has been made, together with interest at the rate of 8 percent per annum or at such other rate as may be provided by the agreement, shall be recoverable as a debt due by the local authority in default to the Crown or, as the case may be, to the other local authority to which the amount should have been paid.
+(14) If default is made by a local authority for more than 14 days in payment of any amount due by it under an agreement entered into under this section, the amount in respect of which default has been made, together with interest at the rate of 8% per annum or at such other rate as may be provided by the agreement, shall be recoverable as a debt due by the local authority in default to the Crown or, as the case may be, to the other local authority to which the amount should have been paid.
 
 (15) A certificate under the hand of the Controller and Auditor-General shall, until the contrary is proved, be sufficient evidence of the amount in respect of which default has been so made and of the date on which it was payable.
 
-(16) Without prejudice to the provisions of subsections (14) and (15), the Minister, for the purposes of recovering any amount due and payable by a local authority under any agreement entered into under this section, may appoint a receiver with power from time to time to make, levy, and collect a rate on all the rateable property in the whole or any specified part or parts of the district of the local authority in default, and for that purpose the receiver has all the powers of a receiver appointed under [section 40B](../1993/122-receiverships-act-1993.md#DLM327779) of the Receiverships Act 1993 and the provisions of [sections 40B to 40D](../1993/122-receiverships-act-1993.md#DLM327779) of that Act, with the necessary modifications, apply accordingly.
+(16) Without prejudice to the provisions of subsections (14) and (15), the Minister, for the purposes of recovering any amount due and payable by a local authority under any agreement entered into under this section, may appoint a receiver with power from time to time to make, levy, and collect a rate on all the rateable property in the whole or any specified part or parts of the district of the local authority in default, and for that purpose the receiver has all the powers of a receiver appointed under section 40B of the Receiverships Act 1993 and the provisions of [sections 40B to 40D](../1993/122-receiverships-act-1993.md#DLM327779) of that Act, with the necessary modifications, apply accordingly.
 
 (17) Agreements may be made under this section in respect of any undertaking that has been completed or partially completed as well as in respect of any undertaking not commenced.
 
-(18) Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Board were a Minister of the Crown.
+(18) Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Agency were a Minister of the Crown.
 
 (19) Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
@@ -4897,7 +4928,6 @@ the Minister may decide that, in substitution for any existing provisions or arr
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(18): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 224(18): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 224(18): amended, on 1 October 1989, pursuant to [section 116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
 - Section 224(20): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -4910,7 +4940,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 #### 225 Licences and authorities may be held by the Crown
 
-It shall be lawful and shall be deemed to have always been lawful for the Crown to be granted or to acquire in any way and to hold, on the same terms and conditions as any of the Crown's subjects, any licence, permit, right, privilege, or authority which can be granted by the Crown or by any Court or any public or local authority under any Act and which can be acquired or held by any of the Crown's subjects.
+It shall be lawful and shall be deemed to have always been lawful for the Crown to be granted or to acquire in any way and to hold, on the same terms and conditions as any of the Crown's subjects, any licence, permit, right, privilege, or authority which can be granted by the Crown or by any court or any public or local authority under any Act and which can be acquired or held by any of the Crown's subjects.
 
 1948 No 39 s 34
 
@@ -4920,7 +4950,7 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 <details><summary>Amendment history</summary>
 
-- Section 225A: repealed, on 1 April 1988, by section 71 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 225A: repealed, on 1 April 1988, by section 71(1) of the Public Works Amendment Act 1988 (1988 No 43).
 
 </details>
 
@@ -4952,7 +4982,7 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 (1) Any authority to expend public money on or in relation to a Government work shall include the power to make advances of money to any person for the purchase of any machinery, plant, appliance, or equipment which is necessary or desirable either for the better prosecution of that work or for the provision of necessary supplies for that work.
 
-(2) Any advance under this section may be made upon such security and subject to such conditions as the Minister in charge of the Department for the time being having control of the work thinks fit.
+(2) Any advance under this section may be made upon such security and subject to such conditions as the Minister in charge of the department for the time being having control of the work thinks fit.
 
 (3) That Minister may, for the purposes of this section, in the name and on behalf of the Crown, make and enforce such contracts and execute such instruments as he thinks fit.
 
@@ -4962,7 +4992,7 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 #### 228 Authorising Government to construct public works outside New Zealand
 
-Notwithstanding anything to the contrary in any Act, it shall be lawful and be deemed to have always been lawful for the Government of New Zealand to construct and maintain outside New Zealand any work for the benefit of New Zealand that would, if constructed and maintained in New Zealand, be a **public work** within the meaning of this Act.
+Notwithstanding anything to the contrary in any Act, it shall be lawful and be deemed to have always been lawful for the Government of New Zealand to construct and maintain outside New Zealand any work for the benefit of New Zealand that would, if constructed and maintained in New Zealand, be a public work within the meaning of this Act.
 
 1946 No 16 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md)
 
@@ -4976,7 +5006,7 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 (3) Except with the consent of the chief executive of the new Ministry, a dealing in connection with any such land (other than a dealing which is not required to be executed by the registered proprietor) shall not be registered while a charge under subsection (2) is registered against the land.
 
-(4) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (2) and any certificate releasing any such charge, and any consent under subsection (3), may be signed by the chief executive of the Ministry of Agriculture and Fisheries.
+(4) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (2) and any certificate releasing any such charge, and any consent under subsection (3), may be signed by the chief executive of the new Ministry.
 
 1939 No 39 [s 61](../1939/39-statutes-amendment-act-1939.md#DLM228695)
 
@@ -4984,7 +5014,7 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 - Section 229(1): amended, on 1 April 1988, by section 73(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(2): amended, on 1 April 1988, by section 73(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 229(3): amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 229(3): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(3): amended, on 1 April 1988, by section 73(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(4): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(4): amended, on 1 April 1988, by section 73(4) of the Public Works Amendment Act 1988 (1988 No 43).
@@ -4993,7 +5023,7 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 <a id="DLM48356"></a>
 
-#### 230 Minister of the Crown may appoint person to sell land, stores, etc, by auction
+#### 230 Minister of Crown may appoint person to sell stores, etc, by auction
 
 Any Minister of the Crown may from time to time appoint any person to conduct the sale by auction of any chattels which have been acquired or used for the purpose of any Government work under this Act, and which are required to be sold, or for the sale of which lawful authority exists, and it shall not be necessary in any such case that the person so appointed should be the holder of an auctioneer's licence.
 
@@ -5001,6 +5031,7 @@ Any Minister of the Crown may from time to time appoint any person to conduct th
 
 <details><summary>Amendment history</summary>
 
+- Section 230 heading: amended, on 1 April 1988, by section 74 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 230: amended, on 1 April 1988, by section 74(a) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 230: amended, on 1 April 1988, by section 74(b) of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -5010,7 +5041,7 @@ Any Minister of the Crown may from time to time appoint any person to conduct th
 
 #### 231 Money due by local authority may be deducted from money payable by Government
 
-In all cases where under this Act, or any former Public Works Act, any money is authorised to be recovered from any local authority as a debt due to the Crown, the Minister of Finance may deduct the money or any portion of it from any subsidies or other money (if any) that may be payable by or on behalf of the Crown from time to time to the local authority under any law for the time being in force, but without prejudice to the right of any Minister of the Crown to recover the unsatisfied balance (if any) of the debt from the local authority as a debt due to the Crown in any Court of competent jurisdiction.
+In all cases where under this Act, or any former Public Works Act, any money is authorised to be recovered from any local authority as a debt due to the Crown, the Minister of Finance may deduct the money or any portion of it from any subsidies or other money (if any) that may be payable by or on behalf of the Crown from time to time to the local authority under any law for the time being in force, but without prejudice to the right of any Minister of the Crown to recover the unsatisfied balance (if any) of the debt from the local authority as a debt due to the Crown in any court of competent jurisdiction.
 
 1928 No 21 s 332
 
@@ -5152,7 +5183,7 @@ In any case where any authority (including the Crown or any Minister of the Crow
 
   the Minister or the local authority, as the case may be, may give not less than 10 working days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the land held for the public work is situated, of his or its intention to sell or destroy the property, but if the Minister or the local authority is satisfied that the condition of the property is such that it is of little or no value, he or it may dispense with the giving of such notice:
 
-- (b) if the property is a motor vehicle to which is affixed a licence to use the vehicle for the current licensing year, the Minister or the local authority may give not less than 10 working days' notice to the last registered owner of his or its intention to sell or destroy the vehicle.
+- (b) if the property is a motor vehicle to which is affixed a licence to use the vehicle for the current licensing year, the Minister or the local authority may give not less than 10 working days' notice to the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle of his or its intention to sell or destroy the vehicle.
 
 (3) The Minister or the local authority, or any other person, shall not be liable for any loss or damage occasioned by or following upon the removal of the property pursuant to subsection (1).
 
@@ -5163,18 +5194,20 @@ In any case where any authority (including the Crown or any Minister of the Crow
 
 the Minister or the local authority, at any time after the expiry of the notice, may sell the property to any person, who shall thereupon become the lawful owner of it, or the Minister or local authority may cause the property to be destroyed, and in neither case shall any liability attach to the Minister or to the local authority or to any other person for any loss or damage occasioned thereby.
 
-(5) The proceeds of the sale of any property sold in accordance with this section shall be paid into the Public Account or the general revenues of the local authority, as the case may be.
+(5) The proceeds of the sale of any property sold in accordance with this section shall be paid into a Crown Bank Account or the general revenues of the local authority, as the case may be.
 
 (6) For the purposes of this section, a vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister or local authority, as the case may be.
 
 (7) For the purposes of this section, **vehicle** means a contrivance equipped with wheels or revolving runners upon which it moves or is moved; and includes a contrivance from which the road wheels or revolving runners have been removed.
 
-(8) In this section, expressions defined in the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) have, in relation to any motor vehicle, the meanings so defined.
+(8) In this section, expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) have, in relation to any motor vehicle, the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
 - Section 239(1): amended, on 1 April 1988, by section 81 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 239(8): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 239(2)(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 239(5): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 239(8): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -5182,16 +5215,16 @@ the Minister or the local authority, at any time after the expiry of the notice,
 
 #### 240 Recovery of land from persons holding illegal possession
 
-(1) Where any person is in occupation of any land held for, or to be taken, purchased, or acquired for, any public work, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited, cancelled, or extinguished, the Minister of Lands, or the local authority, in the case of a local work, or any person appointed in writing by any of them, may commence proceedings in the District Court nearest to the place where the land is situated to recover possession of the land and damages for use and occupation; and in any such case the jurisdiction of that Court shall not be ousted on the plea that a question of title is involved, or that the value of the premises possession of which is sought to be recovered is above the jurisdiction of the Court.
+(1) Where any person is in occupation of any land held for, or to be taken, purchased, or acquired for, any public work, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited, cancelled, or extinguished, the Minister of Lands, or the local authority, in the case of a local work, or any person appointed in writing by any of them, may commence proceedings in the District Court nearest to the place where the land is situated to recover possession of the land and damages for use and occupation; and in any such case the jurisdiction of that court shall not be ousted on the plea that a question of title is involved, or that the value of the premises possession of which is sought to be recovered is above the jurisdiction of the court.
 
 (2) If, on the hearing of any such action,—
 
 - (a) the defendant does not appear; or
-- (b) it is shown to the satisfaction of the Court that the title under which the defendant claims has, as between himself and the Crown or the local authority, as the case may be, expired or become liable to forfeiture or cancellation—
+- (b) it is shown to the satisfaction of the court that the title under which the defendant claims has, as between himself and the Crown or the local authority, as the case may be, expired or become liable to forfeiture or cancellation—
 
-the Court shall declare such title to be extinguished, and may order that possession of the land be given by the defendant to the plaintiff, either forthwith or on or before such day as the Court thinks fit to name; and that the defendant pay damages for use and occupation and the costs of the action.
+the court shall declare such title to be extinguished, and may order that possession of the land be given by the defendant to the plaintiff, either forthwith or on or before such day as the court thinks fit to name; and that the defendant pay damages for use and occupation and the costs of the action.
 
-(3) If delivery of the land is not made pursuant to such order the Court may issue a warrant authorising and requiring the bailiff of the Court or any member of the Police to give possession of the land to the plaintiff.
+(3) If delivery of the land is not made pursuant to such order the court may issue a warrant authorising and requiring the bailiff of the court or any constable to give possession of the land to the plaintiff.
 
 (4) The provisions of [sections 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall, so far as they are not repugnant to or inconsistent with this section, apply to any proceedings taken under this section.
 
@@ -5200,6 +5233,7 @@ the Court shall declare such title to be extinguished, and may order that posses
 <details><summary>Amendment history</summary>
 
 - Section 240(1): amended, on 1 April 1988, by section 82 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 240(3): amended, on 1 October 2008, pursuant to section [116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5229,7 +5263,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 - (b) *\[Repealed\]*
 - (c) generally providing for the control, protection, and proper use of motorways:
 - (d) *\[Repealed\]*
-- (e) prescribing the fees payable by any Government department, local authority, or any other body corporate or person in respect of—
+- (e) prescribing the fees payable by any government department, local authority, or any other body corporate or person in respect of—
   - (i) preparing, checking, processing and, where applicable, gazetting any document:
   - (ii) any other regulatory activity that any department of State is authorised to undertake under this Act:
   - (iii) *\[Repealed\]*
@@ -5256,22 +5290,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 #### 244 Amendments to Town and Country Planning Act 1977
 
-(1) Section 2(1) of the Town and Country Planning Act 1977 is hereby amended by inserting, after the definition of the term **district scheme**, the following definition:
-
-> **essential work** means an essential work within the meaning of the Public Works Act 1981:
-
-.
-
-(2) Section 2 of the Town and Country Planning Act 1977 is hereby amended by adding the following subsection:
-
-> (4) Any person—
->
-> - (a) from whom any land was taken or acquired—
->   - (i) under the Public Works Act 1928 or any former Public Works Act; or
->   - (ii) for an essential work under the Public Works Act 1981; and
-> - (b) who would be entitled to have any such land offered to him under section 40(2) of the Public Works Act 1981 if the land was no longer required for the work for which it was taken or acquired—
->
-> shall be deemed to be a person affected within the meaning of subsection (3)(c), unless that person has, within the previous 12 months, declined an offer under section 40(2) of the Public Works Act 1981.
+(1), (2) *Amendment(s) incorporated in the Act(s)*.
 
 (3) *\[Repealed\]*
 
@@ -5279,25 +5298,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (5) *\[Repealed\]*
 
-(6) Section 49(2A) of the Town and Country Planning Act 1977 (as inserted by section 10(2) of the Town and Country Planning Amendment Act 1980) is hereby amended by adding to paragraph (c) the expression “; and”, and adding the following paragraph:
-
-> - (d) the extent to which adequate consideration has been given to alternative sites, routes, or methods of achieving the objectives of the Council—
-
-.
-
-(7) Section 118(8) of the Town and Country Planning Act 1977 is hereby amended by adding to paragraph (c) the expression “; and”, and adding the following paragraph:
-
-> - (d) the extent to which adequate consideration has been given to alternative sites, routes, or methods of achieving the objectives of the Minister or local authority—
-
-.
-
-(8) Section 119(1) of the Town and Country Planning Act 1977 is hereby amended by inserting, after paragraph (c), the following paragraph:
-
-> - (ca) the extent to which adequate consideration has been given to alternative sites, routes, or methods of achieving the objectives of the Minister; and
-
-.
-
-(9) Sections 7, 8, and 31(1) of the Town and Country Planning Amendment Act 1980 are hereby consequentially repealed.
+(6)–(9) *Amendment(s) incorporated in the Act(s)*.
 
 <details><summary>Amendment history</summary>
 
@@ -5313,7 +5314,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 <details><summary>Amendment history</summary>
 
-- Section 245: repealed, on 1 February 1984, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 245: repealed, on 16 December 1983, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
 
 </details>
 
@@ -5325,7 +5326,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 <details><summary>Amendment history</summary>
 
-- Section 246: repealed, on 1 February 1984, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 246: repealed, on 16 December 1983, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
 
 </details>
 
@@ -5341,13 +5342,13 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (3) *\[Repealed\]*
 
-(4) [Section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (as substituted by section 3 of the Fire Service Amendment Act 1978) is hereby amended by inserting, after the words “the Public Finance Act 1977,”, the words “Part 2 of the Public Works Act 1981”.
+(4) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)*.
 
 <details><summary>Amendment history</summary>
 
-- Section 247(1): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 247(2): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 247(3): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 247(1): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 247(2): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 247(3): repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -5361,7 +5362,7 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (3) Notwithstanding the repeal of any enactment by this section, the powers and duties conferred on the Maori Trustee by section 104 of the Public Works Act 1928 (as substituted by section 6 of the Public Works Amendment Act 1962 and amended by section 2 of the Public Works Amendment Act 1964) shall, in respect of land taken for the purposes of a public work before 1 January 1975, continue and be exercised as if the said section 104 had not been repealed by [section 12(8)](../1974/144-maori-purposes-act-1974.md#DLM430443) of the Maori Purposes Act 1974.
 
-(4) Notwithstanding the repeal of any enactment by this section or by section 15(2) of the Public Works Amendment Act 1973, every railway the construction of which has been authorised or deemed to have been authorised under any such enactment or by any enactment continued in force by any such enactment shall be deemed to have been authorised to be constructed under [section 164](#DLM47748) , and so much of the Acts as are set out in Schedule 9 to the Public Works Act 1928 shall continue in force and operate as if such repeal had not been made.
+(4) Notwithstanding the repeal of any enactment by this section or by section 15(2) of the Public Works Amendment Act 1973, every railway the construction of which has been authorised or deemed to have been authorised under any such enactment or by any enactment continued in force by any such enactment shall be deemed to have been authorised to be constructed under [section 164](#DLM47748), and so much of the Acts as are set out in Schedule 9 of the Public Works Act 1928 shall continue in force and operate as if such repeal had not been made.
 
 1928 No 21 s 346; 1973 No 44 s 15; 1974 No 144 [s 12(9)](../1974/144-maori-purposes-act-1974.md#DLM430443)
 
@@ -5384,60 +5385,60 @@ before 1 February 1982 shall be determined under this Act.
 
 <a id="DLM48607"></a>
 
-## Schedule 1 Notice of intention to take land for \[*insert description of* *public* *work*\] in \[*insert name of district*\]
+## Schedule 1 Notice of intention to take land for \[*description of* *public* *work*\] in \[*name of district*\]
 
 [s 23(1)(c)](#DLM45793)
 
-To \[*full name*\] of \[*address*\]
+**To** \[*full name*\] of \[*address*\]
 
-- (1) Take notice that the \[*insert Minister or name of local authority*\] proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule to this notice.
-- (2) The land is required for \[*insert description of public work*\] and it is intended to use the land for \[*give a description of the purposes for which the land is to be used*\]
+- (1) Take notice that the \[*insert Minister or name of local authority*\] proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice.
+- (2) The land is required for \[*insert description of public work*\] and it is intended to use the land for \[*describe the purposes for which the land is to be used*\].
 - (3) A plan of the land intended to be taken is attached. \[*May be deleted if all the land is in a surveyed lot*.\]
 
-###### **Reasons for taking land**
+###### Reasons for taking land
 
 - (4) The reasons why the \[*insert Minister or name of local authority*\] considers it essential to take your interest in the land are as follows: \[*give reasons*\].
 
-###### **Your right to object**
+###### Your right to object
 
 - (5) Your interest in the land has not yet been taken.
 - (6) You have a right to object to the taking of your interest in the land.
 - (7) If you wish to object, you must send a written objection to the Registrar, Environment Court, Tribunals Division, Justice Department, Private Bag, Postal Centre, Wellington, within 20 working days after the service of this notice on you.
-- (8) If you make an objection, a public hearing of the objection will be held unless you give written notice to the Tribunal that you want the hearing to be held in private.
+- (8) If you make an objection, a public hearing of the objection will be held unless you give written notice to the Environment Court that you want the hearing to be held in private.
 - (9) If you make an objection,—
   - (a) you will be advised of the time and place of the hearing; and
   - (b) you will have the right to appear and be heard personally or to be represented by a barrister and solicitor or any other person you authorise.
 
-###### **Your right to compensation**
+###### Your right to compensation
 
-- (10) This notice, and the right to object described above, relate to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation, if your interest in the land is taken. If this compensation cannot be agreed between you and \[*insert Minister or local authority*\], it can be determined in separate proceedings before the Land Valuation Tribunal.
+- (10) This notice, and the right to object described above, relate to the taking of your interest in the land and not to your right to compensation. Under the Public Works Act 1981 you are entitled to full compensation, if your interest in the land is taken. If this compensation cannot be agreed between you and \[*Minister or local authority*\], it can be determined in separate proceedings before the Land Valuation Tribunal.
 
 ###### **WARNING**
 
 **This notice concerns your rights over the land referred to. If you are in any doubt about its effect you should obtain legal advice immediately.**
 
-|  |
-| --- |
-| **Do not delay** |
+**Do not delay**.
 
-###### \[*Insert name*\] Land District
+###### \[*Insert name* \] Land District
 
-\[*Give general description of the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated*.\]
+\[*Describe in general terms the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated*.\]
 
 ###### \[*Add legal description of land*\]
 
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+Dated at \[*place*, *date*\]
 
-\[*Signature*\]<br>for \[Minister of Lands\] *or* chief<br>executive of local authority
+Signature:
+
+for Minister of Lands *or* chief executive of local authority
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 heading: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 heading: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Schedule 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Schedule 1: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1: amended, on 1 April 1988, by section 84(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Schedule 1 clause 2: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Schedule 1 clause 7: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Schedule 1 clause 8: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Schedule 1: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
 </details>
 
@@ -5449,24 +5450,26 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 I, \[*full name*\] chairperson *or* mayor *or* chief executive of the \[*name of local authority*\] of \[*address*\], do solemnly and sincerely declare that—
 
-- (1) The \[*name of local authority*\] is a local authority authorised by \[*specify statutory authority*\] to carry out the public work for which the land described in the request of the \[*name of local authority*\] dated the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  is required.
+- (1) The \[*name of local authority*\] is a local authority authorised by \[*specify statutory authority*\] to carry out the public work for which the land described in the request of the \[*name of local authority*\] dated \[*date*\] is required.
 - (2) That all the provisions of the Public Works Act 1981 as to taking the land have been complied with.
-- (3) That the notice of intention was served on the owner and persons with a registered interest in the land on the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_  .
-- (4) That notice of intention to take the land was published in the Gazette of the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_  at page  \_\_\_\_  .
-- (5) That an objection *or* (no objection) to the taking of the land was made to the \[Environment Court\].
+- (3) That the notice of intention was served on the owner and persons with a registered interest in the land on \[*date*\].
+- (4) That notice of intention to take the land was published in the *Gazette* of \[*date*\] at page \[*page number*\].
+- (5) That an objection *or* (no objection) to the taking of the land was made to the Environment Court.
 - (6) That the \[*name of local authority*\] is of the opinion that the land should be used for the said work and that no private injury will be done for which due compensation is not provided by the Public Works Act 1981.
 
 And I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552).
 
-![Image](35-public-works-act-1981/publicsch2.jpg)
+Declared at \[*place*, *date*\], before me: \[*name*\]
 
-\_\_\_\_ <br>Justice of the Peace<br>\[*or other person authorised to take a statutory declaration*\]
+Signature of Justice of the Peace:
+
+(*or* other person authorised to take a statutory declaration)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Schedule 2 clause 1: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Schedule 2 clause 5: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Schedule 2: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Schedule 2: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
 </details>
 
@@ -5480,15 +5483,15 @@ And I make this solemn declaration conscientiously believing the same to be true
 
 ### A \[*For cases where land is taken*\]
 
-###### **Claim to compensation under the Public Works Act 1981**
+###### Claim to compensation under the Public Works Act 1981
 
-To \[*insert either the \[Minister of Lands\] or the name of the local authority, as the case may be*.\]
+**To** \[*insert either the Minister of Lands or the name of the local authority, as the case may be*\]
 
-By a Proclamation *or* (declaration) dated the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ , the land mentioned in Table A below, in which I have an interest as described in Table B below, has been taken and vested in the Crown *or* \[*name of local authority*\] for the purpose of \[*insert name of public work mentioned in Proclamation or declaration*\]:
+By a Proclamation *or* (declaration) dated \[*date*\], the land mentioned in table A below, in which I have an interest as described in table B below, has been taken and vested in the Crown *or* \[*name of local authority*\] for the purpose of \[*name of public work mentioned in Proclamation or declaration*\]:
 
 \[*For cases where injurious affection also claimed add following paragraph*\]
 
-And the land mentioned in Table C below, adjacent to the land so taken in which I have an interest as described in Table D below, will be injuriously affected by the said work because \[*state items of claim, with a reference number to each, and give in each case full particulars of the nature and extent of the claim*\]: I hereby claim the sum of $  \_\_\_\_  as compensation for all loss arising out of the taking of the said land and the construction of the said public work (which sum is supported by the valuation attached) \[*delete if not applicable*\] and which is made up as follows:
+And the land mentioned in table C below, adjacent to the land so taken in which I have an interest as described in table D below, will be injuriously affected by the said work because \[*state items of claim, with a reference number to each, and give in each case full particulars of the nature and extent of the claim*\]: I hereby claim the sum of $\[*amount*\] as compensation for all loss arising out of the taking of the said land and the construction of the said public work (which sum is supported by the valuation attached) \[*delete if not applicable*\] and which is made up as follows:
 
 |  |
 | --- |
@@ -5510,15 +5513,17 @@ Sum claimed for injurious affection:
 
 \[*Give full particulars.*\]
 
-**Total claim:**
+|  |
+| --- |
+| **Total claim:** |
 
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  .
+Dated at \[*place*, *date*\].
 
 Claimant: \[*full name*\]
 
 Address for service:
 
-\_\_\_\_ <br>\[*Signature*\]
+Signature:
 
 ###### Table A
 
@@ -5552,13 +5557,13 @@ Address for service:
 
 <a id="DLM2983761"></a>
 
-### B \[*For cases where land is injuriously affected or damaged, but where no land is taken.*\]
+### B \[*For cases where land is injuriously affected or damaged, but where no land is taken*\]
 
-###### **Claim to compensation under the Public Works Act 1981**
+###### Claim to compensation under the Public Works Act 1981
 
-To \[*insert either the Minister of Lands or the name of the local authority, as the case may be*\]. The public work described in Table A below has been or is about to be executed by your authority, and the land described in Table B below, in which I have an interest as described in Table C below has been or will be injuriously affected or damaged by the work because \[*state items of claim with a reference number to each, and give in each case full particulars of the nature and extent of each item*\].
+**To** \[*insert either the Minister of Lands or the name of the local authority, as the case may be*\]. The public work described in table A below has been or is about to be executed by your authority, and the land described in table B below, in which I have an interest as described in table C below, has been or will be injuriously affected or damaged by the work because \[*state items of claim with a reference number to each, and give in each case full particulars of the nature and extent of each item*\].
 
-I claim the sum of $  \_\_\_\_  as compensation for all loss arising out of the execution of the said work, which sum is made up as follows:
+I claim the sum of $\[*amount*\] as compensation for all loss arising out of the execution of the said work, which sum is made up as follows:
 
 |  |
 | --- |
@@ -5574,13 +5579,13 @@ Sum claimed for disturbance:
 
 **Total claim:**
 
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_  .
+Dated at \[*place*, *date*\].
 
 Claimant: \[*full name*\]
 
 Address for service:
 
-\_\_\_\_ <br>\[*Signature*\]
+Signature:
 
 ###### Table A
 
@@ -5616,15 +5621,15 @@ Address for service:
 
 ###### Public Works Act 1981
 
-To the Registrar of the District Court at  \_\_\_\_
+**To** the Registrar of the District Court at \[*place*\]
 
-**Whereas** a claim for compensation for the amount of $  \_\_\_\_  in respect of land taken *or* (in respect of land injuriously affected or damaged) in which I have an interest, a copy of which claim is attached, was made by me on the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_  on, and was served on, the Minister of Lands *or* \[*name of local authority*\] and the said Minister *or* (local authority) has refused to admit the claim *or* (has made me an offer of $  \_\_\_\_  in lieu of the claim which I do not accept):
+**Whereas** a claim for compensation for the amount of $\[*amount*\] in respect of land taken *or* (in respect of land injuriously affected or damaged) in which I have an interest, a copy of which claim is attached, was made by me on \[*date*\] on, and was served on, the Minister of Lands *or* \[*name of local authority*\] and the said Minister *or* (local authority) has refused to admit the claim *or* (has made me an offer of $\[*amount*\] in lieu of the claim which I do not accept):
 
 This is to give notice that I require the claim to be heard by a Land Valuation Tribunal under the Public Works Act 1981.
 
-Dated at  \_\_\_\_  this  \_\_\_\_  day of 19  \_\_\_\_
+Dated at \[*place*, *date*\].
 
-\_\_\_\_ <br>\[*Signature*\]<br>Claimant
+Signature of claimant:
 
 <details><summary>Amendment history</summary>
 
@@ -5652,12 +5657,21 @@ Reservations and restrictions to affect land to be granted:
 
 I hereby certify that the above particulars are correct and that the Minister of Lands, *or* Minister of Railways, *or* other notifying authority \[*describe*\] has approved the granting of such land.
 
-chief executive of the department within the meaning of<br>section 2 of the Survey Act 1986<br>*or*<br>General Manager of Railways <br>*or*<br>Principal Administrative Officer
+Chief executive of the department within the meaning of section 2 of the Survey Act 1986:
+
+*or*
+
+General Manager of Railways:
+
+*or*
+
+Principal Administrative Officer:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 heading: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
 - Schedule 5: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Schedule 5: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
+- Schedule 5: amended, on 1 April 1988, by section 84(4)(a) of the Public Works Amendment Act 1988 (1988 No 43).
 - Schedule 5: amended, on 16 December 1983, by section 4(9)(b) of the Public Works Amendment Act 1983 (1983 No 150).
 - Schedule 5: amended, on 16 December 1983, by section 4(9)(c) of the Public Works Amendment Act 1983 (1983 No 150).
 
@@ -5679,7 +5693,7 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 ## Schedule 7 Act administered by Ministry of Works and Development
 
-[s 5](#DLM45750)
+[s 6](#DLM45752)
 
 <details><summary>Amendment history</summary>
 
@@ -5745,7 +5759,7 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 #### Finance Act 1946 (1946 No 16) (Reprinted 1975, Vol 3, p 2519)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md).*
+*Amendment(s) incorporated in the  [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md).*
 
 <a id="DLM2983780"></a>
 
@@ -5762,6 +5776,8 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 <a id="DLM2983782"></a>
 
 #### Finance Act 1950 (1950 No 93) (Reprinted 1975, Vol 3, p 2562)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2983783"></a>
 
@@ -5973,7 +5989,7 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 <a id="DLM2983824"></a>
 
-#### Public Works Amendment Act 1971 (1971 No 124) (Reprint 1975, Vol 3, p 2614)
+#### Public Works Amendment Act 1971 (1971 No 124) (Reprinted 1975, Vol 3, p 2614)
 
 <a id="DLM2983825"></a>
 
@@ -6023,20 +6039,149 @@ chief executive of the department within the meaning of<br>section 2 of the Surv
 
 ### 1 General
 
-This is an eprint of the Public Works Act 1981. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Public Works Act 1981. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Foreshore and Seabed Act 2004 (2004 No 93): [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Trade Marks Act 2002 (2002 No 49): section 201
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501)
+
+Telecommunications Act 2001 (2001 No 103): [section 158](../2001/103-telecommunications-act-2001.md#DLM127740)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
+
+Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
+
+Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a), (b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
+
+Local Government Amendment Act (No 3) 1996 (1996 No 83): [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152)
+
+Survey Amendment Act 1996 (1996 No 55): section 5
+
+Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): [section 38](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370622)
+
+Transit New Zealand Amendment Act 1995 (1995 No 42): [section 8(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368090)
+
+Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)): [section 5(1)(a)](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116917)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
+
+Railway Safety and Corridor Management Act 1992 (1992 No 111): section 28(1)
+
+Building Act 1991 (1991 No 150): section 92(1)
+
+Public Works Amendment Act 1991 (1991 No 87)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [section 35](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223141)
+
+Education Amendment Act 1990 (1990 No 60): [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
+
+Irrigation Schemes Act 1990 (1990 No 52): sections [19](../1990/52-irrigation-schemes-act-1990.md#DLM211854), [20(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211856), [21(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211858)
+
+Conservation Law Reform Act 1990 (1990 No 31): [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750)
+
+Survey Amendment Act (No 3) 1989 (1989 No 139): section 9(2)
+
+Government Roading Powers Act 1989 (1989 No 75): [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926), (4)
+
+Public Finance Act 1989 (1989 No 44): sections [83(7)](../1989/44-public-finance-act-1989.md#DLM163167), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Public Works Amendment Act 1988 (1988 No 43)
+
+Public Works Amendment Act (No 3) 1987 (1987 No 110)
+
+Public Works Amendment Act (No 2) 1987 (1987 No 67)
+
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+
+Public Works Amendment Act 1987 (1987 No 62)
+
+Plant Variety Rights Act 1987 (1987 No 5): [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
+
+Airport Authorities Amendment Act 1986 (1986 No 128): section 9
+
+Public Works Amendment Act 1983 (1983 No 150)
+
+Town and Country Planning Amendment Act 1983 (1983 No 149): sections 3(5), 5(2), 12(4), 38(1), (2), 40(4)
+
+Public Works Amendment Act 1982 (1982 No 182)
+
+New Zealand Railways Corporation Act 1981 (1981 No 119): [section 120(5)](119-new-zealand-railways-corporation-act-1981.md#DLM58277)
