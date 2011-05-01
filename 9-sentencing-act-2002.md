@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 5 May 2002
 
@@ -5230,7 +5230,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) This section applies if,—
 
-- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1)](../1998/110-land-transport-act-1998.md#DLM434807), 61(2) or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
+- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1)](../1998/110-land-transport-act-1998.md#DLM434807), 61(2) or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
 - (b) within 4 years after the date of the commission of that offence, the person commits a further offence (the **second offence**) against any of those provisions of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) For the purpose of subsection (1), it does not matter whether or not the second offence is of the same kind as the first offence, but it must be an offence that arises from a different incident from the one that gave rise to the first offence.
@@ -5245,6 +5245,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
+- Section 129(1)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(c)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -7294,7 +7295,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7348,6 +7349,8 @@ Sentencing and Parole Reform Act 2010 (2010 No 33): [Part 1](../2010/33-sentenci
 [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2095700) (2009 No 37)
 
 Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 166](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218819)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Sentencing Amendment Act 2009](../2009/10-sentencing-amendment-act-2009.md#DLM1936302) (2009 No 10)
 
