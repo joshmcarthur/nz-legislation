@@ -10,15 +10,21 @@ gazetted: "1995-06-29"
 
 # Transport (Vehicle Registration and Licensing) Notice 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/136/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/136/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Vehicle Registration and Licensing) Notice 1995: revoked, on 1 May 2011, by [regulation 97(c)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
+
+</details>
 
 Pursuant to [sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [15(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Minister of Transport hereby gives the following notice.
 
@@ -400,7 +406,7 @@ Date of notification in *Gazette*: 29 June 1995.
 
 ### 1 General
 
-This is a reprint of the Transport (Vehicle Registration and Licensing) Notice 1995. The reprint incorporates all the amendments to the notice as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Transport (Vehicle Registration and Licensing) Notice 1995. The reprint incorporates all the amendments to the notice as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -440,6 +446,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 97(c)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
