@@ -10,9 +10,9 @@ gazetted: "2008-06-05"
 
 # Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/153/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/153/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -84,12 +84,12 @@ Australia is designated as the country to which the recognition scheme establish
 
 **collective investment scheme** means an Australian collective investment scheme or a New Zealand collective investment scheme
 
-**Commission** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
-
 **exempt** means exempt from—
 
 - (a) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, except [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (restrictions on door-to-door sales), [38B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (prohibition of advertisements), and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (criminal liability for misstatement in advertisement or registered prospectus); and
 - (b) the Regulations
+
+**FMA** means the Financial Markets Authority established under [Part 2](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **issuer** includes an offeror who is an issuer under [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
 
@@ -108,7 +108,7 @@ Australia is designated as the country to which the recognition scheme establish
 
 **product disclosure statement** means a Product Disclosure Statement as defined in section 761A of the Corporations Act 2001 (Aust)
 
-**Registrar** means the Registrar of Companies established under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) or any other person established by law to replace the Registrar, and includes a Deputy Registrar or an Assistant Registrar of Companies appointed in accordance with the Companies Act 1993
+**Registrar** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
 
 **regulated offer** means an offer of securities by an Australian issuer in respect of which a disclosure document or a product disclosure statement or a similar offer document is required under Australian securities legislation
 
@@ -129,6 +129,9 @@ Australia is designated as the country to which the recognition scheme establish
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **Commission**: revoked, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 4(1) **FMA**: inserted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 4(1) **Registrar**: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Regulation 4(1) **Regulations**: substituted, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
@@ -183,13 +186,20 @@ Subject to [regulation 8](#DLM1339248), this Part applies to securities offered 
 
 (1) Securities to which this Part applies are exempt if the requirements of [regulations 9](#DLM1339249) to 12 are satisfied.
 
-(2) This Part does not apply to an offer of securities to the public in New Zealand by an Australian issuer if the Commission has given a notice under [regulation 13(4)](#DLM1339254) to the Australian issuer that the Australian issuer must not make further offers under these regulations, and that notice has not been revoked or otherwise expired.
+(2) This Part does not apply to an offer of securities to the public in New Zealand by an Australian issuer if the FMA has given a notice under [regulation 13(4)](#DLM1339254) to the Australian issuer that the Australian issuer must not make further offers under these regulations, and that notice has not been revoked or otherwise expired.
 
-(3) If satisfied that a failure to meet a requirement contained in [regulation 11](#DLM1339251) or [12](#DLM1339252) is minor or technical only, the Commission may declare in writing that it is a non-material breach.
+(3) If satisfied that a failure to meet a requirement contained in [regulation 11](#DLM1339251) or [12](#DLM1339252) is minor or technical only, the FMA may declare in writing that it is a non-material breach.
 
 (4) The effect of a declaration of a non-material breach is that the requirement in question is deemed to have been complied with.
 
 (5) Subject to [regulation 11(5)](#DLM1339251), if there is more than 1 Australian issuer of the securities, then compliance by any 1 of them with a requirement of these regulations is deemed to be compliance by the others.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 8(3): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1339249"></a>
 
@@ -265,7 +275,7 @@ The offer must be a regulated offer in Australia.
 
   “(d) The rights, remedies, and compensation arrangements available to New Zealand investors in Australian securities may differ from the rights, remedies, and compensation arrangements for New Zealand securities.”
 
-  “(e) Both the Australian and New Zealand securities regulators have enforcement responsibilities in relation to this offer. If you need to make a complaint about this offer, please contact the Securities Commission, Wellington, New Zealand. The Australian and New Zealand regulators will work together to settle your complaint.”
+  “(e) Both the Australian and New Zealand securities regulators have enforcement responsibilities in relation to this offer. If you need to make a complaint about this offer, please contact the Financial Markets Authority, Wellington, New Zealand. The Australian and New Zealand regulators will work together to settle your complaint.”
 
   “(f) The taxation treatment of Australian securities is not the same as for New Zealand securities.”
 
@@ -303,12 +313,20 @@ The offer must be a regulated offer in Australia.
 | f | Australian regulator grants, amends, or revokes an exemption relevant to the offer that is specific to the offer or the issuer | Notice of grant of, amendment to, or revocation of, specific exemption | No later than 5 working days after the grant, amendment, or revocation of the exemption |
 | g | Australian regulator begins an enforcement action, or exercises a power it has under law, in relation to the offer or the issuer | Notice of enforcement action or exercise of power by Australian regulator | No later than 5 working days after the action is taken or the power is exercised |
 
-(4) The Commission may give a written notice to an Australian issuer that it must not make any further offer under these regulations if the Commission is satisfied that—
+(4) The FMA may give a written notice to an Australian issuer that it must not make any further offer under these regulations if the FMA is satisfied that—
 
 - (a) 1 or more of the requirements of this regulation have been breached in relation to a previous offer by the Australian issuer or an associate of the Australian issuer under these regulations; and
 - (b) the breach was not minor or technical only.
 
-(5) The Commission must not give a notice under subclause (4) without first giving the Australian issuer a reasonable opportunity to make representations to the Commission, including the opportunity to appear before the Commission.
+(5) The FMA must not give a notice under subclause (4) without first giving the Australian issuer a reasonable opportunity to make representations to the FMA, including the opportunity to appear before the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(d): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 13(4): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 13(5): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1339256"></a>
 
@@ -320,7 +338,7 @@ The offer must be a regulated offer in Australia.
 
 (1) Subject to subclause (2), [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (except [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) and the Regulations apply to securities offered in Australia by a New Zealand issuer when the issuer makes, or purports to make, the offer under the Australian recognition scheme.
 
-(2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations do not apply to securities offered in Australia by a New Zealand issuer under subclause (1) to the extent that the offer is exempted under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act from compliance with Part 2 and the Regulations.
+(2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations do not apply to securities offered in Australia by a New Zealand issuer under subclause (1) to the extent that the offer is exempted under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act from compliance with Part 2 and the Regulations.
 
 (3) In this regulation, **Regulations** means—
 
@@ -331,6 +349,7 @@ The offer must be a regulated offer in Australia.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(2): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Regulation 14(3): added, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 - Regulation 14(4): added, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
@@ -447,9 +466,9 @@ Date of notification in *Gazette*: 5 June 2008.
 
 ### 1 General
 
-This is a reprint of the Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -459,7 +478,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -487,5 +506,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(2), (4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 Securities Regulations 2009 (SR 2009/230): [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
