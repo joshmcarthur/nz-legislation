@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 1 November 2007
 
@@ -17571,7 +17571,7 @@ amount , corresponding income year , deduction , non-resident passive income , s
 
 **KiwiSaver schemes**
 
-(2) For the avoidance of doubt, [section 144](../2006/40-kiwisaver-act-2006.md#DLM379163) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) applies to a registered superannuation scheme that converts to a KiwiSaver scheme for the purpose of determining if subsection (1)(c) applies.
+(2) *\[Repealed\]*
 
 **Surplus carried forward**
 
@@ -17623,6 +17623,8 @@ amount , assessable income , capital limitation , deduction , general limitation
 - Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4(2) heading: repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the Kiwisaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2): repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the Kiwisaver Amendment Act 2011 (2011 No 8).
 - Section DV 4 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 103(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 103(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms **portfolio tax rate entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 103(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -35566,13 +35568,14 @@ amount , class of policies , deduction , early life regime application day , inc
 
 #### EY 6 Actuarial advice and guidance
 
-The Commissioner may seek the advice of the Government Actuary or any other actuary on anything that is required to be actuarially determined, or any related matter.
+The Commissioner may seek the advice of an actuary on anything that is required to be actuarially determined, or any related matter.
 
 actuarially determined , actuary , Commissioner
 
 <details><summary>Amendment history</summary>
 
 - Section EY 6: substituted, on 1 July 2010, by [section 186(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400407) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 6: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -35730,7 +35733,7 @@ business , full reinsurance , income year , life insurance , life insurance poli
 
 **Fund must be registered**
 
-(3) At all times in the income year, the fund must be registered by the Government Actuary under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+(3) At all times in the income year, the fund must be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
 **Trustee cannot be a life insurance company**
 
@@ -35760,31 +35763,31 @@ business , full reinsurance , income year , life insurance , life insurance poli
 
 (8) The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the life insurance rules.
 
-**Government Actuary approval required**
+**FMA approval required**
 
-(9) The trustee of the fund must have made a written application to the Government Actuary for, and the Government Actuary must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
+(9) The trustee of the fund must have made a written application to the FMA for, and the FMA must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
 
 **Exemptions to requirements of subsection (7)**
 
 (10) Subsection (7) does not apply if—
 
-- (a) the Government Actuary is satisfied that, for the income year, subsection (7) would have been complied with but for the fund assets exceeding the accrued benefits from the fund:
+- (a) the FMA is satisfied that, for the income year, subsection (7) would have been complied with but for the fund assets exceeding the accrued benefits from the fund:
 - (b) the fund is one referred to in subsection (5)(c) (which refers to funds related to the National Provident Fund).
 
 **Limited superannuation contributions disregarded for subsection (7)**
 
 (11) For the purposes of subsection (7), superannuation contributions that are merely nominal or that only meet the costs of administration and investment management are disregarded.
 
-**Notice by Government Actuary**
+**Notice by FMA**
 
-(12) The Government Actuary must notify the trustee of a superannuation fund as soon as practicable after determining that—
+(12) The FMA must notify the trustee of a superannuation fund as soon as practicable after determining that—
 
 - (a) the fund complies with subsections (3) to (8) for an income year:
 - (b) the fund ceases to comply with the subsections for an income year.
 
 **Objection under Superannuation Schemes Act**
 
-(13) A person dissatisfied with the Government Actuary’s decision can object under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and has no right of objection under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+(13) A person dissatisfied with the FMA's decision may appeal against the decision under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 and has no right of objection under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 **Meaning of related by employment**
 
@@ -35799,12 +35802,19 @@ associated , company , employee , employer , income year , life insurance , life
 
 <details><summary>Amendment history</summary>
 
-- Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 11(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 57(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(9) heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(9): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(10)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(12) heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(12): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(13): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11 list of defined terms **superannuation contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 188(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -36328,7 +36338,7 @@ amount , best estimate assumptions , claim , class of policies , income year , l
 <details><summary>Amendment history</summary>
 
 - Section EY 24: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 58(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353308) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 58(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353308) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by [section 46(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955126) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -36609,7 +36619,7 @@ actuarially determined , amount , best estimate assumptions , claim , existing b
 <details><summary>Amendment history</summary>
 
 - Section EY 29: substituted, on 1 July 2010, by [section 190(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178513) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 58(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353308) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 58(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353308) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -36772,10 +36782,10 @@ amount , Commissioner , cover review period , credit card repayment insurance , 
 - Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by [section 50(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 21 December 2010, by [section 59(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 21 December 2010, by [section 59(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(3)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(4)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(3)(b): amended, on 1 July 2010, by [section 38(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 59(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 59(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(4) heading: amended, on 1 July 2010, by [section 38(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by [section 38(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -36791,7 +36801,7 @@ amount , Commissioner , cover review period , credit card repayment insurance , 
 - Section EY 30(5C): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(7): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(8)(a): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 21 December 2010, by [section 59(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 21 December 2010, by [section 59(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353309) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(8)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(8)(c): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(11) heading: substituted, on 1 July 2010, by [section 38(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -36831,7 +36841,7 @@ amount , Commissioner , cover review period , credit card repayment insurance , 
 
 (3) In the formula,—
 
-- (a) **closing actuarial reserves**  is the life insurer’s closing actuarial reserves (active annuities), calculated in accordance with [section EZ 59(2)](#DLM3112424) (Meaning of actuarial reserves):
+- (a) **closing actuarial reserves** is the life insurer’s closing actuarial reserves (active annuities), calculated in accordance with [section EZ 59(2)](#DLM3112424) (Meaning of actuarial reserves):
 - (b) **expected death strain** is the amount calculated under the expected death strain formula (active annuities) in accordance with [sections EZ 53 to EZ 60](#DLM3112409) (which relate to the transitional adjustment for expected death strain) for the income year.
 
 **Positive and negative amounts**
@@ -37093,13 +37103,13 @@ business , discontinuance profit formula , income , life insurance , life insura
 
 <details><summary>Amendment history</summary>
 
-- Section EY 48(2) heading: substituted, on 21 December 2010, by [section 60(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 48(2): amended, on 21 December 2010, by [section 60(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48(2) heading: substituted, on 21 December 2010, by [section 60(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 48(2): amended, on 21 December 2010, by [section 60(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 48(3) heading: substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(3): substituted, on 1 July 2010, by [section 193(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(4): amended, on 1 July 2010, by [section 193(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400491) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 48 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 60(3)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 48 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 60(3)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 60(3)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 48 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 60(3)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -38130,7 +38140,7 @@ opening value - closing value.
 (4) The reserve at the end of the tax year is—
 
 - (a) an amount calculated by an actuary applying subsection (5) and adopted by the insurer for financial reporting purposes; or
-- (b) if no such amount has been calculated, an amount determined by the Commissioner, who may seek the advice of the Government Actuary or any other actuary in determining it.
+- (b) if no such amount has been calculated, an amount determined by the Commissioner, who may seek the advice of an actuary in determining it.
 
 **Calculation or determination of reserve**
 
@@ -38140,13 +38150,19 @@ opening value - closing value.
 - (b) generally accepted actuarial practice; and
 - (c) the present value of expected future payments.
 
-**Link with subpart [DA](#DLM1513554)**
+**Link with subpart DA**
 
 (6) This section supplements the general permission. The general limitations still apply.
 
 actuary , amount , Commissioner , deduction , general limitation , general permission , generally accepted accounting practice , pay , supplement , tax year
 
 2004 No 35 s [EZ 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 29(4)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1516097"></a>
 
@@ -38374,7 +38390,7 @@ provided that where income or expenditure in respect of a financial arrangement 
 
 <details><summary>Amendment history</summary>
 
-- Section EZ 35(9)(c)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EZ 35(9)(c)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -39286,7 +39302,7 @@ amount , consideration , financial arrangement
 
 (3) [Section EZ 54(2)](#DLM3112411) sets out the expected death strain formula (active annuities). This is the formula a life insurer uses for an income year, to calculate an amount for a life insured under a life insurance policy, to the extent to which an annuity is being paid under the policy at some time in the income year.
 
-business , income year , life insurance , life insurance policy ,  life insured , life insurer , pay
+business , income year , life insurance , life insurance policy , life insured , life insurer , pay
 
 <details><summary>Amendment history</summary>
 
@@ -52796,7 +52812,7 @@ company , investor , investor class , investor interest , resident in New Zealan
 <details><summary>Amendment history</summary>
 
 - Section HM 3: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 3(e): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 85(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123511) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 3(e): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 85(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -52852,8 +52868,8 @@ arrangement , investor , investor class notified tax rate pay
 <details><summary>Amendment history</summary>
 
 - Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 5(4)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 86(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 5 list of defined terms **investor interest**: repealed (with effect on 1 April 2010), on 21 December 2010, by [section 86(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 5(4)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 86(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 5 list of defined terms **investor interest**: repealed (with effect on 1 April 2010), on 21 December 2010, by [section 86(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123512) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -52886,7 +52902,7 @@ amount , assessable income , investor , investor interest , multi-rate PIE , pay
 <details><summary>Amendment history</summary>
 
 - Section HM 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 6(2)(b): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 87(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123513) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 6(2)(b): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 87(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123513) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -52964,8 +52980,8 @@ company , life insurance policy , life insurer , superannuation scheme , trustee
 <details><summary>Amendment history</summary>
 
 - Section HM 9: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 9(d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 9(e): added (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 9(d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 9(e): added (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53117,10 +53133,10 @@ investor , investor class , investor interest
 <details><summary>Amendment history</summary>
 
 - Section HM 15: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 15 heading: amended (with effect on 1 April 2010), on 21 December 2010, by [section 89(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 15(1): amended (with effect on 1 April 2010), on 21 December 2010, by [section 89(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 15 heading: amended (with effect on 1 April 2010), on 21 December 2010, by [section 89(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 15(1): amended (with effect on 1 April 2010), on 21 December 2010, by [section 89(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 15(2): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 47(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516246) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 15 list of defined terms **investor interest**: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 89(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 15 list of defined terms **investor interest**: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 89(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123514) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53176,7 +53192,7 @@ category B income , investor interest , life fund PIE , PIE , portfolio investme
 
 - (a) has 100 shareholders or more; and
 - (b) has resolved to become a company listed on a recognised exchange in New Zealand if it were to obtain the required consents; and
-- (c) has applied to the Securities Commission for an exemption to disclose in a prospectus its intention to become a listed company; and
+- (c) has applied to the Securities Commission or the FMA for an exemption to disclose in a prospectus its intention to become a listed company; and
 - (d) satisfies the Commissioner that the company would apply to become a listed company if it were to obtain the required consents.
 
 **Two-year period**
@@ -53201,6 +53217,7 @@ Commissioner , company , listed company , listed PIE , New Zealand , PIE , recog
 <details><summary>Amendment history</summary>
 
 - Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 18(1)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -53289,10 +53306,10 @@ associated person , investor , investor class , listed PIE , PIE
 <details><summary>Amendment history</summary>
 
 - Section HM 21: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 21(2) heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 21(2): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 21(3) heading: repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), pursuant to [section 90(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 21(3): repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 21(2) heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 21(2): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 21(3) heading: repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), pursuant to [section 90(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 21(3): repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 90(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353312) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53315,7 +53332,7 @@ investor class , PIE , public unit trust , unit trust
 <details><summary>Amendment history</summary>
 
 - Section HM 22: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 22(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 91(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425617) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 22(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 91(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425617) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53341,7 +53358,7 @@ foreign PIE equivalent , investor , investor class , investor interest , PIE
 <details><summary>Amendment history</summary>
 
 - Section HM 23: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 23(1)(b): amended (with effect on 1 April 2010), on 21 December 2010, by [section 92](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123515) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 23(1)(b): amended (with effect on 1 April 2010), on 21 December 2010, by [section 92](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123515) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53535,7 +53552,7 @@ exit level , exit period , investor , investor interest , multi-rate PIE , notif
 <details><summary>Amendment history</summary>
 
 - Section HM 31: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 31(1)(c): amended (with effect on 1 April 2010), on 21 December 2010, by [section 93](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123516) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 31(1)(c): amended (with effect on 1 April 2010), on 21 December 2010, by [section 93](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123516) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53694,8 +53711,8 @@ amount , assessable income , attribution period , deduction , formation loss , i
 <details><summary>Amendment history</summary>
 
 - Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 35(3)(a): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 35(8)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 35(3)(a): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 35(8)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 94(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123517) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -53738,7 +53755,7 @@ amount , attribution period , deduction , income , investor interest , multi-rat
 
 <details><summary>Amendment history</summary>
 
-- Section 35B: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 95(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123518) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section 35B: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 95(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123518) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -54048,8 +54065,8 @@ amount , Commissioner , exit level , exit period , income tax liability , invest
 <details><summary>Amendment history</summary>
 
 - Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -54175,7 +54192,7 @@ amount , attribution period , calculation period , investor , investor class , i
 <details><summary>Amendment history</summary>
 
 - Section HM 47: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 47(2)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 98(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123522) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 47(2)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 98(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123522) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 47(4)(a)(i): amended, on 1 October 2010, by [section 6(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981019) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 47(4)(a)(ii): amended, on 1 October 2010, by [section 6(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981019) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -54224,9 +54241,9 @@ amount , income year , investor , investor interest , multi-rate PIE , pay , PIE
 <details><summary>Amendment history</summary>
 
 - Section HM 48: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -54637,7 +54654,7 @@ income , investor , multi-rate PIE , pay , PIE , quarter
 
 - Section HM 61: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 61: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 51(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516256) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 61(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 100(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 61(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 100(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -54654,7 +54671,7 @@ exit level , investor , investor interest , multi-rate PIE , PIE
 <details><summary>Amendment history</summary>
 
 - Section HM 62: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 62: amended (with effect on 1 April 2010) on 21 December 2010 (applying for the 2010–11 and later income years), by [section 101(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123525) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 62: amended (with effect on 1 April 2010) on 21 December 2010 (applying for the 2010–11 and later income years), by [section 101(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123525) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -85573,7 +85590,7 @@ In this Act, unless the context requires otherwise,—
 
 **benefit** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
 
-**benefit fund PIE**  means a defined benefit fund that—
+**benefit fund PIE** means a defined benefit fund that—
 
 - (a) meets the requirements of [section HM 7](#DLM2888718) (Requirements); and
 - (b) chooses to become a PIE under [section HM 71](#DLM2888874) (Choosing to become PIE); and
@@ -85885,7 +85902,7 @@ In this Act, unless the context requires otherwise,—
 
 **complying fund rules** is defined in [section RD 66](#DLM1520164) (Complying fund rules)
 
-**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund by the Government Actuary under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
 **complying trust** is defined in [section HC 10](#DLM1517274) (Complying trusts)
 
@@ -86451,7 +86468,7 @@ In this Act, unless the context requires otherwise,—
   - (i) for a superannuation fund with 10 or more unassociated members, reserves that have been allocated to a member of the superannuation fund, other than those allocated to an account of the member’s contributions for smoothing investment returns; or
   - (ii) for all other superannuation funds, reserves
 
-**employer's superannuation cash contribution**  is defined in [section RD 65(1)](#DLM1520142) (Employer's superannuation cash contributions)
+**employer's superannuation cash contribution** is defined in [section RD 65(1)](#DLM1520142) (Employer's superannuation cash contributions)
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
 
@@ -86539,7 +86556,7 @@ In this Act, unless the context requires otherwise,—
 
 **excess debt entity** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
-**excess debt outbound company**  is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment)
+**excess debt outbound company** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment)
 
 **excess expenditure**—
 
@@ -86903,6 +86920,8 @@ In this Act, unless the context requires otherwise,—
 
 **flat-owning company** is defined in [section CD 31(2)](#DLM1512643) (Flat-owning companies) for the purposes of that section and [section HA 6](#DLM1517141) (Corporate requirements)
 
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
 **foreign attributed income** means a company’s income for the income year that is—
 
 - (a) attributed CFC income:
@@ -87121,7 +87140,7 @@ In this Act, unless the context requires otherwise,—
 
 **group investment fund** means a group investment fund established under the—
 
-- (a) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) ; or
+- (a) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998); or
 - (b) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) ; or
 - (c) Public Trust Office Act 1957
 
@@ -89689,7 +89708,7 @@ In this Act, unless the context requires otherwise,—
 - (a) a provision that is a taxation law under [section 91B](../1994/166-tax-administration-act-1994.md#DLM353682) of the Tax Administration Act 1994:
 - (b) a provision of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) or [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-**taxicab** is defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+**taxicab** is defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962
 
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
@@ -90047,6 +90066,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **complying fund calculation period**: repealed, on 1 April 2009, by [section 56(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **complying superannuation fund**: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 135(2)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **consideration** paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(28)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **consolidated FDP group**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(29)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -90152,6 +90172,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fixed-rate share** paragraph (g): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **fixed-rate share** paragraph (g): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(76)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate share** paragraph (h): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by [section 23(6)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **foreign dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(77)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign dividend company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(78)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -94806,7 +94827,7 @@ s LZ 1
   - (c) a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the employee does not ask for a transfer under paragraphs (a) and (b), and the employee—
     - (i) is no longer eligible to be a member of their complying superannuation fund:
     - (ii) may not remain a member for any reason, but this paragraph does not apply to a transfer under paragraphs (a), (b), and (d), or a withdrawal of some or all of an employee's superannuation accumulation under these rules; and
-  - (d) a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the Government Actuary revokes approval of the superannuation fund as a complying superannuation fund and the accumulation is not transferred to another complying superannuation fund and is not subject to these rules.
+  - (d) a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the FMA revokes approval of the superannuation fund as a complying superannuation fund and the accumulation is not transferred to another complying superannuation fund and is not subject to these rules.
 
 **Notification**
 
@@ -94841,6 +94862,7 @@ s LZ 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 28: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 28: amended (with effect on 1 April 2009), on 6 October 2009, by [section 587](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178929) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 28: amended, on 1 April 2009, by [section 57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765014) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
@@ -113690,7 +113712,7 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -113699,6 +113721,10 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Kiwisaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
