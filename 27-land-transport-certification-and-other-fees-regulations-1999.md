@@ -10,9 +10,9 @@ gazetted: "1999-02-04"
 
 # Land Transport (Certification and Other Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/27/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -209,12 +209,13 @@ A certifier or certifying organisation must pay to the Agency, in respect of eac
 
 #### 6 Standards development fee
 
-(1) The owner of a motor vehicle of a kind specified as a heavy motor vehicle or commercial vehicle in the Vehicle Standards Compliance rule must pay to the Agency, at the time of annual relicensing of the vehicle, a fee in respect of standards development and audit of $1.50.
+(1) The person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of a motor vehicle of a kind specified as a heavy motor vehicle or commercial vehicle in the Vehicle Standards Compliance rule must pay to the Agency, at the time of annual relicensing of the vehicle, a fee in respect of standards development and audit of $1.50.
 
 (2) Subclause (1) does not apply in respect of a motor vehicle of a kind specified as a miscellaneous motor vehicle in a schedule of miscellaneous motor vehicles in the Vehicle Standards Compliance rule.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Regulation 6(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -321,7 +322,7 @@ Date of notification in *Gazette*: 4 February 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Certification and Other Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -365,6 +366,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Land Transport (Certification and Other Fees) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/281-land-transport-certification-and-other-fees-amendment-regulations-no-2-2010.md) (SR 2010/281)
 
 [Land Transport (Certification and Other Fees) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/39-land-transport-certification-and-other-fees-amendment-regulations-2010.md) (SR 2010/39)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
