@@ -9,9 +9,9 @@ assent: "1969-09-18"
 
 # Government Superannuation Fund Amendment Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2010-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 18 September 1969
 
@@ -76,7 +76,7 @@ Provided that the additional contribution of 1 percent shall be proportionately 
 - (a) 90%; and
 - (b) 80% plus a percentage calculated in accordance with the following formula:
 
-  ![Image](38-superannuation-amendment-act-1969/act_nzl_pub.2005_105_bdy_sg.1_s.3_gph.4_v1.jpg)
+  ![proportion of the percentage](38-superannuation-amendment-act-1969/act_nzl_pub.2005_105_bdy_sg.1_s.3_gph.4_v1.jpg)
 
   Where—
 
@@ -300,7 +300,7 @@ Provided that no increased payment shall be made in respect of any period before
 
 #### 9 Adjustments to annuities
 
-Where any annuity payable to a spouse or partner under section [45](../1956/47-superannuation-act-1956.md#DLM446623), section [79](../1956/47-superannuation-act-1956.md#DLM447377), or section [87](../1956/47-superannuation-act-1956.md#DLM447703) of this Act has ceased to be payable because of the marriage of that spouse or partner and has again become payable, any adjustments to the annuity shall be made as if it had been payable throughout the period during which it was not payable; but nothing in this section shall be construed so as to enable the payment of any adjustment in respect of any period during which the annuity was not payable under section [45](../1956/47-superannuation-act-1956.md#DLM446623), section [79](../1956/47-superannuation-act-1956.md#DLM447377), or section [87](../1956/47-superannuation-act-1956.md#DLM447703) of the principal Act.
+Where any annuity payable to a spouse or partner under section [45](../1956/47-superannuation-act-1956.md#DLM446623), section [79](../1956/47-superannuation-act-1956.md#DLM447377), or section [87](../1956/47-superannuation-act-1956.md#DLM447703) of the principal Act has ceased to be payable because of the marriage of that spouse or partner and has again become payable, any adjustments to the annuity shall be made as if it had been payable throughout the period during which it was not payable; but nothing in this section shall be construed so as to enable the payment of any adjustment in respect of any period during which the annuity was not payable under section [45](../1956/47-superannuation-act-1956.md#DLM446623), section [79](../1956/47-superannuation-act-1956.md#DLM447377), or section [87](../1956/47-superannuation-act-1956.md#DLM447703) of the principal Act.
 
 <details><summary>Amendment history</summary>
 
@@ -311,7 +311,7 @@ Where any annuity payable to a spouse or partner under section [45](../1956/47-s
 
 <a id="DLM392317"></a>
 
-#### 10 Application of principal Act to Schedule [2](#DLM392324)
+#### 10 Application of principal Act to Schedule 2
 
 For the purposes of Schedule [2](#DLM392324) to this Act—
 
@@ -328,10 +328,11 @@ For the purposes of Schedule [2](#DLM392324) to this Act—
 
 #### 11 Superintendent may make certain adjustments
 
-Notwithstanding anything in this Act, if at any time it appears to the Superintendent that for an extended period there has been no significant increase in the cost of living, the Superintendent may make such increases to the retiring allowance of any contributor or to the annual allowance of any approved dependant of any contributor or to the annuity of the spouse or partner of any contributor as the Superintendent, on the advice of the Government Actuary, considers warranted.
+Notwithstanding anything in this Act, if at any time it appears to the Superintendent that for an extended period there has been no significant increase in the cost of living, the Superintendent may make such increases to the retiring allowance of any contributor or to the annual allowance of any approved dependant of any contributor or to the annuity of the spouse or partner of any contributor as the Superintendent considers warranted.
 
 <details><summary>Amendment history</summary>
 
+- Section 11: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 11 was amended, as from 1 November 1976, by section [16](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439019) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word “spouse” for the words “widow or dependent widower”.
 - This section was amended, as from 1 October 1995, by substituting the word “Superintendent” for the word “Board”.
 - Section 11 was amended, as from 26 April 2005, by section [4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words “or partner” after the word “spouse”.
@@ -340,7 +341,7 @@ Notwithstanding anything in this Act, if at any time it appears to the Superinte
 
 <a id="DLM392323"></a>
 
-## Schedule 1 New Schedule to the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765)
+## Schedule 1 New Schedule to the Government Superannuation Fund Amendment Act 1962
 
 Section [2(2)](#DLM392068)
 
@@ -364,7 +365,7 @@ s [5](#DLM392085)
 | 1 Where the contributory service terminated before 15 June 1969. | 90% |
 | 2 Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this Schedule applies. | The higher of— |
 |  | (a) 90%; and |
-|  | (b) 80% plus a percentage calculated in accordance with the following formula:<br>![Image](38-superannuation-amendment-act-1969/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg) |
+|  | (b) 80% plus a percentage calculated in accordance with the following formula:<br>![Formula](38-superannuation-amendment-act-1969/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg) |
 |  | where— |
 |  | a is the period of contributory service after 14 June 1969; and |
 |  | b is the total period of contributory service,— |
@@ -410,7 +411,7 @@ Section [7](#DLM392096)
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Amendment Act 1969. The eprint incorporates all the amendments to the Act as at 28 May 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is an eprint of the Government Superannuation Fund Amendment Act 1969. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -419,6 +420,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Government Superannuation Fund Amendment Act 1969 Amendment Act 2010](../2010/28-government-superannuation-fund-amendment-act-1969-amendment-act-2010.md#DLM2988100) (2010 No 28)
 
