@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 1 April 1990
 
@@ -1801,13 +1801,14 @@ Despite the provisions of [sections 61A](#DLM206425) and [70](#DLM206446),—
 
 #### 73A Interpretation
 
-For the purposes of [sections 73B to 73D](#DLM206464),—
+For the purposes of [sections 73B](#DLM206464) and [73C](#DLM206466),—
 
 **superannuation scheme** or **scheme** has the same meaning as in the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 73A: inserted, on 1 July 1992, by section 2 of the Defence Amendment Act 1992 (1992 No 62).
+- Section 73A: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1856,17 +1857,13 @@ Before contributing to any superannuation scheme established or arranged in resp
 
 #### 73D Chief of Defence Force to obtain confirmation from Government Actuary that scheme meets requirements of this Act
 
-(1) The Chief of Defence Force shall, before contributing to a superannuation scheme on behalf of members of the Defence Force, apply to the Government Actuary for confirmation that the superannuation scheme complies with the requirements of [section 73C](#DLM206466).
-
-(2) If confirmation is so obtained, the scheme shall be deemed, for the purpose of this Act, to comply with the requirements of that section.
-
-(3) The Government Actuary may charge reasonable fees for considering any application made under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 73D: inserted, on 1 July 1992, by section 2 of the Defence Amendment Act 1992 (1992 No 62).
+- Section 73D: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM206470"></a>
 
@@ -2594,7 +2591,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is a reprint of the Defence Act 1990. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Act 1990. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2634,6 +2631,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Defence Amendment Act 2010](../2010/61-defence-amendment-act-2010.md#DLM3041700) (2010 No 61)
 
