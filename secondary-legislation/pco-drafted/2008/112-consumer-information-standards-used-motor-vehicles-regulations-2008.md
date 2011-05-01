@@ -10,9 +10,9 @@ gazetted: "2008-05-01"
 
 # Consumer Information Standards (Used Motor Vehicles) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/112/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -76,6 +76,7 @@ These regulations come into force on 1 July 2008.
   - (i) been registered under—
     - (A) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); or
     - (B) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); or
+    - (BA) [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998; or
     - (C) any corresponding enactment of another country:
   - (ii) been used for a purpose not connected with its manufacture or sale; and
 - (b) includes a motor vehicle that has been used for the purpose of demonstration in connection with the sale of another motor vehicle.
@@ -85,6 +86,7 @@ These regulations come into force on 1 July 2008.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **supplier**: revoked, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Regulation 3(1) **used motor vehicle** paragraph (a)(i)(BA): inserted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -273,7 +275,7 @@ The motor vehicle trader's indication must be consistent with the information re
 
 ###### Make and model
 
-The motor vehicle trader must state the make and model of the motor vehicle as recorded on the motor vehicle register established under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (the **motor vehicle register**).
+The motor vehicle trader must state the make and model of the motor vehicle as recorded on the motor vehicle register maintained under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 (the **motor vehicle register**).
 
 <a id="DLM1271242"></a>
 
@@ -328,7 +330,7 @@ If the motor vehicle has a current warrant or certificate of fitness, the motor 
 
 The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle has a current vehicle licence.
 
-The motor vehicle trader must state the vehicle licence expiry date as recorded on the most recent licence (whether current or expired) issued under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+The motor vehicle trader must state the vehicle licence expiry date as recorded on the most recent licence (whether current or expired) issued under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998.
 
 If the vehicle has never been issued with a licence, the motor vehicle trader must leave the entry blank.
 
@@ -336,7 +338,7 @@ If the vehicle has never been issued with a licence, the motor vehicle trader mu
 
 ###### Registered vehicle
 
-The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is currently registered as required by [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+The motor vehicle trader must indicate, by ticking the appropriate box, whether or not the motor vehicle is currently registered as required by [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998.
 
 <a id="DLM1271251"></a>
 
@@ -416,6 +418,7 @@ Both the motor vehicle trader and a buyer of a motor vehicle must sign and date 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2: amended, on 1 October 2010, by [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 </details>
@@ -430,7 +433,7 @@ Date of notification in *Gazette*: 1 May 2008.
 
 ### 1 General
 
-This is a reprint of the Consumer Information Standards (Used Motor Vehicles) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Consumer Information Standards (Used Motor Vehicles) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -472,3 +475,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Motor Vehicle Sales Amendment Act 2010 (2010 No 112): [section 25](../../../act/public/2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061941)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
