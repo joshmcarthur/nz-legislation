@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2010-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 7 September 1990
 
@@ -46,7 +46,10 @@ An Act to provide for—
 
 In this Act, unless the context otherwise requires,—
 
-**actuary** means a person who is a Fellow of the New Zealand Society of Actuaries
+**actuary** means—
+
+- (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
+- (b) a person whom the Board considers to have an equivalent professional qualification
 
 **aircrew superannuation scheme** means that part of the Standard Scheme for Local Authorities Superannuation (including Harbourmasters and (Ships') Pilots) which is known as the Aircrew Superannuation Scheme
 
@@ -110,8 +113,6 @@ In this Act, unless the context otherwise requires,—
   - (ii) the Board as trustee of that unit trust or pool
 
 **global asset trust** means the trust referred to in [clause 2](#DLM226631) of Schedule 2 which is to be established in accordance with the proposal
-
-**Government Actuary** includes any actuary for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary
 
 **instrument** includes—
 
@@ -188,7 +189,9 @@ and **manage** and **manager** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **actuary**: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **existing scheme** or **scheme** paragraph (b): amended, on 29 October 1997, by [section 3](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413643) of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **proposal**: amended, on 8 May 1992, by [section 2](../1992/38-national-provident-fund-restructuring-amendment-act-1992.md#DLM261098) of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
 
@@ -911,12 +914,18 @@ the Board shall give notice to that effect to the Minister, with a statement of 
 
 (3) The Minister may give such notice whether or not the Board has recommended that there be any change to those contributions but shall not do so without prior consultation with the Board.
 
-(4) Neither the Minister nor the Board may give a notice under this section unless reasonably satisfied, after due enquiry and (in the case of the Minister) taking advice from the Government Actuary, and having regard only to the financial position of the DBP contributors scheme (and not that of the DBP annuitants scheme) or the aircrew superannuation scheme, as the case may be, that the increases or decreases—
+(4) Neither the Minister nor the Board may give a notice under this section unless reasonably satisfied, after due enquiry  and having regard only to the financial position of the DBP contributors scheme (and not that of the DBP annuitants scheme) or the aircrew superannuation scheme, as the case may be, that the increases or decreases—
 
 - (a) are necessary in order to ensure that any trust fund in respect of the DBP contributors scheme or aircrew superannuation scheme is not in a deficit or surplus position, or to reduce such deficit or surplus position, taking account of the scheme's projected liabilities, the value of its property, and the projected level of future contributions to the scheme; and
 - (b) will result in contributions being at a level which, on reasonable assumptions, is likely to achieve neither a surplus nor a deficit in the trust fund of the DBP contributors scheme or aircrew superannuation scheme at the time that the last contributor to that scheme ceases to so contribute.
 
 (5) Any notice under subsection (2) shall specify the date on which such increases or decreases are to be implemented, but that date shall not be less than 3 months after the date of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM3013901"></a>
 
@@ -2317,7 +2326,7 @@ see section 1
   - (i) to empower the Board to pay to any member who becomes redundant a benefit not exceeding the amount standing to the total credit of the member in the scheme:
   - (ii) in the event of a member electing to leave his or her total credit in the scheme on ceasing to be engaged by an employer, to authorise the full total credit of the member to be left in the scheme and attract interest in accordance with the provisions of the scheme until a benefit becomes payable under the terms of the scheme.
 
-(2) No amendment may be made by the Board under subsection (1) unless the Government Actuary and an actuary appointed by the Board for the purpose have each given a certificate in writing stating that the financial resources of the scheme are likely to be sufficient to meet the liabilities of the scheme as so amended.
+(2) No amendment may be made by the Board under subsection (1) unless an actuary appointed by the Board for the purpose has given a certificate in writing stating that the financial resources of the scheme are likely to be sufficient to meet the liabilities of the scheme as so amended.
 
 (3) Where the Board amends the trust deed for such a scheme in accordance with this section—
 
@@ -2327,6 +2336,12 @@ see section 1
 and any payments made by the Board and any action taken by the Board in accordance with the trust deed or the terms and conditions of the scheme as so deemed to have been amended shall be deemed to be and always to have been valid.
 
 (4) Without limiting subsection (3) and notwithstanding anything contained in the principal Act or any rule of law or the provisions of the terms and conditions at any time governing the scheme or the trust deed for the scheme, no payment made by the Board to any person who was a member of the Meat Industry Scheme during the period commencing on 1 June 1981 and ending on the close of 30 September 1991 shall be treated as invalid or unauthorised by reason only of the fact that the person had not, at the time the payment was made, been a member of the scheme for 5 years or attained the age of 55 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM3696782"></a>
 
@@ -2955,7 +2970,7 @@ Nothing in clause 8 or clause 9 limits the generality of clause 7.
 
 ### 1 General
 
-This is a reprint of the National Provident Fund Restructuring Act 1990. The reprint incorporates all the amendments to the Act as at 20 May 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Provident Fund Restructuring Act 1990. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2995,6 +3010,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [National Provident Fund Restructuring Amendment Act 2010](../2010/29-national-provident-fund-restructuring-amendment-act-2010.md#DLM2988200) (2010 No 29)
 
