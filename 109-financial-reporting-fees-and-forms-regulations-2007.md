@@ -10,9 +10,9 @@ gazetted: "2007-05-17"
 
 # Financial Reporting (Fees and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/109/en/2007-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/109/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2007
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Financial Reporting (Fees and Forms) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 42B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -52,30 +52,57 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
-**section 4B or 35A application** means an application to the Securities Commission to grant or amend an exemption under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act.
+**section 4B or 35A application** means an application to the Financial Markets Authority to grant or amend an exemption under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act.
 
-### Fees and charges payable to Securities Commission for exemptions under section 4B or 35A of Act
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **section 4B or 35A application**: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+### Fees and charges payable to Financial Markets Authority for exemptions under section 4B or 35A of Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM435290"></a>
 
-#### 4 Fees payable to Securities Commission for section 4B or 35A applications
+#### 4 Fees payable to Financial Markets Authority for section 4B or 35A applications
 
-The Securities Commission may require payment to it of—
+The Financial Markets Authority may require payment to it of—
 
 - (a) a fee of $112.50 for a [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) application; and
 - (b) a fee or fees calculated at the following hourly rates in respect of a [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) application:
-  - (i) for work carried out by a member of the Securities Commission, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Securities Commission who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163.
+  - (i) for work carried out by a member of the Financial Markets Authority, an hourly rate of $225:
+  - (ii) for work carried out by an officer or employee of the Financial Markets Authority who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 4: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 4(b)(i): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 4(b)(ii): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM435291"></a>
 
-#### 5 Charges payable to Securities Commission for section 4B or 35A applications
+#### 5 Charges payable to Financial Markets Authority for section 4B or 35A applications
 
-The Securities Commission may require payment to it of a charge or charges for the costs incurred by it in—
+The Financial Markets Authority may require payment to it of a charge or charges for the costs incurred by it in—
 
 - (a) obtaining expert advice or expert assistance in connection with a [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) application; and
-- (b) the printing and publication in the Statutory Regulations series of a notice under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act; and
-- (c) the publication in the *Gazette* of a notice under the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of a notice under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act.
+- (b) the printing and publication in the Statutory Regulations series of a notice under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act or a notice under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act; and
+- (c) the publication in the *Gazette* of a notice in respect of a notice under [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM435292"></a>
 
@@ -84,7 +111,13 @@ The Securities Commission may require payment to it of a charge or charges for t
 The fees and charges under [regulations 4](#DLM435290) and [5](#DLM435291) are payable by the person who makes the relevant application,—
 
 - (a) in the case of [regulation 4(a)](#DLM435290), when the application is made; and
-- (b) in any other case, before the 20th day of the month following the month in which an invoice is rendered by the Securities Commission.
+- (b) in any other case, before the 20th day of the month following the month in which an invoice is rendered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(b): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM435293"></a>
 
@@ -351,25 +384,6 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1289200"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 18 June 2007, prescribe certain matters for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (the **Act**).
-
-[Regulations 4 to 7](#DLM435290) prescribe the fees and charges payable to the Securities Commission (the **Commission**) for exemptions under [sections 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act. [Section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) allows the Commission to exempt persons from being issuers by virtue of being recipients of money from conduit issuers. [Section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) allows the Commission to exempt directors of overseas issuers from certain provisions of the Act.
-
-[Regulation 4](#DLM435290) enables the Commission to require payment to it of fees for exemption applications that are calculated at an hourly rate of $225 for work carried out by a member of the Commission, and at an hourly rate of $163 for work carried out by an officer or employee of the Commission who holds a qualification in accountancy, business, commerce, economics, or law. Each application must be accompanied by a fee of $112.50.
-
-[Regulation 5](#DLM435291) enables the Commission to require payment to it of charges for the costs incurred by it in obtaining expert advice or expert assistance and in printing and publishing exemption notices. The fees are inclusive of goods and services tax.
-
-[Regulation 8](#DLM435295) prescribes the following forms:
-
-- the form of declaration that must be made in order to rely on the exemption from preparation requirements for non-active entities under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Act:
-- the form of infringement notice and reminder notice.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 May 2007.
@@ -378,9 +392,9 @@ Date of notification in *Gazette*: 17 May 2007.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting (Fees and Forms) Regulations 2007. The reprint incorporates all the amendments to the Financial Reporting (Fees and Forms) Regulations 2007 as at 18 May 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting (Fees and Forms) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -390,7 +404,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -418,3 +432,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
