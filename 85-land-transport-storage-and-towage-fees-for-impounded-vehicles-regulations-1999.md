@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/85/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/85/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -110,9 +110,15 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Penalty for late payments
 
-(1) If the registered owner, or a person authorised by the registered owner, of an impounded vehicle enters into an arrangement under [section 98(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435047) of the Act to make payments for fees owing for towage and storage by instalment, a penalty may be imposed for the late payment of any instalment by the person with whom the arrangement has been entered.
+(1) If the  owner, or a person authorised by the  owner, of an impounded vehicle enters into an arrangement under [section 98(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435047) of the Act to make payments for fees owing for towage and storage by instalment, a penalty may be imposed for the late payment of any instalment by the person with whom the arrangement has been entered.
 
 (2) The amount of any penalty imposed under subclause (1) must not exceed a rate calculated at 11% per annum on the amount of the instalment that is overdue.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM279003"></a>
 
@@ -130,7 +136,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 19999. The reprint incorporates all the amendments to the regulations as at 1 October 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -170,6 +176,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport (Storage and Towage Fees for Impounded Vehicles) Amendment Regulations 2007 (SR 2007/235)
 
