@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 29 September 2008
 
@@ -1464,11 +1464,12 @@ The person responsible for an approved dispute resolution scheme must—
 - (a) co-operate with other approved dispute resolution schemes and with the reserve scheme if a complaint involves members of those other schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
-- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Securities Commission.
+- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Financial Markets Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 67(d): added, on 1 July 2010, by [section 29](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053680) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 67(d): amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1635,11 +1636,12 @@ The person responsible for a reserve scheme must—
 - (a) co-operate with approved dispute resolution schemes if a complaint involves members of those schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
-- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Securities Commission.
+- (d) if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the Financial Markets Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 76(d): added, on 1 July 2010, by [section 32](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053684) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 76(d): amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1785,7 +1787,7 @@ The person responsible for a reserve scheme must—
 
 #### 79A Pecuniary order for contravening wholesale certification requirement
 
-(1) The High Court may, on application by the Commission, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 49B](#DLM3080332).
+(1) The High Court may, on application by the Financial Markets Authority, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 49B](#DLM3080332).
 
 (2) The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
@@ -1803,6 +1805,7 @@ The person responsible for a reserve scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 July 2010, by [section 36](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053690) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79A(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1812,7 +1815,7 @@ The person responsible for a reserve scheme must—
 
 (1) If the court orders a person to pay a pecuniary penalty under [section 79A](#DLM3080382) in respect of the contravention of a wholesale certification requirement, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the **aggrieved person**).
 
-(2) An application for orders under this section may be made by the Commission or any aggrieved person.
+(2) An application for orders under this section may be made by the Financial Markets Authority or any aggrieved person.
 
 (3) The application must be made within 1 year of the date of the pecuniary penalty order.
 
@@ -1823,6 +1826,7 @@ The person responsible for a reserve scheme must—
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 1 July 2010, by [section 36](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053690) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79B(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1884,11 +1888,12 @@ This schedule identifies—
 |  |  |  |
 | --- | --- | --- |
 | **Licensing authority** | **Licensed provider** | **Enactment** |
-| Securities Commission | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
+| Financial Markets Authority | Authorised financial advisers and qualifying financial entities | [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |
 | Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 2: amended, on 1 July 2010, by [section 37](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053694) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -1897,7 +1902,7 @@ This schedule identifies—
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers (Registration and Dispute Resolution) Act 2008. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1937,6 +1942,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 [Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149922) (SR 2010/231)
 
