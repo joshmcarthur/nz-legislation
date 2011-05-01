@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -253,8 +253,8 @@ The following regulations are revoked:
   - (a) raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
   - (b) deny liability for the offence and request a court hearing; or
   - (c) admit liability for the offence, but make written submissions to the court.
-- (3) The owner of the vehicle described in this notice is responsible for any moving vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established. One statutory defence which applies only to moving vehicle offences is set out in paragraph 4.
-- (4) You have a complete defence if you are being prosecuted as the owner or person entitled to possession of the vehicle, and you prove—
+- (3) The person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle (the **registered person**) described in this notice is responsible for any moving vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established. One statutory defence which applies only to moving vehicle offences is set out in paragraph 4.
+- (4) You have a complete defence if you are being prosecuted as the registered person or person entitled to possession of the vehicle, and you prove—
   - (a) that, at the time of the alleged offence,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
     - (ii) another person was driving the vehicle; and
@@ -271,6 +271,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 2: amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
 - Schedule 2: amended, on 10 October 2006, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -392,7 +393,7 @@ The following regulations are revoked:
 | --- | --- | --- |
 | **Enforcement authority:** \[*specify*\] |  |  |
 | **Address for correspondence:** \[*specify*\] |  |  |
-| **To:** the user or registered owner or person entitled to possession of the vehicle described below: |  |  |
+| **To:** the user or person entitled to possession of, or the person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of, the vehicle described below: |  |  |
 | The infringement fee is payable within 28 days of this notice. |  |  |
 |  | Notice No: |  |
 |  | Registration No: |  |
@@ -426,8 +427,8 @@ The following regulations are revoked:
   - (a) raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
   - (b) deny liability for the offence and request a court hearing; or
   - (c) admit liability for the offence, but make written submissions to the court.
-- (3) The owner of the vehicle described in this notice is responsible for any stationary vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established. One statutory defence which applies only to stationary vehicle offences is set out in paragraph 4.
-- (4) You have a complete defence if you are being prosecuted as the owner or person entitled to possession of the vehicle, and you prove—
+- (3) The person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle (the **registered person**) described in this notice is responsible for any stationary vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established. One statutory defence which applies only to stationary vehicle offences is set out in paragraph 4.
+- (4) You have a complete defence if you are being prosecuted as the registered person or person entitled to possession of the vehicle, and you prove—
   - (a) that, at the time of the alleged offence,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
     - (ii) another person was unlawfully in charge of the vehicle; and
@@ -442,6 +443,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 4: amended, on 1 October 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 
 </details>
@@ -568,16 +570,12 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 - (7) The notes in this paragraph relate to **stationary and moving vehicle offences** only, and should be ignored if the offence alleged against you is not a stationary or moving vehicle offence.
 - (1) [Section 41A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and [section 133](../../../act/public/1998/110-land-transport-act-1998.md#DLM435145) of the Land Transport Act 1998 provide that proceedings for a stationary or moving vehicle offence may be taken against 1 or more of the following persons:
   - (a) the person who allegedly committed the offence; or
-  - (b) any person who, at the time of the alleged offence, was registered as the owner, or one of the owners of the vehicle involved in the offence, in a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; or
+  - (b) the person who, at the time of the alleged offence, was registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle involved in the offence (or, if the offence is alleged to have been committed before the commencement of [section 242](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of that Act, a person who, at the time of the alleged offence, was registered as the owner, or 1 of the owners, of that vehicle in a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986); or
   - (c) any person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not),—
 
   whether or not (in the case of a person referred to in item (b) or item (c) of paragraph 7(1) above) the person was the driver, person in charge, or (in the case of a stationary vehicle offence) user of the vehicle at the time the alleged offence was committed and whether or not the person is an individual or a company or other body.
 
-- (2) Where proceedings in respect of a stationary or moving vehicle offence are taken against you not as the person who allegedly committed the stationary or moving vehicle offence but as a person who, at the time of the alleged offence, was—
-  - (a) the registered owner or one of the registered owners of the vehicle; or
-  - (b) a person lawfully entitled to possession of the vehicle (whether jointly with any other person or not)—
-
-  the acts or omissions of the driver, person in charge, or (in the case of a stationary vehicle offence) user of the vehicle at the time of the alleged offence are conclusively presumed to be your acts or omissions unless you establish the defence described in paragraph 7(4) below (with respect to stationary vehicle offences) or paragraph 7(5) below (with respect to moving vehicle offences).
+- (2) Where proceedings in respect of a stationary or moving vehicle offence are taken against you not as the person who allegedly committed the stationary or moving vehicle offence but as a person referred to in item (b) or (c) of paragraph 7(1), the acts or omissions of the driver, person in charge, or (in the case of a stationary vehicle offence) user of the vehicle at the time of the alleged offence are conclusively presumed to be your acts or omissions unless you establish the defence described in paragraph 7(4) below (with respect to stationary vehicle offences) or paragraph 7(5) below (with respect to moving vehicle offences).
 
 ###### Defences relating to stationary and moving vehicle offences
 
@@ -613,6 +611,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5: amended, on 1 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/289-land-transport-infringement-and-reminder-notices-amendment-regulations-2009.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2009 (SR 2009/289).
 - Schedule 5: amended, on 10 October 2006, by [regulation 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
 - Schedule 5: amended, on 10 October 2006, by [regulation 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -900,7 +899,7 @@ Date of notification in *Gazette*: 17 December 1998.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -912,7 +911,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -942,6 +941,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/289-land-transport-infringement-and-reminder-notices-amendment-regulations-2009.md) (SR 2009/289)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) (SR 2008/454)
 
