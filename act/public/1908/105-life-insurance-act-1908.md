@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 4 August 1908
 
@@ -551,18 +551,20 @@ Provided that if such investigation is made annually by any company, such compan
 
 <a id="DLM169766"></a>
 
-#### 22 Statements and abstracts to be examined by Government Actuary
+#### 22 Statements and abstracts to be examined by chief executive
 
-(1) One of each of the printed copies of every statement or abstract or report so deposited shall be sent by the chief executive of the Ministry of Economic Development to the Government Actuary who shall make such report to the Minister on such statement or abstract or report as he thinks fit, and the Minister may publish every such report in the *Gazette*.
+(1) The chief executive of the Ministry of Economic Development must—
 
-(2) The chief executive of the Ministry of Economic Development may, if he thinks fit, send to the Government Actuary details of any explanation or information supplied under section [21(2)](#DLM169761) of this Act and the Government Actuary may report thereon to the Minister either in a report made under subsection [(1)](#DLM169766) of this section or in a separate report.
+- (a) consider each statement (and accompanying auditor’s report) or abstract received under [section 21](#DLM169761); and
+- (b) report on the statement, report, or abstract, as he or she thinks fit, to the Minister.
+
+(2) The chief executive of the Ministry of Economic Development must consider any further information relating to the statement, report, or abstract that he or she receives under [section 21(1)](#DLM169761) and may, if he or she thinks fit, report on that information to the Minister, either in a report under subsection (1) or in a separate report.
+
+(3) The Minister may publish, in the *Gazette*, any report that he or she receives under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was substituted, as from 20 October 1972, by section 3 Life Insurance Amendment Act 1972 (1972 No 78).
-- Section 22 was substituted, as from 6 December 1983, by section [8](../1983/50-life-insurance-amendment-act-1983.md#DLM73390) Life Insurance Amendment Act 1983 (1983 No 50).
-- Subsections (1) and (2) were amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
-- Section 22 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 22: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -967,7 +969,7 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 (3) In determining whether there is a likelihood that the company is, or will be unable to meet any such liability, the Court may have regard to—
 
 - (a) Any statement, or the report of any auditor accompanying such statement or abstract deposited with the chief executive of the Ministry of Economic Development under section [21](#DLM169761) of this Act:
-- (b) Any report made by the Government Actuary under section [22](#DLM169766) of this Act:
+- (b) Any report made by the chief executive of the Ministry of Economic Development to the Minister under [section 22](#DLM169766) of this Act:
 - (c) Any report made by an inspector appointed under section 422 of the Companies Act 1955:
 - (d) Any other evidence.
 
@@ -978,6 +980,7 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
 - Subsection (3)(a) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
 - Subsection (3)(a) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Section 40A(3)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1097,7 +1100,7 @@ The functions of a judicial manager, which shall be exercised in relation to the
 
 (1) The report of a judicial manager under section [40F](#DLM170050) of this Act shall be filed with the Court within 12 months after the appointment of the judicial manager, or within such longer period as the Court may allow, on application made to it by the judicial manager.
 
-(2) A copy of the report or a summary of it shall be sent to the Minister, the chief executive of the Ministry of Economic Development, the Government Actuary, every policyholder of and shareholder in the company, and to every creditor and director of the company and to such other persons as the judicial manager considers it appropriate or desirable should receive such copy or summary.
+(2) A copy of the report or a summary of it shall be sent to the Minister, the chief executive of the Ministry of Economic Development, every policyholder of and shareholder in the company, and to every creditor and director of the company and to such other persons as the judicial manager considers it appropriate or desirable should receive such copy or summary.
 
 (3) Every person to whom a copy of the report or a summary of it is sent shall be entitled to make submissions in writing on the matters contained in the report to the judicial manager within such period not exceeding 3 months as may be specified.
 
@@ -1106,6 +1109,7 @@ The functions of a judicial manager, which shall be exercised in relation to the
 <details><summary>Amendment history</summary>
 
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40H(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Subsection (2) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
 - Subsection (2) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
 
@@ -1123,7 +1127,7 @@ The functions of a judicial manager, which shall be exercised in relation to the
 
 (2) The scheme of transfer shall be accompanied by a report thereon by an independent actuary.
 
-(3) The Government Actuary may report to the Court on any scheme of transfer, and shall do so if the Court directs.
+(3) The chief executive of the Ministry of Economic Development may report to the Court on any scheme of transfer, and shall do so if the Court directs.
 
 (4) The judicial manager may, at any time after the expiration of the time for the making of submissions under section [40H(3)](#DLM170056) of this Act, apply to the Court for an order approving the scheme of transfer.
 
@@ -1145,8 +1149,9 @@ The functions of a judicial manager, which shall be exercised in relation to the
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
-- Subsection (8) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by [section 18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40I(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Subsection (8) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
 </details>
 
@@ -2500,7 +2505,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -2509,6 +2514,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
