@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 1 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -229,11 +229,12 @@ A notice telling a person that his or her driver licence is suspended for 28 day
 
 #### 8 Impoundment of motor vehicles under section 96 of Act
 
-A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered owner of the vehicle, and to the storage provider under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act, must be in the form set out in [Schedule 4](#DLM280543) or [4A](#DLM2666038) (whichever is appropriate), or a form to the same effect.
+A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act, must be in the form set out in [Schedule 4](#DLM280543) or [4A](#DLM2666038) (whichever is appropriate), or a form to the same effect.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8 heading: amended, on 1 October 2007, by [regulation 5](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972669) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Regulation 8: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Regulation 8: amended, on 17 December 2009, by [regulation 4](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2633920) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009 (SR 2009/398).
 
 </details>
@@ -242,11 +243,12 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 
 #### 8A Impoundment of motor vehicles under section 96A of Act
 
-A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered owner of the vehicle, and to the storage provider under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033)of the Act, must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
+A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033)of the Act, must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 1 October 2007, by [regulation 6](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972670) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Regulation 8A: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -1217,6 +1219,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  |  |  |  | - (a) to wait for the result of a breath screening test or an evidential breath test | 50 |
 |  |  |  |  | - (b) to accompany an enforcement officer when so required | 50 |
 |  |  |  |  | - (c) to remain for evidential breath test or blood test | 50 |
+|  |  | [77(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434850) |  | Operating motor vehicle by driving or using it on road in contravention of [section 242(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 1–5 omissions | 10 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 6–10 omissions | 20 |
 |  |  | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) |  | Person produces logbook with 11 or more omissions | 30 |
@@ -1267,6 +1270,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 2 Part 1 item 1B: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -1884,10 +1888,10 @@ If you are liable to pay fees for towage or storage, the law, in general, requir
 
 ###### Release of vehicle
 
-The storage provider must release the impounded vehicle to the owner or a person authorised by the owner if your appeal is successful. The storage provider must release the impounded vehicle to the owner if the Police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered owner of the vehicle, or a person authorised by the registered owner, on or after the close of the 28-day impoundment period if the owner or authorised person—
+The storage provider must release the impounded vehicle to the owner or a person authorised by the owner if your appeal is successful. The storage provider must release the impounded vehicle to the owner if the Police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the owner of the vehicle, or a person authorised by the owner, on or after the close of the 28-day impoundment period if the owner or authorised person—
 
 - (a) shows proof of identity and either proof of ownership of the vehicle or the owner’s copy of this notice; and
-- (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
+- (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that an owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
 If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
@@ -1901,6 +1905,7 @@ The storage provider may apply to an enforcement officer authorised by the Commi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5 form: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
@@ -2052,7 +2057,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2093,11 +2098,15 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458)
+
 [Land Transport (Offences and Penalties) Amendment Regulations 2010](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756910) (SR 2010/40)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2633913) (SR 2009/398)
 
 Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2009](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379434) (SR 2009/290)
 
