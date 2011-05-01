@@ -10,9 +10,9 @@ gazetted: "2010-10-28"
 
 # Financial Advisers (Disclosure) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/378/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/378/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting the Securities Commission, makes the following regulations.
 
@@ -186,7 +186,7 @@ These regulations come into force on 1 July 2011.
 - (a) that the adviser is a registered financial adviser, an authorised financial adviser, or a QFE adviser, as the case may be; and
 - (b) that the adviser or the adviser's employer or principal belongs to an approved dispute resolution scheme or the reserve scheme, as the case may be; and
 - (c) the name of that scheme; and
-- (d) any other oral disclosure that the Commission requires to be made, in relation to a personalised service provided over the telephone or by video conference in respect of a category 2 product, under terms and conditions imposed under—
+- (d) any other oral disclosure that the FMA requires to be made, in relation to a personalised service provided over the telephone or by video conference in respect of a category 2 product, under terms and conditions imposed under—
   - (i) [section 23(2)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (in the case of an authorised financial adviser); or
   - (ii) [section 25(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act (in the case of a QFE); and
 - (e) that the adviser will, if requested by the client, provide the client with full disclosure, in accordance with the Act and these regulations.
@@ -201,6 +201,7 @@ These regulations come into force on 1 July 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 10: added, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) of the Financial Advisers (Disclosure) Amendment Regulations 2011 (SR 2011/51).
+- Regulation 10(1)(d): amended, on 1 May 2011, pursuant to [section 73(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231782) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -238,11 +239,11 @@ In addition to the information that I must disclose to you in this statement, I 
 
 ###### What sort of adviser am I?
 
-I am an Authorised Financial Adviser. This means I have been authorised by the Securities Commission (the government agency that monitors financial advisers) to provide the financial adviser services described below.
+I am an Authorised Financial Adviser. This means I have been authorised by the Financial Markets Authority (the government agency that monitors financial advisers) to provide the financial adviser services described below.
 
 ###### How can I help you?
 
-I have been authorised to provide you with financial adviser services of the following categories: \[*List the financial adviser services that you are authorised to provide. The manner in which these services are disclosed must be in accordance with any terms and conditions imposed on you by the Securities Commission.*\]
+I have been authorised to provide you with financial adviser services of the following categories: \[*List the financial adviser services that you are authorised to provide. The manner in which these services are disclosed must be in accordance with any terms and conditions imposed on you by the Financial Markets Authority.*\]
 
 When I do this, I will be able to \[give you advice/provide a service\] about—
 
@@ -302,15 +303,15 @@ Email address:
 
 If you have a question about anything in this disclosure statement or you would like to know anything more about me, please ask me.
 
-If you have a question about financial advisers generally, you can contact the Securities Commission.
+If you have a question about financial advisers generally, you can contact the Financial Markets Authority.
 
 ###### How am I regulated by the Government?
 
 You can check that I am a registered financial services provider and an Authorised Financial Adviser at http://www.fspr.govt.nz
 
-The Securities Commission authorises and regulates financial advisers. Contact the Securities Commission for more information, including financial tips and warnings.
+The Financial Markets Authority authorises and regulates financial advisers. Contact the Financial Markets Authority for more information, including financial tips and warnings.
 
-You can report information or complain about my conduct to the Securities Commission, but in the event of a disagreement, you may choose to first use the dispute resolution procedures described above (under **What should you do if something goes wrong?**).
+You can report information or complain about my conduct to the Financial Markets Authority, but in the event of a disagreement, you may choose to first use the dispute resolution procedures described above (under **What should you do if something goes wrong?**).
 
 ###### Declaration
 
@@ -336,6 +337,12 @@ You need not set out the disclosure statement in the same format as this prescri
 - not be misleading in any way; and
 - not include any information (other than unobtrusive material such as a corporate logo) that is not required to be included in the disclosure statement; and
 - include all tick boxes and the text relating to those tick boxes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form: amended, on 1 May 2011, pursuant to [section 73(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231782) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM3306709"></a>
 
@@ -439,9 +446,9 @@ Email address:
 
 You can check that I am a registered financial adviser at http://www.fspr.govt.nz
 
-The Securities Commission regulates financial advisers. Contact the Securities Commission for more information, including financial tips and warnings.
+The Financial Markets Authority regulates financial advisers. Contact the Financial Markets Authority for more information, including financial tips and warnings.
 
-You can report information or complain about my conduct to the Securities Commission, but in the event of a disagreement, you may choose to first use the dispute resolution procedures described above (under **What should you do if something goes wrong?**).
+You can report information or complain about my conduct to the Financial Markets Authority, but in the event of a disagreement, you may choose to first use the dispute resolution procedures described above (under **What should you do if something goes wrong?**).
 
 ###### Declaration
 
@@ -467,6 +474,12 @@ You need not set out the disclosure statement in the same format as in this pres
 - not be misleading in any way; and
 - not include any information (other than unobtrusive material such as a corporate logo) that is not required to be included in the disclosure statement.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form: amended, on 1 May 2011, pursuant to [section 73(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231782) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -477,7 +490,7 @@ Date of notification in *Gazette*: 28 October 2010.
 
 ### 1 General
 
-This is a reprint of the Financial Advisers (Disclosure) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers (Disclosure) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -517,5 +530,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 73(1)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231782)
 
 [Financial Advisers (Disclosure) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) (SR 2011/51)
