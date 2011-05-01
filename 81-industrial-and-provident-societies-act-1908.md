@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 4 August 1908
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Commerce
+This Act is administered in the Ministry of Commerce.
 
 An Act to consolidate certain enactments of the General Assembly relating to industrial and provident societies
 
@@ -703,16 +703,18 @@ With respect to the dissolution of registered societies the following provisions
 
 With respect to penalties under this Act the following provisions shall have effect:
 
-- (a) If any person wilfully makes, orders, or allows to be made any entry or erasure in or omission from any statement of financial position of a registered society, or any contribution or collecting book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same or to evade any of the provisions of this Act, he shall be liable to a fine not exceeding $100, recoverable on prosecution by the Registrar or any person aggrieved:
+- (a) If any person wilfully makes, orders, or allows to be made any entry or erasure in or omission from any statement of financial position of a registered society, or any contribution or collecting book, or any return or document required to be sent, produced, or delivered for the purposes of this Act, with intent to falsify the same or to evade any of the provisions of this Act, he shall be liable to a fine not exceeding $100, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 - (b) If any officer of the society, or any person on its behalf, uses any seal purporting to be a seal of the society whereon its name is not so engraved as aforesaid, or issues or authorises the issue of any notice, advertisement, or other official publication of the society, or signs or authorises to be signed on behalf of the society any bill of exchange, promissory note, endorsement, cheque, order for money or goods, or issues or authorises to be issued any bills of parcels, invoice, receipt, or letters of credit of the society, wherein its name is not mentioned in manner aforesaid, he shall be liable to a fine of $100, and shall further be personally liable to the holder of any such bill of exchange, promissory note, cheque, or order for money or goods for the amount thereof, unless the same is duly paid by the society:
-- (c) Every society, officer, or member of a society, or other person guilty of an offence under this Act, for which no penalty is expressly provided herein, is liable to a fine of not less than $2 and not more than $10, recoverable on prosecution by the Registrar or any person aggrieved:
+- (c) Every society, officer, or member of a society, or other person guilty of an offence under this Act, for which no penalty is expressly provided herein, is liable to a fine of not less than $2 and not more than $10, recoverable on prosecution by the Registrar, the Financial Markets Authority, or any person aggrieved:
 - (d) Except in the case of indictable offences, all fines imposed by this Act, or by any regulations under the same, or by the rules of a registered society, are recoverable in a summary way before any District Court Judge or 2 or more Justices or one or more Community Magistrates.
 
 1877 No 11 s 17
 
 <details><summary>Amendment history</summary>
 
+- Section 16(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - The words “statement of financial position” in paragraph (a) were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 16(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Paragraph (d) was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by adding the words “or one or more Community Magistrates”.
 - The words “District Court Judge” were substituted for the word “Magistrate”, as from 1 April 1980, pursuant to section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
@@ -995,7 +997,7 @@ Sections [5(e)](#DLM144450), [7(d)](#DLM144462)
 
 ### 1 General
 
-This is an eprint of the Industrial and Provident Societies Act 1908. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Industrial and Provident Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1004,6 +1006,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
