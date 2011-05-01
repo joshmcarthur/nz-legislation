@@ -10,9 +10,9 @@ gazetted: "1995-08-31"
 
 # Government Superannuation Fund Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/173/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/173/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 April 2005
+**Version as at:** 1 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -49,8 +49,8 @@ Pursuant to [section 97](../../../act/public/1956/47-superannuation-act-1956.md#
 - (a) a contributor to produce a birth certificate to prove his or her age:
 - (b) any person who applies for a benefit in respect of a contributor or deceased contributor to verify his or her own identity and to verify the identity of the contributor or the deceased contributor by providing—
   - (i) a statutory declaration made by a person other than the person applying for the benefit; and
-  - (ii) any other proof of identity that the Authority may in his or her discretion require:
-- (c) a beneficiary to verify his or her identity and survival from time to time by providing such evidence as the Authority may in his or her discretion require.
+  - (ii) any other proof of identity that the Authority may in its discretion require:
+- (c) a beneficiary to verify its identity and survival from time to time by providing such evidence as the Authority may in its discretion require.
 
 (2) The Authority may withhold any payment to a beneficiary who is required to provide evidence under subclause (1)(c), until the Authority has received evidence satisfactory to the Authority in all respects.
 
@@ -91,7 +91,7 @@ Where any person applies for a benefit on the death of a contributor, that perso
 
 #### 4 Discretion of Authority in respect of certificates
 
-The Government Superannuation Fund Authority may in his or her discretion, waive the production of any certificate mentioned in [regulation 2](#DLM204007) or [regulation 3](#DLM204009) and accept instead—
+The Government Superannuation Fund Authority may in its discretion, waive the production of any certificate mentioned in [regulation 2](#DLM204007) or [regulation 3](#DLM204009) and accept instead—
 
 - (a) a copy of the certificate certified as a true copy by a barrister or solicitor of the High Court; or
 - (b) such other evidence as the Authority may require.
@@ -192,13 +192,15 @@ then the contributions of that contributor in respect of that period shall be co
 
 <a id="DLM204023"></a>
 
-#### 11 Authority to keep statistical information required by Government Actuary
+#### 11 Authority to keep statistical information
 
-All statistical information required by the Government Actuary for the purposes of the periodical examination of the Fund shall be kept by the Government Superannuation Fund Authority in respect of each contributor and each beneficiary.
+All statistical information required by the Authority for the purposes of the periodical examination of the Fund shall be kept by the Government Superannuation Fund Authority in respect of each contributor and each beneficiary.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11 heading: amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority 2011 (2011 No 5).
 - Regulation 11 heading: amended, on 2 October 2001, pursuant to [section 21](../../../act/public/2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Regulation 11: amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority 2011 (2011 No 5).
 - Regulation 11: amended, on 2 October 2001, pursuant to [section 21](../../../act/public/2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
@@ -229,7 +231,7 @@ Date of notification in *Gazette*: 31 August 1995.
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund Regulations 1995. The reprint incorporates all the amendments to the regulations as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Superannuation Fund Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -241,7 +243,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -269,6 +271,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
