@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 24 October 1957
 
@@ -1119,7 +1119,7 @@ provided that, if the constable executing the warrant is not in uniform and any 
 - (a) by being delivered to him personally or by being brought to his notice if he refuses to accept it; or
 - (b) by being left for him at his place of residence with a member of his family living with him and appearing to be of or over the age of 18 years; or
 - (c) by being sent to him by registered letter addressed to him at his last known or usual place of residence or at his place of business; or
-- (d) in the case of a notice relating to an infringement offence or a minor offence as defined in [section 20A(12)](#DLM311328), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business or, in the case of an infringement offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or any regulations or bylaws made under those Acts, by being posted to any address given by or on behalf of the defendant under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+- (d) in the case of a notice relating to an infringement offence or a minor offence as defined in [section 20A(12)](#DLM311328), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business or, in the case of an infringement offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or any regulations or bylaws made under those Acts, by being posted to any address given by or on behalf of the defendant under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998.
 
 provided that a District Court Judge or Justice or Community Magistrate or the Registrar may if he thinks fit direct that the summons or other document shall be served in accordance with the provisions of paragraph (a).
 
@@ -1138,6 +1138,7 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was amended by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the word “; or”, which was repealed, as from 1 November 1987, by [section 18](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122240) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 24(1)(d): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Subsection (1)(d) was inserted by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Subsection (1)(d) was amended, as from 3 April 1985, by section 27 Transport Amendment Act (No 2) 1985 (1985 No 76) by inserting the expression “section 14B(3),”.
 - Subsection (1)(d) was substituted, as from 1 November 1987, by [section 6](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122227) Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -8698,7 +8699,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | 380 |  | Carrying on business fraudulently |
 |  |  | 382(4) |  | Persons prohibited from managing companies |
 |  |  | 383(6) |  | Court may disqualify directors |
-|  |  | 385(9) |  | Registrar may prohibit persons from managing companies. |
+|  |  | 385(9) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies. |
 | Companies Special Investigations Act 1958 |  | 28 |  | Destroying or altering records |
 | [Compulsory Retirement Savings Scheme Referendum Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) |  | 54 |  | Voting papers |
 | [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) |  | 131 |  | Offences relating to making or dealing with infringing objects |
@@ -8787,7 +8788,9 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | 58(3) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
 |  |  | 61(1), (2) |  | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
-|  |  | 62(1) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](../1998/110-land-transport-act-1998.md#DLM434807)) |
+|  |  | [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](../1998/110-land-transport-act-1998.md#DLM434807))Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
+|  |  | [62(1A)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
+|  |  | [62(1B)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine |
 | [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
 | [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) |  | 58 |  | Unlawful solemnisation of marriage |
@@ -8863,6 +8866,8 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 1 Part 2: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 1 Part 2: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Schedule 1 Part 2: amended, on 1 January 2011, by [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) of the Electoral Referendum Act 2010 (2010 No 139).
 - Schedule 1 Part 2: amended, on 1 January 2011, by [section 41(2)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383782) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -9745,7 +9750,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9755,13 +9760,15 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Electoral Referendum Act 2010 (2010 No 139): [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [section 41](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383782)
 
 [Summary Proceedings Amendment Act (No 2) 2010](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327100) (2010 No 121)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
@@ -9771,17 +9778,19 @@ Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-anima
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
-
 Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
 
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
+
+Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
 
 [Summary Proceedings (Vehicle Seizure) Amendment Act 2009](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471702) (2009 No 38)
 
 Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
 
 Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): [section 11](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 214](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467)
 
