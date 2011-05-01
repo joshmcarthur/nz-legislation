@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 20 December 1994
 
@@ -321,6 +321,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **family trust** is defined in [section 173M(5)](#DLM357961) for the purpose of that section
 
 **first payment period**, in [section 47](#DLM351529) and [173](#DLM357920) of this Act, has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **fringe benefit**, in [section 22](#DLM350462) of this Act, has the meaning given by [section CX 2](../2007/97-income-tax-act-2007.md#DLM1513332) of the Income Tax Act 2007
 
@@ -861,6 +863,7 @@ under the tax law
 - Section 3(1) **first PAYE period**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **first payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **floating charge**: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 3(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 3(1) **foreign tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by [section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **fringe benefit**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -8015,9 +8018,10 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 - (o) communicating, for the purpose of [section 82A](#DLM352494), information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
 - (p) communicating, for the purpose of [section 85F](#DLM352842), information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
 - (q) communicating, for the purpose of [section 85H](#DLM352871), information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department:
-- (r) communicating to any person, being the Government Actuary or any person to whom the Government Actuary has delegated any of his or her functions, duties, or powers under this Act, any information, being information—
-  - (i) that the person is authorised by the Government Actuary to receive; and
-  - (ii) that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the Government Actuary to perform any duty or function, or exercise any power, lawfully conferred by the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
+- (r) communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
+  - (i) individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006):
+  - (ii) individual or aggregate information relating to a KiwiSaver scheme or a complying superannuation fund:
+  - (iii) information arising from the performance of the Commissioner's duties or functions, or the exercise of the Commissioner's powers, in relation to the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) or a provision of an Inland Revenue Act that is relevant to the KiwiSaver Act 2006:
 - (s) communicating to any person, being a member of the New Zealand Police, any information, being information—
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
@@ -8073,7 +8077,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 - Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(p): substituted, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(q): added, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): added, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 81(4)(r): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the  Financial Markets Authority Act 2011 (2011 No 5).
 - Section 81(4)(s): added, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8701,32 +8705,25 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85GB Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Government Actuary for the purpose of administration of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
-
-(2) For the purposes of this section, the Government Actuary or any person to whom the functions, duties, or powers of the Government Actuary are delegated, must, as soon as reasonably practicable after a request by the Commissioner, provide the Commissioner with the information that is requested by the Commissioner that the Government Actuary considers is not undesirable to disclose and is reasonably necessary to enable the Commissioner to exercise or perform any function, duty, or power lawfully conferred by the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
-
-(3) The information referred to in subsection (2) must be provided to the best of the knowledge and belief of the person who provides the information, if the person does not have certain knowledge of the relevant matters.
-
 <details><summary>Amendment history</summary>
 
-- Section 85GB: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 85GB: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352869"></a>
 
 #### 85GC Use of information supplied under section 85GB
 
-(1) If information is supplied to the Commissioner under [section 85GB](#DLM352867), the Commissioner may use the information in connection with the exercise or performance of any of the Commissioner's duties, functions, or powers under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
-
-(2) [Section 85GB](#DLM352867) and this section apply despite any other provision of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 85GC: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 85GC heading: amended, on 19 December 2007, by [section 225](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172197) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85GC: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352871"></a>
 
@@ -14010,7 +14007,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - (f) any determination of the Commissioner as to whether and to what extent any person or class of persons is not required to comply with [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of the Income Tax Act 2007; or
 - (g) *\[Repealed\]*
 - (h) any valuation or apportionment made by the Valuer-General or a registered valuer under the Valuation of Land Act 1951 or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
-- (i) any determination of the Government Actuary under [section EY 11](../2007/97-income-tax-act-2007.md#DLM1515797) of the Income Tax Act 2007 in relation to the status of a superannuation fund under subsections (3) to (9) of that section; or
+- (i) any determination of the FMA under [section EY 11](../2007/97-income-tax-act-2007.md#DLM1515797) of the Income Tax Act 2007 in relation to the status of a superannuation fund under subsections (3) to (9) of that section; or
 - (j) any matter which by any provision in—
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
@@ -14036,6 +14033,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125(g): repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 105(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29302) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 125(h): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(h): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 125(i): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 125(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 113(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186753) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 125(j)(iii): substituted (with effect on 1 April 1995), on 2 September 1996, by [section 42(b)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -20717,7 +20715,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -20726,6 +20724,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
