@@ -9,19 +9,27 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 22 March 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** 22 March 1989
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-An Act to enable the Registrar of Companies to determine whether corporations are at risk, to enable action to be taken in relation to such corporations in appropriate cases, and to repeal the Companies Special Investigations Act 1958
+This Act is administered by the Ministry of Economic Development.
+
+An Act to enable the Registrar of Companies and the Financial Markets Authority to determine whether corporations are at risk, to enable action to be taken in relation to such corporations in appropriate cases, and to repeal the Companies Special Investigations Act 1958
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144268"></a>
 
@@ -37,15 +45,17 @@ This Act may be cited as the Corporations (Investigation and Management) Act 198
 
 **corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
 
-**Court** means the High Court
+**court** means the High Court
 
 **document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
 
 - (a) any writing on any material:
-- (b) any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+- (b) any information recorded or stored by means of any tape recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
-- (e) any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
 **information** includes data, documents, and forecasts
 
@@ -61,12 +71,12 @@ This Act may be cited as the Corporations (Investigation and Management) Act 198
 
 - (a) that person directly or indirectly controls the management of the corporation; or
 - (b) that person owns directly or indirectly,—
-  - (i) in the case of a corporation that is a company registered under the Companies Act 1955, 20 percent or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
-  - (ii) in all other cases, 20 percent of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+  - (i) in the case of a corporation that is a company registered under the Companies Act 1955, 20% or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
+  - (ii) in all other cases, 20% of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
 - (c) the corporation directly or indirectly controls that person; or
 - (d) the corporation owns directly or indirectly,—
-  - (i) in the case of a person that is a company registered under the Companies Act 1955, 20 percent or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
-  - (ii) in all other cases, 20 percent or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+  - (i) in the case of a person that is a company registered under the Companies Act 1955, 20% or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
+  - (ii) in all other cases, 20% or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital.
 
 (3) For the purposes of [Part 1](#DLM144905) an **associated person** of a corporation also includes a person who is substantially indebted to the corporation.
 
@@ -74,6 +84,7 @@ This Act may be cited as the Corporations (Investigation and Management) Act 198
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **Minister**: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **subsidiary**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(2)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
@@ -120,13 +131,19 @@ This Act applies to any corporation—
 - (c) in the case of a corporation referred to in [section 4(b)](#DLM144293), to preserve the interests of its members or creditors or beneficiaries or the public interest:
 - (d) to provide for the affairs of corporations to which this Act applies to be dealt with in a more orderly and expeditious way.
 
-(2) The powers conferred on the Governor-General, the Minister, the Securities Commission, and the Registrar shall be exercised in accordance with the general objects of this Act.
+(2) The powers conferred on the Governor-General, the Minister, the FMA, and the Registrar shall be exercised in accordance with the general objects of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144296"></a>
 
-#### 6 Meaning of “operating fraudulently or recklessly”
+#### 6 Meaning of operating fraudulently or recklessly
 
-For the purposes of this Act, a corporation is operating fraudulently or recklessly if—
+For the purposes of this Act, a corporation is **operating fraudulently or recklessly** if—
 
 - (a) it contracts debts which the officers of the corporation did not, at the time the debts were contracted, honestly believe on reasonable grounds the corporation would be able to pay when they fell due for payment as well as all its other debts (including future and contingent debts); or
 - (b) it carries on any business or operates in a reckless manner; or
@@ -136,13 +153,20 @@ For the purposes of this Act, a corporation is operating fraudulently or reckles
 
 <a id="DLM144298"></a>
 
-#### 7 No obligation on Registrar to supervise
+#### 7 No obligation on Registrar or FMA to supervise
 
-Nothing in this Act shall be regarded as imposing on the Registrar, or any other person, any duty or obligation—
+Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, or any other person, any duty or obligation—
 
 - (a) to supervise the affairs of any corporation; or
 - (b) to apply or operate any system of supervision of any class of corporations or of corporations generally; or
 - (c) to exercise any power conferred by this Act in respect of any particular corporation.
+
+<details><summary>Amendment history</summary>
+
+- Section 7 heading: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 7: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144299"></a>
 
@@ -160,11 +184,12 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or any other
 - (b) appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under [section 19](#DLM144920):
 - (c) giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-(3) The Securities Commission must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer or registered bank.
+(3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer or registered bank.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 8(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -269,7 +294,7 @@ The Registrar shall, before requesting an auditor to disclose information pursua
 
 (1) Where the Registrar is satisfied—
 
-- (a) that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part of this Act is false or misleading in a material particular; or
+- (a) that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part is false or misleading in a material particular; or
 - (b) that a corporation or an associated person has failed to comply with any requirement to supply information pursuant to [section 9](#DLM144907)—
 
 the Registrar may,—
@@ -322,7 +347,7 @@ Where it is necessary or desirable for the purpose of determining whether to exe
 - (b) refuses to answer any question put to him or her by any such person; or
 - (c) supplies any information required to be supplied pursuant to [section 21(1)](#DLM144922) which is false or misleading in a material particular.
 
-(2) A corporation commits an offence against this Act, if, without lawful justification or excuse,—
+(2) A corporation commits an offence against this Act if, without lawful justification or excuse,—
 
 - (a) it fails to comply with any requirement of a person appointed under [section 19](#DLM144920) to carry out an investigation; or
 - (b) it supplies any information required to be supplied pursuant to [section 21(1)](#DLM144922) which is false or misleading in a material particular.
@@ -378,29 +403,29 @@ Where it is necessary or desirable for the purpose of determining whether to exe
 (1) This section applies to—
 
 - (a) information supplied or disclosed to, or obtained by,—
-  - (i) the Registrar under, or for the purposes of, or in connection with the exercise of powers conferred by, this Part of this Act:
+  - (i) the Registrar or the FMA under, or for the purposes of, or in connection with the exercise of powers conferred by, this Part:
   - (ii) a person authorised by the Registrar under [section 17](#DLM144917) or [section 19](#DLM144920):
 - (b) information derived from, or based upon, information referred to in paragraph (a):
 - (c) information relating to the exercise, or possible exercise, of the powers conferred by this Part.
 
-(2) Neither the Registrar, nor any person authorised by the Registrar under [section 17](#DLM144917) or [section 19](#DLM144920), shall publish or disclose any information to which this section applies except—
+(2) Neither the Registrar nor the FMA, nor any person authorised by the Registrar under [section 17](#DLM144917) or [section 19](#DLM144920), shall publish or disclose any information to which this section applies except—
 
 - (a) with the consent of the person to whom the information relates:
 - (b) to the extent that the information is available to the public under any Act other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or in a public document:
 - (c) for the purposes of this Act or in connection with the exercise of powers conferred under this Act:
 - (d) in connection with any proceedings for an offence against this Act:
-- (e) to any person who the Registrar is satisfied has a proper interest in receiving such information.
+- (e) to any person who the Registrar or the FMA is satisfied has a proper interest in receiving such information.
 
-(3) No information to which this section applies shall be published or disclosed pursuant to paragraph (e) of subsection (2) unless the Registrar is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
+(3) No information to which this section applies shall be published or disclosed pursuant to paragraph (e) of subsection (2) unless the Registrar or the FMA is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
 
 (4) No person to whom any information to which this section applies is published or disclosed pursuant to paragraph (c) of subsection (2) shall publish, disclose, or use such information except—
 
 - (a) for the purposes of this Act or in connection with the exercise of powers conferred by this Act; and
-- (b) in accordance with such conditions as may be specified by the Registrar.
+- (b) in accordance with such conditions as may be specified by the Registrar or the FMA.
 
 (5) No person to whom any information to which this section applies is published or disclosed pursuant to paragraph (a) or paragraph (e) of subsection (2), shall publish, disclose, or use such information unless the publication, disclosure, or use is—
 
-- (a) authorised by the Registrar; or
+- (a) authorised by the Registrar or the FMA; or
 - (b) necessary or desirable in connection with the exercise of any function or power conferred by any enactment.
 
 (6) Every person who contravenes this section commits an offence against this Act.
@@ -409,13 +434,24 @@ Where it is necessary or desirable for the purpose of determining whether to exe
 
 1964 No 134 s 38P; 1986 No 131 s 10
 
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(a)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(2)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(4)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(5)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 <a id="DLM144926"></a>
 
 #### 24 Procedure for obtaining warrants
 
 (1) Where a Judge of the High Court is satisfied, on application in writing made on oath, that there are reasonable grounds for believing—
 
-- (a) that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part of this Act is false or misleading in a material particular; or
+- (a) that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part is false or misleading in a material particular; or
 - (b) that a corporation or an associated person has failed to comply with any requirement to supply information pursuant to [section 9](#DLM144907)—
 
 the Judge may issue a warrant, in terms of [section 25](#DLM144927), to a person appointed pursuant to [section 17(1)(d)](#DLM144917).
@@ -459,7 +495,7 @@ In any case where it is declared, in a final decision given in any proceedings i
 
 - (a) the Registrar shall ensure that forthwith after the decision of the court is given—
   - (i) any information supplied by the corporation or an associated person pursuant to [section 17(1)(c)](#DLM144917), and any record of such information, is destroyed:
-  - (ii) any documents, or extracts from documents, obtained pursuant to an inspection made under [section 17(1)(d)](#DLM144917) of this Act are returned to the person previously having possession of those documents, or previously having them under his or her control, and any copies of such documents or extracts are destroyed:
+  - (ii) any documents, or extracts from documents, obtained pursuant to an inspection made under [section 17(1)(d)](#DLM144917) are returned to the person previously having possession of those documents, or previously having them under his or her control, and any copies of such documents or extracts are destroyed:
   - (iii) any information derived from or based upon any such information or documents or extracts is destroyed:
 - (b) no information supplied by the corporation or an associated person pursuant to [section 17(1)(c)](#DLM144917), and no documents, or extracts from documents, obtained pursuant to an inspection made under section 17(1)(d), and no record of any such information or documents, shall be—
   - (i) admissible in evidence in any proceedings:
@@ -473,7 +509,7 @@ In any case where it is declared, in a final decision given in any proceedings i
 
 In any case where it is declared, in a final decision given in any proceedings in respect of the exercise of any powers conferred by [sections 19 to 21](#DLM144920), that the exercise of any powers conferred by those sections is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
 
-- (a) the Registrar shall ensure that forthwith after the decision of the Court is given—
+- (a) the Registrar shall ensure that forthwith after the decision of the court is given—
   - (i) any information obtained pursuant to [section 21(1)(a)](#DLM144922), and any record of such information, is destroyed:
   - (ii) any documents produced for inspection pursuant to [section 21(1)(a)](#DLM144922) are returned to the person previously having possession of the documents, or previously having the documents under his or her control, and any copies of such documents, or extracts from such documents, are destroyed:
   - (iii) any documents, or extracts from documents, obtained pursuant to an investigation made under [section 21(2)](#DLM144922) are returned to the person previously having possession of those documents, or previously having them under his or her control, and any copies of such documents or extracts are destroyed:
@@ -498,55 +534,75 @@ Nothing in this Part shall be taken to require any person who has acted as a sol
 
 <a id="DLM144933"></a>
 
-#### 30 Registrar may declare corporation to be at risk
+#### 30 Registrar or FMA may declare corporation to be at risk
 
-(1) Where the Registrar has reasonable grounds to believe that any corporation is, or may be, a corporation to which this Act applies, the Registrar may give written notice to the corporation that it is considered to be a corporation at risk.
+(1) If the Registrar or the FMA has reasonable grounds to believe that any corporation is, or may be, a corporation to which this Act applies, the Registrar or the FMA may give written notice to the corporation that it is considered to be a corporation at risk.
 
-(2) Every notice given under subsection (1) shall state the grounds on which it is given.
+(2) Every notice given under subsection (1) must state the grounds on which it is given.
 
-1964 No 134 s 38Q(1), (2); 1986 No 131 s 10
+(3) The FMA may only exercise a power under this section in respect of a corporation that is a financial markets participant (within the meaning of [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011).
+
+<details><summary>Amendment history</summary>
+
+- Section 30: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144934"></a>
 
-#### 31 Obligation to consult with Registrar
+#### 31 Obligation to consult with Registrar or FMA
 
-(1) Every corporation to whom a notice is given under [section 30](#DLM144933) shall forthwith consult with the Registrar—
-
-- (a) as to the circumstances of that corporation; and
-- (b) as to the methods of resolving the difficulties of that corporation.
-
-(2) Every associated person of a corporation to whom a notice has been given under [section 30](#DLM144933), and any officer or employee of any such corporation or associated person, shall, when required to do so by the Registrar by notice in writing to that person, forthwith consult with the Registrar—
+(1) Every corporation to whom a notice is given under [section 30](#DLM144933) must promptly consult with the Registrar or the FMA (as the case may be)—
 
 - (a) as to the circumstances of that corporation; and
 - (b) as to the methods of resolving the difficulties of that corporation.
 
-1964 No 134 s 38Q(3), (4); 1986 No 131 s 10
+(2) Every associated person of a corporation to whom a notice has been given under [section 30](#DLM144933), and any officer or employee of the corporation or associated person, must, when required to do so by the Registrar or the FMA (as the case may be) by notice in writing to that person, promptly consult with the Registrar or the FMA—
+
+- (a) as to the circumstances of that corporation; and
+- (b) as to the methods of resolving the difficulties of that corporation.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144935"></a>
 
-#### 32 Power of Registrar to give advice and assistance
+#### 32 Power of Registrar or FMA to give advice and assistance
 
-Where the Registrar gives a notice to a corporation under [section 30](#DLM144933), or gives a notice to an associated person under [section 31(2)](#DLM144934), the Registrar may, from time to time,—
+If the Registrar or the FMA gives a notice to a corporation under [section 30](#DLM144933), or gives a notice to an associated person under [section 31(2)](#DLM144934), the Registrar or the FMA may—
 
 - (a) give advice to the corporation or associated person concerning its affairs:
 - (b) give advice and assistance in connection with the negotiation of any sale or other disposition of the whole or any part of the capital or business undertaking of that corporation or associated person:
 - (c) give advice and assistance in connection with any scheme for resolving the difficulties of that corporation or associated person.
 
-1964 No 134 s 38Q(5); 1986 No 131 s 10
+<details><summary>Amendment history</summary>
+
+- Section 32: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144936"></a>
 
-#### 33 Power of Registrar to give directions to corporation declared to be at risk
+#### 33 Power of Registrar or FMA to give directions to corporation declared to be at risk
 
-(1) The Registrar may, from time to time, with the prior consent of the Securities Commission, give a direction in writing to any corporation to whom a notice has been given under [section 30](#DLM144933) requiring it—
+(1) The Registrar or the FMA may give a direction in writing to any corporation to which a notice has been given under [section 30](#DLM144933) by the Registrar or the FMA (as the case may be) requiring it—
 
-- (a) not to remove from New Zealand, transfer, charge, or otherwise deal with any of its property or funds except with the prior approval of the Registrar and subject to such terms and conditions as the Registrar may specify:
+- (a) not to remove from New Zealand, transfer, charge, or otherwise deal with any of its property or funds except with the prior approval of the Registrar or the FMA and subject to the terms and conditions that the Registrar or the FMA may specify:
 - (b) to place in a trust account any money received for investment:
-- (c) to take such other action as is specified in the notice to preserve the interests of the corporation's members and creditors.
+- (c) to take any other action that is specified in the notice to preserve the interests of the corporation's members and creditors.
 
-(2) The Registrar may, from time to time, with the consent of the Securities Commission, amend any direction.
+(2) The Registrar or the FMA may amend any direction that he, she, or it has given.
 
-1964 No 134 s 38Q(8), (9); 1986 No 131 s 10
+(3) The Registrar may only exercise a power under subsection (1) or (2) with the prior consent of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144937"></a>
 
@@ -554,13 +610,19 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
 (1) Every direction under [section 33](#DLM144936) shall be expressed to apply for a period not exceeding 21 days.
 
-(2) A direction may be revoked at any time by the Registrar.
+(2) A direction may be revoked at any time by the Registrar or the FMA (as the case may be).
 
 (3) Any money placed in a trust account pursuant to [section 33(1)(b)](#DLM144936) may, after it has ceased to be subject to a direction, be applied for the purposes for which it was received.
 
 (4) Subsection (3) shall not apply if the corporation has been declared to be subject to statutory management.
 
 1964 No 134 s 38Q(10); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144938"></a>
 
@@ -581,10 +643,17 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 (2) Nothing in subsection (1) applies to the disclosure or publication of the fact that a notice has been so given where the disclosure or publication is made—
 
 - (a) to any professional or financial adviser of the corporation or associated person to which the notice relates:
-- (b) with the written consent of the Registrar, for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital or business undertaking of the corporation or associated person:
-- (c) with the written consent of the Registrar, to any person who has a proper interest in knowing that the notice has been given.
+- (b) with the written consent of the Registrar or the FMA (as the case may be), for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital or business undertaking of the corporation or associated person:
+- (c) with the written consent of the Registrar or the FMA (as the case may be), to any person who has a proper interest in knowing that the notice has been given.
 
 1964 No 134 s 38Q(14), (15); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(2)(c): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144940"></a>
 
@@ -592,9 +661,15 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
 (1) A notice given under [section 30](#DLM144933) to a corporation, or a notice given under [section 31(2)](#DLM144934) to an associated person, shall be deemed to have been given upon delivery to the head office, registered office, or principal place of business in New Zealand of the corporation or associated person, as the case may be.
 
-(2) A notice given under [section 30](#DLM144933) or [section 31(2)](#DLM144934) may at any time be revoked by the Registrar.
+(2) A notice given under [section 30](#DLM144933) or [section 31(2)](#DLM144934) may at any time be revoked by the Registrar or the FMA (as the case may be).
 
 1964 No 134 s 38Q(6), (7); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144941"></a>
 
@@ -604,7 +679,7 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
 #### 38 Statutory management of corporations and associated persons
 
-(1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Securities Commission,—
+(1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the FMA,—
 
 - (a) declare that—
   - (i) any corporation:
@@ -612,7 +687,7 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
   is subject to statutory management; and
 
-- (b) appoint one or more persons as statutory manager or statutory managers of that corporation or associated person.
+- (b) appoint 1 or more persons as statutory manager or statutory managers of that corporation or associated person.
 
 (2) Where an Order in Council is made under subsection (1), every subsidiary of a corporation declared to be subject to statutory management, except any subsidiary declared to be a subsidiary to which the order does not apply, shall be subject to statutory management, and the statutory manager or statutory managers so appointed shall be the statutory manager or statutory managers of every such subsidiary.
 
@@ -624,6 +699,7 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38(3): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 
@@ -633,7 +709,7 @@ Where the Registrar gives a notice to a corporation under [section 30](#DLM14493
 
 #### 39 Grounds on which corporation can be declared to be subject to statutory management
 
-The Securities Commission shall not make a recommendation under [section 38](#DLM144942) in respect of a corporation unless it is satisfied on reasonable grounds—
+The FMA shall not make a recommendation under [section 38](#DLM144942) in respect of a corporation unless it is satisfied on reasonable grounds—
 
 - (a) that the corporation is, or may be, a corporation to which this Act applies; and
 - (b) that, in the case of a corporation that is, or may be, operating fraudulently or recklessly, it is desirable that the corporation be declared to be subject to statutory management for the purpose of—
@@ -646,16 +722,28 @@ The Securities Commission shall not make a recommendation under [section 38](#DL
 
 1964 No 134 s 38R(4), (6); 1986 No 131 s 10
 
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 <a id="DLM144945"></a>
 
 #### 40 Grounds on which associated person can be declared to be subject to statutory management
 
-The Securities Commission shall not make a recommendation under [section 38](#DLM144942) in respect of an associated person of a corporation unless it is satisfied on reasonable grounds that—
+The FMA shall not make a recommendation under [section 38](#DLM144942) in respect of an associated person of a corporation unless it is satisfied on reasonable grounds that—
 
 - (a) an Order in Council could be made in respect of that associated person on any of the grounds specified in [section 39](#DLM144944); or
 - (b) the business and affairs of the corporation are so closely connected with that associated person that the statutory manager or statutory managers would be unable to exercise effectively the powers conferred by this Act in relation to the corporation unless the statutory manager or statutory managers is or are appointed as statutory manager or statutory managers of the associated person.
 
-1964 No 134 s 38R(5) to (7); 1986 No 131 s 10
+1964 No 134 s 38R(5)–(7); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 40: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Powers of statutory manager
 
@@ -688,15 +776,15 @@ The Securities Commission shall not make a recommendation under [section 38](#DL
 - (g) determine or forfeit any tenancy, retake or re-enter any premises, or exercise or continue any power or rights under, or in pursuance of, any lease, against that corporation:
 - (h) exercise any right of set-off against that corporation.
 
-(2) Notwithstanding the provisions of subsection (1), an action or proceeding may be commenced or continued against a corporation for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the Court is first obtained.
+(2) Notwithstanding the provisions of subsection (1), an action or proceeding may be commenced or continued against a corporation for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the court is first obtained.
 
 (3) Notwithstanding the provisions of subsection (1), a statutory manager of a corporation may waive the application in whole or in part of that subsection (except paragraph (c) of that subsection) to any creditor or class of creditors in respect of the whole or part of any claim of, or security held by, that creditor or class of creditors.
 
 (4) Subject to the provisions of this Act, nothing in subsection (1) affects the existence of any security over the property of any corporation or its priority over other debts.
 
-(5) Nothing in paragraph (a) of subsection (1) of this section limits or prevents any person commencing or continuing any action or other proceedings, including proceedings by way of counterclaim, against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
+(5) Nothing in paragraph (a) of subsection (1) limits or prevents any person commencing or continuing any action or other proceedings, including proceedings by way of counterclaim, against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
-(6) Nothing in paragraph (b) of subsection (1) of this section limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
+(6) Nothing in paragraph (b) of subsection (1) limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
 (7) In the case of a netting agreement to which [sections 310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993 or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply,—
 
@@ -838,7 +926,7 @@ Subject to this Part, a statutory manager of a corporation shall, for the purpos
 
 (1) The statutory manager of any corporation may, at any time, terminate any contract of service or agency between the corporation and any person who is its servant or agent, notwithstanding that by law, apart from this Act, the corporation could not have terminated the contract until some future date; and where a contract is terminated under this section the corporation shall be discharged from the further performance of the contract, and from all liabilities for subsequent non-performance of the contract.
 
-(2) After the termination of the contract, the other person may, within 6 months of receiving notice of the termination, apply to the Court for compensation in respect of the contract; and the Court may award such compensation as it considers just and reasonable having regard to the value of the consideration provided by the person, and to all amounts and benefits which the person has received under the contract, and to the conduct of the parties.
+(2) After the termination of the contract, the other person may, within 6 months of receiving notice of the termination, apply to the court for compensation in respect of the contract; and the court may award such compensation as it considers just and reasonable having regard to the value of the consideration provided by the person, and to all amounts and benefits which the person has received under the contract, and to the conduct of the parties.
 
 1958 No 23 s 5A
 
@@ -856,7 +944,7 @@ Subject to this Part, a statutory manager of a corporation shall, for the purpos
 - (d) issue all or any of the shares in that body corporate to any person credited as fully or partly paid, as the case may be, up to the value of the business undertaking transferred to that body corporate pursuant to paragraph (c):
 - (e) sell all or any of the shares of that body corporate or the whole or any part of the business undertaking of that body corporate to such person, and upon such terms and conditions, as the statutory manager thinks fit.
 
-(3) The provisions of any agreement requiring any consent, licence, permission, or other authority shall not have any application in respect of any sale pursuant to this section, unless the Court, on application by any person who would be adversely affected, otherwise orders.
+(3) The provisions of any agreement requiring any consent, licence, permission, or other authority shall not have any application in respect of any sale pursuant to this section, unless the court, on application by any person who would be adversely affected, otherwise orders.
 
 1964 No 134 s 38AE(1), (2), (4); 1986 No 131 s 10
 
@@ -864,7 +952,7 @@ Subject to this Part, a statutory manager of a corporation shall, for the purpos
 
 - Section 50(2)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 50(2)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 50(2)(C): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 50(2)(d): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -903,7 +991,7 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **non-purchase money security interest**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
-1964 No 134 s 38AE(5) to (9); 1986 No 131 s 10
+1964 No 134 s 38AE(5)–(9); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
@@ -935,8 +1023,6 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 (4) Nothing in this section limits or affects any other enactment which provides for the winding up or liquidation or dissolution of any body corporate or any class of body corporate.
 
-1964 No 134 s 38AF; 1986 No 131 s 10
-
 <details><summary>Amendment history</summary>
 
 - Section 52: substituted, on 1 July 1994, by [section 3](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327441) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
@@ -964,12 +1050,12 @@ Where all or any part of any liability of a corporation is included in the sale 
 - (a) any property has been acquired by a person in circumstances which cause it to be just and equitable that that person should hold it upon trust for any corporation that has been declared to be subject to statutory management; or
 - (b) any property has been improperly disposed of, whether or not the property has become subject to a trust,—
 
-the Court may, if it thinks fit, make an order—
+the court may, if it thinks fit, make an order—
 
 - (c) that the property be transferred or delivered to the statutory manager:
 - (d) that any person who acquired or received the property, or his or her administrator, shall pay to the statutory manager a sum not exceeding the value of that property.
 
-(2) For the purpose of giving effect to any such order, the Court may make such further order as it thinks fit.
+(2) For the purpose of giving effect to any such order, the court may make such further order as it thinks fit.
 
 (3) No order made pursuant to this section shall deprive any other person of any estate or interest in the property if the estate or interest was acquired in good faith and for valuable consideration.
 
@@ -1044,11 +1130,11 @@ the Court may, if it thinks fit, make an order—
 
 <a id="DLM144994"></a>
 
-#### 58 Statutory manager may apply to Court for directions
+#### 58 Statutory manager may apply to court for directions
 
-(1) A statutory manager of a corporation may apply to the Court for directions concerning the business or property of the corporation, or the management or administration of any such business or property, or the exercise of any powers under this Part.
+(1) A statutory manager of a corporation may apply to the court for directions concerning the business or property of the corporation, or the management or administration of any such business or property, or the exercise of any powers under this Part.
 
-(2) On any application under subsection (1), the Court may give directions concerning the business or property of the corporation, or the management or administration of any such business or property, or the exercise of any powers under this Part of this Act, and every person shall be bound by any such directions.
+(2) On any application under subsection (1), the court may give directions concerning the business or property of the corporation, or the management or administration of any such business or property, or the exercise of any powers under this Part, and every person shall be bound by any such directions.
 
 1964 No 134 s 38AI; 1986 No 131 s 10
 
@@ -1056,22 +1142,24 @@ the Court may, if it thinks fit, make an order—
 
 #### 59 Court may confer additional powers on statutory manager
 
-The statutory manager of a corporation shall have, in addition to the powers conferred on him or her by this Act, such other powers (if any) in respect of the corporation as the Court, on application by the statutory manager, thinks fit to confer.
+The statutory manager of a corporation shall have, in addition to the powers conferred on him or her by this Act, such other powers (if any) in respect of the corporation as the court, on application by the statutory manager, thinks fit to confer.
 
 1958 No 23 s 8
 
 <a id="DLM144996"></a>
 
-#### 59A Special considerations if insurer under Part 10 of Injury Prevention, Rehabilitation, and Compensation Act 2001 is subject to statutory management
+#### 59A Special considerations if insurer under Part 10 of Accident Compensation Act 2001 is subject to statutory management
 
-A statutory manager of an insurer to whom [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies must not—
+A statutory manager of an insurer to whom [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the Accident Compensation Act 2001 applies must not—
 
 - (a) exercise any power conferred by this Part if to do so would prejudice the need to ensure that arrangements are in place to ensure that the obligations of the insurer to provide statutory entitlements under that Act are met without interruption; or
 - (b) enter into a contract of sale under this Part unless another insurer or the Accident Compensation Corporation is liable to provide those statutory entitlements under [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120).
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 59A: substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
+- Section 59A heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010  (2010 No 1).
+- Section 59A: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
@@ -1083,7 +1171,7 @@ A statutory manager of an insurer to whom [Part 10](../2001/49-injury-prevention
 
 (2) The functions of any such advisory committee shall be—
 
-- (a) to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
+- (a) to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part:
 - (b) to do all such other things as may be specified by the Minister from time to time by notice in the *Gazette*.
 
 (3) The members of an advisory committee shall be appointed for such period as may be specified in the notice of appointment.
@@ -1121,6 +1209,7 @@ A statutory manager of an insurer to whom [Part 10](../2001/49-injury-prevention
 
 <details><summary>Amendment history</summary>
 
+- Section 61 heading: amended, on 1 July 1994, by [section 7](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327445) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 61(1): substituted, on 1 July 1994, by [section 7](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327445) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 
 </details>
@@ -1184,9 +1273,9 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 #### 63 Indemnity
 
-(1) The Securities Commission, the Registrar, every statutory manager of a corporation, every member of an advisory committee, and every person appointed under [section 17](#DLM144917) or [section 19](#DLM144920) shall be indemnified by the Crown in respect of any liability relating to the exercise, or purported exercise, or omission to exercise, any power conferred by this Act unless it is shown that the exercise, or purported exercise, or omission to exercise, the power was in bad faith.
+(1) The FMA, the Registrar, every statutory manager of a corporation, every member of an advisory committee, and every person appointed under [section 17](#DLM144917) or [section 19](#DLM144920) shall be indemnified by the Crown in respect of any liability relating to the exercise, or purported exercise, or omission to exercise, any power conferred by this Act unless it is shown that the exercise, or purported exercise, or omission to exercise, the power was in bad faith.
 
-(2) Any money required for the purposes of this section shall be paid out of the Crown Bank Account without further appropriation than this section.
+(2) Any money required for the purposes of this section shall be paid out of a Crown Bank Account without further appropriation than this section.
 
 (3) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
 
@@ -1194,7 +1283,8 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 <details><summary>Amendment history</summary>
 
-- Section 63(2): amended, on 1 July 1989, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 63(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 63(2): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1215,9 +1305,7 @@ Except as otherwise provided in this Act, no corporation to which this Act appli
 - (a) any such costs, charges, or expenses are properly incurred in respect of a corporation that is subject to statutory management under this Act; and
 - (b) any associated person of that corporation is also subject to statutory management under this Act,—
 
-the Court may, if it considers it just and equitable to do so, order that any of those costs, charges, and expenses shall be payable out of the property of the associated person of the corporation.
-
-1964 No 134 s 38AL; 1986 No 131 s 10
+the court may, if it considers it just and equitable to do so, order that any of those costs, charges, and expenses shall be payable out of the property of the associated person of the corporation.
 
 <details><summary>Amendment history</summary>
 
@@ -1229,16 +1317,16 @@ the Court may, if it considers it just and equitable to do so, order that any of
 
 #### 66 Advances to statutory managers and members of advisory committees
 
-(1) With the consent of the Minister of Finance, there may be advanced, out of money in the Crown Bank Account appropriated by Parliament for the purpose, to a statutory manager of a corporation or a member of an advisory committee, such amounts as the Minister may approve in respect of costs, charges, and expenses (including remuneration) due to, or incurred by, that person.
+(1) With the consent of the Minister of Finance, there may be advanced, out of money in a Crown Bank Account appropriated by Parliament for the purpose, to a statutory manager of a corporation or a member of an advisory committee, such amounts as the Minister may approve in respect of costs, charges, and expenses (including remuneration) due to, or incurred by, that person.
 
-(2) All money so advanced to that person shall be refunded to the Crown out of money payable to that person, and the Crown shall have all the rights of the person to whom the advance was made to receive and recover any such money. All money so refunded to the Crown shall be credited upon receipt to the Crown Bank Account.
+(2) All money so advanced to that person shall be refunded to the Crown out of money payable to that person, and the Crown shall have all the rights of the person to whom the advance was made to receive and recover any such money. All money so refunded to the Crown shall be credited upon receipt to a Crown Bank Account.
 
 1958 No 23 s 30
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 1 July 1989, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
-- Section 66(2): amended, on 1 July 1989, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 66(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 66(2): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1250,11 +1338,11 @@ the Court may, if it considers it just and equitable to do so, order that any of
 
 (2) If any person fails for 7 days to comply with the requirements of subsection (1), that person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000 and to a further fine not exceeding $100 for every day after the expiration of those 7 days during which the offence has continued.
 
-(3) If any person fails to comply with the requirements of subsection (1), the statutory manager may, at any time, certify the failure to the Court (whether or not an offence has been committed under subsection (2)), and the Court may inquire into the matter and, after hearing any witnesses who may be produced against, or by, or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if the offender had been guilty of contempt of Court.
+(3) If any person fails to comply with the requirements of subsection (1), the statutory manager may, at any time, certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may inquire into the matter and, after hearing any witnesses who may be produced against, or by, or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if the offender had been guilty of contempt of court.
 
 (4) It shall not be a defence to any proceedings under this section that the person in possession or control of any property is, or was, a trustee of the property for the corporation, or entitled to a lien or other charge over the property, or was a receiver or manager of the property.
 
-(5) The rights of any person who, in accordance with this section, delivers any property to the statutory manager in respect of the corporation shall continue, while the management continues, as if the person had not so delivered the property; and on the termination of the management, subject to the provisions of this Act and unless the Court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager, or a person entitled to a lien or charge in respect of the property, or any other person having any rights in respect thereof.
+(5) The rights of any person who, in accordance with this section, delivers any property to the statutory manager in respect of the corporation shall continue, while the management continues, as if the person had not so delivered the property; and on the termination of the management, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager, or a person entitled to a lien or charge in respect of the property, or any other person having any rights in respect thereof.
 
 1958 No 23 s 9
 
@@ -1317,9 +1405,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 - Section 71: substituted, on 1 July 1994, by [section 9](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327447) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 71(4): repealed, on 1 July 1994, by section 4 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Section 71(5): amended, on 18 June 2007, by [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 71(7): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 71(7): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 71(7): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 71(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1340,9 +1426,7 @@ Every person who commits an offence against this Act for which no penalty is pro
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 1 July 1994, by section 5 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
-- Section 71A(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 71A(2): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 71A(2): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 71A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -1376,7 +1460,7 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 - (a) any company to which that Act applied immediately before its repeal shall remain subject to that Act, and the provisions of that Act shall continue to apply to that company in all respects as if they had not been repealed:
 - (b) any receiver and manager appointed in respect of any such company shall continue to have, in respect of that company, the same powers and functions that he or she had before the repeal of that Act.
 
-(2) This section shall apply unless an Order in Council has been made in respect of the company pursuant to [section 75](#DLM145343) of this Act.
+(2) This section shall apply unless an Order in Council has been made in respect of the company pursuant to [section 75](#DLM145343).
 
 <a id="DLM145343"></a>
 
@@ -1421,39 +1505,74 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 
 [s 73](#DLM145341)
 
-<a id="DLM2736031"></a>
+<a id="DLM2736034"></a>
 
-#### Companies Special Investigations Amendment Act 1980 (1980 No 89)
-
-<a id="DLM2736032"></a>
-
-#### Companies Special Investigations Amendment Act 1963 (1963 No 34) (RS Vol 6, p 79)
+#### Companies Special Investigations Act 1958 (1958 No 23) (RS Vol 6, p 59)
 
 <a id="DLM2736033"></a>
 
 #### Companies Special Investigations Amendment Act 1959 (1959 No 88) (RS Vol 6, p 78)
 
-<a id="DLM2736034"></a>
+<a id="DLM2736032"></a>
 
-#### Companies Special Investigations Act 1958 (1958 No 23) (RS Vol 6, p 59)
+#### Companies Special Investigations Amendment Act 1963 (1963 No 34) (RS Vol 6, p 79)
+
+<a id="DLM2736031"></a>
+
+#### Companies Special Investigations Amendment Act 1980 (1980 No 89)
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. The eprint incorporates all the amendments to the Act as at 1 February 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Corporations (Investigation and Management) Act 1989. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
+
+Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 13](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402), [14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403)
 
@@ -1463,6 +1582,30 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 
 [Corporations (Investigation and Management) Amendment Act 2007](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968172) (2007 No 50)
 
+Companies Amendment Act (No 2) 2006 (2006 No 62): [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177)
+
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Retirement Villages Act 2003 (2003 No 112): [section 108](../2003/112-retirement-villages-act-2003.md#DLM220979)
+
+Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Accident Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+[Corporations (Investigation and Management) Amendment Act 1999](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22788) (1999 No 20)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+[Corporations (Investigation and Management) Amendment Act 1993](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327434) (1993 No 113)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
