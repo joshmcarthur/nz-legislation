@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 19 September 1975
 
@@ -2445,7 +2445,7 @@ The Rural Fire Fighting Fund shall be funded at such a level as will enable an e
 
 (1) For the purposes of this section and [sections 48](#DLM433735), [49](#DLM433749), [49A](#DLM433752), [49B](#DLM433755), [50](#DLM433758), [51](#DLM433762), [51A](#DLM433766), [51B](#DLM433769), [51C](#DLM433771), [52](#DLM433773), [53](#DLM433776), and [53A](#DLM433779)—
 
-**motor vehicle** means a motor vehicle as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; but does not include any motor vehicle with a gross laden weight (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977) exceeding 3.5 tonnes
+**motor vehicle** means a motor vehicle as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; but does not include any motor vehicle with a gross laden weight (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Road User Charges Act 1977) exceeding 3.5 tonnes
 
 **owner of property** includes any company, corporation, partnership, or person who is entitled to legal or beneficial ownership of, or is entitled to any form of tenure, possession, or right to, any such property, and shall also include any company, corporation, partnership, or person, whether resident in New Zealand or not, who is entitled to any indemnity or benefit under any contract of fire insurance, whether or not such company, corporation, partnership, or person is entitled to any form of legal or beneficial ownership or to any form of tenure, possession, or right as aforesaid
 
@@ -2458,9 +2458,10 @@ The Rural Fire Fighting Fund shall be funded at such a level as will enable an e
 <details><summary>Amendment history</summary>
 
 - Section 47B: inserted, on 1 July 1986, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) of the Fire Service Amendment Act 1986 (1986 No 18).
-- Section 47B(1): amended, on 1 January 1991, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 47B(1): amended, on 1 April 1991, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(1): amended, on 1 January 1991, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 47B(1) **motor vehicle**: inserted, on 1 January 1994, by section 2 of the Fire Service Amendment Act 1993 (1993 No 85).
+- Section 47B(1) **motor vehicle**: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 47B(2): repealed, on 1 January 1991, by [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 47B(3): repealed, on 1 January 1991, by [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 
@@ -3943,7 +3944,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3985,6 +3986,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fire Service Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/65-fire-service-amendment-act-2010.md) (2010 No 65)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (v)](../2008/72-policing-act-2008.md#DLM1102349)
 
