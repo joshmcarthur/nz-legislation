@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -127,7 +127,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 - (b) a vehicle that the Agency has declared under [section 168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998 to be a mobility device
 
-**moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kilowatts and is designed to be ridden at a speed not exceeding 50 km/h under normal conditions of use
+**moped** has the same meaning as in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998
 
 **motor vehicle**—
 
@@ -265,6 +265,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **mobility device**: inserted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **moped**: substituted, on 1 May 2011, by [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Clause 2(1) **motor vehicle** paragraph (c)(ii): revoked, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motor vehicle** paragraph (c)(vi): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3733,7 +3734,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3779,6 +3780,8 @@ Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [se
 [Land Transport (Driver Licensing) Amendment Rule 2010](../2010/51-land-transport-driver-licensing-amendment-rule-2010.md#DLM2740170) (SR 2010/51)
 
 Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2008](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783600) (SR 2009/1)
 
