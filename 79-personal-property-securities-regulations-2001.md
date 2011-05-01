@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -85,7 +85,7 @@ In these regulations, unless the context otherwise requires,—
 
 **registering party** means an authorised user who submits a financing statement or financing change statement for registration
 
-**registration number**, in relation to a motor vehicle, means any numbers or letters, or any combination of numbers or letters, shown on the registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+**registration number**, in relation to a motor vehicle, means any numbers or letters, or any combination of numbers or letters, shown on the registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998
 
 **secured party** includes a secured party group to which [regulation 7](#DLM26040) applies
 
@@ -94,6 +94,12 @@ In these regulations, unless the context otherwise requires,—
 **user ID**, in relation to an authorised user, means the unique identifier assigned to the authorised user
 
 **vehicle identification number**, in relation to a motor vehicle, means a unique identifying number for the time being assigned to it in accordance with regulations made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **registration number**: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM26036"></a>
 
@@ -727,9 +733,9 @@ Date of notification in *Gazette*: 26 April 2001.
 
 ### 1 General
 
-This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -739,7 +745,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -767,6 +773,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Personal Property Securities Amendment Regulations (No 2) 2007](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061013) (SR 2007/362)
 
