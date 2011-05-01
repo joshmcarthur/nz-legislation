@@ -10,9 +10,9 @@ gazetted: "1995-08-31"
 
 # Government Superannuation Fund (Ceasing Contributions) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/172/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -873,7 +873,7 @@ A person may only make a transfer election,—
 
 (4) The **accrued benefits** are the following benefits for the period beginning on the date of the person's 50th birthday and ending on the transfer date:
 
-- (a) accrued employer contributions at the appropriate rate of the person's gross salary that the Government Actuary determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
+- (a) accrued employer contributions at the appropriate rate of the person's gross salary that the the Authority determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
 - (b) accrued employee contributions of 7.5% of the person's gross salary.
 
 (5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the person's 50th birthday.
@@ -881,6 +881,7 @@ A person may only make a transfer election,—
 <details><summary>Amendment history</summary>
 
 - Regulation 36: added, on 1 August 2005, by [regulation 6](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332215) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
+- Regulation 36(4)(a): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -928,7 +929,7 @@ A person may only make a transfer election,—
 
 (4) The **accrued benefits** are the following benefits for the period beginning on the date of the person's 50th birthday and ending on the effective date of the earlier cessation election:
 
-- (a) accrued employer contributions at the appropriate rate of the person's gross salary that the Government Actuary determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
+- (a) accrued employer contributions at the appropriate rate of the person's gross salary that the the Authority determines under [section 95](../../../act/public/1956/47-superannuation-act-1956.md#DLM447993) of the Act; and
 - (b) accrued employee contributions of 7.5% of the person's gross salary.
 
 (5) **Increased by CPI** means increased by the percentage increase (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that was published most recently before the transfer date exceeds the index number for the quarter ending immediately following the earlier of the date of the person's 50th birthday or the effective date of the earlier cessation election.
@@ -936,6 +937,7 @@ A person may only make a transfer election,—
 <details><summary>Amendment history</summary>
 
 - Regulation 38: added, on 1 August 2005, by [regulation 6](../2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md#DLM332215) of the Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005 (SR 2005/146).
+- Regulation 38(4)(a): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -964,7 +966,7 @@ Date of notification in *Gazette*: 31 August 1995.
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Superannuation Fund (Ceasing Contributions) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -976,7 +978,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1004,6 +1006,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
