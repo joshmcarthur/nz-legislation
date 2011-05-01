@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2010-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 10 August 1993
 
@@ -40,6 +40,11 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 (1) In this Act, unless the context otherwise requires,—
 
 **act** includes an activity, condition, enactment, policy, practice, or requirement
+
+**actuary** means—
+
+- (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
+- (b) a person whom the Commission or the Complaints Division, as the case may be, considers to have an equivalent professional qualification
 
 **Chief Commissioner** means the Commissioner appointed as the Chief Human Rights Commissioner under [section 8(1)(a)](#DLM304289)
 
@@ -100,6 +105,7 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 1 January 2002, by [section 3](../2001/96-human-rights-amendment-act-2001.md#DLM121292) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) **actuary**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **Commission**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **relative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -1502,9 +1508,15 @@ Where the nature of a skill varies according to whether it is exercised in relat
 (2) In assessing, for the purposes of this section, whether it is reasonable to rely on any data or advice or opinion, and whether different treatment is reasonable, the Commission or the Complaints Division may—
 
 - (a) require justification to be provided for reliance on the data or advice or opinion and for the different treatment; and
-- (b) request the views of the Government Actuary on the justification for the reliance and for the different treatment.
+- (b) request the views of an actuary on the justification for the reliance and for the different treatment.
 
 1977 No 49 s 24(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM304627"></a>
 
@@ -1874,13 +1886,14 @@ by reason of the disability or age of those members, if the different treatment�
 (6) In assessing for the purposes of this section whether it is reasonable to rely on any data or advice or opinion and whether different treatment is reasonable, the Commission or the Complaints Division may—
 
 - (a) require justification to be provided for reliance on the data or advice or opinion and for the different treatment; and
-- (b) request the views of the Government Actuary on the justification for the reliance and for the different treatment.
+- (b) request the views of an actuary on the justification for the reliance and for the different treatment.
 
 <details><summary>Amendment history</summary>
 
 - Section 70(1): amended, on 9 December 1994, by [section 6](../1994/138-human-rights-amendment-act-1994.md#DLM345613) of the Human Rights Amendment Act 1994 (1994 No 138).
 - Section 70(5)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(5)(d): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 70(6)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1888,9 +1901,15 @@ by reason of the disability or age of those members, if the different treatment�
 
 #### 71 Reports on superannuation schemes
 
-The Commission shall from time to time, after consultation with the Government Actuary, report to the Minister on whether discrimination on the prohibited grounds has been eliminated from superannuation schemes.
+The Commission shall from time to time, after consultation with the FMA, report to the Minister on whether discrimination on the prohibited grounds has been eliminated from superannuation schemes.
 
 1977 No 49 s 89
+
+<details><summary>Amendment history</summary>
+
+- Section 71: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM304669"></a>
 
@@ -4946,7 +4965,7 @@ without providing a similar or corresponding or equivalent benefit on the death 
 
 ### 1 General
 
-This is a reprint of the Human Rights Act 1993. The reprint incorporates all the amendments to the Act as at 3 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Rights Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4986,6 +5005,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
