@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Securities Transfer Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 9 December 1991
 
@@ -171,7 +171,7 @@ together with—
 
 #### 7 Transfer of securities by electronic means
 
-(1) The Governor-General may from time to time, on the advice of the Minister given in accordance with a recommendation of the Securities Commission, by Order in Council, approve a system or systems that is or that are wholly or partly electronic for the transfer of securities (as defined in section 2).
+(1) The Governor-General may from time to time, on the advice of the Minister given in accordance with a recommendation of the Financial Markets Authority, by Order in Council, approve a system or systems that is or that are wholly or partly electronic for the transfer of securities (as defined in section 2).
 
 (2) A system of transfer may be approved under this section by reference to the name of the system or any name by which it is commonly known.
 
@@ -181,14 +181,21 @@ together with—
 
 (5) Securities (as defined in section 2) sold, given, or otherwise disposed of, whether in an authorised transaction or stock exchange transaction or otherwise may, whether or not they are fully paid up, be transferred in accordance with a system of transfer that is approved by the Governor-General by Order in Council under this section.
 
-(6) The Commission shall not make a recommendation under subsection (1) unless—
+(6) The Financial Markets Authority (**FMA**) must not make a recommendation under subsection (1) unless—
 
-- (a) the Commission has done everything reasonably possible to consult with such persons and organisations or their representatives as the Commission considers will be substantially affected by any Order in Council made in accordance with the recommendation and those persons and organisations or their representatives have had the opportunity to comment to the Commission; and
-- (b) the Commission has considered any such comments.
+- (a) the FMA has done everything reasonably possible to consult with the persons and organisations or their representatives that the FMA considers will be substantially affected by any Order in Council made in accordance with the recommendation, and those persons and organisations or their representatives have had the opportunity to comment to the FMA; and
+- (b) the FMA has considered those comments.
 
 (7) A failure to comply with subsection (6) does not affect the validity of any Order in Council made under this section.
 
 (8) Every Order in Council made under this section shall be deemed to be a regulation within the meaning of section 2 of the Regulations (Disallowance) Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 May 2011, by [section 84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 7(6): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM250654"></a>
 
@@ -399,7 +406,7 @@ The enactments specified in [Schedule 3](#DLM250667) are hereby repealed.
 
 ### 1 General
 
-This is a reprint of the Securities Transfer Act 1991. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Transfer Act 1991. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -439,6 +446,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
