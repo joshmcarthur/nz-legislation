@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 8 December 1998
 
@@ -153,7 +153,7 @@ An Act—
 
 **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
 
-**enforcement authority**, in relation to an infringement offence, means—
+**enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
 
 - (a) the New Zealand Police, in any case:
 - (b) the Agency, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or on behalf of the Agency:
@@ -251,7 +251,7 @@ An Act—
 - (a) in relation to a driver,—
   - (i) licensed by or under this Act to drive vehicles of a specified class or classes; or
   - (ii) licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
-- (b) in relation to a vehicle, licensed under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+- (b) in relation to a vehicle, licensed under [Part 17](#DLM2214226)
 
 **light rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
@@ -451,9 +451,9 @@ and **positive**, in relation to an evidential breath test, has a corresponding 
 
 **regional council** means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**register of motor vehicles** means a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+**register of motor vehicles** means the register continued and maintained under [section 234](#DLM3703808)
 
-**registered**, in relation to a vehicle, means registered under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+**registered**, in relation to a vehicle, means registered under [Part 17](#DLM2214226)
 
 **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar
 
@@ -672,6 +672,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor's surgery**: amended, on 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement authority** paragraph (c): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -690,6 +691,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **land transport register** paragraph (a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **land transport register** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **large passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **licensed** paragraph (b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **logbook**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -731,6 +733,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **regional land transport strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **register of motor vehicles**: substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **registered**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered optometrist**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Registrar**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -973,9 +977,9 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 
 (1AA) A person driving a motor vehicle that has a warning notice given under [section 22AE](#DLM2609709) attached to it must comply with that notice.
 
-(1) A person must comply with [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [72](#DLM434833), and [73](#DLM434836) (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
+(1) A person must comply with [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [72](#DLM434833), and [73](#DLM434836) (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
 
-(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [72](#DLM434833), and [73](#DLM434836).
+(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [72](#DLM434833), and [73](#DLM434836).
 
 (3) A person must comply with all lawful requirements and requests made by a medical practitioner or medical officer under [section 72](#DLM434833) or [section 73](#DLM434836) (which relate to the administration of blood tests).
 
@@ -991,6 +995,8 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 <details><summary>Amendment history</summary>
 
 - Section 13(1AA): inserted, on 1 December 2009, by [section 6](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095525) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 13(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 13(2): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 13(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 13(4)(a): amended, on 2 May 2003, by [section 4](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187880) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
@@ -3096,14 +3102,16 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) A person commits an offence if—
 
-- (a) the person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of [sections 96](#DLM435033), [96A](#DLM435045), [122](#DLM435117), and [123](#DLM435118); or
-- (b) the person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of sections 96, 96A, 122, and 123 to the owner or a person authorised by the owner.
+- (a) the person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of [sections 96](#DLM435033), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442); or
+- (b) the person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of [sections 96](#DLM435033), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442) to the owner or a person authorised by the owner.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 49(1)(a): amended, on 1 October 2007, by [section 29(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352562) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 49(1)(b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 49(1)(b): amended, on 1 October 2007, by [section 29(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352562) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -3232,7 +3240,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(4) If a person commits a third or subsequent offence against subsection (1) or subsection (2) or any of [sections 58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(4) If a person commits a third or subsequent offence against subsection (1) or subsection (2) or any of [sections 57A(1)](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3247,6 +3255,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
+- Section 56(4): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 56(4): amended, on 16 January 2006, by [section 31(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 56(4)(b): amended, on 16 January 2006, by [section 31(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 56(4A): inserted, on 16 January 2006, by [section 31(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3319,7 +3328,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [57A(1)](#DLM2507342), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3336,6 +3345,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - Section 58(1): substituted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(1A): inserted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 16 January 2006, by [section 32(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 58(3)(b): amended, on 16 January 2006, by [section 32(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 58(3A): inserted, on 16 January 2006, by [section 32(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3388,7 +3398,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1),](#DLM434692) 56(2), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person commits a third or subsequent offence against subsection (1) or any of [sections 56(1),](#DLM434692) 56(2), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -3408,6 +3418,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 60(1)(c): amended, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(d): added, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(3): amended, on 16 January 2006, by [section 33(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 60(3)(b): amended, on 16 January 2006, by [section 33(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 60(3A): inserted, on 16 January 2006, by [section 33(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -3435,7 +3446,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more in the case of a first or second offence against this section or [section 56(1) or (2)](#DLM434692), or [section 58(1)](#DLM434697), or [section 60(1)](#DLM434802).
 
-(3A) If a person is convicted of a third or subsequent offence against this section or [section 56(1) or (2)](#DLM434692), or [section 58(1)](#DLM434697), or [section 60(1)](#DLM434802) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
+(3A) If a person is convicted of a third or subsequent offence against this section or [section 56(1) or (2)](#DLM434692), or [section 57A(1)](#DLM2507342), or [section 58(1)](#DLM434697), or [section 60(1)](#DLM434802) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
 (3B) Subsection (3A) does not apply if an order is made under [section 65](#DLM434820).
 
@@ -3450,6 +3461,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 61(2A): inserted, on 1 November 2009, by [section 11](../2009/17-land-transport-amendment-act-2009.md#DLM2165125) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3)(b): substituted, on 16 January 2006, by [section 34(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): inserted, on 16 January 2006, by [section 34(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3A): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3B): inserted, on 16 January 2006, by [section 34(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -3618,7 +3630,7 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
 
 #### 67 Blood test fee
 
-(1) A person who, having undergone a blood test, is convicted of an offence against any of [sections 56(2)](#DLM434692), [57(2)](#DLM434696), [57A](#DLM2507342), [58](#DLM434697), [61(1)(b)](#DLM434807), 61(2), and [62](#DLM434811) is liable to pay the blood test fee that applied on the day on which the offence was committed and any associated medical expenses; and the blood test fee and any associated medical expenses are deemed to be a fine imposed on the conviction of the person for the offence.
+(1) A person who, having undergone a blood test, is convicted of an offence against any of [sections 56(2)](#DLM434692), [57(2)](#DLM434696), [57A](#DLM2507342), [57A(1)](#DLM2507342), [58](#DLM434697), [61(1)(b)](#DLM434807), 61(2), and [62](#DLM434811) is liable to pay the blood test fee that applied on the day on which the offence was committed and any associated medical expenses; and the blood test fee and any associated medical expenses are deemed to be a fine imposed on the conviction of the person for the offence.
 
 (2) For the purposes of subsection (1), the Minister of Police may from time to time, by notice in the *Gazette*, prescribe a fee for each type of blood test that is carried out under this Act.
 
@@ -3628,6 +3640,7 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 67(1): amended, on 1 November 2009, by [section 14(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 67(1): amended, on 1 November 2009, by [section 14(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 67(1): amended, on 1 November 2009, by [section 14(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014935) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -5242,7 +5255,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
   - (iv) the place where the vehicle is to be impounded; and
   - (v) an outline of the person's rights of appeal under [sections 102](#DLM435070) and [110](#DLM435089); and
 - (b) give the driver a copy of the notice, unless the driver has left the scene; and
-- (c) give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
+- (c) give the person registered under [Part 17](#DLM2214226) in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
 - (d) cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
 
@@ -5309,6 +5322,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 96(1E): inserted, on 16 January 2006, by [section 50(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(2)(a)(i): amended, on 1 December 2009, by [section 22(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2)(a)(iia): inserted, on 2 May 2003 by [section 8(3)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(2)(c): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 96(2A): inserted, on 1 December 2009, by [section 22(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): substituted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4A): inserted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -5344,7 +5358,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
   - (v) the place where the vehicle is to be impounded; and
   - (vi) an outline of the person's rights of appeal under [sections 102](#DLM435070) and [110](#DLM435089); and
 - (b) give the driver a copy of the notice, unless the driver has left the scene; and
-- (c) give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the motor vehicle register; and
+- (c) give the person registered under [Part 17](#DLM2214226) in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
 - (d) cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
 
@@ -5388,6 +5402,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 96A: inserted, on 1 October 2007, by [section 51](../2005/77-land-transport-amendment-act-2005.md#DLM352932) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)(a)(i): amended, on 1 December 2009, by [section 23(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(2)(a)(ii): amended, on 1 December 2009, by [section 23(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)(c): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 96A(2A): inserted, on 1 December 2009, by [section 23(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4): substituted, on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A first subsection (5): inserted, on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -5435,10 +5450,10 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 98 Release of vehicle after 28 days
 
-(1) On or after the close of the 28-day impoundment period, the registered person in respect of the vehicle, or a person authorised for the purpose by the registered person, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
+(1) On or after the close of the 28-day impoundment period, the person in respect of the vehicle, or a person authorised for the purpose by the person, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
 
 - (a) showing the storage provider proof of identity and either,—
-  - (i) in the case of the registered person in respect of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
+  - (i) in the case of the person in respect of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
   - (ii) in the case of a Registrar, bailiff, or constable, the warrant; and
 - (b) paying the fees and charges for towage and storage of the vehicle, or entering into an arrangement to pay those fees and charges.
 
@@ -5487,6 +5502,8 @@ the storage provider may apply to an enforcement officer authorised for the purp
 <details><summary>Amendment history</summary>
 
 - Section 98(1): substituted, on 1 December 2009, by [section 25(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 98(1)(a)(i): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 98(2): amended, on 1 December 2009, by [section 25(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4): amended, on 1 December 2009, by [section 25(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4)(a): amended, on 16 January 2006, by [section 52](../2005/77-land-transport-amendment-act-2005.md#DLM352934) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -5580,6 +5597,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (iv) [section 36A(2)](#DLM434653):
   - (v) [section 39(1)](#DLM434662):
   - (vi) [section 56(1) or (2)](#DLM434692):
+  - (via) [section 57A(1)](#DLM2507342):
   - (vii) [section 58(1)](#DLM434697):
   - (viii) [section 60(1)](#DLM434802):
   - (ix) [section 61(1) or (2)](#DLM434807):
@@ -5618,6 +5636,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 - Section 99 heading: amended, on 16 January 2006, by [section 53(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1): substituted, on 16 January 2006, by [section 53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1)(b)(via): inserted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by [section 53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(2)(a): amended, on 16 January 2006, by [section 53(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -5772,7 +5791,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (c) a person who is disqualified from holding or obtaining a driver licence by an order made on his or her conviction for an offence against [section 32(1)](#DLM434641) (which relates to driving while disqualified or contrary to a limited licence):
 - (d) a person who is disqualified by an order made on his or her conviction—
   - (i) for an offence against any of [sections 35](#DLM434650), [36](#DLM434651), [38](#DLM434659), and [39](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
-  - (ii) for an offence against any of [sections 56](#DLM434692), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
+  - (ii) for an offence against any of [sections 56](#DLM434692), [57A](#DLM2507342), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
   - (iii) for an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
   - (iv) for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in any of subparagraphs (i) to (iii)—
 
@@ -5782,6 +5801,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 <details><summary>Amendment history</summary>
 
+- Section 103(2)(d)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -5795,7 +5815,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 - (a) for an offence against this Act or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) involving driving hours or logbooks; or
 - (b) for an offence against any of [sections 35](#DLM434650), [36](#DLM434651), [38](#DLM434659), and [39](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
-- (c) for an offence against any of [sections 56](#DLM434692), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
+- (c) for an offence against any of [sections 56](#DLM434692), [57A](#DLM2507342), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
 - (d) for an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
 - (e) for an offence against [section 42](#DLM434667) (which relates to insecure loads on vehicles).
 
@@ -5812,6 +5832,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1)(c): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 104(3): substituted, on 22 June 2005, by [section 58](../2005/77-land-transport-amendment-act-2005.md#DLM352943) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -6094,7 +6115,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-- (a) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
+- (a) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
 - (b) regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 (2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
@@ -6121,6 +6142,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 113(1)(a): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 113(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 113(1)(a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -6459,7 +6481,7 @@ must release the vehicle to that person immediately.
 
 (2) [Section 96(4)](#DLM435033) and [section 97](#DLM435046) (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
-(3) A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the registered owner of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
+(3) A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the person registered under [Part 17](#DLM2214226) in respect of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
 
 (4) For the purposes of this section,—
 
@@ -6469,6 +6491,7 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
+- Section 123(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 123(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -6760,7 +6783,7 @@ For the purposes of [sections 129(1)](#DLM435132), [130(1)](#DLM435134), and [13
 (1) Proceedings for a moving vehicle offence may be taken against any 1 or more of the following persons:
 
 - (a) the person who allegedly committed the offence:
-- (b) a person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (b) the person who, at the time of the alleged offence, was registered under [Part 17](#DLM2214226) in respect of the vehicle involved in the offence (or, if the offence is alleged to have been committed before the commencement of [section 242](#DLM3701427), a person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of that vehicle in a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986):
 - (c) a person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not);—
 
 whether or not (in the case of a person referred to in paragraph (b) or paragraph (c)) the person is an individual or was the driver or person in charge of the vehicle at the time the alleged offence was committed.
@@ -6783,6 +6806,12 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
   - (ii) establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
 (5) In proceedings for a moving vehicle offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133(1)(b): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM435146"></a>
 
@@ -7329,7 +7358,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (d) require and provide for vehicle identification numbers to be assigned to motor vehicles being operated in New Zealand:
 - (e) provide for the periodical or other examination of motor vehicles and the issue of evidence of vehicle inspection and certificates of loading:
 - (ea) provide for the periodical or other examination of traction engines and the issue of a certificate of compliance for boilers and other pressure vessels:
-- (f) subject to the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md),—
+- (f) subject to [Part 17](#DLM2214226),—
   - (i) specify when vehicles are to be registered, deregistered, or re-registered:
   - (ii) set out procedures to verify compliance with standards and requirements of the regulations and the rules:
   - (iii) provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment).
@@ -7339,6 +7368,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 155(ea): inserted, on 16 January 2006, by [section 75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 155(f): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -7500,7 +7530,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (e) prescribe, or provide for the approval of, forms, documents, and records for the purposes of the rules:
 - (f) make transitional and savings provisions for the purposes of implementing any rule; and for the purposes of determining the expiry date of licences under [section 23(4)](#DLM434552).
 
-(5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](#DLM2214226).
 
 (6) An ordinary rule is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -7513,6 +7543,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 <details><summary>Amendment history</summary>
 
 - Section 160(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 160(5): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -7736,7 +7767,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - (a) is 60 demerit points in the case of—
   - (i) an offence against any of [sections 35(1)](#DLM434650), [36(1)](#DLM434651), [38(1)](#DLM434659), and [39(1)](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
-  - (ii) an offence against any of [sections 56(1)](#DLM434692), 56(2), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), 61(2), [62(1)](#DLM434811), and 62(1B) (which relate to offences involving alcohol or drugs):
+  - (ii) an offence against any of [sections 56(1)](#DLM434692), 56(2), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), 61(2), [62(1)](#DLM434811), and 62(1B) (which relate to offences involving alcohol or drugs):
   - (iii) an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
   - (iv) a first or second offence against [section 32(1)](#DLM434641) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 - (b) is 50 demerit points in the case of any other offence.
@@ -7752,6 +7783,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by [section 25](../2009/17-land-transport-amendment-act-2009.md#DLM2014949) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by [section 34](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475709) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
@@ -7762,7 +7794,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
+- (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
 - (b) to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport:
 - (c) to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of commercial public transport services under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
 
@@ -7786,6 +7818,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 <details><summary>Amendment history</summary>
 
+- Section 168(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 168(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 168(1)(a): amended, on 1 October 2007, by [section 79(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 168(1)(a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -7831,24 +7864,13 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 #### 168B Order in Council for certain land transport revenue
 
-(1) The Governor-General may, by Order in Council, prescribe, or provide for the fixing of, fees and charges for the purposes of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that are identified in the Order in Council as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
-
-(2) An Order in Council made under subsection (1) must,—
-
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(3) If an Order in Council expires by virtue of subsection (2)(a) or (b), any fees and charges collected under that Order in Council in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
-
-(4) An Order in Council made under subsection (1) that the House of Representatives resolves should be revoked or varied is revoked or varied in accordance with the terms of the resolution, and any fees and charges collected under the Order in Council in excess of the fees and charges otherwise payable are, so far as that resolution provides, to be refunded.
-
-(5) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming an Order in Council under subsection (2) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the Order in Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 168B: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168B: repealed, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM435417"></a>
 
@@ -9156,6 +9178,181 @@ An application pending under any provision of the [Transport Act 1962](https://g
 
 </details>
 
+### Register of motor vehicles
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3703808"></a>
+
+#### 234 Register of motor vehicles
+
+(1) The Registrar must continue and maintain the register of all motor vehicles for which registration plates are issued.
+
+(2) In any proceedings, the contents of the register are proved by the production of a certificate indicating its contents if signed by the Registrar or a person acting under a delegation from—
+
+- (a) the Registrar; or
+- (b) an enforcement authority.
+
+1986 No 6 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 234: inserted, on 1 May 2011, by [section 32(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701406"></a>
+
+#### 235 Purposes of register
+
+The purposes of the register are to facilitate—
+
+- (a) enforcement of the law:
+- (b) maintenance of the security of New Zealand:
+- (c) collection of charges imposed or authorised by an enactment:
+- (d) administration and development of transport law and policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 235: inserted, on 1 May 2011, by [section 32(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701404"></a>
+
+#### 236 Application for information from register
+
+(1) Any person may apply to the Registrar, in relation to a specified motor vehicle, for—
+
+- (a) access to the following information from the register:
+  - (i) information on that motor vehicle:
+  - (ii) personal information:
+- (b) confirmation that certain information matches personal information on the register, as provided for in [section 238](#DLM3701402).
+
+(2) The application must be—
+
+- (a) made in accordance with any regulations made under this Part; and
+- (b) accompanied by the prescribed fee.
+
+(3) The person who receives the application must make and keep, in the form provided by the Registrar for the purpose, a record of the application and of the information supplied.
+
+1986 No 6 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 236: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701412"></a>
+
+#### 237 Entitlement to receive information
+
+(1) A person who applies for information under [section 236](#DLM3701404) is entitled to receive information from the register in relation to a specified motor vehicle.
+
+(2) However, the Registrar may not disclose personal information about an individual unless the Registrar is satisfied that—
+
+- (a) the person applying for the information is that individual; or
+- (b) the information is required for a purpose specified in [section 235](#DLM3701406); or
+- (c) the information is within the exception specified in [section 241](#DLM2214272); or
+- (d) the information may be disclosed under an enactment.
+
+(3) Information from the register must not be supplied unless—
+
+- (a) the prescribed fee is paid; or
+- (b) the Registrar is satisfied that satisfactory arrangements have been made for payment of that fee.
+
+(4) The Registrar must, at the request of an individual, supply to the individual—
+
+- (a) the name of any person to whom personal information about the individual has been disclosed under—
+  - (i) subsection (2)(c); or
+  - (ii) subsection (2)(d), but only if the enactment in question was the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (b) the purpose of any such disclosure.
+
+1986 No 6 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 237: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701402"></a>
+
+#### 238 Registrar may confirm or deny match of information
+
+(1) If an application is made under [section 236(1)(b)](#DLM3701404) for confirmation of personal information, the Registrar may confirm or deny that the person specified by the applicant is registered in respect of the motor vehicle specified by the applicant.
+
+(2) To avoid doubt, the Registrar—
+
+- (a) may use associated data provided by the applicant such as (in the case of an individual) the date of birth or driver licence number for the purpose of confirming or denying that a specified person is registered in respect of a specified motor vehicle; but
+- (b) may only confirm or deny, as permitted by subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 238: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701415"></a>
+
+#### 239 Further restrictions
+
+(1) Despite [section 237](#DLM3701412), for a period of up to 28 days the Registrar may decline to supply information if the Registrar is considering whether to exercise the power provided for in subsection (2).
+
+(2) The Registrar may grant confidential status in respect of a specified motor vehicle if the Registrar certifies that the supply of personal information or information on that motor vehicle would be likely to prejudice—
+
+- (a) the security or defence of New Zealand:
+- (b) the international relations of the Government of New Zealand:
+- (c) the maintenance of the law, including the detection, investigation, and prevention of offences:
+- (d) the right to a fair trial of any person:
+- (e) the privacy or personal safety of any person.
+
+(3) The Registrar must decline to supply personal information or information on a motor vehicle if the Registrar has granted confidential status under subsection (2).
+
+(4) Despite subsection (3), information from the register—
+
+- (a) may be supplied for the purposes set out in [section 235(a) to (c)](#DLM3701406) if the supply of the information is approved by the Registrar; and
+- (b) must be released if disclosure is—
+  - (i) required by another enactment; or
+  - (ii) to the Police at the request of the Commissioner of Police.
+
+(5) In considering under subsection (4)(a) whether to approve a supply of information, the Registrar must—
+
+- (a) consult any agency that provided advice in support of the granting of confidential status in respect of the vehicle or vehicles to which the information relates; and
+- (b) have regard to the reasons for which that status was granted.
+
+1986 No 6 [s 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 239: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705364"></a>
+
+#### 240 Complaints procedure
+
+(1) Complaints may be made to the Attorney-General against a decision of the Registrar made under [section 239(1) or (2)](#DLM3701415).
+
+(2) The Attorney-General may investigate a complaint and either—
+
+- (a) confirm the decision of the Registrar that was the subject of the complaint; or
+- (b) if the Attorney-General considers that the complaint is valid, reverse the Registrar’s decision.
+
+1986 No 6 [s 19(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 240: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
 <a id="DLM2214272"></a>
 
 #### 241 Authorised access to name and address only
@@ -9193,6 +9390,633 @@ An application pending under any provision of the [Transport Act 1962](https://g
 <details><summary>Amendment history</summary>
 
 - Section 241: added, on 29 June 2009, by [section 32(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Registration and licensing requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701427"></a>
+
+#### 242 Motor vehicles must be registered and licensed
+
+(1) A motor vehicle must not be operated on a road unless the motor vehicle—
+
+- (a) is registered and licensed in accordance with this Part; and
+- (b) has affixed to it and displayed in the manner prescribed by regulations made under this Part—
+  - (i) the registration plates issued for it; and
+  - (ii) a current licence issued for it and appropriate for its use under [section 244](#DLM3701424).
+
+(2) The person registered in respect of a motor vehicle in accordance with this Part must—
+
+- (a) keep the motor vehicle licensed at all times in accordance with this Part; and
+- (b) ensure that the prescribed fees and accident insurance levies are paid for the time that the motor vehicle is required to be licensed (whether or not it is actually licensed).
+
+(3) Subsections (1) and (2) do not override any provisions of this Part or of regulations made under this Part that provide expressly for a motor vehicle to be operated on a road otherwise than in accordance with subsections (1) and (2).
+
+(4) A motor vehicle that is a registered motor vehicle under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or any corresponding former Act immediately before the commencement of this Part is to be treated as if it were registered under this Part.
+
+1986 No 6 [s 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (1A), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 242: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705369"></a>
+
+#### 243 Application for registration
+
+(1) An application for registration of a motor vehicle must be—
+
+- (a) made by or on behalf of the owner to the Registrar in accordance with any regulations made under this Part; and
+- (b) accompanied by—
+  - (i) the prescribed fee; and
+  - (ii) an application for a licence for the motor vehicle.
+
+(2) The only persons who may be registered in respect of motor vehicles are—
+
+- (a) a natural person of or over 15 years of age; or
+- (b) a body corporate; or
+- (c) an agent of the Executive Government of New Zealand.
+
+(3) If more than 1 person owns a motor vehicle, only 1 of them may be registered in respect of that vehicle at any given time.
+
+(4) Unless the registration is cancelled under this Part, the registration of a motor vehicle continues in force without renewal.
+
+(5) In relation to a vehicle treated by virtue of [section 242(4)](#DLM3701427) as if it were registered under this Part,—
+
+- (a) the person registered as the owner of the vehicle immediately before the commencement of this section is to be treated as being registered in respect of the vehicle under this Part; and
+- (b) if there is more than 1 such person, each of them is to be treated as being so registered (accordingly, subsection (3) does not apply until there is to be a change of registered person).
+
+1986 No 6 [ss 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (1A), (2), (3), (4), [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 243: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701424"></a>
+
+#### 244 Application for, and issuing of, licence
+
+(1) An application for a licence for a motor vehicle must be made to the Registrar by or on behalf of the person registered (or to be registered) in respect of the vehicle in accordance with any regulations made under this Part.
+
+(2) As soon as practicable after receiving a completed application under subsection (1), together with the prescribed fees and accident insurance levies, the Registrar must, if satisfied that the application is in order, issue the appropriate licence for the motor vehicle—
+
+- (a) in accordance with any regulations made under this Part; and
+- (b) for a licensing period specified in any regulations made under this Part.
+
+(3) A licence must not be issued for a motor vehicle that is not registered in accordance with [section 242](#DLM3701427).
+
+(4) In relation to a vehicle treated by virtue of [section 242(4)](#DLM3701427) as if it were registered under this Part, a licence issued for the vehicle under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) and in force immediately before the commencement of this section continues to have effect as if it had been issued for the vehicle under this Part.
+
+1986 No 6 [ss 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (2), [13(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 244: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705372"></a>
+
+#### 245 Commencement of licence
+
+Except as otherwise prescribed by regulations made under this Part, a licence commences,—
+
+- (a) in the case of a newly registered motor vehicle, on the day of its registration; or
+- (b) on the day after the expiry of the previous licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 245: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705374"></a>
+
+#### 246 Change of use of motor vehicle
+
+(1) If a motor vehicle is to be used for a purpose other than that indicated by the existing licence, the person registered in respect of the motor vehicle must, without delay, apply for the appropriate new licence.
+
+(2) The issue of a new licence must be in accordance with regulations made under this Part.
+
+1986 No 6 [s 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 246: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Change of registered person on sale or other disposition
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(6)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701446"></a>
+
+#### 247 Obligations of sellers and acquirers of motor vehicles
+
+(1) After the sale of a registered motor vehicle,—
+
+- (a) the person registered in respect of the vehicle at the time of sale must, without delay, notify the Registrar of the particulars required by any regulations made under this Part; and
+- (b) the person who acquires a motor vehicle must, without delay, notify the Registrar of the particulars required by any regulations made under this Part.
+
+(2) A person must, without delay, notify the Registrar of the particulars required by any regulations made under this Part, if that person acquires a motor vehicle—
+
+- (a) by means other than the sale of that vehicle; and
+- (b) in a manner specified in any regulations made under this Part.
+
+(3) A notification required by this section must be made in accordance with any regulations made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 247: inserted, on 1 May 2011, by [section 32(6)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701440"></a>
+
+#### 248 Prohibition against use of motor vehicle
+
+(1) This section applies if an enforcement officer or a parking warden believes on reasonable grounds that—
+
+- (a) a person driving a motor vehicle on a road has committed an offence in relation to which an officer or warden has enforcement powers under this Act or another enactment; and
+- (b) the motor vehicle is not registered under this Part in the name of the current owner of the motor vehicle or with the current address of that person.
+
+(2) The enforcement officer or parking warden may give to the driver or owner of the motor vehicle, if present, or affix or cause to be affixed to the motor vehicle, a notice in the form approved by the Registrar for the purpose directing that the motor vehicle—
+
+- (a) be removed from the road immediately; and
+- (b) not be driven on a road for as long as the notice is in force in accordance with subsection (3).
+
+(3) A notice given under subsection (2)—
+
+- (a) comes into effect at 11.59 pm on the working day after the day when the notice is issued (unless the name and current address of the owner are registered before that time); and
+- (b) remains in force until the motor vehicle has been registered in the name and current address of the owner.
+
+(4) Where more than 1 person owns a motor vehicle, reference in this section to the owner is to any 1 of those persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 248: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701442"></a>
+
+#### 249 Circumstances when motor vehicle may be seized and impounded
+
+(1) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle if the enforcement officer believes on reasonable grounds that a person has driven the motor vehicle on a road while a notice given under [section 248(2)](#DLM3701440) was in force.
+
+(2) If a motor vehicle is seized and impounded under subsection (1), the enforcement officer must issue to the driver of the motor vehicle, if present, and to the storage provider, copies of a notice in the form approved by the Registrar for the purpose that—
+
+- (a) acknowledges that the specified motor vehicle has been seized and impounded; and
+- (b) sets out the following matters (if the particulars are reasonably ascertainable):
+  - (i) the name and address of the driver; and
+  - (ii) the year and make of the motor vehicle, and the details of its registration plates or vehicle identification number; and
+  - (iii) the date and time of the seizure; and
+  - (iv) the place where the motor vehicle is, or is to be, impounded; and
+  - (v) an outline of the driver's rights of appeal under [section 267](#DLM3701910).
+
+<details><summary>Amendment history</summary>
+
+- Section 249: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705381"></a>
+
+#### 250 Personal property
+
+Personal property (other than property attached to or used in connection with the operation of the motor vehicle) present in a motor vehicle at the time of its seizure and impoundment under [section 249](#DLM3701442) must be released—
+
+- (a) on request made at the time of the seizure, to a person who produces satisfactory evidence that he or she was lawfully entitled to possess the motor vehicle or the personal property immediately before the motor vehicle was seized and impounded; or
+- (b) subsequently, to—
+  - (i) the owner of the personal property; or
+  - (ii) a person acting on behalf of the owner of the personal property, if the person produces satisfactory evidence of the owner’s consent to the property being released to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 250: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705383"></a>
+
+#### 251 Storage of impounded motor vehicles
+
+(1) A motor vehicle seized and impounded under [section 249](#DLM3701442) must be stored as and where the enforcement officer directs.
+
+(2) The owner of the impounded motor vehicle is liable for the fees and charges incurred for towage and storage.
+
+(3) The local authority or storage provider, as the case may be, is entitled to recover the due fees and charges from the owner of the motor vehicle.
+
+(4) Subsections (2) and (3) do not limit or affect any rights that may be exercised by the vehicle recovery service operator, the storage provider, or the local authority against the owner of the motor vehicle, or in respect of the motor vehicle.
+
+(5) No person may remove or release an impounded motor vehicle from storage, unless that is permitted under this Act.
+
+(6) For the purpose of this section, the Commissioner, a person authorised for the purpose by the Commissioner, or a local authority may, as that person thinks necessary, enter into appropriate arrangements with vehicle recovery service operators and storage providers.
+
+<details><summary>Amendment history</summary>
+
+- Section 251: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705385"></a>
+
+#### 252 Release of motor vehicle
+
+(1) The owner of a motor vehicle that has been seized and impounded under [section 249](#DLM3701442), or a person authorised for the purpose by the owner, is entitled to recover the motor vehicle from storage by—
+
+- (a) showing to an enforcement officer—
+  - (i) proof of the owner’s identity and either—
+    - (A) the certificate of registration of the motor vehicle in the name of that owner; or
+    - (B) proof that the owner has supplied to the Registrar the details required under [section 247(1)](#DLM3701446); and
+  - (ii) proof that no fines for which an owner is liable, and that were incurred while the owner owned the motor vehicle, are in default; and
+- (b) paying the towage and storage fees and charges.
+
+(2) The storage provider must release the motor vehicle as soon as practicable after the requirements of subsection (1) have been satisfied.
+
+(3) An enforcement officer must order the release of an impounded motor vehicle to the owner of the motor vehicle, or a person authorised for the purpose by the owner, as soon as practicable after receiving evidence that the motor vehicle was registered in the name of that owner and with the current address of that owner, at the time of its impoundment.
+
+(4) The owner of a motor vehicle released under subsection (3) is not liable to pay the fees and charges for towing and storing the motor vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 252: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705387"></a>
+
+#### 253 Disposal of motor vehicle
+
+(1) This section applies to a motor vehicle seized and impounded under [section 249](#DLM3701442) if the motor vehicle is not released within 10 working days of its impoundment.
+
+(2) The storage provider with possession of the motor vehicle may dispose of the motor vehicle in accordance with subsection (3) or (5), as appropriate.
+
+(3) A storage provider that is not a local authority may—
+
+- (a) apply to an enforcement officer authorised for the purpose by the Commissioner for approval to dispose of a motor vehicle under subsection (2); and
+- (b) with the enforcement officer’s written approval, dispose of the motor vehicle on such terms and conditions as the officer thinks fit.
+
+(4) If approval is given under subsection (3) for the disposal of a motor vehicle, the storage provider becomes the owner of the motor vehicle for all purposes.
+
+(5) A storage provider that is a local authority may dispose of a motor vehicle under subsection (2) in accordance with [section 356A(7)](../1974/66-local-government-act-1974.md#DLM420710), (8), and (9) of the Local Government Act 1974.
+
+(6) However, before disposing of a motor vehicle under subsection (3) or (5), a storage provider must—
+
+- (a) search the personal property securities register to identify every person with a security interest in the motor vehicle; and
+- (b) notify in writing every person with a security interest in the motor vehicle.
+
+(7) For the purposes of subsection (6), **security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
+
+<details><summary>Amendment history</summary>
+
+- Section 253: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705389"></a>
+
+#### 254 Impounded motor vehicle not to be damaged
+
+(1) This section applies to a person authorised by an enforcement officer to—
+
+- (a) enter a motor vehicle for the purpose of moving it or preparing it for movement; or
+- (b) impound a motor vehicle.
+
+(2) The person referred to in subsection (1) must do everything reasonably necessary to ensure that the motor vehicle and personal property in or on the motor vehicle are not damaged.
+
+<details><summary>Amendment history</summary>
+
+- Section 254: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Cancellation of registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(8)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701459"></a>
+
+#### 255 Cancellation of registration
+
+The Registrar may cancel the registration of a registered motor vehicle in accordance with any regulations made under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 255: inserted, on 1 May 2011, by [section 32(8)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705394"></a>
+
+#### 256 Discretion to refund fees
+
+(1) This section applies if—
+
+- (a) the Registrar cancels the registration of a motor vehicle under [section 255](#DLM3701459); or
+- (b) a person surrenders a trade plate before the expiry of that plate and the Registrar considers it appropriate to exercise the power specified in subsection (2).
+
+(2) If this section applies, the Registrar may, without further authority than this section, refund or cause to be refunded out of a Crown Bank Account an amount equal to the amount of the—
+
+- (a) licence fee paid for the period for which registration is cancelled:
+- (b) trade plate fee paid for the period for which the trade plate is surrendered.
+
+1986 No 6 [s 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 256: inserted, on 1 May 2011, by [section 32(8)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Registration plates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(9)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705398"></a>
+
+#### 257 Issue of plates and certificates of registration
+
+(1) The Registrar must, if satisfied that an application for registration of a motor vehicle made in accordance with regulations made under this Part is in order,—
+
+- (a) in the case of ordinary plates,—
+  - (i) assign numbers, letters, a distinguishing mark, or a combination of any of these for the ordinary plates that are to be affixed to the motor vehicle; and
+  - (ii) issue to the applicant an ordinary plate or plates for the motor vehicle; and
+- (b) in the case of personalised plates, issue the unique numbers, letters, distinguishing marks, or combination of any of these assigned for use on the plates that are to be affixed to the motor vehicle; and
+- (c) issue a certificate of registration for the motor vehicle.
+
+(2) A new number or distinguishing mark may be assigned to the motor vehicle if new ordinary plates are issued for it.
+
+(3) Ordinary plates issued under this section must be displayed on the motor vehicle unless personalised plates or trade plates are displayed in accordance with this Part or regulations made under this Part.
+
+(4) A person to whom registration plates are issued under this section must, at the discretion of the Registrar, surrender any existing registration plates for that motor vehicle to the Registrar.
+
+1986 No 6 [s 8(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 257: inserted, on 1 May 2011, by [section 32(9)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705500"></a>
+
+#### 258 Supplementary plates
+
+(1) A registered person may apply to the Registrar for supplementary plates in accordance with any regulations made under this Part.
+
+(2) Supplementary plates must be issued and displayed in accordance with any such regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 258: inserted, on 1 May 2011, by [section 32(10)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701468"></a>
+
+#### 259 Contract to dispose of rights to personalised plates
+
+(1) The Registrar may, after consulting with the Minister, enter into a contract to authorise a person to sell or otherwise dispose of the exclusive right to 1 or more letters or numbers, or a combination of both, allocated in accordance with regulations made under this Part for use on personalised plates.
+
+(2) Nothing in subsection (1) limits the number of contracts that may be in force under this section at any given time (whether in respect of the same or different letters or numbers or combinations of both).
+
+(3) A contract that was entered into under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 and is in force immediately before commencement of this section is deemed to have been entered into under and in accordance with this section.
+
+(4) A contract entered into (or deemed to have been entered into) under this section may be terminated by either party on giving reasonable notice to the other party, despite anything to the contrary in the contract or elsewhere.
+
+(5) If no contract is in force under this section in respect of particular letters or numbers or combinations of both, the Registrar is the person entitled to sell or dispose of the exclusive right to those letters or numbers or combinations of both for use on personalised plates.
+
+1986 No 6 [s 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 259: inserted, on 1 May 2011, by [section 32(11)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705503"></a>
+
+#### 260 Acquisition and disposal of personalised plates
+
+(1) A person who wishes to purchase or otherwise acquire personalised plates, or the exclusive right specified in [section 259](#DLM3701468), may—
+
+- (a) apply to the authorised person referred to in [section 259](#DLM3701468)—
+  - (i) to purchase the exclusive right specified in [section 259](#DLM3701468); or
+  - (ii) to convert the existing registration plates of a motor vehicle to personalised plates bearing the same combination of letters and numbers as the existing plates; or
+- (b) purchase that exclusive right on the open market, whether or not the personalised plates have been manufactured.
+
+(2) A person who purchases or otherwise acquires personalised plates, or the exclusive right specified in [section 259](#DLM3701468), may—
+
+- (a) sell or otherwise dispose of them to any other person; or
+- (b) transfer them between motor vehicles owned by that person; or
+- (c) surrender them for ordinary plates.
+
+(3) Despite anything in subsections (1) and (2), a person transferring, selling, disposing of, acquiring, or surrendering personalised plates must transfer, sell, dispose of, acquire, or surrender the plates in accordance with any regulations made under this Part.
+
+(4) Personalised plates must be issued in accordance with any regulations made under this Part.
+
+1986 No 6 [ss 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 260: inserted, on 1 May 2011, by [section 32(11)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705505"></a>
+
+#### 261 Eligibility for trade plates
+
+The Minister may, by notice in the *Gazette*,—
+
+- (a) declare the persons or classes of persons who are eligible to apply for and receive trade plates; and
+- (b) prescribe the purpose for which trade plates may be used; and
+- (c) remove the eligibility of persons or classes of persons to apply for and receive or to use trade plates.
+
+<details><summary>Amendment history</summary>
+
+- Section 261: inserted, on 1 May 2011, by [section 32(12)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705507"></a>
+
+#### 262 Application for trade plates
+
+(1) A person who is, or who is within a class of persons, eligible to receive trade plates may apply to the Registrar for trade plates.
+
+(2) An application must be—
+
+- (a) made in accordance with any regulations made under this Part; and
+- (b) accompanied by—
+  - (i) the prescribed fee; and
+  - (ii) the accident insurance levy.
+
+(3) Trade plates must be issued and used in accordance with any regulations made under this Part.
+
+1986 No 6 [s 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 262: inserted, on 1 May 2011, by [section 32(12)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705509"></a>
+
+#### 263 Transitional provision for existing registration plates
+
+Registration plates issued under the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or any corresponding Act are to be treated as registration plates issued under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 263: inserted, on 1 May 2011, by [section 32(12)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### General provisions relating to registration and licensing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(13)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705513"></a>
+
+#### 264 Replacement of certificate of registration, licence, or registration plates
+
+(1) If the certificate of registration, licence, or registration plates for a motor vehicle have been lost, stolen, damaged, or destroyed, the registered person may, in accordance with any regulations made under this Part, apply for a replacement or duplicate of the certificate of registration, licence, or registration plates.
+
+(2) The Registrar may, if satisfied that subsection (1) applies and that the application is complete, issue (in accordance with any regulations made under this Part) a replacement or duplicate of the certificate of registration, licence, or registration plates.
+
+(3) In the case of registration plates,—
+
+- (a) the replacement or duplicate must have the same letters, numbers, distinguishing marks or combination of letters, numbers or distinguishing marks as were assigned to the plates that were lost, stolen, damaged, or destroyed; but
+- (b) nothing in this section requires the Registrar to issue an exact replica of those plates (for example, in terms of colour, format, font, or size).
+
+<details><summary>Amendment history</summary>
+
+- Section 264: inserted, on 1 May 2011, by [section 32(13)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701906"></a>
+
+#### 265 Surrender and seizure of registration plates and facsimile plates
+
+(1) The Registrar may order the surrender of—
+
+- (a) any registration plates if the Registrar is satisfied that the plates—
+  - (i) are affixed to a motor vehicle other than the motor vehicle to which they may be lawfully affixed; or
+  - (ii) being ordinary plates, are not affixed to a motor vehicle; or
+  - (iii) have been issued in error or are being used (or are likely to be used) unlawfully; or
+- (b) personalised plates if the Registrar has received a complaint about the plates and considers they are likely to cause offence or confusion; or
+- (c) facsimile plates.
+
+(2) An enforcement officer may seize any registration plates if the enforcement officer is satisfied that the plates—
+
+- (a) are affixed to a motor vehicle other than the motor vehicle to which they may be lawfully affixed; or
+- (b) being ordinary plates, are not affixed to a motor vehicle; or
+- (c) have been issued in error or are being used (or are likely to be used) unlawfully; or
+- (d) have been ordered by the Registrar to be surrendered under subsection (1) or in accordance with any regulations.
+
+(3) An enforcement officer may seize and destroy any facsimile plates.
+
+(4) For the purposes of subsections (1)(c) and (3), **facsimile plate** means any thing that is not a registration plate but is made to appear as if it is a registration plate.
+
+1986 No 6 [ss 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [9D(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 265: inserted, on 1 May 2011, by [section 32(13)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705516"></a>
+
+#### 266 Registrar may prohibit or decline to issue plates
+
+The Registrar may, in accordance with regulations made under this Part,—
+
+- (a) prohibit the use of certain numbers, letters, or combinations of numbers or letters on personalised plates:
+- (b) decline to issue supplementary plates:
+- (c) decline to issue trade plates.
+
+<details><summary>Amendment history</summary>
+
+- Section 266: inserted, on 1 May 2011, by [section 32(13)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701910"></a>
+
+#### 267 Appeal to District Court
+
+(1) A person may appeal to a District Court against a specified decision made under this Part by the Registrar or an enforcement officer if the person—
+
+- (a) is a person in respect of whom the decision was made; and
+- (b) is dissatisfied with the decision.
+
+(2) The Court may confirm, reverse, or modify the specified decision appealed against.
+
+(3) Every specified decision appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with this Part on the ground that an appeal is pending.
+
+(4) For the purposes of this section, a **specified decision** means a decision to—
+
+- (a) seize and impound a motor vehicle under [section 249](#DLM3701442):
+- (b) refuse to issue a supplementary plate or a trade plate in accordance with regulations made under this Part:
+- (c) require the surrender of ordinary plates, personalised plates, supplementary plates, or trade plates in accordance with [section 265](#DLM3701906) or any regulations made under this Part:
+- (d) seize plates under [section 265(2)](#DLM3701906).
+
+<details><summary>Amendment history</summary>
+
+- Section 267: inserted, on 1 May 2011, by [section 32(14)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(15)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705521"></a>
+
+#### 268 Infringement offences
+
+An enforcement authority may, in relation to infringement offences against regulations made under this Part, exercise the powers specified in [sections 138 to 141](#DLM435154).
+
+<details><summary>Amendment history</summary>
+
+- Section 268: inserted, on 1 May 2011, by [section 32(15)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -9419,6 +10243,48 @@ Nothing in this Part prevents the Minister from appointing the Agency to be the 
 <details><summary>Amendment history</summary>
 
 - Section 273: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Fees and charges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2011, by [section 32(18)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3701919"></a>
+
+#### 274 Land transport revenue to be paid into national land transport fund
+
+All fees and charges (excluding applicable refunds and goods and services tax) identified in regulations made under this Part as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be paid into a Crown Bank Account and treated as land transport revenue.
+
+1986 No 6 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 274: inserted, on 1 May 2011, by [section 32(18)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM3705526"></a>
+
+#### 275 Other prescribed fees received under this Part
+
+(1) This section applies to prescribed fees that are received under this Part and that are not referred to in [section 274](#DLM3701919).
+
+(2) Prescribed fees to which this section applies must be paid to the relevant prescribed recipient.
+
+(3) However, if there is no prescribed recipient to whom any prescribed fees to which this section applies must be paid, those prescribed fees must be paid into a Crown Bank Account.
+
+(4) For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under this Part as the person to whom any fees or charges, or both, are payable.
+
+1986 No 6 [s 36AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 275: inserted, on 1 May 2011, by [section 32(18)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -9943,7 +10809,7 @@ In the period commencing on the commencement of this section and ending immediat
 
 ### 1 General
 
-This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Act 1998. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
