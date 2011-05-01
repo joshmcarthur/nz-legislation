@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Securities (Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/461/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/461/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 1 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -64,46 +64,47 @@ The fees and amounts set out below are payable in respect of the following matte
 
 <a id="DLM272252"></a>
 
-#### 3 Fees payable to Commission
+#### 3 Fees payable to Financial Markets Authority
 
-(1) The Commission may require payment to it of—
+(1) The FMA may require payment to it of—
 
 - (a) a fee of $112.50 for an application referred to in subclause (2); and
 - (b) a fee calculated at the following hourly rates in respect of any of those applications:
-  - (i) for work carried out by a member of the Commission, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Commission who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163.
+  - (i) for work carried out by a member of the FMA, an hourly rate of $225:
+  - (ii) for work carried out by an officer or employee of the FMA who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163.
 
 (2) The fees set out in subclause (1) apply in respect of—
 
-- (a) an application for an exemption under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
+- (a) an application for an exemption under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
 - (b) an application for approval to act as a trustee or statutory supervisor under [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
-- (c) an application for a declaration that a body corporate is an authorised futures exchange under [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
-- (d) an application for an authorisation to carry on the business of dealing in futures contracts under [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(2)(c): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Regulation 3(2)(d): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Regulation 3 heading: amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 3(1): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 3(1)(b)(i): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 3(1)(b)(ii): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 3(2)(c): revoked, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 3(2)(d): revoked, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM272254"></a>
 
-#### 4 Costs payable to Commission
+#### 4 Costs payable to Financial Markets Authority
 
-The Commission is authorised to require payment to it of the costs incurred by the Commission in—
+The FMA is authorised to require payment to it of the costs incurred by the FMA in—
 
-- (a) the printing and publication in the Statutory Regulations series of an exemption notice under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
-- (b) the publication in the *Gazette* of a notice under the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of an exemption notice under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
+- (a) the printing and publication in the Statutory Regulations series of an exemption notice under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
+- (b) the publication in the *Gazette* of a notice of an exemption notice under [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
 - (c) the publication in the *Gazette* of a notice approving a person to act as a trustee or statutory supervisor under [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
-- (d) the publication in the *Gazette* of a notice declaring a body corporate to be an authorised futures exchange under [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
-- (e) the publication in the *Gazette* of a notice authorising a person or a class of persons to carry on the business of dealing in futures contracts under [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
-- (f) the obtaining of expert advice or expert assistance in respect of an application referred to in [regulation 3(2)](#DLM272252).
+- (d) the obtaining of expert advice or expert assistance in respect of an application referred to in [regulation 3(2)](#DLM272252).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(d): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Regulation 4(e): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Regulation 4: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -133,7 +134,7 @@ Date of notification in *Gazette*: 22 December 1998.
 
 ### 1 General
 
-This is a reprint of the Securities (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -174,6 +175,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Securities Regulations 2009 (SR 2009/230): [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
-Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md)
+Securities Regulations 2009 (SR 2009/230): [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
