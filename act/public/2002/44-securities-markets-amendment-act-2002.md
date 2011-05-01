@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Securities Markets Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/44-securities-markets-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/44/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 1 May 2011
 
 **Assent:** 26 November 2002
 
@@ -1599,11 +1599,18 @@ Unless the context otherwise requires, every reference to the principal Act in a
 
 (3) Any Order in Council that imposes a control limit in respect of the Company under section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) of the [New Zealand Stock Exchange Restructuring Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) must, on and from the commencement of this section, be treated as having been made under section [36S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the principal Act.
 
-(4) Section [36G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the principal Act applies only to the official list of the NZSE or vesting entity, and not to any other securities market operated by the NZSE or vesting entity, until the date appointed under subsection [(5)](#DLM162601).
+(4) *\[Repealed\]*
 
-(5) The Governor-General may, by Order in Council, appoint a date for the purposes of subsection [(4)](#DLM162601).
+(5) *\[Repealed\]*
 
 (6) In this section, **Company**, **NZSE**, **NZSE rules**, and **vesting entity** have the same meanings as in section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) of the [New Zealand Stock Exchange Restructuring Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4): repealed, on 1 May 2011, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 33(5): repealed, on 1 May 2011, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+</details>
 
 <a id="DLM162607"></a>
 
@@ -2055,14 +2062,16 @@ Omit from paragraph (a) of the definition of half-yearly report in clause [18(6)
 
 ### 1 General
 
-This is an eprint of the Securities Markets Amendment Act 2002. It incorporates all the amendments to the Act as at 24 November 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is an eprint of the Securities Markets Amendment Act 2002. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2011 (2011 No 7): [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
