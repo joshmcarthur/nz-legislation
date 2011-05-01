@@ -9,21 +9,21 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 17 December 1980
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Conservation
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Conservation.
 
 An Act to consolidate and amend the law relating to national parks
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM36967"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the National Parks Act 1980.
 
-(2) This Act shall come into force on the 1st day of April 1981.
+(2) This Act shall come into force on 1 April 1981.
 
 <a id="DLM36968"></a>
 
@@ -41,7 +41,7 @@ In this Act, unless the context otherwise requires,—
 
 **activity** includes a trade, business, or occupation
 
-**aircraft** has the same meaning as in the Civil Aviation Act 1964
+**aircraft** has the same meaning as in the Civil Aviation Act 1990
 
 **animal** means any mammal, bird, reptile, amphibian, fish (including shellfish) or related organism, insect, crustacean, or organism of every kind; but does not include a human being
 
@@ -65,9 +65,9 @@ In this Act, unless the context otherwise requires,—
   - (iii) a permit; or
   - (iv) an easement—
 
-  granted under [section 49](#DLM38217) of this Act; and
+  granted under [section 49](#DLM38217); and
 
-- (b) includes any activity authorised by the concession document:
+- (b) includes any activity authorised by the concession document
 
 **concessionaire** means a person who is—
 
@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 - (c) a permit holder; or
 - (d) the grantee of an easement—
 
-under [section 49](#DLM38217) of this Act
+under [section 49](#DLM38217)
 
 **conservation area** has the same meaning as in the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
@@ -84,9 +84,9 @@ under [section 49](#DLM38217) of this Act
 
 **day** means a period of 24 hours beginning at midnight and ending with the following midnight
 
-**Department** means the Department of Conservation:
+**Department** means the Department of Conservation
 
-**Director-General** means the Director-General of Conservation:
+**Director-General** means the Director-General of Conservation
 
 **firearm** means any gun, rifle, or airgun; and includes any kind of weapon or device from which any shot, bullet, arrow, spear, stone, other missile, or noxious or poisonous substance can be discharged in the air or water; and also includes any part of a firearm and any firearm that is dismantled or otherwise inoperative
 
@@ -106,7 +106,7 @@ under [section 49](#DLM38217) of this Act
     - (B) makes provision for any activity on the land that the lessee is permitted to carry out:
   - (ii) any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under any enactment passed before the commencement of [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996:
   - (iii) any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under this Act before the commencement of the said [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605); but
-- (b) does not include a licence referred to in paragraph (b)(ii) of the definition of the term **licence**;—
+- (b) does not include a licence referred to in paragraph (b)(ii) of the definition of the term licence;—
 
 and **lessee** has a corresponding meaning
 
@@ -116,15 +116,15 @@ and **lessee** has a corresponding meaning
   - (i) a *profit à prendre* or any other grant that gives a non-exclusive interest in land; or
   - (ii) a grant that makes provision for any activity on the land that the licensee is permitted to carry out; and
 - (b) includes—
-  - (i) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under any enactment relating to national parks that was passed before the commencement of [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996; and
+  - (i) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under any enactment relating to national parks that was passed before the commencement of [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996; and
   - (ii) any document purporting to be a licence and purporting to grant an exclusive interest in land, and issued under this Act before the date of commencement of the said [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) or issued under any other enactment relating to national parks that was passed before that date; and
-  - (iii) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under this Act before the commencement of the said [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605);—
+  - (iii) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605);—
 
-  and **licensee** has a corresponding meaning:
+and **licensee** has a corresponding meaning
 
-**local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+**local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**management plan**, in relation to any park, means a management plan prepared and approved for that park in accordance with [sections 45 to 48](#DLM38202) of this Act
+**management plan**, in relation to any park, means a management plan prepared and approved for that park in accordance with [sections 45 to 48](#DLM38202)
 
 **Minister** means the Minister of Conservation
 
@@ -139,14 +139,14 @@ and **lessee** has a corresponding meaning
 - (a) owns the dog; or
 - (b) has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
 - (c) the parent or guardian of a person under the age of 16 years who—
-  - (i) is the owner or the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
+  - (i) is the owner or the dog pursuant to paragraph (a) or paragraph (b); and
   - (ii) is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
-  but does not include any person who has seized or taken custody of the dog under this Act or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) or any order made under the Dog Control Act 1996 or the Animal Welfare Act 1999:
+but does not include any person who has seized or taken custody of the dog under this Act or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) or the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) or any order made under the Dog Control Act 1996 or the Animal Welfare Act 1999
 
 **permit**—
 
-- (a) means a grant of rights to carry out an activity for a purpose referred to in [section 49](#DLM38217) of this Act that does not require an interest in land; and
+- (a) means a grant of rights to carry out an activity for a purpose referred to in [section 49](#DLM38217)  that does not require an interest in land; and
 - (b) includes any authorisation or licence granted before the commencement of this definition that granted similar rights;—
 
 and **permit holder** has a corresponding meaning
@@ -159,7 +159,7 @@ and **permit holder** has a corresponding meaning
 
 - (a) any animal for the time being absolutely protected pursuant to [section 3](../1953/31-wildlife-act-1953.md#DLM277090) of the Wildlife Act 1953:
 - (b) any animal for the time being partially protected pursuant to [section 5](../1953/31-wildlife-act-1953.md#DLM277093) of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section:
-- (c) any animal that is a marine mammal within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
+- (c) any animal that is a marine mammal within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
 **protected wildlife vulnerable to dogs** means—
 
@@ -167,29 +167,30 @@ and **permit holder** has a corresponding meaning
 - (b) any limited-flight protected wildlife:
 - (c) any protected wildlife that nests (including moulting or breeding) or roosts, upon or in close proximity to the ground:
 - (d) any protected wildlife that feeds upon or in close proximity to the ground:
-- (e) any animal that is a marine mammal within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
+- (e) any animal that is a marine mammal within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
-**ranger** means any ranger referred to in [section 40](#DLM37984) of this Act; and, for the purposes of [Part 5A](#DLM38248) of this Act, includes a person—
+**ranger** means any ranger referred to in [section 40](#DLM37984); and, for the purposes of [Part 5A](#DLM38248), includes a person—
 
 - (a) who—
   - (i) is a warranted officer appointed under [section 59](../1987/65-conservation-act-1987.md#DLM106939) of the Conservation Act 1987; or
-  - (ii) is a person deemed, by [section 59(2)](../1987/65-conservation-act-1987.md#DLM106939) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
-- (b) is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer:
+  - (ii) is a person deemed, by [section 59(2) or section 59(9)](../1987/65-conservation-act-1987.md#DLM106939) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
+- (b) is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer
 
 **reserve** has the same meaning as in the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-**specially protected area** means any part of a national park set apart as a specially protected area under [section 12](#DLM37918) of this Act
+**specially protected area** means any part of a national park set apart as a specially protected area under [section 12](#DLM37918)
 
 **vehicle** has the same meaning as in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); and includes any vehicle from which the wheels have been removed
 
-**wilderness area** means any part of a national park set apart as a wilderness area under [section 14](#DLM37920) of this Act.
+**wilderness area** means any part of a national park set apart as a wilderness area under [section 14](#DLM37920).
 
 1952 No 54 s 2; 1974 No 69 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2 **activity**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 **authority**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2  **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 **Authority**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **Board**: inserted, on 10 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **certified aerodrome**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **Commissioner**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -197,28 +198,28 @@ and **permit holder** has a corresponding meaning
 - Section 2 **concession** or **concession document**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **concessionaire**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **conservation area**: inserted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 2 **conservation management strategy**: inserted, on 1 April 1987, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 **conservation management strategy**: inserted, on 1 April 1990, by [section 109(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **day**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **Department**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **Director-General**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 2 **foreshore**: substituted, on 7 July 2010, by [section 4](../2010/73-national-parks-amendment-act-2010.md#DLM3043005) of the National Parks Amendment Act 2010 (2010 No 73).
+- Section 2 **foreshore**: replaced, on 7 July 2010, by [section 4](../2010/73-national-parks-amendment-act-2010.md#DLM3043005) of the National Parks Amendment Act 2010 (2010 No 73).
 - Section 2 **guide dog**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3(P)).
+- Section 2 **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2 **indigenous animal**: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
 - Section 2 **lease**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **licence**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **motor vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 2 **National Parks and Reserves Authority** or **Authority**: repealed, on 10 April 1990, by [section 109(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 **National Parks and Reserves Board** or **Board**: repealed, on 10 April 1990, by [section 109(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 **National Parks and Reserves Authority** or **Authority**: repealed, on 10 April 1990, by [section 109(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 **National parks and reserves board** or **board**: repealed, on 10 April 1990, by [section 109(1)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209189) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 **native plants and animals**: inserted, on 25 November 1994, by section 2(2) of the National Parks Amendment Act 1994 (1994 No 112).
 - Section 2 **owner**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2 **permit**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 **protected wildlife**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 **protected wildlife**: replaced, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **protected wildlife vulnerable to dogs**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
-- Section 2 **ranger**: substituted, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
+- Section 2 **ranger**: replaced, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
@@ -241,7 +242,7 @@ This Act shall bind the Crown.
 
 (1) It is hereby declared that the provisions of this Act shall have effect for the purpose of preserving in perpetuity as national parks, for their intrinsic worth and for the benefit, use, and enjoyment of the public, areas of New Zealand that contain scenery of such distinctive quality, ecological systems, or natural features so beautiful, unique, or scientifically important that their preservation is in the national interest.
 
-(2) It is hereby further declared that, having regard to the general purposes specified in subsection (1) of this section, national parks shall be so administered and maintained under the provisions of this Act that—
+(2) It is hereby further declared that, having regard to the general purposes specified in subsection (1), national parks shall be so administered and maintained under the provisions of this Act that—
 
 - (a) they shall be preserved as far as possible in their natural state:
 - (b) except where the Authority otherwise determines, the native plants and animals of the parks shall as far as possible be preserved and the introduced plants and animals shall as far as possible be exterminated:
@@ -259,7 +260,7 @@ This Act shall bind the Crown.
 
 (2) No person shall, without the prior written consent of the Minister, disturb, trap, take, hunt, or kill, or purport to authorise any person to disturb, trap, take, hunt, or kill any animal that is indigenous to New Zealand and found within a national park.
 
-(3) The Minister shall not give his consent under subsection (1) or subsection (2) of this section unless the act consented to is consistent with the management plan for the park.
+(3) The Minister shall not give his consent under subsection (1) or subsection (2) unless the act consented to is consistent with the management plan for the park.
 
 1952 No 54 s 29
 
@@ -267,19 +268,19 @@ This Act shall bind the Crown.
 
 #### 5A Introduction of biological organisms
 
-(1) Notwithstanding anything in this Act or any other enactment, but subject to subsections (2) and (3) of this section, the Minister may authorise the introduction of any biological control organism to control wild animals or animal pests or plant pests in any national park.
+(1) Notwithstanding anything in this Act or any other enactment, but subject to subsections (2) and (3), the Minister may authorise the introduction of any biological control organism to control wild animals or animal pests or plant pests in any national park.
 
-(2) Before granting an approval under subsection (1) of this section, the Minister shall—
+(2) Before granting an approval under subsection (1), the Minister shall—
 
 - (a) consult the New Zealand Conservation Authority; and
 - (b) have regard to whether—
   - (i) any introduced organism will itself become a problem or adversely affect any other indigenous organisms, or have a negative impact on any ecosystem; and
   - (ii) there is sufficient scientific advice, supported by research, to indicate that none of these will occur.
 
-(3) An authority granted under subsection (1) of this section shall not be inconsistent with any provision in—
+(3) An authority granted under subsection (1) shall not be inconsistent with any provision in—
 
 - (a) any other Act applicable to the import, genetic modification, or use of the organism or organisms concerned; or
-- (b) any general policy adopted under [section 44](#DLM37993) of this Act; or
+- (b) any general policy adopted under [section 44](#DLM37993); or
 - (c) any conservation management strategy or management plan.
 
 <details><summary>Amendment history</summary>
@@ -307,9 +308,9 @@ This Act shall bind the Crown.
 - (i) the Westland National Park:
 - (j) the Mount Aspiring National Park.
 
-(2) The Arthur's Pass National Park named in subsection (1)(c) of this section is the same national park as the Arthur Pass National Park existing immediately before the commencement of this Act.
+(2) The Arthur's Pass National Park named in subsection (1)(c) is the same national park as the Arthur Pass National Park existing immediately before the commencement of this Act.
 
-(3) By virtue of [section 162](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngai Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
+(3) By virtue of [section 162](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
 (4) By virtue of Order in Council dated 3 April 2000 (*Gazette* 1 June 2000, p 1281), Urewera National Park is now called Te Urewera National Park.
 
@@ -317,8 +318,8 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 6(3): inserted, on 1 October 1998, by [section 162(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6(4): added, on 27 September 2001, by [section 3](../2001/73-national-parks-amendment-act-2001.md#DLM113306) of the National Parks Amendment Act 2001 (2001 No 73).
+- Section 6(3): inserted, on 1 October 1998, by [section 162(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6(4): inserted, on 27 September 2001, by [section 3](../2001/73-national-parks-amendment-act-2001.md#DLM113306) of the National Parks Amendment Act 2001 (2001 No 73).
 
 </details>
 
@@ -326,7 +327,7 @@ This Act shall bind the Crown.
 
 #### 7 Constitution of other national parks and addition of land to national parks
 
-(1) Subject to subsections (2) to (6) of this section, the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister,—
+(1) Subject to subsections (2) to (6), the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister,—
 
 - (a) declare that any land of the Crown described in the order, being—
   - (i) any conservation area; or
@@ -341,7 +342,7 @@ This Act shall bind the Crown.
 - (c) declare that any foreshore described in the order shall be a national park or be added to any park:
 - (d) assign a name to any new national park or change the name of any existing national park.
 
-(2) The Minister shall not make any recommendation under subsection (1) of this section except on the recommendation of the Authority made after consultation with the appropriate Board (if any).
+(2) The Minister shall not make any recommendation under subsection (1) except on the recommendation of the Authority made after consultation with the appropriate Board (if any).
 
 (2A) Before making a recommendation under subsection (1)(d), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under [section 27(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065508) or [30](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065512) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
 
@@ -357,12 +358,12 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1)(a)(i): substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 7(1)(a)(i): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 7(1)(a)(ii): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 7(2A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 7(3): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 7(5): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Amendment Act 1991 (1991 No 69).
-- Section 7(6): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Amendment Act 1991 (1991 No 69).
+- Section 7(5): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 7(6): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -377,7 +378,13 @@ This Act shall bind the Crown.
 - (a) give notice of the proposal under investigation by advertisement published in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, and in the area affected; and
 - (b) in that notice invite persons and organisations interested to send to the Director-General written suggestions on the proposal under investigation.
 
-(3) The Director-General shall, on receiving any such request, give notice to the Minister of Energy of the proposal under investigation.
+(3) The Director-General shall, on receiving any such request, give notice to the responsible Minister of the Crown of the proposal under investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): amended, on 2 January 1990, pursuant to [section 4(a)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194766) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+
+</details>
 
 <a id="DLM37910"></a>
 
@@ -388,7 +395,7 @@ This Act shall bind the Crown.
 - (a) the Minister may, in the name and on behalf of Her Majesty, contract for the purchase or lease of the land, easement, or interest, or accept the land, easement, or interest as a gift; or
 - (b) the land, easement, or interest may be taken or otherwise acquired under the Public Works Act 1928 as for a public work under that Act.
 
-(2) All land, easements, or interests in land acquired under subsection (1) of this section shall vest in Her Majesty for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.
+(2) All land, easements, or interests in land acquired under subsection (1) shall vest in Her Majesty for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.
 
 1952 No 54 s 13(1), (2)
 
@@ -405,15 +412,14 @@ This Act shall bind the Crown.
 (4) The Minister shall consult with the Minister of Tourism before—
 
 - (a) making any decision or taking any action under this Act that affects the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060); or
-- (b) making any bylaw under [section 56](#DLM38246) of this Act that affects the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
+- (b) making any bylaw under [section 56](#DLM38246) that affects the administration of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
-1952 No 54 s 10(4)-(7); 1955 No 75 s 3(b)
+1952 No 54 s 10(4)–(7); 1955 No 75 s 3(b)
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1): amended, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
-- Section 10(2): amended, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
-- Section 10(2): amended, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
+- Section 10(1): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(2): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(3): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(a): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(b): amended, on 23 March 1990, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -432,7 +438,6 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 11(2): amended, on 25 November 1994, by section 4(1) of the National Parks Amendment Act 1994 (1994 No 112).
 
 </details>
@@ -443,7 +448,7 @@ This Act shall bind the Crown.
 
 (1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister after consultation with the Authority and the appropriate Board, set apart any part of a park as a specially protected area for the purposes of this Act, and may, in like manner, cancel any such setting apart or alter the boundaries of any specially protected area by including or excluding any area of the park that, in his opinion, should be so included or excluded.
 
-(2) Where, at the commencement of this Act, any part of a national park is set apart as a special area this section shall apply as if that area had been set apart as a specially protected area under subsection (1) of this section.
+(2) Where, at the commencement of this Act, any part of a national park is set apart as a special area this section shall apply as if that area had been set apart as a specially protected area under subsection (1).
 
 1952 No 54 s 12
 
@@ -453,7 +458,7 @@ This Act shall bind the Crown.
 
 (1) No person shall enter or remain in any specially protected area, except under the authority of and in accordance with a permit issued by the Minister under this section.
 
-(2) The Minister may from time to time issue a permit under this section to one or more persons granting access to any specially protected area and may amend or revoke any such permit at any time.
+(2) The Minister may from time to time issue a permit under this section to 1 or more persons granting access to any specially protected area and may amend or revoke any such permit at any time.
 
 (3) Every such permit shall contain such conditions as the Minister determines.
 
@@ -483,7 +488,7 @@ This Act shall bind the Crown.
 - (a) the Minister is satisfied that there is sufficient evidence that the species was previously present in the area; and
 - (b) the proposed liberation is not inconsistent with any general policy statement, conservation management strategy, or management plan having effect in relation to the area.
 
-(4) Subject to subsection (3) of this section, if—
+(4) Subject to subsection (3), if—
 
 - (a) the doing of anything in a wilderness area is in conformity with the conservation management strategy or management plan for the area; and
 - (b) the Minister is satisfied that its doing is necessary or desirable for the preservation of the area's indigenous natural resources,—
@@ -492,11 +497,11 @@ the Minister may authorise it.
 
 (5) If satisfied that the undertaking of any scientific test or study in a wilderness area is necessary or desirable for the preservation of indigenous natural resources, the Minister may authorise it.
 
-(6) Nothing in subsection (2) of this section prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
+(6) Nothing in subsection (2) prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 25 November 1994, by section 5 of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 14: replaced, on 25 November 1994, by section 5(1) of the National Parks Amendment Act 1994 (1994 No 112).
 
 </details>
 
@@ -506,13 +511,13 @@ the Minister may authorise it.
 
 (1) This section applies where land set apart as or declared to be a wilderness area under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) is constituted as a park.
 
-(2) Notwithstanding any other provision of this Act, where this section applies, the Minister may, by notice in the *Gazette*, declare that the wilderness area shall continue to be set apart as a wilderness area as if the land had been set apart as a wilderness area under [section 14](#DLM37920) of this Act.
+(2) Notwithstanding any other provision of this Act, where this section applies, the Minister may, by notice in the *Gazette*, declare that the wilderness area shall continue to be set apart as a wilderness area as if the land had been set apart as a wilderness area under [section 14](#DLM37920).
 
-(3) A declaration under subsection (2) of this section shall have effect according to its tenor subject to the following provisions:
+(3) A declaration under subsection (2) shall have effect according to its tenor subject to the following provisions:
 
 - (a) the Director-General (in preparing the first management plan for the area) and the Board (in considering that plan) and the Authority (before approving that plan) shall consider whether or not the area should continue to be a wilderness area and whether or not any boundary adjustments should be made to the area:
 - (b) the Authority shall make a recommendation on the matter to the Minister:
-- (c) after receipt of a recommendation under paragraph (b) of this subsection, the Minister may, by notice in the *Gazette*, make such further declarations or provisions with respect to the status of the area as a wilderness area as he or she considers appropriate; and that notice shall have effect according to its tenor.
+- (c) after receipt of a recommendation under paragraph (b), the Minister may, by notice in the *Gazette*, make such further declarations or provisions with respect to the status of the area as a wilderness area as he or she considers appropriate; and that notice shall have effect according to its tenor.
 
 <details><summary>Amendment history</summary>
 
@@ -528,7 +533,7 @@ the Minister may authorise it.
 
 (2) While any such area is set apart, the development and operation of recreational and public amenities and related services appropriate for the public use and enjoyment of the park may be authorised in accordance with this Act and the management plan.
 
-(3) The principles applicable to national parks shall, notwithstanding [section 4](#DLM37796) of this Act, apply only so far as they are compatible with the development and operation of such amenities and services.
+(3) The principles applicable to national parks shall, notwithstanding [section 4](#DLM37796), apply only so far as they are compatible with the development and operation of such amenities and services.
 
 1952 No 54 s 34; 1964 No 102 s 3
 
@@ -541,11 +546,11 @@ the Minister may authorise it.
 - (a) available at his office for public inspection without fee during ordinary office hours; and
 - (b) deposited in the office of the Director-General and the office of the Chief Surveyor of every land district in which any part of the park is situated.
 
-(2) Where any land is added to or excluded from any national park, specially protected area, wilderness area, or amenities area, the appropriate Chief Surveyor shall ensure that the plans required by subsection (1) of this section are altered, replaced, or removed as the case may require.
+(2) Where any land is added to or excluded from any national park, specially protected area, wilderness area, or amenities area, the appropriate Chief Surveyor shall ensure that the plans required by subsection (1) are altered, replaced, or removed as the case may require.
 
 (3) Every plan and every alteration to any plan shall be certified by the appropriate Chief Surveyor.
 
-(4) The Chief Surveyor shall supply to any person applying for it a copy of any plan required by subsection (1) of this section to be available in his office for public inspection.
+(4) The Chief Surveyor shall supply to any person applying for it a copy of any plan required by subsection (1) to be available in his office for public inspection.
 
 (5) Every plan of a national park or specially protected area, wilderness area, or amenities area certified by a Chief Surveyor, and every certified copy of any such plan shall, in the absence of proof to the contrary, be sufficient evidence of the boundaries and area comprising that national park, specially protected area, wilderness area, or amenities area.
 
@@ -555,7 +560,7 @@ the Minister may authorise it.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Heading: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -565,7 +570,7 @@ the Minister may authorise it.
 
 <details><summary>Amendment history</summary>
 
-- Section 17: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -577,8 +582,8 @@ the Minister may authorise it.
 
 In addition to the functions specified elsewhere in this Act or in any other Act, the functions of the Authority shall be—
 
-- (a) to prepare and approve statements of general policy for national parks in accordance with [section 44](#DLM37993) of this Act:
-- (b) to approve management plans and amendments to and reviews of management plans for national parks in accordance with [section 48](#DLM38214) of this Act:
+- (a) to prepare and approve statements of general policy for national parks in accordance with [section 44](#DLM37993):
+- (b) to approve management plans and amendments to and reviews of management plans for national parks in accordance with [section 48](#DLM38214):
 - (c) to advise the Minister or the Director-General on the priorities for the expenditure of any money appropriated by Parliament for the purposes of this Act:
 - (d) to review and report to the Minister or the Director-General on the effectiveness of the administration of the general policies for national parks:
 - (e) to consider and make proposals for the addition of lands to national parks and the establishment of new national parks:
@@ -612,7 +617,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 19: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 19: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -624,7 +629,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 20: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 20: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -636,7 +641,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 21: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 21: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -648,7 +653,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 22: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 22: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -660,7 +665,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 23: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 23: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -672,7 +677,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 24: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -684,7 +689,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 25: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 25: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -696,7 +701,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 26: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -708,7 +713,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 27: repealed, on 10 April 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 27: repealed, on 25 May 1990, by [section 112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -720,7 +725,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 28: repealed, on 1 March 1988, by [section 58(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123615) of the Local Government Official Information and Meetings 1987 (1987 No 174).
+- Section 28: repealed, on 1 March 1988, by [section 58(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123615) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
 
@@ -728,11 +733,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37956"></a>
 
-## Part 3 National Parks and Reserves Boards
+## Part 3 National parks and reserves boards
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 10 April 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Heading: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -754,9 +759,9 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 (1) In addition to the functions specified elsewhere in this Act or in any other Act, the functions of each Board shall be—
 
-- (a) to recommend management plans, and the review or amendment of such plans, for parks within the jurisdiction of the Board in accordance with [sections 45 to 47](#DLM38202) of this Act:
+- (a) to recommend management plans, and the review or amendment of such plans, for parks within the jurisdiction of the Board in accordance with [sections 45 to 47](#DLM38202):
 - (b) to consider and determine priorities for the implementation of management plans for national parks:
-- (c) to make recommendations to the Minister for the appointment of honorary rangers under [section 40](#DLM37984) of this Act:
+- (c) to make recommendations to the Minister for the appointment of honorary rangers under [section 40](#DLM37984):
 - (d) to review and report to the Director-General or the Authority, as appropriate, on the effectiveness of the administration of the general policies for national parks within the jurisdiction of the Board:
 - (e) *\[Repealed\]*
 - (f) to give advice to the Director-General or the Authority—
@@ -775,8 +780,10 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1)(a): substituted, on 10 April 1990, by [section 113(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): replaced, on 10 April 1990, by [section 113(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(d): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987(1987 No 65).
 - Section 30(1)(e): repealed, on 10 April 1990, by [section 113(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(f): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 30(2): inserted, on 10 April 1990, by [section 113(3)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -787,7 +794,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 31: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 31: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -795,11 +802,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37966"></a>
 
-#### 32 Membership of Boards
+#### 32 Membership of boards
 
 <details><summary>Amendment history</summary>
 
-- Section 32: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 32: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -807,11 +814,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37968"></a>
 
-#### 33 Term of office of members of Board
+#### 33 Term of office of members of board
 
 <details><summary>Amendment history</summary>
 
-- Section 33: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 33: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -819,11 +826,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37970"></a>
 
-#### 34 Chairman of Board
+#### 34 Chairman of board
 
 <details><summary>Amendment history</summary>
 
-- Section 34: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 34: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -835,7 +842,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <details><summary>Amendment history</summary>
 
-- Section 35: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 35: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -843,11 +850,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37974"></a>
 
-#### 36 Director-General entitled to attend meetings of Board
+#### 36 Director-General entitled to attend meetings of board
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 36: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -855,11 +862,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37977"></a>
 
-#### 37 Servicing of Boards
+#### 37 Servicing of boards
 
 <details><summary>Amendment history</summary>
 
-- Section 37: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 37: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -867,11 +874,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37979"></a>
 
-#### 38 Fees and travelling expenses of members of Board
+#### 38 Fees and travelling expenses of members of board
 
 <details><summary>Amendment history</summary>
 
-- Section 38: repealed, on 19 July 1990, by [section 114](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform 1990 (1990 No 31).
+- Section 38: repealed, on 19 July 1990, by [section 114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401) of the Conservation Law Reform 1990 (1990 No 31).
 
 </details>
 
@@ -879,7 +886,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 <a id="DLM37981"></a>
 
-#### 39 Public Bodies Meetings Act 1962 to apply to Board
+#### 39 Public Bodies Meetings Act 1962 to apply to board
 
 <details><summary>Amendment history</summary>
 
@@ -911,12 +918,14 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 (7) No person appointed to be an honorary ranger shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(8) Every constable, every warranted officer appointed under subsection (1) or deemed to have been appointed by subsection (9) of [section 59](../1987/65-conservation-act-1987.md#DLM106939)of the Conservation Act 1987, and every ranger appointed under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), shall, by virtue of his office, have all the powers of a ranger under this Act.
+(8) Every constable, every warranted officer appointed under subsection (1) or deemed to have been appointed by subsection (9) of [section 59](../1987/65-conservation-act-1987.md#DLM106939) of the Conservation Act 1987, and every ranger appointed under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), shall, by virtue of his office, have all the powers of a ranger under this Act.
 
 1952 No 54 ss 27A, 27B; 1968 No 136 ss 5(1), 6
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 40(7): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 40(8): amended, on 10 April 1990, by [section 115](../1990/31-conservation-law-reform-act-1990.md#DLM209402) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -925,15 +934,15 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 #### 41 Delegation of Minister's powers and functions
 
-(1) Subject to subsection (2) of this section, the Minister may from time to time delegate any of his powers and functions under this Act (except this power of delegation) to the Director-General, or to any other officer or officers of the Department specified by the Minister, either in respect of matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any national park or parks.
+(1) Subject to subsection (2), the Minister may from time to time delegate any of his powers and functions under this Act (except this power of delegation) to the Director-General, or to any other officer or officers of the Department specified by the Minister, either in respect of matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any national park or parks.
 
 (2) The Minister shall not delegate—
 
-- (a) his powers and functions under [sections 7](#DLM37904), [10](#DLM37911), and [12](#DLM37918) of this Act; or
+- (a) his powers and functions under [sections 7](#DLM37904), [10](#DLM37911), and [12](#DLM37918); or
 - (b) his power to consent to any action of the Director-General taken under this Act where that consent is required by this Act; or
-- (c) his power to make bylaws under [section 56](#DLM38246) of this Act.
+- (c) his power to make bylaws under [section 56](#DLM38246).
 
-(3) The officer or officers referred to in subsection (1) of this section may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
+(3) The officer or officers referred to in subsection (1) may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
 
 (4) Subject to any general or special directions given or conditions attached by the Minister, any officer to whom any power or function has been so delegated may exercise that power or perform that function in the same manner and with the same effect as if it had been directly conferred on that officer by this Act and not by delegation.
 
@@ -947,11 +956,11 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 #### 42 Delegation of Director-General's powers and functions
 
-(1) Subject to subsection (2) of this section, the Director-General may from time to time delegate any of his powers and functions under this Act (except this power of delegation) to any officer or officers of the Department specified by him, either in respect of matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any national park or parks.
+(1) Subject to subsection (2), the Director-General may from time to time delegate any of his powers and functions under this Act (except this power of delegation) to any officer or officers of the Department specified by him, either in respect of matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any national park or parks.
 
 (2) The Director-General shall not delegate any powers delegated to him by the Minister without the written consent of the Minister.
 
-(3) The officer or officers referred to in subsection (1) of this section may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
+(3) The officer or officers referred to in subsection (1) may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
 
 (4) Subject to any general or special directions given or conditions attached by the Director-General, any officer to whom any power or function has been so delegated may exercise that power or perform that function in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
 
@@ -973,7 +982,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 The Department shall, subject to this Act, and in accordance with—
 
-- (a) any statements of general policy adopted under [section 44](#DLM37993) of this Act; and
+- (a) any statements of general policy adopted under [section 44](#DLM37993); and
 - (aa) any conservation management strategy for the time being in force in respect of a park; and
 - (b) any management plan for the time being in force in respect of a park—
 
@@ -993,11 +1002,11 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 #### 44 General policy for parks
 
-(1) The Authority may, in accordance with subsections (2) to (7) of this section, adopt statements of general policy for national parks and amend such statements so that they are adapted to changing circumstances or in accordance with increased knowledge.
+(1) The Authority may, in accordance with subsections (2) to (7), adopt statements of general policy for national parks and amend such statements so that they are adapted to changing circumstances or in accordance with increased knowledge.
 
 (2) Every statement of general policy shall be prepared initially in draft form by the Director-General in consultation with the Authority.
 
-(3) Unless the Authority acting under subsection (7) of this section otherwise resolves, the Director-General shall, on the direction of the Authority,—
+(3) Unless the Authority acting under subsection (7) otherwise resolves, the Director-General shall, on the direction of the Authority,—
 
 - (a) give notice by advertisement published in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin of the availability of the draft statement of general policy for public inspection; and
 - (b) in that notice invite persons and organisations interested to lodge with the Director-General written comments on the draft statements of general policy before a date specified in the notice being not less than 2 months after the date of publication of the notice; and
@@ -1049,19 +1058,19 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 #### 45 Preparation of management plans
 
-(1) A management plan shall be prepared for each park in accordance with this section and [sections 46 to 48](#DLM38204) of this Act.
+(1) A management plan shall be prepared for each park in accordance with this section and [sections 46 to 48](#DLM38204).
 
 (2) The management plan shall provide for the management of the park in accordance with this Act.
 
-(3) If, at the commencement of this Act, there is an approved management plan for a park, this section and [sections 46 to 48](#DLM38204) of this Act shall apply to that plan as if it had been approved under this Act on the date on which it was approved.
+(3) If, at the commencement of this Act, there is an approved management plan for a park, this section and [sections 46 to 48](#DLM38204) shall apply to that plan as if it had been approved under this Act on the date on which it was approved.
 
-(4) Where any management plan has been prepared but not approved at the commencement of this Act, that plan may be approved under [section 48](#DLM38214) of this Act as if it had been prepared in accordance with [section 47](#DLM38206) of this Act.
+(4) Where any management plan has been prepared but not approved at the commencement of this Act, that plan may be approved under [section 48](#DLM38214) as if it had been prepared in accordance with [section 47](#DLM38206).
 
 (5) Where a park is constituted after the commencement of this Act, a management plan shall be prepared in respect of that park within 2 years after constitution of that park.
 
 <details><summary>Amendment history</summary>
 
-- Section 45(4): substituted, on 23 November 1982, by section 2 of the National Parks Amendment Act 1982 (1982 No 86).
+- Section 45(4): replaced, on 23 November 1982, by section 2 of the National Parks Amendment Act 1982 (1982 No 86).
 
 </details>
 
@@ -1073,15 +1082,15 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 (2) A management plan may be reviewed in whole or in part.
 
-(3) Every such plan shall be reviewed and that review approved as a whole at intervals of not more than 10 years in accordance with [section 47](#DLM38206) of this Act.
+(3) Every such plan shall be reviewed and that review approved as a whole at intervals of not more than 10 years in accordance with [section 47](#DLM38206).
 
-(4) Subject to subsection (5) of this section, every amendment under this section shall be made in accordance with [sections 47](#DLM38206) (except subsection (1)) and [48](#DLM38214) of this Act.
+(4) Subject to subsection (5), every amendment under this section shall be made in accordance with [sections 47](#DLM38206) (except subsection (1)) and [48](#DLM38214).
 
-(5) Where any such amendment is of such a nature that the Director-General and the Board affected consider that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with in accordance with [sections 47](#DLM38206) (except subsections (1) to (3)) and [48](#DLM38214) of this Act.
+(5) Where any such amendment is of such a nature that the Director-General and the Board affected consider that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with in accordance with [sections 47](#DLM38206) (except subsections (1) to (3)) and [48](#DLM38214).
 
 <details><summary>Amendment history</summary>
 
-- Section 46: substituted, on 10 April 1990, by [section 118](../1990/31-conservation-law-reform-act-1990.md#DLM209407) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46: replaced, on 10 April 1990, by [section 118](../1990/31-conservation-law-reform-act-1990.md#DLM209407) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1094,22 +1103,22 @@ administer and manage all national parks in such a manner as to secure to the pu
 - (a) give notice by advertisement published in a newspaper circulating in the area in which the park is situated and in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin of the intention to do so; and
 - (b) in that notice, invite persons and organisations interested to send to the Director-General written suggestions for the proposed plan within a time specified in the notice.
 
-(2) Every management plan shall be prepared initially in draft form by the Director-General in consultation with the Board, and the Director-General shall —
+(2) Every management plan shall be prepared initially in draft form by the Director-General in consultation with the Board, and the Director-General shall—
 
 - (a) give notice by advertisement published in a newspaper circulating in the area in which the park is situated and in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin that the draft plan is available for inspection at a place and at times specified in the notice, and calling upon persons or organisations interested to lodge with the Director-General written comments on the draft plan before a date specified in the notice, being not less than 2 months after the date of publication of the notice; and
-- (b) give notice in writing, so far as is practicable, to all persons and organisations who or which made written suggestions under subsection (1) of this section stating that the draft plan has been prepared and is available for inspection at the place and during the times specified in the notice, and requiring any such person or organisation who or which desires to comment on the draft plan to make those comments in writing to the Director-General before a specified date, being not less than 2 months after the date of the giving of the notice; and
+- (b) give notice in writing, so far as is practicable, to all persons and organisations who or which made written suggestions under subsection (1) stating that the draft plan has been prepared and is available for inspection at the place and during the times specified in the notice, and requiring any such person or organisation who or which desires to comment on the draft plan to make those comments in writing to the Director-General before a specified date, being not less than 2 months after the date of the giving of the notice; and
 - (c) make the draft management plan available for public inspection, free of charge, during ordinary office hours at places decided by the Director-General, and at the office of the Director-General at Wellington.
 
-(3) The Board and the Director-General shall give every person or organisation who or which, in making any comments under subsection (2) of this section, asked to be heard in support of his or her or its comments a reasonable opportunity of appearing before a meeting of the representatives of the Board and the Director-General in support of his or her or its comments.
+(3) The Board and the Director-General shall give every person or organisation who or which, in making any comments under subsection (2), asked to be heard in support of his or her or its comments a reasonable opportunity of appearing before a meeting of the representatives of the Board and the Director-General in support of his or her or its comments.
 
-(4) The Director-General may, after considering all comments and submissions made under subsections (2) and (3) of this section, amend any draft management plan in such manner as the Director-General thinks fit, and shall send it to the Board.
+(4) The Director-General may, after considering all comments and submissions made under subsections (2) and (3), amend any draft management plan in such manner as the Director-General thinks fit, and shall send it to the Board.
 
-(5) The Board shall consider the amendments made by the Director-General under subsection (4) of this section, and shall either—
+(5) The Board shall consider the amendments made by the Director-General under subsection (4), and shall either—
 
 - (a) send the draft back to the Director-General for further consideration and revision and after such consideration send the draft to the Authority for approval; or
 - (b) send the draft to the Authority for approval.
 
-(6) With every recommendation made under subsection (5) of this section, the Board shall also send to the Authority—
+(6) With every recommendation made under subsection (5), the Board shall also send to the Authority—
 
 - (a) a summary of the comments received and a statement of the extent to which they have or have not been accepted; and
 - (b) statements of any matters relating to the management plan on which the Director-General and the Board have been unable to reach agreement.
@@ -1119,14 +1128,18 @@ administer and manage all national parks in such a manner as to secure to the pu
 <details><summary>Amendment history</summary>
 
 - Section 47(1): amended, on 10 April 1990, by [section 119(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 47(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 47(1)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 47(2): amended, on 10 April 1990, by [section 119(2)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(2)(c): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 47(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 47(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 47(2)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 47(2)(c): amended, on 10 April 1990, by [section 119(2)(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(3): substituted, on 10 April 1990, by [section 119](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(4): substituted, on 10 April 1990, by [section 119](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(5): substituted, on 10 April 1990, by [section 119](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(6): added, on 10 April 1990, by [section 119(4)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 47(7): added, on 1 July 1996, by [section 4](../1996/4-national-parks-amendment-act-1996.md#DLM373625) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 47(3): replaced, on 10 April 1990, by [section 119(3)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 47(4): replaced, on 10 April 1990, by [section 119(4)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 47(5): replaced, on 10 April 1990, by [section 119(4)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 47(6): inserted, on 10 April 1990, by [section 119(4)](../1990/31-conservation-law-reform-act-1990.md#DLM209409) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 47(7): inserted, on 1 July 1996, by [section 4](../1996/4-national-parks-amendment-act-1996.md#DLM373625) of the National Parks Amendment Act 1996 (1996 No 4).
 
 </details>
 
@@ -1134,9 +1147,9 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 #### 48 Approval of management plans
 
-(1) The Authority shall consider the plan and the matters referred to it under [section 47(6)](#DLM38206) of this Act and, after modifying the plan in such manner as it thinks fit, shall refer the plan to the Minister.
+(1) The Authority shall consider the plan and the matters referred to it under [section 47(6)](#DLM38206) and, after modifying the plan in such manner as it thinks fit, shall refer the plan to the Minister.
 
-(2) Before approving any management plan, the Authority shall, without limiting [section 19](#DLM37936) of this Act, have regard to the views of the Minister.
+(2) Before approving any management plan, the Authority shall, without limiting [section 19](#DLM37936), have regard to the views of the Minister.
 
 (3) Every management plan shall have effect on the date on which it is approved by the Authority, or such later date as may be specified by the Authority.
 
@@ -1160,7 +1173,7 @@ administer and manage all national parks in such a manner as to secure to the pu
 (2) Before granting any concession over a park, the Minister shall satisfy himself or herself that a concession—
 
 - (a) can be granted without permanently affecting the rights of the public in respect of the park; and
-- (b) is not inconsistent with [section 4](#DLM37796) of this Act.
+- (b) is not inconsistent with [section 4](#DLM37796).
 
 (3) The Minister may impose a reasonable charge for the use of any facilities (other than a path or track) provided by the Minister in or in respect of any park.
 
@@ -1178,12 +1191,10 @@ may, subject to the relevant conservation management strategy or management plan
 
 (7) This section is subject to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000, in relation to land that is added to a national park as a result of a declaration under [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of that Act.
 
-1952 No 54 s 28(1)(a), (aa), (b), (g), (i), (j); 1968 No 136 s 7
-
 <details><summary>Amendment history</summary>
 
-- Section 49: substituted, on 1 July 1996, by [section 5(1)](../1996/4-national-parks-amendment-act-1996.md#DLM373626) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 49(7): added, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 49: replaced, on 1 July 1996, by [section 5(1)](../1996/4-national-parks-amendment-act-1996.md#DLM373626) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 49(7): inserted, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
 
 </details>
 
@@ -1195,16 +1206,16 @@ may, subject to the relevant conservation management strategy or management plan
 
 - (a) establish, or authorise, or assist in the establishment by any body or person (whether incorporated or not), of camping grounds, huts, hostels, accommodation houses, hotels, and other buildings, or facilities in any park:
 - (b) *\[Repealed\]*
-- (c) erect or authorise the erection of accommodation for the use of rangers or officers of any Department of State or other persons engaged in the administration, control, or management of the park or the protection of forests in or adjacent to the park:
+- (c) erect or authorise the erection of accommodation for the use of rangers or officers of any department of State or other persons engaged in the administration, control, or management of the park or the protection of forests in or adjacent to the park:
 - (d) grant concessions over or in respect of land within the park as sites for dwellings for persons or bodies (whether incorporated or not) carrying on any activity within the park.
 
-(2) In the exercise of the powers conferred by subsection (1) of this section, the Minister may permit the use of stone, gravel, or similar substances found in the park.
+(2) In the exercise of the powers conferred by subsection (1), the Minister may permit the use of stone, gravel, or similar substances found in the park.
 
 (3) *\[Repealed\]*
 
-(4) Notwithstanding subsection (1) of this section, the Minister may grant a lease or licence of any hotel, accommodation house, or facility that was established in any park before the commencement of this subsection, whether or not the grant of any such lease or licence is authorised by either of those subsections.
+(4) Notwithstanding subsection (1), the Minister may grant a lease or licence of any hotel, accommodation house, or facility that was established in any park before the commencement of this subsection, whether or not the grant of any such lease or licence is authorised by either of those subsections.
 
-(5) While a lease or licence granted under subsection (4) of this section is in force, the following provisions shall apply:
+(5) While a lease or licence granted under subsection (4) is in force, the following provisions shall apply:
 
 - (a) the person or body carrying out any review of the management plan for the park shall have regard to the provisions of that lease or licence:
 - (b) before granting a new lease or licence in place of that lease or licence, or a renewal of that lease or licence, the Minister shall have regard to the provisions of the management plan (if any) that is for the time being in force for the park.
@@ -1215,12 +1226,12 @@ may, subject to the relevant conservation management strategy or management plan
 
 - Section 50(1)(a): amended, on 10 April 1990, by [section 121(1)(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209412) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 50(1)(b): repealed, on 1 July 1996, by [section 6(1)(a)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(1)(d): substituted, on 1 July 1996, by [section 6(2)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(1)(d): replaced, on 1 July 1996, by [section 6(2)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 50(2): amended, on 1 July 1996, by [section 6(1)(b)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 50(3): repealed, on 1 July 1996, by [section 6(1)(c)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(4): added, on 10 April 1990, by [section 121(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 50(4): inserted, on 10 April 1990, by [section 121(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 50(4): amended, on 1 July 1996, by [section 6(1)(d)](../1996/4-national-parks-amendment-act-1996.md#DLM373628) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(5): added, on 10 April 1990, by [section 121(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 50(5): inserted, on 10 April 1990, by [section 121(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1230,13 +1241,11 @@ may, subject to the relevant conservation management strategy or management plan
 
 (1) This section applies to farming land and grazing land that, in the public interest, should continue to be farmed or grazed.
 
-(2) The Minister may, in accordance with the management plan for the park, grant concessions under [section 49](#DLM38217) of this Act over any part of the park that is land to which this section applies.
-
-1952 No 54 s 31
+(2) The Minister may, in accordance with the management plan for the park, grant concessions under [section 49](#DLM38217) over any part of the park that is land to which this section applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 51: substituted, on 1 July 1996, by [section 7](../1996/4-national-parks-amendment-act-1996.md#DLM373629) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 51: replaced, on 1 July 1996, by [section 7](../1996/4-national-parks-amendment-act-1996.md#DLM373629) of the National Parks Amendment Act 1996 (1996 No 4).
 
 </details>
 
@@ -1321,23 +1330,23 @@ may, subject to the relevant conservation management strategy or management plan
 - (e) prescribing conditions for the use of camping sites, or picnic places in any park, and fixing charges for the use of any such camping sites, or picnic places:
 - (f) prohibiting or regulating the use or parking of vehicles or the use or mooring of boats in any park:
 - (g) setting apart and prescribing conditions and fixing charges for the use of parking areas within any park, and providing for the removal from any such area of any motor vehicle parked there in breach of any such condition:
-- (h) prohibiting or regulating the use of any internal combustion engine in any park, whether or not that engine is the means of propulsion of any vehicle, boat, machinery, or appliance.
+- (h) prohibiting or regulating the use of any internal combustion engine in any park, whether or not that engine is the means of propulsion of any vehicle, boat, machinery, or appliance:
 - (i) prescribing conditions on which persons may be permitted to enter or remain in any wilderness area within any park:
 - (j) prescribing the safety devices to be fitted to any machinery or device operated in any park under the authority of any agreement, lease, or licence made or granted by the Minister, and regulating the operation and maintenance of such machinery or devices:
 - (k) prohibiting the hovering over or landing of any aircraft on any part of a park:
 - (l) prescribing conditions upon which operators and pilots in command of aircraft may land and take off or set down, pick up, or recover within any park any person, livestock, carcass, or article of any description:
-- (m) prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j) of this subsection:
-- (n) prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l) of this subsection.
+- (m) prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
+- (n) prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l).
 
-(2) Bylaws may be made under subsection (1) of this section in respect of parks generally, or in respect of any one or more of those parks.
+(2) Bylaws may be made under subsection (1) in respect of parks generally, or in respect of any 1 or more of those parks.
 
 (3) The publication in the *Gazette* of any bylaws purporting to have been made under this section shall be conclusive evidence that the bylaws have been made under this section.
 
-1952 No 54 ss 38-40; 1970 No 92 s 2; 1973 No 80 s 3; 1977 No 82 s 6(1)
+1952 No 54 ss 38–40; 1970 No 92 s 2; 1973 No 80 s 3; 1977 No 82 s 6(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 56(1)(d): substituted, on 10 April 1990, by [section 124](../1990/31-conservation-law-reform-act-1990.md#DLM209418) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 56(1)(d): replaced, on 10 April 1990, by [section 124](../1990/31-conservation-law-reform-act-1990.md#DLM209418) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1367,9 +1376,9 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 
 #### 56B Dog control permits
 
-(1) Subject to [section 56C](#DLM38254) of this Act, the Director-General may from time to time issue in respect of any dog a dog control permit allowing the owner or any other person in charge of that dog to take that dog into any national park or part of a national park specified in the permit.
+(1) Subject to [section 56C](#DLM38254), the Director-General may from time to time issue in respect of any dog a dog control permit allowing the owner or any other person in charge of that dog to take that dog into any national park or part of a national park specified in the permit.
 
-(2) Without limiting the generality of subsection (1) of this section, it is hereby declared that the Director-General may refuse to issue a dog control permit if the permit is sought—
+(2) Without limiting the generality of subsection (1), it is hereby declared that the Director-General may refuse to issue a dog control permit if the permit is sought—
 
 - (a) in relation to a dog that is classified as a dangerous dog under [section 31](../1996/13-dog-control-act-1996.md#DLM374887) of the Dog Control Act 1996 or is not registered under that Act; or
 - (b) by a person who is—
@@ -1379,12 +1388,12 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
   - (iv) a person who has been convicted of an offence against [section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092) or [section 26ZZQ](../1987/65-conservation-act-1987.md#DLM106094) of the Conservation Act 1987 or [section 56I](#DLM38266) of this Act; or
   - (v) a person who has been convicted of an offence against the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), or the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) or any regulations made under any of those Acts.
 
-(3) Every dog control permit issued under subsection (1) of this section shall be subject to—
+(3) Every dog control permit issued under subsection (1) shall be subject to—
 
 - (a) the condition that the holder carry the permit on his or her person whenever the holder is in a national park and is accompanied by the dog; and
 - (b) such other conditions as the Director-General thinks fit to impose.
 
-(4) Every dog control permit issued under subsection (1) of this section shall state the activity and purpose for which it is issued.
+(4) Every dog control permit issued under subsection (1) shall state the activity and purpose for which it is issued.
 
 <details><summary>Amendment history</summary>
 
@@ -1396,7 +1405,7 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 
 #### 56C Requirements in relation to dog control permits
 
-(1) The Director-General, in exercising his or her powers under subsection (1) or subsection (3)(b) of [section 56B](#DLM38252) of this Act, shall have regard to—
+(1) The Director-General, in exercising his or her powers under subsection (1) or subsection (3)(b) of [section 56B](#DLM38252), shall have regard to—
 
 - (a) any actual or potential risk to protected wildlife vulnerable to dogs that is on or in the vicinity of the national park or the part of the national park in respect of which the permit is sought:
 - (b) the purposes for which national parks are held:
@@ -1408,7 +1417,7 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 
   that may or will occur in the national park or in relation to the use of the national park.
 
-(2) The Director-General shall not issue a dog control permit under [section 56B(1)](#DLM38252) of this Act unless he or she is satisfied—
+(2) The Director-General shall not issue a dog control permit under [section 56B(1)](#DLM38252) unless he or she is satisfied—
 
 - (a) that a dog is essential for the proposed activity; and
 - (b) that the proposed activity—
@@ -1425,7 +1434,7 @@ Except as provided in this Act or in any bylaws made under this Act, no person, 
 
 #### 56D Power to amend or revoke dog control permit
 
-The Director-General may amend or revoke a dog control permit issued under [section 56B(1)](#DLM38252) of this Act.
+The Director-General may amend or revoke a dog control permit issued under [section 56B(1)](#DLM38252).
 
 <details><summary>Amendment history</summary>
 
@@ -1465,12 +1474,12 @@ may, in the course of his or her official duties or in the course of his or her 
 (1) Any ranger who finds a dog in a national park may, unless that dog is in the national park in accordance with—
 
 - (a) a bylaw made under this Act; or
-- (b) a dog control permit issued under [section 56B](#DLM38252) of this Act; or
-- (c) [section 56E](#DLM38258) of this Act,—
+- (b) a dog control permit issued under [section 56B](#DLM38252); or
+- (c) [section 56E](#DLM38258),—
 
 seize that dog.
 
-(2) Where a dog is in a national park by virtue of a permit issued under [section 56B](#DLM38252) of this Act, any ranger may seize that dog if—
+(2) Where a dog is in a national park by virtue of a permit issued under [section 56B](#DLM38252), any ranger may seize that dog if—
 
 - (a) the dog is not in the immediate vicinity of the holder of the permit and the ranger has good cause to suspect that there is a significant risk—
   - (i) of injury to any person or any protected wildlife; or
@@ -1490,7 +1499,7 @@ seize that dog.
 
 that ranger or other person may seize that dog.
 
-(4) Where a ranger has, under any provision of subsections (1) to (3) of this section, power to seize a dog but is of the opinion that it is impracticable to do so, that ranger may, without any further inquiry, destroy that dog.
+(4) Where a ranger has, under any provision of subsections (1) to (3), power to seize a dog but is of the opinion that it is impracticable to do so, that ranger may, without any further inquiry, destroy that dog.
 
 <details><summary>Amendment history</summary>
 
@@ -1502,13 +1511,13 @@ that ranger or other person may seize that dog.
 
 #### 56G Disposal of seized dogs
 
-(1) Where a ranger or any other person seizes a dog under any provision of [section 56F](#DLM38260) of this Act, that ranger or other person may—
+(1) Where a ranger or any other person seizes a dog under any provision of [section 56F](#DLM38260), that ranger or other person may—
 
 - (a) cause that dog to be returned to its owner; or
 - (b) hold the dog in a kennel under the Department's custody; or
 - (c) place the dog in the custody of a territorial authority to be impounded under [section 69](../1996/13-dog-control-act-1996.md#DLM375442) of the Dog Control Act 1996.
 
-(2) Where a dog is held by the Department under subsection (1)(b) of this section, the following provisions shall apply:
+(2) Where a dog is held by the Department under subsection (1)(b), the following provisions shall apply:
 
 - (a) the Director-General may, in his or her discretion, return the dog to its owner subject to payment by the owner of any charges incurred, unless the Director-General, in his or her discretion, decides to waive or reduce the charges:
 - (b) the Director-General or an employee of the Department shall, as soon as practicable after the dog has been seized,—
@@ -1517,9 +1526,9 @@ that ranger or other person may seize that dog.
 - (c) where the owner of the dog is not known and cannot be identified, the Director-General may, after the expiry of 7 days after the date of the seizure of the dog, sell, destroy, or otherwise dispose of the dog in such manner as the Director-General thinks fit:
 - (d) the sale, destruction, or other disposal of a dog under these provisions shall not relieve any former owner of the dog of the liability to pay any fees incurred in respect of the dog's seizure, sustenance, and holding.
 
-(3) Where a dog that is not registered under the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) but ought to be so registered is held by the Department under subsection (1)(b) of this section, no offence is committed against [section 42](../1996/13-dog-control-act-1996.md#DLM375173) of that Act by the person holding or disposing of the dog under subsection (1)(b) of this section.
+(3) Where a dog that is not registered under the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) but ought to be so registered is held by the Department under subsection (1)(b) of this section, no offence is committed against [section 42](../1996/13-dog-control-act-1996.md#DLM375173) of that Act by the person holding or disposing of the dog under subsection (1)(b).
 
-(4) Except as provided in subsection (1)(c) of this section, nothing in [section 69](../1996/13-dog-control-act-1996.md#DLM375442) of the Dog Control Act 1996 affects or limits the provisions of this section.
+(4) Except as provided in subsection (1)(c), nothing in [section 69](../1996/13-dog-control-act-1996.md#DLM375442) of the Dog Control Act 1996 affects or limits the provisions of this section.
 
 <details><summary>Amendment history</summary>
 
@@ -1531,7 +1540,7 @@ that ranger or other person may seize that dog.
 
 #### 56H Recovery of costs relating to dogs
 
-(1) The reasonable costs of the seizure, holding, maintaining, or destruction of a dog under this Part of this Act shall constitute a debt due to the Crown by the owner of the dog and, subject to subsection (2) of this section, shall be recoverable by the Director-General from the owner of the dog.
+(1) The reasonable costs of the seizure, holding, maintaining, or destruction of a dog under this Part shall constitute a debt due to the Crown by the owner of the dog and, subject to subsection (2), shall be recoverable by the Director-General from the owner of the dog.
 
 (2) The Director-General may, in the Director-General's absolute discretion, refund or waive payment of all or any part of any sum paid or required to be paid pursuant to this section.
 
@@ -1547,11 +1556,11 @@ that ranger or other person may seize that dog.
 
 (1) Every person commits an offence against this Act and is liable on summary conviction to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000 or to both who,—
 
-- (a) being the owner of a dog or a person in charge of a dog, allows that dog, in contravention of [section 56A](#DLM38250) of this Act, to be in a national park; or
+- (a) being the owner of a dog or a person in charge of a dog, allows that dog, in contravention of [section 56A](#DLM38250), to be in a national park; or
 - (b) being a person who is authorised, by or under this Act, to take a dog into a national park, fails to keep under proper control a dog that he or she has taken into a national park; or
 - (c) being the owner or a person in charge of a dog, fails to comply with any condition of a dog control permit.
 
-(2) Without limiting the generality of subsection (1)(b) of this section, a dog shall, for the purposes of this Act, be deemed not to be under proper control if it is found at large in a national park.
+(2) Without limiting the generality of subsection (1)(b), a dog shall, for the purposes of this Act, be deemed not to be under proper control if it is found at large in a national park.
 
 <details><summary>Amendment history</summary>
 
@@ -1565,13 +1574,13 @@ that ranger or other person may seize that dog.
 
 (1) Any ranger may, for the purposes of dog control in any national park request any person who is in that national park and who appears to be in charge of any dog to state his or her own name, address, and date of birth, and, where that person claims not to be the owner of the dog, to state the name and address of the owner of the dog.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1) of this section, or wilfully states a false name or address or date of birth in response to such a request.
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who, without reasonable excuse, fails or refuses to comply with any lawful request under subsection (1), or wilfully states a false name or address or date of birth in response to such a request.
 
 (3) Any ranger who is a constable and who—
 
-- (a) has good cause to suspect that an offence against subsection (2) of this section has been committed by any person; and
+- (a) has good cause to suspect that an offence against subsection (2) has been committed by any person; and
 - (b) has warned that person of the provisions of this subsection; and
-- (c) has good cause to suspect that a further offence against subsection (2) of this section has been committed by that person subsequent to the warning,—
+- (c) has good cause to suspect that a further offence against subsection (2) has been committed by that person subsequent to the warning,—
 
 may arrest that person without a warrant.
 
@@ -1585,13 +1594,13 @@ may arrest that person without a warrant.
 
 #### 56K Evidence in proceedings
 
-(1) Subject to subsections (3) and (4) of this section, in any proceedings in respect of an offence against any provision of this Part of this Act, a certificate purporting to be signed by the Director-General or any officer authorised by the Director-General for that purpose to the effect that, on a date specified in the certificate, the defendant or other named person was not the holder of a dog control permit shall, in the absence of proof to the contrary, be sufficient evidence of the matter stated in the certificate.
+(1) Subject to subsections (3) and (4), in any proceedings in respect of an offence against any provision of this Part, a certificate purporting to be signed by the Director-General or any officer authorised by the Director-General for that purpose to the effect that, on a date specified in the certificate, the defendant or other named person was not the holder of a dog control permit shall, in the absence of proof to the contrary, be sufficient evidence of the matter stated in the certificate.
 
-(2) A copy of any licence or document granted or issued under this Act which is certified correct by the Director-General, or any officer of the Department duly authorised by the Director-General in that behalf, shall, in any proceedings for an offence against this Part of this Act, be sufficient, in the absence of proof of the contrary, to prove that licence or other document.
+(2) A copy of any licence or document granted or issued under this Act which is certified correct by the Director-General, or any officer of the Department duly authorised by the Director-General in that behalf, shall, in any proceedings for an offence against this Part, be sufficient, in the absence of proof of the contrary, to prove that licence or other document.
 
-(3) The production of any certificate or copy of any document for the purpose of this section purporting to be signed by any person authorised under this section to sign it shall, in any proceedings for an offence against this Part of this Act, be prima facie evidence of the certificate or copy without proof of the signature of the person appearing to have signed it.
+(3) The production of any certificate or copy of any document for the purpose of this section purporting to be signed by any person authorised under this section to sign it shall, in any proceedings for an offence against this Part, be prima facie evidence of the certificate or copy without proof of the signature of the person appearing to have signed it.
 
-(4) The production of any certificate or copy of any document signed by the Director-General and certifying that the land upon which any offence is alleged to have taken place was included within a national park shall, in any proceedings for an offence against this Part of this Act, be sufficient evidence that the land was within a national park.
+(4) The production of any certificate or copy of any document signed by the Director-General and certifying that the land upon which any offence is alleged to have taken place was included within a national park shall, in any proceedings for an offence against this Part, be sufficient evidence that the land was within a national park.
 
 <details><summary>Amendment history</summary>
 
@@ -1603,7 +1612,7 @@ may arrest that person without a warrant.
 
 #### 56L Strict liability
 
-(1) In any prosecution for any offence against any provision of [section 56I](#DLM38266) of this Act, it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
+(1) In any prosecution for any offence against any provision of [section 56I](#DLM38266), it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
 
 (2) It shall be a defence in any such prosecution if the defendant proves—
 
@@ -1626,12 +1635,13 @@ may arrest that person without a warrant.
 
 #### 57 Application of revenue from national parks
 
-(1) All money received by way of rent, penalties, fee, fines, royalties, donations, subsidies, or otherwise under this Act shall be paid in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) into the Crown Bank Account, the Department's Departmental Bank Account, or a Trust Bank Account and applied, as directed by the Minister, in purchasing, taking on lease, managing, administering, maintaining, protecting, improving, or developing national parks, conducting research into matters related to national parks, or for educational purposes associated with national parks, or otherwise in carrying out the objects of this Act.
+(1) All money received by way of rent, penalties, fee, fines, royalties, donations, subsidies, or otherwise under this Act shall be paid in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) into a Crown Bank Account, the Department's Departmental Bank Account, or a Trust Bank Account and applied, as directed by the Minister, in purchasing, taking on lease, managing, administering, maintaining, protecting, improving, or developing national parks, conducting research into matters related to national parks, or for educational purposes associated with national parks, or otherwise in carrying out the objects of this Act.
 
-(2) Notwithstanding subsection (1) of this section, where any money has been received under this Act by way of gift or bequest and the person who gave or bequeathed the money has directed that the money shall be used for any particular purpose or purposes or in any particular park or parks, that money shall be applied only in accordance with those directions.
+(2) Notwithstanding subsection (1), where any money has been received under this Act by way of gift or bequest and the person who gave or bequeathed the money has directed that the money shall be used for any particular purpose or purposes or in any particular park or parks, that money shall be applied only in accordance with those directions.
 
 <details><summary>Amendment history</summary>
 
+- Section 57(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 57(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -1640,22 +1650,23 @@ may arrest that person without a warrant.
 
 #### 58 Application of proceeds where land excluded from national park
 
-(1) Where any land is excluded from any park and the land is subsequently alienated by the Crown the proceeds of the alienation shall be paid into the Crown Bank Account, and the following provisions shall apply:
+(1) Where any land is excluded from any park and the land is subsequently alienated by the Crown the proceeds of the alienation shall be paid into a Crown Bank Account, and the following provisions shall apply:
 
-- (a) except in a case to which paragraph (b) of this subsection applies, an amount equal to the proceeds of the sale may, if the Minister so directs, be paid out of public money, and applied in accordance with [section 57](#DLM38275) of this Act:
-- (b) where the land is sold on deferred-payment licence or is granted on Crown lease, there may, if the Minister so directs, be paid out of public money, and applied in accordance with [section 57](#DLM38275) of this Act—
+- (a) except in a case to which paragraph (b) applies, an amount equal to the proceeds of the sale may, if the Minister so directs, be paid out of public money, and applied in accordance with [section 57](#DLM38275):
+- (b) where the land is sold on deferred-payment licence or is granted on Crown lease, there may, if the Minister so directs, be paid out of public money, and applied in accordance with [section 57](#DLM38275)—
   - (i) an amount equal to the purchase price payable under the deferred-payment licence, or, as the case may be, the rental value of the lease; or
   - (ii) an amount equal to the instalments (including interest) paid under the deferred-payment licence, or, as the case may be, the rent paid under the lease.
 
-(2) Where, before the commencement of this Act, any land was excluded from a national park, then, notwithstanding anything in any other Act, subsection (1) of this section shall apply with respect to the proceeds of any alienation of the land received after the commencement of this Act as if the land had been excluded from the national park under [section 11](#DLM37915) of this Act.
+(2) Where, before the commencement of this Act, any land was excluded from a national park, then, notwithstanding anything in any other Act, subsection (1) shall apply with respect to the proceeds of any alienation of the land received after the commencement of this Act as if the land had been excluded from the national park under [section 11](#DLM37915).
 
 1977 No 66 s [82](../1977/66-reserves-act-1977.md#DLM444936)
 
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
-- Section 58(1)(a): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
-- Section 58(1)(b): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
+- Section 58(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 58(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 58(1)(a): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 58(1)(b): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1688,7 +1699,7 @@ Any local authority may from time to time make contributions out of its general 
 - (i) erects any building, sign, hoarding, or apparatus in any park; or
 - (j) conducts in any park any activity for which a concession is required under this Act; or
 - (k) in any way interferes with or damages the natural or historic features of any park; or
-- (l) contravenes or fails to comply with section 51A of this Act.
+- (l) contravenes or fails to comply with [section 51A](#DLM3102304).
 
 (2) Every person commits an offence against this Act who—
 
@@ -1697,7 +1708,7 @@ Any local authority may from time to time make contributions out of its general 
 - (c) without a concession or other right or authority, does or causes to be done any act, matter, or thing for which a concession or other right or authority is required by this Act; or
 - (d) unlawfully alters, obliterates, defaces, pulls up, removes, interferes with, or destroys any boundary marks, or any stamp, mark, sign, poster, intentions book, concession, or other right or authority issued by the Minister or the Department.
 
-(3) Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of any item specified in paragraph (d) or paragraph (h) of subsection (1) of this section knowing it to have been removed unlawfully from any park.
+(3) Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of any item specified in paragraph (d) or paragraph (h) of subsection (1) knowing it to have been removed unlawfully from any park.
 
 (4) Every person commits an offence against this Act who, without being authorised by the Minister (the proof of which shall be on the person charged),—
 
@@ -1705,21 +1716,22 @@ Any local authority may from time to time make contributions out of its general 
 - (b) discharges any firearm in a park; or
 - (c) from outside a park, shoots at any animal or any other object or thing inside the park with any firearm.
 
-(5) Where any person is found discharging a firearm in contravention of subsection (4) of this section, [section 61(6)](#DLM38288) of this Act shall apply in respect of that firearm in all respects as if it were illegally in the possession of that person in the park.
+(5) Where any person is found discharging a firearm in contravention of subsection (4), [section 61(6)](#DLM38288) shall apply in respect of that firearm in all respects as if it were illegally in the possession of that person in the park.
 
 (6) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, be liable to pay the cost of repairing or restoring any damage done to the park, or to any plant or property growing or being in the park in the course of committing such an offence.
 
-(7) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6) of this section, be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
+(7) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6), be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
 
-(8) For the purposes of subsections (6) and (7) of this section, the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
+(8) For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
 
 1952 No 54 s 54; 1955 No 75 s 2; 1968 No 136 s 5(2)(d); 1974 No 69 s 10; 1977 No 82 ss 7(1), (3), 8(1), 9
 
 <details><summary>Amendment history</summary>
 
 - Section 60(1)(d): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 60(1)(j): substituted, on 1 July 1996, by [section 10(1)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(1)(j): replaced, on 1 July 1996, by [section 10(1)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(1)(l): inserted, on 1 July 1996, by [section 10(2)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 60(2)(c): amended, on 1 July 1996, by [section 10(3)(a)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(2)(d): amended, on 1 July 1996, by [section 10(3)(b)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
 
@@ -1751,15 +1763,15 @@ Any local authority may from time to time make contributions out of its general 
 
 (5) All buildings, signs, hoardings, fences, or apparatus erected in any park without the written consent of the Minister shall be forfeited to the Crown.
 
-(6) Any chainsaw, firearm, trap, net, or other like item found in the unlawful possession of any person in any park, and any item found in the possession of any person in any park and used in committing an offence in the park, may be seized by any ranger, and shall be retained by the Director-General and dealt with under subsection (7) or subsection (8) of this section.
+(6) Any chainsaw, firearm, trap, net, or other like item found in the unlawful possession of any person in any park, and any item found in the possession of any person in any park and used in committing an offence in the park, may be seized by any ranger, and shall be retained by the Director-General and dealt with under subsection (7) or subsection (8).
 
 (7) Where proceedings are not taken against the person from whom the item was seized within 6 months of the seizure of the item, it shall be returned to him at the expiration of that period.
 
-(8) Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, it shall, when the proceedings are completed, be returned to that person, unless the Court, if it enters a conviction, directs that the item shall be forfeited to the Crown.
+(8) Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, it shall, when the proceedings are completed, be returned to that person, unless the court, if it enters a conviction, directs that the item shall be forfeited to the Crown.
 
 (9) Every item that is forfeited to the Crown under this section shall be returned to the park or sold or otherwise disposed of in such manner as the Minister directs.
 
-(10) The proceeds of the sale or disposal of anything sold or otherwise disposed of under this section shall be dealt with under [section 57](#DLM38275) of this Act as if it were money received under this Act.
+(10) The proceeds of the sale or disposal of anything sold or otherwise disposed of under this section shall be dealt with under [section 57](#DLM38275) as if it were money received under this Act.
 
 1952 No 54 s 54(8)
 
@@ -1790,24 +1802,25 @@ Any local authority may from time to time make contributions out of its general 
 
 calling on the owner or reputed owner to remove the animal from the park or from any other place to which it may have been transferred, and giving warning that, if the animal is not removed within 14 days after the date of the first notice, it may be destroyed, sold, or otherwise disposed of.
 
-(4) If any animal referred to in subsection (3) of this section is not so removed within the period mentioned in the notice, the Minister may cause it to be destroyed, sold, or otherwise disposed of.
+(4) If any animal referred to in subsection (3) is not so removed within the period mentioned in the notice, the Minister may cause it to be destroyed, sold, or otherwise disposed of.
 
-(5) Any person convicted of an offence against [section 60(1)(a)](#DLM38282) of this Act shall, in addition to any penalty for which he may be liable in respect of the offence, be liable to pay—
+(5) Any person convicted of an offence against [section 60(1)(a)](#DLM38282) shall, in addition to any penalty for which he may be liable in respect of the offence, be liable to pay—
 
-- (a) any costs incurred by the Minister in giving or issuing any notice under subsection (3) of this section; and
+- (a) any costs incurred by the Minister in giving or issuing any notice under subsection (3); and
 - (b) the expenses of mustering, keeping, destroying, selling, or otherwise disposing of the animal in accordance with this section; and
 - (c) the cost of repairing or restoring any damage done to the park by the animal.
 
-(6) The costs and expenses referred to in subsection (5) of this section shall be assessed by a District Court Judge and shall be recoverable summarily in like manner as a fine.
+(6) The costs and expenses referred to in subsection (5) shall be assessed by a District Court Judge and shall be recoverable summarily in like manner as a fine.
 
-(7) All money received by the Minister under this section shall be paid into the Public Account to the credit of the Trust Account and dealt with in accordance with [section 57](#DLM38275) of this Act.
+(7) All money received by the Minister under this section shall be paid into a Crown Bank Account and dealt with in accordance with [section 57](#DLM38275).
 
 (8) Nothing in this section applies to wild animals (as defined in [section 2](../1977/111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977).
 
-1952 No 54 s 54(5)-(7); 1977 No 82 s 9(2)(d)
+1952 No 54 s 54(5)–(7); 1977 No 82 s 9(2)(d)
 
 <details><summary>Amendment history</summary>
 
+- Section 62(7): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 62(8): inserted, on 25 November 1994, by section 6 of the National Parks Amendment Act 1994 (1994 No 112).
 
 </details>
@@ -1860,17 +1873,17 @@ Every person commits an offence against this Act who—
 
 (1) Any authorised officer who has good cause to suspect that an offence against this Act or any bylaws made under this Act has been committed on or from or in respect of any boat or by any person on any boat, may, while that boat is within the territorial sea of New Zealand, and if he has reasonable cause to believe that evidence relating to the offence is on that boat,—
 
-- (a) at any time that is reasonable in the circumstances, stop, board, and search the boat; and
-- (b) inspect, seize, and detain any specimens of plants or animals, rock, mineral, soil, or protected New Zealand objects on board that he has good cause to believe have been taken from a park; and
+- (a) at any time that is reasonable in the circumstances, stop, Board, and search the boat; and
+- (b) inspect, seize, and detain any specimens of plants or animals, rock, mineral, soil, or protected New Zealand objects on Board that he has good cause to believe have been taken from a park; and
 - (c) arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
 
-(2) Any authorised officer may exercise the powers conferred on him by subsection (1) of this section with the aid of such assistants as he considers to be necessary for the purpose.
+(2) Any authorised officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
 
-(3) When exercising any power conferred by subsection (1) of this section, an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+(3) When exercising any power conferred by subsection (1), an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
 
 (4) Every person commits an offence against this Act who in any way prevents or attempts to prevent any authorised officer or any assistant of any authorised officer from exercising any power conferred by this section.
 
-(5) [Section 61](#DLM38288) of this Act shall apply with respect to anything seized under subsection (1)(b) of this section as if it had been seized under that section.
+(5) [Section 61](#DLM38288) shall apply with respect to anything seized under subsection (1)(b) as if it had been seized under that section.
 
 (6) In this section the term **authorised officer** means—
 
@@ -1886,7 +1899,7 @@ Every person commits an offence against this Act who—
 
 - Section 66(1)(a): amended, on 10 April 1990, by [section 126(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209420) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 66(1)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 66(3): substituted, on 10 April 1990, by [section 126(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209420) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 66(3): replaced, on 10 April 1990, by [section 126(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209420) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -1896,7 +1909,7 @@ Every person commits an offence against this Act who—
 
 (1) All offences against this Act or any bylaws under this Act shall be punishable on summary conviction on the information of the Director-General, or some person appointed by him or by the Minister.
 
-(2) Any appointment under subsection (1) of this section may be for the purpose of laying an information in respect of a particular offence, or may be a general appointment to lay informations in respect of offences.
+(2) Any appointment under subsection (1) may be for the purpose of laying an information in respect of a particular offence, or may be a general appointment to lay informations in respect of offences.
 
 (3) Any officer of the Department, although not the informant, may appear and conduct the prosecution in any proceedings for offences against this Act or any bylaws made under this Act.
 
@@ -1914,7 +1927,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 #### 69 Presumptions relating to offences
 
-(1) If, in the vicinity of a park, any person is found in possession of any plant, stone, mineral, egg, nest, animal, taonga tuturu, or relic, or any part of any such thing, and, upon being required by any ranger fails or refuses to give a satisfactory account of the manner in which he became possessed of the same, it shall be evidence that he has removed it from the park.
+(1) If, in the vicinity of a park, any person is found in possession of any plant, stone, mineral, egg, nest, animal, taonga tūturu, or relic, or any part of any such thing, and, upon being required by any ranger fails or refuses to give a satisfactory account of the manner in which he became possessed of the same, it shall be evidence that he has removed it from the park.
 
 (2) In any proceedings for an offence under this Act or any bylaws made under this Act, it shall be presumed in the absence of proof to the contrary, that all maps, plans, and copies of maps or plans appearing to be certified as true under the hand of a Chief Surveyor are so certified without production of the original records and without the personal attendance of those officers or proof of their signatures.
 
@@ -1947,7 +1960,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 (3) Where any vehicle is so removed, the owner or other person in charge of the vehicle shall be liable to the Crown for the cost of removing the vehicle and for the charges that, under bylaws made under this Act, would be payable for the use of that parking space if the vehicle had been parked there by the owner or other person in charge.
 
-(4) Unless, within 2 months after the date on which a vehicle is removed under subsection (1) or subsection (2) of this section, the owner or some other person removes the vehicle from the park or other place where it is stored and pays to the Minister on behalf of the Crown the cost of removing and storing it under subsection (1) of this section or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, then,—
+(4) Unless, within 2 months after the date on which a vehicle is removed under subsection (1) or subsection (2), the owner or some other person removes the vehicle from the park or other place where it is stored and pays to the Minister on behalf of the Crown the cost of removing and storing it under subsection (1) or, as the case may be, the cost of removing it under subsection (2) and the parking charges payable under that subsection, then,—
 
 - (a) if the vehicle—
   - (i) is not a motor vehicle; or
@@ -1959,27 +1972,31 @@ Every person who commits an offence against this Act for which no penalty is pre
   - (i) the vehicle is a motor vehicle; and
   - (ii) a licence to use the vehicle for the current licensing year is affixed to it,—
 
-  the Minister may give not less than 14 days' notice to the last registered owner of the vehicle of his intention to sell or destroy the vehicle.
+  the Minister may give not less than 14 days' notice to the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle of his intention to sell or destroy the vehicle.
 
-(5) Any notice under subsection (4)(b) of this section may be given by personal delivery to the last registered owner, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
+(5) Any notice under subsection (4)(b) may be given by personal delivery to the person in question, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
 
-(6) Unless, before the expiry of the notice given under subsection (4) of this section, the owner of the vehicle—
+(6) Unless, before the expiry of the notice given under subsection (4), the owner of the vehicle—
 
-- (a) pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1) of this section, or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
+- (a) pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1), or, as the case may be, the cost of removing it under subsection (2) and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
 - (b) removes the vehicle from the park or other place to which it was removed,—
 
 the Minister may, at any time after the expiry of the notice, sell the vehicle to any person who shall thereupon become the lawful owner of the vehicle, or the Minister may cause the vehicle to be destroyed.
 
-(7) The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into the Public Account to the credit of the Trust Account and applied under [section 57](#DLM38275) of this Act as if it were money received under this Act.
+(7) The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into  a Crown Bank Account and applied under [section 57](#DLM38275) as if it were money received under this Act.
 
 (8) For the purposes of this section, and without limiting the meaning of the term **abandoned**, a boat or vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister.
 
-(9) In this section expressions defined in the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) have, in relation to any motor vehicle, the meanings so defined.
+(9) In this section expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) have, in relation to any motor vehicle, the meanings so defined.
 
 1952 No 54 s 57A; 1974 No 69 s 11
 
 <details><summary>Amendment history</summary>
 
+- Section 71(4)(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 71(5): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 71(7): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 71(9): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(9): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
@@ -1990,40 +2007,48 @@ the Minister may, at any time after the expiry of the notice, sell the vehicle t
 
 <a id="DLM38516"></a>
 
-#### 72 Former Authority and Boards to cease to exist
+#### 72 Former Authority and boards to cease to exist
 
 (1) The National Parks Authority established under section 4 of the National Parks Act 1952 and every National Park Board established under sections 16 to 18 of that Act and existing immediately before the commencement of this Act, shall cease to exist on the commencement of this Act.
 
 (2) The members of the National Parks Authority appointed by or under section 4 of the National Parks Act 1952 and the members of every National Park Board appointed by or under sections 16 to 18A of that Act, holding office immediately before the commencement of this Act, shall go out of office on the commencement of this Act.
 
-(3) Every reference in any enactment passed before the commencement of this Act, other than an enactment specified in [Schedule 1](#DLM38527) to this Act, to the National Parks Authority or any National Park Board shall be read as a reference to the Minister of Lands.
+(3) Every reference in any enactment passed before the commencement of this Act, other than an enactment specified in [Schedule 1](#DLM38527), to the National Parks Authority or any National Park Board shall be read as a reference to the Minister of Lands.
 
 <a id="DLM38517"></a>
 
-#### 73 Assets, liabilities, and rights of former Authority and Boards transferred to Crown
+#### 73 Assets, liabilities, and rights of former Authority and boards transferred to Crown
 
 (1) On the commencement of this Act,—
 
-- (a) all real and personal property belonging to the Authority established under section 4 of the National Parks Act 1952, or any Board established under sections 16 to 18 of that Act (in this section referred to as **the former Authority** and **any former Board**) shall vest in the Crown subject to all charges and trusts affecting that property:
-- (b) all money payable to the former Authority or any former Board shall become payable to the Crown:
-- (c) all contracts, engagements, and liabilities, and all rights and authorities of any nature whatever of the former Authority or any former Board shall become contracts, engagements, liabilities, rights, and authorities of the Crown:
-- (d) all proceedings pending by or against the former Authority or any former Board may be carried on, completed, and enforced by or against the Crown.
+- (a) all real and personal property belonging to the Authority established under section 4 of the National Parks Act 1952, or any board established under sections 16 to 18 of that Act (in this section referred to as **the former Authority** and **any former board**) shall vest in the Crown subject to all charges and trusts affecting that property:
+- (b) all money payable to the former Authority or any former board shall become payable to the Crown:
+- (c) all contracts, engagements, and liabilities, and all rights and authorities of any nature whatever of the former Authority or any former board shall become contracts, engagements, liabilities, rights, and authorities of the Crown:
+- (d) all proceedings pending by or against the former Authority or any former board may be carried on, completed, and enforced by or against the Crown.
 
-(2) All money vested in the Crown by subsection (1) of this section shall be paid into the Public Account to the credit of the Trust Account and shall be applied in accordance with [section 57](#DLM38275) of this Act as money received under this Act.
+(2) All money vested in the Crown by subsection (1) shall be paid into  a Crown Bank Account and shall be applied in accordance with [section 57](#DLM38275) as money received under this Act.
 
-(3) Subject to subsection (5) of this section, the District Land Registrar, on receiving a written request from the Director-General incorporating a reference to this section, shall, without fee, make such entries in his registers and on any outstanding documents of title and generally do all such things as may be necessary to give effect to the provisions of subsection (1) of this section in respect of land and interests in land specified in the request.
+(3) Subject to subsection (5), the  Registrar, on receiving a written request from the Director-General incorporating a reference to this section, shall, without fee, make such entries in his registers and on any outstanding documents of title and generally do all such things as may be necessary to give effect to the provisions of subsection (1) in respect of land and interests in land specified in the request.
 
-(4) All references to the former Authority or any former Board in any security or other document whatever (not being an enactment) that is subsisting immediately before the date of commencement of this Act, or in any notice or other communication served, given, or sent before, on, or after that date in relation to any such security or other document shall, unless the context otherwise requires, be read as references to the Crown.
+(4) All references to the former Authority or any former board in any security or other document whatever (not being an enactment) that is subsisting immediately before the date of commencement of this Act, or in any notice or other communication served, given, or sent before, on, or after that date in relation to any such security or other document shall, unless the context otherwise requires, be read as references to the Crown.
 
-(5) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged, solely by the provisions of this section, to change any reference to the former Authority or any former Board to a reference to the Crown in his books or registers or in any document in his charge; but the presentation to any such Registrar or other person of any instrument—
+(5) No Registrar of Deeds or  Registrar or any other person charged with the keeping of any books or registers shall be obliged, solely by the provisions of this section, to change any reference to the former Authority or any former board to a reference to the Crown in his books or registers or in any document in his charge; but the presentation to any such Registrar or other person of any instrument—
 
 - (a) executed or purporting to be executed on behalf of the Crown; and
-- (b) relating to any property held immediately before the commencement of this section by the former Authority or any former Board; and
+- (b) relating to any property held immediately before the commencement of this section by the former Authority or any former board; and
 - (c) containing a recital that the property has become vested in the Crown by virtue of the provisions of this section—
 
 shall, in the absence of proof to the contrary, be sufficient evidence that the property is vested in the Crown.
 
-(6) Except as provided in subsections (3) and (5) of this section, nothing in this section shall derogate from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(6) Except as provided in subsections (3) and (5), nothing in this section shall derogate from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 73(3): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 73(5): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+
+</details>
 
 <a id="DLM38518"></a>
 
@@ -2045,21 +2070,29 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 76 Certificates of title in respect of national parks
 
-(1) The District Land Registrar for the Land Registration District in which is situated any land forming part of any national park shall, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of Her Majesty in respect of any such land.
+(1) The  Registrar for the Land Registration District in which is situated any land forming part of any national park shall, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of Her Majesty in respect of any such land.
 
-(2) Subsection (1) of this section shall not oblige any person to register any lease or licence granted under this Act.
+(2) Subsection (1) shall not oblige any person to register any lease or licence granted under this Act.
 
 1952 No 54 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 76(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+
+</details>
 
 <a id="DLM38521"></a>
 
 #### 77 Approval under this Act not to authorise actions in contravention of other Acts
 
-Nothing in any authorisation by the Minister to do any act that would otherwise be unlawful under this Act shall be deemed to authorise any person to do any act in contravention of the [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the Historic Places Act 1980, the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other Act, or any regulation, proclamation, warrant, bylaw, or notification made or issued under any Act.
+Nothing in any authorisation by the Minister to do any act that would otherwise be unlawful under this Act shall be deemed to authorise any person to do any act in contravention of the [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the Historic Places Act 1993, the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other Act, or any regulation, proclamation, warrant, bylaw, or notification made or issued under any Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 77: amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 77: amended, on 1 July 1993, pursuant to [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 
 </details>
 
@@ -2079,223 +2112,342 @@ Nothing in any authorisation by the Minister to do any act that would otherwise 
 
 #### 79 Certain other Acts unaffected
 
-Nothing in this Act shall affect the [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211) or the [Mount Egmont Vesting Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/38-mount-egmont-vesting-act-1978.md).
+Nothing in this Act shall affect the [Manapouri - Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211) or the [Mount Egmont Vesting Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/38-mount-egmont-vesting-act-1978.md).
 
 <a id="DLM38526"></a>
 
 #### 80 Amendments, repeals, and revocations
 
-(1) The enactments specified in [Schedule 1](#DLM38527) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 1](#DLM38527) are hereby amended in the manner indicated in that schedule.
 
-(2) The enactments specified in [Schedule 2](#DLM38537) to this Act are hereby repealed.
+(2) The enactments specified in [Schedule 2](#DLM38537) are hereby repealed.
 
-(3) All bylaws made under section 38 of the National Parks Act 1952, including those specified in [Schedule 3](#DLM38538) to this Act, are hereby revoked.
+(3) All bylaws made under section 38 of the National Parks Act 1952, including those specified in [Schedule 3](#DLM38538), are hereby revoked.
 
 <a id="DLM38527"></a>
 
 ## Schedule 1 Enactments amended
 
-[Section 80(1)](#DLM38526)
+[s 80(1)](#DLM38526)
 
-<details><summary>Amendment history</summary>
+<a id="DLM4233281"></a>
 
-- Schedule 1 **Coal Mines Act 1979**: repealed, on 1 April 1993, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Schedule 1 **Mining Act 1971**: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
-- Schedule 1 **National Development Act 1979**: repealed, on 17 December 1986, by [section 2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md) of the National Development Act Repeal Act 1986 (1986 No 122).
-- Schedule 1 **Nature Conservation Council Act 1962**: repealed, on 10 April 1990, by [section 127(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209421) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Schedule 1 **Ombudsmen Act 1975**: repealed, on 10 April 1990, by [section 127(d)](../1990/31-conservation-law-reform-act-1990.md#DLM209421) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Schedule 1 **Petroleum Act 1937**: repealed, on 10 April 1990, by [section 127(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209421) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Schedule 1 **Reserves Act 1977**: repealed, on 10 April 1990, by [section 127(e)](../1990/31-conservation-law-reform-act-1990.md#DLM209421) of the Conservation Law Reform Act 1990 (1990 No 31).
+#### Coal Mines Act 1979 (1979 No 21)
 
-</details>
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2953722"></a>
 
 #### Forest and Rural Fires Act 1977 (1977 No 52)
 
-By omitting from paragraph (b) of the definition of the term **open air** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) the words “National or” where they first occur.
-
-By inserting in paragraph (b) of the definition of **open air**, after the words “written approval of”, the words “Director-General of Lands in the case of a National Park or”.
-
-By inserting in [section 23(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), after the words “authority of”, the words “Director General of Lands or, in the case of a Maritime Park,”.
-
-By inserting in [section 23(1)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), after the words “authority of”, the words “Director General of Lands or, in the case of a Maritime Park,”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md).*
 
 <a id="DLM2953723"></a>
 
-#### Harbours Act 1950 (1950 No 34)
+#### Harbours Act 1950 (1950 No 34) (RS Vol 2, p 551)
 
-By repealing subparagraph (iv) of section 8A(12)(a) (as substituted by section 5(2) of the Harbour Amendment Act 1977), and substituting the following subparagraph: “(iv) The Minister of Lands:”
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2953724"></a>
 
-#### Land Act 1948 (1948 No 64)
+#### Land Act 1948 (1948 No 64) (Reprinted 1972, Vol 2, p 1557)
 
-By omitting from [section 67(3)](../1948/64-land-act-1948.md#DLM251778) (as added by section 2 of the Land Amendment Act 1959) the words “to the National Park Board having the control and management of that park for the maintenance, development, and improvement of the park”, and substituting the words “to the Public Account to the credit of the Trust Account and applied under section 57 of the National Parks Act 1980 as if it were money received under that Act”.
-
-<a id="DLM2953725"></a>
-
-#### Local Authorities (Members' Interests) Act 1968 (1968 No 147)
-
-By repealing so much of [Part 1](../1968/147-local-authorities-members-interests-act-1968.md#DLM390062) of Schedule 1 as relates to National Park Boards and National Park local and other committees.
-
-<a id="DLM2953726"></a>
-
-#### Local Government Amendment Act (No 3) 1977 (1977 No 122)
-
-By repealing so much of [Part 2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18570) of Schedule 3 as relates to the National Parks Act 1952.
+*Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250585).*
 
 <a id="DLM2953727"></a>
 
 #### Litter Act 1979 (1979 No 41)
 
-By omitting from paragraph (a) of the definition of the term **public authority** in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) the words “a Board constituted under section 15 of the National Parks Act 1952”.
+*Amendment(s) incorporated in the [Act(s)](../1979/41-litter-act-1979.md#DLM33081).*
 
-By omitting from paragraph (k) of the definition of the term **public place** in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) the words “National Parks Act 1952”, and substituting the words “National Parks Act 1980”.
+<a id="DLM2953725"></a>
 
-By repealing paragraph (h) of section 6(1) of the Act, and substituting the following paragraph:
+#### Local Authorities (Members' Interests) Act 1968 (1968 No 147) (Reprinted 1974, Vol 3, p 2399)
 
-> - (h) every ranger appointed under section 40 of the National Parks Act 1980 while he is acting in the exercise of his duties in any National Park in respect of which he is authorised to act:
+*Amendment(s) incorporated in the [Act(s)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002).*
 
-.
+<a id="DLM2953726"></a>
+
+#### Local Government Amendment Act (No 3) 1977 (1977 No 122)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18542).*
 
 <a id="DLM2953728"></a>
 
 #### Marine Farming Act 1971 (1971 No 29)
 
-By omitting from section 6(3)(b) the words “or the Board controlling the park, as the case may be”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2953729"></a>
 
 #### Marine Reserves Act 1971 (1971 No 15)
 
-By omitting from [section 5(1)(a)](../1971/15-marine-reserves-act-1971.md#DLM398113) the words “National Parks Authority”, and substituting the word “Director-General of Lands”.
+*Amendment(s) incorporated in the [Act(s)](../1971/15-marine-reserves-act-1971.md#DLM397837).*
+
+<a id="DLM4233282"></a>
+
+#### Mining Act 1971 (1971 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4233283"></a>
+
+#### National Development Act 1979 (1979 No 147)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4233284"></a>
+
+#### Nature Conservation Council Act 1962 (1962 No 24)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4233285"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4233286"></a>
+
+#### Petroleum Act 1937 (1937 No 27) (Reprinted 1976, Vol 5, p 4249)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4233287"></a>
+
+#### Reserves Act 1977 (1977 No 66)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2953730"></a>
 
 #### Town and Country Planning Act 1977 (1977 No 121)
 
-By omitting from the definition of the term **local authority** in section 2(1) the words “or of a National Park”.
-
-By inserting in that definition, after the words “Regional Planning Authority” in the second place where they occur, the words “a National Parks and Reserves Board”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2953731"></a>
 
-#### Water and Soil Conservation Act 1967 (1967 No 135)
+#### Water and Soil Conservation Act 1967 (1967 No 135) (Reprinted 1973, Vol 2, p 1703)
 
-By omitting from section 4(4)(f) the words “the National Parks Authority”.
-
-By omitting from the proviso to section 21(3) the words “National Parks Authority”, and substituting the words “Minister of Lands”.
-
-By omitting from section 22(2) the words “(including the National Parks Authority)”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM38537"></a>
 
 ## Schedule 2 Enactments repealed
 
-[Section 80(2)](#DLM38526)
+[s 80(2)](#DLM38526)
 
 <a id="DLM2953733"></a>
 
-#### National Parks Act 1952 (1952 No 54)
+#### National Parks Act 1952 (1952 No 54) (RS Vol 3, p 655)
 
 <a id="DLM2953734"></a>
 
-#### National Parks Amendment Act 1955 (1955 No 75)
+#### National Parks Amendment Act 1955 (1955 No 75) (RS Vol 3, p 715)
 
 <a id="DLM2953735"></a>
 
-#### National Parks Amendment Act 1956 (1956 No 89)
+#### National Parks Amendment Act 1956 (1956 No 89) (RS Vol 3, p 715)
 
 <a id="DLM2953736"></a>
 
-#### National Parks Amendment Act 1964 (1964 No 102)
+#### National Parks Amendment Act 1964 (1964 No 102) (RS Vol 3, p 715)
 
 <a id="DLM2953737"></a>
 
-#### National Parks Amendment Act 1965 (1965 No 98)
+#### National Parks Amendment Act 1965 (1965 No 98) (RS Vol 3, p 716)
 
 <a id="DLM2953738"></a>
 
-#### National Parks Amendment Act 1968 (1968 No 136)
+#### National Parks Amendment Act 1968 (1968 No 136) (RS Vol 3, p 716)
 
 <a id="DLM2953739"></a>
 
-#### National Parks Amendment Act 1970 (1970 No 92)
+#### National Parks Amendment Act 1970 (1970 No 92) (RS Vol 3, p 717)
 
 <a id="DLM2953740"></a>
 
-#### National Parks Amendment Act 1972 (1972 No 87)
+#### National Parks Amendment Act 1972 (1972 No 87) (RS Vol 3, p 717)
 
 <a id="DLM2953741"></a>
 
-#### National Parks Amendment Act 1973 (1973 No 80)
+#### National Parks Amendment Act 1973 (1973 No 80) (RS Vol 3, p 718)
 
 <a id="DLM2953742"></a>
 
-#### National Parks Amendment Act 1974 (1974 No 69)
+#### National Parks Amendment Act 1974 (1974 No 69) (RS Vol 3, p 718)
 
 <a id="DLM2953743"></a>
 
-#### National Parks Amendment Act 1976 (1976 No 106)
+#### National Parks Amendment Act 1976 (1976 No 106) (RS Vol 3, p 720)
 
 <a id="DLM2953744"></a>
 
-#### National Parks Amendment Act 1977 (1977 No 82)
+#### National Parks Amendment Act 1977 (1977 No 82) (RS Vol 3, p 720)
 
 <a id="DLM38538"></a>
 
 ## Schedule 3 Bylaws revoked
 
-[Section 80(3)](#DLM38526)
+[s 80(3)](#DLM38526)
 
-| Subject matter | Gazette reference |
+| **Subject matter** | **Gazette reference** |
 | --- | --- |
-| Mount Cook National Park: General bylaws | 1954, p 1015 |
-| Egmont National Park: General bylaws | 1954, p 1979 |
-| Arthur Pass National Park: General bylaws | 1954, p 1980 |
-| Nelson Lakes National Park: General bylaws | 1959, p 395 |
-| Arthur Pass National Park: Cableways | 1959, p 1002 |
-| Fiordland National Park: General bylaws | 1961, p 1057 |
-| Urewera National Park: General bylaws | 1962, p 807 |
-| Westland National Park: General bylaws | 1963, p 29 |
-| Urewera, Egmont, Nelson Lakes, Arthur Pass Mount Cook, Westland, and Fiordland National Parks: Vehicles | 1965, p 561 |
-| Mount Aspiring National Park: General bylaws | 1966, p 897 |
-| Urewera, Egmont, Nelson Lakes, Arthur Pass, Mount Cook, Westland, Mount Aspiring, Fiordland National Parks: Visitors' Books | 1967, p 1072 |
-| Mount Aspiring National Park: Trail Blazing | 1968, p 1321 |
-| Nelson Lakes National Park: Boats | 1970, p 21 |
-| Fiordland National Park: Contravention of permit | 1972, p 283 |
-| Nelson Lakes National Park: House boats | 1973, p 267 |
-| Urewera, Egmont, Nelson Lakes, Arthur Pass, Mount Cook, and Mount Aspiring National Parks: Spotlighting | 1974, p 1419 |
-| Fiordland National Park: Spotlighting | 1974, p 2498 |
-| Tongariro National Park: General bylaws | 1975, p 2094 |
-| Urewera, Egmont, Nelson Lakes, Arthur Pass, Westland, Mount Cook, Mount Aspiring, and Fiordland National Parks: Aircraft | 1976, p 24 |
-| Tongariro National Park: Competitive sport | 1976, p 1074 |
-| Tongariro National Park: Specific Departures and Lifts and Tows | 1976, p 2876 |
-| Fiordland National Park: Animals | 1976, p 2876 |
-| Tongariro National Park: Motor Camp bylaws | 1977, p 1474 |
-| Urewera National Park: Operation of Generators | 1978, p 3139 |
 | Abel Tasman National Park: General bylaws | 1979, p 1904 |
-| Tongariro National Park: Car Park bylaws | 1980, p 1877 |
+| Arthur Pass National Park: Cableways | 1959, p 1002 |
+| Arthur Pass National Park: General bylaws | 1954, p 1980 |
+| Egmont National Park: General bylaws | 1954, p 1979 |
+| Fiordland National Park: Animals | 1976, p 2876 |
+| Fiordland National Park: Contravention of permit | 1972, p 283 |
+| Fiordland National Park: General bylaws | 1961, p 1057 |
+| Fiordland National Park: Spotlighting | 1974, p 2498 |
+| Mount Aspiring National Park: General bylaws | 1966, p 897 |
+| Mount Aspiring National Park: Trail blazing | 1968, p 1321 |
+| Mount Cook National Park: General bylaws | 1954, p 1015 |
+| Nelson Lakes National Park: Boats | 1970, p 21 |
+| Nelson Lakes National Park: General bylaws | 1959, p 395 |
+| Nelson Lakes National Park: House boats | 1973, p 267 |
+| Tongariro National Park: Car park bylaws | 1980, p 1877 |
+| Tongariro National Park: Competitive sport | 1976, p 1074 |
+| Tongariro National Park: General bylaws | 1975, p 2094 |
+| Tongariro National Park: Motor camp bylaws | 1977, p 1474 |
+| Tongariro National Park: Specific departures and lifts and tows | 1976, p 2876 |
+| Urewera, Egmont, Nelson Lakes, Arthur Pass, Mount Cook, Westland, and Fiordland National Parks: Vehicles | 1965, p 561 |
+| Urewera, Egmont, Nelson Lakes, Arthur Pass, Mount Cook, Westland, Mount Aspiring, Fiordland National Parks: Visitors' Books | 1967, p 1072 |
+| Urewera, Egmont, Nelson Lakes, Arthur Pass, Mount Cook, and Mount Aspiring National Parks: Spotlighting | 1974, p 1419 |
+| Urewera, Egmont, Nelson Lakes, Arthur Pass, Westland, Mount Cook, Mount Aspiring, and Fiordland National Parks: Aircraft | 1976, p 24 |
+| Urewera National Park: General bylaws | 1962, p 807 |
+| Urewera National Park: Operation of generators | 1978, p 3139 |
+| Westland National Park: General bylaws | 1963, p 29 |
+
+**National Parks Amendment Act 1996**
+
+1996-03-13
+
+see section 1(2), (3)
+
+An Act to amend the National Parks Act 1980
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the National Parks Amendment Act 1996, and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the principal Act).
+
+(2) Sections 2, 4, 5, 6, 7, 8, 9, 10, and 12 shall come into force on 1 July 1996.
+
+(3) Except as provided in subsection (2), this Act shall come into force on the day on which it receives the Royal assent.
+
+#### 12 Transitional provisions relating to existing leases, etc
+
+(1) Every application made before the commencement of section 49 of the principal Act (as substituted by section 5 of this Act) for a lease, licence, permit, or easement under that Act shall,—
+
+- (a) where the application has been publicly notified in accordance with section 52 of the principal Act, continue to be dealt with as if this Act had not been enacted:
+- (b) where the application has not been publicly notified in accordance with section 52 of the principal Act, be dealt with under the said section 49:
+- (c) where the application is for a permit, or the application is for a lease or licence or an easement but does not require public notification under the principal Act, be dealt with under the said section 49.
+
+(2) Except as provided in section 17W of the Conservation Act 1987, section 49 of the principal Act (as so substituted) does not affect any lease, licence, permit, or easement granted before the commencement of that section, but that section shall apply to every renewal of such a lease, licence, permit, or easement.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the National Parks Act 1980. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the National Parks Act 1980. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [National Parks Amendment Act 2010](../2010/73-national-parks-amendment-act-2010.md#DLM3043000) (2010 No 73)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 [National Parks Amendment Act 2008](../2008/14-national-parks-amendment-act-2008.md#DLM1209600) (2008 No 14)
+
+Protected Objects Amendment Act 2006 (2006 No 37): [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)
+
+National Parks Amendment Act 2005 (2005 No 62)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
+
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
+
+National Parks Amendment Act 2001 (2001 No 73)
+
+Forests (West Coast Accord) Act 2000 (2000 No 45):[section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
+
+Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
+
+Land Transport Act 1998 (1998 No 110): section 215(1)
+
+Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 162(3)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429954)
+
+National Parks Amendment Act (No 2) 1996 (1996 No 15)
+
+National Parks Amendment Act 1996 (1996 No 4)
+
+National Parks Amendment Act 1994 (1994 No 112)
+
+Historic Places Act 1993 (1993 No 38): [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+Crown Minerals Act 1991 (1991 No 70): [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+Conservation Law Reform Act 1990 (1990 No 31): [sections 109](../1990/31-conservation-law-reform-act-1990.md#DLM209189), [111](../1990/31-conservation-law-reform-act-1990.md#DLM209198), [112(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209199), [113](../1990/31-conservation-law-reform-act-1990.md#DLM209400), [114(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209401), [115](../1990/31-conservation-law-reform-act-1990.md#DLM209402), [116](../1990/31-conservation-law-reform-act-1990.md#DLM209403), [117](../1990/31-conservation-law-reform-act-1990.md#DLM209404), [118](../1990/31-conservation-law-reform-act-1990.md#DLM209407), [119](../1990/31-conservation-law-reform-act-1990.md#DLM209409), [121(1)(a), (2)](../1990/31-conservation-law-reform-act-1990.md#DLM209412), [124](../1990/31-conservation-law-reform-act-1990.md#DLM209418), [125](../1990/31-conservation-law-reform-act-1990.md#DLM209419), [126](../1990/31-conservation-law-reform-act-1990.md#DLM209420)
+
+Ministry of Energy (Abolition) Act 1989 (1989 No 140): [section 4(a)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194766)
+
+Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [sections 83(7)](../1989/44-public-finance-act-1989.md#DLM163167), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Local Government Official Information and Meetings Act 1987 (1987 No 174): [section 58(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123615)
+
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+
+National Parks Amendment Act 1982 (1982 No 86)
