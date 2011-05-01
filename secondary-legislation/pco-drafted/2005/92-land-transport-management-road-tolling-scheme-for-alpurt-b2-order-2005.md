@@ -10,9 +10,9 @@ gazetted: "2005-04-14"
 
 # Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2011-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 January 2011
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -268,12 +268,13 @@ The tolls for the time being in force under this order must be clearly displayed
 The toll collection methods that the New Zealand Transport Agency may use include collecting the toll from—
 
 - (a) the driver of a motor vehicle at the toll payment point, by a payment method offered by the New Zealand Transport Agency:
-- (b) the registered owner of a motor vehicle in accordance with a payment method that has been agreed between the registered owner and the New Zealand Transport Agency (for example, by invoicing the registered owner or by debiting the registered owner's toll account with the New Zealand Transport Agency or by means of another debit or credit facility agreed by the registered owner).
+- (b) the person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of a motor vehicle in accordance with a payment method that has been agreed between the that person and the New Zealand Transport Agency (for example, by invoicing the that person or by debiting the that person's toll account with the New Zealand Transport Agency or by means of another debit or credit facility agreed by the that person).
 
 <details><summary>Amendment history</summary>
 
 - Clause 12: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 12(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 12(b): amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Clause 12(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -483,6 +484,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2010](../2010/463-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2010.md#DLM3419400) (SR 2010/463)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
