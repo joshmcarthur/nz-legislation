@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -61,13 +61,14 @@ These regulations come into force on 9 September 2004.
 
 **commercial vessel** means a vessel used only or mainly for commercial purposes
 
-**exempted vehicle** means—
+**exempted vehicle**—
 
-- (a) a motor vehicle that is not required to be registered under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 and is used for commercial purposes; or
-- (b) a motor vehicle that is of a kind described in the [Schedule](#DLM1830700); but
-- (c) does not include—
-  - (i) any licensed vehicle; or
-  - (ii) any vehicle that has trade plates affixed to it in accordance with [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+- (a) means a motor vehicle that is—
+  - (i) exempted from registration under regulations made under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998; or
+  - (ii) of the kind described in the [Schedule](#DLM1830700); but
+- (b) does not include any vehicle that—
+  - (i) is licensed; or
+  - (ii) has trade plates affixed to it in the manner prescribed in regulations made under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998
 
 **farm** means—
 
@@ -83,6 +84,12 @@ These regulations come into force on 9 September 2004.
 **plants** includes hops, peas, potatoes, tobacco, and other crops of any kind whatsoever.
 
 (2) Expressions used in the [Schedule](#DLM1830700) that are not defined in these regulations but are defined in the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) have, in the Schedule, the meanings defined in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **exempted vehicle**: substituted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM276796"></a>
 
@@ -313,7 +320,7 @@ Date of notification in *Gazette*: 12 August 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -357,6 +364,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations (No 2) 2010](../2010/286-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3184700) (SR 2010/286)
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2010](../2010/244-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM3148700) (SR 2010/244)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 51(b)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313623)
 
