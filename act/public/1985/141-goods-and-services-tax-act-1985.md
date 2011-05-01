@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 3 December 1985
 
@@ -742,7 +742,7 @@ Provided that a supply of services shall, in respect of any such contract, be de
 
 (6) For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-(6A) For the purposes of this Act, any registration fee paid pursuant to [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (and prescribed in [Part 1](../1989/44-public-finance-act-1989.md#DLM161253) of Schedule 2 to that Act), and any annual licence fee paid pursuant to [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act (and prescribed in [Part 2](../1989/44-public-finance-act-1989.md#DLM161663) of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+(6A) For the purposes of this Act, any registration fee paid pursuant to [section 243(1)(b)(i)](../1998/110-land-transport-act-1998.md#DLM3705369) of the Land Transport Act 1998 and any licence fees paid pursuant to [section 244(2)](../1998/110-land-transport-act-1998.md#DLM3701424) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 (6AB) For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
@@ -902,13 +902,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(3): amended, on 22 June 1987, by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6A): inserted, on 3 December 1985, by section 5(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 5(6A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(6A): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(6A): amended, on 10 April 1995, by section 3(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6A): amended, on 1 October 1989, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131).
-- Section 5(6A): amended, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 5(6A): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 5(6A): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted, on 1 October 1986, by [section 155](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356092) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): substituted, on 26 April 1993, by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
@@ -5984,7 +5978,7 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 21 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Goods and Services Tax Act 1985. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6011,6 +6005,8 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 6
 Tariff Amendment Act 2009 (2009 No 62): [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 704–713](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 25–27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921)
 
