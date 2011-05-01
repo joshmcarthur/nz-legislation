@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -67,10 +67,16 @@ The information that is required, under [section 21(2)(a)](../../../act/public/2
 - (a) the names of all parties to the contract; and
 - (b) the consideration for the sale; and
 - (c) a description of the motor vehicle, including—
-  - (i) the make and model of the motor vehicle as recorded on the motor vehicle register established under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (the **motor vehicle register**); and
+  - (i) the make and model of the motor vehicle as recorded on the motor vehicle register established under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 (the **motor vehicle register**); and
   - (ii) the calendar year in which the motor vehicle was manufactured or the model year of the motor vehicle (as designated by the manufacturer) as recorded on the motor vehicle register; and
   - (iii) the vehicle identification number of the motor vehicle as recorded on the motor vehicle register, if so recorded; and
   - (iv) the chassis number of the motor vehicle as recorded on the motor vehicle register, if so recorded and if the vehicle identification number is not recorded on the motor vehicle register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(c)(i): amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 ### Registration of motor vehicle traders
 
@@ -434,9 +440,9 @@ Date of notification in *Gazette*: 20 November 2003.
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -446,7 +452,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -474,6 +480,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
