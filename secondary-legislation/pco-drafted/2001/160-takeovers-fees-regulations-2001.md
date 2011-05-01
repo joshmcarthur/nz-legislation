@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Takeovers (Fees) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/160/en/2002-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/160/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2002
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -63,7 +63,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) a fee of $112.50 for an application referred to in subclause (2); and
 - (b) a fee calculated at the following hourly rates in respect of any of those applications:
   - (i) for work carried out by a member of the Panel, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Panel or of the Securities Commission who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163; and
+  - (ii) for work carried out by an officer or employee of the Panel who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163; and
 - (c) the costs incurred by the Panel for any of those applications in obtaining expert advice or expert assistance.
 
 (2) The fees and amounts set out in subclause (1) apply in respect of—
@@ -74,6 +74,12 @@ In these regulations, unless the context otherwise requires,—
 - (d) an application for consent to withdraw an offer under [rule 26(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10377) of the Code:
 - (e) an application for the appointment of an independent person under [rule 58(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10590) of the Code.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(b)(ii): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 <a id="DLM58757"></a>
 
 #### 5 Fees payable to Panel for meetings held under section 32 of Act
@@ -83,13 +89,19 @@ In these regulations, unless the context otherwise requires,—
 - (a) a fee of $1,125 in respect of a meeting that is requested by a third party to be held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act; and
 - (b) a fee calculated at the following hourly rates in respect of a meeting held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act and in respect of the exercise of any of the Panel's powers under that section:
   - (i) for work carried out by a member of the Panel, an hourly rate of $225:
-  - (ii) for work carried out by an officer or employee of the Panel or of the Securities Commission who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163; and
+  - (ii) for work carried out by an officer or employee of the Panel who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $163; and
 - (c) the costs incurred by the Panel in obtaining, in respect of a meeting held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act and in respect of the exercise of any of the Panel's powers under that section, expert advice or expert assistance.
 
 (2) The fees and amounts set out in subclause (1) are payable, at the discretion of the Panel, either by—
 
 - (a) a third party who has requested that the Panel hold a meeting under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act; or
 - (b) a person against whom the Panel has made a determination under [section 32(3)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1)(b)(ii): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM58758"></a>
 
@@ -122,9 +134,9 @@ Date of notification in *Gazette*: 28 June 2001.
 
 ### 1 General
 
-This is a reprint of the Takeovers (Fees) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 15 January 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers (Fees) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -134,7 +146,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -162,5 +174,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Takeovers (Fees) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/390-takeovers-fees-amendment-regulations-2001.md) (2001 No 390)
