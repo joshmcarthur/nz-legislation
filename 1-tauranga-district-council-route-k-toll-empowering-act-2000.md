@@ -9,9 +9,9 @@ assent: "2000-12-12"
 
 # Tauranga District Council (Route K Toll) Empowering Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2009
+**Version as at:** 1 May 2011
 
 **Assent:** 12 December 2000
 
@@ -190,9 +190,16 @@ For the purpose of collecting tolls payable under this Act, the Council may cons
 
 (1) Subject to subsections (2) and (3), the person who is in charge or control of any vehicle in respect of which a toll is payable under this Act is liable for the payment of that toll.
 
-(2) If the registered owner of a vehicle has paid, or has undertaken to pay, to the Council the amount of any toll payable under this Act in respect of that vehicle, any other person in charge or control of that vehicle who, in accordance with [section 13(c)](#DLM85346), delivers to an authorised officer at the toll barrier a voucher to that effect is not liable for the payment of the toll.
+(2) If the person registered under [Part 17](../../public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of a vehicle has paid, or has undertaken to pay, to the Council the amount of any toll payable under this Act in respect of that vehicle, any other person in charge or control of that vehicle who, in accordance with [section 13(c)](#DLM85346), delivers to an authorised officer at the toll barrier a voucher to that effect is not liable for the payment of the toll.
 
-(3) If the registered owner of a vehicle has, under [section 18](#DLM85351), entered into a contract with the Council for the payment of any toll payable under this Act in respect of that vehicle, that registered owner is liable for the payment of the toll.
+(3) If the person registered under [Part 17](../../public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of a vehicle has, under [section 18](#DLM85351), entered into a contract with the Council for the payment of any toll payable under this Act in respect of that vehicle, that person is liable for the payment of the toll.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 1 May 2011, by [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 12(3): amended, on 1 May 2011, by [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM85346"></a>
 
@@ -202,9 +209,15 @@ A toll must be paid—
 
 - (a) by the payment to an authorised officer at the toll barrier of the amount of the toll; or
 - (b) by the placement in the coin receptacle of an automatic toll collecting machine of 1 or more coins totalling the amount of the toll; or
-- (c) by the delivery to an authorised officer at the toll barrier of a voucher (in a form approved by the Council) that indicates that the registered owner of the vehicle has paid to the Council, or has undertaken to pay to the Council, the amount of the toll; or
+- (c) by the delivery to an authorised officer at the toll barrier of a voucher (in a form approved by the Council) that indicates that the person registered under [Part 17](../../public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle has paid to the Council, or has undertaken to pay to the Council, the amount of the toll; or
 - (d) by account, pursuant to a contract with the Council under this Act; or
 - (e) by any form of stored value card.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(c): amended, on 1 May 2011, by [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM85347"></a>
 
@@ -263,7 +276,13 @@ The Council may make such bylaws not inconsistent with this Act or with any othe
 
 #### 18 Power of Council to enter into contracts for payment of tolls
 
-The Council may enter into a contract with the registered owner of any vehicle for the purpose of providing for the payment by that owner of any tolls payable under this Act in respect of that vehicle.
+The Council may enter into a contract with the person registered under [Part 17](../../public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of any vehicle for the purpose of providing for the payment by that person of any tolls payable under this Act in respect of that vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 May 2011, by [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM85352"></a>
 
@@ -314,9 +333,9 @@ All those pieces of land situated in the City of Tauranga and being—
 
 ### 1 General
 
-This is a reprint of the Tauranga District Council (Route K Toll) Empowering Act 2000. The reprint incorporates all the amendments to the Act as at 1 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tauranga District Council (Route K Toll) Empowering Act 2000. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -326,7 +345,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -354,6 +373,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../../public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
