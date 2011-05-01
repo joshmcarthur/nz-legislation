@@ -10,9 +10,9 @@ gazetted: "1994-11-03"
 
 # Transport (Vehicle Registration and Licensing) Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/244/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/244/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Vehicle Registration and Licensing) Regulations 1994: revoked, on 1 May 2011, by [regulation 97(b)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
+
+</details>
 
 Pursuant to [sections 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) and [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -522,7 +528,7 @@ Date of notification in *Gazette*: 3 November 1994.
 
 ### 1 General
 
-This is a reprint of the Transport (Vehicle Registration and Licensing) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Transport (Vehicle Registration and Licensing) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -562,6 +568,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 97(b)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
