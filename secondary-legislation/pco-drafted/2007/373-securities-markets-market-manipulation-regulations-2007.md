@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Securities Markets (Market Manipulation) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/373/en/2009-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/373/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2009
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Markets (Market Manipulation) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 49D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consultation with the Securities Commission, makes the following regulations.
 
@@ -169,19 +169,26 @@ The market stabilisation is limited to the period of 30 days beginning with the 
 
 (2) A person (**A**) may be appointed the stabilisation manager only if, before the appointment is made,—
 
-- (a) A has in place a Chinese wall to the satisfaction of the Securities Commission; and
-- (b) the Securities Commission has notified the issuer and the registered exchange that it is so satisfied.
+- (a) A has in place a Chinese wall to the satisfaction of the Financial Markets Authority; and
+- (b) the Financial Markets Authority has notified the issuer and the registered exchange that it is so satisfied.
 
 (3) In subclause (2), **Chinese wall** means an internal information barrier and other necessary procedures to—
 
 - (a) confine confidential information relating to the market stabilisation and the securities to those of A’s officer, employees, or agents (including any broker) who are engaged in the market stabilisation; and
 - (b) prevent that information passing to any other of A’s officers, employees, or agents (including any broker).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2)(a): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 10(2)(b): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
 <a id="DLM1061293"></a>
 
-#### 11 Stabilisation manager must notify registered exchange and Securities Commission that market stabilisation to begin
+#### 11 Stabilisation manager must notify registered exchange and Financial Markets Authority that market stabilisation to begin
 
-(1) The stabilisation manager must notify the registered exchange and the Securities Commission that the market stabilisation is to begin.
+(1) The stabilisation manager must notify the registered exchange and the Financial Markets Authority that the market stabilisation is to begin.
 
 (2) The notice must be given in writing and must be given—
 
@@ -189,6 +196,13 @@ The market stabilisation is limited to the period of 30 days beginning with the 
 - (b) not less than 3 trading hours before the market stabilisation begins.
 
 (3) The registered exchange must release the notice given under subclause (1) to the market as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 11(1): amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1061294"></a>
 
@@ -291,9 +305,9 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Market Manipulation) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 24 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Market Manipulation) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -303,7 +317,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -331,5 +345,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
