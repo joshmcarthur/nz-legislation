@@ -9,9 +9,9 @@ assent: "2009-06-25"
 
 # Land Transport Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2009-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2009
+**Version as at:** 1 May 2011
 
 **Assent:** 25 June 2009
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Land Transport Amendment Act 2009 is administered by the Ministry of Transport.
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,6 +47,7 @@ This Act is the Land Transport Amendment Act 2009.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 5–23, 25, and 26 brought into force, on 1 November 2009, by the [Land Transport Amendment Act 2009 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md#DLM2362934) (SR 2009/263).
+- Section 2(3): sections 32(2), (3), (5)–(15), and (18), 33, 34, and 35(1) and (4)–(8) brought into force, on 1 May 2011, by the [Land Transport Amendment Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/78-land-transport-amendment-act-2009-commencement-order-2011.md#DLM3606710) (SR 2011/78).
 
 </details>
 
@@ -56,17 +57,21 @@ This Act is the Land Transport Amendment Act 2009.
 
 This Act amends the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
-OIC (SR 2009/263) 2009-11-01
-
-[Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
-
 2009-06-29
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-OIC
+OIC (SR 2009/263) 2009-11-01
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+sections 5–23, 25, and 26
+
+OIC (SR 2011/78) 2011-05-01
+
+[Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+sections 32(2), (3), (5) to (15), and (18), 33, 34, and 35(1) and (4) to (8)
 
 <a id="DLM2014908"></a>
 
@@ -1299,7 +1304,7 @@ The following section is inserted after [section 209](../1998/110-land-transport
 
 The [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (1986 No 6) is repealed.
 
-OIC
+OIC (SR 2011/78) 2011-05-01
 
 [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
@@ -1309,7 +1314,7 @@ OIC
 
 The [Transport (Vehicle Registration and Licensing) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/380-transport-vehicle-registration-and-licensing-amendment-regulations-2006.md) (SR 2006/380) are revoked.
 
-OIC
+OIC (SR 2011/78) 2011-05-01
 
 [Transport (Vehicle Registration and Licensing) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/380-transport-vehicle-registration-and-licensing-amendment-regulations-2006.md)
 
@@ -1337,9 +1342,9 @@ OIC
 
 [Land Transport Amendment Act (No 2) 2006](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374377)
 
-OIC
+OIC (SR 2011/78) 2011-05-01
 
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/216-biosecurity-costs-regulations-2006.md) [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md#DLM1271200) [Domestic Violence (Public Registers) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) [Land Transport (Certification and Other Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) [Land Transport (Infringement and Reminder Notices) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109) [Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md#DLM278644) [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md#DLM278683) [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md#DLM224861) [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md#DLM24890) [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131770) [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187)
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/216-biosecurity-costs-regulations-2006.md) [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md#DLM1271200) [Domestic Violence (Public Registers) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) [Land Transport (Certification and Other Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) [Land Transport (Infringement and Reminder Notices) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) [Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005](../../../secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md#DLM323627) [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109) [Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md#DLM278644) [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md#DLM278683) [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md#DLM224861) [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md#DLM24890) [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131770) [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187)
 
 <a id="DLM2015064"></a>
 
@@ -1978,7 +1983,7 @@ Definition of **exempted vehicle** in regulation 3(1): revoke and substitute:
 
 <a id="DLM2015202"></a>
 
-#### Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005 (SR 2005/92)
+#### [Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005](../../../secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md#DLM323627) (SR 2005/92)
 
 Clause 12(b): omit “registered owner” in each place where it appears and substitute, in the first place where it appears, “person registered under Part 17 of the Land Transport Act 1998 in respect” and, in each subsequent place, “that person”.
 
@@ -1990,7 +1995,7 @@ Regulation 8: omit “registered owner of the vehicle” and substitute “regis
 
 Regulation 8A: omit “registered owner of the vehicle” and substitute “registered person”.
 
-Part 1 of the notice in Schedule 4: omit “Owner's name” and substitute “Registered person's name”.
+Part 1 of the notice in Schedule 4: omit “Owner's name” and substitute “Registered person's full name”.
 
 Paragraph 12 of Part 2 of the notice in Schedule 4: omit “the registered owner” in each place where it appears and substitute “the owner”.
 
@@ -2047,6 +2052,12 @@ Item relating to the Transport (Vehicle and Driver Registration and Licensing) A
 > |  |  |  |
 > | --- | --- | --- |
 > | Land Transport Act 1998 | 242 | motor vehicles to be registered and licensed |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 **Land Transport (Offences and Penalties) Regulations 1999**: amended, on 1 December 2009, by [section 39(1)](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM2015224"></a>
 
@@ -2132,9 +2143,9 @@ Clause 4.4(1): omit “, the registered owner of which” and substitute “in r
 
 ### 1 General
 
-This is a reprint of the Land Transport Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 1 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2144,7 +2155,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2173,6 +2184,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(2)](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
+[Land Transport Amendment Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/78-land-transport-amendment-act-2009-commencement-order-2011.md#DLM3606710) (SR 2011/78)
+
+Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39](36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
 
 [Land Transport Amendment Act 2009 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/263-land-transport-amendment-act-2009-commencement-order-2009.md#DLM2362934) (SR 2009/263)
