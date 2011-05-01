@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Futures Industry (Client Funds) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/227/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/227/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 May 2011
 
 Paul Reeves, Governor-General
 
@@ -68,15 +68,12 @@ Pursuant to [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 **client records**, in relation to a dealer, means the accounting and other records which the dealer is required to keep pursuant to [regulation 23](#DLM141607)
 
-**dealer** means—
+**dealer**—
 
-- (a) a member of an authorised futures exchange; or
-- (b) a person who is authorised pursuant to [section 38(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act to carry on the business of dealing in futures contracts,—
-
-but does not include—
-
-- (c) a person who deals in futures contracts solely on the person's own behalf; or
-- (d) a recognised clearing house
+- (a) means a person who is authorised under [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act, or approved under section 38(1)(b) of the Act, to carry on the business of dealing in futures contracts; but
+- (b) does not include—
+  - (i) a person who deals in futures contracts solely on the person's own behalf; or
+  - (ii) a recognised clearing house
 
 **overseas bank** means, in respect of any country other than New Zealand, a bank licensed or otherwise authorised by the central banking authority of the country to carry on banking business in the country
 
@@ -103,7 +100,7 @@ but does not include—
 - (c) transferable certificates of deposit or negotiable certificates of deposit which are issued by a registered bank or in respect of which a registered bank is liable for repayment or redemption:
 - (d) bills of exchange, promissory notes, bonds, or other investments or instruments issued, drawn, accepted, or endorsed by a registered bank:
 - (e) any other securities in respect of which payment or redemption is to be made by or is guaranteed by a registered bank or any local authority as defined in the Local Authorities Loans Act 1956:
-- (f) any other type of property that is designated by the Commission, by notice in the *Gazette*, for the purposes of these regulations.
+- (f) any other type of property that is designated by the FMA, by notice in the *Gazette*, for the purposes of these regulations.
 
 (2) In these regulations, a reference to depositing any property in safe custody means depositing the property in accordance with [regulation 14](#DLM141294).
 
@@ -113,8 +110,10 @@ but does not include—
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **Act**: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 2(1) **related party** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **Act**: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Regulation 2(1) **dealer**: substituted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 2(1) **related party** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **specified client investment** paragraph (f): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -262,7 +261,13 @@ All client property received by a dealer which is capable of deposit in safe cus
 - (b) a registered bank in New Zealand; or
 - (c) an overseas bank outside New Zealand; or
 - (d) a recognised clearing house; or
-- (e) a person who is designated by the Commission, by notice in the *Gazette*, as a person with whom or which client property may be deposited in safe custody for the purposes of these regulations.
+- (e) a person who is designated by the FMA, by notice in the *Gazette*, as a person with whom or which client property may be deposited in safe custody for the purposes of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(e): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM141295"></a>
 
@@ -392,13 +397,14 @@ notwithstanding any other law or enactment.
 
 - (a) in the case of a person who or that is a member of an authorised futures exchange, by 1 or more persons appointed by the chairperson of the exchange in that behalf:
 - (b) in the case of a person who or that was, immediately before that person became a person to whom this regulation applies, a member of an authorised futures exchange, by 1 or more persons appointed by the chairperson of the exchange in that behalf:
-- (c) in the case of any other person, by 1 or more persons appointed by the Chairman of the Securities Commission.
+- (c) in the case of any other person, by 1 or more persons appointed by the chairperson of the board of the FMA.
 
 (7) Where 2 or more persons are appointed to administer any trust under subclause (6), the notice of appointment shall state whether the powers of administration of the trust shall be exercised by those persons acting together or may be exercised individually.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21(1)(c): amended, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Regulation 21(6)(c): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -456,9 +462,15 @@ notwithstanding any other law or enactment.
 
 - (a) prepare a report of the results of the examination; and
 - (b) send a copy of that report to the dealer; and
-- (c) if the report discloses any breach of the Act or these regulations by the dealer, send a copy thereof to the Commission and any authorised futures exchange of which the dealer is a member.
+- (c) if the report discloses any breach of the Act or these regulations by the dealer, send a copy thereof to the FMA and any authorised futures exchange of which the dealer is a member.
 
 (4) Paragraph (a) of subclause (2) shall not apply in respect of any financial year to any dealer who is a member of an authorised futures exchange if the exchange carries out inspections of the client records of the dealer in respect of the financial year at intervals no greater than those specified in that paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3)(c): amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM141609"></a>
 
@@ -639,7 +651,7 @@ In the matter of the client records of \[*specify name of the dealer*\]
 |  | (c) | the dealer has complied with the provisions of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and the Futures Industry (Client Funds Regulations 1990 since the date of the last examination,— |
 |  | except as stated below: \[*specify*\] |  |
 
-In my/our opinion, the following matters in relation to the client records should be communicated to the Securities Commission and the \[*specify*\], an authorised futures exchange of which the dealer is a member, namely: \[*specify*\]
+In my/our opinion, the following matters in relation to the client records should be communicated to the Financial Markets Authority and the \[*specify*\], an authorised futures exchange of which the dealer is a member, namely: \[*specify*\]
 
 Dated at: \[*place, date*\]
 
@@ -651,6 +663,7 @@ Signature(s) of auditor(s):
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 5: amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule form 5: amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
@@ -665,7 +678,7 @@ Date of notification in *Gazette*: 6 September 1990.
 
 ### 1 General
 
-This is a reprint of the Futures Industry (Client Funds) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Futures Industry (Client Funds) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -705,6 +718,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
 
