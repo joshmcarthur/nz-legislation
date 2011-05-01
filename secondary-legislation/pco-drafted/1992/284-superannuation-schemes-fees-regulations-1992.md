@@ -10,9 +10,9 @@ gazetted: "1992-10-08"
 
 # Superannuation Schemes (Fees) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/284/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/284/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -64,7 +64,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Fees
 
-There shall be paid to the Government Actuary, for each matter specified in the [Schedule](#DLM167111), the fee specified for it in that schedule, or, as the case may be, the appropriate fee calculated in accordance with the rate prescribed in that schedule.
+There shall be paid to the FMA, for each matter specified in the [Schedule](#DLM167111), the fee specified for it in that schedule, or, as the case may be, the appropriate fee calculated in accordance with the rate prescribed in that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM167108"></a>
 
@@ -80,13 +86,14 @@ The Superannuation Schemes (Fees) Regulations 1991 (SR 1991/214) are hereby cons
 
 <a id="DLM167111"></a>
 
-## Schedule Fees payable to Government Actuary
+## Schedule Fees payable to FMA
 
 [r 3](#DLM167107)
 
 <details><summary>Amendment history</summary>
 
 - Schedule: substituted, on 1 January 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) of the Superannuation Schemes (Fees) Amendment Regulations 2001 (SR 2001/358).
+- Schedule heading: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -97,7 +104,7 @@ The Superannuation Schemes (Fees) Regulations 1991 (SR 1991/214) are hereby cons
 |  |  |  |
 | --- | --- | --- |
 | 1 | On application to register a superannuation scheme under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act | $100 |
-| 1A | For an application for approval of a transfer under [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the Government Actuary considering the application | $100 |
+| 1A | For an application for approval of a transfer under [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the FMA considering the application | $100 |
 | 2 | For lodging an amendment to a trust deed under [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act | $50 |
 | 3 | For filing an annual report under [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act | $100 if net assets of the scheme are less than $3,000,000 and no actuarial report is required to be filed under [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act |
 |  |  | $350 if net assets of the scheme are greater than $3,000,000 and no actuarial report is required to be filed under [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act |
@@ -105,12 +112,15 @@ The Superannuation Schemes (Fees) Regulations 1991 (SR 1991/214) are hereby cons
 |  |  | $750 if net assets of the scheme are greater than $3,000,000 and an actuarial report is required to be filed under [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act |
 | 4 | On application under [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act for cancellation of registration | $250 |
 | 5 | For filing under [section 21(1)(d)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act the final accounts of a scheme that is wound up | $250 |
-| 6 | For requesting consent to the reversion of assets to an employer in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the Government Actuary considering the request | $100 |
-| 7 | For requesting the confirmation of the Government Actuary as required by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the Government Actuary considering the request | $100 |
+| 6 | For requesting consent to the reversion of assets to an employer in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the FMA considering the request | $100 |
+| 7 | For requesting the confirmation of the FMA as required by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act, for each half-hour spent by the Government Actuary considering the request | $100 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 1 item 1A: inserted, on 1 December 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/359-superannuation-schemes-fees-amendment-regulations-2006.md) of the Superannuation Schemes (Fees) Amendment Regulations 2006 (SR 2006/359).
+- Schedule Part 1 item 1A: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule Part 1 item 6: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule Part 1 item 7: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -120,10 +130,11 @@ The Superannuation Schemes (Fees) Regulations 1991 (SR 1991/214) are hereby cons
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | On application to classify a superannuation scheme as a qualifying superannuation scheme under [section EY 11](../../../act/public/2007/97-income-tax-act-2007.md#DLM1515797) of the Income Tax Act 2007, for each half-hour spent by the Government Actuary considering the application if the scheme is not required to file an actuarial report under [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act | $50 |
+| 1 | On application to classify a superannuation scheme as a qualifying superannuation scheme under [section EY 11](../../../act/public/2007/97-income-tax-act-2007.md#DLM1515797) of the Income Tax Act 2007, for each half-hour spent by the FMA considering the application if the scheme is not required to file an actuarial report under [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Act | $50 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 item 1: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule Part 2 item 1: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -138,7 +149,7 @@ Date of notification in *Gazette*: 8 October 1992.
 
 ### 1 General
 
-This is a reprint of the Superannuation Schemes (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Superannuation Schemes (Fees) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -150,7 +161,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -178,6 +189,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
