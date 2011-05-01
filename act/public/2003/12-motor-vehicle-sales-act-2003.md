@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 9 April 2003
 
@@ -181,7 +181,7 @@ This Act binds the Crown.
 
 **mobility device** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**moped** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+**moped** has the same meaning as in [section 233(1)](../1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998
 
 **motor cycle**—
 
@@ -262,7 +262,7 @@ This Act binds the Crown.
 - (a) means a motor vehicle that has, at any time before being offered or displayed for sale,—
   - (i) been registered under—
     - (A) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); or
-    - (B) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); or
+    - (B) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998; or
     - (C) any corresponding enactment of another country:
   - (ii) been used for a purpose not connected with its manufacture or sale; and
 - (b) includes a motor vehicle that has been used for the purpose of demonstration in connection with the sale of another motor vehicle
@@ -309,12 +309,14 @@ This Act binds the Crown.
 - Section 6(1) **invalid carriage**: repealed, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **licensed car wrecker**: inserted, on 1 October 2010, by [section 4](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2061911) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) **mobility device**: inserted, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) **moped**: substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) **motor cycle** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 6(1) **motor vehicle** paragraph (b)(i): repealed, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(vi): amended, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(vii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(viii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **used motor vehicle** paragraph (a): amended, on 17 May 2005, by [section 3(1)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) **used motor vehicle** paragraph (a)(i)(B): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) **used motor vehicle** paragraph (b): amended, on 17 May 2005, by [section 3(2)(a)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) **used motor vehicle** paragraph (b): amended, on 17 May 2005, by [section 3(2)(b)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 
@@ -566,7 +568,13 @@ Nothing in [section 16](#DLM188558) prevents the acknowledgment being contained 
 - (a) all money received by the motor vehicle trader on the principal's behalf in respect of that sale; and
 - (b) the manner in which the motor vehicle trader has applied the money.
 
-(2) For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(2) For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with [section 247](../1998/110-land-transport-act-1998.md#DLM3701446) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM188564"></a>
 
@@ -2127,11 +2135,17 @@ The purpose of [section 123](#DLM188915) is to facilitate the disclosure of info
 
 <a id="DLM188915"></a>
 
-#### 123 Ministry of Transport must supply vehicle registration information to Registrar
+#### 123 Registrar of Motor Vehicles must supply vehicle registration information to Registrar
 
-(1) The Secretary for Transport, or any person authorised by the Secretary, must supply to the Registrar any vehicle registration information for the time being held under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) at the time and at the intervals agreed to between the Secretary and the Registrar.
+(1) The Registrar of Motor Vehicles, or any person authorised by that Registrar, must supply to the Registrar any vehicle registration information for the time being held under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 at the time and at the intervals agreed between the Registrar of Motor Vehicles and the Registrar.
 
-(2) On receiving information from the Ministry of Transport under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
+(2) On receiving information from the Registrar of Motor Vehicles under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 123: substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 ### Inspection
 
@@ -3028,7 +3042,7 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Sales Act 2003. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3074,6 +3088,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
