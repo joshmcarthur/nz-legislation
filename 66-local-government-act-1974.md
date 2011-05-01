@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 8 November 1974
 
@@ -12022,7 +12022,7 @@ The council shall take all sufficient precautions for the general safety of the 
 
 - (a) the council may, or may authorise any person to, remove the vehicle and store it:
 - (b) no person shall remove the vehicle until a member of the Police has been notified of the proposal to move it:
-- (c) the council shall make reasonable efforts to give notice to the last registered owner of the vehicle of its intention to sell the vehicle, and those efforts shall include,—
+- (c) the council shall make reasonable efforts to give notice to the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle of its intention to sell the vehicle, and those efforts shall include,—
   - (i) in the case of a category A vehicle, taking practical steps to identify the owner of the vehicle by reference to chassis numbers or other numbers appearing on the vehicle:
   - (ii) in the case of a category B vehicle, identifying the owner of the vehicle by reference to such numbers and by searching the motor vehicle security register or otherwise:
 - (d) after making reasonable efforts to give notice under paragraph (c), the council may give not less than 10 working days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the road is situated, of its intention to sell the vehicle, but if the council is satisfied that the condition of the vehicle is such that it is of little or no value, it may dispense with the giving of such notice:
@@ -12036,8 +12036,8 @@ The council shall take all sufficient precautions for the general safety of the 
 
 (3) In the case of a category C vehicle, the provisions of subsection (2) shall apply with the following modifications:
 
-- (a) the notice specified in paragraph (d) of that subsection shall not be given unless the vehicle has been stored for a period of 1 month and reasonable efforts to locate the last registered owner have been made by the council:
-- (b) in addition to specifying the matters set out in paragraph (f) of that subsection, the notice shall specify the name of the current registered owner and the last known address of that person:
+- (a) the notice specified in paragraph (d) of that subsection shall not be given unless the vehicle has been stored for a period of 1 month and reasonable efforts to locate the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle have been made by the council:
+- (b) in addition to specifying the matters set out in paragraph (f) of that subsection, the notice shall specify the name of the person currently registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle and the last known address of that person:
 - (c) paragraph (c) of that subsection shall apply as if the vehicle were a category B vehicle.
 
 (4) If, after a search of the motor vehicle security register in accordance with subsection (2)(c)(ii) or subsection (3)(c), it is found that the vehicle is subject to a registered security interest, the council shall, before selling or otherwise disposing of the vehicle, notify the holder of that interest of its intention to sell or otherwise dispose of the vehicle.
@@ -12061,7 +12061,10 @@ The council shall take all sufficient precautions for the general safety of the 
 - Section 356 was substituted, as from 1 April 1993, by section 2(1) Local Government Amendment Act (No 3) 1992 (1992 No 113).
 - Subsection (2)(a) was amended, as from 28 June 2006, by [section 4(1)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by substituting the words “may, or may authorise any person to,” for the words “may authorise any person to”.
 - Subsection (2)(b) was amended, as from 28 June 2006, by [section 4(2)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words “authorised by the council”.
+- Section 356(2)(c): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Subsection (2)(h) was amended, as from 28 June 2006, by [section 4(3)](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373983) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words “by the council” in the first place where it appears.
+- Section 356(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356(3)(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -12084,7 +12087,7 @@ The council shall take all sufficient precautions for the general safety of the 
 - (a) may, or may authorise any person to, remove the vehicle; and
 - (b) if it does so, must—
   - (i) store it for 10 days (the **10-day period**); and
-  - (ii) during that time, make reasonable efforts to notify the last registered owner of the vehicle—
+  - (ii) during that time, make reasonable efforts to notify the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle—
     - (A) that it has removed the vehicle; and
     - (B) that the vehicle is in storage; and
     - (C) of the territorial authority's powers under subsection (7).
@@ -12100,7 +12103,7 @@ The council shall take all sufficient precautions for the general safety of the 
 (7) If a vehicle is not claimed under subsection (5), the territorial authority may—
 
 - (a) dispose of it (by sale or otherwise) at any time after the 10-day period has expired; and
-- (b) recover from the vehicle's last registered owner any costs incurred by the territorial authority as a result of removing, storing, and disposing of the vehicle (less any amount received on the disposal of it).
+- (b) recover from the person last registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle any costs incurred by the territorial authority as a result of removing, storing, and disposing of the vehicle (less any amount received on the disposal of it).
 
 (8) A territorial authority may retain any proceeds from the disposal of a vehicle under this section that—
 
@@ -12125,6 +12128,8 @@ The council shall take all sufficient precautions for the general safety of the 
 <details><summary>Amendment history</summary>
 
 - Sections 356A and 356B were inserted, as from 28 June 2006, by [section 5](../2006/27-local-government-act-1974-amendment-act-2006.md#DLM373984) Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356A(2)(b)(ii): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356A(7)(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356A(11) **territorial authority**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -23090,7 +23095,7 @@ Where any road or part of a road is closed under [clause 11(e)](#DLM425712), the
 - (a) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and any bylaws made under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of that Act:
 - (b) the [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037):
 - (c) the Transport (Drivers Licensing) Regulations 1985:
-- (d) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
+- (d) *\[Repealed\]*
 - (e) the Transport (Vehicle Registration and Licensing) Notice 1986:
 - (ea) the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (f) Any enactment made in substitution for any enactment referred to in paragraphs (a) to (ea)—
@@ -23102,6 +23107,7 @@ not to be a road; but nothing in this clause shall affect the status of the road
 - Clauses 11A to 11C were inserted, as from 14 August 1986, by [section 14(1)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93868) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 - Paragraph (ea) was inserted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Paragraph (f) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the expression “paragraphs (a) to (ea)” for the expression “paragraphs (a) to (e)”.
+- Schedule 10 clause 11C(d): repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -23437,7 +23443,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -23454,6 +23460,8 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sect
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [section 27](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924944)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Waste Minimisation Act 2008 (2008 No 89): [section 61](../2008/89-waste-minimisation-act-2008.md#DLM1154640)
 
