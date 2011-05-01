@@ -9,17 +9,19 @@ assent: "1989-03-22"
 
 # Superannuation Schemes Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 22 March 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Treasury.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
 
 An Act to provide for the registration of superannuation schemes, and to provide a procedure to enable both benefits payable from superannuation schemes and annuities to be reduced as a result of changes in taxation
 
@@ -29,9 +31,9 @@ An Act to provide for the registration of superannuation schemes, and to provide
 
 (1) This Act may be cited as the Superannuation Schemes Act 1989.
 
-(2) [Section 32](#DLM144055) of this Act shall come into force on the 1st day of April 1990.
+(2) [Section 32](#DLM144055) shall come into force on 1 April 1990.
 
-(3) Except as provided in subsection (2) of this section, this Act shall come into force on the day on which it receives the Royal assent.
+(3) Except as provided in subsection (2), this Act shall come into force on the day on which it receives the Royal assent.
 
 <a id="DLM143297"></a>
 
@@ -58,7 +60,7 @@ An Act to provide for the registration of superannuation schemes, and to provide
 
 **employer** means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this subsection) any earnings as an employee
 
-**Government Actuary** includes any person for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
 **investment manager**, in relation to any superannuation scheme, means a person (if any) to whom the trustees have contracted the investment of some or all of the funds of the scheme
 
@@ -73,7 +75,7 @@ An Act to provide for the registration of superannuation schemes, and to provide
 
 **registered superannuation scheme** or **registered scheme** means a superannuation scheme that, for the time being, is registered under this Act
 
-**solicitor** means a person enrolled as a barrister and solicitor of the Court under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+**solicitor** means a person enrolled as a barrister and solicitor of the court under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 **superannuation scheme** or **scheme** has the meaning given to it in [section 2A](#DLM143741)
 
@@ -90,13 +92,14 @@ An Act to provide for the registration of superannuation schemes, and to provide
 
 - Section 2(1) **auditor**: substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 2(1) **auditor**: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 2(1) **beneficiary**: substituted, on 1 August 1990, by section 2(1) and (2) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
+- Section 2(1) **beneficiary**: substituted, on 1 August 1990, by section 2(1) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
 - Section 2(1) **complying fund rules**: inserted, on 18 December 2006, by [section 235](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401692) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **KiwiSaver scheme**: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Section 2(1) **member**: substituted, on 1 August 1990, by section 2(1) and (2) respectively, of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
+- Section 2(1) **member**: substituted, on 1 August 1990, by section 2(2) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
 - Section 2(1) **participation agreement**: inserted, on 19 December 2007, by [section 105](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 2(1) **superannuation scheme or scheme**: amended, on 1 August 1990, by section 2(3) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
-- Section 2(1) **superannuation scheme or scheme**: substituted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 2(1) **superannuation scheme** or **scheme**: substituted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 
 </details>
 
@@ -111,7 +114,7 @@ An Act to provide for the registration of superannuation schemes, and to provide
   - (ii) any arrangement constituted under an Act of the Parliament of New Zealand, other than the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), principally for the purpose of providing retirement benefits to natural persons; but
 - (b) does not include any scheme that is registered as a KiwiSaver scheme.
 
-(2) In Acts other than this Act, **superannuation scheme** or **scheme** includes a KiwiSaver scheme to the extent set out in [section 118](../2006/40-kiwisaver-act-2006.md#DLM379129) of the KiwiSaver Act 2006.
+(2) In Acts other than this Act, **superannuation scheme or scheme** includes a KiwiSaver scheme to the extent set out in [section 118](../2006/40-kiwisaver-act-2006.md#DLM379129) of the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -130,37 +133,57 @@ An Act to provide for the registration of superannuation schemes, and to provide
 (1) The trustees of any superannuation scheme—
 
 - (a) that is governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
-- (b) that has at least one trustee who is a New Zealand resident,—
+- (b) that has at least 1 trustee who is a New Zealand resident,—
 
-may apply to the Government Actuary for registration of the scheme.
+may apply to the FMA for registration of the scheme.
 
 (2) Every such application shall be accompanied by a copy of the trust deed and of every amendment to the trust deed.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM143749"></a>
 
 #### 4 Applications for registration of scheme constituted under Act of Parliament
 
-(1) The person appointed to administer any superannuation scheme that is constituted under an Act of the Parliament of New Zealand may apply to the Government Actuary for registration of the scheme.
+(1) The person appointed to administer any superannuation scheme that is constituted under an Act of the Parliament of New Zealand may apply to the FMA for registration of the scheme.
 
 (2) Every such application shall be accompanied by a copy of the Act of Parliament and any other documents governing the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM143750"></a>
 
 #### 5 Matters required to be specified in application
 
-Every application for registration shall specify the matters set out in [Schedule 1](#DLM144243) to this Act.
+Every application for registration shall specify the matters set out in [Schedule 1](#DLM144243).
 
 <a id="DLM143751"></a>
 
 #### 6 Registration of schemes
 
-(1) The Government Actuary shall register a scheme within 14 days after receiving the application and the documents required to accompany the application.
+(1) The FMA must register a scheme within 14 days after receiving the application and the documents required to accompany the application.
 
 (2) The registration shall be deemed to take effect on whichever date is the latest of—
 
 - (a) the commencement date of the scheme:
-- (b) the date on which the Government Actuary received the application and the documents required to accompany the application:
-- (c) such date as may be determined by agreement between the trustees and the Government Actuary.
+- (b) the date on which the FMA received the application and the documents required to accompany the application:
+- (c) such date as may be determined by agreement between the trustees and the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 6(2)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 6(2)(c): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Trust deeds
 
@@ -208,7 +231,7 @@ There shall be implied in every trust deed of a registered superannuation scheme
 - (a) would be contrary to or have the effect of nullifying or reversing or amending any matter stated in the trust deed, or any provision implied in the trust deed by this Act; or
 - (b) would have the effect of extending or varying or limiting the scope of the trust deed in any material particular—
 
-shall be effected otherwise than by way of amendment to the trust deed in accordance with [section 12](#DLM143775) of this Act.
+shall be effected otherwise than by way of amendment to the trust deed in accordance with [section 12](#DLM143775).
 
 <details><summary>Amendment history</summary>
 
@@ -231,8 +254,8 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 (2A) The persons referred to in subsection (2) are—
 
-- (a) all members and beneficiaries of each registered superannuation scheme (other than those members and beneficiaries that, in the opinion of the Government Actuary, are not likely to be materially affected by the proposed transfer referred to in that subsection); and
-- (b) the Government Actuary.
+- (a) all members and beneficiaries of each registered superannuation scheme (other than those members and beneficiaries that, in the opinion of the FMA, are not likely to be materially affected by the proposed transfer referred to in that subsection); and
+- (b) the FMA.
 
 (2B) At least 1 month before the date by which the written consent of members and beneficiaries to a proposed transfer referred to in subsection (2) must be received by the trustees of each registered superannuation scheme affected,—
 
@@ -240,19 +263,19 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
   - (i) the proposed transfer and its implications for members and beneficiaries; and
   - (ii) the date on which the proposed transfer is to occur; and
   - (iii) the date by which the written consent of members and beneficiaries to the proposed transfer must be received by the trustees; and
-  - (iv) the fact that a copy of the notice has been forwarded to the Government Actuary; and
-- (b) the trustees must notify the Government Actuary in writing of—
+  - (iv) the fact that a copy of the notice has been forwarded to the FMA; and
+- (b) the trustees must notify the FMA in writing of—
   - (i) the proposed transfer and its implications for members and beneficiaries; and
   - (ii) the date on which the proposed transfer is to occur; and
   - (iii) the date by which the written consent of members and beneficiaries to the proposed transfer must be received by the trustees.
 
-(3) The giving of notice under subsection (2) of this section shall not derogate from the need to comply with any other provision of this Act.
+(3) The giving of notice under subsection (2) shall not derogate from the need to comply with any other provision of this Act.
 
-(4) For the purposes of [section 20](#DLM144012) of this Act, and without limiting the provisions of that section, it shall be a ground for the Government Actuary to have reasonable cause to believe that a particular registered scheme to which members are transferred fails to meet the requirements of this section if—
+(4) For the purposes of [section 20](#DLM144012), and without limiting the provisions of that section, it shall be a ground for the FMA to have reasonable cause to believe that a particular registered scheme to which members are transferred fails to meet the requirements of this section if—
 
-- (a) over any 12 month period, either—
-  - (i) twenty percent or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
-  - (ii) the number of members or beneficiaries of the particular registered scheme is increased by 20 percent or more by reason of any transfer of members and beneficiaries from any other scheme; and
+- (a) over any 12-month period, either—
+  - (i) 20% or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
+  - (ii) the number of members or beneficiaries of the particular registered scheme is increased by 20% or more by reason of any transfer of members and beneficiaries from any other scheme; and
 - (b) the members and beneficiaries of the particular registered scheme have not been notified of the transfer, or any notification given has not adequately set out the implications of the transfer.
 
 (5) For the purpose of this section, references to the transfer of members or beneficiaries from one scheme to another include references to transfers of members or beneficiaries from one section of a registered scheme to another section of the same scheme.
@@ -262,44 +285,58 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 - Section 9B: inserted, on 1 August 1990, by section 2 of the Superannuation Schemes Amendment Act (No 2) 1990 (1990 No 80).
 - Section 9B(1A): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 9B(2): substituted, on 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
-- Section 9B(2A) and (2B): inserted, on 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2A): inserted, on 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2A)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2A)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2B): inserted, on 3 May 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2B)(a)(iv): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2B)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM143762"></a>
 
-#### 9BAA When Government Actuary may approve transfers without consent of members and beneficiaries
+#### 9BAA When FMA may approve transfers without consent of members and beneficiaries
 
-(1) The requirement in [section 9B](#DLM143758) to obtain the written consent of all or any of the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+(1) The requirement in [section 9B](#DLM143758) to obtain the written consent of all or any of the members and beneficiaries of a scheme does not apply if the FMA approves the transfer under this section.
 
 (1B) This section applies despite anything to the contrary in a scheme's trust deed.
 
-(2) The Government Actuary may approve the transfer if, and only if, the Government Actuary is satisfied that—
+(2) The FMA may approve the transfer if, and only if, the FMA is satisfied that—
 
 - (a) the terms and conditions of the scheme to which the members or beneficiaries are to be transferred (**new scheme**) are no less favourable to members or beneficiaries than the terms and conditions of the scheme from which they are being transferred (**old scheme**); and
 - (b) the transfer is otherwise reasonable in all the circumstances (including having regard to the value of the assets transferred from the old scheme to the new scheme); and
 - (c) the procedure in [section 9BAB](#DLM143766) has been followed.
 
-(3) The Government Actuary may decline to approve a transfer if the Government Actuary considers that the transfer would adversely affect the interests of all or any of the members and beneficiaries of the old scheme in any material way.
+(3) The FMA may decline to approve a transfer if the FMA considers that the transfer would adversely affect the interests of all or any of the members and beneficiaries of the old scheme in any material way.
 
-(4) In determining whether subsection (2) or (3) applies, the Government Actuary may—
+(4) In determining whether subsection (2) or (3) applies, the FMA may—
 
 - (a) have regard to the likely effect of the new scheme on benefits to members and beneficiaries as a whole; and
-- (b) have regard to any other matter that the Government Actuary considers relevant.
+- (b) have regard to any other matter that the FMA considers relevant.
 
-(4B) For a transfer that the Government Actuary has approved,—
+(4B) For a transfer that the FMA has approved,—
 
 - (a) each relevant member of the old scheme is treated as offering to be a member of the new scheme on the terms and conditions for that new scheme; and
 - (b) the trustee of the new scheme is treated as accepting the member's offer.
 
-(5) The Government Actuary may publish, in any form that the Government Actuary considers fit, guidance as to matters that the Government Actuary considers relevant under this section (including principles that the Government Actuary may use to decide whether to approve the transfer).
+(5) The FMA may publish, in any form that the FMA considers fit, guidance as to matters that the FMA considers relevant under this section (including principles that the FMA may use to decide whether to approve the transfer).
 
 <details><summary>Amendment history</summary>
 
 - Section 9BAA: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 9BAA heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAA(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 9BAA(1): amended, on 19 December 2007, by [section 106(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 9BAA(1B): inserted, on 19 December 2007, by [section 106(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAA(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAA(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAA(4)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 9BAA(4B): inserted, on 19 December 2007, by [section 106(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(4B): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAA(5): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -307,47 +344,57 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 #### 9BAB How approval under section 9BAA may be granted
 
-(1) The Government Actuary may accept an application for approval under [section 9BAA](#DLM143762) that is made by all or any of the trustees of the old scheme, the trustees of the new scheme, or a relevant employer, provided that the Government Actuary is satisfied that—
+(1) The FMA may accept an application for approval under [section 9BAA](#DLM143762) that is made by all or any of the trustees of the old scheme, the trustees of the new scheme, or a relevant employer, provided that the FMA is satisfied that—
 
 - (a) it is reasonable in all of the circumstances of the case that the person have standing to make the application; and
-- (b) the person falls within a class specified in any guidelines published by the Government Actuary (if any) for the purposes of this subsection.
+- (b) the person falls within a class specified in any guidelines published by the FMA (if any) for the purposes of this subsection.
 
-(2) The Government Actuary may require the applicant to give the Government Actuary, with the application or at any later time,—
+(2) The FMA may require the applicant to give the FMA, with the application or at any later time,—
 
-- (a) a certificate, signed by a person of any class specified by the Government Actuary, that the transfer meets the requirements of [section 9BAA](#DLM143762); and
+- (a) a certificate, signed by a person of any class specified by the FMA, that the transfer meets the requirements of [section 9BAA](#DLM143762); and
 - (b) any other information about the new scheme, the old scheme, or the transfer.
 
 (3) The applicant must give notice to every member and beneficiary to whom the transfer will relate—
 
 - (a) that the applicant has applied for approval to transfer the members and beneficiaries without their written consent; and
-- (b) that the member or beneficiary may make submissions to the Government Actuary about the transfer.
+- (b) that the member or beneficiary may make submissions to the FMA about the transfer.
 
-(4) The Government Actuary must have regard to any submission before deciding whether or not to give approval.
+(4) The FMA must have regard to any submission before deciding whether or not to give approval.
 
-(5) The Government Actuary may give approval subject to any terms and conditions that the Government Actuary may specify in the notice of approval, and the approval is effective only if the transfer is carried out in accordance with those terms and conditions.
+(5) The FMA may give approval subject to any terms and conditions that the FMA may specify in the notice of approval, and the approval is effective only if the transfer is carried out in accordance with those terms and conditions.
 
 (6) To avoid doubt, any approval given under this section is subject to [section 23](#DLM144032).
 
 <details><summary>Amendment history</summary>
 
 - Section 9BAB: inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 9BAB(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(1)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(3)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BAB(5): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM143768"></a>
 
-#### 9BA Government Actuary may exempt trustees from requirement to obtain written consent of all members and beneficiaries
+#### 9BA FMA may exempt trustees from requirement to obtain written consent of all members and beneficiaries
 
-(1) The Government Actuary may exempt trustees of a registered superannuation scheme from the requirement to obtain the written consent of all members and beneficiaries of the scheme under [sections 9](#DLM143755) and [9B](#DLM143758) if the Government Actuary is satisfied that—
+(1) The FMA may exempt trustees of a registered superannuation scheme from the requirement to obtain the written consent of all members and beneficiaries of the scheme under [sections 9](#DLM143755) and [9B](#DLM143758) if the FMA is satisfied that—
 
 - (a) the trustees have not been able to contact all members or beneficiaries of the scheme despite having taken all reasonable steps to do so; and
 - (b) the proposed action is not unreasonable in relation to the best interests of any member or beneficiary who has not been contacted.
 
-(2) To avoid doubt, any exemption given by the Government Actuary under this section is subject to [section 23](#DLM144032).
+(2) To avoid doubt, any exemption given by the FMA under this section is subject to [section 23](#DLM144032).
 
 <details><summary>Amendment history</summary>
 
 - Section 9BA: inserted, on 3 May 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9BA heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BA(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9BA(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -357,14 +404,14 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 (1) Notwithstanding anything contained in the trust deed of any registered superannuation scheme, there shall be implied in every such trust deed a provision that a beneficiary who continues to be employed by an employer after that beneficiary's expected age or date of retirement (as defined in the trust deed of that registered superannuation scheme) may elect to defer the receipt of any benefit which the beneficiary is eligible to receive under that superannuation scheme until the date upon which the beneficiary ceases to be employed by that employer.
 
-(2) Nothing in subsection (1) of this section or in the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) has the effect of requiring either an employer or a beneficiary to continue to contribute, or to cease to contribute, to a registered superannuation scheme after the beneficiary's expected age or date of retirement, as defined in the trust deed of that registered superannuation scheme.
+(2) Nothing in subsection (1) or in the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) has the effect of requiring either an employer or a beneficiary to continue to contribute, or to cease to contribute, to a registered superannuation scheme after the beneficiary's expected age or date of retirement, as defined in the trust deed of that registered superannuation scheme.
 
-(3) Where a beneficiary has the right, under the provision described in subsection (1) of this section, to elect to defer receipt of any benefit which the beneficiary is eligible to receive under the superannuation scheme, the trustees of the scheme shall inform the beneficiary in writing of that right.
+(3) Where a beneficiary has the right, under the provision described in subsection (1), to elect to defer receipt of any benefit which the beneficiary is eligible to receive under the superannuation scheme, the trustees of the scheme shall inform the beneficiary in writing of that right.
 
 <details><summary>Amendment history</summary>
 
 - Section 9C: inserted, on 1 April 1992, by section 21 of the Human Rights Commission Amendment Act 1992 (1992 No 16).
-- Section 9C(2): amended by substituting a reference to the Human Rights Act (1993 No 82), being the corresponding enactment in force, for a reference to the repealed Human Rights Commission Act 1977 (1977 No 49)
+- Section 9C(2): amended, on 1 February 1994, pursuant to [section 146](../1993/82-human-rights-act-1993.md#DLM305712) of the Human Rights Act 1993 (1993 No 82).
 
 </details>
 
@@ -390,15 +437,21 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 #### 10 Implied provision as to reversion of scheme assets to employer
 
-There shall be implied in every trust deed of a registered superannuation scheme that provides for the reversion of any assets of the scheme to any employer, a provision that no part of the assets shall so revert without the prior written consent of the Government Actuary.
+There shall be implied in every trust deed of a registered superannuation scheme that provides for the reversion of any assets of the scheme to any employer, a provision that no part of the assets shall so revert without the prior written consent of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM143774"></a>
 
 #### 11 Application and enforcement of implied provisions
 
-(1) [Sections 8 to 10](#DLM143754) of this Act shall apply notwithstanding anything to the contrary in the trust deed.
+(1) [Sections 8 to 10](#DLM143754) shall apply notwithstanding anything to the contrary in the trust deed.
 
-(2) Every provision implied in a trust deed in accordance with [sections 8 to 10](#DLM143754) of this Act shall be enforceable by the trustees or any member of the scheme.
+(2) Every provision implied in a trust deed in accordance with [sections 8 to 10](#DLM143754) shall be enforceable by the trustees or any member of the scheme.
 
 <a id="DLM143775"></a>
 
@@ -406,10 +459,16 @@ There shall be implied in every trust deed of a registered superannuation scheme
 
 (1) The trustees of a registered superannuation scheme shall, before any amendment is made to the trust deed,—
 
-- (a) give a certificate that the trust deed, when amended as proposed, will comply with [section 7](#DLM143753) of this Act, and will not contain any provision that is contrary to those implied by [sections 8 to 10](#DLM143754) of this Act; or
+- (a) give a certificate that the trust deed, when amended as proposed, will comply with [section 7](#DLM143753), and will not contain any provision that is contrary to those implied by [sections 8 to 10](#DLM143754); or
 - (b) obtain a certificate to that effect from the administration manager of the scheme or a solicitor.
 
-(2) Within 14 days after any amendment to the trust deed is made, the trustees shall lodge a copy of that certificate and a copy of the amendment with the Government Actuary.
+(2) Within 14 days after any amendment to the trust deed is made, the trustees shall lodge a copy of that certificate and a copy of the amendment with the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Financial information
 
@@ -425,7 +484,7 @@ There shall be implied in every trust deed of a registered superannuation scheme
 
 (2) The annual accounts in respect of the scheme need not be audited if—
 
-- (a) the scheme is fully managed by an administration manager that provides to the Government Actuary annual audited accounts in respect of its total business; and
+- (a) the scheme is fully managed by an administration manager that provides to the FMA annual audited accounts in respect of its total business; and
 - (b) that administration manager has prepared annual accounts in respect of the scheme that comply with generally accepted accounting practice (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
 - (c) the auditor of the administration manager certifies annually that adequate accounting systems, records, and methods of internal control are in place to ensure that the accounts prepared by the administration manager in respect of each scheme fully managed by the administration manager correctly present each scheme's financial affairs; and
 - (d) the administration manager certifies that the accounts prepared in respect of the scheme correctly present its financial affairs; and
@@ -436,6 +495,7 @@ There shall be implied in every trust deed of a registered superannuation scheme
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(b): substituted, on 3 May 2001, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 13(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 13(2)(b): substituted, on 3 May 2001, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
 
 </details>
@@ -446,18 +506,18 @@ There shall be implied in every trust deed of a registered superannuation scheme
 
 (1) The trustees of a registered superannuation scheme shall, within 5 months after the end of each financial year, prepare a report on the scheme for that year.
 
-(2) The annual report shall include the matters specified in [Schedule 2](#DLM144244) to this Act.
+(2) The annual report shall include the matters specified in [Schedule 2](#DLM144244).
 
-(3) The trustees must send to the Government Actuary a copy of the completed report within 28 days after its completion, and, if only abridged accounts are contained in the report, a copy of the annual accounts.
+(3) The trustees must send to the FMA a copy of the completed report within 28 days after its completion, and, if only abridged accounts are contained in the report, a copy of the annual accounts.
 
-(4) This section is subject to [section 124](../2006/40-kiwisaver-act-2006.md#DLM379135) of the KiwiSaver Act 2006.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 3 May 2001, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
-- Section 14(3): substituted, on on 3 May 2001, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
 - Section 14(3): substituted, on 15 April 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Section 14(4): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 14(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 14(4): repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
 </details>
 
@@ -474,16 +534,23 @@ the trustees shall ensure that an actuary examines the financial position of the
 
 (2) The trustees shall ensure that the report of the actuary in respect of each such examination is received no later than 7 months after the date as at which the financial position of the scheme was examined.
 
-(3) The trustees must send a copy of the report of the actuary to the Government Actuary within 28 days after the date of its receipt by the trustees.
+(3) The trustees must send a copy of the report of the actuary to the FMA within 28 days after the date of its receipt by the trustees.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(2): amended, on 3 May 2001, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
-- Section 15(3): substituted on 3 May 2001, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 15(3): substituted, on 3 May 2001, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 15(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 ### Prospective members' rights to information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+
+</details>
 
 <a id="DLM143789"></a>
 
@@ -494,13 +561,13 @@ the trustees shall ensure that an actuary examines the financial position of the
 - (a) to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under [section 15](#DLM143785):
 - (b) to receive, upon payment of a reasonable fee, a copy of the trust deed or a copy of any of those reports:
 - (c) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under [section 15](#DLM143785):
-- (d) to receive a copy of the annual accounts and any auditor' s report or, if that report is not required or produced, the certificates required by [section 13(2)](#DLM143777).
+- (d) to receive a copy of the annual accounts and any auditor's report or, if that report is not required or produced, the certificates required by [section 13(2)](#DLM143777).
 
 (2) Nothing in this section limits any provision in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 15A and its preceeding heading: inserted, on 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 15A: inserted, on 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 
 </details>
 
@@ -518,7 +585,7 @@ the trustees shall ensure that an actuary examines the financial position of the
   - (iii) the member's principal rights and benefits, including rights and benefits upon the scheme being wound up:
   - (iv) any circumstances which it would be reasonable to expect the trustees to foresee in which, given the nature of the scheme, any benefit could be expected to reduce over time:
   - (v) any circumstances which it would be reasonable to expect the trustees to foresee in which, given the nature of the scheme, any member could be expected to receive less from the scheme than the contributions made by the member:
-  - (vi) the member's right to request the information required to be supplied by [section 17(b)](#DLM143794) of this Act:
+  - (vi) the member's right to request the information required to be supplied by [section 17(b)](#DLM143794):
 - (b) be given a copy of the most recent annual report of the trustees, or, if there is no such report, be advised in writing of—
   - (i) the names of the trustees and any administration manager and every investment manager of the scheme (if any); and
   - (ii) the name and address of the person to whom all correspondence from the members to the trustees should be sent.
@@ -527,7 +594,7 @@ the trustees shall ensure that an actuary examines the financial position of the
 
 <details><summary>Amendment history</summary>
 
-- Section 16(2): inserted, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
+- Section 16(2): added, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
 
 </details>
 
@@ -540,19 +607,19 @@ the trustees shall ensure that an actuary examines the financial position of the
 - (a) be given, within 6 months of the close of each financial year of the scheme, a copy of the annual report of the trustees in respect of that year; and
 - (b) have the right, upon request,—
   - (i) to receive an estimate of the member's benefits:
-  - (ii) to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under [section 15](#DLM143785) of this Act:
-  - (iii) to receive, upon payment of a reasonable fee, a copy of the trust deed or a copy of any such report.
-  - (iv) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under [section 15](#DLM143785) of this Act.
+  - (ii) to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under [section 15](#DLM143785):
+  - (iii) to receive, upon payment of a reasonable fee, a copy of the trust deed or a copy of any such report:
+  - (iv) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under [section 15](#DLM143785):
   - (v) to receive a copy of the annual accounts and any auditor's report or, if that report is not required or produced, the certificates required by [section 13(2)](#DLM143777).
 
-(2) Nothing in this section limits [sections 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or any other provision of the Securities Act 1978.
+(2) Nothing in this section limits [sections 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) to 54C or any other provision of the Securities Act 1978.
 
-(3) Each member of a registered superannuation scheme to which [section 15](#DLM143785) of this Act applies, who is considering a proposed change to the member's benefits, shall have the right, upon request, to receive—
+(3) Each member of a registered superannuation scheme to which [section 15](#DLM143785) applies, who is considering a proposed change to the member's benefits, shall have the right, upon request, to receive—
 
 - (a) a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the benefits under consideration; and
 - (b) where different assumptions and bases of calculation have, within the last 12 months, been applied in determining benefits similar to those under consideration, a statement of the reasons why different assumptions and bases applied.
 
-(4) For the purposes of subsection (3) of this section, **a proposed change** includes but is not limited to—
+(4) For the purposes of subsection (3), **a proposed change** includes but is not limited to—
 
 - (a) an election to convert any benefit into a lump sum:
 - (b) an election to defer receipt of a benefit:
@@ -562,10 +629,12 @@ the trustees shall ensure that an actuary examines the financial position of the
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(b)(iv): inserted, on 2 September 1996, by section 2(1) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
-- Section 17(1)(b)(v): inserted, on 15 April 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Section 17(2): inserted by, on 1 October 1997, [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
-- Section 17(3) and (4): inserted, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(1)(b)(iv): added, on 2 September 1996, by section 2(1) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(1)(b)(v): added, on 15 April 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 17(2): added, on 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
+- Section 17(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 17(3): added, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(4): added, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
 
 </details>
 
@@ -575,26 +644,32 @@ the trustees shall ensure that an actuary examines the financial position of the
 
 #### 18 Non-resident trustees
 
-The trustees of any registered superannuation scheme that is not constituted under an Act of the Parliament of New Zealand shall notify the Government Actuary as soon as practicable after the scheme ceases to have a trustee who is a New Zealand resident.
+The trustees of any registered superannuation scheme that is not constituted under an Act of the Parliament of New Zealand shall notify the FMA as soon as practicable after the scheme ceases to have a trustee who is a New Zealand resident.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Disclosure of information
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 September 1996, by section 3 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Heading: inserted, on 2 September 1996, by section 3 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
 
 </details>
 
 <a id="DLM144003"></a>
 
-#### 18A Disclosure of information to Government Actuary
+#### 18A Disclosure of information to FMA
 
 (1) Every person—
 
 - (a) who holds office as an administration manager, investment manager, actuary, or auditor of a registered superannuation scheme; and
 - (b) who forms an opinion in the course of, or in connection with, the performance of the functions of that office that there is a serious problem with the scheme,—
 
-shall disclose to the Government Actuary information relating to the affairs of the scheme obtained in the course of holding that office.
+shall disclose to the FMA information relating to the affairs of the scheme obtained in the course of holding that office.
 
 (2) For the purposes of this section, **a serious problem** means—
 
@@ -602,15 +677,18 @@ shall disclose to the Government Actuary information relating to the affairs of 
 - (b) the financial position of the scheme, or the security of benefits, or the management of the scheme, is inadequate; or
 - (c) for a registered scheme approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the registered scheme no longer meets the requirements in [section 35(1)(a) to (c)](#DLM144060).
 
-(3) For the avoidance of doubt, subsection (1) of this section does not require any person who holds office as an administration manager, investment manager, actuary, or auditor of a registered superannuation scheme to carry out functions additional to those functions that he or she would ordinarily carry out in the course of holding that office, other than to disclose to the Government Actuary information relating to the affairs of the scheme.
+(3) For the avoidance of doubt, subsection (1) does not require any person who holds office as an administration manager, investment manager, actuary, or auditor of a registered superannuation scheme to carry out functions additional to those functions that he or she would ordinarily carry out in the course of holding that office, other than to disclose to the FMA information relating to the affairs of the scheme.
 
-Superannuation Industry (Supervision) Act 1993 (Australia), s 129
+Superannuation Industry (Supervision) Act 1993 s 129 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 2 September 1996, by section 3 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
-- Section 18A(2)(b): amended, on 18 December 2006, by [section 236(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401695) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
-- Section 18A(2)(c): inserted, on 18 December 2006, by [section 236(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401695) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 18A heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 18A(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 18A(2)(b): amended, on 18 December 2006, by [section 236(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401695) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 18A(2)(c): added, on 18 December 2006, by [section 236(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401695) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 18A(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -618,69 +696,93 @@ Superannuation Industry (Supervision) Act 1993 (Australia), s 129
 
 #### 18B Protection of administration managers, investment managers, actuaries, and auditors
 
-(1) No civil, criminal, or disciplinary proceedings shall lie against any administration manager, investment manager, actuary, or auditor arising from the disclosure in good faith of information to the Government Actuary under [section 18A](#DLM144003) of this Act.
+(1) No civil, criminal, or disciplinary proceedings shall lie against any administration manager, investment manager, actuary, or auditor arising from the disclosure in good faith of information to the FMA under [section 18A](#DLM144003).
 
-(2) No person shall remove from office, or terminate the contract of appointment of, any administration manager, investment manager, actuary, or auditor by reason of the disclosure in good faith of information to the Government Actuary under [section 18A](#DLM144003) of this Act.
+(2) No person shall remove from office, or terminate the contract of appointment of, any administration manager, investment manager, actuary, or auditor by reason of the disclosure in good faith of information to the FMA under [section 18A](#DLM144003).
 
 (3) No tribunal, body, or authority, having jurisdiction in respect of the professional conduct of any administration manager, investment manager, actuary, or auditor shall make any order against, or do any act in relation to, that person in respect of the fact of such disclosure.
 
-(4) No information received by the Government Actuary under [section 18A](#DLM144003) of this Act shall be admissible as evidence in any proceedings against the administration manager, investment manager, actuary, or auditor concerned.
+(4) No information received by the FMA under [section 18A](#DLM144003) shall be admissible as evidence in any proceedings against the administration manager, investment manager, actuary, or auditor concerned.
 
-(5) Nothing in subsection (4) of this section shall limit the admissibility of any information obtained in any other way.
+(5) Nothing in subsection (4) shall limit the admissibility of any information obtained in any other way.
 
-1989 No 11 ;[s 15](11-corporations-investigation-and-management-act-1989.md#DLM144914) 1989 No 157 [s 98](157-reserve-bank-of-new-zealand-act-1989.md#DLM200752)
+1989 No 11 [s 15](11-corporations-investigation-and-management-act-1989.md#DLM144914); 1989 No 157 [s 98](157-reserve-bank-of-new-zealand-act-1989.md#DLM200752)
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 2 September 1996, by section 3 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 18B(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 18B(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 18B(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
-### Powers of Government Actuary as to cancellation of registration, etc
+### Powers of FMA as to cancellation of registration, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144011"></a>
 
 #### 19 Cancellation of registration
 
-(1) The Government Actuary may cancel the registration of a superannuation scheme—
+(1) The FMA may cancel the registration of a superannuation scheme—
 
-- (a) if a scheme that is not constituted under an Act of the Parliament of New Zealand ceases to have a trustee who is a New Zealand resident; or
-- (b) if the Government Actuary is satisfied on reasonable grounds that the scheme is no longer a superannuation scheme within the meaning of [section 2](#DLM143297) of this Act, and the Government Actuary has given not less than 28 days' notice in writing to the trustees.
+- (a) if a scheme that is not constituted under an Act of Parliament ceases to have a trustee who is a New Zealand resident; or
+- (b) if the FMA is satisfied on reasonable grounds that the scheme is no longer a superannuation scheme within the meaning of [section 2](#DLM143297) and the FMA has given not less than 28 days' notice in writing to the trustees.
 
-(2) The Government Actuary shall cancel the registration of a superannuation scheme upon receipt of an application by the trustees, if the Government Actuary is satisfied that the members and other beneficiaries of the scheme have been advised of the consequences of the scheme ceasing to be registered.
+(2) The FMA must cancel the registration of a superannuation scheme on receipt of an application by the trustees if the FMA is satisfied that the members and other beneficiaries of the scheme have been advised of the consequences of the scheme ceasing to be registered.
 
-(3) Where the registration of a scheme is cancelled, each provision set out in [sections 8 to 10](#DLM143754) of this Act shall continue to be implied in the trust deed of the scheme unless—
+(3) Where the registration of a scheme is cancelled, each provision set out in [sections 8](#DLM143754) to 10 continues to be implied in the trust deed of the scheme unless—
 
-- (a) evidence has been produced to the Government Actuary to his or her satisfaction that all of the members and other beneficiaries of the scheme have consented to the provision no longer applying; or
-- (b) in any other case the Government Actuary has notified the trustees in writing that he or she is satisfied that the provision is no longer necessary.
+- (a) evidence has been produced to the FMA to its satisfaction that all of the members and other beneficiaries of the scheme have consented to the provision no longer applying; or
+- (b) in any other case, the FMA has notified the trustees in writing that it is satisfied that the provision is no longer necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144012"></a>
 
-#### 20 Powers of Government Actuary in event of scheme operating in contravention of this Act, etc
+#### 20 Powers of FMA in event of scheme operating in contravention of this Act, etc
 
-(1) If, in respect of any registered superannuation scheme, the Government Actuary has reasonable cause to believe that—
+(1) If, in respect of any registered superannuation scheme, the FMA has reasonable cause to believe that—
 
 - (a) the scheme is not operating in accordance with this Act, and any regulations made under this Act, or fails to meet any requirements of this Act or any such regulations; or
 - (b) the financial position of the scheme, or the security of benefits, or the management of the scheme, is inadequate,—
 
-the Government Actuary may direct the trustees to supply all members of the scheme with such information as the Government Actuary may specify, and may, upon giving 28 days' notice in writing to the trustees,—
+the FMA may direct the trustees to supply all members of the scheme with such information as the FMA may specify, and may, upon giving 28 days' notice in writing to the trustees,—
 
 - (c) cancel the registration of the scheme; or
 - (d) direct the trustees or the administration manager or the investment manager, as the case may be, to operate the scheme in a specified manner; or
 - (e) order that the scheme be wound up.
 
-(2) The Government Actuary shall not give a direction under subsection (1)(d) of this section if the operation of the scheme in accordance with the direction would be contrary to the provisions of the trust deed or, in relation to a superannuation scheme constituted under an Act of the Parliament of New Zealand, the provisions of the documents governing the scheme.
+(2) The FMA must not give a direction under subsection (1)(d) if the operation of the scheme in accordance with the direction would be contrary to the provisions of the trust deed or, in relation to a superannuation scheme constituted under an Act of the Parliament of New Zealand, the provisions of the documents governing the scheme.
 
-(3) If the Government Actuary has reasonable cause to believe that any registered superannuation scheme has no members or other beneficiaries, the Government Actuary may, upon giving 28 days' notice in writing to the trustees,—
+(3) If the FMA has reasonable cause to believe that any registered superannuation scheme has no members or other beneficiaries, the FMA may, upon giving 28 days' notice in writing to the trustees,—
 
 - (a) cancel the registration of the scheme; or
 - (b) order that the scheme be wound up.
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 20(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 20(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 20(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Independent trustees
 
 <details><summary>Amendment history</summary>
 
-- This heading: inserted, on 2 September 1996, by section 4 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Heading: inserted, on 2 September 1996, by section 4 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
 
 </details>
 
@@ -710,13 +812,14 @@ the Government Actuary may direct the trustees to supply all members of the sche
 - (a) shall hold office as if he or she was designated or appointed under the trust deed of the scheme; and
 - (b) is entitled to be paid out of the assets of the scheme, reasonable remuneration for, and any expenses reasonably incurred by that person in, acting in his or her capacity as a trustee of the scheme.
 
-Pensions Act 1995 (UK), ss 23, 25
+Pensions Act 1995 ss 23, 25 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 2 September 1996, by section 4 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
 - Section 20A(1): substituted, on 15 April 2004, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Section 20A(1A) and (1B): inserted, on 15 April 2004, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 20A(1A): inserted, on 15 April 2004, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 20A(1B): inserted, on 15 April 2004, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 20A(2): amended, on 15 April 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 
 </details>
@@ -729,32 +832,38 @@ Pensions Act 1995 (UK), ss 23, 25
 
 (1) Where a registered superannuation scheme is wound up, the trustees—
 
-- (a) shall, within 14 days after a winding up resolution is made, lodge a copy of that resolution with the Government Actuary:
+- (a) shall, within 14 days after a winding up resolution is made, lodge a copy of that resolution with the FMA:
 - (b) must, within 5 months of the date on which the winding up takes effect, ensure that final accounts of the scheme, showing the financial position of the scheme as at the date on which the winding up takes effect, are prepared:
-- (c) must, within 5 months of the date on which the winding up takes effect, ensure that those final accounts are audited or, in an appropriate case, that the requisite certificates in respect of those accounts are provided in accordance with [section 13(2)](#DLM143777) of this Act:
-- (d) must, within 28 day after the final accounts have been audited or those certificates have been provided,—
-  - (i) send a copy of those accounts to the Government Actuary and to every person who was a member of the scheme immediately before it was wound up; and
-  - (ii) advise the Government Actuary and the members in writing as to the manner in which the assets of the scheme are to be distributed:
-- (e) shall inform the Government Actuary of the date on which the distribution of the assets is completed.
+- (c) must, within 5 months of the date on which the winding up takes effect, ensure that those final accounts are audited or, in an appropriate case, that the requisite certificates in respect of those accounts are provided in accordance with [section 13(2)](#DLM143777):
+- (d) must, within 28 days after the final accounts have been audited or those certificates have been provided,—
+  - (i) send a copy of those accounts to the FMA and to every person who was a member of the scheme immediately before it was wound up; and
+  - (ii) advise the FMA and the members in writing as to the manner in which the assets of the scheme are to be distributed:
+- (e) shall inform the FMA of the date on which the distribution of the assets is completed.
 
-(1A) The Government Actuary may, by notice in writing to the trustees, extend the time period within which the trustees must comply with any of the requirements set out in subsection (1)(b) to (d).
+(1A) The FMA may, by notice in writing to the trustees, extend the time period within which the trustees must comply with any of the requirements set out in subsection (1)(b) to (d).
 
 (2) Each person who was a member of a registered superannuation scheme immediately before its winding up shall continue to have the right, upon request,—
 
-- (a) to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under [section 15](#DLM143785) of this Act:
+- (a) to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under [section 15](#DLM143785):
 - (b) to receive, upon payment of a reasonable fee, a copy of the trust deed or of any such report:
-- (c) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under [section 15](#DLM143785) of this Act:
+- (c) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under [section 15](#DLM143785):
 - (d) to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the person's benefits.
 
 (3) Where a scheme is wound up, the registration shall be deemed to be cancelled as soon as the distribution of assets has been completed.
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 21(1)(b): amended, on 15 April 2004, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 21(1)(c): amended, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 21(1)(d): amended, on 15 April 2004, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 21(1)(d)(i): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 21(1)(d)(ii): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 21(1)(e): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 21(1A): inserted, on 15 April 2004, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Section 21(2)(c) and (d): inserted, on 2 September 1996, by section 5 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 21(1A): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 21(2)(c): added, on 2 September 1996, by section 5 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 21(2)(d): added, on 2 September 1996, by section 5 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
 
 </details>
 
@@ -764,12 +873,19 @@ Pensions Act 1995 (UK), ss 23, 25
 
 #### 22 Consent to reversion of assets to employer
 
-(1) The Government Actuary shall not give consent to the reversion of any assets of a superannuation scheme to any employer unless satisfied—
+(1) The FMA must not give consent to the reversion of any assets of a superannuation scheme to any employer unless satisfied—
 
 - (a) that sufficient assets would remain to support the accrued benefits of all members and other beneficiaries; and
 - (b) that the reversion is fair and equitable to the members and other beneficiaries, taking into account the manner in which the scheme acquired those assets.
 
-(2) For the purposes of subsection (1) of this section, **accrued benefits** means the benefits, whether vested, contingent, or discretionary, which the Government Actuary considers to be attributable to membership of the scheme up to the date of the reversion.
+(2) For the purposes of subsection (1), **accrued benefits** means the benefits, whether vested, contingent, or discretionary, which the FMA considers to be attributable to membership of the scheme up to the date of the reversion.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 22(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144031"></a>
 
@@ -777,38 +893,21 @@ Pensions Act 1995 (UK), ss 23, 25
 
 <a id="DLM144032"></a>
 
-#### 23 Objections and appeals against decisions of Government Actuary
+#### 23 Right of appeal against certain decisions of FMA
 
-(1) Any person who is dissatisfied with a decision made by the Government Actuary in the exercise of his or her powers, functions, and discretions under this Act or under section EY 11 of the Income Tax Act 2007 may object to that decision by notice in writing to the Government Actuary.
+(1) A person affected by a decision of the FMA under any of the following provisions may appeal against the decision to the High Court:
 
-(2) Every such objection shall be made within 28 days after notice of the decision is given, or within such extended time as the Government Actuary may allow on application made either before or after the expiration of the 28 day period.
+- (a) [section 19](#DLM144011) (cancellation of registration):
+- (b) [section 20](#DLM144012) (powers of FMA if scheme is operating in contravention of this Act):
+- (c) [section 34](#DLM144057) (approval of scheme as complying superannuation fund):
+- (d) [section 36](#DLM144065) (revocation of approval of scheme as complying superannuation fund):
+- (e) [section EY 11](../2007/97-income-tax-act-2007.md#DLM1515797) of the Income Tax Act 2007 (certain superannuation schemes exempted from being treated as schemes providing life insurance).
 
-(3) The Government Actuary shall, if the person objecting so requests, afford that person an opportunity of being heard by him or her within 28 days after receiving that request.
-
-(4) The Government Actuary shall, within 28 days after receiving the objection or holding any hearing requested under subsection (3) of this section, give notice in writing of his or her decision to the person who made the objection.
-
-(5) Any person whose objection is disallowed by the Government Actuary may appeal against that disallowance to the High Court.
-
-(6) *\[Repealed\]*
-
-(7) Every such appeal shall be made by notice of appeal, and shall be lodged with the Registrar of the High Court, together with a duplicate of that notice, within 28 days after the date on which the applicant was notified of the disallowance of the objection, or within such further time as the High Court may allow on application made either before or after the expiration of those 28 days.
-
-(8) Every such appeal shall be by way of rehearing of the matter in respect of which the Government Actuary made the decision.
-
-(9) In its determination of any appeal, the High Court may confirm, modify, or reverse the order or decision appealed against.
-
-(10) Subject to the provisions of this section, the procedure in respect of any such appeal shall be in accordance with the rules of the High Court.
-
-(11) *\[Repealed\]*
+(2) A decision against which an appeal is lodged under this section continues in force unless the High Court orders otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 23(1): amended, on 1 April 1993, by section 89 of the Income Tax Amendment Act (No 2) 1993 (1993 No 17),.
-- Section 23(1): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 23(4): substituted, on 15 December 1994, by section 2(1) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).
-- Section 23(6): repealed, on 15 December 1994, by section 2(2) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).
-- Section 23(11): repealed, on 15 December 1994, by section 2(2) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).
+- Section 23: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -816,7 +915,13 @@ Pensions Act 1995 (UK), ss 23, 25
 
 #### 24 Power of Government Actuary to require information
 
-The Government Actuary may require the trustees or administration manager of any registered superannuation scheme, or any superannuation scheme which has been registered under this Act but has ceased to be so registered, to supply to the Government Actuary such information in respect of the scheme as the Government Actuary may specify.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM144041"></a>
 
@@ -839,7 +944,7 @@ as and when required by this Act or any regulations made under this Act.
 
 (2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who—
 
-- (a) refuses or fails to carry out any direction or order of the Government Actuary made under [section 20](#DLM144012) of this Act; or
+- (a) refuses or fails to carry out any direction or order of the FMA made under [section 20](#DLM144012); or
 - (ab) fails to designate or appoint an independent trustee, if required to do so under [section 20A(1A)](#DLM144014), within 28 days of failing to be satisfied of the matters set out in that subsection; or
 - (b) makes any statement or supplies any report or certificate required by this Act knowing that it is false or misleading; or
 - (c) advertises or otherwise promotes, or describes in a written form, a registered superannuation scheme as a unit trust.
@@ -850,6 +955,7 @@ as and when required by this Act or any regulations made under this Act.
 
 - Section 25(1)(ab): inserted, on 15 April 2004, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Section 25(1A): inserted, on 15 April 2004, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 25(2)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 25(2)(ab): inserted, on 15 April 2004, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 
 </details>
@@ -858,25 +964,31 @@ as and when required by this Act or any regulations made under this Act.
 
 #### 26 Secrecy
 
-No person, being—
+<details><summary>Amendment history</summary>
 
-- (a) the Government Actuary or a former Government Actuary; or
-- (b) an officer or employee in the service of the Government Actuary; or
-- (c) a person who was formerly in the service of the Government Actuary,—
+- Section 26: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
-shall be required to produce in any Court or tribunal any book or document, or to divulge or communicate to any Court or tribunal any matter or thing coming under that person's notice in the performance of that person's duties, except when it is necessary to do so for the purposes of carrying into effect any provision of this Act or any regulations made under this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM144046"></a>
 
 #### 27 Personal liability
 
-Neither the Government Actuary, nor any person in the service of the Government Actuary, shall be personally liable for any act done or omitted to be done by the Government Actuary or any such person in good faith in pursuance or intended pursuance of the functions or powers of the Government Actuary under this Act.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM144047"></a>
 
-#### 28 Annual report by Government Actuary
+#### 28 Annual report by FMA
 
-(1) The Government Actuary must, within 3 months after the end of every financial year, report to the responsible Minister on the principal matters transacted under this Act during that year.
+(1) The FMA must, within 3 months after the end of every financial year, report to the responsible Minister on the principal matters transacted under this Act during that year.
 
 (2) Every report must be presented to the House of Representatives by the responsible Minister as soon as practicable after it has been received by that Minister.
 
@@ -885,6 +997,8 @@ Neither the Government Actuary, nor any person in the service of the Government 
 <details><summary>Amendment history</summary>
 
 - Section 28: substituted, on 3 June 1998, by [section 2](../1998/62-superannuation-schemes-amendment-act-1998.md#DLM426872) of the Superannuation Schemes Amendment Act 1998 (1998 No 62).
+- Section 28 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 28(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -892,7 +1006,13 @@ Neither the Government Actuary, nor any person in the service of the Government 
 
 #### 29 Fees
 
-Where any fee is payable in accordance with any regulations made under this Act, the Government Actuary may decline to take any action in respect of the matter for which the fee is payable, or decline to accept the document to which the fee relates, unless the fee, or an estimate of the fee, has been paid.
+Where any fee is payable in accordance with any regulations made under this Act, the FMA may decline to take any action in respect of the matter for which the fee is payable, or decline to accept the document to which the fee relates, unless the fee, or an estimate of the fee, has been paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144051"></a>
 
@@ -905,9 +1025,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 30(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 30(a): amended, on 1 August 1990, by section 3 of the Superannuation Amendment Act 1990 (1990 No 67).
-- Section 30(a): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -915,7 +1034,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 31 Consequential amendments
 
-(1) The enactments specified in [Schedule 3](#DLM144254) to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 3](#DLM144254) are hereby consequentially amended in the manner indicated in that schedule.
 
 (2) The Reserve Bank of New Zealand Amendment Act 1975 is hereby consequentially repealed.
 
@@ -923,20 +1042,20 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 32 Repeals, revocations, and consequential amendments taking effect on 1 April 1990
 
-(1) The following enactments are hereby repealed as from the commencement of the 1st day of April 1990:
+(1) The following enactments are hereby repealed as from the commencement of 1 April 1990:
 
 - (a) the Superannuation Schemes Act 1976:
 - (b) the Superannuation Schemes Amendment Act 1982:
 - (c) the Superannuation Schemes Amendment Act (No 2) 1982:
 - (d) the Superannuation Schemes Amendment Act 1987.
 
-(2) The following regulations are hereby revoked as from the commencement of the 1st day of April 1990:
+(2) The following regulations are hereby revoked as from the commencement of 1 April 1990:
 
 - (a) the Superannuation Schemes Regulations 1983 (SR 1983/34):
 - (b) the Superannuation Schemes Regulations 1983, Amendment No 1 (SR 1984/65):
 - (c) the Superannuation Schemes Regulations 1983, Amendment No 2 (SR 1987/59).
 
-(3) The enactments specified in [Schedule 4](#DLM144259) to this Act are hereby consequentially amended in the manner indicated in that Schedule as from the commencement of the 1st day of April 1990.
+(3) The enactments specified in [Schedule 4](#DLM144259) are hereby consequentially amended in the manner indicated in that schedule as from the commencement of 1 April 1990.
 
 <a id="DLM144056"></a>
 
@@ -948,16 +1067,18 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 #### 34 Complying superannuation funds
 
-(1) A person may apply to the Government Actuary for approval of a registered scheme as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+(1) A person may apply to the FMA for approval of a registered scheme as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(2) The application must be accompanied by all information necessary to satisfy the Government Actuary of the matters referred to in [section 35](#DLM144060).
+(2) The application must be accompanied by all information necessary to satisfy the FMA of the matters referred to in [section 35](#DLM144060).
 
 (3) The application must include a copy of any participation agreements that have been ratified by employers of employees in the scheme as applicable to the registered scheme.
 
 <details><summary>Amendment history</summary>
 
-- Section 34: substituted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 34(2): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 108(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107357) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 34: inserted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 34(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 34(2): substituted (with effect on 1 April 2007), on 19 December 2007, by [section 108(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107357) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 34(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 34(3): added, on 19 December 2007, by [section 108(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107357) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -966,7 +1087,7 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 #### 35 Dealing with applications for complying superannuation funds
 
-(1) The Government Actuary must complete consideration of whether or not the relevant registered scheme is approved as a complying superannuation fund, within 28 days after receiving an application from a person under [section 34](#DLM144057) and the relevant information required to accompany the application. The Government Actuary must approve a registered scheme if—
+(1) The FMA must complete consideration of whether or not the relevant registered scheme is approved as a complying superannuation fund, within 28 days after receiving an application from a person under [section 34](#DLM144057) and the relevant information required to accompany the application. The FMA must approve a registered scheme if—
 
 - (a) the registered scheme and any relevant participation agreement contain rules that subject the following to complying fund rules:
   - (i) relevant contributions:
@@ -979,11 +1100,11 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
   - (i) an agreement entered into on or before 1 July 2007:
   - (ii) an agreement (the **successor participation agreement**) entered into after 1 July 2007, if it succeeds and replaces a participation agreement (the **prior agreement**) entered into on or before 1 July 2007 or entered into after 1 July 2007 as a successor participation agreement for an earlier prior agreement.
 
-(2) The Government Actuary must notify the person whether or not the relevant registered scheme is approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as soon as practicable after completing consideration under subsection (1).
+(2) The FMA must notify the person whether or not the relevant registered scheme is approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as soon as practicable after completing consideration under subsection (1).
 
-(3) If the relevant registered scheme is approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Government Actuary must notify the Commissioner of Inland Revenue of that approval, at the same time as giving notice under subsection (2).
+(3) If the relevant registered scheme is approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the FMA must notify the Commissioner of Inland Revenue of that approval, at the same time as giving notice under subsection (2).
 
-(4) Approval notified under subsections (2) and (3) is effective on and after the date the Government Actuary must complete consideration under subsection (1), or earlier, if consideration is completed earlier. The notices must contain the date on and after which approval is effective, under this subsection.
+(4) Approval notified under subsections (2) and (3) is effective on and after the date the FMA must complete consideration under subsection (1), or earlier, if consideration is completed earlier. The notices must contain the date on and after which approval is effective, under this subsection.
 
 (5) For the purposes of subsection (1)(e),—
 
@@ -994,12 +1115,16 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 35(1)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 109(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 35: inserted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 35(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 35(1)(a): substituted, on 21 May 2007, by [section 71(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 35(1)(a): amended (with effect on 1 July 2007), on 19 December 2007, by [section 109(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 35(1)(b): repealed, on 21 May 2007, by [section 71(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 35(1)(e): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 109(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 35(5): added (with effect from 1 July 2007), on 19 December 2007, by [section 109(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 35(1)(e): substituted (with effect on 1 July 2007), on 19 December 2007, by [section 109(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 35(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 35(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 35(4): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 35(5): added (with effect on 1 July 2007), on 19 December 2007, by [section 109(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1007,40 +1132,45 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 #### 36 Revocation of approval
 
-(1) If the Government Actuary has reasonable cause to believe that a registered scheme that is approved as a complying superannuation fund no longer meets the requirements in [section 35(1)(a) to (c)](#DLM144060), or has failed to specify in an annual report the information required by schedule 2, item (o), the Government Actuary may revoke that approval immediately.
+(1) If the FMA has reasonable cause to believe that a registered scheme that is approved as a complying superannuation fund no longer meets the requirements in [section 35(1)(a) to (c)](#DLM144060), or has failed to specify in an annual report the information required by schedule 2, item (o), the FMA may revoke that approval immediately.
 
-(2) The Government Actuary must, as soon as practicable after revoking approval under subsection (1), notify that revocation to—
+(2) The FMA must, as soon as practicable after revoking approval under subsection (1), notify that revocation to—
 
 - (a) the registered scheme; and
 - (b) the person that originally applied for approval under [section 34](#DLM144057); and
 - (c) the Commissioner of Inland Revenue.
 
-(3) Revocation notified under subsection (2) is effective on and after the date the Government Actuary revokes approval under subsection (1). The notices must contain the date on and after which approval is revoked, under this subsection.
+(3) Revocation notified under subsection (2) is effective on and after the date the FMA revokes approval under subsection (1). The notices must contain the date on and after which approval is revoked, under this subsection.
 
 (4) A registered scheme that is notified that approval is revoked must immediately notify that revocation to each member who may be affected, and to their employers. At the same time, the registered scheme must notify the Commissioner of each member who may be affected, and of their employers.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 36: inserted, on 18 December 2006, by [section 237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 36(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(2): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(3): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM1261900"></a>
 
-#### 37 Duty to notify changes about complying superannuation funds to Government Actuary
+#### 37 Duty to notify changes about complying superannuation funds to FMA
 
-(1) The trustees of a complying superannuation fund must give notice to the Government Actuary of any changes to—
+(1) The trustees of a complying superannuation fund must give notice to the FMA of any changes to—
 
 - (a) any of the information referred to in [section 161(1B)](../2006/40-kiwisaver-act-2006.md#DLM379185) of the KiwiSaver Act 2006; or
 - (b) any information required to be contained in the register under [section 161(2)](../2006/40-kiwisaver-act-2006.md#DLM379185) of that Act.
 
-(2) This section does not apply if the change has been notified in an annual report sent or delivered under [section 14](#DLM143780) of this Act before the notice is required to be given under this section.
+(2) This section does not apply if the change has been notified in an annual report sent or delivered under [section 14](#DLM143780) before the notice is required to be given under this section.
 
 2006 No 40 [s 164](../2006/40-kiwisaver-act-2006.md#DLM379188)
 
 <details><summary>Amendment history</summary>
 
-- Section 37: substituted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 37: inserted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 37 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1053,7 +1183,7 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 - (a) be in the prescribed form (if any); and
 - (b) contain, or be accompanied by, any other prescribed information or documentation; and
 - (c) specify the effective date of the change; and
-- (d) be given to the Government Actuary within 3 months of the later of—
+- (d) be given to the FMA within 3 months of the later of—
   - (i) the effective date of the change; or
   - (ii) the trustees of the complying superannuation fund first becoming aware of the change.
 
@@ -1066,19 +1196,22 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 38: inserted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 38(1)(d): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM1261902"></a>
 
-#### 39 Duty to give notice to Government Actuary about fee increases
+#### 39 Duty to give notice to FMA about fee increases
 
-Any person referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules who increases a fee to which that clause applies in relation to a complying superannuation fund must give notice of the increase to the Government Actuary as soon as reasonably practicable after the increase takes effect.
+Any person referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules who increases a fee to which that clause applies in relation to a complying superannuation fund must give notice of the increase to the FMA as soon as reasonably practicable after the increase takes effect.
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 39: inserted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 39 heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 39: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1086,7 +1219,7 @@ Any person referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489)
 
 #### 40 Powers of High Court in relation to unreasonable fees
 
-(1) If the High Court is satisfied, on the application of a member or the Government Actuary, that any of the persons referred to in [section 39](#DLM144073) have charged a fee in relation to a complying superannuation fund that is unreasonable, it may order that the fee be annulled or reduced.
+(1) If the High Court is satisfied, on the application of a member or the FMA, that any of the persons referred to in [section 39](#DLM144073) have charged a fee in relation to a complying superannuation fund that is unreasonable, it may order that the fee be annulled or reduced.
 
 (2) The High Court may make any other order it thinks fit for the purpose of giving effect to an order under subsection (1).
 
@@ -1095,14 +1228,16 @@ Any person referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489)
 (4) In determining whether a fee is unreasonable for the purposes of this section, the High Court—
 
 - (a) must have regard to any prescribed matter under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
-- (b) may, to the extent it thinks fit, have regard to any guidelines published by the Government Actuary under [section 127](../2006/40-kiwisaver-act-2006.md#DLM379139) of that Act; and
+- (b) may, to the extent it thinks fit, have regard to any guidelines published by the FMA under [section 127](../2006/40-kiwisaver-act-2006.md#DLM379139) of that Act; and
 - (c) may have regard to any other matter it thinks fit.
 
-(5) This section does not limit [section 20](#DLM144012) of this Act and, to avoid doubt, a breach of [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules as applied by the complying fund rules is a breach of this Act.
+(5) This section does not limit [section 20](#DLM144012) and, to avoid doubt, a breach of [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules as applied by the complying fund rules is a breach of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 40: inserted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 40(1): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 40(4)(b): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1114,7 +1249,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 1 April 2008, by [section 110(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 41: inserted, on 19 December 2007, by [section 110(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1122,13 +1257,27 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 ## Part 3 Transitional provisions relating to reduction of benefits as result of changes in taxation
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
+
+### Amendments to schemes as result of Income Tax Amendment Act 1989
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
+
 <a id="DLM144079"></a>
 
 #### 42 Uniform reduction in existing pensions may be regarded as equitable
 
 <details><summary>Amendment history</summary>
 
-- Section 42: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 42: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1140,7 +1289,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 43: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 43: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1152,7 +1301,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 44: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 44: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1164,7 +1313,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 45: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 45: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1176,11 +1325,19 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 45A: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 45A: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
 *\[Repealed\]*
+
+### Amendments to schemes to provide for later changes in taxation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
 
 <a id="DLM144089"></a>
 
@@ -1188,7 +1345,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 46: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 46: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1200,7 +1357,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 47: repealed, on 1 October 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 47: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1216,7 +1373,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 48: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 48: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1228,7 +1385,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 49: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 49: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1240,7 +1397,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 50: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 50: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1252,7 +1409,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 51: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 51: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1264,7 +1421,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 52: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 52: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1276,7 +1433,7 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <details><summary>Amendment history</summary>
 
-- Section 53: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 53: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1284,11 +1441,11 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 <a id="DLM144206"></a>
 
-#### 54 Position where two or more approved schemes share trust deed
+#### 54 Position where 2 or more approved schemes share trust deed
 
 <details><summary>Amendment history</summary>
 
-- Section 54: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 54: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1315,11 +1472,11 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <a id="DLM144210"></a>
 
-#### 57 Effect of new withholding tax on contributions to Class a funds
+#### 57 Effect of new withholding tax on contributions to Class A funds
 
 <details><summary>Amendment history</summary>
 
-- Section 57: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 57: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1329,17 +1486,31 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 ## Part 5 Annuities
 
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
+
 <a id="DLM144213"></a>
 
 #### 58 Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Section 58: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 58: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
 *\[Repealed\]*
+
+### Reductions in annuities as result of Income Tax Amendment Act 1989
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
 
 <a id="DLM144215"></a>
 
@@ -1347,7 +1518,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 59: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 59: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1359,7 +1530,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 60: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 60: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1371,11 +1542,19 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 61: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 61: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
 *\[Repealed\]*
+
+### Non-commutable and non-assignable annuities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
 
 <a id="DLM144221"></a>
 
@@ -1383,11 +1562,19 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 62: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 62: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
 *\[Repealed\]*
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
 
 <a id="DLM144223"></a>
 
@@ -1395,7 +1582,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 63: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 63: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1407,7 +1594,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 64: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 64: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1419,7 +1606,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 65: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 65: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1431,7 +1618,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 66: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 66: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1443,7 +1630,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 67: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 67: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1453,13 +1640,19 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 ## Part 6 Transfer of superannuation business of life offices
 
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+
+</details>
+
 <a id="DLM144235"></a>
 
 #### 68 Application for approval of transfer of superannuation business
 
 <details><summary>Amendment history</summary>
 
-- Section 68: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 68: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1471,7 +1664,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 69: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 69: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1483,7 +1676,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 70: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 70: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1495,7 +1688,7 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
 
 <details><summary>Amendment history</summary>
 
-- Section 71: repealed, on 1 October 1992 by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
+- Section 71: repealed (with effect on 1 October 1992), on 18 December 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) of the Superannuation Schemes Amendment Act 1992 (1992 No 131).
 
 </details>
 
@@ -1514,14 +1707,20 @@ Any provision in a trust deed of a superannuation scheme, or, in relation to a s
   - (ii) every administration manager, investment manager, and insurer of the scheme (as applicable):
   - (iii) any actuaries, auditors, and solicitors acting for the scheme (or the names of their firms):
 - (d) the name and address of any trustee who is a New Zealand resident:
-- (e) the name and address of the person to whom all correspondence from the Government Actuary should be sent:
+- (e) the name and address of the person to whom all correspondence from the FMA should be sent:
 - (f) the date upon which the financial year of the scheme ends:
 - (g) a copy of the most recent annual report on, or accounts of, the scheme (if any):
 - (h) in the case of a scheme operating on the principle of unallocated funding—
   - (i) a copy of the most recent report by an actuary concerning the level of contributions sufficient to support the benefits payable to members of the scheme; and
   - (ii) the rates or amounts of contributions that are to be paid:
-- (i) a certificate by the trustees or the administration manager or a solicitor stating that the trust deed complies with [section 7](#DLM143753) of this Act, and does not contain any provision that is contrary to those implied by [sections 8 to 10](#DLM143754) of this Act:
+- (i) a certificate by the trustees or the administration manager or a solicitor stating that the trust deed complies with [section 7](#DLM143753), and does not contain any provision that is contrary to those implied by [sections 8 to 10](#DLM143754):
 - (j) a copy of the explanatory material that has been, or is intended to be, issued to members or potential members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause (e): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM144244"></a>
 
@@ -1542,12 +1741,12 @@ The following matters must be specified in the annual report:
 - (e) a certificate by the trustees as to whether all the benefits required to be paid from the scheme in accordance with the terms of the trust deed have been paid:
 - (f) a certificate by the trustees as to whether the market value of the assets of the scheme at the close of the financial year equalled or exceeded the total value of benefits that would have been payable had all members of the scheme ceased to be members at that date and had provision been made for the continued payment of all benefits being paid to members and other beneficiaries as at the close of the financial year:
 - (g) a notification by the trustees if more than 10% of the market value of the assets of the scheme at any time during the year was invested directly or indirectly (in a way in which it was reasonable for the trustees to be aware) in any employer who is a party to the scheme or in any company or entity associated with any such employer and if so, details of all such investments held during the year:
-- (h) for every scheme where an examination of the financial position and report by an actuary is required under [section 15](#DLM143785) of this Act—
+- (h) for every scheme where an examination of the financial position and report by an actuary is required under [section 15](#DLM143785)—
   - (i) a statement as to whether the rates or amounts of contributions paid are in accordance with the recommendations contained in the most recent report of the actuary; and
   - (ii) a summary of any such report received by the trustees since the date of the last annual report of the trustees:
 - (i) a summary of any amendments to the trust deed that have been made since the date of the last annual report of the trustees:
 - (j) the names of, and any changes since the last annual report in, the trustees and every administration manager, investment manager, and insurer, and of any actuaries, auditors, and solicitors of the scheme (either by reference to their own names or the names of their firms):
-- (k) the name and address of the person to whom all correspondence from the members to the trustees should be sent.
+- (k) the name and address of the person to whom all correspondence from the members to the trustees should be sent:
 - (l) the names of, and any changes to, the directors of any corporate trustee since the last annual report:
 - (m) if any of the benefits payable from the scheme are based on the investment return of scheme assets, a statement of the crediting rate or rates applied during the year:
 - (n) the registration date of the most recent prospectus for the scheme if a prospectus is required by the [Securities Act 1978:](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
@@ -1555,19 +1754,23 @@ The following matters must be specified in the annual report:
   - (i) the market value of assets subject to complying fund rules; and
   - (ii) the number of members to which the assets relate; and
   - (iii) the value of withdrawals subject to complying fund rules; and
-  - (iv) if there has been an increase in a fee referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules during the year, a certificate signed by the trustees of the fund that the fee as increased is not unreasonable, after having regard to any matters prescribed under [section 228(p)](../2006/40-kiwisaver-act-2006.md#DLM379479) of the KiwiSaver Act 2006 and any guidelines published by the Government Actuary under [section 127](../2006/40-kiwisaver-act-2006.md#DLM379139) of that Act.
+  - (iv) if there has been an increase in a fee referred to in [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules during the year, a certificate signed by the trustees of the fund that the fee as increased is not unreasonable, after having regard to any matters prescribed under [section 228(p)](../2006/40-kiwisaver-act-2006.md#DLM379479) of the KiwiSaver Act 2006 and any guidelines published by the FMA under [section 127](../2006/40-kiwisaver-act-2006.md#DLM379139) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 15 April 2004, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Schedule 2 clause 1(b) and (c): substituted, on 15 April 2004, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1: amended, on 15 April 2004, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1(b): substituted, on 15 April 2004, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1(c): substituted, on 15 April 2004, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Schedule 2 clause 1(f): amended, on 15 April 2004, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Schedule 2 clause 1(l) to (n): inserted, on 15 April 2004, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1(l): added, on 15 April 2004, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1(m): added, on 15 April 2004, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 1(n): added, on 15 April 2004, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Schedule 2 clause 1(n): amended, on 18 December 2006, by [section 238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401900) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Schedule 2 clause 1(o): inserted, on 18 December 2006, by [section 238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401900) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Schedule 2 clause 1(o): added, on 18 December 2006, by [section 238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401900) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Schedule 2 clause 1(o): amended, on 19 December 2007, by [section 111(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107369) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Schedule 2 clause 1(o)(iii): amended, on 1 April 2009, by [section 111(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107369) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Schedule 2 clause 1(o)(iv): added, on 1 April 2009, by [section 111(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107369) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 2 clause 1(o)(iv): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1585,7 +1788,7 @@ Abridged accounts included in the annual report must—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2: inserted, on 15 April 2004, by [section 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Schedule 2 clause 2: added, on 15 April 2004, by [section 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
 
 </details>
 
@@ -1609,25 +1812,25 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747417"></a>
 
-#### Estate and Gift Duties Act 1968 (1968 No 35)
+#### Estate and Gift Duties Act 1968 (1968 No 35) (Reprinted 1976, Vol 5, p 3585)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2747418"></a>
 
-#### Government Superannuation Fund Act 1956 (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47) (RS Vol 21, p 209)
 
 *Amendment(s) incorporated in the [Act(s)](../1956/47-superannuation-act-1956.md#DLM446000).*
 
 <a id="DLM2820531"></a>
 
-#### Income Tax Act 1976 (1976 No 65) (RS Vol 12, p1)
+#### Income Tax Act 1976 (1976 No 65) (RS Vol 12, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2747419"></a>
 
-#### National Provident Fund Act 1950 (1950 No 55)
+#### National Provident Fund Act 1950 (1950 No 55) (RS Vol 3, p 723)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -1639,13 +1842,13 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747422"></a>
 
-#### Reserve Bank of New Zealand Act 1964 (1964 No 136)
+#### Reserve Bank of New Zealand Act 1964 (1964 No 134)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2820532"></a>
 
-#### Securities Act 1978 (1978 No 103) (RS Vol 15, p533)
+#### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -1657,15 +1860,9 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747421"></a>
 
-#### Unit Trusts Act 1960 (1960 No 99)
+#### Unit Trusts Act 1960 (1960 No 99) (RS Vol 10, p 953)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).*
-
-<details><summary>Amendment history</summary>
-
-- Securities Act 1978 item : amended, on 1 February 1990, by [section 182(a)](157-reserve-bank-of-new-zealand-act-1989.md#DLM202440) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
-
-</details>
 
 <a id="DLM144259"></a>
 
@@ -1687,7 +1884,7 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747425"></a>
 
-#### Estate and Gift Duties Act 1968 (1968 No 35)
+#### Estate and Gift Duties Act 1968 (1968 No 35) (Reprinted 1976, Vol 5, p 3585)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -1699,13 +1896,13 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747427"></a>
 
-#### Government Superannuation Fund Act 1956 (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47) (RS Vol 21, p 209)
 
 *Amendment(s) incorporated in the [Act(s)](../1956/47-superannuation-act-1956.md#DLM446000).*
 
 <a id="DLM2820534"></a>
 
-#### Securities Act 1978 (1978 No 103) (RS Vol 15, p533)
+#### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -1723,32 +1920,159 @@ Abridged accounts included in the annual report must—
 
 <a id="DLM2747430"></a>
 
-#### Unit Trusts Act 1960 (1960 No 99)
+#### Unit Trusts Act 1960 (1960 No 99) (RS Vol 10, p 953)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).*
 
-<details><summary>Amendment history</summary>
+**Superannuation Schemes Amendment Act 1992**
 
-- Schedule 4: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+1992-12-18
 
-</details>
+see section 1(2)
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Superannuation Schemes Amendment Act 1992, and shall be read together with and deemed part of the [Superannuation Schemes Act 1989](#DLM143291) (hereinafter referred to as “the principal Act”).
+
+(2) Except as provided in section 3(6), this Act shall come into force on the day on which it receives the Royal assent.
+
+<a id="DLM3787703"></a>
+
+#### 3 Repeals
+
+(1), (2) *Amendment(s) incorporated in the Act(s)*.
+
+(3) Notwithstanding subsection (1), section 45A of the principal Act (as inserted by section 4 of the Superannuation Schemes Amendment Act 1990) shall continue to have effect in relation to contracts of employment that were in force on 1 August 1990, as if this section had not been enacted and as if there were inserted in paragraph (b), after the word “Act”, the words “(as it read immediately before 1 October 1992)”.
+
+(4) Notwithstanding subsection (1),—
+
+- (a) amendments to superannuation schemes made pursuant to Part 3 of the principal Act and reductions in benefits made pursuant to such amendments; and
+- (b) reductions in annuities made pursuant to Part 5 of the principal Act; and
+- (c) transfers under Part 6 of the principal Act—
+
+shall be and shall remain as lawful as they would have been if this section had not been enacted.
+
+(5) The repeal of section 53 of the principal Act by subsection (1) shall not affect the status of any scheme as a registered superannuation scheme.
+
+(6) This section shall be deemed to have come into force on 1 October 1992.
+
+**Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007**
+
+2007-05-21
+
+see section 2
+
+<a id="DLM3780610"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407677).
+
+<a id="DLM3780611"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 72 is treated as coming into force on 1 April 2007.
+
+(3) Sections 6, 39, 49(2), (3), (5), (6), (7), (9), and (11), 56, 58, 63 to 69, and 73 come into force on 1 July 2007.
+
+(4) Sections 4, 5, 7 to 26, 27, 28 to 38, 40 to 48, 49(8), (10), (12), (13), (14), (15), (16), and (17), 50(1)(d), 52 to 55, and 70 come into force on 1 October 2007.
+
+## Part 2 Amendments to other Acts and Regulations
+
+### Superannuation Schemes Act 1989
+
+<a id="DLM3780602"></a>
+
+#### 71 Dealing with applications for complying superannuation funds
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) Subsection (1) applies, for a superannuation fund and an employee's superannuation accumulation, on and after 1 July 2007, unless the fund is approved by the Government Actuary as a complying superannuation fund before 17 May 2007.
+
+(3) If subsection (1) does not apply, because of subsection (2), the law that would apply if subsection (1) did not exist applies instead.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Superannuation Schemes Act 1989. The eprint incorporates all the amendments to the Act as at 7 July 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Superannuation Schemes Act 1989. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 105 to 111](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347)
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 105–111](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 71](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 235–238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401692)
+
+KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482)
+
+[Superannuation Schemes Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) (2004 No 33)
+
+[Superannuation Schemes Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/26-superannuation-schemes-amendment-act-2001.md) (2001 No 26)
+
+[Superannuation Schemes Amendment Act 1998](../1998/62-superannuation-schemes-amendment-act-1998.md#DLM426866) (1998 No 62)
+
+Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147)
+
+[Superannuation Schemes Amendment Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/102-superannuation-schemes-amendment-act-1996.md) (1996 No 102)
+
+Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): section 23
+
+Human Rights Act 1993 (1993 No 82): [section 146](../1993/82-human-rights-act-1993.md#DLM305712)
+
+[Superannuation Schemes Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) (1992 No 131)
+
+Human Rights Commission Amendment Act 1992 (1992 No 16): section 21
+
+Superannuation Schemes Amendment Act (No 2) 1990 (1990 No 80)
+
+Superannuation Schemes Amendment Act 1990 (1990 No 67)
