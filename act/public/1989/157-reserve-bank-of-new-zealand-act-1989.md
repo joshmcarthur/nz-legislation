@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 20 December 1989
 
@@ -103,6 +103,8 @@ Title *\[Repealed\]*
 
 **financial year** has the meaning given to it by [section 157](#DLM202068)
 
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
 **foreign exchange** means—
 
 - (a) the bank notes or other currency, postal notes, or money orders of any country other than New Zealand:
@@ -175,7 +177,7 @@ Title *\[Repealed\]*
 - (d) the power to control the acquisition or disposition of the specified security by another person; or
 - (e) the powers referred to in paragraphs (b) to (d) under, or by virtue of, any trust, agreement, arrangement, or understanding relating to the specified security
 
-**Registered bank** means a person whose name is entered in the register maintained under [section 69](#DLM200340) or who continues to be a registered bank by virtue of the provisions of [section 76](#DLM200365)
+**registered bank** means a person whose name is entered in the register maintained under [section 69](#DLM200340) or who continues to be a registered bank by virtue of the provisions of [section 76](#DLM200365)
 
 **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
@@ -248,6 +250,7 @@ Title *\[Repealed\]*
 - Section 2(1) **financial institution** paragraph (a): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **holding company**: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -2426,7 +2429,7 @@ the Bank shall confine its consideration to the following matters:
 (1) Before making a recommendation under [section 81(1)](#DLM200387) (including a recommendation to amend any Order in Council made under that subsection) the Bank must—
 
 - (a) consult with—
-  - (i) the Securities Commission; and
+  - (i) the FMA; and
   - (ii) registered banks that will be affected by any Order in Council made under that subsection; and
   - (iii) such other persons as the Bank considers will be substantially affected by any Order in Council made under that subsection or organisations representing those persons; and
 - (b) ensure that the persons referred to in paragraph (a) have a reasonable opportunity to make submissions to the Bank; and
@@ -2439,6 +2442,7 @@ the Bank shall confine its consideration to the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 81A(1)(a)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4829,7 +4833,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 - (a) promoting the maintenance of a sound and efficient financial system; and
 - (b) avoiding significant damage to the financial system that could result from the failure of a participant in a settlement system.
 
-(2) The powers conferred on the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the Commission by this Part must be exercised for the purposes of—
+(2) The powers conferred on the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the FMA by this Part must be exercised for the purposes of—
 
 - (a) promoting the integrity and effectiveness of settlement systems and related markets in New Zealand; and
 - (b) enhancing the confidence of investors and other market participants in settlement systems and related markets in New Zealand.
@@ -4839,23 +4843,22 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 <details><summary>Amendment history</summary>
 
 - Section 156K: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156K(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
-<a id="DLM202004"></a>
+<a id="DLM3747436"></a>
 
-#### 156L Commission may exercise powers under Securities Act 1978
+#### 156L Limit on FMA's powers in relation to Bank
 
-(1) The Commission may exercise any of its powers under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in performing its functions and duties, and exercising its powers, under this Act, and [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 applies with all necessary modifications to its decisions and proceedings under this Act.
-
-(2) However, for the purposes of this Part, the Commission may exercise its powers under [sections 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [67A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 in relation to the Bank only if, and to the extent that, the Bank is—
+For the purposes of this Part, the FMA may exercise its powers under subpart 1 of Part 3 of the Financial Markets Authority Act 2011 in relation to the Bank only if, and to the extent that, the Bank is—
 
 - (a) a participant in a settlement system; or
 - (b) an operator of a settlement system.
 
 <details><summary>Amendment history</summary>
 
-- Section 156L: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156L: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4873,8 +4876,6 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 (1) In this Part, unless the context otherwise requires,—
 
-**Commission** means the Securities Commission established under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
-
 **contact person**, in relation to a settlement system, means the person specified under [section 156N(2)(d)](#DLM202025)
 
 **designated settlement system** means a settlement system that is declared to be a designated settlement system under [section 156N](#DLM202025)
@@ -4882,7 +4883,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 **joint regulators** means—
 
 - (a) the Bank; and
-- (b) the Commission
+- (b) the FMA
 
 **Minister responsible for the Securities Act 1978** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -4949,6 +4950,8 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 <details><summary>Amendment history</summary>
 
 - Section 156M: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156M(1) **Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156M(1) **joint regulators** paragraph (b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4982,7 +4985,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 (4) Both of the joint regulators must, as soon as practicable after a settlement system has been declared to be a designated settlement system, post on their respective Internet sites the contact details and the name or title of the contact person of that designated settlement system.
 
-(5) However, the Commission does not have to comply with subsection (4) if a settlement system is specified to be a pure payment system in accordance with subsection (3)(d).
+(5) However, the FMA does not have to comply with subsection (4) if a settlement system is specified to be a pure payment system in accordance with subsection (3)(d).
 
 (6) To avoid doubt,—
 
@@ -4992,6 +4995,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 <details><summary>Amendment history</summary>
 
 - Section 156N: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156N(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -5033,12 +5037,12 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 - (b) for the purposes of [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057), the Bank is the sole regulator of that settlement system; and
 - (c) all references to the joint regulators in [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057) must be read as if they were references to the Bank; and
 - (d) anything in [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057) that may or must be done by both of the joint regulators may or must be done by the Bank alone; and
-- (e) except as set out in subsection (2), in performing its functions and duties and exercising its powers under [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057), the Bank does not have to consult with, advise, or give notice to, the Commission; and
+- (e) except as set out in subsection (2), in performing its functions and duties and exercising its powers under [sections 156K](#DLM202002), [156M](#DLM202023), and [156ZB to 156ZQ](#DLM202057), the Bank does not have to consult with, advise, or give notice to, the FMA; and
 - (f) [section 156L](#DLM202004) does not apply; and
 - (g) the advice of the Minister responsible for the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is not required under [section 156ZD](#DLM202062) or [156ZE](#DLM202064); and
 - (h) this Part must be interpreted with all necessary modifications in order to give effect to this section.
 
-(2) However, if the Bank intends to recommend, in accordance with [section 156ZD](#DLM202062) (applied as set out in subsection (1)), that a designated settlement system's designation is varied so that it is no longer specified to be a pure payment system, the Bank must consult with the Commission before making that recommendation.
+(2) However, if the Bank intends to recommend, in accordance with [section 156ZD](#DLM202062) (applied as set out in subsection (1)), that a designated settlement system's designation is varied so that it is no longer specified to be a pure payment system, the Bank must consult with the FMA before making that recommendation.
 
 (3) This section ceases to apply to a designated settlement system if, in accordance with [section 156ZD](#DLM202062) (applied as set out in subsection (1)), that settlement system's designation is varied so that it is no longer specified to be a pure payment system.
 
@@ -5053,6 +5057,8 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 <details><summary>Amendment history</summary>
 
 - Section 156P: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156P(1)(e): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156P(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -5571,16 +5577,18 @@ The variation or revocation of a designation made under [section 156N](#DLM20202
 (1) No obligation as to secrecy or other restriction upon the disclosure of information, whether imposed by an enactment or otherwise, prevents the disclosure of information between either of the following persons:
 
 - (a) the Bank; and
-- (b) the Commission.
+- (b) the FMA.
 
 (2) Subsection (1) only applies to information—
 
 - (a) obtained for the purposes of the administration of this Part, whether under [sections 156Z(4)](#DLM202053), [156ZI(2)](#DLM2594822), or [156ZL](#DLM2594826) or otherwise; and
-- (b) that is disclosed by the Bank or the Commission in order to enable them to perform their functions and duties, or exercise their powers, under this Part.
+- (b) that is disclosed by the Bank or the FMA in order to enable them to perform their functions and duties, or exercise their powers, under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 156ZM: inserted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZM(1)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156ZM(2)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -5851,7 +5859,7 @@ This Part, in so far as it applies to trust deeds, applies to every trust deed w
 
 (1) The Bank must consult with the following before making a recommendation for the making of any regulations under this Part:
 
-- (a) the Securities Commission; and
+- (a) the FMA; and
 - (b) if reasonably practicable, other persons, or the representatives of those persons, who the Bank considers will be substantially affected by any regulations made in accordance with the recommendation.
 
 (2) Failure to comply with subsection (1) does not affect the validity of regulations made under this Part.
@@ -5859,6 +5867,7 @@ This Part, in so far as it applies to trust deeds, applies to every trust deed w
 <details><summary>Amendment history</summary>
 
 - Section 157E: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157E(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -6624,7 +6633,7 @@ A person appointed under [section 157ZJ(2)(b)](#DLM1607391) must not enter and s
 - (b) to the extent that the information is available to the public under any Act, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or in a public document; or
 - (c) for the purposes of this Part or in connection with the exercise of powers conferred by this Part; or
 - (d) in connection with any proceedings for an offence against this Part; or
-- (e) to the Registrar of the Companies Office or the Securities Commission; or
+- (e) to the Registrar of the Companies Office or the FMA; or
 - (f) to the trustee of the deposit taker to whom the information relates; or
 - (g) to any person who the Bank is satisfied has a proper interest in receiving the information.
 
@@ -6643,6 +6652,7 @@ A person appointed under [section 157ZJ(2)(b)](#DLM1607391) must not enter and s
 <details><summary>Amendment history</summary>
 
 - Section 157ZO: inserted, on 10 September 2008, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZO(2)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -8259,7 +8269,7 @@ An application for registration as a registered bank under the principal Act tha
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8299,6 +8309,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
