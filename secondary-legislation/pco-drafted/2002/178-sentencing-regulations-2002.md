@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2010-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2010
+**Version as at:** 1 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -57,7 +57,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and
 - (b) includes—
   - (i) any person to whom the chief executive has delegated the functions of the Registrar of motor vehicles under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
-  - (ii) any person for the time being authorised by the chief executive to perform any function of the Registrar of motor vehicles under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
+  - (ii) any person appointed to be the Registrar of Motor Vehicles under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **chief executive** paragraph (b)(ii): substituted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM131781"></a>
 
@@ -2286,7 +2292,7 @@ Date of notification in *Gazette*: 20 June 2002.
 
 ### 1 General
 
-This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 26 August 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sentencing Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2332,6 +2338,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Sentencing Amendment Regulations 2010](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997617) (SR 2010/123)
 
 [Sentencing Amendment Regulations 2009](../2009/360-sentencing-amendment-regulations-2009.md#DLM2544470) (SR 2009/360)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Sentencing (Instrument Forfeiture Orders) Amendment Regulations 2009](../2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md#DLM2438740) (SR 2009/315)
 
