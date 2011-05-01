@@ -10,9 +10,9 @@ gazetted: "1989-06-01"
 
 # Transport (Fees for Details of Register) Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/138/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/138-transport-fees-for-details-of-register-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/138/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 May 2011
 
 Paul Reeves, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Fees for Details of Register) Regulations 1989: revoked, on 1 May 2011, by [regulation 97(e)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
+
+</details>
 
 Pursuant to [sections 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) and [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -88,7 +94,7 @@ Date of notification in *Gazette*: 1 June 1989.
 
 ### 1 General
 
-This is an eprint of the Transport (Fees for Details of Register) Regulations 1989. The eprint incorporates all the amendments to the regulations as at 1 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2010.
+This is an eprint of the Transport (Fees for Details of Register) Regulations 1989. The eprint incorporates all the amendments to the regulations as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -97,5 +103,7 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 97(e)](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938457)
 
 [Transport (Fees for Details of Register) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/285-transport-fees-for-details-of-register-amendment-regulations-2010.md) (SR 2010/285)
