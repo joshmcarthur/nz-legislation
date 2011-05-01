@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Securities Markets (Substantial Security Holders) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/372/en/2007-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/372/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2007
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Markets (Substantial Security Holders) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [sections 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and [49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce (made after consulting the Securities Commission), makes the following regulations.
 
@@ -361,7 +361,7 @@ If you have a substantial holding in 1 class of listed voting securities of a pu
   - (c) if there is a relevant agreement for a relevant interest or qualification, attach, to the disclosure, the relevant agreement (if in writing) or (if the relevant agreement is not in writing) a document setting out its material terms (a **relevant agreement document**) unless—
     - (i) the exemption for ownership relevant interests under [regulation 13](#DLM1061198) applies; or
     - (ii) the investment management contract exemption under [regulation 14](#DLM1061199) applies; or
-    - (iii) the Securities Commission has granted an exemption from [regulation 11](#DLM1061194).
+    - (iii) the Financial Markets Authority has granted an exemption from [regulation 11](#DLM1061194).
 - (10) If you have more than 1 relevant interest in the substantial holding, you must provide this information for each type of relevant interest (by separately repeating it within the form, or attaching it to the form, for each relevant interest for which the information differs) and clearly indicate to which relevant interest the information relates.
 - **Example**
 
@@ -416,6 +416,12 @@ If you have a substantial holding in 1 class of listed voting securities of a pu
   - (e) the number of securities to which the transaction or event related (or total number of securities to which the aggregated on-market trades related).
 - (17) On-market trades may be aggregated for the purposes of this disclosure (but acquisitions and dispositions must be separately aggregated).<sup>(16)</sup> An **on-market trade** is an acquisition or disposition of a listed voting security that is traded on, or reported through, the trading system operated by the registered exchange or an exchange in a jurisdiction set out in [Schedule 2](#DLM1061233).
 - (18) This is the justification for giving the disclosure for more than 1 holder. <sup>(3)</sup>
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1061219"></a>
 
@@ -547,13 +553,19 @@ If you have a substantial holding in 1 class of listed voting securities of a pu
     - (i) the relevant agreement document has been attached to a previous disclosure and you state this fact and give the date of the previous event disclosure; or
     - (ii) the exemption for ownership relevant interests under [regulation 13](#DLM1061198) applies; or
     - (iii) the investment management contract exemption under [regulation 14](#DLM1061199) applies; or
-    - (iv) the Securities Commission has granted an exemption from [regulation 11](#DLM1061194).
+    - (iv) the Financial Markets Authority has granted an exemption from [regulation 11](#DLM1061194).
 - (15) If you have more than 1 relevant interest in the substantial holding, you must provide this information for each type of relevant interest (by separately repeating it within the form, or attaching it to the form, for each relevant interest for which the information differs) and clearly indicate to which relevant interest the information relates.
 - (16) The **number held in class** is the number of listed voting securities, in the class, in which the named substantial security holder has the described relevant interest. <sup>(14)</sup>
 - (17) The **percentage held in class** is the number held in class<sup>(16)</sup> divided by the total in class<sup>(9)</sup> multiplied by 100 (rounded to 3 decimal places).
 - (18) This is the person who is the current registered holder of the securities to which the relevant interest relates If this person is not known, state “unknown”. If there is no change since the last disclosure, state “no change”. If there are different registered holders for different parcels of securities, clearly indicate which registered holder relates to which securities.
 - (19) This is the person who will be the registered holder once all transfers (if any) disclosed in the form are registered. If this person is not known, state “unknown”. If there is no change since the last disclosure, state “no change”. If there are different registered holders for different parcels of securities, clearly indicate which registered holder relates to which securities.
 - (20) This is the justification for giving the disclosure for more than 1 substantial security holder. <sup>(6)</sup>
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: amended, on 1 May 2011, by [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM1061227"></a>
 
@@ -732,51 +744,6 @@ Signature of person giving notice for public issuer:
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1296100"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 29 February 2008, prescribe the form, delivery method, and specific disclosure required for disclosures by substantial security holders under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (the **Act**), and related matters.
-
-### Event disclosures
-
-A person must make an event disclosure to the registered exchange and public issuer under the Act if—
-
-- the person begins to have a substantial holding ([section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- there is a movement of 1% or more in a substantial holding ([section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- there is a change in the nature of a relevant interest in a substantial holding ([section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)):
-- a person ceases to have a substantial holding ([section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)).
-
-The forms and delivery method for these disclosures may be set by the registered exchange (*[regulation 17](#DLM1061207)*) or the default forms and delivery methods set out in [*regulations 4*](#DLM1061185) and [*5*](#DLM1061186) and *[Schedule 1](#DLM1061210)* may be used.
-
-Under *[regulation 4](#DLM1061185)*, event disclosures to the registered exchange must use the exchange's form and delivery method, unless there is none or using it would delay the disclosure. In this case, the event disclosure may be made using the appropriate default form and delivery method.
-
-Under *[regulation 5](#DLM1061186)*, event disclosures to the public issuer may use either the exchange's form or the appropriate default form and delivery method. *[Schedule 1](#DLM1061210)* sets out 3 default forms: [form 1](#DLM1061211) for event disclosures under [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act, [form 2](#DLM1061219) for event disclosures under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act, and [form 3](#DLM1061227) for event disclosures under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act. Separate forms are prescribed because different information is required according to the type of event disclosure.
-
-*[Regulations 7 to 9](#DLM1061189)* deal with when disclosures may be combined as follows:
-
-- a person may disclose both an event disclosure under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and an event disclosure under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) for the same substantial holding in the same disclosure, but otherwise a person may disclose only 1 type of event disclosure in a disclosure:
-- a person must make a separate disclosure for each substantial holding (because disclosures may relate to only 1 class of listed voting securities):
-- more than 1 connected holder with a similar or related substantial holding may disclose together in 1 event disclosure in the circumstances set out in *[regulation 9](#DLM1061191)*.
-
-A disclosure must contain the information required by the form in which it is made under the regulations and the instructions to that form (*[regulation 10](#DLM1061193)*). In addition, documents must be attached if there is a trust, arrangement, agreement, or understanding under which a relevant interest arises or a qualification on a relevant interest power arises (*[regulation 11](#DLM1061194)*). There are exceptions from the requirement to attach documents if—
-
-- the document has previously been attached (*[regulation 12](#DLM1061197)*); or
-- the relevant interest is an ownership interest (ie, the person is the registered holder or beneficial owner, or both, of the security), although a document may still be required if the ownership interest is qualified in some way (*[regulation 13](#DLM1061198)*); or
-- the document is an investment management contract and the requirements of *[regulation 14](#DLM1061199)* are met.
-
-*[Regulation 15](#DLM1061202)* requires a public issuer giving acknowledgement of an event disclosure under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act to do so by delivery, post, fax, or (if the disclosure was given by email or another electronic means) email.
-
-*[Regulation 16](#DLM1061204)* recognises that some holders will already be providing equivalent or similar disclosure through compliance with overseas substantial holding disclosure requirements. It exempts a person from complying with [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act if the class of listed voting securities is listed with an overseas exchange in a jurisdiction set out in *[Schedule 2](#DLM1061233)*, the public issuer is not registered in New Zealand or established under New Zealand law, and the person is subject to overseas substantial holding disclosure requirements.
-
-*[Regulation 17](#DLM1061207)* deals with how a registered exchange may set its own form and delivery method for event disclosures.
-
-### Required disclosure
-
-*[Regulation 18](#DLM1061209)* prescribes forms (in *[Schedule 3](#DLM1061234)*) for public issuers requiring disclosure from registered holders under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 or from persons who have relevant interests under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -785,9 +752,9 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Substantial Security Holders) Regulations 2007. The reprint incorporates all the amendments to the Securities Markets (Substantial Security Holders) Regulations 2007 as at 7 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Substantial Security Holders) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -797,7 +764,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -825,3 +792,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 84(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794)
