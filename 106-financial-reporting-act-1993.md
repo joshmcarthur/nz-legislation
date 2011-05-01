@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 28 September 1993
 
@@ -101,6 +101,8 @@ and includes a preference share, company stock, and any renewal or variation of 
 
 **financial statements** has the meaning given to it by [section 8](#DLM324914)
 
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
 **generally accepted accounting practice** has the meaning given to it by [section 3](#DLM324886)
 
 **group** means a group comprising a reporting entity and its subsidiaries
@@ -179,6 +181,7 @@ the financial statements or group financial statements may be delivered on the n
 - Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(1)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (e): substituted, on 1 October 1997, by [section 2](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406388) of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
 - Section 2(1) **exempt company**: substituted, on 22 November 2006, by [section 4(1)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **infringement fee**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) **infringement notice**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) **infringement offence**: inserted, on 18 June 2007, by [section 4(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392409) of the Financial Reporting Amendment Act 2006 (2006 No 64).
@@ -208,11 +211,12 @@ For the purposes of this Act, financial statements and group financial statement
 (1) In this Act, **issuer** means—
 
 - (a) every person who has, whether before or after the commencement of this Act, allotted securities pursuant to—
-  - (i) an offer for which, or for which but for an exemption granted by the Securities Commission pursuant to [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, an investment statement or a registered prospectus, or both, is or was required under that Act (other than an offer of a unit in a unit trust); or
+  - (i) an offer for which, or for which but for an exemption granted by the FMA or the Securities Commission under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), an investment statement or a registered prospectus, or both, is or was required under that Act (other than an offer of a unit in a unit trust or an interest in a KiwiSaver scheme other than a restricted scheme); or
   - (ii) an offer required to be contained in a prospectus required to be registered under the Companies Act 1955,—
 
   whether or not the securities allotted are securities of the same type as the securities offered:
 
+- (ab) every manager of a KiwiSaver scheme other than a restricted scheme (within the meaning of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)) in which securities have been allotted, whether before or after the commencement of this paragraph, pursuant to an offer of securities to the public within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (b) every manager of a unit trust (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960) in which securities have been allotted, whether before or after the commencement of this Act, pursuant to an offer of securities to the public within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (ba) every recipient of money from a conduit issuer (within the meaning of [section 4A](#DLM324894)):
 - (c) every person who is a party to a listing agreement with a stock exchange in New Zealand and who has issued securities which are quoted on such an exchange:
@@ -229,6 +233,9 @@ For the purposes of this Act, financial statements and group financial statement
 <details><summary>Amendment history</summary>
 
 - Section 4(1): substituted, on 1 October 1997, by [section 3](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406389) of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
+- Section 4(1)(a)(i): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1)(a)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4(1)(ab): inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1)(ba): inserted, on 11 August 2007, by [section 5](../2006/64-financial-reporting-amendment-act-2006.md#DLM392420) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 4(1)(d): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 4(1)(d): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -271,20 +278,23 @@ For the purposes of this Act, financial statements and group financial statement
 
 #### 4B Exemption from being issuer under section 4(1)(ba)
 
-(1) The Securities Commission may, by notice in the *Gazette*, exempt—
+(1) The FMA may, by notice in the *Gazette*, exempt—
 
 - (a) a person from being an issuer under [section 4(1)(ba)](#DLM324887); or
 - (b) a class of persons from being issuers under [section 4(1)(ba)](#DLM324887).
 
-(2) The exemption may be granted on any terms and conditions that the Securities Commission thinks fit.
+(2) The exemption may be granted on any terms and conditions that the FMA thinks fit.
 
-(3) The Securities Commission may vary or revoke an exemption in the same way as an exemption may be granted under this section.
+(3) The FMA may vary or revoke an exemption in the same way as an exemption may be granted under this section.
 
 (4) Each notice published in the *Gazette* under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 18 June 2007, by [section 6](../2006/64-financial-reporting-amendment-act-2006.md#DLM392421) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 4B(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4B(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4B(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -292,25 +302,24 @@ For the purposes of this Act, financial statements and group financial statement
 
 #### 4C Exemption may apply to accounting period before exemption is granted
 
-An exemption under [section 4B](#DLM324898) may, if the Securities Commission thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before the financial statements or group financial statements for that period are required to be completed.
+An exemption under [section 4B](#DLM324898) may, if the FMA thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if the exemption is granted before the financial statements or group financial statements for that period are required to be completed.
 
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 18 June 2007, by [section 6](../2006/64-financial-reporting-amendment-act-2006.md#DLM392421) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 4C: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM324902"></a>
 
-#### 4D Securities Commission must notify reasons for exemption
+#### 4D FMA must notify reasons for exemption
 
-(1) The Securities Commission's reasons for granting an exemption under [section 4B](#DLM324898) (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
-
-(2) However, the Securities Commission may defer notifying or not notify the reasons for granting an exemption if the Commission is satisfied that it is proper to do so on the ground of commercial confidentiality.
+The FMA's reasons for granting an exemption under [section 4B](#DLM324898) (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
 
 <details><summary>Amendment history</summary>
 
-- Section 4D: inserted, on 18 June 2007, by [section 6](../2006/64-financial-reporting-amendment-act-2006.md#DLM392421) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 4D: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -473,7 +482,7 @@ together with any notes or documents giving information relating to the statemen
 - (a) if the liabilities of the issuer and the scheme are not limited to a particular group of assets (in this section referred to as a **separate fund**), financial statements in respect of the scheme; or
 - (b) if the liabilities of the issuer or the scheme are limited to a separate fund, financial statements in respect of both the scheme and that fund.
 
-(2) For the purposes of this Act, a requirement on the trustees of a superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) to prepare and register financial statements shall be construed as a requirement to prepare and register,—
+(2) For the purposes of this Act, a requirement on the trustees of a superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), including a restricted KiwiSaver scheme (within the meaning of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)) but not any other KiwiSaver scheme, to prepare and register financial statements shall be construed as a requirement to prepare and register,—
 
 - (a) if the liabilities of the trustee and the scheme are not limited to a separate fund, financial statements in respect of the scheme; or
 - (b) if the liabilities of the trustee or the scheme are limited to a separate fund, financial statements in respect of both the scheme and that fund.
@@ -497,6 +506,7 @@ together with any notes or documents giving information relating to the statemen
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 1 October 1997, by [section 5](../1996/103-financial-reporting-amendment-act-no-2-1996.md#DLM406392) of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
+- Section 9A(2): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 9A(4): added, on 1 May 2007, by [section 109(2)](../2003/112-retirement-villages-act-2003.md#DLM220980) of the Retirement Villages Act 2003 (2003 No 112).
 - Section 9A(5): added, on 1 May 2007, by [section 109(2)](../2003/112-retirement-villages-act-2003.md#DLM220980) of the Retirement Villages Act 2003 (2003 No 112).
 
@@ -701,12 +711,13 @@ those financial statements shall be taken to comply with this section and every 
 
 (1A) [Section 79](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478372) of the Insurance (Prudential Supervision) Act 2010 applies in respect of a reporting entity that is a licensed insurer.
 
-(2) Where the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements and any group financial statements to which it relates, to the Registrar who must, in turn, forthwith send copies of the report and statements to the Board and, if the reporting entity or group to which the report and statements relate is an issuer, to the Securities Commission.
+(2) Where the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements and any group financial statements to which it relates, to the Registrar who must, in turn, forthwith send copies of the report and statements to the Board and, if the reporting entity or group to which the report and statements relate is an issuer, to the FMA.
 
 <details><summary>Amendment history</summary>
 
 - Section 16(1A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 16(2): substituted, on 28 July 1997, by [section 3](../1997/45-financial-reporting-amendment-act-no-2-1997.md#DLM410363) of the Financial Reporting Amendment Act (No 2) 1997 (1997 No 45).
+- Section 16(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1178,27 +1189,68 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 <a id="DLM325131"></a>
 
-#### 35A Securities Commission may grant exemptions to directors of issuers that are incorporated or constituted outside New Zealand
+#### 35A FMA may grant exemptions to directors of issuers that are incorporated or constituted outside New Zealand
 
-(1) The Securities Commission may, by notice in the *Gazette*, exempt any directors of an issuer that is incorporated or constituted outside New Zealand, or any directors of a class of those issuers, from compliance with any provision of [sections 8 to 11](#DLM324914), [13 to 16](#DLM324944), [18](#DLM324958), [36](#DLM325141), [36A](#DLM325142), or [38](#DLM325145).
+(1) The FMA may exempt any directors of an issuer that is incorporated or constituted outside New Zealand, or any directors of a class of those issuers, from compliance with any provision of [sections 8 to 11](#DLM324914), [13 to 16](#DLM324944), [18](#DLM324958), [36](#DLM325141), [36A](#DLM325142), or [38](#DLM325145).
 
-(2) The Securities Commission must not grant an exemption under this section unless it is satisfied that—
+(2) The FMA must not grant an exemption under this section unless it is satisfied that—
 
-- (a) the exemption would not cause significant detriment to subscribers for the securities of the issuer that are members of the public in New Zealand, having regard to the financial reporting requirements that must be complied with in relation to the issuer under the law in force in the country where the issuer is incorporated or constituted; and
-- (b) the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
+- (a) the exemption would not cause significant detriment to subscribers for the securities of the issuer who are members of the public in New Zealand, having regard to the financial reporting requirements that must be complied with in relation to the issuer under the law in force in the country where the issuer is incorporated or constituted; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
 
-(3) The exemption may be granted on any terms and conditions that the Securities Commission thinks fit.
+(3) The exemption may be granted on any terms and conditions that the FMA thinks fit.
 
-(4) The Securities Commission may vary or revoke an exemption in the same way as an exemption may be granted under this section.
+(4) The FMA may vary or revoke an exemption in the same way as an exemption may be granted under this section.
 
-(5) Each notice published in the *Gazette* under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
-
-(6) The Securities Commission must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
+(5) The FMA must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
 
 <details><summary>Amendment history</summary>
 
-- Section 35A: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
-- Section 35A(6): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 35A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+<a id="DLM3702952"></a>
+
+#### 35AB Transitional provision for exemptions granted by Securities Commission
+
+Every exemption granted under [section 35A](#DLM325131) (as in force before the commencement of this section) by the Securities Commission that is in force immediately before this section comes into force—
+
+- (a) continues in force as if it were granted under [section 35A](#DLM325131) by the FMA; and
+- (b) may be amended or revoked as if granted under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 35AB: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+<a id="DLM3702953"></a>
+
+#### 35AC Status and publication of exemptions under section 35A
+
+(1) An exemption granted under [section 35A](#DLM325131)—
+
+- (a) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); and
+- (b) must be presented to the House of Representatives under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act.
+
+(2) A class exemption (but not any other exemption granted under [section 35A](#DLM325131)) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+(3) An exemption granted under [section 35A](#DLM325131) that is not a class exemption must, as soon as practicable after it is granted, be—
+
+- (a) published on an Internet site maintained by or on behalf of the FMA; and
+- (b) notified in the *Gazette*; and
+- (c) made available in printed form for purchase on request by members of the public.
+
+(4) A notification in the *Gazette* for the purpose of subsection (3)(b) does not have to include the text of the exemption.
+
+(5) The FMA's reasons for granting an exemption under [section 35A](#DLM325131) (including why the exemption is appropriate) must be published together with the exemption.
+
+(6) In this section, **class exemption** means an exemption that is of general application and applies in respect of a class of issuers.
+
+<details><summary>Amendment history</summary>
+
+- Section 35AC: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1221,9 +1273,12 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 (6) Each notice published in the *Gazette* under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
+(7) The Registrar of Companies' reasons for granting an exemption (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
+
 <details><summary>Amendment history</summary>
 
 - Section 35B: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35B(7): added, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1231,9 +1286,9 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 #### 35C Consultation
 
-(1) In deciding whether or not to grant, amend, or revoke an exemption under [section 35A](#DLM325131) or [35B](#DLM325133), the Securities Commission or the Registrar of Companies (as the case may be)—
+(1) In deciding whether or not to grant, amend, or revoke an exemption under [section 35A](#DLM325131) or [35B](#DLM325133), the FMA or the Registrar of Companies (as the case may be)—
 
-- (a) may consult any persons or organisations that the Commission or Registrar thinks fit; but
+- (a) may consult with any persons or organisations that the FMA or Registrar thinks fit; but
 - (b) must consult with—
   - (i) the Commissioner of Inland Revenue if the exemption is under [section 35B](#DLM325133) and involves any provision of [section 10](#DLM324932); and
   - (ii) the Reserve Bank of New Zealand if the exemption concerns a registered bank (within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989).
@@ -1243,6 +1298,7 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 <details><summary>Amendment history</summary>
 
 - Section 35C: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35C(1): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1250,7 +1306,7 @@ shall, in the absence of evidence to the contrary, be sufficient evidence of the
 
 #### 35D Exemption may apply to accounting period before exemption is granted
 
-An exemption under [section 35A](#DLM325131) or [35B](#DLM325133) may, if the Securities Commission or the Registrar of Companies (as the case may be) thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if,—
+An exemption under [section 35A](#DLM325131) or [35B](#DLM325133) may, if the FMA or the Registrar of Companies (as the case may be) thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if,—
 
 - (a) in the case of copies of financial statements or group financial statements for that period that are required to be delivered for registration under [section 18](#DLM324958) or [19](#DLM324962), the exemption is granted before those documents are required to be delivered for registration under those sections; or
 - (b) in any other case, the exemption is granted before the financial statements or group financial statements for that period are required to be completed.
@@ -1258,6 +1314,7 @@ An exemption under [section 35A](#DLM325131) or [35B](#DLM325133) may, if the Se
 <details><summary>Amendment history</summary>
 
 - Section 35D: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35D: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1265,17 +1322,13 @@ An exemption under [section 35A](#DLM325131) or [35B](#DLM325133) may, if the Se
 
 #### 35E Reasons for exemption must be notified
 
-(1) The Securities Commission's reasons for granting an exemption under [section 35A](#DLM325131) (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
-
-(2) The Registrar of Companies' reasons for granting an exemption under [section 35B](#DLM325133) (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
-
-(3) However, the Securities Commission or the Registrar of Companies (as the case may be) may defer notifying or not notify the reasons for granting an exemption if the Securities Commission or the Registrar of Companies is satisfied that it is proper to do so on the ground of commercial confidentiality.
-
 <details><summary>Amendment history</summary>
 
-- Section 35E: inserted, on 18 June 2007, by [section 18](../2006/64-financial-reporting-amendment-act-2006.md#DLM392454) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35E: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM325141"></a>
 
@@ -1482,18 +1535,20 @@ The disclosure of personal information (as defined in section 2 of the Privacy A
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing fees and charges that—
-  - (i) the Securities Commission may require to be paid to it in connection with an application to the Securities Commission to grant or amend an exemption under [section 4B](#DLM324898) or [35A](#DLM325131):
+  - (i) the FMA may require to be paid to it in connection with an application to the FMA to grant or amend an exemption under [section 4B](#DLM324898) or [35A](#DLM325131):
   - (ii) the Board may require to be paid to it in connection with an application to the Board to grant or amend an exemption under [section 29A](#DLM325115):
   - (iii) the Registrar of Companies may require to be paid to him or her in connection with an application to him or her to grant or amend an exemption under [section 35B](#DLM325133):
 - (b) prescribing the amounts of those fees or charges or the method by which they are to be calculated:
 - (c) prescribing forms for the purposes of [section 10A](#DLM324934) and forms of infringement notices and reminder notices:
 - (d) prescribing the information that must be included in infringement notices or reminder notices.
 
-(2) The amounts payable under regulations made under this section are recoverable by the Securities Commission or the Board or the Registrar of Companies (as the case may be) in any court of competent jurisdiction as a debt due to the Securities Commission or the Board or the Registrar of Companies.
+(2) The amounts payable under regulations made under this section are recoverable by the FMA or the Board or the Registrar of Companies (as the case may be) in any court of competent jurisdiction as a debt due to the FMA or the Board or the Registrar of Companies.
 
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 22 November 2006, by [section 21](../2006/64-financial-reporting-amendment-act-2006.md#DLM392466) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 42B(1)(a)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42B(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -1831,7 +1886,7 @@ This Act amends the Financial Reporting Act 1993.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1871,6 +1926,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
