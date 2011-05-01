@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 15 December 1995
 
@@ -2539,7 +2539,13 @@ the information may be disclosed or made available, but only in accordance with,
 Nothing in this Part limits or affects—
 
 - (a) [section 115](../1993/87-electoral-act-1993.md#DLM309404) of the Electoral Act 1993; or
-- (b) [section 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+- (b) [section 239(2)](../1998/110-land-transport-act-1998.md#DLM3701415) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 117(b): substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 ### Complaints to Privacy Commissioner
 
@@ -3216,7 +3222,7 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3260,6 +3266,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Domestic Violence Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) (2009 No 43)
 
 District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Domestic Violence Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) (2008 No 77)
 
