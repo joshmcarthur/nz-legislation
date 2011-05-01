@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 4 August 1908
 
@@ -877,7 +877,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 - (b) applications to the court under the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276):
 - (c) appeals against determinations of the Commerce Commission:
 - (d) proceedings under any of the provisions of [sections 80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the Commerce Act 1986:
-- (e) cases stated by the Securities Commission and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+- (e) cases stated by the Financial Markets Authority, and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
 - (f) the following proceedings in relation to companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
   - (i) applications for directions by liquidators and receivers:
   - (ii) defended applications under section 209ZG of the Companies Act 1955 or [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
@@ -901,6 +901,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 
 - Section 24B: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 24B(1)(b): amended, on 1 July 1997, pursuant to [section 20](../1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
+- Section 24B(1)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 24B(1)(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 24B(2): substituted, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
@@ -28494,7 +28495,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -28534,6 +28535,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016) (SR 2010/394)
 
