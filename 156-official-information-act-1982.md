@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 **Assent:** 17 December 1982
 
@@ -1499,6 +1499,8 @@ Electricity Corporation of New Zealand Limited
 
 Energy Efficiency and Conservation Authority
 
+Financial Markets Authority
+
 Fiordland Marine Guardians
 
 Fish and Game Councils
@@ -1575,8 +1577,6 @@ Reserve Bank of New Zealand
 
 Rugby World Cup Authority
 
-Securities Commission
-
 Sentencing Council
 
 Solid Energy New Zealand Limited
@@ -1636,6 +1636,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Emergency Protection Authorities appointed for the purposes of the Industries Development Commission Act 1961: repealed, on 13 June 1987, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) of the Temporary Safeguard Authorities Act 1987 (1987 No 88).
 - Schedule 1 Energy Efficiency and Conservation Authority: inserted, on 1 July 2000, by [section 41](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55735) of the Energy Efficiency and Conservation Act 2000 (2000 No 14).
 - Schedule 1 Fibre Testing Laboratories Limited: repealed, on 26 June 1989, by section 27(2) of the Wool Testing Authority Dissolution Act 1988 (1988 No 166).
+- Schedule 1 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Fiordland Marine Guardians: inserted, on 21 April 2005, by [section 29](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341276) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005 (2005 No 36).
 - Schedule 1 Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Forestry Corporation of New Zealand Limited: repealed, on 1 October 1996, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -1740,6 +1741,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Remuneration Authority: inserted, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Schedule 1 Rugby World Cup Authority: inserted, on 23 November 2010, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
 - Schedule 1 Rural Electrical Reticulation Council: repealed, on 1 April 1997, by [section 56(1)](../1992/122-electricity-act-1992.md#DLM282825) of the Electricity Act 1992 (1992 No 122).
+- Schedule 1 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
 - Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 13 April 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
@@ -1842,7 +1844,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1882,6 +1884,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033)
 
