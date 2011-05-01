@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2010-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 October 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 23 December 1977
 
@@ -111,7 +111,7 @@ but does not include diesel or electricity
 - (a) any person to whom the chief executive has delegated any of the powers, duties, or functions of the Registrar under this Act:
 - (b) any person for the time being authorised by the chief executive to exercise or perform any of the powers, duties, or functions of the Registrar under this Act
 
-**registration plate** means a registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); and includes a trade plate and a personalised registration plate
+**registration plate** means a registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998; and includes a trade plate and a personalised registration plate
 
 **road** includes a highway (whether or not it has been declared to be a State highway) and a street
 
@@ -167,6 +167,7 @@ but does not include diesel or electricity
 - Section 2(1) **petrol** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) **Registrar**: substituted, on 30 April 1997, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) **registration plate**: substituted, on 30 April 1986, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+- Section 2(1) **registration plate**: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **supplementary licence**: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) **time licence**: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) **trailer**: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -846,7 +847,7 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 
 (1) No person shall, without the written consent of the chief executive, fit a hubodometer to a motor vehicle for the purposes of this Act, if he knows or ought to know that the hubodometer has previously been fitted to the motor vehicle and that motor vehicle has been operated after the removal, loss, or displacement of the hubodometer from the motor vehicle.
 
-(2) No person shall, without the written consent of the chief executive, fit a hubodometer to a motor vehicle for the purposes of this Act, if he knows or ought to know that the hubodometer has previously been fitted to another motor vehicle for the purposes of this Act and that the other motor vehicle is still registered under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(2) No person shall, without the written consent of the chief executive, fit a hubodometer to a motor vehicle for the purposes of this Act, if he knows or ought to know that the hubodometer has previously been fitted to another motor vehicle for the purposes of this Act and that the other motor vehicle is still registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998.
 
 (3) No person, other than the manufacturer thereof or a person approved in writing for this purpose by the chief executive, shall repair or modify or attempt to repair or modify, or in any way tamper with any part of, a hubodometer of a kind that may be fitted to a motor vehicle for the purposes of this Act.
 
@@ -856,6 +857,7 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 
 - Section 22A: inserted, on 23 November 1979, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
 - Section 22A(1): amended, on 28 October 1986, by section 13 of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 22A(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 22A(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(2): amended, on 30 April 1986, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 - Section 22A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
@@ -1738,7 +1740,7 @@ In calculating the road user charges payable in respect of a time licence for a 
 
 ### 1 General
 
-This is an eprint of the Road User Charges Act 1977. The eprint incorporates all the amendments to the Act as at 15 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Road User Charges Act 1977. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1755,6 +1757,8 @@ This eprint has not been officialised. For more information about eprints and of
 [Road User Charges (Rates) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) (SR 2009/220)
 
 [Road User Charges Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) (2009 No 27)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
