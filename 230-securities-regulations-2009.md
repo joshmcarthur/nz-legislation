@@ -10,9 +10,9 @@ gazetted: "2009-08-27"
 
 # Securities Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -615,11 +615,18 @@ SR 1983/121 [r 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (v) the names of the principal stockbroker to, and the underwriter of, the offer; and
   - (vi) a description, or the amounts or rates, of the fees and charges payable by a subscriber for the securities; and
   - (vii) the information specified in [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
+- (ab) in respect of a document, information, or other matter required to be made publicly available under [section 54C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act that is an advertisement only by reason of [section 2A(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
 - (b) in respect of an advertisement if it is the same as another advertisement in respect of which a certificate that complies with [regulation 30(2)](#DLM2284249) has been completed except for either or both of the following differences:
   - (i) a rate or rates of interest shown in one of the advertisements differs from a rate or rates of interest shown in the other advertisement:
   - (ii) the advertisement contains prospective financial information personal to a person to whom the advertisement is distributed calculated in accordance with assumptions and a method of calculation stated in both advertisements.
 
 SR 1983/121 [r 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(ab): inserted, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM2291555"></a>
 
@@ -688,9 +695,16 @@ SR 1983/121 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM2291559"></a>
 
-#### 37 Statements as to approval by Commission or Registrar
+#### 37 Statements as to approval by FMA or Registrar
 
-A registered prospectus or an advertisement must not state or imply that it, or the offer of securities to which it relates, has been approved by the Commission or Registrar.
+A registered prospectus or an advertisement must not state or imply that it, or the offer of securities to which it relates, has been approved by the FMA or Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37 heading: amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 37: amended, on 1 May 2011, by [section 84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM2285651"></a>
 
@@ -2909,13 +2923,19 @@ All terms of the offer, and all terms of the scheme being offered, not elsewhere
   - (i) all material changes (if any) in matters contained in the interim financial statements from the matters contained in the financial statements contained or referred to in the prospectus under subclause (1) or paragraph (a); and
   - (ii) all transactions (if any) that are material related party transactions under generally accepted accounting practice and were entered into or were being performed in the period of the interim financial statements.
 
-(3) The date of the latest actuarial report (if any) for the scheme that has been sent to the Government Actuary under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and the period or date to which that report relates.
+(3) The date of the latest actuarial report (if any) for the scheme that has been sent to the FMA under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and the period or date to which that report relates.
 
 (4) A copy of a report by a qualified auditor, signed by him or her (either in his or her own name or that of his or her firm), stating whether the amounts stated under [clauses 5](#DLM2289937) and [7(2)](#DLM2289939) and (3) have been taken from audited financial statements and whether or not the amounts have been correctly taken.
 
 (5) If the prospectus contains prospective financial information, the auditor's report must contain a statement in the following form:
 
 In our (*or* my) opinion, the prospective financial information, so far as the accounting policies and calculations are concerned, has been properly compiled on the footing of the assumptions made or adopted by the superannuation trustee set out on \[*specify pages*\] of this prospectus and is presented on a basis consistent with the accounting policies normally adopted in respect of the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 12(3): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM2291670"></a>
 
@@ -4664,7 +4684,7 @@ Date of notification in *Gazette*: 27 August 2009.
 
 ### 1 General
 
-This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4704,6 +4724,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(4)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231794), [85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
