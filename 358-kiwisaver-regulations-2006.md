@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2009-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2009
+**Version as at:** 1 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -52,13 +52,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371)
 
-**administration manager**, for a KiwiSaver scheme, means the person to whom the trustees have contracted some or all of the administration of the scheme
-
 **fees assessment** has the meaning set out in [regulation 10](#DLM418802)
 
 **net assets**, in relation to a KiwiSaver scheme, means the market value of the scheme assets, net of borrowings, at the close of the financial year to which the annual report relates
 
 **scheme assets** means, in relation to a KiwiSaver scheme, the assets of the scheme held on behalf of members.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **administration manager**: revoked, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+
+</details>
 
 ### Applications for approval as exempt employers
 
@@ -105,11 +109,18 @@ The documents provided in the application must—
 
 <a id="DLM418399"></a>
 
-#### 8 When annual return must be provided to Government Actuary and to what period it must relate
+#### 8 When annual return must be provided to FMA and to what period it must relate
 
-(1) The trustees of a KiwiSaver scheme must provide the annual return for the scheme to the Government Actuary on or before 31 May 2008, and 31 May in each subsequent year.
+(1) The trustees of a KiwiSaver scheme must provide the annual return for the scheme to the FMA on or before 31 May 2008, and 31 May in each subsequent year.
 
 (2) The annual return must relate to the 12-month period ending on the immediately preceding 31 March.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 8(1): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM418800"></a>
 
@@ -126,10 +137,18 @@ The documents provided in the application must—
 - (b) if the scheme was registered as a KiwiSaver scheme for only part of the 12-month period to which the annual return relates, needs to be included only for that part; and
 - (c) need not include information—
   - (i) about an identifiable individual; or
-  - (ii) that is not in the possession or control of the trustees or the administration manager of the scheme; or
-  - (iii) that is not readily ascertainable from information that is in the possession or control of the trustees or the administration manager.
+  - (ii) that is not in the possession or control of the trustees, the manager, or the administration manager of the scheme; or
+  - (iii) that is not readily ascertainable from information that is in the possession or control of the trustees, the manager, or the administration manager.
 
-(3) The annual return must have attached a certificate by the administration manager of the KiwiSaver scheme that the information contained in the annual return is correct to the best of the administration manager’s knowledge and belief (subject to subclause (2)).
+(3) The annual return must have attached a certificate by the provider of the KiwiSaver scheme that the information contained in the annual return is correct to the best of the provider's knowledge and belief (subject to subclause (2)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2)(c)(ii): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Regulation 9(2)(c)(iii): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Regulation 9(3): amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+
+</details>
 
 ### Requirement that KiwiSaver fees not be unreasonable
 
@@ -137,32 +156,50 @@ The documents provided in the application must—
 
 #### 10 Purpose of regulations on KiwiSaver fees
 
-(1) [Regulations 11](#DLM418804) and [12](#DLM418806) deal with the Government Actuary’s function under the Act and a court’s function under the KiwiSaver scheme rules of considering whether a KiwiSaver scheme complies with [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules (which requires fees not to be unreasonable) (the **fees assessment**).
+(1) [Regulations 11](#DLM418804) and [12](#DLM418806) deal with the FMA's function under the Act and a court’s function under the KiwiSaver scheme rules of considering whether a KiwiSaver scheme complies with [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules (which requires fees not to be unreasonable) (the **fees assessment**).
 
-(2) The purpose of these regulations is to prescribe a process for the Government Actuary’s fees assessment and the matters to which the Government Actuary or a court must have regard in carrying out a fees assessment (*see* [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act and [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules).
+(2) The purpose of these regulations is to prescribe a process for the FMA's fees assessment and the matters to which the FMA or a court must have regard in carrying out a fees assessment (*see* [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act and [clause 2](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules).
 
-(3) Neither [regulation 11](#DLM418804) nor [regulation 12](#DLM418806) prevents the Government Actuary or the court from considering any other matter that the Government Actuary or the court considers relevant.
+(3) Neither [regulation 11](#DLM418804) nor [regulation 12](#DLM418806) prevents the FMA or the court from considering any other matter that the FMA or the court considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 10(2): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 10(2): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 10(3): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM418804"></a>
 
-#### 11 Process for fees assessment by Government Actuary
+#### 11 Process for fees assessment by FMA
 
-The Government Actuary may follow the following process in making a fees assessment:
+The FMA may follow the following process in making a fees assessment:
 
-- (a) compare the relevant fee or fees in relation to a scheme (**A fees**) to fees charged in relation to other schemes or classes of schemes (whether or not KiwiSaver schemes) that the Government Actuary considers comparable, having regard to the relevant matter in [regulation 12(a)](#DLM418806); and
+- (a) compare the relevant fee or fees in relation to a scheme (**A fees**) to fees charged in relation to other schemes or classes of schemes (whether or not KiwiSaver schemes) that the FMA considers comparable, having regard to the relevant matter in [regulation 12(a)](#DLM418806); and
 - (b) determine on that basis that—
   - (i) the A fees are not unreasonable; or
   - (ii) the A fees may be unreasonable; and
-- (c) if the Government Actuary determines that the A fees may be unreasonable, further assess the A fees having regard to all the relevant matters in [regulation 12](#DLM418806); and
+- (c) if the FMA determines that the A fees may be unreasonable, further assess the A fees having regard to all the relevant matters in [regulation 12](#DLM418806); and
 - (d) determine on that basis whether or not the A fees are unreasonable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 11: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 11(a): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 11(c): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 <a id="DLM418806"></a>
 
-#### 12 Relevant matters for fees assessment by Government Actuary or court
+#### 12 Relevant matters for fees assessment by FMA or court
 
-The following matters are relevant to a fees assessment by the Government Actuary or a court:
+The following matters are relevant to a fees assessment by the FMA or a court:
 
-- (a) whether the relevant fee or fees in relation to the scheme are significantly higher than the fees charged in relation to other schemes or classes of schemes (whether or not KiwiSaver schemes) that the Government Actuary or the court considers comparable; and
+- (a) whether the relevant fee or fees in relation to the scheme are significantly higher than the fees charged in relation to other schemes or classes of schemes (whether or not KiwiSaver schemes) that the FMA or the court considers comparable; and
 - (b) if the relevant fee or fees are significantly higher, whether or not differences in the following matters mean that it is reasonable for the fee or fees to be higher:
   - (i) the cost of the services to which the relevant fee or fees relate; and
   - (ii) the structure of the scheme; and
@@ -171,7 +208,16 @@ The following matters are relevant to a fees assessment by the Government Actuar
   - (v) the employer contributions in respect of members and employer subsidisation of fees charged in relation to the scheme (if any); and
   - (vi) how the relevant fee or fees are charged and the basis on which the relevant fee or fees are calculated; and
   - (vii) other costs of the scheme; and
-  - (viii) any other matter that the Government Actuary or the court considers relevant.
+  - (viii) any other matter that the FMA or the court considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 heading: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 12: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 12(a): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Regulation 12(b)(viii): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Scheme provider agreements
 
@@ -251,9 +297,15 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 19 Fees
 
-(1) The fees set out in [Schedule 2](#DLM418847) must be paid to the Government Actuary for the matters to which they relate.
+(1) The fees set out in [Schedule 2](#DLM418847) must be paid to the FMA for the matters to which they relate.
 
 (2) The fees are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 ### Fee subsidy
 
@@ -918,13 +970,20 @@ Annual return for year ended 31 March \[*year*\]
 | **Matter** | **Fee** |
 | --- | --- |
 | On application to register a Kiwisaver scheme under [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the Act | $100 |
-| For an application for approval of a transfer under [section 9BAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by [section 120](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379131) of the Act) | $100 for each half-hour spent by the Government Actuary considering the application |
+| For an application for approval of a transfer under [section 119G](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718011) of the Act | $100 for each half-hour spent by the FMA considering the application |
 | For lodging an amendment to a trust deed of a Kiwisaver scheme under [section 129](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379144) of the Act | $50 |
-| For providing an annual report under [regulation 7](#DLM418398) | $100 if net assets of the scheme are less than $3,000,000 |
+| For providing an annual report under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act | $100 if net assets of the scheme are less than $3,000,000 |
 |  | $350 if net assets of the scheme are $3,000,000 or greater |
-| For requesting consent to the reversion of assets to an employer in accordance with [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by [sections 120](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379131) and [130](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379145) of the Act) | $100 for each half-hour spent by the Government Actuary considering the request |
+| For requesting consent to the reversion of assets to an employer for the purposes of [section 129B](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3720109) or [130](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379145) of the Act | $100 for each half-hour spent by the FMA considering the request |
 | On application under [section 168(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379195) of the Act for cancellation of registration of a Kiwisaver scheme | $250 |
 | For filing, under [section 174](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379404) of the Act, the final accounts of a Kiwisaver scheme that is wound up | $250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 May 2011, by [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Schedule 2: amended, on 1 May 2011, by [section 85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -936,9 +995,9 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 6 October 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -948,7 +1007,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -976,6 +1035,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+KiwiSaver Amendment Act 2011 (2011 No 8): [section 56](../../../act/public/2011/8-kiwisaver-amendment-act-2011.md#DLM3638451)
+
+Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(2)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [sections 867](../../../act/public/2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179074), [868](../../../act/public/2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179075)
 
