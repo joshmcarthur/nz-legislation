@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 May 2011
 
 **Assent:** 28 September 1993
 
@@ -71,6 +71,8 @@ Title
 - (b) information recorded by means of any article or device (for example, a disk) from which information is capable of being reproduced with or without the aid of any other article or device; and
 - (c) material subsequently derived from information recorded by that means
 
+**FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **overseas regulator** means a body in another country with functions corresponding to those of the Panel
@@ -87,8 +89,6 @@ Title
 **registered exchange's securities market** has the meaning set out in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the [Companies Act 1993](105-companies-act-1993.md#DLM319569)
-
-**Securities Commission** means the Securities Commission established by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **security**, in relation to a code company, means—
 
@@ -124,6 +124,7 @@ and includes a security that is convertible, at the option of the security holde
 - Section 2(1) **company**: substituted, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **court**: substituted, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **document**: substituted, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **overseas regulator**: inserted, on 1 December 2002, by [section 4(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **Panel**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -134,7 +135,7 @@ and includes a security that is convertible, at the option of the security holde
 - Section 2(1) **registered exchange's market**: repealed, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **registered exchange's securities market**: inserted, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **Registrar**: inserted, on 1 June 2001, by [section 4](../2001/30-takeovers-amendment-act-2001.md#DLM91714) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 2(1) **Securities Commission**: inserted, on 1 June 2001, by [section 4](../2001/30-takeovers-amendment-act-2001.md#DLM91714) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 2(1) **Securities Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **security**: amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **security** paragraph (b): amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) **security** paragraph (c): amended, on 7 July 2010, by [section 4(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044605) of the Takeovers Amendment Act 2010 (2010 No 88).
@@ -483,39 +484,43 @@ The object of this Act is to—
 
 <a id="DLM325840"></a>
 
-#### 15A Sharing of information with Securities Commission
+#### 15A Sharing of information and documents with FMA
 
-(1) The Takeovers Panel may communicate to the Securities Commission any information that the Takeovers Panel—
+(1) The Panel may provide to the FMA any information, or a copy of any document, that the Panel—
 
 - (a) holds in relation to the exercise of the Panel's powers or the performance of its functions and duties; and
-- (b) considers may assist the Securities Commission in the exercise of the Commission's powers or the performance of its functions and duties.
+- (b) considers may assist the FMA in the exercise of the FMA's powers or the performance of its functions and duties under any enactment.
 
-(2) The Takeovers Panel may use any information communicated to it by the Securities Commission under [section 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 in the Panel's exercise of its powers or the performance of its functions and duties.
+(2) The Panel may use any information, or a copy of any document, provided to it by the FMA under [section 30](../2011/5-financial-markets-authority-act-2011.md#DLM3231705) of the Financial Markets Authority Act 2011 in the Panel's exercise of its powers or the performance of its functions and duties.
 
-(3) This section applies despite anything to the contrary in any enactment, contract, deed, or document.
+(3) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 15A: inserted, on 1 June 2001, by [section 7](../2001/30-takeovers-amendment-act-2001.md#DLM91724) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 15A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM325842"></a>
 
-#### 15B Sharing of information with Commerce Commission
+#### 15B Sharing of information and documents with Commerce Commission
 
-(1) The Panel may communicate to the Commerce Commission any information that the Panel—
+(1) The Panel may provide to the Commerce Commission any information, or a copy of any document, that the Panel—
 
 - (a) holds in relation to the exercise of the Panel's powers, or the performance of its functions and duties; and
 - (b) considers may assist the Commerce Commission in the exercise of the Commerce Commission's powers, or the performance of its functions and duties, in respect of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
-(2) The Panel may use any information communicated to it by the Commerce Commission under [section 48A](../1986/121-fair-trading-act-1986.md#DLM97348) of the Fair Trading Act 1986 in the Panel's exercise of its powers, or the performance of its functions and duties.
+(2) The Panel may use any information, or a copy of any document, provided to it by the Commerce Commission under [section 48A](../1986/121-fair-trading-act-1986.md#DLM97348) of the Fair Trading Act 1986 in the Panel's exercise of its powers, or the performance of its functions and duties.
 
-(3) This section applies despite anything to the contrary in any enactment, contract, deed, or document.
+(3) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 15B: inserted, on 25 October 2006, by [section 7](../2006/48-takeovers-amendment-act-2006.md#DLM384536) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 15B: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -878,8 +883,8 @@ The Panel may only carry out an inspection under [section 31A](#DLM325890), or r
 
 (1) On the direction of the Panel or Registrar, a person who has made an inspection under [section 31A](#DLM325890) must give all records and disclose all information acquired in the course of the inspection to any person specified by the Panel or Registrar for the purposes of—
 
-- (a) this Act, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or any of the Acts listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
-- (b) detecting and prosecuting offences against any other Act, but, in this case, those records and information are not admissible in any criminal proceedings against the person from whom the records or information were acquired or any person to whom the records or information relate:
+- (a) this Act, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), or any of the Acts listed in [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of that Act:
+- (b) detecting and prosecuting offences against any enactments other than those referred to in paragraph (a), but, in this case, those records and information are not admissible in any criminal proceedings against the person from whom the records or information were acquired or any person to whom the records or information relate:
 - (c) assisting the Panel to comply with the request of an overseas regulator under [section 31P](#DLM326156) or otherwise co-operate with an overseas regulator.
 
 (2) The Minister may, by written notice, require the Panel or Registrar to give a direction under subsection (1), and the Panel or Registrar must comply with that requirement.
@@ -888,12 +893,15 @@ The Panel may only carry out an inspection under [section 31A](#DLM325890), or r
 
 (3) The Panel may, by written notice, require the Registrar to give a direction under subsection (1), and the Registrar must comply with that requirement.
 
-(4) This section is subject to [section 31X](#DLM326176) of this Act and to [section 69N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
+(4) This section is subject to [section 31X](#DLM326176) of this Act and to [section 44](../2011/5-financial-markets-authority-act-2011.md#DLM3231726) of the Financial Markets Authority Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 31C: substituted, on 1 December 2002, by [section 23](../2002/45-takeovers-amendment-act-2002.md#DLM163005) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31C(1)(a): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 31C(1)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 31C(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 31C(4): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -919,7 +927,7 @@ The Panel may only carry out an inspection under [section 31A](#DLM325890), or r
 A person must not communicate to any other person any information acquired in the course of an inspection under [section 31A](#DLM325890) except—
 
 - (a) in accordance with [section 31C](#DLM326101); or
-- (b) for the purposes of this Act, the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or any of the Acts listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; or
+- (b) for the purposes of this Act, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), or any of the Acts listed in [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of that Act; or
 - (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
 - (d) in the course of any criminal proceedings (but subject to the limitation in [section 31C(1)(b)](#DLM326101)).
 
@@ -928,7 +936,7 @@ A person must not communicate to any other person any information acquired in th
 <details><summary>Amendment history</summary>
 
 - Section 31E: inserted, on 1 June 2001, by [section 9](../2001/30-takeovers-amendment-act-2001.md#DLM91729) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 31E(b): amended, on 1 December 2002, by [section 25(1)](../2002/45-takeovers-amendment-act-2002.md#DLM163008) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31E(b): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 31E(d): amended, on 1 December 2002, by [section 25(2)](../2002/45-takeovers-amendment-act-2002.md#DLM163008) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
@@ -2957,7 +2965,7 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2997,6 +3005,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Takeovers Amendment Act 2010](../2010/88-takeovers-amendment-act-2010.md#DLM3044600) (2010 No 88)
 
