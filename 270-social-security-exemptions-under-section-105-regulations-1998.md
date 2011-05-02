@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2010-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2011-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2010
+**Version as at:** 2 May 2011
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -254,25 +254,37 @@ In these regulations, unless the context otherwise requires,—
 (2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
 
 - (a) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (b) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test.
+- (b) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
+- (c) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
+  - (i) is aged less than 6 years; and
+  - (ii) is not a dependent child of that person.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 27 September 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 7(2)(b): amended, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105)
+- Regulation 7(2)(c): added, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105).
 
 </details>
 
 <a id="DLM258978"></a>
 
-#### 8 Transitional provision
+#### 8 Exemption from work test obligations: work-tested sickness beneficiaries
+
+(1) A work-tested sickness beneficiary may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her work test obligations on any ground specified in [regulation 4](#DLM258962) or subclause (2).
+
+(2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
+
+- (a) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
+- (b) the person is a patient in hospital care.
+
+(3) In subclause (2)(b), **hospital care** has the meaning given to it in [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8: revoked, on 13 July 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/175-social-security-exemptions-under-section-105-amendment-regulations-2001.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2001 (SR 2001/175).
+- Regulation 8: substituted, on 2 May 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM258980"></a>
 
@@ -294,7 +306,7 @@ Date of notification in *Gazette*: 17 September 1998.
 
 ### 1 General
 
-This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 27 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 2 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -334,6 +346,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Exemptions under Section 105) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) (SR 2011/105)
 
 [Social Security (Exemptions under Section 105) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) (SR 2010/260)
 
