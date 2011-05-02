@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2011-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 2 May 2011
 
 **Assent:** 4 December 1964
 
@@ -392,10 +392,12 @@ and used for paying or reimbursing those costs
 - (a) under a contract of service, whether on time or piece rates; or
 - (b) as a self-employed person in any business, profession, trade, manufacture, or undertaking:
 
-**part-time work-tested beneficiary** means a person—
+**part-time work-tested beneficiary** means—
 
-- (a) who is a work-tested spouse or partner or a work-tested domestic purposes beneficiary; and
-- (b) whose youngest dependent child is aged 6 years or older, but under 18 years
+- (a) a person with a youngest dependent child aged 6 or older, but under 18 years, and who is—
+  - (i) a work-tested spouse or partner; or
+  - (ii) a work-tested domestic purposes beneficiary; or
+  - (b) a person who is a work-tested sickness beneficiary
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or de facto partner
 
@@ -483,7 +485,8 @@ and used for paying or reimbursing those costs
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
-- (f) a work-tested domestic purposes beneficiary
+- (f) a work-tested domestic purposes beneficiary; or
+- (g) a work-tested sickness beneficiary
 
 **work-tested benefit** means—
 
@@ -495,12 +498,15 @@ and used for paying or reimbursing those costs
   - (i) a sickness benefit; or
   - (ii) an emergency benefit; or
   - (iii) an invalid's benefit; or
-- (f) in relation to a work-tested domestic purposes beneficiary, a domestic purposes benefit under [section 27B](#DLM361221)
+- (f) in relation to a work-tested domestic purposes beneficiary, a domestic purposes benefit under [section 27B](#DLM361221); or
+- (g) in relation to a work-tested sickness beneficiary, a sickness benefit
 
 **work-tested domestic purposes beneficiary** means a person—
 
 - (a) who has been granted a domestic purposes benefit under [section 27B](#DLM361221); and
 - (b) whose youngest dependent child is aged 6 years or older, but under 18 years, or is aged 18 years and is a child in respect of whom that benefit is paid, or continues to be paid, under [section 63A](#DLM363112)
+
+**work-tested sickness beneficiary** means a person granted a sickness benefit who is required under [section 54DA(1)](#DLM3775306) to comply with the work test
 
 **work-tested spouse or partner** means a person who—
 
@@ -703,10 +709,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **partner**: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **part-time work**: inserted, on 1 April 1997, by section 2(5) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) **part-time work**: amended, on 1 October 1998, by [section 18(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) **part-time work-tested beneficiary**: substituted, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) **part-time work-tested beneficiary** paragraph (a): amended, on 27 September 2010, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) **part-time work-tested beneficiary** paragraph (a): amended, on 26 April 2005, by[section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **part-time work-tested beneficiary** paragraph (b): repealed, on 10 March 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) **part-time work-tested beneficiary**: substituted, on 2 May 2011, by [section 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **pay day**: inserted, on 9 February 1977, by section 2(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 3(1) **pay day**: substituted, on 23 June 1987, pursuant to [section 2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 3(1) **pay day**: substituted, on 1 April 1990, by[section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
@@ -777,14 +780,19 @@ and used for paying or reimbursing those costs
 - Section 3(1) **work-tested beneficiary** paragraph (d): repealed, on 10 March 2003, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **work-tested beneficiary** paragraph (e): repealed, on 24 September 2007, by [section 22(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) **work-tested beneficiary** paragraph (f): added, on 27 September 2010, by [section 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested beneficiary** paragraph (f): amended, on 2 May 2011, by [section 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested beneficiary** paragraph (g): inserted, on 2 May 2011, by [section 4(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **work-tested benefit**: substituted, on 1 October 1998, by[section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) **work-tested benefit** paragraph (b): repealed, on 10 March 2003, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **work-tested benefit** paragraph (c): repealed, on 10 March 2003, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **work-tested benefit** paragraph (d): repealed, on 24 September 2007, by [section 22(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) **work-tested benefit** paragraph (e): substituted, on 27 September 2010, by [section 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **work-tested benefit** paragraph (f): added, on 27 September 2010, by [section 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested benefit** paragraph (f): amended, on 2 May 2011, by [section 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested benefit** paragraph (g): inserted, on 2 May 2011, by [section 4(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **work-tested domestic purposes beneficiary**: repealed, on 10 March 2003, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **work-tested domestic purposes beneficiary**: substituted, on 27 September 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested sickness beneficiary**: inserted, on 2 May 2011, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **work-tested spouse**: repealed, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **work-tested spouse or partner**: inserted, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **work-tested spouse or partner** paragraph (b): amended, on 27 September 2010, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -3212,6 +3220,8 @@ provided that an allowance shall not be granted under this section of such an am
 - (a) any claim for a child disability allowance is declined on the grounds that the child is not a child with a **serious disability** within the meaning of subsections (1) and (2) of [section 39A](#DLM361659), or if any such allowance is cancelled on those grounds; or
 - (b) any claim for an invalid's benefit is declined on medical grounds or any such benefit is cancelled on medical grounds; or
 - (ba) any claim for a sickness benefit is declined on medical grounds or on grounds relating to a person's capacity for work, or a person's sickness benefit is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
+- (bab) under [section 54DA(1)](#DLM3775306), the chief executive requires a sickness beneficiary to comply with the work test; or
+- (bac) under [section 54DA(3)](#DLM3775306), the chief executive confirms a requirement under [section 54DA(1)](#DLM3775306) (that a sickness beneficiary complies with the work test); or
 - (bb) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
@@ -3243,6 +3253,8 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Section 53A(1)(a): amended, on 1 September 1998, by [section 12(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A (1)(ba): substituted, on 1 October 1998, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 53A(1)(bab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 53A(1)(bac): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 53A(1)(bb): repealed, on 8 March 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(c): repealed, on 30 June 1993, by [section 5(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 53A(1)(d): repealed, on 17 November 2000, by [section 7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
@@ -3281,7 +3293,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 (6) For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
-(7) A person who is granted a benefit under this section must—
+(7) A person who is granted a benefit under this section (other than a person required to comply with the work test under [section 54DA(1)](#DLM3775306)) must—
 
 - (a) comply with a requirement under [section 60Q](#DLM362513); and
 - (b) comply with any other obligation arising under any of [sections 60Q to 60S](#DLM362513).
@@ -3294,6 +3306,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Section 54(2)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54(3): substituted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 54(7): added, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54(7): amended, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -3386,6 +3399,25 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Section 54D(2): repealed, on 27 September 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 54D(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54D(4): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+
+</details>
+
+<a id="DLM3775306"></a>
+
+#### 54DA Sickness beneficiary may be required to comply with work test
+
+(1) The chief executive may, by notice in writing, require a person who is granted a sickness benefit under [section 54](#DLM361900) to comply with the work test from a date specified in the notice if the chief executive, having regard to the certificate and any report obtained under [section 54B](#DLM361919), is satisfied that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work.
+
+(2) The date specified in a notice under subsection (1),—
+
+- (a) in the case of a new grant of the benefit, may be the date on which the benefit is first paid; but
+- (b) in any case, must not be a date before the date on which the chief executive reasonably considers the person will receive the notice.
+
+(3) The chief executive may at any time, whether on the application of the person or otherwise, review a requirement under subsection (1) and may confirm or revoke it.
+
+<details><summary>Amendment history</summary>
+
+- Section 54DA: inserted, on 2 May 2011, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -3919,6 +3951,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 (2) This section applies to a person who is—
 
 - (a) a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
+- (ab) a person who is an applicant for a sickness benefit if the chief executive would be able to require him or her to comply with the work test under [section 54DA(1)](#DLM3775306) from the date on which the benefit is first paid; or
 - (b) a person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 - (c) a work-tested beneficiary.
 
@@ -3953,6 +3986,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 - Section 60H(1) **rate of the benefit**: repealed, on 1 October 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(1) **regular**: repealed, on 1 October 1998, by [section 29(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(2): substituted, on 1 October 1998, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2)(ab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60H(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(4) and (5): substituted, on 1 October 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -4214,7 +4248,7 @@ In [sections 60P to 60Z](#DLM362511), unless the context otherwise requires,—
 The purpose of [sections 60Q to 60Z](#DLM362513) is—
 
 - (a) to facilitate the movement of domestic purposes beneficiaries (other than work-tested domestic purposes beneficiaries) and widows' beneficiaries, and the spouses and partners (other than work-tested spouses or partners) of emergency, invalids', sickness, and unemployment beneficiaries, into ongoing employment as their parenting responsibilities and individual circumstances allow:
-- (ab) to facilitate the movement of invalids' beneficiaries and sickness beneficiaries into employment as their disability-related or medical conditions, and circumstances, allow:
+- (ab) to facilitate the movement of invalids' beneficiaries and sickness beneficiaries (other than work-tested sickness beneficiaries) into employment as their disability-related or medical conditions, and circumstances, allow:
 - (b) to provide opportunities for those beneficiaries to improve their capabilities for employment:
 - (c) to improve social and economic outcomes for those beneficiaries and their dependent children.
 
@@ -4224,6 +4258,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 - Section 60P(a): amended, on 27 September 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60P(a): amended, on 24 September 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60P(ab): inserted, on 24 September 2007, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60P(ab): amended, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -4275,7 +4310,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
   - (ii) a benefit under [section 27B](#DLM361221) (the domestic purposes benefit for solo parents) if the recipient has a dependent child under the age of 6 years; or
   - (iii) a benefit under [section 27C](#DLM361260) (the domestic purposes benefit for women alone); or
   - (iv) a benefit under [section 40](#DLM361695) (the invalid's benefit); or
-  - (v) a benefit under [section 54](#DLM361900) (the sickness benefit); or
+  - (v) a benefit under [section 54](#DLM361900) (the sickness benefit), unless the person is a work-tested sickness beneficiary; or
 - (b) is the spouse or partner of a person who—
   - (i) is the recipient of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit; and
   - (ii) has a dependent child aged under 6.
@@ -4306,6 +4341,7 @@ The purpose of [sections 60Q to 60Z](#DLM362513) is—
 - Section 60Q(4): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(6): substituted, on 24 September 2007, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(6)(a)(ii): substituted, on 27 September 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(6)(a)(v): amended, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(7): added, on 24 September 2007, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
@@ -8647,7 +8683,10 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 #### 102 Application of work test
 
-(1) The work test applies to a person while he or she is a work-tested beneficiary, and unless subsection (2) applies, the person is subject to the obligations of the work test set out in [section 102A](#DLM365297) from the date on which the work-tested benefit is first paid.
+(1) The work test applies to a person while he or she is a work-tested beneficiary, and unless subsection (2) applies, the person is subject to the obligations of the work test set out in [section 102A](#DLM365297) from,—
+
+- (a) in the case of a work-tested sickness beneficiary, the date specified in the chief executive's notice under [section 54DA(1)](#DLM3775306); or
+- (b) in any other case, the date on which the work-tested benefit is first paid.
 
 (2) The work test does not apply to a work-tested beneficiary if the chief executive is satisfied that the beneficiary is undertaking employment of the kind required to satisfy the work test for that beneficiary.
 
@@ -8659,6 +8698,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 27 September 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102(1): substituted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 </details>
 
@@ -12515,7 +12555,7 @@ Date of notification in *Gazette*: 26 February 2009.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Social Security Act 1964. The eprint incorporates all the amendments to the Act as at 2 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -12529,9 +12569,9 @@ Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): [cla
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289) [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md)
-
 [Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) (2010 No 105)
+
+Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289) [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/289-social-security-rates-of-benefits-and-allowances-order-no-2-2010.md)
 
 [Social Security Amendment Act (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) (2010 No 85)
 
