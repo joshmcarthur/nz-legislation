@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 24 October 1957
 
@@ -144,7 +144,7 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 
 **infringement notice** means a notice issued under—
 
-- (a) [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962; or
+- (a) *\[Repealed\]*
 - (b) [section 14](../1979/41-litter-act-1979.md#DLM33463) of the Litter Act 1979; or
 - (ba) [section 41B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; or
 - (c) [section 32A](../1987/15-weights-and-measures-act-1987.md#DLM102942) of the Weights and Measures Act 1987; or
@@ -218,6 +218,7 @@ provided that an offence shall not be deemed to be an indictable offence solely 
 - Section 2(1) **committal for trial**: amended, on 29 June 2009, by [section 15](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380046) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Infringement notice: this definition was substituted, as from 1 July 1996, by [section 79](../1996/13-dog-control-act-1996.md#DLM375484) Dog Control Act 1996 (1996 No 13).
+- Section 2(1) **infringement notice** paragraph (a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by [section 22(2)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392468) Financial Reporting Amendment Act 2006 (2006 No 64). *See* [section 23(3) and (4)](../2006/64-financial-reporting-amendment-act-2006.md#DLM392470) of that Act regarding the accounting periods to which amendments apply. *See* [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
@@ -891,7 +892,7 @@ Provided also that failure to comply with the provisions of this section shall n
 
 (12) For the purposes of this section, the term **minor offence** means,—
 
-- (a) in the case of a summary offence under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), any summary offence under either of those Acts for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:
+- (a) in the case of a summary offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), a summary offence under that Act for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:
 - (b) in any other case, means any summary offence for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $500.
 
 (13) This section shall not apply where the defendant, or, where 2 or more persons are jointly charged, at least 1 of the defendants, is under the age of 17 years, unless the charge is for a traffic offence (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) which is not punishable by imprisonment.
@@ -916,6 +917,7 @@ Provided also that failure to comply with the provisions of this section shall n
 - Subsection (10)(b) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Subsection (12) was amended by section 17(2)(b) Transport Amendment Act 1980 (1980 No 96) by inserting the words “; but does not include a minor traffic offence”, which were omitted, as from 1 November 1987, by [section 4](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122225) Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Subsection (12) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 20A(12)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Subsection (13) was substituted, as from 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989.
 - Subsection (14) was amended by [section 71(5)](#DLM311813) of this Act by substituting the reference to the “Criminal Records kept pursuant to s 71 of this Act”, for a reference to the Criminal Record Book.
 
@@ -1119,7 +1121,7 @@ provided that, if the constable executing the warrant is not in uniform and any 
 - (a) by being delivered to him personally or by being brought to his notice if he refuses to accept it; or
 - (b) by being left for him at his place of residence with a member of his family living with him and appearing to be of or over the age of 18 years; or
 - (c) by being sent to him by registered letter addressed to him at his last known or usual place of residence or at his place of business; or
-- (d) in the case of a notice relating to an infringement offence or a minor offence as defined in [section 20A(12)](#DLM311328), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business or, in the case of an infringement offence against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or any regulations or bylaws made under those Acts, by being posted to any address given by or on behalf of the defendant under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998.
+- (d) in the case of a notice relating to an infringement offence or a minor offence as defined in [section 20A(12)](#DLM311328), by being sent by letter by ordinary post addressed to the defendant at the defendant's last known place of residence or business or, in the case of an infringement offence against the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or any regulations or bylaws made under those Acts, by being posted to any address given by or on behalf of the defendant under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998.
 
 provided that a District Court Judge or Justice or Community Magistrate or the Registrar may if he thinks fit direct that the summons or other document shall be served in accordance with the provisions of paragraph (a).
 
@@ -1138,10 +1140,9 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was amended by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the word “; or”, which was repealed, as from 1 November 1987, by [section 18](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122240) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 24(1)(d): substituted, on1 November 1987, by [section 6](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122227) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 24(1)(d): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 24(1)(d): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (1)(d) was inserted by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Subsection (1)(d) was amended, as from 3 April 1985, by section 27 Transport Amendment Act (No 2) 1985 (1985 No 76) by inserting the expression “section 14B(3),”.
-- Subsection (1)(d) was substituted, as from 1 November 1987, by [section 6](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122227) Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Subsection (1)(d) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “the Land Transport Act 1998,”.
 - Subsection (1) proviso was amended, as from 30 June 1998, by [section 8](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427940) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words “or Community Magistrate”.
 - Subsection (1A) was inserted, as from 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
@@ -1161,7 +1162,7 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 - (a) any sworn or non-sworn member of the Police:
 - (b) an officer of the Court:
 - (c) any person or member of a class of persons authorised by a District Court Judge or Registrar either generally or in respect of a particular case or class of case:
-- (d) in the case of a summons to the defendant or other document required to be served on the defendant in proceedings for an offence against any Act, regulation, or bylaw to which [section 68B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 or [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 applies, an enforcement officer under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+- (d) in the case of a summons to the defendant or other document required to be served on the defendant in proceedings for an offence against any Act, regulation, or bylaw to which [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 applies, an enforcement officer under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (e) in the case of a reminder notice or copy of a notice of hearing relating to an infringement offence, any person acting in the course of official duties as an officer or employee of the informant.
 
 (2) Where any such summons or document is to be served by registered or ordinary letter it shall be so served—
@@ -1176,6 +1177,7 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 - Section 25 was substituted, as from 1 November 1987, by [section 7](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122228) Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Subsection (1)(a) was substituted, as from 1 September 1993, by [section 4](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302285) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (1)(d) was substituted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- Section 25(1)(d): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -8781,15 +8783,18 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | [228A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |  | Fraudulent removal of records |
 | [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) |  | 32(4) |  | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
 |  |  | 36(1) |  | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
+|  |  | 36AA |  | Causing death of another person |
 |  |  | 36A(1) (a) and (2) |  | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section [22A(1)](../1998/110-land-transport-act-1998.md#DLM434542), and by that act or omission causing an injury to or the death of another person |
 |  |  | 36A(1)(c) and (2) |  | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of section [22A(3)](../1998/110-land-transport-act-1998.md#DLM434542), and by that act or omission causing an injury to or the death of another person |
 |  |  | 39(1) |  | Causing injury or death while carelessly using vehicle |
 |  |  | 56(4) |  | Contravening specified breath or blood-alcohol limit |
 |  |  | 58(3) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
-|  |  | 61(1), (2) |  | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
-|  |  | [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](../1998/110-land-transport-act-1998.md#DLM434807))Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
-|  |  | [62(1A)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
+|  |  | [61(1)](../1998/110-land-transport-act-1998.md#DLM434807) |  | Causing bodily injury or death while in charge of a motor vehicle and having breath alcohol exceeding 400 micrograms of alcohol per litre of breath or blood alcohol exceeding 80 milligrams of alcohol per 100 millilitres of blood |
+|  |  | [61(2)](../1998/110-land-transport-act-1998.md#DLM434807) |  | Causing bodily injury or death while in charge of a motor vehicle and while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle, or with blood containing evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975 (except thalidomide) |
+|  |  | [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death while carelessly driving a motor vehicle (in a manner that is not an offence against [section 61](../1998/110-land-transport-act-1998.md#DLM434807)) and while under the influence of drink or a drug, or both, or with blood containing evidence of the use of a controlled drug specified in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576) of the Misuse of Drugs Act 1975 (except thalidomide) |
+|  |  |  |  |  |
+|  |  | [62(1B)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of qualifying drug |
 |  |  | [62(1B)](../1998/110-land-transport-act-1998.md#DLM434811) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine |
 | [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
@@ -8866,6 +8871,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 1 Part 2: amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
@@ -9750,7 +9756,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9759,6 +9765,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
