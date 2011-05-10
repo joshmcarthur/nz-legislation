@@ -10,9 +10,9 @@ gazetted: "1989-12-20"
 
 # Christchurch International Airport By-laws Approval Order 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/405/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/405/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 10 May 2011
 
 Paul Reeves, Governor-General
 
@@ -76,7 +76,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **airport official** means the airport manager and any person appointed or authorised by the Company or the airport manager to assist in the management or control of persons and property at the airport
 
-**airport road** means any area within the airport made available by the Company for the movement, or standing, or parking of vehicles; and includes a road as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962
+**airport road** means any area within the airport made available by the Company for the movement, or standing, or parking of vehicles; and includes a road as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **apron** means those parts of the airport that are intended to accommodate aircraft for the purpose of loading or unloading passengers or cargo, refuelling, parking or maintenance
 
@@ -113,7 +113,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **metered space** means a space, or a section, of a metered zone, marked off for parking a motor vehicle at which a parking meter has been installed
 
-**motor vehicle** means a motor vehicle as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962; but does not include an aircraft
+**motor vehicle** means a motor vehicle as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; but does not include an aircraft
 
 **movement area** means any part of the airport that is intended for the movement of aircraft on the ground; and includes the manoeuvring area, maintenance areas and aprons
 
@@ -144,14 +144,17 @@ and **park** has a corresponding meaning
 
 **storage locker** means a device for the storage of goods provided by the Company at any part of the airport for hire by persons authorised to use that part of the airport
 
-**vehicle** means a vehicle as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and includes a large passenger service vehicle and a small passenger service vehicle
+**vehicle** means a vehicle as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 and includes a large passenger service vehicle and a small passenger service vehicle
 
 **visitors park** means an area made available by the Company for the parking of visitors' vehicles.
 
 <details><summary>Amendment history</summary>
 
+- Schedule bylaw 2  **airport road**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule bylaw 2 **large passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule bylaw 2  **motor vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule bylaw 2 **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule bylaw 2  **vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -396,7 +399,7 @@ No person shall—
 - (a) without lawful authority, damage or destroy any part of the airport or any vehicle or equipment used in connection with it:
 - (b) deposit, or cause to be deposited, in any coin operated machine provided by the Company anything other than the proper coin required for its operation:
 - (c) abandon any property or deposit any waste, refuse, or offensive or dangerous material at the airport:
-- (d) place or allow to be placed in any drain, soakhold, water intake, channel, or outlet, or in any sanitary fitting or appliance, any refuse, broken glass, or substance likely to foul, injure, or obstruct it or affect its operation.
+- (d) place or allow to be placed in any drain, soakhole, water intake, channel, or outlet, or in any sanitary fitting or appliance, any refuse, broken glass, or substance likely to foul, injure, or obstruct it or affect its operation.
 
 <a id="DLM2767903"></a>
 
@@ -451,9 +454,15 @@ No person shall—
 - (a) declare the road or part of it to be a coupon parking area:
 - (b) prescribe the time allowed for parking in coupon parking spaces within the coupon parking area and, in relation to such coupon parking spaces, declare a maximum period beyond which it shall be unlawful to remain parked.
 
-(2) The Company shall indicate each coupon parking space by placing or erecting such signs, markings, notices or devices as may be prescribed by regulations made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
+(2) The Company shall indicate each coupon parking space by placing or erecting such signs, markings, notices or devices as may be prescribed by regulations or rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 (3) If any road or part of a road declared to be a coupon parking area has also been declared to be a metered zone, a vehicle may be parked either in accordance with the provisions of this clause or in accordance with the provisions of [clause 32](#DLM134761).
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 22(2): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13)
+
+</details>
 
 <a id="DLM134752"></a>
 
@@ -645,7 +654,16 @@ and that the speed of the vehicle was reasonable in all the circumstances.
 
 #### 36 Vehicle operation
 
-No person shall drive a motor vehicle, and no person in charge of a motor vehicle shall allow a motor vehicle to be driven, on an airport road in a manner or condition that does not comply with the provisions of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or any regulations made under that Act or the provisions of these bylaws.
+A person may not drive a motor vehicle, and a person in charge of a motor vehicle may not allow a motor vehicle to be driven, on an airport road in a manner or condition that does not comply with the provisions of—
+
+- (a) the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) or any regulations or rules made under that Act; or
+- (b) these bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 36: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM134766"></a>
 
@@ -882,7 +900,7 @@ Date of notification in *Gazette*: 20 December 1989.
 
 ### 1 General
 
-This is a reprint of the Christchurch International Airport By-laws Approval Order 1989. The reprint incorporates all the amendments to the order as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Christchurch International Airport By-laws Approval Order 1989. The reprint incorporates all the amendments to the order as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -922,6 +940,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
