@@ -10,9 +10,9 @@ gazetted: "1989-11-30"
 
 # Auckland International Airport By-laws Approval Order 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/369/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/369/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 10 May 2011
 
 Paul Reeves, Governor-General
 
@@ -74,7 +74,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **airport official** means the chief executive officer and any person appointed or authorised by the Company or the chief executive officer to assist in the management or control of persons and property at the airport
 
-**airport road** means any area within the airport made available by the Company for the movement, or standing, or parking of vehicles; and includes a road as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and a vehicle park
+**airport road** means any area within the airport made available by the Company for the movement, or standing, or parking of vehicles; and includes a road as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 and a vehicle park
 
 **apron** means those parts of the airport that are intended to accommodate aircraft for the purpose of loading or unloading passengers or cargo, refuelling, parking or maintenance
 
@@ -111,7 +111,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **metered space** means a space, or a section, of a metered zone, marked out for parking a motor vehicle at which a parking meter has been installed
 
-**motor vehicle** means a motor vehicle as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962; but does not include an aircraft
+**motor vehicle** means a motor vehicle as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; but does not include an aircraft
 
 **movement area** means any part of the airport that is intended for the movement of aircraft on the ground; and includes the manoeuvring area, maintenance areas and aprons
 
@@ -132,14 +132,17 @@ and **park** has a corresponding meaning
 
 **storage locker** means a device for the storage of goods provided by the Company at any part of the airport for hire by persons authorised to use that part of the airport
 
-**vehicle** means a vehicle as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962; and includes a large passenger service vehicle and a small passenger service vehicle
+**vehicle** means a vehicle as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and includes a large passenger service vehicle and a small passenger service vehicle
 
 **visitors park** means an area made available by the Company for the parking of visitors' vehicles.
 
 <details><summary>Amendment history</summary>
 
+- Schedule bylaw 2 **airport road**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule bylaw 2 **large passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule bylaw 2 **motor vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule bylaw 2 **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule bylaw 2 **vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -409,7 +412,7 @@ No person shall—
 
 (1) The Company may, from time to time, make any area within the airport available for the movement, standing or parking of vehicles or any class or classes of vehicle.
 
-(2) The Company may, in relation to an airport road or part of the road, not being a road as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962, from time to time,—
+(2) The Company may, in relation to an airport road or part of the road, not being a road as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998, from time to time,—
 
 - (a) open the road or part of it to members of the public generally or a specified class or specified classes of persons:
 - (b) close the road or any part of it:
@@ -423,6 +426,12 @@ No person shall—
 (3) The Company may, from time to time, impose prohibitions, limitations and restrictions on the operation, stopping, standing, or parking of motor vehicles on any airport road or any part of it.
 
 (4) The Company shall erect notices or signs governing the use of airport roads in the manner set out in the [Traffic Regulations 1976](../1976/227-traffic-regulations-1976.md#DLM50037) and all prohibitions, limitations and restrictions imposed on the use of airport roads, whether by these bylaws or by the Company or otherwise, shall be indicated by signs installed or marked out by the Company in accordance with those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 20(2): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM133926"></a>
 
@@ -535,9 +544,15 @@ No person who is the driver, or person in charge, of any vehicle shall drive, st
 - (a) declare the road or part of it to be a coupon parking area:
 - (b) prescribe the time allowed for parking in coupon parking spaces within the coupon parking area and, in relation to such coupon parking spaces, declare a maximum period beyond which it shall be unlawful to remain parked.
 
-(2) The Company shall indicate each coupon parking space by placing or erecting such signs, markings, notices or devices as may be prescribed by regulations made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
+(2) The Company shall indicate each coupon parking space by placing or erecting such signs, markings, notices or devices as may be prescribed by regulations or rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 (3) If any road or part of a road declared to be a coupon parking area has also been declared to be a metered zone, a vehicle may be parked either in accordance with the provisions of this bylaw or in accordance with the provisions of bylaw 25.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 27(2): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM133933"></a>
 
@@ -564,7 +579,7 @@ No person who is the driver, or person in charge, of any vehicle shall drive, st
 
 (3) No driver, or person in charge, of a motor vehicle shall park the vehicle in a coupon parking space which is already occupied by another vehicle.
 
-(4) Where a coupon parking space is at an angle to the kerb or footpath, the driver, or person in charge, of a vehicle shall park the vehicle in such a manner that is headed in the general direction of the movement of traffic on the side of the road on which the vehicle is parked.
+(4) Where a coupon parking space is at an angle to the kerb or footpath, the driver, or person in charge, of a vehicle shall park the vehicle in such a manner that it is headed in the general direction of the movement of traffic on the side of the road on which the vehicle is parked.
 
 <a id="DLM133935"></a>
 
@@ -667,7 +682,16 @@ and that the speed of the vehicle was reasonable in all the circumstances.
 
 #### 38 Vehicle operation
 
-No person shall drive a motor vehicle, and no person in charge of a motor vehicle shall allow a motor vehicle to be driven, on an airport road in a manner or condition that does not comply with the provisions of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or any regulations made under that Act or the provisions of these bylaws.
+A person may not drive a motor vehicle, and a person in charge of a motor vehicle may not allow a motor vehicle to be driven, on an airport road in a manner or condition that does not comply with the provisions of—
+
+- (a) the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) or any regulations or rules made under that Act; or
+- (b) these bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 38: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM133944"></a>
 
@@ -693,10 +717,16 @@ The driver or person in charge of a motor vehicle shall not load or unload passe
 
 #### 42 Removal of vehicles
 
-The chief executive officer may remove or have removed any motor vehicle that is abandoned or is left at any part of the airport that is not a road as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 in contravention of any prohibition or restriction imposed by these bylaws and for that purpose may—
+The chief executive officer may remove or have removed any motor vehicle that is abandoned or is left at any part of the airport that is not a road as defined in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 in contravention of any prohibition or restriction imposed by these bylaws and for that purpose may—
 
 - (a) enter, or authorise another person to enter, the vehicle for the purpose of moving it or preparing it for movement; and
 - (b) move, or authorise another person to move, the vehicle to any place where it does not constitute a hazard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 42: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM133948"></a>
 
@@ -854,7 +884,13 @@ commits an offence and shall be liable on conviction to a fine not exceeding $50
 
 #### 59 Enforcement by other means not affected
 
-Nothing in [bylaw 58](#DLM133964) limits or affects [sections 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962.
+Nothing in [bylaw 58](#DLM133964) limits or affects [section 139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 59: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 The above bylaws were made by Auckland International Airport Limited by a resolution passed at a board meeting held by teleconference on Friday, 10 November 1989 at 2 pm pursuant to Article Number 17.3 of the Articles of Association of the Company.
 
@@ -876,7 +912,7 @@ Date of notification in *Gazette*: 30 November 1989.
 
 ### 1 General
 
-This is a reprint of the Auckland International Airport By-laws Approval Order 1989. The reprint incorporates all the amendments to the order as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland International Airport By-laws Approval Order 1989. The reprint incorporates all the amendments to the order as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -916,6 +952,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
