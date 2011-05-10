@@ -10,23 +10,27 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2010-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2010
+**Version as at:** 10 May 2011
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Edward Denis Blundell, Governor-General<br>By his Deputy, Richard Wild
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Transport.
+At the Government House at Wellington this 9th day of August 1976
 
-<details><summary>Amendment history</summary>
+Present:<br>His Excellency the Governor-General by his Deputy in Council
 
-- Unless otherwise shown, throughout these regulations the word “Authority” was substituted for the word “Minister” and the words “Authority” or “Director” were substituted for the word “Secretary” by section 35(3) Land Transport Act 1993 (1993 No 88).
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-</details>
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-PURSUANT to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+These regulations are administered by the Ministry of Transport.
+
+Pursuant to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM50042"></a>
 
@@ -34,7 +38,7 @@ PURSUANT to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislat
 
 (1) These regulations may be cited as the Traffic Regulations 1976.
 
-(2) These regulations shall come into force on the 1st day of February 1977.
+(2) These regulations shall come into force on 1 February 1977.
 
 <a id="DLM50043"></a>
 
@@ -42,605 +46,382 @@ PURSUANT to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislat
 
 In these regulations, unless the context otherwise requires,—
 
-**The Act** means the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+**Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
-**Adjustable spot lamp** means a lamp to provide a narrow beam of light that may be aimed at will by the driver
+**adjustable spot lamp** means a lamp to provide a narrow beam of light that may be aimed at will by the driver
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
-**All terrain vehicle** means a special purpose vehicle (with or without motor cycle controls and equipment) that—
+**all terrain vehicle** means a special purpose vehicle (with or without motorcycle controls and equipment) that—
 
-- (a) Is principally designed for off-road use; and
-- (b) Has 3 or more wheels; and
-- (c) Has an engine capacity exceeding 50 ml; and
-- (d) Has a gross weight of less than 1000 kg:
+- (a) is principally designed for off-road use; and
+- (b) has 3 or more wheels; and
+- (c) has an engine capacity exceeding 50 ml; and
+- (d) has a gross weight of less than 1 000 kg
 
-<details><summary>Amendment history</summary>
+**approved**—
 
-- All terrain vehicle: this definition was inserted by regulation 2(1) Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
+- (a) in relation to child restraints, means approved by the Agency under [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
+- (b) in relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Agency under these regulations
 
-</details>
+**articulated vehicle** means any motor vehicle with a trailer attached, so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called a semi-trailer
 
-**Approved**—
+**auxiliary headlamp** means a forward-facing lamp used under certain conditions to replace the headlamps; and includes a fog-lamp, being a vehicle-lamp providing illumination in conditions of fog, snow, cloud, or other atmospheric conditions which reduce visibility
 
-- (a) In relation to child restraints, means approved by the Agency under section [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
-- (b) In relation to any other appliance, apparatus, device, system, component, equipment, or fitting, means approved by the Agency under these regulations:
+**breakdown vehicle** means any motor vehicle designed or adapted for the lifting and towing of motor vehicles that have met with mishap; but does not include a motor car
 
-**Articulated vehicle** means any motor vehicle with a trailer attached, so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called a semi-trailer
+**carriage** includes haulage
 
-**Auxiliary headlamp** means a forward-facing lamp used under certain conditions to replace the headlamps; and includes a fog-lamp, being a vehicle-lamp providing illumination in conditions of fog, snow, cloud, or other atmospheric conditions which reduce visibility
+**centre line**,—
 
-<details><summary>Amendment history</summary>
+- (a) in relation to any portion of a roadway not marked with a flush median, means a dotted or solid line or lines of paint or raised studs (or any combination of those lines and studs) intended to separate opposing traffic:
+- (b) in relation to any portion of a roadway marked with a flush median, means the longitudinal white line that forms the left side of the flush median as viewed by a driver facing forward
 
-- Auxiliary headlamp: this definition was amended by regulation 2(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by omitting the words “supplement or”.
+**certificate of fitness or permit**, except in the definition in this regulation of the term evidence of vehicle inspection, means evidence of vehicle inspection
 
-</details>
+**controlled intersection** means any intersection where the traffic is for the time being controlled by a traffic officer or Police officer or by traffic control lights
 
-**Breakdown vehicle** means any motor vehicle designed or adapted for the lifting and towing of motor vehicles that have met with mishap; but does not include a motorcar
+**controlling authority**, in relation to any road, means the authority, body, or person or persons having control of the road and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority
 
-<details><summary>Amendment history</summary>
+**cycle** means a vehicle having at least 2 wheels and designed to be propelled solely by the muscular energy of the rider
 
-- Breakdown vehicle: this definition was amended by regulation 2(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the words “lifting and towing” for the word “salvage”.
+**direction-indicator lamp** means a lamp used for signalling an intention to change direction to the right or to the left
 
-</details>
+**driver** means the driver of a vehicle; and includes the rider of a motorcycle or moped or cycle; and **drive** has a corresponding meaning
 
-**Carriage** includes haulage
+**erect** includes place in position
 
-**Centre line**—
+**erecting authority**, in relation to any road, means the controlling authority; and includes any duly incorporated association or union of motorists (hereinafter referred to as an automobile association)
 
-- (a) In relation to any portion of a roadway not marked with a flush median, means a dotted or solid line or lines of paint or raised studs (or any combination of those lines and studs) intended to separate opposing traffic:
-- (b) In relation to any portion of a roadway marked with a flush median, means the longitudinal white line that forms the left side of the flush median as viewed by a driver facing forward:
+**evidence of vehicle inspection**, in relation to a motor vehicle, means anything that is a certificate, label, or document issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), or under land transport rules, as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle; and includes—
 
-<details><summary>Amendment history</summary>
+- (a) a certificate of fitness or permit issued under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act and these regulations before 1 March 1999; and
+- (b) a warrant of fitness issued under these regulations before 1 March 1999
 
-- Centre line: the original definition was substituted, as from 1 August 1987, by regulation 2(2) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Centre line: the previous definition was amended, as from 1 July 1992, by regulation 2(1) Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by inserting the words “paint or”.
-- Centre line: this definition was further substituted, as from 1 September 1997, by regulation [2(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) Traffic Amendment Regulations 1997 (SR 1997/143).
+**fire authority** means a Chief Fire Officer or Deputy Chief Fire Officer appointed under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or a Rural Fire Officer appointed under the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), as the case may require
 
-</details>
+**flush median**, in relation to any portion of a roadway, means an area marked by white diagonal lines which—
 
-**Certificate of fitness or permit**, except in the definition in this regulation of the term **evidence of vehicle inspection**, means evidence of vehicle inspection
-
-<details><summary>Amendment history</summary>
-
-- Certificate of fitness or permit: this definition was substituted, as from 1 May 1985, by regulation 2 Traffic Regulations 1976, Amendment No 12 (1985/70).
-- Certificate of fitness or permit: this definition was further substituted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
-
-</details>
-
-**Controlled intersection** means an intersection where the traffic is for the time being controlled by a traffic officer or police officer or by traffic control lights
-
-**Controlling authority**, in relation to any road, means the authority, body, or person or persons having control of the road; and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority:
-
-<details><summary>Amendment history</summary>
-
-- Controlling authority: this definition was amended by regulation 2(1) Traffic Regulations 1976, Amendment No 9 (SR 1983/282) by inserting the words “and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority:”.
-
-</details>
-
-**Cycle** means a vehicle having at least 2 wheels and designed to be propelled solely by the muscular energy of the rider
-
-**Direction-indicator lamp** means a lamp used for signalling an intention to change direction to the right or to the left
-
-**Driver** means the driver of a vehicle; and includes the rider of a motor cycle or moped or cycle; and **drive** has a corresponding meaning
-
-<details><summary>Amendment history</summary>
-
-- Driver: this definition was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-
-</details>
-
-**Erect** includes place in position
-
-**Erecting authority**, in relation to any road, means the controlling authority; and includes any duly incorporated association or union of motorists (hereinafter referred to as an automobile association)
-
-**Evidence of vehicle inspection**, in relation to a motor vehicle, means anything that is a certificate, label, or document issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), or under land transport rules, as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle; and includes—
-
-- (a) A certificate of fitness or permit issued under section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act and these regulations before 1 March 1999; and
-- (b) A warrant of fitness issued under these regulations before 1 March 1999:
-
-<details><summary>Amendment history</summary>
-
-- Evidence of vehicle inspection: this definition was inserted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
-
-</details>
-
-**Fire authority** means a Chief Fire Officer or Deputy Chief Fire Officer appointed under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or a Rural Fire Officer appointed under the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), as the case may require
-
-**Flush median**, in relation to any portion of a roadway, means an area marked by white diagonal lines which—
-
-- (a) Are painted along the middle of the roadway; and
-- (b) Are bounded by approximately parallel, longitudinal white lines—
+- (a) are painted along the middle of the roadway; and
+- (b) are bounded by approximately parallel, longitudinal white lines—
 
 for the purpose of separating opposing traffic
 
-<details><summary>Amendment history</summary>
+**footpath** means a path or way principally designed for, and used by, pedestrians; and includes any footbridge
 
-- Flush median: this definition was inserted, as from 1 September 1997, by regulation [2(2)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) Traffic Amendment Regulations 1997 (SR 1997/143).
+**forward length**—
 
-</details>
+- (a) in relation to a motor vehicle other than a trailing unit, means the distance from the rear axis to the foremost part of the vehicle or its load, whichever is the greater:
+- (b) in relation to a trailing unit the front axle of which is steered by the towbar, means the greater of the following distances:
+  - (i) from the front axle of the trailing unit to the point of attachment of the tow-bar to the towing vehicle:
+  - (ii) from the rear axis of the trailing unit to the front axle:
+- (c) in relation to any other trailing unit, the distance from the rear axis of the trailing unit to the point of attachment to the towing vehicle
 
-**Footpath** means a path or way principally designed for, and used by, pedestrians; and includes any footbridge
+**goods** means all kinds of movable personal property, including animals and mails
 
-**Forward length**—
+**goods-service vehicle** or **goods vehicle** means a motor vehicle designed exclusively or principally for the carriage of goods
 
-- (a) In relation to a motor vehicle other than a trailing unit, means the distance from the rear axis to the foremost part of the vehicle or its load, whichever is the greater:
-- (b) In relation to a trailing unit the front axle of which is steered by the towbar, means the greater of the following distances:
-  - (i) From the front axle of the trailing unit to the point of attachment of the tow-bar to the towing vehicle:
-  - (ii) From the rear axis of the trailing unit to the front axle:
-- (c) In relation to any other trailing unit, the distance from the rear axis of the trailing unit to the point of attachment to the towing vehicle:
+**gross vehicle mass**, in relation to any vehicle, means the greatest of the following masses:
 
-**Goods** means all kinds of movable personal property, including animals and mails
+- (a) the mass specified as the gross vehicle mass by the manufacturer of the vehicle:
+- (b) the mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Agency by notice in writing to the owner:
+- (c) the mass of the vehicle, together with the load that the vehicle is for the time being carrying, including any equipment and accessories
 
-**Goods-service vehicle** or **goods vehicle** means a motor vehicle designed exclusively or principally for the carriage of goods
+**headlamp** means a forward-facing vehicle lamp displaying a beam of light substantially white or amber in colour to provide illumination of the road ahead, incorporating one or both of—
 
-**Gross vehicle mass**, in relation to any vehicle, means the greatest of the following masses
+- (a) main (driving or upper) beam—a beam of light from a headlamp providing distant illumination of the road ahead when no other vehicle is approaching and no other vehicle is being followed:
+- (b) dipped (passing or lower) beam—a beam of light from a headlamp to illuminate the road ahead of the vehicle when meeting or following other vehicles
 
-- (a) The mass specified as the gross vehicle mass by the manufacturer of the vehicle:
-- (b) The mass specified as the gross vehicle mass of the vehicle, or of a vehicle of that kind, by the Agency by notice in writing to the owner:
-- (c) The mass of the vehicle, together with the load that the vehicle is for the time being carrying, including any equipment and accessories:
+**heavy motor vehicle** means a motor vehicle (other than a motor car that is not used, kept, or available for the carriage of passengers for hire or reward) the gross laden weight of which exceeds 3 500 kg
 
-**Headlamp** means a forward-facing vehicle lamp displaying a beam of light substantially white or amber in colour to provide illumination of the road ahead, incorporating one or both of—
+**hours of darkness** means—
 
-- (a) Main (driving or upper) beam—A beam of light from a headlamp providing distant illumination of the road ahead when no other vehicle is approaching and no other vehicle is being followed:
-- (b) Dipped (passing or lower) beam—A beam of light from a headlamp to illuminate the road ahead of the vehicle when meeting or following other vehicles:
+- (a) any period of time between half an hour after sunset on one day and half an hour before sunrise on the next day; or
+- (b) any other time when there is not sufficient daylight to render clearly visible a person or vehicle at a distance of 100 m
 
-**Heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) the gross laden weight of which exceeds 3,500 kg
+**independent brake** means a brake of which the entire operating mechanism or system is either—
 
-<details><summary>Amendment history</summary>
+- (a) distinct and separate from all parts or connections of any other brake or brake system, so that the independent brake cannot be adversely affected by the operation or failure of any other brake; or
+- (b) common to any other brake or brake system only in parts or connections which are of such design and strength that under normal operating conditions and with a proper standard of maintenance there is no reasonable probability of failure by reason of the failure of any other brake or brake system
 
-- Heavy motor vehicle: this definition was amended by regulation 2 Traffic Regulations 1976, Amendment No 20 (1989/312) by substituting the words “gross laden weight of which exceeds 3,500kg” for the words “gross weight of which exceeds 2,000kg”.
+**intersection**, in relation to 2 or more intersecting or meeting roadways, means that area contained within the prolongation or connection of the lateral boundary lines of each roadway:
 
-</details>
+provided that for the purposes of this definition 2 roadways separated only by a traffic island or by a median less than 10 m wide shall be deemed to be 1 roadway:
 
-**Hours of darkness** means—
+provided also that at a roundabout or rotary junction the approaches to which are marked by signs in the form of sign P 28 in [Schedule 4](#DLM52487), a vehicle having entered the central circulating roadway from an approach roadway shall be deemed to enter separate intersections as it approaches each area where its intended path of travel may conflict with the path of travel of vehicles entering from other approach roadways
 
-- (a) Any period of time between half an hour after sunset on one day and half an hour before sunrise on the next day; or
-- (b) Any other time when there is not sufficient daylight to render clearly visible a person or vehicle at a distance of 100 m:
+**land transport rules** means any of the following rules:
 
-**Independent brake** means a brake of which the entire operating mechanism or system is either—
+- (a) the ordinary rules and emergency rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and
+- (b) the rules referred to in [section 220](../../../act/public/1998/110-land-transport-act-1998.md#DLM435664) of that Act
 
-- (a) Distinct and separate from all parts or connections of any other brake or brake system, so that the independent brake cannot be adversely affected by the operation or failure of any other brake; or
-- (b) Common to any other brake or brake system only in parts or connections which are of such design and strength that under normal operating conditions and with a proper standard of maintenance there is no reasonable probability of failure by reason of the failure of any other brake or brake system:
+**lane**, in relation to any roadway, means a longitudinal strip of the roadway at least 2.5 m wide, intended for the passage of traffic, which is separated from other parts of the roadway by a longitudinal line or lines of paint or raised studs; but does not include any flush median or any area on either side of the roadway on which diagonal lines have been marked. A 2-way road divided by a centre line is deemed to be marked in lanes
 
-**Intersection**, in relation to 2 or more intersecting or meeting roadways, means that area contained within the prolongation or connection of the lateral boundary lines of each roadway
+**left side**, in relation to a vehicle, means its side to the left of the vehicle when the vehicle is facing forward
 
-Provided that for the purposes of this definition 2 roadways separated only by a traffic island or by a median less than 10 m wide shall be deemed to be one roadway:
+**level crossing** has the same meaning as in [section 4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
-Provided also that at a roundabout or rotary junction the approaches to which are marked by signs in the form of sign P 28 in Schedule [4](#DLM52487) hereto, a vehicle having entered the central circulating roadway from an approach roadway shall be deemed to enter separate intersections as it approaches each area where its intended path of travel may conflict with the path of travel of vehicles entering from other approach roadways:
+**light rail vehicle** has the same meaning as in [section 4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
-<details><summary>Amendment history</summary>
+**light rail vehicle lane** means a length of lane containing a light rail vehicle track on a roadway that is defined—
 
-- Intersection: this definition was amended by regulation 2(2) Transport Regulations 1976, Amendment No 23 (SR 1992/184) by substituting the expression “P 28” for the expression “No 53”.
+- (a) in the case of a light rail vehicle lane that is a continuous loop, by light rail vehicle lane signs erected at any point where the light rail vehicle lane crosses any intersection:
+- (b) in any other case, by—
+  - (i) a light rail vehicle lane sign erected at its beginning; and
+  - (ii) a light rail vehicle lane sign erected at its end; and
+  - (iii) light rail vehicle lane signs erected at any point where the light rail vehicle lane crosses any intersection
 
-</details>
+**limit line** means a line marked on the surface of the roadway to indicate the place where traffic is required to stop for the purpose of complying with a stop sign, give-way sign, or traffic signal
 
-**Invalid carriage**
+**limited speed zone** means a limited speed zone declared under [regulation 21(2)](#DLM50898)
 
-<details><summary>Amendment history</summary>
+**local authority** means a City Council, a Borough Council, a County Council, a District Council, or a Town Council
 
-- Invalid carriage: this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+**local speed limit** means a speed limit for motor-vehicle traffic duly imposed by a controlling authority
 
-</details>
-
-**Land transport rules** means any of the following rules
-
-- (a) The ordinary rules and emergency rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and
-- (b) The rules referred to in section [220](../../../act/public/1998/110-land-transport-act-1998.md#DLM435664) of that Act:
-
-<details><summary>Amendment history</summary>
-
-- Land transport rules: this definition was inserted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
-
-</details>
-
-**Lane**, in relation to any roadway, means a longitudinal strip of the roadway at least 2.5 metres wide, intended for the passage of traffic, which is separated from other parts of the roadway by a longitudinal line or lines of paint or raised studs; but does not include any flush median or any area on either side of the roadway on which diagonal lines have been marked. A two-way road divided by a centre line is deemed to be marked in lanes
-
-<details><summary>Amendment history</summary>
-
-- Lane: this definition was substituted, as from 1 September 1997, by regulation [2(3)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) Traffic Amendment Regulations 1997 (SR 1997/143).
-
-</details>
-
-**Left side**, in relation to a vehicle, means its side to the left of the vehicle when the vehicle is facing forward
-
-**level crossing** has the same meaning as in section [4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567)
-
-<details><summary>Amendment history</summary>
-
-- Level crossing: this definition was inserted, as from 20 January 1995, by regulation 2(1) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-- Level crossing: this definition was substituted, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
-
-</details>
-
-**light rail vehicle** has the same meaning as in section [4(1)](../../../act/public/2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567)
-
-<details><summary>Amendment history</summary>
-
-- Light rail vehicle: this definition was inserted, as from 20 January 1995, by regulation 2(1) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-- Light rail vehicle: this definition was substituted, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
-
-</details>
-
-**Light rail vehicle lane** means a length of lane containing a light rail vehicle track on a roadway that is defined—
-
-- (a) In the case of a light rail vehicle lane that is a continuous loop, by light rail vehicle lane signs erected at any point where the light rail vehicle lane crosses any intersection:
-- (b) In any other case, by—
-  - (i) A light rail vehicle lane sign erected at its beginning; and
-  - (ii) A light rail vehicle lane sign erected at its end; and
-  - (iii) Light rail vehicle lane signs erected at any point where the light rail vehicle lane crosses any intersection:
-
-<details><summary>Amendment history</summary>
-
-- Light rail vehicle lane: this definition was inserted, as from 20 January 1995, by regulation 2(1) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-
-</details>
-
-**Limit line** means a line marked on the surface of the roadway to indicate the place where traffic is required to stop for the purpose of complying with a stop sign, give-way sign, or traffic signal
-
-**Limited speed zone** means a limited speed zone declared under regulation [21(2)](#DLM50898) hereof
-
-**Local authority** means a City Council, a Borough Council, a County Council, a District Council, or a Town Council
-
-**Local speed limit** means a speed limit for motor-vehicle traffic duly imposed by a controlling authority
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
-
-<details><summary>Amendment history</summary>
-
-- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **mobility device** means—
 
 - (a) a vehicle that—
   - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
-- (b) a vehicle that the Agency has declared under section [168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) to be a mobility device
+- (b) a vehicle that the Agency has declared under [section 168A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998 to be a mobility device
 
-**Moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kilowatts and is designed to be ridden at a speed not exceeding 50 kilometres per hour under normal conditions of use
+**moped** means a motor vehicle running on 2 or 3 wheels that is fitted with a motor having a power output not exceeding 2 kW and is designed to be ridden at a speed not exceeding 50 km/h under normal conditions of use
 
-<details><summary>Amendment history</summary>
+**motor car** means a motor vehicle (other than a motorcycle or power cycle) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats
 
-- Moped: this definition was inserted by regulation 2(1) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) in substitution for the definition of the term “power cycle”.
+**motor vehicle** means a vehicle drawn or propelled by mechanical power; and includes a trailer; but does not include—
 
-</details>
-
-**Motorcar** means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats
-
-**Motor cycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle); and includes any vehicle with motor-cycle controls declared by the Agency to be a motor cycle, but does not include a moped
-
-**Motor vehicle** means a vehicle drawn or propelled by mechanical power; and includes a trailer; but does not include—
-
-- (a) A vehicle running on rails; or
+- (a) a vehicle running on rails; or
 - (b) *\[Revoked\]*
-- (c) A trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of Her Majesty's Forces; or
-- (d) A trailer running on 1 wheel and designed exclusively as a speed-measuring device or for testing the wear of vehicle tyres; or
-- (e) A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
-- (f) A pedestrian-controlled machine; or
-- (g) a vehicle that the Agency has declared is not a motor vehicle under section [168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
+- (c) a trailer (not being a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of any of Her Majesty's Forces; or
+- (d) a trailer running on 1 wheel and designed exclusively as a speed-measuring device or for testing the wear of vehicle tyres; or
+- (e) a vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
+- (f) a pedestrian-controlled machine; or
+- (g) a vehicle that the Agency has declared is not a motor vehicle under [section 168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998; or
 - (h) a mobility device
 
-**Mudguard** means that fitting (inclusive of any portion of the vehicle and of any flaps attached) which services to intercept material thrown up by a wheel more or less in the plane of the wheel and which is of an effective width not less than the total width of the tyre or tyres on that wheel
+**motorcycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle); and includes any vehicle with motorcycle controls declared by the Agency to be a motorcycle, but does not include a moped
 
-**Non-steering axle** means any axle of a vehicle the wheels of which remain substantially parallel with the longitudinal centre-line of the vehicle while the vehicle is turning
+**mudguard** means that fitting (inclusive of any portion of the vehicle and of any flaps attached) which serves to intercept material thrown up by a wheel more or less in the plane of the wheel and which is of an effective width not less than the total width of the tyre or tyres on that wheel
 
-**Omnibus** means a passenger vehicle that has more than 9 seating positions (including the driver's seating position)
+**non-steering axle** means any axle of a vehicle the wheels of which remain substantially parallel with the longitudinal centre-line of the vehicle while the vehicle is turning
 
-<details><summary>Amendment history</summary>
+**omnibus** means a passenger vehicle that has more than 9 seating positions (including the driver's seating position)
 
-- Omnibus: this definition was inserted, as from 16 April 1998, by regulation [2(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245704) Traffic Amendment Regulations 1998 (SR 1998/45).
+**to operate** means to use or drive or ride on any road, or cause or permit to be driven or ridden on any road, or to permit to be on any road, whether the person operating is present in person or not
 
-</details>
+**owner**, in relation to a motor vehicle, means the person lawfully entitled to possession thereof, except where—
 
-**To operate** means to use or drive or ride on any road, or cause or permit to be driven or ridden on any road, or to permit to be on any road, whether the person operating is present in person or not
-
-**Owner**, in relation to a motor vehicle, means the person lawfully entitled to possession thereof, except where—
-
-- (a) The motor vehicle is subject to a bailment that is for a period not exceeding 28 days; or
-- (b) The motor vehicle is let on hire pursuant to the terms of a rental-service licence,—
+- (a) the motor vehicle is subject to a bailment that is for a period not exceeding 28 days; or
+- (b) the motor vehicle is let on hire pursuant to the terms of a rental-service licence,—
 
 in which cases **owner** means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and **owned** and **ownership** have corresponding meanings
 
-**Parking** means—
+**parking** means—
 
-- (a) In relation to any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of a local authority, the stopping or standing of a vehicle on that portion of the road for any period exceeding 5 minutes:
-- (b) In relation to any other portion of a road, the stopping or standing of a vehicle (other than a vehicle picking up or setting down passengers in a restricted parking area, and entitled to do so) on that portion of the road;—
+- (a) in relation to any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of a local authority, the stopping or standing of a vehicle on that portion of the road for any period exceeding 5 minutes:
+- (b) in relation to any other portion of a road, the stopping or standing of a vehicle (other than a vehicle picking up or setting down passengers in a restricted parking area, and entitled to do so) on that portion of the road;—
 
 and **park** has a corresponding meaning
 
-<details><summary>Amendment history</summary>
+**parking brake** means a brake readily applicable and capable of remaining applied for an indefinite period without further attention than the initial application
 
-- Parking: paragraph (b) of this definition was substituted, as from 1 September 1997, by regulation [2(4)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) Traffic Amendment Regulations 1997 (SR 1997/143).
-
-</details>
-
-**Parking brake** means a brake readily applicable and capable of remaining applied for an indefinite period without further attention than the initial application
-
-**Pedestrian** means any person on foot upon a road; and includes any person in or on any contrivance equipped with wheels or revolving runners which is not a vehicle
-
-**Pedestrian crossing**
-
-<details><summary>Amendment history</summary>
-
-- Pedestrian crossing: this definition was revoked, as from 27 February 2005, by regulation [3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-
-</details>
+**pedestrian** means any person on foot upon a road; and includes any person in or on any contrivance equipped with wheels or revolving runners which is not a vehicle
 
 **Police officer** includes any member, of whatever level of position, of the Police
 
-**Rail service**
-
-<details><summary>Amendment history</summary>
-
-- Rail service: this definition was inserted, as from 20 January 1995, by regulation 2(2) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-- Rail service: this definition was revoked, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
-
-</details>
-
 **rail vehicle** has the same meaning as in the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567)
 
-<details><summary>Amendment history</summary>
+**rear axis**—
 
-- rail vehicle: this definition was inserted, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- (a) in relation to a vehicle with only 1 non-steering axle, means that axle:
+- (b) in relation to a vehicle with 2 or more non-steering axles, means a horizontal line at right angles to the longitudinal centre-line of the vehicle and midway between the first and last non-steering axles:
+- (c) in relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Agency
 
-</details>
+**reflective material** means any material or surface that reflects a beam of light generally parallel to the path of the beam and in an opposite direction to that path
 
-**Rear axis**—
+**registration-plate illumination lamp** means a vehicle lamp to illuminate the rear registration plate
 
-- (a) In relation to a vehicle with only one non-steering axle, means that axle:
-- (b) In relation to a vehicle with 2 or more non-steering axles, means a horizontal line at right angles to the longitudinal centre-line of the vehicle and midway between the first and last non-steering axles:
-- (c) In relation to a vehicle with no non-steering axle, means a horizontal line at right angles to the longitudinal centre-line of the vehicle at a point to be determined by the Agency:
+**reversing lamp** means a vehicle lamp to provide a light to the rear to assist a driver when reversing
 
-**Reflective material** means any material or surface that reflects a beam of light generally parallel to the path of the beam and in an opposite direction to that path
+**rider**, in relation to any animal, includes a person who, while riding any other animal on a road, leads the first-mentioned animal by a rope, rein, or other similar means of guidance; and **ridden animal** includes any animal so led
 
-<details><summary>Amendment history</summary>
+**right side**, in relation to a vehicle, means its side to the right of the vehicle when the vehicle is facing forward
 
-- Reflective material: this definition was inserted, as from 16 April 1998, by regulation [2(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245704) Traffic Amendment Regulations 1998 (SR 1998/45).
+**road** includes a street; and also includes any place to which the public have access, whether as of right or not; and also includes all bridges, culverts, ferries, and fords forming part of any road, street, or other place as aforesaid
 
-</details>
+**road margin** includes any uncultivated margin of a road adjacent to but not forming part of either the roadway or the footpath (if any)
 
-**Registration-plate illumination lamp** means a vehicle lamp to illuminate the rear registration plate
+**roadway** means that portion of the road used or reasonably usable for the time being for vehicular traffic in general
 
-**Reversing lamp** means a vehicle lamp to provide a light to the rear to assist a driver when reversing
+**safety zone** means a portion of roadway—
 
-**Rider**, in relation to any animal, includes a person who, while riding any other animal on a road, leads the first-mentioned animal by a rope, rein, or other similar means of guidance; and **ridden animal** includes any animal so led
+- (a) indicated by a structure erected on the roadway; and
+- (b) that has, near the end first met by approaching vehicles travelling along the side of the roadway on which the safety zone is established, a device displaying to approaching drivers the words “Safety Zone”
 
-**Right side**, in relation to a vehicle, means its side to the right of the vehicle when the vehicle is facing forward
+**sale**, in relation to any motor vehicle, includes disposition by way of hire-purchase; and also includes a conditional sale; and **sell**, **seller**, and **purchaser** have corresponding meanings
 
-**Road** includes a street; and also includes any place to which the public have access, whether as of right or not; and also includes all bridges, culverts, ferries, and fords forming part of any road, street, or other place as aforesaid
+**school bus** means a passenger-service vehicle the body of which is designed and used solely or principally for the carriage to and from school of school children; and includes a motor vehicle (not being a motor car) which is—
 
-<details><summary>Amendment history</summary>
+- (a) a motor vehicle owned by the Crown and operated by the Ministry of Education; or
+- (b) a motor vehicle operated under contract to the Ministry of Education; or
+- (c) a passenger service vehicle whose gross laden weight is 3 500 kg or more, and that is for the time being in use for either of the purposes specified in [regulation 127(1)](#DLM52400)
 
-- Road: this definition was amended by regulation 2(2) Traffic Regulations 1976, Amendment No 9 (SR 1983/282) by omitting the words “but does not include a motorway within the meaning of the *Public Works Act 1981*”.
+**service brake** means a brake for intermittent use normally used to slow down and stop the vehicle
 
-</details>
+**shared zone** means a length of roadway intended to be used by pedestrians and vehicles that is defined at its beginning by a shared zone sign, and at its end by—
 
-**Road margin** includes any uncultivated margin of a road adjacent to but not forming part of either the roadway or the footpath (if any)
+- (a) an end shared zone sign; or
+- (b) a dead end; or
+- (c) the length of roadway ending at an intersection
 
-**Roadway** means that portion of the road used or reasonably usable for the time being for vehicular traffic in general
+**side lamp** or **park lamp** means a vehicle lamp of lower power than the head lamps used for the purpose of indicating the presence of the vehicle when seen from a distance and also of indicating the approximate width of the vehicle; and includes—
 
-<details><summary>Amendment history</summary>
+- (a) a forward-facing side lamp, being a lamp indicating primarily the front end of the vehicle:
+- (b) a rearward-facing side lamp (rear lamp, red tail-lamp), being a lamp emitting a red light indicating primarily the rear end of the vehicle:
+- (c) a sideways-facing side lamp, being a lamp mounted between the front and rear extremities on the side to indicate primarily the side of the vehicle
 
-- Roadway: this definition was amended, as from 27 February 2005, by regulation [3(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444) by omitting the words “; and for the purposes of Part 8 of these regulations includes a public cycle track constituted under section 176 of the Municipal Corporations Act 1954 or under section 197 of the Counties Act 1956”.
+**signalling device** means a vehicle lamp by means of which the driver can indicate his or her manoeuvring intentions; and includes a stop lamp and a direction-indicator lamp
 
-</details>
-
-**Safety zone** means a portion of roadway—
-
-- (a) Indicated by a structure erected on the roadway; and
-- (b) That has, near the end first met by approaching vehicles travelling along the side of the roadway on which the safety zone is established, a device displaying to approaching drivers the words **Safety Zone**:
-
-<details><summary>Amendment history</summary>
-
-- Safety zone: this definition was inserted, as from 20 January 1995, by regulation 2(3) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-
-</details>
-
-**Sale**, in relation to any motor vehicle, includes disposition by way of hire-purchase; and also includes a conditional sale; and **sell**, **seller**, and **purchaser** have corresponding meanings
-
-**School bus** means a passenger-service vehicle the body of which is designed and used solely or principally for the carriage to and from school of school children; and includes a motor vehicle (not being a motorcar) which is—
-
-- (a) A motor vehicle owned by the Crown and operated by the Ministry of Education; or
-- (b) A motor vehicle operated under contract to the Ministry of Education; or
-- (c) A passenger service vehicle whose gross laden weight is 3500 kg or more, and that is for the time being in use for either of the purposes specified in regulation [127(1)](#DLM52400).
-
-<details><summary>Amendment history</summary>
-
-- School bus: paragraph (c) was substituted, as from 1 September 1999, by regulation [2](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-
-</details>
-
-**school crossing point**
-
-<details><summary>Amendment history</summary>
-
-- school crossing point: this definition was inserted, as from 25 January 2001, by regulation [3](../2000/284-traffic-amendment-regulations-2000.md#DLM18227) Traffic Amendment Regulations 2000 (SR 2000/284).
-- school crossing point: this definition was revoked, as from 27 February 2005, by regulation [3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-
-</details>
-
-**Seat belt**
-
-<details><summary>Amendment history</summary>
-
-- Seat belt: this definition was revoked, as from 1 September 1984, by regulation 3(2) Traffic Regulations 1976, Amendment No 11 (SR 1984/169). *See* the definition of Approved, paragraph (a) of which relates to seat belts.
-
-</details>
-
-**Secretary**
-
-<details><summary>Amendment history</summary>
-
-- Secretary: the original definition was substituted, as from 1 July 1992, by regulation 2(4) Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-- Secretary: this definition was revoked, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-
-</details>
-
-**Service brake** means a brake for intermittent use normally used to slow down and stop the vehicle
-
-**Shared zone** means a length of roadway intended to be used by pedestrians and vehicles that is defined at its beginning by a shared zone sign, and at its end by—
-
-- (a) An end shared zone sign; or
-- (b) A dead end; or
-- (c) The length of roadway ending at an intersection:
-
-<details><summary>Amendment history</summary>
-
-- Shared zone: this definition was inserted, as from 20 January 1995, by regulation 2(4) Transport Regulations 1976, Amendment No 27 (SR 1994/312).
-
-</details>
-
-**Side lamp** or **park lamp** means a vehicle lamp of lower power than the head lamps used for the purpose of indicating the presence of the vehicle when seen from a distance and also of indicating the approximate width of the vehicle; and includes—
-
-- (a) A forward-facing side lamp, being a lamp indicating primarily the front end of the vehicle:
-- (b) A rearward-facing side lamp (rear lamp, red tail-lamp), being a lamp emitting a red light indicating primarily the rear end of the vehicle:
-- (c) A sideways-facing side lamp, being a lamp mounted between the front and rear extremities on the side to indicate primarily the side of the vehicle:
-
-**Signalling device** means a vehicle lamp by means of which the driver can indicate his manoeuvring intentions; and includes a stop lamp and a direction-indicator lamp
-
-<details><summary>Amendment history</summary>
-
-- Signalling device: this definition was inserted, as from 20 March 1980, by regulation 2(2) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-
-</details>
-
-**Signalling lamp**
-
-<details><summary>Amendment history</summary>
-
-- Signalling lamp: this definition was substituted by the definition of signalling device, as from 20 March 1980, by regulation 2(2) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-
-</details>
-
-**Stop lamp** or **brake lamp** means a lamp operated by the driver when he applies the service brake to give warning of the slowing down or stopping of the vehicle
+**stop lamp** or **brake lamp** means a lamp operated by the driver when he or she applies the service brake to give warning of the slowing down or stopping of the vehicle
 
 **temporary-use spare tyre** has the same meaning as in Part 2 of Land Transport Rule: Tyres and Wheels (2001)
 
-<details><summary>Amendment history</summary>
+**traction engine** means a motor vehicle propelled by steam power and designed for use on roads and not for the carriage thereon of goods or of passengers other than the driver
 
-- “temporary-use spare tyre”: this definition was inserted, as from 1 July 2002, by regulation [3](../2002/142-traffic-amendment-regulations-2002.md#DLM128512) Traffic Amendment Regulations 2002 (SR 2002/142)
+**tractor** means a motor vehicle (not being a traction engine) designed exclusively for traction at speeds not exceeding 50 km/h
 
-</details>
+**traffic officer** means an enforcement officer under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) (other than a person who is appointed to that office by the Agency by warrant under [section 208](../../../act/public/1998/110-land-transport-act-1998.md#DLM435637) of that Act)
 
-**Traction engine** means a motor vehicle propelled by steam power and designed for use on roads and not for the carriage thereon of goods or of passengers other than the driver
+**trailer** means a vehicle without motive power that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; but does not include—
 
-**Tractor** means a motor vehicle (not being a traction engine) designed exclusively for traction at speeds not exceeding 50 kilometres an hour
+- (a) a sidecar attached to a motorcycle; or
+- (b) a vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power
 
-**Traffic officer** means an **enforcement officer** under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) (other than a person who is appointed to that office by the Agency by warrant under section [208](../../../act/public/1998/110-land-transport-act-1998.md#DLM435637) of that Act)
+**trailing unit** means any trailer; and includes the rear portion of any vehicle constructed in 2 portions connected by a vertical hinge or pivot, whether or not the 2 portions are readily detachable or the rear portion is powered
 
-**Traffic sign**
+**turn** means to change direction:
 
-<details><summary>Amendment history</summary>
+provided that if a roadway is marked with a centre line or lane line to show the normal path of vehicles,—
 
-- Traffic sign: this definition was revoked, as from 27 February 2005, by regulation [3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- (a) a vehicle shall be deemed to turn if it leaves that path to enter another roadway or vehicle entrance; and
+- (b) a vehicle following the markings shall be deemed not to turn even though an intersection occurs at a point where the markings are laid out in a curve
 
-</details>
+**uncontrolled intersection** means any intersection the traffic at which is not for the time being controlled by a traffic officer, Police officer, or traffic signals
 
-**Trailer** means a vehicle without motive power that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; but does not include—
+**use**, in relation to a vehicle, includes driving, drawing, or propelling on any road by means of another vehicle, and permitting to be on any road; and **to use** and **user** have corresponding meanings
 
-- (a) A sidecar attached to a motor cycle; or
-- (b) A vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power:
+**vehicle** means a contrivance equipped with wheels, tracks, or revolving runners upon which it moves or is moved; but does not include—
 
-**Trailing unit** means any trailer; and includes the rear portion of any vehicle constructed in 2 portions connected by a vertical hinge or pivot, whether or not the 2 portions are readily detachable or the rear portion is powered
-
-**Turn** means to change direction
-
-Provided that if a roadway is marked with a centre line or lane line to show the normal path of vehicles,—
-
-- (a) A vehicle shall be deemed to turn if it leaves that path to enter another roadway or vehicle entrance; and
-- (b) A vehicle following the markings shall be deemed not to turn even though an intersection occurs at a point where the markings are laid out in a curve:
-
-**Uncontrolled intersection** means any intersection the traffic at which is not for the time being controlled by a traffic officer, police officer, or traffic signals
-
-**Use**, in relation to a vehicle, includes driving, drawing, or propelling on any road by means of another vehicle, and permitting to be on any road; and **to use** and **user** have corresponding meanings
-
-**Vehicle** means a contrivance equipped with wheels, tracks, or revolving runners upon which it moves or is moved; but does not include—
-
-- (a) A perambulator or pushchair:
-- (b) A shopping or sporting trundler not propelled by mechanical power:
-- (c) A wheelbarrow or hand-trolley:
+- (a) a perambulator or pushchair:
+- (b) a shopping or sporting trundler not propelled by mechanical power:
+- (c) a wheelbarrow or hand-trolley:
 - (d) *\[Revoked\]*
-- (e) Any pedestrian controlled lawnmower or any agricultural machinery not propelled by mechanical power:
-- (f) Any article of furniture:
-- (g) Any invalid wheel-chair not propelled by mechanical power:
-- (h) Any other contrivance specified by the Agency by notice in the *Gazette*:
+- (e) any pedestrian controlled lawnmower or any agricultural machinery not propelled by mechanical power:
+- (f) any article of furniture:
+- (g) any invalid wheelchair not propelled by mechanical power:
+- (h) any other contrivance specified by the Agency by notice in the *Gazette*
 
-**Vehicle compliance certifier** means a person appointed by the Agency under land transport rules to certify motor vehicles in accordance with those rules
+**vehicle compliance certifier** means a person appointed by the Agency under land transport rules to certify motor vehicles in accordance with those rules
 
-**Warrant of appointment**
+**warrant of fitness**, except in the definition in this regulation of the term evidence of vehicle inspection, means evidence of vehicle inspection
 
-<details><summary>Amendment history</summary>
+**zone parking control**, in relation to any road, means a parking restriction imposed by the controlling authority of the road—
 
-- Warrant of appointment: this definition was revoked, as from 1 July 1992, by regulation 2(5) Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-
-</details>
-
-**Warrant of fitness**, except in the definition in this regulation of the term **evidence of vehicle inspection**, means evidence of vehicle inspection
-
-<details><summary>Amendment history</summary>
-
-- Warrant of fitness: this definition was substituted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment regulations 1999 (SR 1999/29).
-
-</details>
-
-**Zone parking control**, in relation to any road, means a parking restriction imposed by the controlling authority of the road—
-
-- (a) That applies to an area comprising a number of roads; and
-- (b) In respect of which, whether by reason of—
-  - (i) The nature of the area; or
-  - (ii) The nature of the parking restriction; or
-  - (iii) Traffic patterns into and within the area; or
-  - (iv) The nature and number of entry points to the area,—
+- (a) that applies to an area comprising a number of roads; and
+- (b) in respect of which, whether by reason of—
+  - (i) the nature of the area; or
+  - (ii) the nature of the parking restriction; or
+  - (iii) traffic patterns into and within the area; or
+  - (iv) the nature and number of entry points to the area,—
 
   or for any other reason, persons using motor vehicles within the area could reasonably be expected to be aware of the application of the parking restriction to the area without the need for the erection of signs at each intersection within the area; and
 
-- (c) Which the controlling authority specifically declares to be a zone parking control:
+- (c) which the controlling authority specifically declares to be a zone parking control.
+
+Other expressions defined in the Act have the meanings so defined.
+
+SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964/208 rr 2, 3, 4; SR 1967/28 r 2
 
 <details><summary>Amendment history</summary>
 
-- Zone Parking Control: this definition was inserted, as from 4 April 1996, by regulation 2 Traffic Regulations 1976, Amendment No 28 (SR 1996/43).
-
-</details>
-
-Other expressions defined in the Act have the meaning so defined.
-
-SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2; SR 1964/208, regs 2, 3, 4; SR 1967/28, reg 2
-
-<details><summary>Amendment history</summary>
-
+- Regulation 2 **Act**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Regulation 2 **Agency**: inserted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Approved: this definition was substituted, as from 1 September 1984, by regulation 3(1) Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Approved: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Approved: this definition was amended, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44) by omitting the words “seat belts and”.
+- Regulation 2 **all terrain vehicle**: inserted, on 1 November 1993, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
+- Regulation 2 **approved**: replaced, on 1 September 1984, by regulation 3(1) of the Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
 - Regulation 2 **approved** paragraph (a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **approved** paragraph (a): amended, on 1 April 2002, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 - Regulation 2 **approved** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **Authority**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **auxiliary headlamp**: amended, on 1 August 1987, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
+- Regulation 2 **breakdown vehicle**: amended, on 20 March 1980, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
+- Regulation 2 **centre line**: replaced, on 1 September 1997, by [regulation 2(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
+- Regulation 2 **certificate of fitness or permit**: replaced, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **controlling authority**: amended, on 22 December 1983, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 9 (SR 1983/282).
 - Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Gross vehicle mass: this definition was inserted, as from 1 September 1999, by regulation [2](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
+- Regulation 2 **driver**: amended, on 1 March 1984, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
+- Regulation 2 **evidence of vehicle inspection**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **fire authority**: amended, on 1 April 1979, pursuant to [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977 (1977 No 52).
+- Regulation 2 **flush median**: inserted, on 1 September 1997, by [regulation 2(2)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
+- Regulation 2 **gross vehicle mass**: inserted, on 1 September 1999, by [regulation 2(1)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) of the Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
 - Regulation 2 **gross vehicle mass** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- mobility device: this definition was inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **heavy motor vehicle**: amended, on 1 November 1989, by regulation 2 of the Traffic Regulations 1976, Amendment No 20 (SR 1989/312).
+- Regulation 2 **intersection** second proviso: amended, on 1 July 1992, by regulation 2(2) of the Transport Regulations 1976, Amendment No 23 (SR 1992/184).
+- Regulation 2 **invalid carriage**: revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 2 **land transport rules**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **lane**: replaced, on 1 September 1997, by [regulation 2(3)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
+- Regulation 2 **level crossing**: replaced, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Regulation 2 **light rail vehicle**: replaced, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Regulation 2 **light rail vehicle lane**: inserted, on 20 January 1995, by regulation 2(1) of the Transport Regulations 1976, Amendment No 27 (SR 1994/312).
+- Regulation 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2 **mobility device**: inserted, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 2 **motor cycle**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Motor cycle: this definition was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”, and by regulation 2 Traffic Regulations 1976, Amendment No 25 (SR 1993/295) by inserting the words “and includes an all terrain vehicle (irrespective of the number of wheels on the vehicle);”.
-- Motor vehicle: paragraph (b) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraph (f) of this definition was amended, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
-- Motor vehicle: paragraphs (g) and (h) of this definition were inserted, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **moped**: inserted, on 1 March 1984, by regulation 2(1) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
+- Regulation 2 **motor vehicle** paragraph (b): revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 2 **motor vehicle** paragraph (f): amended, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 2 **motor vehicle** paragraph (g): inserted, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **motor vehicle** paragraph (g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 2 **police officer**: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Police officer: this definition was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by omitting the words “appointed under the Police Act 1958”.
-- Rear axis: this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
+- Regulation 2 **motor vehicle** paragraph (h): inserted, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 2 **motorcycle**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **motorcycle**: amended, on 1 November 1993, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
+- Regulation 2 **motorcycle**: amended, on 1 March 1984, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
+- Regulation 2 **omnibus**: inserted, on 16 April 1998, by [regulation 2(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245704) of the Traffic Amendment Regulations 1998 (SR 1998/45).
+- Regulation 2 **parking** paragraph (b): replaced, on 1 September 1997, by [regulation 2(4)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
+- Regulation 2 **pedestrian crossing**: revoked, on 27 February 2005, by [regulation 3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 2 **Police officer**: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Regulation 2 **Police officer**: amended, on 1 July 1992, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
+- Regulation 2 **power cycle**: revoked, on 1 March 1984, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
+- Regulation 2 **rail service**: revoked, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Regulation 2 **rail vehicle**: inserted, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Regulation 2 **rear axis** paragraph (c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Traffic officer: this definition was substituted, as from 1 July 1992, by regulation 2(4) Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-- Traffic officer: this definition was further substituted, as from 3 May 1999, by regulation [2](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278637) Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
+- Regulation 2 **reflective material**: inserted, on 16 April 1998, by [regulation 2(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245704) of the Traffic Amendment Regulations 1998 (SR 1998/45).
+- Regulation 2 **road**: amended, on 22 December 1983, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 9 (SR 1983/282).
+- Regulation 2 **roadway**: amended, on 27 February 2005, by [regulation 3(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 2 **safety zone**: inserted, on 20 January 1995, by regulation 2(3) of the Transport Regulations 1976, Amendment No 27 (SR 1994/312).
+- Regulation 2 **school bus** paragraph (a): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 2 **school bus** paragraph (b): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Regulation 2 **school bus** paragraph (c): replaced, on 1 September 1999, by [regulation 2(2)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) of the Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
+- Regulation 2 **school crossing point**: revoked, on 27 February 2005, by [regulation 3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 2 **seat belt**: revoked, on 1 September 1984, by regulation 3(2) of the Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
+- Regulation 2 **Secretary**: revoked, on 20 August 1993, by section 35(3) of the Land Transport Act 1993 (1993 No 88).
+- Regulation 2 **shared zone**: inserted, on 20 January 1995, by regulation 2(4) of the Transport Regulations 1976, Amendment No 27 (SR 1994/312).
+- Regulation 2 **signalling device**: inserted, on 20 March 1980, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
+- Regulation 2 **signalling lamp**: revoked, on 20 March 1980, by regulation 2(2) of the Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
+- Regulation 2 **temporary-use spare tyre**: inserted, on 1 July 2002, by [regulation 3](../2002/142-traffic-amendment-regulations-2002.md#DLM128512) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 2 **traffic officer**: replaced, on 3 May 1999, by [regulation 2](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278637) of the Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
 - Regulation 2 **traffic officer**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Traffic officer: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- Vehicle: paragraph (d) of this definition was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 2 **traffic officer**: amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Regulation 2 **traffic sign**: revoked, on 27 February 2005, by [regulation 3(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305373) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 2 **vehicle** paragraph (d): revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Regulation 2 **vehicle** paragraph (h): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Vehicle: paragraph (h) of this definition was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Vehicle compliance certifier: this definition was inserted, as from 1 March 1999, by regulation [2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **vehicle compliance certifier**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 - Regulation 2 **vehicle compliance certifier**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2 **warrant of appointment**: revoked, on 1 July 1992, by regulation 2(5) of the Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
+- Regulation 2 **warrant of fitness**: replaced, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 2 **zone parking control**: inserted, on 4 April 1996, by regulation 2 of the Traffic Regulations 1976, Amendment No 28 (SR 1996/43).
 
 </details>
 
@@ -650,7 +431,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 1 (comprising regulation 3) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 1: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -660,7 +441,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 1 (comprising regulation 3) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 3: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -672,7 +453,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 2: revoked, on 26 June 2008, pursuant to [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
 
@@ -682,8 +463,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3A was inserted by regulation 3 Traffic Regulations 1976, Amendment No 9 (SR 1983/282), and amended by regulation 3 Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by inserting in subcls (4) the words “parking warden,” and “parking warden or”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 3A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -695,7 +475,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 4: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -707,8 +487,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Clause (1)(f) and subcls (3) and (4) were inserted, as from 20 January 1995, by regulation 3 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 5: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -720,7 +499,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 6: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -732,8 +511,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1A) and (1B) were inserted, as from 20 January 1995, by regulation 4 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 7: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -745,13 +523,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(ii) was amended, as from 20 January 1995, by regulation 5 Traffic Regulations 1976, Amendment No 27 (SR 1994/312) by inserting the word “; or”, and subclause (1)(b)(iii) was inserted by the same regulation.
-- Subclause (2A) was inserted, as from 1 September 1997, by regulation [3](../1997/143-traffic-amendment-regulations-1997.md#DLM235898) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Subclause (3)(a) was amended by regulation 3(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the word “passing” for the word “overtaking”.
-- Subclause (3)(b) proviso was inserted by regulation 3(2) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (5) was substituted, as from 25 November 1996, by regulation 2 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Subclause (5A) was inserted, as from 25 November 1996, by regulation 2 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 8: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -763,8 +535,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(5) was amended by regulation 7(2) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by inserting the words “or blue”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 9: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -776,7 +547,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 10: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -788,11 +559,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1A) was inserted, as from 1 January 1997, by regulation 3 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Subclauses (2A) and (2B) were inserted, as from 1 May 1999, by regulation [3](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278640) Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
-- Subclause (3) was substituted, and subclause (3A) was inserted, as from 25 January 2001, by regulation [4](../2000/284-traffic-amendment-regulations-2000.md#DLM18230) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Subclause (4) was amended, as from 16 April 1998, by regulation [3](../1998/45-traffic-amendment-regulations-1998.md#DLM245709) Traffic Amendment Regulations 1998 (SR 1998/45) by substituting the words “section 4 of the Railway Safety and Corridor Management Act 1992” for the words “section 64 of the Government Railways Act 1949”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 11: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -804,8 +571,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12 was substituted by regulation 2 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 12: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -817,8 +583,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12A was inserted, as from 20 January 1995, by regulation 6 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 12A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -830,8 +595,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13 was substituted, as from 25 January 2001, by regulation [5](../2000/284-traffic-amendment-regulations-2000.md#DLM18231) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 13: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -843,7 +607,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 14: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -855,9 +619,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1)(a) was substituted, as from 19 June 1980, by regulation 2 Traffic Regulations 1976, Amendment No 5 (SR 1980/115).
-- Regulation 15(1)(a)(i) was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 15: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -869,7 +631,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 16: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -881,8 +643,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2) was inserted, as from 20 January 1995, by regulation 7 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 17: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -894,17 +655,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- A proviso to subclause (1) of the original regulation 18 was inserted, as from 16 July 1981, by regulation 3 Traffic Regulations, 1976 Amendment No 6 (SR 1981/158).
-- Regulation 18 was substituted, as from 1 October 1990, by regulation 2(1) Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Subclause (5)(a)(iii) was amended, as from 16 April 1998, by regulation [4(1)(a)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45) by omitting the words “or WAIT”.
-- Subclause (5)(b)(iii), (c)(ii), (d)(ii), (e)(ii), (f)(ii), and (i) were amended, as from 16 April 1998, by regulation [4(1)(b)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45) by omitting the words “or CROSS”.
-- Subclause (5)(h) was amended, as from 16 April 1998, by regulation [4(1)(c)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45) by omitting the words “or a flashing or steady “WAIT””.
-- Subclause (5)(k) was inserted, as from 20 January 1995, by regulation 8 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Subclause (5)(k) was amended, as from 16 April 1998, by regulation [4(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45) by substituting the words “While a white **T** on a black background or a white **B** on a black background is displayed, a driver of a light rail vehicle or omnibus” for the words “While a white **T** on a black background is displayed, a driver of a light rail vehicle”.
-- Subclause (5)(l), and (m) were inserted, as from 20 January 1995, by regulation 8 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Subclause (5)(n), (o), and (p) were inserted, as from 16 April 1998, by regulation [4(3)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Subclause (7) was inserted, as from 16 April 1998, by regulation [4(4)](../1998/45-traffic-amendment-regulations-1998.md#DLM245710) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 18: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -916,10 +667,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19(1) was amended by regulation 2 Traffic Regulations 1976, Amendment No 12 (SR 1985/70) by inserting the words “cycle, moped, motorcycle, or”.
-- Regulation 19(3A) was inserted by regulation 4 Traffic Regulations 1976, Amendment No 4 (SR 1980/31) and substituted by regulation 2 Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 19 was amended by section 35(3), as from 20 August 1993, Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 19: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -931,7 +679,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 20: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -943,19 +691,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 July 1985, by regulation 2(1) Traffic Regulations 1976, Amendment No 13 (SR 1985/144) by substituting the number “100” for the number “80”.
-- Subclauses (1) to (3) were revoked, as from 5 April 2004, by regulation [5(a)](../2004/38-traffic-amendment-regulations-2004.md#DLM243079) Traffic Amendment Regulations 2004 (SR 2004/38).
-- Subclause (5) was substituted and subclause (5A) was inserted, as from 1 July 1985, by regulation 2(2) Traffic Regulations 1976, Amendment No 13 (SR 1985/144).
-- Subclause (5) was amended, as from 3 May 2004, by regulation [3(1)](../2004/82-traffic-amendment-regulations-no-2-2004.md#DLM252817) Traffic Amendment Regulations (No 2) 2004 (SR 2004/82) by substituting the words “Subject to subclause (5A)” for the words “Except in the case of combinations of vehicles to which subclause (5A) of this regulation applies”.
-- Subclause (5A) was substituted, as from 3 May 2004, by regulation [3(2)](../2004/82-traffic-amendment-regulations-no-2-2004.md#DLM252817) Traffic Amendment Regulations (No 2) 2004 (SR 2004/82).
-- Subclause (7) was amended, as from 1 July 1985, by regulation 2(3) Traffic Regulations 1976, Amendment No 13 (SR 1985/144) by substituting the number “80” for the number “70”.
-- Subclause (7A) was inserted, as from 1 July 2002, by regulation [4](../2002/142-traffic-amendment-regulations-2002.md#DLM128515) Traffic Amendment Regulations 2002 (SR 2002/142).
-- Subclause (8) was substituted, as from 1 July 1985, by regulation 2(4) Traffic Regulations 1976, Amendment No 13 (SR 1985/144).
-- Subclause (10)(a) was revoked, as from 1 July 1985, by regulation 2(5) Traffic Regulations 1976, Amendment No 13 (SR 1985/144).
-- Subclauses (12) to (14) were inserted, as from 1 July 1985, by regulation 2 Traffic Regulations 1976, Amendment No 13 (SR 1985/144).
-- Subclause (14) was amended, as from 5 April 2004, by regulation [3](../2004/38-traffic-amendment-regulations-2004.md#DLM243077) Traffic Amendment Regulations 2004 (SR 2004/38) by inserting the words “before the date of the commencement of section 4 of the Transport Amendment Act 1997 (5 April 2004)” after the words “section 52 of the Act”.
-- Subclauses (15) to (17) were inserted, as from 20 January 1995, by regulation 9 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 21: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -967,7 +703,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 22: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -979,10 +715,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) to (3), (5), and (6) were revoked, as from 5 April 2004, by regulation [5(b)](../2004/38-traffic-amendment-regulations-2004.md#DLM243079) Traffic Amendment Regulations 2004 (SR 2004/38).
-- Subclause (7) of the original regulation 23 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulation 23 was substituted, as from 4 April 1996, by regulation 3 Traffic Regulations 1976, Amendment No 28 (SR 1996/43).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 23: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -994,8 +727,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24(3) was amended by regulation 4 Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by substituting the word “a” for the words “an approved”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 24: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1007,11 +739,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was revoked, as from 5 April 2004, by regulation [5(c)](../2004/38-traffic-amendment-regulations-2004.md#DLM243079) Traffic Amendment Regulations 2004 (SR 2004/38).
-- Subclause (2) was amended, as from 5 April 2004, by regulation [4(a)](../2004/38-traffic-amendment-regulations-2004.md#DLM243078) Traffic Amendment Regulations 2004 (SR 2004/38) by substituting the words “any rule” for the words “subclause (3) of this regulation”.
-- Subclause (2) was amended, as from 5 April 2004, by regulation [4(b)](../2004/38-traffic-amendment-regulations-2004.md#DLM243078) Traffic Amendment Regulations 2004 (SR 2004/38) by substituting the words “any rule” for the words “subclause (1) of this regulation”.
-- Subclause (3) was revoked, as from 5 April 2004, by regulation [5(c)](../2004/38-traffic-amendment-regulations-2004.md#DLM243079) Traffic Amendment Regulations 2004 (SR 2004/38).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 25: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1023,8 +751,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was amended by regulation 5 Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by omitting the words “or to any office of the Road Transport Division of the Ministry of Transport”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 26: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1036,8 +763,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was inserted by regulation 5 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 27: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1049,8 +775,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 27A was inserted, as from 1 August 1990, by regulation 3 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Regulation 27A was revoked, as from 3 May 1999, by regulation [4(a)](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278641) Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
+- Regulation 27A: revoked, on 3 May 1999, by [regulation 4(a)](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278641) of the Traffic Amendment Regulations (No 2) 1999 (SR 1999/83).
 
 </details>
 
@@ -1062,10 +787,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) of the previous regulation 28 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Subclause (3) of the previous regulation 28 was inserted by regulation 6 Traffic Regulations 1976, Amendment No 4 (1980/31), and was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulation 28 was substituted, as from 1 March 2001, by regulation [14](../2000/284-traffic-amendment-regulations-2000.md#DLM18250) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 28: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1089,8 +811,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29A was inserted by regulation 2 Traffic Regulations 1976, Amendment No 26 (SR 1994/31).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 29A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1102,10 +823,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 30 was substituted, as from 1 December 1978, by regulation 2 Traffic Regulations 1976, Amendment No 2 1978 (SR 1978/301).
-- Regulation 30 was substituted, as from 1 September 1984, by regulation 4 Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Regulation 30 was substituted by regulation 3 Traffic Regulations, Amendment No 26 (SR 1994/31).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 30: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1117,8 +835,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 30A to 30C were inserted, as from 1 September 1984, by regulation 4 Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 30A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1130,8 +847,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 30A to 30C were inserted, as from 1 September 1984, by regulation 4 Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 30B: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1143,12 +859,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 30A to 30C were inserted, as from 1 September 1984, by regulation 4 Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Subclause (1) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Subclause (3)(e) was inserted by regulation 3 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclause (4) was inserted, as from 1 April 1994, by regulation 4 Traffic Regulations 1976, Amendment No 26 (SR 1994/31).
-- Subclause (4)(d) was substituted, and subclause (4)(e) was inserted, as from 1 September 1997, by regulation [4](../1997/143-traffic-amendment-regulations-1997.md#DLM235899) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 30C: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1156,17 +867,11 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <a id="DLM51070"></a>
 
-#### 31 Safety helmets for motor cyclists
+#### 31 Safety helmets for motorcyclists
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1), (2), (3), and (5) were amended, as from 13 March 1984, by regulation 3 Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by inserting the words “or moped”.
-- The proviso to subclause (1) was substituted, as from 20 March 1980, by regulation 8(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (2) was amended, as from 20 March 1980, by regulation 8(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the words “that is an exempted vehicle within the meaning of section 188 of the Act,” for the words “classified as a vehicle of Class A or Class B (as classified in Part 2 of the Motor Vehicle Taxation Regulations 1966)”.
-- Subclause (3) was substituted and subcls (3A) and (3B) were inserted, as from 1 November 1987, by regulation 4 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclauses (3) to (3B) were amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Subclause (3A) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 31: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1178,7 +883,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 32: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1190,7 +895,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 33: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1202,7 +907,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 34: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1214,12 +919,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a) and (d) were amended, paragraph (b) was substituted and paragraph (ba) was inserted by regulation 4 Traffic Regulations 1976, Amendment No 12 (SR 1985/70). Paragraph (a) was amended by inserting the words “or within 6 m of”. Paragraph (d) was amended by substituting the words “unless such parking is authorised by signs or markings maintained by the controlling authority” for the words “or within 6 m of an intersection”.
-- Subclause (2)(bb) was inserted, as from 1 September 1997, by regulation [5](../1997/143-traffic-amendment-regulations-1997.md#DLM236600) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Subclause (2)(j) second proviso was amended, as from 1 April 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Subclause (2)(n) was inserted, as from 1 January 1997, by regulation 4 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Subclause (5) was amended by regulation 7 Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by inserting the words “parking warden,” and the words “parking warden or”.
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 35: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1231,7 +931,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 36: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1243,11 +943,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 April 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the word “power cycle”.
-- Subclause (9) was amended by regulation 3 Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by substituting the words “Except as required or permitted by any of regulations 62, 63, and 65 to 67 hereof” for the words “Except as permitted by regulations 65 to 67 hereof”.
-- Subclause (9)(b) was revoked, as from 16 April 1998, by regulation [5(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245711) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Subclause (10) was inserted, as from 16 April 1998, by regulation [5(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245711) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 37: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1259,8 +955,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37A was inserted, as from 20 January 1994, by regulation 10 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 (except regulation 29(2) to (4) and (7)) (comprising regulations 3A to 37A) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 37A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1272,8 +967,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213). The previous heading read “Rules for Cycles and Power Cycles”.
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 3: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1283,9 +977,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- The original regulation 38 was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 38: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1297,10 +989,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38A was inserted by regulation 2 Traffic Regulations 1976, Amendment No 24 (SR 1993/176).
-- Regulation 38A was amended by section 35(3), as from 16 April 1993, Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Subclauses (4) and (5) were substituted, and subclause (6) was inserted, as from 25 November 1996, by regulation 5 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 38A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1312,8 +1001,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 39: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1325,9 +1013,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- The original regulation 40 was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 40: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1339,9 +1025,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) of the original regulation 41 were amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 41: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1353,9 +1037,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (3) of the original regulation 42 were amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 42: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1367,11 +1049,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) of the original regulation 43 was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulation 43 was substituted, as from 16 April 1998, by regulation [6](../1998/45-traffic-amendment-regulations-1998.md#DLM245712) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Subclause (2)(a) was amended, as from 1 September 1998, by regulation [2](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256706) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222) by substituting the expression “35 cm<sup>2</sup>” for the expression “35 mm<sup>2</sup>”.
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 43: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1383,9 +1061,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- The original regulation 44 was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulation 44 was revoked, as from 16 April 1998, by regulation [6](../1998/45-traffic-amendment-regulations-1998.md#DLM245712) Traffic Amendment Regulations 1998 (SR 1998/45).
+- Regulation 44: revoked, on 16 April 1998, by [regulation 6](../1998/45-traffic-amendment-regulations-1998.md#DLM245712) of the Traffic Amendment Regulations 1998 (SR 1998/45).
 
 </details>
 
@@ -1397,8 +1073,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulation 44A was revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 44A: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -1410,8 +1085,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 3 (comprising regulations 38 to 44B) was substituted, as from 1 August 1987, by regulation 5(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Part 3 (comprising regulations 38 to 44B) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 44B: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1423,7 +1097,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising regulations 45 to 47) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 4: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1433,7 +1107,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising regulations 45 to 47) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 45: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1445,7 +1119,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising regulations 45 to 47) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 46: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1457,7 +1131,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising regulations 45 to 47) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 47: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1473,12 +1147,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) of the original regulation 48 was substituted, as from 20 March 1980, by regulation 9(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (1)(c) of the original regulation 48 was amended, as from 20 March 1980, by regulation 9(2)(a) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the expression “30 kilometres” for the expression “20 kilometres”.
-- Subclause (9) of the original regulation 48 was amended, as from 20 March 1980, by regulation 9(2)(b) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the expression “2m” for the expression “1.5m”.
-- Subclauses (8) and (9) of the original regulation 48 was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1490,10 +1159,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Bus: this definition was revoked, as from 1 September 1999, by regulation [3](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290121) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Heavy passenger service vehicle and light passenger service vehicle: these definitions were inserted, as from 1 September 1999, by regulation [3](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290121) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48A: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1505,11 +1171,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted, and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Subclause (1)(e), (f), and (m) was amended, as from 1 September 1999, by regulation [4(a)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290126) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239) by substituting the words “heavy passenger service vehicle” for the word “bus”.
-- Subclause (1)(p)(iv) was amended, as from 16 April 1998, by regulation [7](../1998/45-traffic-amendment-regulations-1998.md#DLM245714) Traffic Amendment Regulations 1998 (SR 1998/45) by substituting the word “exceeds” for the words “does not exceed”.
-- Subclause (4) was amended, as from 1 September 1999, by regulation [4(b)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290126) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239) by substituting the words “heavy passenger service vehicles” for the word “buses”.
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48B: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1521,9 +1183,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulation 48C was substituted, as from 1 September 1999, by regulation [5](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290127) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48C: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1535,8 +1195,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48D: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1548,8 +1207,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48E: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1561,8 +1219,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted and regulations 48A to 48F were inserted, as from 1 February 1989, by regulation 2(1) Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulations 48 to 48F were revoked, as from 1 July 2002, by regulation [5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48F: revoked, on 1 July 2002, by [regulation 5(1)(a)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1580,25 +1237,30 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 (4) No person may operate a passenger service vehicle towing a trailer unless—
 
-- (a) The vehicle—
+- (a) the vehicle—
   - (i) *\[Revoked\]*
   - (ii) *\[Revoked\]*
-  - (iii) Complies with clause 3.3.2 and Appendix D of New Zealand Standard 5467.1993 (whatever the weight of the trailer); and
-- (b) The trailer—
+  - (iii) complies with clause 3.3.2 and Appendix D of New Zealand Standard 5467.1993 (whatever the weight of the trailer); and
+- (b) the trailer—
   - (i) *\[Revoked\]*
   - (ii) *\[Revoked\]*
   - (iii) *\[Revoked\]*
-  - (iv) Bears on its left side, in lettering not less than 30 mm high, its tare weight (following the words “tare weight”) and its gross vehicle mass (following the words “gross vehicle mass”), each expressed, in kilograms, correct to the nearest 50 kg; and
-  - (v) Complies with clause 3.3.2 and Appendix D of New Zealand Standard 5467.1993 (whatever its weight); and
+  - (iii) bears on its left side, in lettering not less than 30 mm high, its tare weight (following the words “tare weight”) and its gross vehicle mass (following the words “gross vehicle mass”), each expressed, in kilograms, correct to the nearest 50 kg; and
+  - (iv) complies with clause 3.3.2 and Appendix D of New Zealand Standard 5467.1993 (whatever its weight); and
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48G was inserted, as from 1 September 1999, by regulation [6](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290129) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Subclauses (1) to (3), were revoked, as from 1 July 2002, by regulation [5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
-- Subclauses (4)(a)(i) and (ii) were revoked, as from 1 July 2002, by regulation [5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
-- Subclauses 4(b)(i) to (iii) were revoked, as from 1 July 2002, by regulation [5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
-- Subclause (4)(c) was revoked, as from 1 July 2002, by regulation [5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 48G: inserted, on 1 September 1999, by [regulation 6](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290129) of the Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
+- Regulation 48G(1): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(2): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(3): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(a)(i): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(a)(ii): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(b)(i): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(b)(ii): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(b) first subparagraph (iii): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
+- Regulation 48G(4)(c): revoked, on 1 July 2002, by [regulation 5(1)(b)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1608,13 +1270,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended by regulation 4 Traffic Regulations 1976, Amendment No 9 (SR 1983/282) by omitting the words “thinks fit to impose” and substituting the words “considers desirable for the safety and conditions relating to—” and inserting paras (a) to (e).
-- Subclause (1)(e) was substituted, as from 1 July 1992, by regulation 8 Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-- Subclauses (1) and (3) were amended, as from 1 February 1989, by regulation 3 Traffic Regulations 1976, Amendment No 18 (SR 1988/326) by substituting the words “regulations 48B to 48D” for the words “regulation 48”. *See* regulation 8(3) of those Regulations for the transitional provisions.
-- Subclause (3) was inserted by regulation 10(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31) and amended by regulation 6(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by substituting the expression “$30” for the expression “$4”.
-- Regulation 49 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulation 49 was substituted, and regulation 49A was inserted, as from 1 September 1998, by regulation [3](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256707) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Regulation 49 was revoked, as from 1 July 2002, by regulation [5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 49: revoked, on 1 July 2002, by [regulation 5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1626,8 +1282,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 49 was substituted, and regulation 49A was inserted, as from 1 September 1998, by regulation [3](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256707) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Regulation 49A was revoked, as from 1 July 2002, by regulation [5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 49A: revoked, on 1 July 2002, by [regulation 5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1639,8 +1294,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3) and (4) were amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulation 50 was revoked, as from 1 July 2002, by regulation [5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) Traffic Amendment Regulations 2002 (SR 2002/142). *See* regulation [2](../2002/142-traffic-amendment-regulations-2002.md#DLM128511) [Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142) for savings provisions.
+- Regulation 50: revoked, on 1 July 2002, by [regulation 5(1)(c)](../2002/142-traffic-amendment-regulations-2002.md#DLM128516) of the Traffic Amendment Regulations 2002 (SR 2002/142).
 
 </details>
 
@@ -1652,7 +1306,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 6: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1662,7 +1316,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 51: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1674,8 +1328,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51A was inserted, as from 20 January 1995 by regulation 11 Traffic Regulations 1976, Amendment No 27 (SR 1994/312)
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 51A: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1687,8 +1340,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 52 was substituted, as from 25 January 2001, by regulation [6](../2000/284-traffic-amendment-regulations-2000.md#DLM18233) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 52: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1700,8 +1352,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 53 was amended, as from 25 January 2001, by regulation [7](../2000/284-traffic-amendment-regulations-2000.md#DLM18235) Traffic Amendment Regulations 2000 (SR 2000/284) by inserting, after the words “pedestrian crossing”, the words “or school crossing point”.
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 53: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1713,7 +1364,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 54: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1725,8 +1376,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 25 January 2001, by regulation [8](../2000/284-traffic-amendment-regulations-2000.md#DLM18236) Traffic Amendment Regulations 2000 (SR 2000/284) by inserting, after the words “pedestrian crossing”, the words “or school crossing point”.
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 55: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1738,7 +1388,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising regulations 51 to 56) was revoked, as from 27 February 2005, by regulation [5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 56: revoked, on 27 February 2005, by [regulation 5(a)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1754,7 +1404,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 57: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1766,10 +1416,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Subclause (1)(b) was substituted, as from 1 August 1987, by regulation 7 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclause (3) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 58: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1781,7 +1428,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 59: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1793,7 +1440,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 60: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1805,8 +1452,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 61: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1818,9 +1464,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 61A was inserted by regulation 4 Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Subclause (1) was amended, as from 20 August 1993, by regulation 3 Traffic Regulations 1976, Amendment No 20 (SR 1989/312) by inserting the words “in New Zealand”, and by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 61A: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1832,9 +1476,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3) and (3A) were amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Subclause (3A) was inserted by regulation 11 Traffic Regulations 1976, Amendment No 10 (SR 1980/31).
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 62: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1846,12 +1488,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (3) were amended by regulation 4(1) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by inserting the word “flashing”.
-- Subclause (4)(b) was amended by regulation 4(2) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by omitting the words “so as not to be visible from the front”, and by substituting the figure “60” for the figure “90”.
-- Subclause (6)(a) was substituted by regulation 4(3) Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Subclause (6)(d) was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Subclause (6)(e) was substituted by regulation 4(4) Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 63: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1863,9 +1500,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended by regulation 5 Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by substituting the figure “60” for the figure “90”.
-- Subclause (1)(a) was amended by regulation 4 Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by inserting the words “or amber”.
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 64: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1877,10 +1512,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 65 was amended, as from 13 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Paragraph (a) was substituted, as from 1 August 1987, by regulation 8(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Paragraph (d) was inserted, as from 1 August 1987, by regulation 8(2) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 65: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1892,9 +1524,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 66 was substituted by regulation 6 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Regulation 66(2)(c) was inserted by regulation 13 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 66: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1906,12 +1536,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 67(2) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the words “New Zealand Ambulance Board” for the words “Ambulance Transport Advisory Board”.
-- Regulation 67(3) was amended by regulation 7(1) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by inserting the expression “, blue,”.
-- Regulation 67(4) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Subclause (8) was amended by regulation 9 Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by substituting the words “lights of a specified type” for the words “flashing or revolving lights”.
-- Subclause (8) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 57 to 67 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 67: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1923,13 +1548,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Subclause (4) was substituted, as from 20 March 1980, by regulation 14 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (5) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Subclauses (6) and (7) were amended, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44) by substituting the expression “3 500” for the expression “2,000”.
-- Subclause (11) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Subclause (12) was inserted, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
-- Regulation 68 was revoked, as from 1 March 2007, by regulation [4](../2007/8-traffic-amendment-regulations-2007.md#DLM425833) Traffic Amendment Regulations 2007 (SR 2007/8).
+- Regulation 68: revoked, on 1 March 2007, by [regulation 4](../2007/8-traffic-amendment-regulations-2007.md#DLM425833) of the Traffic Amendment Regulations 2007 (SR 2007/8).
 
 </details>
 
@@ -1941,11 +1560,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 69(3) was amended by regulation 9(1)(a) Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by substituting the words “New Zealand Ambulance Board” for the words “Ambulance Transport Advisory Board”.
-- Regulations 69(3) and (4) were amended by regulation 9(1)(b) and (2) Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by omitting the words “of an approved type”.
-- Regulation 69(5) was inserted by regulation 15 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Regulation 69(6) was inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
-- Regulation 69 was revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 69: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -1969,10 +1584,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted by regulation 8 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Subclauses (2) and (3) were amended, as from 1 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the references to “moped” for references to “power cycle”.
-- Subclause (4) was amended by regulation 16 Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the words “subclauses (2) and (3)” for the words “the foregoing provisions”.
-- Regulation 71 was revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 71: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -1984,8 +1596,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Regulation 72 was revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 72: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2009,9 +1620,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 73A was inserted by regulation 5 Traffic Regulations 1976, Amendment No 12 (SR 1985/70).
-- Regulation 73A was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulation 73A was revoked, as from 1 January 1997, by regulation 6(1) Traffic Regulations 1976, Amendment No 29 (SR 1996/338)
+- Regulation 73A: revoked, on 1 January 1997, by regulation 6(1) of the Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
 
 </details>
 
@@ -2023,8 +1632,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 March 1984, by regulation 2(3) Traffic Regulations 1976, Amendment No 10 (SR 1984/31) by substituting the word “moped” for the words “power cycle”.
-- Regulation 74 was revoked, as from 25 October 1999, by regulation [2(2)](../1999/315-traffic-amendment-regulations-no-4-1999.md#DLM295061) Traffic Amendment Regulations (No 4) 1999 (SR 1999/315).
+- Regulation 74: revoked, on 25 October 1999, by [regulation 2(2)](../1999/315-traffic-amendment-regulations-no-4-1999.md#DLM295061) of the Traffic Amendment Regulations (No 4) 1999 (SR 1999/315).
 
 </details>
 
@@ -2032,12 +1640,11 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <a id="DLM51615"></a>
 
-#### 75 Sun visor
+#### 75 Sun visors
 
 <details><summary>Amendment history</summary>
 
-- Regulation 75 was substituted, as from 1 September 1999, by regulation [8](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290132) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Regulations 75 and 76 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 75: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2049,9 +1656,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 76(4)(d) was amended by regulation 10(a) and (b) Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by inserting the words “or a commissioned officer of Police”, and by omitting the words “or by a Chief Traffic Officer or Senior Traffic Officer”.
-- Regulation 76(4)(d) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the words “the Director” for the words “a Chief Vehicle Inspector or Senior Vehicle Inspector”.
-- Regulations 75 and 76 were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 76: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2063,7 +1668,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 77 was revoked, as from 8 January 1998, by regulation [3](../1997/341-traffic-amendment-regulations-no-2-1997.md#DLM243355) Traffic Amendment Regulations (No 2) 1997 (SR 1997/341).
+- Regulation 77: revoked, on 8 January 1998, by [regulation 3](../1997/341-traffic-amendment-regulations-no-2-1997.md#DLM243355) of the Traffic Amendment Regulations (No 2) 1997 (SR 1997/341).
 
 </details>
 
@@ -2075,8 +1680,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 77A was inserted, as from 20 March 1980, by regulation 18(1) Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Regulation 77A was revoked, as from 16 November 1981, by regulation 8(2)(a) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
+- Regulation 77A: revoked, on 16 November 1981, by regulation 8(2)(a) of the Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
 
 </details>
 
@@ -2088,9 +1692,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was substituted and 78A to 78D were inserted, as from 1 September 1984, by regulation 5 Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
-- Regulation 78 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 78 to 78D were revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 78: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -2102,8 +1704,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was substituted and 78A to 78D were inserted, as from 1 September 1984, by regulation 5 Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
-- Regulations 78 to 78D were revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 78A: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -2115,8 +1716,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was substituted and 78A to 78D were inserted, as from 1 September 1984, by regulation 5 Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
-- Regulations 78 to 78D were revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 78B: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -2128,8 +1728,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was substituted and 78A to 78D were inserted, as from 1 September 1984, by regulation 5 Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
-- Regulations 78 to 78D were revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 78C: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -2141,8 +1740,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 78 was substituted and 78A to 78D were inserted, as from 1 September 1984, by regulation 5 Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
-- Regulations 78 to 78D were revoked, as from 1 April 2002, by regulation [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
+- Regulation 78D: revoked, on 1 April 2002, by [regulation 6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150) of the Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
 
 </details>
 
@@ -2154,9 +1752,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 79 was substituted, as from 1 February 1989, by regulation 6 Traffic Regulations 1976, Amendment No 18 (SR 1988/326).
-- Regulation 79 was further substituted, as from 1 September 1999, by regulation [9](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290134) Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
-- Regulations 79 to 82A were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 79: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2168,7 +1764,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 79 to 82A were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 80: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2180,7 +1776,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulations 79 to 82A were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 81: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2192,8 +1788,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was revoked, as from 8 January 1998, by regulation [4](../1997/341-traffic-amendment-regulations-no-2-1997.md#DLM243356) Traffic Amendment Regulations (No 2) 1997 (SR 1997/341).
-- Regulations 79 to 82A were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 82: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2205,8 +1800,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 82A was inserted by regulation 6 Traffic Regulations 1976, Amendment No 11 (SR 1984/169).
-- Regulations 79 to 82A were revoked, as from 27 February 2005, by regulation [5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 82A: revoked, on 27 February 2005, by [regulation 5(b)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2218,12 +1812,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) was revoked, as from 1 April 2005, by regulation [4(1)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305374) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-- Subclause (1)(b) was amended, as from 1 April 2005, by regulation [4(2)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305374) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444) by substituting the expression “3 500 kg” for the words “2 000 kg is safely and securely attached to the vehicle in front of it by an adequate coupling and”.
-- Subclause (1) proviso was revoked, as from 1 April 2005, by regulation [4(3)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305374) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-- Subclause (2) was inserted, as from 1 April 2002, by regulation [5](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113149) Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44).
-- Subclause (2) was revoked, as from 1 April 2005, by regulation [5(c)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-- Regulation 83 was revoked, as from 1 March 2007, by regulation [5](../2007/8-traffic-amendment-regulations-2007.md#DLM425834) Traffic Amendment Regulations 2007 (SR 2007/8).
+- Regulation 83: revoked, on 1 March 2007, by [regulation 5](../2007/8-traffic-amendment-regulations-2007.md#DLM425834) of the Traffic Amendment Regulations 2007 (SR 2007/8).
 
 </details>
 
@@ -2235,8 +1824,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 83A was inserted, as from 24 December 2004, by regulation [3](../2004/470-traffic-amendment-regulations-no-4-2004.md#DLM309793) Traffic Amendment Regulations (No 4) 2004 (SR 2004/470).
-- Regulation 83A was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 83A: revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2248,35 +1836,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) of the original regulation 84 was substituted, as from 1 May 1985, by regulation 6 Traffic Regulations 1976, Amendment No 12 (SR 1985/70).
-- Subclause (4) of the original regulation 84 was amended, as from 1 April 1978, by regulation 9(a) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by inserting the words “or certificate or permit”.
-- The original subclause (5) of the original regulation 84 was amended, as from 1 April 1978, by regulation 9(b) Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by omitting the words “or permit”.
-- The original subclause (5) of the original regulation 84 was amended, as from 20 March 1980, by regulation 18(2) Traffic Regulations 1976, Amendment No 4 1980 (1980 No 31) by inserting the expression “77A,”.
-- The original subclause (5) of the original regulation 84 was amended, as from 16 November 1981, by 8(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311) by omitting the expression “77A”.
-- The original subclause (5) of the original regulation 84 was substituted, as from 13 March 1984, by regulation 7(1) Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
-- Subclause (5A) of the original regulation 84 was inserted, as from 1 March 1982, by regulation 3 Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Subclause (7) of the original regulation 84 was amended, as from 22 June 1979, by regulation 2(a) Traffic Regulations 1976, Amendment No 3 (SR 1979/128) by substituting the expression “$2.25” for the expression “$1.50”. It was further amended by regulation 2(b) by substituting the expression “$3.50” for the expression “$2.50”.
-- Subclause (7) of the original regulation 84 was further amended, as from 19 June 1980, by regulation 3(a) Traffic Regulations 1976, Amendment No 5 (SR 1980/115) by substituting the expression “$3.25” for the expression “$2.25”. It was further amended by regulation 3(b) by substituting the expression “$4.50” for the words “not more than $3.50”.
-- Subclause (7) of the original regulation 84 was amended, as from 16 November 1981, by regulation 4 Traffic Regulations 1976, Amendment No 7 (1981/311) by substituting the expression “$5.00” for the expression “$4.50”.
-- Subclause (9) of the original regulation 84 was substituted, as from 1 April 1978, by regulation 9(c) Traffic Regulations 1976, Amendment No 1 (SR 1978/72)
-- Subclause 10 of the original regulation 84 was amended, as from 16 July 1981, by regulation 3 Traffic Regulations 1976, Amendment No 6 (SR 1981/158) by substituting the expression “$40” for the expression “$20”.
-- Subclause 10 of the original regulation 84 was further amended, as from 1 May 1982, by regulation 3(1) Traffic Regulations 1976, Amendment No 8 (SR 1982/93) by substituting the expression “$56” for the expression “$40”.
-- The original regulation 84 was substituted, as from 1 December 1985, by regulation 2 Traffic Regulations 1976, Amendment No 14 (SR 1985/289).
-- Regulation 84 was further substituted, as from 1 August 1987, by regulation 10(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulation 84 was further substituted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Subclauses (1) to (6) were substituted, and subclause (7) was revoked, as from 1 September 1998, by regulation [4(1)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclause (9) was amended by regulation 4 Traffic Regulations 1976, Amendment No 25 (SR 1993/295) by inserting the words “Part 7A of these regulations or of”.
-- Subclause (15A) was inserted, as from 1 September 1998, by regulation [4(2)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclause (16)(aa) was inserted, as from 1 September 1998, by regulation [4(3)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclause (18) was amended by regulation 4 Traffic Regulations 1976, Amendment No 25 (SR 1993/295) by substituting the words “a certificate of loading or any such permit” for the words “any such certificate or permit”.
-- Subclause (18) was revoked, as from 1 September 1998, by regulation [4(4)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclauses (18A) and (18B) were inserted by regulation 4 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Subclause (21) was amended, as from 1 January 1997, by regulation 7(1) Traffic Regulations 1976, Amendment No 29 (SR 1996/338) by inserting the words “Except as provided in subclauses (21A) and (21B) of this regulation,”.
-- Subclauses (21A) and (21B) were inserted, as from 1 January 1997, by regulation 7(2) Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Subclause (23A) was inserted, as from 1 September 1998, by regulation [4(5)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclause (24) was substituted, as from 1 September 1998, by regulation [4(7)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256710) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Subclause (25) was inserted by regulation 4 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulation 84 was revoked, as from 1 March 1999, pursuant to regulation [3](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 84: revoked, on 1 March 1999, by [regulation 3(a)](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 
 </details>
 
@@ -2288,11 +1848,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 85 was revoked, as from 1 March 1999, pursuant to regulation [3](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) Traffic Amendment Regulations 1999 (SR 1999/29).
-- Regulation 85(1), proviso was inserted and subclause (5) proviso was amended by regulation 10 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Regulation 85(1) was amended by regulation 2(3) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the references to “moped” for references to “power cycle”.
-- Regulation 85(2) was amended by regulation 8(1) Traffic Regulations 1976, Amendment No 9 (SR 1984/31) by substituting the words “in a form prescribed by … issued shall keep the appropriate” for the words “2 parts as described in Schedule 2 hereto, and the owner of the motor vehicle for which the warrant or certificate is issued shall keep the”, and was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulation 85(6) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Minister”.
+- Regulation 85: revoked, on 1 March 1999, by [regulation 3(a)](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 
 </details>
 
@@ -2304,9 +1860,7 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 86 was revoked, as from 1 March 1999, pursuant to regulation [3](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) Traffic Amendment Regulations 1999 (SR 1999/29).
-- Regulation 86(1) was amended by regulation 2 Traffic Regulations 1976, Amendment No 14 (SR 1985/289) by substituting the words “within 1 month before” for the words “, and having an expiry date at least 5 months after”.
-- Regulation 86(2)(b) was amended by regulation 11 Traffic Regulations 1976, Amendment No 1 (SR 1978/72) by inserting the word “or”.
+- Regulation 86: revoked, on 1 March 1999, by [regulation 3(a)](../1999/29-traffic-amendment-regulations-1999.md#DLM275467) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 
 </details>
 
@@ -2316,22 +1870,23 @@ SR 1956/217, Regs 3, 33(3), 42(1), 80; SR 1962/86, reg 14(2); SR 1964/119, reg 2
 
 #### 87 Inspection of motor vehicles after accidents
 
-(1) A member of the Police who believes that a motor vehicle involved in an accident has been so damaged that it is unsafe may, by notice under section [115](../../../act/public/1998/110-land-transport-act-1998.md#DLM435107) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), direct that the vehicle must not be operated on any road until there has been produced to any member of the Police—
+(1) A member of the Police who believes that a motor vehicle involved in an accident has been so damaged that it is unsafe may, by notice under [section 115](../../../act/public/1998/110-land-transport-act-1998.md#DLM435107) of the Land Transport Act 1998, direct that the vehicle must not be operated on any road until there has been produced to any member of the Police—
 
-- (a) Fresh evidence of vehicle inspection; or
-- (b) A letter from a vehicle compliance certifier advising that fresh evidence of vehicle inspection is not needed.
+- (a) fresh evidence of vehicle inspection; or
+- (b) a letter from a vehicle compliance certifier advising that fresh evidence of vehicle inspection is not needed.
 
 (1A) The notice may contain a provision to the effect that the vehicle may continue to be operated on the roads for the purpose only of reaching a vehicle compliance certifier and obtaining evidence of vehicle inspection; and the provision may be unconditional, or subject to any limitations (as to speed, route, or any other matter) the member of the Police giving the notice thinks fit.
 
-(2) It shall be an offence for any person to use a vehicle on a road contrary to the terms of any notice issued under subclause [(1)](#DLM51707) of this regulation:
+(2) It shall be an offence for any person to use a vehicle on a road contrary to the terms of any notice issued under subclause (1):
 
-Provided that no person shall be deemed to have committed a breach of subclause [(1)](#DLM51707) of this regulation, unless the Court is satisfied that the traffic officer or police officer had reasonable grounds for believing that in all the circumstances of the case the direction was necessary in the interests of the driver or person in charge of the motor vehicle or of any other person or of the public.
+provided that no person shall be deemed to have committed a breach of subclause (1), unless the court is satisfied that the traffic officer or Police officer had reasonable grounds for believing that in all the circumstances of the case the direction was necessary in the interests of the driver or person in charge of the motor vehicle or of any other person or of the public.
 
-SR 1956/217, reg 54
+SR 1956/217 r 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted and (1A) inserted, as from 1 March 1999, pursuant to regulation [4](../1999/29-traffic-amendment-regulations-1999.md#DLM275468) Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 87(1): replaced, on 1 March 1999, by [regulation 4](../1999/29-traffic-amendment-regulations-1999.md#DLM275468) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 87(1A): inserted, on 1 March 1999, by [regulation 4](../1999/29-traffic-amendment-regulations-1999.md#DLM275468) of the Traffic Amendment Regulations 1999 (SR 1999/29).
 
 </details>
 
@@ -2371,11 +1926,11 @@ SR 1956/217, reg 54
 
 *\[Revoked\]*
 
-### Alternative Fuel Systems
+### Alternative fuel systems
 
 <details><summary>Amendment history</summary>
 
-- This heading was revoked, as from 1 April 2006, by regulation [3(a)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Heading: revoked, on 1 April 2006, by [regulation 3(a)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2385,9 +1940,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90A was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90A: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2399,9 +1952,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90B was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90B: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2413,9 +1964,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90C was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90C: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2427,9 +1976,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90D was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90D: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2441,8 +1988,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 16 November 1981, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90E: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2454,9 +2000,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90F was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90F: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2468,13 +2012,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Subclauses (7) to (9) were inserted by regulation 11 Traffic Regulations 1976, Amendment No 15 (SR 1987/213)
-- Subclauses (7) and (8) were amended by regulation 3 Traffic Regulations 1976, Amendment No 16 (SR 1988/171) to prescribe GST-inclusive fees.
-- They were further amended, as from 1 July 1989, by regulation 3 Traffic Regulations 1976, Amendment No 19 (SR 1989/136) to cover the increase in GST which came into force on 1 July 1989. Generally fees under those regulations are exclusive of GST: see regulation 137A. They were further amended by regulations 3(1) and (2) Traffic Regulations 1976, Amendment No 22 (SR 1990/333) by substituting the words “the appropriate application fee specified in Schedule 1A to these regulations” for the words “an application fee of $139”, and by substituting the words “the appropriate annual inspection fee specified in Schedule 1A to these regulations” for the words “an annual inspection fee of $139” respectively.
-- Subclause (9) was substituted, as from 1 December 1990, by regulation 3(3) Traffic Regulations 1976, Amendment No 22 (SR 1990/333).
-- Regulation 90G was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90G: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2486,11 +2024,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Subclause (6) was substituted, as from 1 August 1987, by regulation 12 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclause (6)(b) was revoked, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
-- Regulation 90H was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90H: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2502,9 +2036,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90I and 90J were substituted, as from 1 August 1987, by regulation 13(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90I: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2516,9 +2048,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90I and 90J were substituted, as from 1 August 1987, by regulation 13(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90J: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2530,10 +2060,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Subclause (4) was inserted, as from 1 August 1987, by regulation 14 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclause (4) was substituted, as from 1 September 1998, by regulation [5](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256712) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90K: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2545,11 +2072,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90L(3) was amended by regulation 15 Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by substituting the words “in a form prescribed … may prescribe” for the words “in 2 parts as described in Schedule 2A to these regulations”.
-- Regulation 90L was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Secretary”.
-- Subclause (3) was substituted and (3A) inserted, as from 1 March 1999, pursuant to regulation [6](../1999/29-traffic-amendment-regulations-1999.md#DLM275470) Traffic Amendment Regulations 1999 (SR 1999/29).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90L: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2561,8 +2084,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 90LA wa inserted, as from 1 March 1999, pursuant to section [7](../1999/29-traffic-amendment-regulations-1999.md#DLM275471) Traffic Amendment Regulations (SR 1999/29).
-- Regulations 90A to 90LA were revoked, as from 1 April 2006, by regulation [3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90LA: revoked, on 1 April 2006, by [regulation 3(b)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2574,8 +2096,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 90M was inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90M was revoked, as from 1 December 1990, by regulation 5(1) Traffic Regulations 1976, Amendment No 22 (SR 1990/333).
+- Regulation 90M: revoked, on 1 December 1990, by regulation 5(1) of the Traffic Regulations 1976, Amendment No 22 (SR 1990/333).
 
 </details>
 
@@ -2587,8 +2108,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90N to 90Q were revoked, as from 1 April 2006, by regulation [3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Regulation 90N: revoked, on 1 April 2006, by [regulation 3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2600,8 +2120,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90N to 90Q were revoked, as from 1 April 2006, by regulation [3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Regulation 90O: revoked, on 1 April 2006, by [regulation 3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2613,9 +2132,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A to 90P were inserted, as from 1 March 1982, by regulation 5(1) Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulation 90P(2)(a) was amended, as from 1 August 1987, by regulation 16 Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by inserting the words “or qualified motor tradesperson”.
-- Regulations 90N to 90Q were revoked, as from 1 April 2006, by regulation [3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Regulation 90P: revoked, on 1 April 2006, by [regulation 3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2627,8 +2144,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 90Q was inserted, as from 1 March 1982, by regulation 7 Traffic Regulations 1976, Amendment No 7 (SR 1981/311).
-- Regulations 90N to 90Q were revoked, as from 1 April 2006, by regulation [3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) Traffic Amendment Regulations 2006 (SR 2006/35). *See* regulation [7](../2006/35-traffic-amendment-regulations-2006.md#DLM369305) of those Regulations as to the savings provision.
+- Regulation 90Q: revoked, on 1 April 2006, by [regulation 3(c)](../2006/35-traffic-amendment-regulations-2006.md#DLM368798) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2640,7 +2156,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
+- Part 7A: revoked, on 26 June 2008, pursuant to [regulation 4](../2008/133-traffic-amendment-regulations-2008.md#DLM1341007) of the Traffic Amendment Regulations 2008 (SR 2008/133).
 
 </details>
 
@@ -2674,8 +2190,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90T: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2687,8 +2202,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90U: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2700,8 +2214,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90V: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2713,8 +2226,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90W: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2726,8 +2238,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90X: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2739,8 +2250,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90Y: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2752,10 +2262,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulation 90Z was substituted, as from 29 July 1995, by section [7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44).
-- Subclause (4) was amended, as from 1 September 1998, by regulation [6(1)](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256713) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222) by omitting the words “written or”.
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90Z: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2767,8 +2274,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90ZA: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2780,8 +2286,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90ZB: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2793,8 +2298,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 7A, regulations 90R to 90ZD and heading, was inserted, as from 1 November 1993, by regulation 3 Traffic Regulations 1976, Amendment No 25 (SR 1993/295).
-- Regulations 90T to 90ZC were revoked, as from 1 April 2006, by regulation [5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) Traffic Amendment Regulations 2006 (SR 2006/35).
+- Regulation 90ZC: revoked, on 1 April 2006, by [regulation 5](../2006/35-traffic-amendment-regulations-2006.md#DLM369303) of the Traffic Amendment Regulations 2006 (SR 2006/35).
 
 </details>
 
@@ -2818,7 +2322,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 8: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2828,9 +2332,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 91(2) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Regulation 91(3)(b) was substituted by regulation 2(2) Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 91: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2842,8 +2344,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 92(2) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 92: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2855,10 +2356,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended by regulation 20 Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by substituting the expression “300 mm” for the expression “280 mm”.
-- Regulation 93 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Subclause (2) was substituted, as from 16 April 1998, by regulation [8](../1998/45-traffic-amendment-regulations-1998.md#DLM245715) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 93: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2870,7 +2368,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 94: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2882,8 +2380,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 95 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 95: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2895,8 +2392,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 96 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Part 8 (comprising regulations 91 to 96) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2908,8 +2404,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 8A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2919,8 +2414,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2932,8 +2426,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96B: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2945,8 +2438,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96C: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2958,8 +2450,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96D: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2971,8 +2462,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96E: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2984,8 +2474,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96F: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -2997,8 +2486,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 8A (comprising regulations 96A to 96G) was inserted, as from 25 January 2001, by regulation [9](../2000/284-traffic-amendment-regulations-2000.md#DLM18237) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Part 8A (comprising regulations 96A to 96G) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 96G: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3010,7 +2498,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 9: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3020,13 +2508,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 25 January 2001, by regulation [10(1)](../2000/284-traffic-amendment-regulations-2000.md#DLM18246) Traffic Amendment Regulations 2000 (SR 2000/284) by inserting, after the words “pedestrian crossing”, the words “or school crossing points”.
-- Subclauses (2) and (3) were amended, as from 25 January 2001, by regulation [10(2)](../2000/284-traffic-amendment-regulations-2000.md#DLM18246) Traffic Amendment Regulations 2000 (SR 2000/284) by substituting the words “pedestrian crossing or school crossing point” for the word “crossing”.
-- Subclauses (4) and (6) were amended, as from 25 January 2001, by regulation [10(3)](../2000/284-traffic-amendment-regulations-2000.md#DLM18246) Traffic Amendment Regulations 2000 (SR 2000/284) by inserting, after the words “pedestrian crossing”, the words “or school crossing point”.
-- Subclause (4)(b) was amended by regulation 21 Traffic Regulations 1976, Amendment No 4 (SR 1980/31) by omitting the word “and”.
-- Subclause (4)(c) was revoked, as from 20 March 1980, by regulation 21 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Subclause (5) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Minister” in the three places where it occurred.
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 97: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3038,8 +2520,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 98 was amended, as from 25 January 2001, by regulation [10(2)](../2000/284-traffic-amendment-regulations-2000.md#DLM18246) Traffic Amendment Regulations 2000 (SR 2000/284) by substituting the words “the pedestrian crossing or the school crossing point” for the word “the crossing”.
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 98: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3051,7 +2532,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 99: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3063,7 +2544,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 100: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3075,8 +2556,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 101 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the word “Minister”.
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 101: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3088,7 +2568,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 102: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3100,7 +2580,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 9 (comprising regulations 97 to 103) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 103: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3112,7 +2592,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 10: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3122,7 +2602,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 104: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3134,7 +2614,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 105: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3146,8 +2626,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (5) to (7) were inserted, as from 1 January 1997, by regulation 8 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 106: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3159,8 +2638,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 106A was inserted, as from 1 January 1997, by regulation 9 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 106A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3172,7 +2650,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 107: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3184,7 +2662,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 108: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3196,8 +2674,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 109(1) was amended, as from 20 January 1995, by regulation 12 Traffic Regulations 1976, Amendment No 27 (SR 1994/312) by inserting the words “light rail vehicle stop,”.
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 109: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3209,8 +2686,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 110(2)(c) was amended by regulation 8 Traffic Regulations 1976, Amendment No 12 (SR 1985/70) by inserting the words “or yellow”.
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 110: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3222,8 +2698,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 111(2) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 111: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3235,8 +2710,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 112 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Part 10 (comprising regulations 104 to 112) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 112: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3248,7 +2722,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 11: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3258,7 +2732,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 113: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3270,7 +2744,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 114: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3282,9 +2756,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted, and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Subclauses (2A) and (2B) were inserted, as from 16 April 1998, by regulation [9](../1998/45-traffic-amendment-regulations-1998.md#DLM245716) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 115: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3296,8 +2768,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted, and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 116: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3309,8 +2780,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 116A was inserted, as from 20 January 1995, by regulation 13 Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Regulation 116A was revoked, as from 16 April 1998, by regulation [10(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245717) Traffic Amendment Regulations 1998 (SR 1998/45).
+- Regulation 116A: revoked, on 16 April 1998, by [regulation 10(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245717) of the Traffic Amendment Regulations 1998 (SR 1998/45).
 
 </details>
 
@@ -3322,9 +2792,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted, and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Subclause (5) was inserted, as from 16 April 1998, by regulation [11](../1998/45-traffic-amendment-regulations-1998.md#DLM245718) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 117: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3336,9 +2804,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted, and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Regulation 118 was further substituted, as from 16 April 1998, by regulation [12](../1998/45-traffic-amendment-regulations-1998.md#DLM245719) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 118: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3350,8 +2816,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted, and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 119: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3363,10 +2828,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulations 115 to 119 were substituted and regulation 119A was inserted, as from 1 October 1990, by regulation 5 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Paragraph (d) was substituted, and paragraph (e) was inserted, as from 16 April 1998, by regulation [13(1)](../1998/45-traffic-amendment-regulations-1998.md#DLM245721) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Subclause (2) was inserted, as from 16 April 1998, by regulation [13(2)](../1998/45-traffic-amendment-regulations-1998.md#DLM245721) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 119A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3378,9 +2840,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Subclause (4) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 120: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3392,8 +2852,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 120A was inserted, as from 16 April 1998, by regulation [14](../1998/45-traffic-amendment-regulations-1998.md#DLM245722) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 11 (comprising regulations 113 to 120A) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 120A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3405,7 +2864,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Part 12: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3415,8 +2874,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 121 was substituted, as from 28 September 1988, by regulation 3 Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 121: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3428,8 +2886,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was revoked, as from 5 April 2004, by regulation [5(d)](../2004/38-traffic-amendment-regulations-2004.md#DLM243079) Traffic Amendment Regulations 2004 (SR 2004/38).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 122: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3441,12 +2898,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- The proviso to subclause (1) was inserted, as from 1 April 1978, by regulation 12 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Subclause (2) was substituted, as from 4 April 1996, by regulation 4 Traffic Regulations 1976, Amendment No 28 (SR 1996/43).
-- Subclause (2)(c)(iii) was substituted, as from 1 September 1997, by regulation [5](../1997/143-traffic-amendment-regulations-1997.md#DLM236600) Traffic Amendment Regulations 1997 (SR 1997/143).
-- The proviso to subclause (3) was revoked, as from 1 April 1978, by regulation 12 Traffic Regulations 1976, Amendment No 1 (SR 1978/72).
-- Subclauses (4) and (5) were substituted, as from 1 August 1990, by regulation 6 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 123: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3458,9 +2910,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 1 August 1987, by regulation 17 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Subclause (1) was substituted, and (1A) was inserted, as from 1 January 1997, by regulation 10 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 124: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3472,7 +2922,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 125 was revoked, as from 28 September 1988, by regulation 7(1) Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
+- Regulation 125: revoked, on 28 September 1988, by regulation 7(1) of the Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
 
 </details>
 
@@ -3484,7 +2934,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 126: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3496,8 +2946,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (2) to (4) were substituted, and subclauses (5) and (6) were revoked, as from 28 September 1988, by regulation 4 Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 127: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3509,9 +2958,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 127A was inserted by regulation 4 Traffic Regulations 1976, Amendment No 6 (SR 1981/158).
-- Regulation 127A was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 127A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3523,11 +2970,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 128 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Subclause (4) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the words “the Authority” for the word “he”.
-- The proviso to the original subclause (5)(c) was amended by regulation 18(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213) by substituting the expression “a 100” for the expression “an 80”.
-- Subclause (5)(c) was substituted, as from 1 September 1997, by regulation [7](../1997/143-traffic-amendment-regulations-1997.md#DLM236602) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 128: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3539,11 +2982,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was substituted, as from 1 July 1992, by regulation 11 Traffic Regulations 1976, Amendment No 23 (SR 1992/184).
-- Subclause (3) was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by inserting the word “that”.
-- Subclause (6) was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the words “Secretary” and “Minister”.
-- Subclause (10) was inserted, as from 28 September 1988, by regulation 5 Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 129: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3555,8 +2994,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 130 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 130: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3568,9 +3006,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (4A) and (4B) of the original regulation 131 were inserted, as from 1 January 1997, by regulation 11 Traffic Regulations 1976, Amendment No 29 (SR 1996/338).
-- Regulation 131 was substituted, and regulations 131A and 131B were inserted, as from 1 September 1997, by regulation [8](../1997/143-traffic-amendment-regulations-1997.md#DLM236603) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 131: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3582,8 +3018,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 131 was substituted, and regulations 131A and 131B were inserted, as from 1 September 1997, by regulation [8](../1997/143-traffic-amendment-regulations-1997.md#DLM236603) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 131A: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3595,8 +3030,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 131 was substituted, and regulations 131A and 131B were inserted, as from 1 September 1997, by regulation [8](../1997/143-traffic-amendment-regulations-1997.md#DLM236603) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Part 12 (comprising regulations 121 to 131B) was revoked, as from 27 February 2005, by regulation [5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 131B: revoked, on 27 February 2005, by [regulation 5(d)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3614,9 +3048,10 @@ SR 1956/217, reg 54
 
 (2) Not later than 1 month before the first day fixed for a trial, the organiser of the trial shall supply to the Agency full particulars of the routes and time schedules proposed for the trial, and the organiser shall not proceed with the trial and no person shall drive a motor vehicle in the trial until the Agency has approved, for the purposes of road safety and the protection of the roads over which the trial is to take place, of the routes and time schedules finally issued by the organiser for the information of the drivers.
 
+SR 1956/217 r 75
+
 <details><summary>Amendment history</summary>
 
-- Regulation 132 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Secretary”.
 - Regulation 132(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -3627,7 +3062,7 @@ SR 1956/217, reg 54
 
 <details><summary>Amendment history</summary>
 
-- Regulation 133 was revoked, as from 1 August 1987, by regulation 19 Traffic Regulations 1976, Amendment No 15 (SR 1987/213). *See* sections [70A to 70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (1962 No 135) (section 24 Transport Amendment Act 1987) for a new driving-hours and logbook regime.
+- Regulation 133: revoked, on 1 August 1987, by regulation 19 of the Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
 
 </details>
 
@@ -3637,25 +3072,24 @@ SR 1956/217, reg 54
 
 #### 134 Reporting of damage to other vehicles or property
 
-SR 1956/217, reg 20; SR 1958/115, reg 7
-
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended by regulation 12 Traffic Regulations 1976, Amendment No 23 (SR 1992/184) by omitting the words “or to any office of the Road Transport Division of the Ministry of Transport”.
-- Section 134 was revoked, as from 1 March 1999, by regulation [2(1)](../1998/449-traffic-amendment-regulations-no-3-1998.md#DLM270708) of the Traffic Amendment Regulations (No 3) 1998 (SR 1998/449).
+- Regulation 134: revoked, on 1 March 1999, by [regulation 2(1)](../1998/449-traffic-amendment-regulations-no-3-1998.md#DLM270708) of the Traffic Amendment Regulations (No 3) 1998 (SR 1998/449).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM52441"></a>
 
 #### 135 Coroner's proceedings
 
-A copy of the reports of all proceedings before any Coroner arising out of any motor accident and of the Coroner's findings relative thereto shall be forwarded on request to the Agency by the chief executive of the Department for Courts.
+A copy of the reports of all proceedings before any Coroner arising out of any motor accident and of the Coroner's findings relative thereto shall be forwarded on request to the Agency by the chief executive of the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 135: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Regulation 135 was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Director” for the first occurrence of the word “Secretary” and was further amended, as from 1 July 1995, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the Department for Courts” for the words “Secretary for Justice”.
+- Regulation 135: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
 
@@ -3665,26 +3099,26 @@ A copy of the reports of all proceedings before any Coroner arising out of any m
 
 Every person commits an offence against these regulations who—
 
-- (a) Knowingly supplies any false or misleading information relating to his obligations under these regulations; or
-- (b) Omits or refuses to supply any information required to be given by him under these regulations; or
-- (c) With intent to deceive, alters any warrant or certificate of fitness or other document issued under these regulations or any former regulations, or displays on any motor vehicle any altered warrant or certificate of fitness or other document issued under these regulations or any former regulations; or
-- (ca) With intent to deceive, alters any evidence of vehicle inspection, or displays any altered evidence of vehicle inspection on any motor vehicle; or
-- (d) Fails to comply with a lawful direction, authorised by the Act or these regulations, given by a traffic officer or police officer; or
-- (e) Fails to comply with any condition, duty, or obligation imposed by these regulations; or
-- (f) Fails to comply with any directions given by any traffic sign or road marking duly erected or made, or does any act prohibited by any such sign or marking; or
-- (g) Offends against or fails to comply with any provision of these regulations:
+- (a) knowingly supplies any false or misleading information relating to his or her obligations under these regulations; or
+- (b) omits or refuses to supply any information required to be given by him or her under these regulations; or
+- (c) with intent to deceive, alters any warrant or certificate of fitness or other document issued under these regulations or any former regulations, or displays on any motor vehicle any altered warrant or certificate of fitness or other document issued under these regulations or any former regulations; or
+- (ca) with intent to deceive, alters any evidence of vehicle inspection, or displays any altered evidence of vehicle inspection on any motor vehicle; or
+- (d) fails to comply with a lawful direction, authorised by the Act or these regulations, given by a traffic officer or Police officer; or
+- (e) fails to comply with any condition, duty, or obligation imposed by these regulations; or
+- (f) fails to comply with any directions given by any traffic sign or road marking duly erected or made, or does any act prohibited by any such sign or marking; or
+- (g) offends against or fails to comply with any provision of these regulations:
 
-  Provided that it is not an offence against these regulations—
+provided that it is not an offence against these regulations—
 
-  - (a) For a controlling authority to fail to erect or maintain any traffic sign or marking;
-  - (b) For a school patrol to fail to comply with regulation [98](#DLM52096) hereof.
+- (a) for a controlling authority to fail to erect or maintain any traffic sign or marking; or
+- (b) for a school patrol to fail to comply with [regulation 98](#DLM52096).
 
-SR 1956/217, reg 131
+SR 1956/217 r 131
 
 <details><summary>Amendment history</summary>
 
-- The first and second provisos of regulation 136 were substituted, as from 20 March 1980, by a single proviso, by regulation 22 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Paragraph (ca) was inserted, as from 1 March 1999, pursuant to regulation [8](../1999/29-traffic-amendment-regulations-1999.md#DLM275473) Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 136(ca): inserted, on 1 March 1999, by [regulation 8](../1999/29-traffic-amendment-regulations-1999.md#DLM275473) of the Traffic Amendment Regulations 1999 (SR 1999/29).
+- Regulation 136 proviso: replaced, on 20 March 1980, by regulation 22 of the Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
 
 </details>
 
@@ -3692,18 +3126,17 @@ SR 1956/217, reg 131
 
 #### 136A Stationary vehicle offences
 
-The following offences are stationary vehicle offences for the purposes of the definition of that term in section [41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
+The following offences are stationary vehicle offences for the purposes of the definition of that term in [section 41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act:
 
-- (a) An offence against regulation [37(5)](#DLM51093) (which relates to parking a goods service vehicle during the hours of darkness without a visible rear red light):
-- (b) An offence against regulation [71(1)](#DLM51592) (which relates to using a worn or damaged tyre):
-- (c) An offence against regulation [71(2)](#DLM51592) (which relates to using a smooth tyre):
+- (a) an offence against [regulation 37(5)](#DLM51093) (which relates to parking a goods service vehicle during the hours of darkness without a visible rear red light):
+- (b) an offence against [regulation 71(1)](#DLM51592) (which relates to using a worn or damaged tyre):
+- (c) an offence against [regulation 71(2)](#DLM51592) (which relates to using a smooth tyre).
 - (d) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 136A was inserted, as from 1 September 1997, by regulation [9](../1997/143-traffic-amendment-regulations-1997.md#DLM236607) Traffic Amendment Regulations 1997 (SR 1997/143).
-- Paragraph (d) was amended, as from 24 December 2004, by regulation [4](../2004/470-traffic-amendment-regulations-no-4-2004.md#DLM309795) Traffic Amendment Regulations (No 4) 2004 (SR 2004/470) by substituting the words “regulation 83A (which relates to operating a vehicle without current evidence of vehicle inspection or a current certificate of loading)” for the words “regulation 85(1) (which relates to operating a vehicle without a current warrant of fitness or certificate of fitness or permit)”.
-- Paragraph (d) was revoked, as from 22 June 2005, by section [95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../../../act/public/1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- Regulation 136A: inserted, on 1 September 1997, by [regulation 9](../1997/143-traffic-amendment-regulations-1997.md#DLM236607) of the Traffic Amendment Regulations 1997 (SR 1997/143).
+- Regulation 136A(d): revoked, on 22 June 2005, by [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -3711,19 +3144,19 @@ The following offences are stationary vehicle offences for the purposes of the d
 
 #### 136B Moving vehicle offences
 
-(1) An offence which is detected by approved vehicle surveillance equipment is a moving vehicle offence for the purposes of the definition of that term in section 2 of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), if it is 1 of the following:
+(1) An offence which is detected by approved vehicle surveillance equipment is a moving vehicle offence for the purposes of the definition of that term in section 2 of the Land Transport Act 1998, if it is one of the following:
 
-- (a) An offence against regulation [11](#DLM50853):
-- (b) An offence against any bylaw made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) providing for the use of priority lanes.
+- (a) an offence against [regulation 11](#DLM50853):
+- (b) an offence against any bylaw made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) providing for and regulating the use of priority lanes.
 
-(2) For the purposes of subclause [(1)](#DLM52450), a priority lane is a traffic lane reserved for use under a bylaw made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by any of the following:
+(2) For the purposes of subclause (1), a priority lane is a traffic lane reserved for use under a bylaw made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by any of the following:
 
-- (a) A specified class or classes of vehicle at specified times:
-- (b) Vehicles or a specified class or classes of vehicle occupied by a specified number of persons at specified times.
+- (a) a specified class or classes of vehicle at specified times:
+- (b) vehicles or a specified class or classes of vehicle occupied by a specified number of persons at specified times.
 
 <details><summary>Amendment history</summary>
 
-- Section 136B was inserted, as from 1 March 1999, by regulation [3](../1998/449-traffic-amendment-regulations-no-3-1998.md#DLM270709) Traffic Amendment regulations (No 3) 1998 (SR 1998/449).
+- Regulation 136B: inserted, on 1 March 1999, by [regulation 3](../1998/449-traffic-amendment-regulations-no-3-1998.md#DLM270709) of the Traffic Amendment Regulations (No 3) 1998 (SR 1998/449).
 
 </details>
 
@@ -3733,19 +3166,17 @@ The following offences are stationary vehicle offences for the purposes of the d
 
 (1) *\[Revoked\]*
 
-(2) Subject to subclause [(1)](#DLM52452), every person who commits any offence specified in regulation [136](#DLM52443) is liable to—
+(2) Subject to subclause (1), every person who commits any offence specified in [regulation 136](#DLM52443) is liable to—
 
 - (a) a fine not exceeding $1,000; and
-- (b) if, in the opinion of the court, the offence relates to road safety, disqualification under section [80](../../../act/public/1998/110-land-transport-act-1998.md#DLM434886) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+- (b) if, in the opinion of the court, the offence relates to road safety, disqualification under [section 80](../../../act/public/1998/110-land-transport-act-1998.md#DLM434886) of the Land Transport Act 1998.
 
-SR 1956/217, reg 132; SR 1970/272, reg 6
+SR 1956/217 r 132; SR 1970/272 r 6
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was revoked, as from 27 February 2005, by regulation [5(e)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
-- Subclause (2) was substituted, as from 1 December 1985, by regulation 4 Traffic Regulations 1976, Amendment No 14 (SR 1985/289).
-- The previous subclause (2) was amended by regulation 5 Traffic Regulations 1976, Amendment No 20 (SR 1989/312) by substituting the expression “section 30(1)” for the expression “section 30(4)”.
-- Subclause (2) was further substituted, as from 25 January 2001, by regulation [12](../2000/284-traffic-amendment-regulations-2000.md#DLM18248) Traffic Amendment Regulations 2000 (SR 2000/284).
+- Regulation 137(1): revoked, on 27 February 2005, by [regulation 5(e)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Regulation 137(2): replaced, on 25 January 2001, by [regulation 12](../2000/284-traffic-amendment-regulations-2000.md#DLM18248) of the Traffic Amendment Regulations 2000 (SR 2000/284).
 
 </details>
 
@@ -3755,9 +3186,7 @@ SR 1956/217, reg 132; SR 1970/272, reg 6
 
 <details><summary>Amendment history</summary>
 
-- The original regulation 137A was inserted by regulation 20 Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
-- Regulation 137A was substituted, as from 1 August 1988, by regulation 4 Traffic Regulations 1976, Amendment No 16 (SR 1988/171).
-- Regulation 137A was revoked, as from 1 September 1998, by regulation [7](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256715) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
+- Regulation 137A: revoked, on 1 September 1998, by [regulation 7](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256715) of the Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
 
 </details>
 
@@ -3767,39 +3196,24 @@ SR 1956/217, reg 132; SR 1970/272, reg 6
 
 #### 138 Revocations, savings, and amendments
 
-(1) The regulations, notices, and warrants specified in Schedule [5](#DLM52613) to these regulations are hereby revoked.
+(1) The regulations, notices, and warrants specified in [Schedule 5](#DLM52613) are hereby revoked.
 
-(2) Without limiting any provision of the Acts Interpretation Act 1924,—
+(2) Without limiting any provision of the Interpretation Act 1999,—
 
-- (a) Every limited speed zone, every other speed-restriction area, and every pedestrian crossing duly established at the commencement of these regulations under the Traffic Regulations 1956 or continuing in force under those regulations, and every road marking or traffic sign duly made or erected under the Traffic Regulations 1956 or under any warrant or notice specified in Schedule [5](#DLM52613) to these regulations and continuing in force at the commencement of these regulations shall, until it is revoked or replaced under these regulations, continue in force and have effect as if it had been established or made or erected under these regulations, notwithstanding any variation between the form thereof prescribed by the Traffic Regulations 1956 or, as the case may be, that warrant or notice and the form prescribed by these regulations:
-- (b) The revocation of any regulations, warrant, or notice specified in Schedule [5](#DLM52613) to these regulations shall not affect any document made or any thing whatsoever done under the revoked regulations or warrant or notice, and every such document or thing, so far as it is subsisting or in force at the commencement of these regulations and could have been made or done under these regulations shall continue in force and have effect as if it had been made or done under the corresponding provision of these regulations, and as if that provision had been in force when the document was made or the thing was done.
+- (a) every limited speed zone, every other speed-restriction area, and every pedestrian crossing duly established at the commencement of these regulations under the Traffic Regulations 1956 or continuing in force under those regulations, and every road marking or traffic sign duly made or erected under the Traffic Regulations 1956 or under any warrant or notice specified in [Schedule 5](#DLM52613) and continuing in force at the commencement of these regulations shall, until it is revoked or replaced under these regulations, continue in force and have effect as if it had been established or made or erected under these regulations, notwithstanding any variation between the form thereof prescribed by the Traffic Regulations 1956 or, as the case may be, that warrant or notice and the form prescribed by these regulations:
+- (b) the revocation of any regulations, warrant, or notice specified in [Schedule 5](#DLM52613) shall not affect any document made or any thing whatsoever done under the revoked regulations or warrant or notice, and every such document or thing, so far as it is subsisting or in force at the commencement of these regulations and could have been made or done under these regulations shall continue in force and have effect as if it had been made or done under the corresponding provision of these regulations, and as if that provision had been in force when the document was made or the thing was done.
 
 (3) *\[Revoked\]*
 
 (4) *\[Revoked\]*
 
-(5) Schedule [2](../1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21361) to the [Transport (Vehicular Traffic Road Closure) Regulations 1965](../1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (footnote: SR 1965/63<br>- Amendment No 1: SR 1970/275<br>- Amendment No 2: SR 1974/75<br>- Amendment No 3: SR 1975/280) is hereby amended by omitting the item relating to the Traffic Regulations 1956, and substituting the following item:
-
-> | The Traffic Regulations 1976 | 4 | Keeping to left of road |
-> | --- | --- | --- |
-> |  | 5 | Driving in lanes |
-> |  | 6 | Route of driving at intersections marked in lanes |
-> |  | 7 | Changing direction |
-> |  | 8 | Overtaking |
-> |  | 9(1) | Stopping at stop signs, and giving way at give-way signs |
-> |  | 10 | Approaching and entering intersections |
-> |  | 11 | Stopping at and entering railway crossings |
-> |  | 21(1) | General speed limits |
-> |  | 21(3) | 70 kilometres an hour speed limit |
-> |  | 21(4) | Limited speed zones |
-> |  | 22 | Stopping and following distances |
-> |  | 85 | Warrants of fitness. |
-
-(6) Regulation 3(b) of the Transport (Vehicular Traffic Road Closure) Regulations 1965, Amendment No 3 (footnote: SR 1975/280) is hereby consequentially revoked.
+(5), (6) *Amendment(s) incorporated in the regulations.*
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3) and (4) were revoked, as from 1 June 1984, by regulation 57 Transport Licensing Regulations 1984 (SR 1984/119).
+- Regulation 138(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Regulation 138(3): revoked, on 1 June 1984, by regulation 57 of the Transport Licensing Regulations 1984 (SR 1984/119).
+- Regulation 138(4): revoked, on 1 June 1984, by regulation 57 of the Transport Licensing Regulations 1984 (SR 1984/119).
 
 </details>
 
@@ -3807,76 +3221,64 @@ SR 1956/217, reg 132; SR 1970/272, reg 6
 
 ## Schedule 1 Maximum noise output of new vehicles
 
-reg [29(2)](#DLM51042)
+[r 29(2)](#DLM51042)
 
 <details><summary>Amendment history</summary>
 
-- The original Schedule 1 was substituted, as from 20 March 1980, by regulation 23 Traffic Regulations 1976, Amendment No 4 (SR 1980/31).
-- Schedule 1 was further substituted, as from 1 May 1985, by regulation 9 Traffic Regulations 1976, Amendment No 12 (SR 1985/70).
+- Schedule 1: replaced, on 1 May 1985, by regulation 9 of the Traffic Regulations 1976, Amendment No 12 (SR 1985/70).
 
 </details>
 
-<a id="DLM52469"></a>
+- (1) In this schedule—
+  - (a) the term **gross vehicle weight**, in relation to a motor vehicle, means the weight specified as the gross vehicle weight of the vehicle by the manufacturer thereof:
+  - (b) the term **power output**, in relation to an engine, means the net power produced by the engine, measured in accordance with International Standard ISO 1585.
+- (2) When measured in accordance with test methods laid down in British Standard 3425 or in ISO Recommendation 362, the maximum permitted noise level shall be—
 
-#### 1
-
-In this schedule—
-
-- (a) The term **gross vehicle weight**, in relation to a motor vehicle, means the weight specified as the gross vehicle weight of the vehicle by the manufacturer thereof:
-- (b) The term **power output**, in relation to an engine, means the net power produced by the engine, measured in accordance with International Standard ISO 1585.
-
-<a id="DLM52472"></a>
-
-#### 2
-
-When measured in accordance with test methods laid down in British Standard 3425 or in ISO Recommendation 362, the maximum permitted noise level shall be—
-
-|  |  |
-| --- | --- |
-| Vehicle Type | Noise level dBA |
-| Moped \_\_\_\_ | 77 |
-| Motor cycle having an engine capacity of 125 cm<sup>3</sup> or less \_\_\_\_ | 82 |
-| Motor cycle having an engine capacity of more than 125cm<sup>3</sup> \_\_\_\_ | 86 |
-| Motor vehicle (being a motorcar, van, or light truck) having a gross vehicle weight of 3500 kg or less \_\_\_\_ | 81 |
-| Motor vehicle having a gross vehicle weight of more than 3500 kg and having an engine with a power output of 150 kW or less \_\_\_\_ | 86 |
-| Motor vehicle having a gross vehicle weight of more than 3500 kg and having an engine with a power output of more than 150 kW \_\_\_\_ | 88 |
+  |  |  |
+  | --- | --- |
+  | **Vehicle type** | **Noise level dBA** |
+  | Moped | 77 |
+  | Motorcycle having an engine capacity of 125 cm<sup>3</sup> or less | 82 |
+  | Motorcycle having an engine capacity of more than 125 cm<sup>3</sup> | 86 |
+  | Motor vehicle (being a motor car, van, or light truck) having a gross vehicle weight of 3 500 kg or less | 81 |
+  | Motor vehicle having a gross vehicle weight of more than 3 500 kg and having an engine with a power output of 150 kW or less | 86 |
+  | Motor vehicle having a gross vehicle weight of more than 3 500 kg and having an engine with a power output of more than 150 kW | 88 |
 
 <a id="DLM52474"></a>
 
 ## Schedule 1A Fees
 
-Regs [49A](#DLM51199), [84](#DLM51667), [90G](#DLM51743), [90K](#DLM51765)
+[rr 49A](#DLM51199), [84](#DLM51667), [90G](#DLM51743), [90K](#DLM51765)
 
 <details><summary>Amendment history</summary>
 
-- The original Schedule 1A was inserted by regulation 6 Traffic Regulations 1976, Amendment No 20 (SR 1989/312), and substituted by regulation 4 Traffic Regulations 1976, Amendment No 22 (SR 1990/383).
-- The original Schedule 1A was amended by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the expression “regulation 84(3)”, “regulation 84(4)”, and “regulation 84(6)” for the expressions “regulation 84(4)”, “regulation 84(4A)”, and “regulation 84(5A)” respectively.
-- The original Schedule 1A was further amended by regulation 5 Traffic Regulations 1976, Amendment No 25 (SR 1993/295), by revoking items 1,2 and 3, by omitting the words “certificate of fitness, or permit” from item 4(b), by inserting in item 5 the words “, and fee for the issue of approval to issue certificates of fitness,”, and by inserting item 5A.
-- Schedule 1A was substituted, as from 1 September 1998, by regulation [8](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256716) Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
-- Schedule 1A was amended, as from 1 March 1999, by revoking items 3 to 6 pursuant to regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
+- Schedule 1A: replaced, on 1 September 1998, by [regulation 8](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256716) of the Traffic Amendment Regulations (No 2) 1998 (SR 1998/222).
 
 </details>
 
-|  | *Matter in Respect of Which Fee Payable* | *Fee (inclusive of goods and services tax)* |
+| **Matter in respect of which fee payable** |  | **Fee (inclusive of goods and services tax)**<br>**($)** |
 | --- | --- | --- |
-|  |  | $ |
-| 1. | Fee payable under regulation [49A](#DLM51199) to Agency for— |  |
-|  | (a) Application for a specific approval | 22.50 |
-|  | (b) The issue of a specific approval | 9.00 |
-| 2. | Fee payable under regulation [49A](#DLM51199) to road controlling authority for specific approval | 33.75 |
-| 3. | *Revoked* |  |
-| 4. | *Revoked* |  |
-| 5. | *Revoked* |  |
-| 6. | *Revoked* |  |
-| 7. | Fee for issue of approval as authorised agency under regulation [90G](#DLM51743)— |  |
-|  | (a) Application fee | 74.50 |
-|  | (b) Annual fee for inspection of authorised agency under regulation [90G(8)](#DLM51743) | 74.50 |
-|  | (c) Application fee for approval of agency under regulation [90G(9)](#DLM51743) | 110.00 |
-| 8. | Fee for the issue of a duplicate inspection certificate under regulation [90K(4)](#DLM51765) | 5.12 |
+| 1 | Fee payable under [regulation 49A](#DLM51199) to Agency for— |  |
+|  | - (a) application for a specific approval | 22.50 |
+|  | - (b) the issue of a specific approval | 9.00 |
+| 2 | Fee payable under [regulation 49A](#DLM51199) to road controlling authority for specific approval | 33.75 |
+| 3 | *\[Revoked\]* |  |
+| 4 | *\[Revoked\]* |  |
+| 5 | *\[Revoked\]* |  |
+| 6 | *\[Revoked\]* |  |
+| 7 | Fee for issue of approval as authorised agency under [regulation 90G](#DLM51743)— |  |
+|  | - (a) application fee | 74.50 |
+|  | - (b) annual fee for inspection of authorised agency under [regulation 90G(8)](#DLM51743) | 74.50 |
+|  | - (c) application fee for approval of agency under [regulation 90G(9)](#DLM51743) | 110.00 |
+| 8 | Fee for the issue of a duplicate inspection certificate under [regulation 90K(4)](#DLM51765) | 5.12 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A item 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1A item 3: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
+- Schedule 1A item 4: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
+- Schedule 1A item 5: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
+- Schedule 1A item 6: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
 
 </details>
 
@@ -3884,23 +3286,23 @@ Regs [49A](#DLM51199), [84](#DLM51667), [90G](#DLM51743), [90K](#DLM51765)
 
 ## Schedule 2 Warrant of fitness
 
-Reg [85(2)](#DLM51697)
+[r 85(2)](#DLM51697)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was revoked by regulation 8(2) Traffic Regulations 1976, Amendment No 10 (SR 1984/31)
+- Schedule 2: revoked, on 13 March 1984, by regulation 8(2) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
 
 </details>
 
 <a id="DLM52483"></a>
 
-## Schedule 2A Installation certificate
+## Schedule 2A
 
-Regs [90H(6)](#DLM51751), [90L(3)](#DLM51770)
+[rr 90H(6)](#DLM51751), [90L(3)](#DLM51770)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A was inserted, as from 1 March 1982, by regulation 5 Traffic Regulations 1976, Amendment No 7 (SR 1981/311), and revoked, as from 1 August 1987, by regulation 21(1) Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
+- Schedule 2A: revoked, on 1 August 1987, by regulation 21(1) of the Traffic Regulations 1976, Amendment No 15 (SR 1987/213).
 
 </details>
 
@@ -3910,7 +3312,7 @@ Regs [90H(6)](#DLM51751), [90L(3)](#DLM51770)
 
 <details><summary>Amendment history</summary>
 
-- Schedules 3 and 4 were revoked, as from 27 February 2005, by regulation [5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Schedule 3: revoked, on 27 February 2005, by [regulation 5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3920,35 +3322,11 @@ Regs [90H(6)](#DLM51751), [90L(3)](#DLM51770)
 
 ## Schedule 4 Description of traffic signs
 
-Reg [129(1)](#DLM52413)
+[r 129(1)](#DLM52413)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 was substituted by regulation 6 Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
-- Schedule 4 was amended, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister” in the three places where it occurred.
-- Clauses 3A and 3B were inserted by regulation 7 Traffic Regulations 1976, Amendment No 21 (SR 1990/159).
-- Part 1 was substituted by regulation 6 Traffic Regulations 1976, Amendment No 17 (SR 1988/187).
-- Part 1 T3 was amended, as from 16 April 1998, by regulation [15(a)](../1998/45-traffic-amendment-regulations-1998.md#DLM245724) Traffic Amendment Regulations 1998 (SR 1998/45) by adding item (g).
-- Part 2 was amended, as from 1 September 1997, by regulation [10(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by inserting para (d) to the item relating to sign P15.
-- Part 2, P40 and supplementary signs (a) and (b) were substituted, as from 20 January 1995, by regulation 14(a) Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 2 was amended, as from 1 January 1997, by regulation 13(1) Traffic Regulations 1976, Amendment No 29 (SR 1996/338) by substituting the item relating to sign P39.
-- Part 2 was amended, as from 1 January 1997, by regulation 13(2) Traffic Regulations 1976, Amendment No 29 (SR 1996/338) by omitting from the item relating to sign P40 all the words relating to sign (a).
-- Part 2 was amended, as from 1 January 1997, by regulation 13(3) Traffic Regulations 1976, Amendment No 29 (SR 1996/338) by inserting details relating to Signs P41, P42, P43, P44 and P45.
-- Part 2 was further amended, as from 1 September 1997, by regulation [10(1)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by inserting the item relating to sign P15(d).
-- Part 2 P1 was amended, as from 16 April 1998, by regulation [15(b)](../1998/45-traffic-amendment-regulations-1998.md#DLM245724) and [(c)](../1998/45-traffic-amendment-regulations-1998.md#DLM245724) Traffic Amendment Regulations 1998 (SR 1998/45) by adding Supplementary Signs below the “traffic signals” sign, and signs P46 and P47 were inserted.
-- Part 3 was amended, as from 1 January 1997, by regulation 13(4) Traffic Regulations 1976, Amendment No 29 (SR 1996/338) by substituting the words “(meaning set out in regulations 9(2) and 11(1A))” for the words “(meaning set out in regulation 9(2))”.
-- Part 4, items R11A, R13A and R18A were inserted, as from 20 January 1995, by regulation 14(b) Traffic Regulations 1976, Amendment No 27 (SR 1994/312).
-- Part 4 was amended, as from 4 April 1996, by regulation 5(1) Traffic Regulations 1976, Amendment No 28 (SR 1996/43) by omitting from item R22(a) the words “A small white (r) panel bearing the letters **Km/h**, in black, 70/12, below the speed limit is optional.”.
-- Part 4 was further amended, as from 1 September 1997, by regulation [10(2)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by substituting the item relating to sign R16.
-- Part 4 was further amended, as from 1 September 1997, by regulation [10(4)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by substituting the items relating to signs R27 and 31.
-- Part 4 R33 and R34 were inserted, as from 16 April 1998, by regulation [15(d)](../1998/45-traffic-amendment-regulations-1998.md#DLM245724) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 4 was further amended, as from 1 September 1999, by regulation [10(3)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by revoking the item relating to sign R20.
-- Part 6 was amended, as from 1 September 1997, by regulation [10(5)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by substituting the item relating to sign I1.
-- Part 6 signs 18-20 were inserted, as from 16 April 1998, by regulation [15(e)](../1998/45-traffic-amendment-regulations-1998.md#DLM245724) Traffic Amendment Regulations 1998 (SR 1998/45).
-- Part 7 was amended, as from 20 January 1995, by regulation 14(c) Traffic Regulations 1976, Amendment No 27 (SR 1994/312) by inserting the item Pk 7A.
-- Part 7 was amended, as from 4 April 1996, by regulation 5(2) Traffic Regulations 1976, Amendment No 28 (SR 1996/43) by inserting item Pk 12.
-- Part 7 was amended, as from 1 September 1997, by regulation [10(6)](../1997/143-traffic-amendment-regulations-1997.md#DLM236609) Traffic Amendment Regulations 1997 (SR 1997/143) by substituting the item relating to signs Pk 3(a), 7 and 10; by amending the item relating to sign Pk 4 by inserting the words “Additional words may be placed on a supplementary panel to provide information, such as contact telephone numbers, on retrieving towed away vehicles.”; by amending the item relating to sign Pk 9 by omitting the expression “5”; and by amending the item relating to sign Pk 11 by inserting the words “or a symbol of a bus,” and inserting the words “Additional words to assist motorists to comply, such as specifications of the hours of operation, or terms such as **Tour buses only** may be placed on a supplementary panel below the sign, in letters at least x 25.”.
-- Schedules 3 and 4 were revoked, as from 27 February 2005, by regulation [5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Schedule 4: revoked, on 27 February 2005, by [regulation 5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
@@ -3956,83 +3334,191 @@ Reg [129(1)](#DLM52413)
 
 ## Schedule 5 Regulations and notices revoked
 
-Reg [138(1)](#DLM52461)
+[r 138(1)](#DLM52461)
 
-**Regulations Revoked**
+<a id="DLM4177765"></a>
 
-| Title | Serial No. |
-| --- | --- |
-| The Traffic Regulations 1956 (Reprinted with Amendments Nos. 1 to 16, S.R. 1968/32) \_\_\_\_ | 1956/217 |
-| The Traffic Regulations 1956, Amendment No. 1 \_\_\_\_ | 1957/252 |
-| The Traffic Regulations 1956, Amendment No. 2 \_\_\_\_ | 1958/115 |
-| The Traffic Regulations 1956, Amendment No. 3 \_\_\_\_ | 1959/44 |
-| The Traffic Regulations 1956, Amendment No. 4 \_\_\_\_ | 1960/27 |
-| The Traffic Regulations 1956, Amendment No. 5 \_\_\_\_ | 1960/135 |
-| The Traffic Regulations 1956, Amendment No. 7 \_\_\_\_ | 1962/86 |
-| The Traffic Regulations 1956, Amendment No. 8 \_\_\_\_ | 1963/67 |
-| The Traffic Regulations 1956, Amendment No. 9 \_\_\_\_ | 1963/224 |
-| The Traffic Regulations 1956, Amendment No. 10 \_\_\_\_ | 1964/85 |
-| The Traffic Regulations 1956, Amendment No. 11 \_\_\_\_ | 1964/119 |
-| The Traffic Regulations 1956, Amendment No. 12 \_\_\_\_ | 1964/208 |
-| The Traffic Regulations 1956, Amendment No. 15 \_\_\_\_ | 1967/28 |
-| The Traffic Regulations 1956, Amendment No. 17 \_\_\_\_ | 1969/54 |
-| The Traffic Regulations 1956, Amendment No. 18 \_\_\_\_ | 1969/115 |
-| The Traffic Regulations 1956, Amendment No. 19 \_\_\_\_ | 1970/157 |
-| The Traffic Regulations 1956, Amendment No. 20 \_\_\_\_ | 1970/272 |
-| The Traffic Regulations 1956, Amendment No. 21 \_\_\_\_ | 1971/117 |
-| The Traffic Regulations 1956, Amendment No. 22 \_\_\_\_ | 1972/83 |
-| The Traffic Regulations 1956, Amendment No. 23 \_\_\_\_ | 1972/252 |
-| The Traffic Regulations 1956, Amendment No. 24 \_\_\_\_ | 1973/95 |
-| The Traffic Regulations 1956, Amendment No. 26 \_\_\_\_ | 1973/316 |
-| The Traffic Regulations 1956, Amendment No. 28 \_\_\_\_ | 1974/273 |
-| The Traffic Regulations 1956, Amendment No. 29 \_\_\_\_ | 1974/323 |
-| The Traffic Regulations 1956, Amendment No. 30 \_\_\_\_ | 1975/195 |
-| The Traffic Regulations 1956, Amendment No. 31 \_\_\_\_ | 1976/153 |
+### Regulations revoked
 
-**Notices and Warrants Revoked**
+<a id="DLM4177766"></a>
 
-| Notice or Warrant | *Gazette* Reference or Serial Number |
-| --- | --- |
-| Notice dated 29 February 1928 Approving Symbol for Traffic Signs of Class C | *Gazette*, 1 March 1928, p. 613 |
-| Warrant dated 29 March 1945 Approving Provision of Additional Indication of Prescence and Position of Authorised Pedestrian Crossing | *Gazette*, 12 April 1945, p. 389 |
-| Warrant dated 14 July 1952 approving Provision of Additional Indications of the Prescence and Positon of Pedestrian Crossings | *Gazette*, 24 July 1952, p. 1249 |
-| Notice dated 24 December 1957 Prescribing Form of Combined “No Stopping” and “Parking” Sign | *Gazette*, 16 January 1958, p. 49 |
-| Warrant dated 26 April 1962 Prescribing Form of Combined “Bus Stop” and “Parking” Sign | *Gazette*, 3 May 1962, p. 694 |
-| Notice dated 20 June 1963 Approving Indication of School patrol Crossing | *Gazette*, 27 June 1963, p. 883 |
-| Notice dated 6 April 1966 Prescribing Form of “No Right Turn” Sign | *Gazette*, 26 May 1966, p. 847 |
-| The Traffic Signs Notice 1966 \_\_\_\_ | 1966/105 |
-| The Traffic Signs Notice 1966, Amendment No 1 \_\_\_\_ | 1970/82 |
+#### Traffic Regulations 1956 (SR 1956/217) (Reprinted with Amendments Nos 1 to 16, SR 1968/32)
+
+<a id="DLM4177767"></a>
+
+#### Traffic Regulations 1956, Amendment No 1 (SR 1957/252)
+
+<a id="DLM4177768"></a>
+
+#### Traffic Regulations 1956, Amendment No 2 (SR 1958/115)
+
+<a id="DLM4177769"></a>
+
+#### Traffic Regulations 1956, Amendment No 3 (SR 1959/44)
+
+<a id="DLM4177770"></a>
+
+#### Traffic Regulations 1956, Amendment No 4 (SR 1960/27)
+
+<a id="DLM4177771"></a>
+
+#### Traffic Regulations 1956, Amendment No 5 (SR 1960/135)
+
+<a id="DLM4177772"></a>
+
+#### Traffic Regulations 1956, Amendment No 7 (SR 1962/86)
+
+<a id="DLM4177773"></a>
+
+#### Traffic Regulations 1956, Amendment No 8 (SR 1963/67)
+
+<a id="DLM4177774"></a>
+
+#### Traffic Regulations 1956, Amendment No 9 (SR 1963/224)
+
+<a id="DLM4177775"></a>
+
+#### Traffic Regulations 1956, Amendment No 10 (SR 1964/85)
+
+<a id="DLM4177776"></a>
+
+#### Traffic Regulations 1956, Amendment No 11 (SR 1964/119)
+
+<a id="DLM4177777"></a>
+
+#### Traffic Regulations 1956, Amendment No 12 (SR 1964/208)
+
+<a id="DLM4177778"></a>
+
+#### Traffic Regulations 1956, Amendment No 15 (SR 1967/28)
+
+<a id="DLM4177779"></a>
+
+#### Traffic Regulations 1956, Amendment No 17 (SR 1969/54)
+
+<a id="DLM4177780"></a>
+
+#### Traffic Regulations 1956, Amendment No 18 (SR 1969/115)
+
+<a id="DLM4177781"></a>
+
+#### Traffic Regulations 1956, Amendment No 19 (SR 1970/157)
+
+<a id="DLM4177782"></a>
+
+#### Traffic Regulations 1956, Amendment No 20 (SR 1970/272)
+
+<a id="DLM4177783"></a>
+
+#### Traffic Regulations 1956, Amendment No 21 (SR 1971/117)
+
+<a id="DLM4177784"></a>
+
+#### Traffic Regulations 1956, Amendment No 22 (SR 1972/83)
+
+<a id="DLM4177785"></a>
+
+#### Traffic Regulations 1956, Amendment No 23 (SR 1972/252)
+
+<a id="DLM4177786"></a>
+
+#### Traffic Regulations 1956, Amendment No 24 (SR 1973/95)
+
+<a id="DLM4177787"></a>
+
+#### Traffic Regulations 1956, Amendment No 26 (SR 1973/316)
+
+<a id="DLM4177788"></a>
+
+#### Traffic Regulations 1956, Amendment No 28 (SR 1974/273)
+
+<a id="DLM4177789"></a>
+
+#### Traffic Regulations 1956, Amendment No 29 (SR 1974/323)
+
+<a id="DLM4177790"></a>
+
+#### Traffic Regulations 1956, Amendment No 30 (SR 1975/195)
+
+<a id="DLM4177791"></a>
+
+#### Traffic Regulations 1956, Amendment No 31 (SR 1976/153)
+
+<a id="DLM4177792"></a>
+
+### Notices and warrants revoked
+
+<a id="DLM4177793"></a>
+
+#### Notice dated 29 February 1928 Approving Symbols for Traffic Signs of Class C (*Gazette*, 1 March 1928, p 613)
+
+<a id="DLM4177794"></a>
+
+#### Warrant dated 29 March 1945 Approving Provision of Additional Indication of Presence and Position of Authorised Pedestrian Crossings (*Gazette*, 12 April 1945, p 389)
+
+<a id="DLM4177795"></a>
+
+#### Warrant dated 14 July 1952 approving Provision of Additional Indications of the Presence and Position of Pedestrian Crossings (*Gazette*, 24 July 1952, p 1249)
+
+<a id="DLM4177796"></a>
+
+#### Notice dated 24 December 1957 Prescribing Form of Combined “No Stopping” and “Parking” Sign (*Gazette*, 16 January 1958, p 49)
+
+<a id="DLM4177797"></a>
+
+#### Warrant dated 26 April 1962 Prescribing Form of Combined “Bus Stop” and “Parking” Sign (*Gazette*, 3 May 1962, p 694)
+
+<a id="DLM4177798"></a>
+
+#### Notice dated 20 June 1963 Approving Indication of School-patrol Crossing (*Gazette*, 27 June 1963, p 883)
+
+<a id="DLM4177799"></a>
+
+#### Notice dated 6 April 1966 Prescribing Form of “No Right Turn” Sign (*Gazette*, 26 May 1966, p 847)
+
+<a id="DLM4177800"></a>
+
+#### Traffic Signs Notice 1966 (SR 1966/105)
+
+<a id="DLM4177801"></a>
+
+#### Traffic Signs Notice 1966, Amendment No 1 (SR 1970/82)
 
 <a id="DLM52616"></a>
 
 ## Schedule 6 School crossing point
 
-cls [96A](#DLM52065), [96B](#DLM52068)
+[rr 96A](#DLM52065), [96B](#DLM52068)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 was inserted, as from 25 January 2001, by regulation [13](../2000/284-traffic-amendment-regulations-2000.md#DLM18249) Traffic Amendment Regulations 2000 (SR 2000/284).
-- Schedules 6 was revoked, as from 27 February 2005, by regulation [5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
+- Schedule 6: revoked, on 27 February 2005, by [regulation 5(f)](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305375) of the Traffic Amendment Regulations (No 3) 2004 (SR 2004/444).
 
 </details>
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+P G Millen<br>Clerk of the Executive Council.
 
-Date of notification in Gazette: 12 August 1976.
+Issued under the authority of the Legislation Act 2012.
 
-**Notes**
+Date of notification in *Gazette*: 12 August 1976.
+
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Traffic Regulations 1976. It incorporates all the amendments to the regulations as at 1 April 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Traffic Regulations 1976 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 About this eprint
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 3 Editorial and format changes
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Traffic Amendment Regulations 2010](../2010/42-traffic-amendment-regulations-2010.md#DLM2758211) (SR 2010/42)
 
@@ -4041,3 +3527,85 @@ Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-pol
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 [Traffic Amendment Regulations 2008](../2008/133-traffic-amendment-regulations-2008.md#DLM1341000) (SR 2008/133)
+
+[Traffic Amendment Regulations 2007](../2007/8-traffic-amendment-regulations-2007.md#DLM425826) (SR 2007/8)
+
+[Traffic Amendment Regulations 2006](../2006/35-traffic-amendment-regulations-2006.md#DLM368790) (SR 2006/35)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+Railways Act 2005 (2005 No 37): [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101)
+
+Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
+
+[Traffic Amendment Regulations (No 3) 2004](../2004/444-traffic-amendment-regulations-no-3-2004.md#DLM305366) (SR 2004/444)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+[Traffic Amendment Regulations 2002](../2002/142-traffic-amendment-regulations-2002.md#DLM128505) (SR 2002/142)
+
+Land Transport (Offences and Penalties) Amendment Regulations 2002 (SR 2002/44): [regulations 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md), [6(e)](../2002/44-land-transport-offences-and-penalties-amendment-regulations-2002.md#DLM113150)
+
+[Traffic Amendment Regulations 2000](../2000/284-traffic-amendment-regulations-2000.md#DLM18220) (SR 2000/284)
+
+[Traffic Amendment Regulations (No 4) 1999](../1999/315-traffic-amendment-regulations-no-4-1999.md#DLM295055) (SR 1999/315)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+[Traffic Amendment Regulations (No 3) 1999](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290112) (SR 1999/239)
+
+[Traffic Amendment Regulations (No 2) 1999](../1999/83-traffic-amendment-regulations-no-2-1999.md#DLM278631) (SR 1999/83)
+
+[Traffic Amendment Regulations 1999](../1999/29-traffic-amendment-regulations-1999.md#DLM275448) (SR 1999/29)
+
+Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27): [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md)
+
+[Traffic Amendment Regulations (No 3) 1998](../1998/449-traffic-amendment-regulations-no-3-1998.md#DLM270702) (SR 1998/449)
+
+[Traffic Amendment Regulations (No 2) 1998](../1998/222-traffic-amendment-regulations-no-2-1998.md#DLM256700) (SR 1998/222)
+
+[Traffic Amendment Regulations 1998](../1998/45-traffic-amendment-regulations-1998.md#DLM245498) (SR 1998/45)
+
+[Traffic Amendment Regulations (No 2) 1997](../1997/341-traffic-amendment-regulations-no-2-1997.md#DLM243348) (SR 1997/341)
+
+[Traffic Amendment Regulations 1997](../1997/143-traffic-amendment-regulations-1997.md#DLM235885) (SR 1997/143)
+
+Traffic Regulations 1976, Amendment No 29 (SR 1996/338)
+
+Traffic Regulations 1976, Amendment No 28 (SR 1996/43)
+
+Traffic Regulations 1976, Amendment No 27 (SR 1994/312)
+
+Traffic Regulations 1976, Amendment No 25 (SR 1993/295)
+
+Land Transport Act 1993 (1993 No 88): section 35(3)
+
+Traffic Regulations 1976, Amendment No 23 (SR 1992/184)
+
+Traffic Regulations 1976, Amendment No 22 (SR 1990/333)
+
+Education Act 1989 (1989 No 80): [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+Traffic Regulations 1976, Amendment No 20 (SR 1989/312)
+
+Traffic Regulations 1976, Amendment No 17 (SR 1988/187)
+
+Traffic Regulations 1976, Amendment No 15 (SR 1987/213)
+
+Traffic Regulations 1976, Amendment No 12 (SR 1985/70)
+
+Traffic Regulations 1976, Amendment No 11 (SR 1984/169)
+
+Traffic Licensing Regulations 1984 (SR 1984/119): regulation 57
+
+Traffic Regulations 1976, Amendment No 10 (SR 1984/31)
+
+Traffic Regulations 1976, Amendment No 9 (SR 1983/282)
+
+Traffic Regulations 1976, Amendment No 7 (SR 1981/311)
+
+Traffic Regulations 1976, Amendment No 4 (SR 1980/31)
+
+Forest and Rural Fires Act 1977 (1977 No 52): [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
