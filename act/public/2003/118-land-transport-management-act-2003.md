@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 12 November 2003
 
@@ -269,9 +269,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 - (a) means a road as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989; and
 - (b) despite the terms of that definition, in [subpart 2](#DLM227548) of Part 2, includes a motorway as defined in that section; and
-- (c) includes toll booths and other toll-related infrastructure on a road
-
-**road** includes a motorway
+- (c) includes toll booths and other toll-related infrastructure on a road; and
+- (d) includes a motorway
 
 **road controlling authority**,—
 
@@ -365,8 +364,10 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **regional transport committee**: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **registered owner**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **registered service**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) **road** first definition paragraph (a): amended, on 1 August 2008, by [section 6(8)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) **road** second definition: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **road** paragraph (a): amended, on 1 August 2008, by [section 6(8)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) **road** paragraph (c): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) **road** paragraph (d): added, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) **road** second definition: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 5(1) **road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **safety administration**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **safety administration programme**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -5235,7 +5236,7 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5275,6 +5276,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
