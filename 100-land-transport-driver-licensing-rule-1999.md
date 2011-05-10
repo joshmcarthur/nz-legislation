@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -143,7 +143,11 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (vii) a vehicle that the Agency has declared is not a motor vehicle under [section 168A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998; or
   - (viii) a mobility device
 
-**motorcycle** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and includes any vehicle with motorcycle controls declared by the Agency to be a motorcycle; but does not include a moped
+**motorcycle**—
+
+- (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
+- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+- (c) does not include a moped
 
 **national register of driver licences** means the register maintained by the Authority under [section 199](../../../act/public/1998/110-land-transport-act-1998.md#DLM435603) of the Act
 
@@ -271,7 +275,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Clause 2(1) **motorcycle**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 2(1) **motorcycle**: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 2(1) **occupational therapist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **older driver test**: revoked, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 2(1) **on-road safety test**: inserted, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
@@ -474,12 +478,13 @@ A person who applies to obtain, renew, or replace a driver licence, an endorseme
 
 #### 11 Application must be lodged with licensing agent
 
-(1) An application to obtain, renew, or replace a driver licence, an endorsement, or a driver identification card must be lodged with a licensing agent.
+(1) An application to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card must be lodged with a licensing agent.
 
 (2) Despite subclause (1), an application under [clause 86(2)](#DLM281961) must be made to the Agency.
 
 <details><summary>Amendment history</summary>
 
+- Clause 11(1): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 11(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -509,7 +514,13 @@ When applying to obtain or renew a driver licence or an endorsement, a person mu
 
 #### 14 Fees
 
-When applying to obtain, renew, or replace a driver licence, an endorsement, or a driver identification card, a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
+When applying to obtain, renew, replace, or reinstate a driver licence, an endorsement, or a driver identification card, a person must pay the appropriate fee or fees (if any) specified in or assessed in accordance with regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM281340"></a>
 
@@ -1798,7 +1809,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 <a id="DLM281902"></a>
 
-#### 67A Reinstatement of driver licence after end of disqualification
+#### 67A Reinstatement of driver licence with respect to those who have been disqualified for more than 12 months after end of disqualification
 
 (1) The Agency may, from time to time, on the application of a person who has been disqualified for more than 12 months, reinstate that person's licence.
 
@@ -1829,11 +1840,39 @@ A driver licence (other than a temporary driver licence) must have the following
 <details><summary>Amendment history</summary>
 
 - Clause 67A: inserted, on 16 January 2006, by [section 95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 67A heading: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 67A(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 67A(2)(d): substituted, on 4 December 2006, by [clause 11(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67A(2)(f)(i)(B): amended, on 4 December 2006, by [clause 11(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67A(2)(g)(ii): amended, on 4 December 2006, by [clause 11(3)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386152) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67A(5): amended, on 16 June 2008, by [clause 11](../2008/119-land-transport-driver-licensing-amendment-rule-2008.md#DLM1317917) of the Land Transport (Driver Licensing) Amendment Rule 2008 (SR 2008/119).
+
+</details>
+
+<a id="DLM3787515"></a>
+
+#### 67B Reinstatement of driver licence after end of suspension for any period (other than under section 95 of Act) or disqualification for a period of not more than 12 months
+
+(1) The Agency may reinstate the licence of a person who—
+
+- (a) has been, but is no longer, subject to—
+  - (i) a period or periods of suspension for any period (other than under [section 95](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Act); or
+  - (ii) a period or periods of disqualification of not more than 12 months; and
+- (b) has applied to have the person’s licence reinstated.
+
+(2) A person is entitled to apply to have his or her driver licence reinstated if the person has served his or her suspension or disqualification, and there are no further subsequent periods of suspension or disqualification left to serve as at the date of application.
+
+(3) To have the licence reinstated, the person must comply with [clauses 9](#DLM281324), [10](#DLM281326), [11](#DLM281336), and [14](#DLM281339).
+
+(4) A licence that is reinstated under subclause (3) will retain the expiry date of the licence being reinstated.
+
+(5) Despite subclause (4), if a licence being reinstated has expired or will expire within the following 12 months, the person must also comply with [clause 67](#DLM281590).
+
+(6) A licence that is reinstated under subclause (5) will be issued with an expiry date as if the person had applied to renew the licence under [clause 67](#DLM281590).
+
+<details><summary>Amendment history</summary>
+
+- Clause 67B: inserted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -1999,12 +2038,13 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 #### 75 Replacement of driver licence or driver identification card if surrendered
 
-(1) The Agency must issue a replacement licence or driver identification card to a person who surrenders a driver licence under [section 30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Agency under [clause 84](#DLM281955) or [clause 85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
+(1) The Agency may, on the application of the holder of a driver licence or a driver identification card, issue a replacement licence or driver identification card to a person who surrenders a driver licence under [section 30](../../../act/public/1998/110-land-transport-act-1998.md#DLM434583) of the Act, or delivers a driver licence or driver identification card to the Agency under [clause 84](#DLM281955) or [clause 85](#DLM281956), for those classes of licence or types of endorsement held by the person (if any) that have not been revoked or surrendered.
 
 (2) A driver identification card that is replaced under this clause must be issued with an expiry date that is the same as the expiry date of the card being replaced.
 
 <details><summary>Amendment history</summary>
 
+- Clause 75(1): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 75(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -3734,7 +3774,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing) Rule 1999. The reprint incorporates all the amendments to the rule as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3774,6 +3814,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
