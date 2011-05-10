@@ -2,6 +2,7 @@
 title: "Transport (Auckland Public Passenger Services) Temporary Amendment Regulations 1968"
 work: "secondary-legislation/pco-drafted/1968/200"
 number: "SR 1968/200"
+made: "1968-10-11"
 gazetted: "1968-10-11"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "1968-10-11"
 
 # Transport (Auckland Public Passenger Services) Temporary Amendment Regulations 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/200/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1968/200-transport-auckland-public-passenger-services-temporary-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/200/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Transport Department.
+**Version as at:** 10 May 2011
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Auckland Public Passenger Services) Temporary Amendment Regulations 1968: revoked, on 10 May 2011, pursuant to [section 98](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 PURSUANT to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -45,6 +56,20 @@ Clerk of the Executive Council.
 
 These regulations are for the purpose of facilitating the transport of persons affected by any suspension of public passenger services in the Auckland Transport District or the No 2 Transport Licensing District.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 October 1968.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Transport (Auckland Public Passenger Services) Temporary Amendment Regulations 1968 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 98](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291)
