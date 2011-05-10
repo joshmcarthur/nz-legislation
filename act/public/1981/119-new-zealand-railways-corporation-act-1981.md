@@ -9,17 +9,19 @@ assent: "1981-10-23"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 23 October 1981
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the New Zealand Railways Corporation.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
 
 An Act to establish a corporation to maintain, operate, and develop the services at present carried on by the New Zealand Government Railways Department and to consolidate and amend the law relating thereto
 
@@ -49,20 +51,20 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 - (a) includes rates of remuneration; and
 - (b) includes—
-  - (i) all matters affecting the privileges, rights, and duties of service organisations or the officers of any service organisations; and
+  - (i) all matters affecting the privileges, rights, and duties of service organisations or the officers of any service organisation; and
   - (ii) all matters affecting or relating to the preferential employment, or the non-employment, of any person or class of persons; but
-- (c) notwithstanding anything in paragraphs (a) and (b) of this definition, does not include any matter relating to the compulsory membership of a service organisation by any person or any matter relating to the conferring on any person, by reason of that person's membership or non-membership of a service organisation, of—
+- (c) notwithstanding anything in paragraphs (a) and (b), does not include any matter relating to the compulsory membership of a service organisation by any person or any matter relating to the conferring on any person, by reason of that person's membership or non-membership of a service organisation, of—
   - (i) any preference on obtaining or retaining employment; or
   - (ii) any preference in relation to terms of employment or conditions of employment or fringe benefits or opportunities for training, promotion, or transfer; or
-  - (iii) any preference in relation to the formula that will be used to assess compensation for redundancy:
+  - (iii) any preference in relation to the formula that will be used to assess compensation for redundancy
 
 **Corporation** means the New Zealand Railways Corporation as constituted under [section 4](#DLM57605)
 
 **Crown transferee company** has the same meaning as in [section 2(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990
 
-**department** means the New Zealand Government Railways Department as constituted by the Government Railways Act 1949
+**Department** means the New Zealand Government Railways Department as constituted by the Government Railways Act 1949
 
-**Director** means a director of the Corporation appointed under [section 4(2)](#DLM57605)
+**director** means a director of the Corporation appointed under [section 4(2)](#DLM57605)
 
 **employee** means any person employed in the service of the Corporation, whether as a member or as an apprentice or on probation or temporarily but does not include any master, officer, or seaman who is employed pursuant to [section 17](#DLM57628)
 
@@ -86,14 +88,14 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 **prescribed** means prescribed by this Act, or by regulations or scales of charges made under this Act
 
-**public notice** means a notice published in some newspaper circulating in the locality in which the subject-matter of the notice arises or to which it relates, or posted in some conspicuous place in any goods office, on any goods shed, or on any railway station in that locality
+**public notice** means a notice published in some newspaper circulating in the locality in which the subject matter of the notice arises or to which it relates, or posted in some conspicuous place in any goods office, on any goods shed, or on any railway station in that locality
 
 **publicly notified** means notified by public notice
 
 **railway** includes—
 
 - (a) all land belonging to the Crown, or forming part of any public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or forming part of the common marine and coastal area, upon which any Corporation railway is constructed, or which is or is reputed to be held or used in connection with or for the purposes of the Corporation, and all land which is under the control of the Corporation or which is held by the Corporation or under lease, licence, or otherwise for the purposes of the Corporation; and
-- (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or movable property of every description or kind belonging to the Corporation and situate on any such land or held or used, or reputed to be held or used, in connection with or for the purposes of the Corporation:
+- (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or movable property of every description or kind belonging to the Corporation and situate on any such land or held or used, or reputed to be held or used, in connection with or for the purposes of the Corporation
 
 **railway line** means any set of rails; and includes the area within 3 metres of a line drawn midway between those rails
 
@@ -101,14 +103,18 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 **station** includes any bus terminal, officered railway station, flag station, platform, stopping place, or crossing-siding, and also includes the area within the station limits as defined by the Corporation
 
-**ticket** includes any ticket, document, medallion, or pass issued by the Corporation or its agents in connection with the use of any railway.
+**ticket** includes any ticket, document, medallion, or pass issued by the Corporation or its agents in connection with the use of any railway
 
-**transferee company** has the same meaning as in [section 2(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990
+**transferee company** has the same meaning as in [section 2(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+(2) In relation to any ballot provided for in the rules set out in [section 74B(1)](#DLM57958), **appropriate financial members of the service organisation** means the financial members of the service organisation who are bound by a determination made under the State Services Conditions of Employment Act 1977 (as applied by [Part 7](#DLM57940) of this Act) or any other Act (being a determination by which members of the service organisation are bound).
+
+1949 No 40 s 2; 1971 No 41 s 2(2)(a); 1972 No 64 s 3(a); 1973 No 65 s 2(1)(a); 1979 No 59 [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **apprentice**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Section 2(1) **authorised representative**: inserted, on 1 July 1985, by section 2(1) of the New Zealand Railways Corporation Act 1985 (1985 No 105).
+- Section 2(1) **authorised representative**: inserted, on 1 July 1985, by section 2(1) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 - Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **conditions of employment**: inserted, on 1 July 1985, by section 2(2) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 - Section 2(1) **Crown transferee company**: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
@@ -122,18 +128,10 @@ An Act to establish a corporation to maintain, operate, and develop the services
 - Section 2(1) **railway operator**: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **service organisation**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **service organisation membership clause**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 2(1) **society of workers** or **association of workers** or **organisation of workers**: repealed, on 1 July 1985, by section 2(4) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 - Section 2(1) **transferee company**: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 2(1) **Union Membership Exemption Tribunal**: repealed, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-
-</details>
-
-(2) In relation to any ballot provided for in the rules set out in [section 74B(1)](#DLM57958), **appropriate financial members of the service organisation** means the financial members of the service organisation who are bound by a determination made under the State Services Conditions of Employment Act 1977 (as applied by [Part 7](#DLM57940)) or any other Act (being a determination by which members of the service organisation are bound).
-
-1949 No 40 s 2; 1971 No 41 s 2(2)(a); 1972 No 64 s 3(a); 1973 No 65 s 2(1)(a); [1979 No 59](../1979/59-local-government-amendment-act-1979.md#DLM34653) [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): inserted, on 1 July 1985, by section 2(6) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
+- Section 2(2): added, on 1 July 1985, by section 2(6) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 
 </details>
 
@@ -198,7 +196,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 - Section 4(3): amended, on 6 August 2010, by [section 6(1)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(6): substituted, on 6 August 2010, by [section 6(2)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(7): substituted, on 6 August 2010, by [section 6(3)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- The State Services Act 1962 and the State Services Conditions of Employment Act 1977 were repealed, as from 1 April 1988, by [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 4(9): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -226,7 +224,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 
 (2) Subsequent meetings of the directors shall be held at such times and places as the directors from time to time appoint.
 
-(3) Notwithstanding subsection (2) of this section, the chairperson, or a majority of the directors, may call a meeting of the directors.
+(3) Notwithstanding subsection (2), the chairperson, or a majority of the directors, may call a meeting of the directors.
 
 (4) At all meetings of the directors, a majority in number of the directors holding office shall constitute a quorum.
 
@@ -288,7 +286,7 @@ Subject to [sections 4](#DLM57605), [6](#DLM57610), and [7](#DLM57612), the Corp
 
 #### 9 General Manager of Corporation
 
-(1) The Corporation shall appoint, as an officer of the Corporation, a General Manager, who shall be the chief executive officer of the Corporation and shall be responsible to it for the safe, efficient, and effective administration of its functions and the supervision of its staff employed pursuant to [section 17](#DLM57628)  and its officers and employees:
+(1) The Corporation shall appoint, as an officer of the Corporation, a General Manager, who shall be the chief executive officer of the Corporation and shall be responsible to it for the safe, efficient, and effective administration of its functions and the supervision of its staff employed pursuant to [section 17](#DLM57628) and its officers and employees:
 
 provided that the first General Manager of the Corporation shall be the General Manager of Railways appointed under section 5 of the Government Railways Act 1949.
 
@@ -360,7 +358,7 @@ provided that the first General Manager of the Corporation shall be the General 
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2): repealed, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 11(2): repealed (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -426,7 +424,7 @@ the regional council that prepared the scheme shall give the Corporation such as
 (3) Where—
 
 - (a) the Corporation is required to provide any service under [section 14(2)](#DLM57623); or
-- (b) the approval of the Minister is withheld under [section 14(3) or 14(5)](#DLM57623); or
+- (b) the approval of the Minister is withheld under [section 14(3)](#DLM57623) or 14(5); or
 - (c) the Corporation provides any service or activity that does not generate sufficient revenue to cover all costs associated with the service or activity,—
 
 the Corporation shall be entitled to such contribution from the Crown as shall be determined by the Minister of Finance and the Minister of Transport in consultation with the Minister and the Corporation.
@@ -444,7 +442,7 @@ the Corporation shall be entitled to such contribution from the Crown as shall b
 
 #### 16 Carriage of passengers and goods otherwise than by rail
 
-(1) [Section 12(1)(d)](#DLM57621)  shall authorise the Corporation to arrange for the carriage of passengers and of goods by aircraft maintained and operated by any authority or person for the time being authorised to operate in New Zealand any service for the carriage by aircraft of passengers or of goods.
+(1) [Section 12(1)(d)](#DLM57621) shall authorise the Corporation to arrange for the carriage of passengers and of goods by aircraft maintained and operated by any authority or person for the time being authorised to operate in New Zealand any service for the carriage by aircraft of passengers or of goods.
 
 (2) With respect to the carriage of passengers or goods otherwise than by rail, the Corporation shall have the same powers and (except as may be otherwise provided by contract or by notice published in the *Gazette*) the same liabilities, obligations, rights, and protection as it has in the case of the carriage of passengers and goods by railway.
 
@@ -452,7 +450,7 @@ the Corporation shall be entitled to such contribution from the Crown as shall b
 
 (4) Every continuous goods service licence or continuous passenger service licence, issued pursuant to the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), held by or on behalf of the Minister at the commencement of this Act shall be deemed to be held by or on behalf of the Corporation.
 
-(5) The Corporation shall obtain the approval of the Minister before any application is made by it for any licence to be issued under the Land Transport Act 1998:
+(5) The Corporation shall obtain the approval of the Minister before any application is made by it for any licence to be issued under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 
 provided that this subsection shall not apply in respect of licences for road services that are ancillary to rail services or with respect to any temporary licence.
 
@@ -461,7 +459,6 @@ provided that this subsection shall not apply in respect of licences for road se
 <details><summary>Amendment history</summary>
 
 - Section 16(4): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 16(5): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 16(5): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -470,13 +467,13 @@ provided that this subsection shall not apply in respect of licences for road se
 
 #### 17 Carriage of passengers and goods by water
 
-(1) The powers conferred on the Corporation under [section 12(1)(c)](#DLM57621)  shall include the power—
+(1) The powers conferred on the Corporation under [section 12(1)(c)](#DLM57621) shall include the power—
 
 - (a) to employ such masters of ships, officers, and seamen as the Corporation considers necessary or expedient for the purpose:
 - (b) to enter into any agreement under the Labour Relations Act 1987 with any union or association of workers registered under that Act and employed in connection with the carriage of passengers or goods by water, and to be a party to any conciliation proceedings under that Act, and to be bound by any award or agreement made under that Act to which any such union or association is a party:
 - (c) to enter into any agreement with any individual workers or any society of workers employed in connection with such carriage of passengers or goods by water who are not bound by any such award or agreement or covered by the membership rule of a union registered under the Labour Relations Act 1987.
 
-(2) Nothing in [Part 7](#DLM57940) , or in the State Services Conditions of Employment Act 1977, shall apply with respect to any master, officer, or seaman who is employed pursuant to this section, or with respect to any application for such employment made by any employee to whom the said [Part 7](#DLM57940) applies.
+(2) Nothing in [Part 7](#DLM57940), or in the State Services Conditions of Employment Act 1977, shall apply with respect to any master, officer, or seaman who is employed pursuant to this section, or with respect to any application for such employment made by any employee to whom the said Part 7 applies.
 
 (3) *\[Repealed\]*
 
@@ -492,7 +489,7 @@ provided that this subsection shall not apply in respect of licences for road se
 
 (6) In this section the terms **master**, **officer**, and **seaman** have the same meanings as in the Shipping and Seamen Act 1952.
 
-1949 No 40 s 13B; 1971, No 41
+1949 No 40 s 13B; 1971 No 41
 
 <details><summary>Amendment history</summary>
 
@@ -527,7 +524,7 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 (9) If in any such document there is any understatement of the quantity, weight, measurement, or value of the goods, or any misdescription of their nature, which if undetected might lead to their being charged for at less than the proper rate, then, in lieu of charges at the ordinary rate, and irrespective of any person's liability under the last preceding subsection, and whether the understatement or misdescription is wilful or not, charges at a special rate to be fixed by the Corporation, not exceeding double the ordinary rate on the whole consignment, shall be payable in respect of the goods.
 
-1949 No 40 ss 23, 25; [1979 No 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) [s 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
+1949 No 40 ss 23, 25; 1979 No 43 [s 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)
 
 <a id="DLM57636"></a>
 
@@ -545,11 +542,11 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 #### 20 Power to sell goods left by unknown owner
 
-(1) If any goods are left on railway premises and the owner thereof or the person liable for the charges thereon is not known, the Corporation may cause it to be publicly notified that, unless in the meantime they are removed and the charges thereon paid, they will be sold upon a day named in the notice, being not less than one month from the publication thereof.
+(1) If any goods are left on railway premises and the owner thereof or the person liable for the charges thereon is not known, the Corporation may cause it to be publicly notified that, unless in the meantime they are removed and the charges thereon paid, they will be sold upon a day named in the notice, being not less than 1 month from the publication thereof.
 
 (2) If the goods are not removed and the charges thereon paid before that day, they may be sold in terms of the notice.
 
-(3) The balance of the proceeds of any such sale, after paying the charges and expenses as specified in the last preceding section, shall be paid into any bank account opened by the Corporation, and shall be paid by the Corporation to any person establishing a lawful claim thereto within one year of the date of the sale.
+(3) The balance of the proceeds of any such sale, after paying the charges and expenses as specified in the last preceding section, shall be paid into any bank account opened by the Corporation, and shall be paid by the Corporation to any person establishing a lawful claim thereto within 1 year of the date of the sale.
 
 1949 No 40 s 18
 
@@ -567,13 +564,19 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 #### 22 Power to retain goods received for conveyance if subject to unpaid Customs duties
 
-(1) When any goods have been received for conveyance upon a railway, and the consignee or owner has not complied with all the provisions of any law relating to the charge or collection of duties by the Customs Department, or has not paid all charges incurred by the Corporation on account of the goods that have accrued upon or prior to receipt of the goods by the Corporation, or if the goods are held awaiting the consignor's order to deliver, they may all be held and detained by the Corporation until all such provisions are complied with, and all such charges (if any) are paid, and the consignor's order to deliver (if necessary) is given.
+(1) When any goods have been received for conveyance upon a railway, and the consignee or owner has not complied with all the provisions of any law relating to the charge or collection of duties by the New Zealand Customs Service established by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or has not paid all charges incurred by the Corporation on account of the goods that have accrued upon or prior to receipt of the goods by the Corporation, or if the goods are held awaiting the consignor's order to deliver, they may all be held and detained by the Corporation until all such provisions are complied with, and all such charges (if any) are paid, and the consignor's order to deliver (if necessary) is given.
 
 (2) During the time the goods are so held and detained the Corporation shall be responsible only as a warehouseman in respect of any loss or damage that may occur thereto.
 
 (3) The powers by this section conferred upon the Corporation shall not affect the powers vested in it by [section 20](#DLM57638).
 
 1949 No 40 s 19
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
 
 <a id="DLM57641"></a>
 
@@ -614,7 +617,7 @@ Subject to this Act, the Corporation may from time to time for the purposes of c
 
 <details><summary>Amendment history</summary>
 
-- Section 24(ab): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 24(ab): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -733,9 +736,9 @@ are hereby conferred and imposed on the Corporation in respect of all matters an
 
 (3) Within 10 days after service of the notice the occupier or owner may apply to a District Court for an order setting aside the notice.
 
-(4) On the hearing of the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+(4) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-(5) In the case of a notice which is not set aside, if the occupier or owner fails to do any such act in compliance therewith within one month after the service thereof, or, where the application has been heard, within one month after the giving of the decision of the Court, the Corporation may enter on the land and do that act and recover the cost from him.
+(5) In the case of a notice which is not set aside, if the occupier or owner fails to do any such act in compliance therewith within 1 month after the service thereof, or, where the application has been heard, within 1 month after the giving of the decision of the court, the Corporation may enter on the land and do that act and recover the cost from him.
 
 (5A) Any person entering on any land on behalf of the Corporation pursuant to this section shall carry identification and produce it on initial entry and, if requested, at any subsequent time.
 
@@ -752,9 +755,9 @@ are hereby conferred and imposed on the Corporation in respect of all matters an
 <details><summary>Amendment history</summary>
 
 - Section 31(1): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
-- Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act 1983 (1983 No 127).
+- Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
 - Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
-- Section 31(9): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 31(9): added, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
 
@@ -803,7 +806,7 @@ are hereby conferred and imposed on the Corporation in respect of all matters an
 
 (2) For the purposes of subsection (1)(a) the expression **land** includes, whether together with or separately from the surface of the land,—
 
-- (a) the whole or any portion of the air space above the land:
+- (a) the whole or any portion of the airspace above the land:
 - (b) the whole or any portion of the subsoil.
 
 (3) The letting may be by private contract, or by public tender, or by public auction, or by public application at fixed rentals, or pursuant to a licence granted under [section 34](#DLM57673):
@@ -824,15 +827,15 @@ provided that where the lease is in respect of any property to which paragraph (
 
 (7) In subsection (3), **registered valuer** means a valuer registered under the [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941).
 
-1949 No 40 ss 49, 50(1); 1971 No 41 s 4(1); [1979 No 59](../1979/59-local-government-amendment-act-1979.md#DLM34653) [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
+1949 No 40 ss 49, 50(1); 1971 No 41 s 4(1); 1979 No 59 [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
 
 <details><summary>Amendment history</summary>
 
-- Heading to section 33: amended, on 22 October 2003, by [section 3(1)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
-- Section 33(3)(b): substituted, on 22 October 2003, by [section 3(2)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
-- Section 33(3)(c): inserted, on 22 October 2003, by [section 3(2)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33 heading: amended, on 22 October 2003, by [section 3(1)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(3) proviso paragraph (b): substituted, on 22 October 2003, by [section 3(2)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(3) proviso paragraph (c): added, on 22 October 2003, by [section 3(2)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
 - Section 33(5): repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 33(7): inserted, on 22 October 2003, by [section 3(3)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(7): added, on 22 October 2003, by [section 3(3)](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218124) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
 
 </details>
 
@@ -844,7 +847,7 @@ provided that where the lease is in respect of any property to which paragraph (
 
 (2) Any licence granted to any person under subsection (1) may contain provisions for the grant to that person or his assignee of a lease of all or any part of the land or buildings in respect of which the investigations for development are to be made, upon the fulfilment of such conditions in that behalf as may be specified in the licence.
 
-(3) [Section 35(4)](#DLM57674)  shall not apply to any right to any easement, or to construct or carry out any work upon, over, or under any railway which is granted under or in connection with any licence granted under subsection (1), or under or in connection with any lease granted pursuant to any such licence.
+(3) [Section 35(4)](#DLM57674) shall not apply to any right to any easement, or to construct or carry out any work upon, over, or under any railway which is granted under or in connection with any licence granted under subsection (1), or under or in connection with any lease granted pursuant to any such licence.
 
 1949 No 40 s 50A; 1971 No 41 s 5
 
@@ -880,7 +883,8 @@ provided that where the lease is in respect of any property to which paragraph (
 - Section 35(1) proviso: repealed, on 6 August 2010, by [section 9(2)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM3110800) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 35(2): amended, on 6 August 2010, by [section 9(3)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM3110800) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 35(3): amended, on 6 August 2010, by [section 9(4)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM3110800) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 35(4): amended on 1 April 1989, by section 25(2) of the Telecommunications Amendment Act 1988 (1988 No 164).
+- Section 35(4): amended, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
+- Section 35(4): amended, on 1 April 1989, by section 25(2) of the Telecommunications Amendment Act 1988 (1988 No 164).
 - Section 35(6): added, on 6 August 2010, by [section 9(5)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM3110800) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 
 </details>
@@ -893,7 +897,7 @@ provided that where the lease is in respect of any property to which paragraph (
 
 #### 36 Capital of Corporation
 
-(1) The Governor-General shall, on the advice of the Minister of Finance, by Order in Council determine the capital of the Corporation at the commencement of this Act.
+(1) The Governor-General shall, on the advice of the Minister of Finance, by [Order in Council](../../../secondary-legislation/pco-drafted/1982/150-new-zealand-railways-corporation-capital-of-the-corporation-order-1982.md#DLM82317) determine the capital of the Corporation at the commencement of this Act.
 
 (2) Any amount owing to the Crown by the Corporation at the commencement of this Act and specified in the Order in Council made under subsection (1) shall be deemed to have been paid to the Corporation by the Minister of Finance as part of the capital of the Corporation, and the liability of the Corporation to repay advances of that amount shall be extinguished.
 
@@ -924,11 +928,12 @@ on and subject to such terms and conditions as the Minister of Finance thinks fi
 
 (3) The Minister of Finance may from time to time, on behalf of the Crown, enter into agreements with the Corporation for the purpose of giving full effect to the provisions of this section.
 
-(4) All money required to be paid by the Minister of Finance under this section (other than subsection (2)(b)) or [section 36](#DLM57677)  shall be paid out of the Consolidated Account or the Loans Account from money appropriated by Parliament for the purpose.
+(4) All money required to be paid by the Minister of Finance under this section (other than subsection (2)(b)) or [section 36](#DLM57677) shall be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(b): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
+- Section 37(2)(b): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Finance Act 1989 (1989 No 44).
+- Section 37(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -936,7 +941,7 @@ on and subject to such terms and conditions as the Minister of Finance thinks fi
 
 #### 37A Power to enter into swaps or other financial arrangements
 
-For the purposes of clarification and the avoidance of doubt, it is hereby declared that the Corporation may, from time to time, if it appears to the Corporation to be necessary or expedient to do so, enter (either directly or through an intermediary) into any arrangement with any person, organisation, or government (in this section referred to as the other party), either within or outside New Zealand, whereby the Corporation undertakes to make payments to, or to the account of, the other party in any currency and the other party undertakes to make payments to, or to the account of, the Corporation in the same or any other currency.
+For the purposes of clarification and the avoidance of doubt, it is hereby declared that the Corporation may, from time to time, if it appears to the Corporation to be necessary or expedient to do so, enter (either directly or through an intermediary) into any arrangement with any person, organisation, or government (in this section referred to as the **other party**), either within or outside New Zealand, whereby the Corporation undertakes to make payments to, or to the account of, the other party in any currency and the other party undertakes to make payments to, or to the account of, the Corporation in the same or any other currency.
 
 <details><summary>Amendment history</summary>
 
@@ -953,11 +958,12 @@ All money that is required by the Crown to discharge obligations—
 - (a) to make payments to or on behalf of the Corporation in respect of loans or swap transactions or forward rate agreements raised or entered into by the Corporation; or
 - (b) to make payments to or on behalf of NZ Railways Finance Corporation Limited in respect of the issue of redeemable preference shares or convertible notes—
 
-that arise under any agreement made between the Crown, the Corporation, and NZ Railways Finance Corporation Limited shall be paid out of the Crown Bank Account by the Minister of Finance or the Treasury without further appropriation than this section.
+that arise under any agreement made between the Crown, the Corporation, and NZ Railways Finance Corporation Limited shall be paid out of a Crown Bank Account by the Minister of Finance or the Treasury without further appropriation than this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 37B: inserted, on 28 August 1990, by [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140) of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 37B: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1011,7 +1017,13 @@ Any money belonging to the Corporation and from time to time available for inves
 
 provided that the Minister of Finance, having regard to the financial position of the Corporation, may in any financial year determine that no dividend shall be payable by the Corporation in respect of that year.
 
-(2) The amount of any dividend declared by the Corporation under this section shall be paid into the Consolidated Account.
+(2) The amount of any dividend declared by the Corporation under this section shall be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM57690"></a>
 
@@ -1028,6 +1040,12 @@ provided that the Minister of Finance, having regard to the financial position o
 <a id="DLM57692"></a>
 
 ## Part 4 Inquiries
+
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 1 April 1993, pursuant to section 28(1) of the Railway Safety and Corridor Management Act 1992 (1992 No 111).
+
+</details>
 
 <a id="DLM57693"></a>
 
@@ -1092,7 +1110,7 @@ The Corporation may agree on such terms and conditions as it thinks fit with any
 - (c) the part of the branch or siding outside the boundaries of the railway shall be worked subject to such conditions relating to proper maintenance, with a view to protecting the railway and rolling stock from injury and to ensuring safety and economy in working as the Corporation from time to time thinks fit to impose, whether by agreement, rule, instruction, or otherwise:
 - (d) if default is made in duly paying any money payable under the agreement, or in duly observing any of the other terms or conditions thereof, in any such case, and so long as the default continues, the Corporation may at any time suspend the traffic upon the branch or siding, or close its connection with the railway:
 - (e) the Corporation may at any time, after giving 3 months' notice thereof to the owner or manager of the branch or siding, close or remove the connection with the railway:
-- (f) no compensation shall be payable to any person whatever for any loss or damage arising from the connection of any branch or siding with the railway being closed or removed under paragraph (d) or paragraph (e) of this section.
+- (f) no compensation shall be payable to any person whatever for any loss or damage arising from the connection of any branch or siding with the railway being closed or removed under paragraph (d) or paragraph (e).
 
 1949 No 40 s 58
 
@@ -1168,7 +1186,7 @@ The Corporation may agree on such terms and conditions as it thinks fit with any
 
 <details><summary>Amendment history</summary>
 
-- Section 54 : repealed, on 1 April 1993, by section 28(1) of the Railway Safety and Corridor Management Act 1992 (1992 No 111).
+- Section 54: repealed, on 1 April 1993, by section 28(1) of the Railway Safety and Corridor Management Act 1992 (1992 No 111).
 
 </details>
 
@@ -1223,6 +1241,12 @@ The Corporation may agree on such terms and conditions as it thinks fit with any
 <a id="DLM57925"></a>
 
 ## Part 6 Wellington to Johnsonville and Hutt Valley railways
+
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed, on 1 October 1989, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 (1989 No 74).
+
+</details>
 
 <a id="DLM57926"></a>
 
@@ -1385,7 +1409,7 @@ Subject to this Act, the Corporation may, from time to time,—
 
 #### 72 Superannuation of officers and employees
 
-Notwithstanding the definition of **Government service** in [section 2](../1956/47-superannuation-act-1956.md#DLM446007) of the Government Superannuation Fund Act 1956, employment in the service of the Department or the Corporation as the case may be, either before or after the commencement of this Act shall be deemed to be Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+Notwithstanding the definition of Government service in [section 2](../1956/47-superannuation-act-1956.md#DLM446007) of the Government Superannuation Fund Act 1956, employment in the service of the Department or the Corporation as the case may be, either before or after the commencement of this Act shall be deemed to be Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <a id="DLM57956"></a>
 
@@ -1401,11 +1425,239 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 
 <a id="DLM57958"></a>
 
-#### 74 Compulsory membership of service organisations
+#### 74 Right of workers to become members of service organisations
 
 <details><summary>Amendment history</summary>
 
 - Section 74: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038306"></a>
+
+#### 74A Preference to be obtained only by virtue of service organisation membership clause
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038308"></a>
+
+#### 74B Obligatory rules concerning service organisation membership clauses
+
+<details><summary>Amendment history</summary>
+
+- Section 74B: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038310"></a>
+
+#### 74C Implementation of ballot where determinations contain service organisation membership clause
+
+<details><summary>Amendment history</summary>
+
+- Section 74C: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038312"></a>
+
+#### 74D Implementation of ballot where determinations do not contain service organisation membership clause
+
+<details><summary>Amendment history</summary>
+
+- Section 74D: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038314"></a>
+
+#### 74E Power to make consequential amendments to determination
+
+<details><summary>Amendment history</summary>
+
+- Section 74E: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038316"></a>
+
+#### 74F Explanatory note in relation to expiry of service organisation membership clause
+
+<details><summary>Amendment history</summary>
+
+- Section 74F: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038318"></a>
+
+#### 74G Insertion of service organisation membership clause in determination to which 2 or more service organisations are parties
+
+<details><summary>Amendment history</summary>
+
+- Section 74G: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038320"></a>
+
+#### 74H Notice to Registrar
+
+<details><summary>Amendment history</summary>
+
+- Section 74H: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038322"></a>
+
+#### 74I Conduct of ballot
+
+<details><summary>Amendment history</summary>
+
+- Section 74I: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038324"></a>
+
+#### 74J Restriction on issue of certificates
+
+<details><summary>Amendment history</summary>
+
+- Section 74J: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038326"></a>
+
+#### 74K Offences in relation to ballots
+
+<details><summary>Amendment history</summary>
+
+- Section 74K: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038328"></a>
+
+#### 74L Applications for inquiries
+
+<details><summary>Amendment history</summary>
+
+- Section 74L: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038330"></a>
+
+#### 74M Inquiries into ballots
+
+<details><summary>Amendment history</summary>
+
+- Section 74M: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038332"></a>
+
+#### 74N Ballot papers, etc, to be preserved
+
+<details><summary>Amendment history</summary>
+
+- Section 74N: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038334"></a>
+
+#### 74O Enforcement of service organisation membership clauses
+
+<details><summary>Amendment history</summary>
+
+- Section 74O: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038336"></a>
+
+#### 74P Application for exemption from membership of service organisation
+
+<details><summary>Amendment history</summary>
+
+- Section 74P: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038338"></a>
+
+#### 74Q Intervention by other service organisations or unions or central organisation of workers
+
+<details><summary>Amendment history</summary>
+
+- Section 74Q: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038340"></a>
+
+#### 74R Discrimination
+
+<details><summary>Amendment history</summary>
+
+- Section 74R: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM4038342"></a>
+
+#### 74S Right to become member of service organisation
+
+<details><summary>Amendment history</summary>
+
+- Section 74S: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
 </details>
 
@@ -1449,7 +1701,7 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 
 <a id="DLM57969"></a>
 
-#### 77 Officers may be transferred from State Services or Education service to Railways Corporation
+#### 77 Officers may be transferred from State Services or education service to Railways Corporation
 
 <details><summary>Amendment history</summary>
 
@@ -1494,6 +1746,14 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 </details>
 
 *\[Repealed\]*
+
+### Apprentices
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
 
 <a id="DLM57977"></a>
 
@@ -1544,6 +1804,12 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 *\[Repealed\]*
 
 ### Promotions and transfers within Corporation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
 
 <a id="DLM57986"></a>
 
@@ -1654,6 +1920,12 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 *\[Repealed\]*
 
 ### Constitution of Appeal Board and rights of appeal
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
 
 <a id="DLM58209"></a>
 
@@ -1918,7 +2190,7 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 
 #### 111 Scales of charges
 
-(1) The Corporation may from time to time, by notice in the *Gazette*, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which [section 63](#DLM57934)  applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
+(1) The Corporation may from time to time, by notice in the *Gazette*, fix scales of charges to be paid in respect of railways, or of any specified railway or any part thereof, or in respect of any road passenger service to which [section 63](#DLM57934) applies, or in respect of any other services which are lawfully carried on by the Corporation, for—
 
 - (a) the conveyance of passengers; or
 - (b) the use by persons of a railway or any facilities or services provided by the Corporation; or
@@ -1930,7 +2202,7 @@ Notwithstanding the definition of **Government service** in [section 2](../1956/
 - (h) the use by any vessel of any wharf, jetty, mooring, berthage, building, crane, or other appliance in connection with a railway; or
 - (i) the loading or unloading of goods from or into lighters, into or from any vessel lying at or adjacent to any wharf, pier, jetty, berthage, or mooring in connection with a railway; or
 - (j) the receipt or delivery of goods from or to any vessel lying at or adjacent to any such wharf, pier, jetty, berthage, or mooring; or
-- (k) insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage **at declared value risk** (within the meaning of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)).
+- (k) insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)).
 
 (2) Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
 
@@ -1953,7 +2225,7 @@ provided that, with respect to any of those matters for which special scales of 
 - (c) terms and conditions exempting the Corporation from liability—
   - (i) where goods are loaded, unloaded, secured, covered, or tallied at any place by persons other than employees of the Corporation; or
   - (ii) in respect of goods held or stored by the Corporation as a warehouseman; or
-  - (iii) in respect of loss of or of damage or delay to goods while in the possession, custody, or control of any carrier other than the Corporation, or of any Harbour Board, warehouseman, or other person during transit; or
+  - (iii) in respect of loss of or of damage or delay to goods while in the possession, custody, or control of any carrier other than the Corporation, or of any harbour board, warehouseman, or other person during transit; or
   - (iv) in respect of goods consigned to or forwarded from a station where there is no stationmaster.
 
 (7) The power conferred by this section on the Corporation or any employee duly authorised by it to fix scales of charges to be paid for persons or goods carried on a railway shall include, and be deemed at all times heretofore to have included, the power to fix those scales by reference to distance.
@@ -1984,7 +2256,7 @@ provided that, with respect to any of those matters for which special scales of 
 
 (2) The Minister shall not approve any code of practice, or any amendment or revocation of a code of practice, unless—
 
-- (a) not less than one month's notice of the Corporation's intention to apply for approval has been published in the *Gazette*; and
+- (a) not less than 1 month's notice of the Corporation's intention to apply for approval has been published in the *Gazette*; and
 - (b) such persons or representatives of persons as the Minister considers will be affected thereby have had an opportunity to consider it and to comment thereon to the Minister.
 
 (3) Whenever the Minister has approved any code of practice, or any amendment or revocation of a code of practice, notification thereof shall be published in the *Gazette*. Every such code of practice, amendment, or revocation shall in addition be promulgated in such manner as the Minister directs.
@@ -1999,7 +2271,7 @@ provided that, with respect to any of those matters for which special scales of 
 
 (1) In any regulations made under this Act any code of practice or amendment of a code of practice may, without prejudice to any other mode of citation, be cited by the title or reference given to it by the Corporation, and by its date of issue; and such citation shall be deemed to include and refer to the latest code of practice or amendment in existence when the regulations were made.
 
-(2) Without affecting any other method of proof, the production in any proceedings of a copy of any code of practice or amendment of a code of practice purporting to be issued by the Corporation shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 112](#DLM58260)  and that it has been approved by the Minister under [section 113](#DLM58262).
+(2) Without affecting any other method of proof, the production in any proceedings of a copy of any code of practice or amendment of a code of practice purporting to be issued by the Corporation shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 112](#DLM58260) and that it has been approved by the Minister under [section 113](#DLM58262).
 
 1949 No 40 s 31C; 1980 No 15 s 4
 
@@ -2017,7 +2289,7 @@ provided that, with respect to any of those matters for which special scales of 
 - (b) moves any part of the rolling stock on a railway, or leaves the same on any part of a railway, not having lawful authority to do so; or
 - (c) moves any signal, points, or stop blocks without lawful authority, or shows any signal likely to mislead; or
 - (d) obstructs any employee in the performance of his duty; or
-- (e) except when acting in the course of his duties in connection with the purchase, sale, or disposal of intoxicating liquor pursuant to [section 26](#DLM57644) or [section 27](#DLM57646)  gives or offers to give any intoxicating liquor to any employee while he is on duty; or places any intoxicating liquor in the possession or care of any such employee otherwise than for conveyance of storage on any railway in the ordinary course of business; or
+- (e) except when acting in the course of his duties in connection with the purchase, sale, or disposal of intoxicating liquor pursuant to [section 26](#DLM57644) or [section 27](#DLM57646) gives or offers to give any intoxicating liquor to any employee while he is on duty; or places any intoxicating liquor in the possession or care of any such employee otherwise than for conveyance of storage on any railway in the ordinary course of business; or
 - (f) alters any ticket, certificate, or order with intent to avoid payment of the proper fare or any part thereof; or
 - (g) uses any ticket the time for the proper use of which has expired, or which has already been used to the full extent to which the holder is entitled to use it; or
 - (h) sells or transfers, or offers for sale or transfer, any ticket which is not transferable, or permits any person other than the person to whom or on whose behalf the ticket is issued to make use of the ticket; or
@@ -2042,7 +2314,7 @@ that person commits an offence and shall, in respect of each offence, be liable 
 
 <details><summary>Amendment history</summary>
 
-- Section 115(1)(m): amended, on 16 December 1983, by section 5 of the New Zealand Railways Corporation Amendment Act 1983 (1983 No 127).
+- Section 115(1)(m): amended, on 16 December 1983, by section 5 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
 
 </details>
 
@@ -2092,11 +2364,11 @@ For the preparation of Proclamations, Orders in Council, deeds, leases, agreemen
 
 #### 119 Authorisation of reclamation
 
-(1) Notwithstanding anything in section 178 of the Harbours Act 1950, the Minister is hereby authorised to undertake and enter into contracts for the reclamation for railway purposes of the land described in [Schedule 3](#DLM58285) to this Act.
+(1) Notwithstanding anything in section 178 of the Harbours Act 1950, the Minister is hereby authorised to undertake and enter into contracts for the reclamation for railway purposes of the land described in [Schedule 3](#DLM58285).
 
 (2) This section shall be deemed to be a special Act within the meaning of section 175 of the Harbours Act 1950.
 
-[1957 No 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md) [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md)
+1957 No 106 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2108,16 +2380,16 @@ For the preparation of Proclamations, Orders in Council, deeds, leases, agreemen
 
 #### 119A Application of certain transport Acts to Corporation
 
-Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after the 1st day of November 1989 against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
+Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law, proceedings for any offence committed on or after 1 November 1989 against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or any regulations or bylaws made under any of those Acts, may be brought against the Corporation as if the Corporation were not an instrument of the Executive Government of New Zealand for the purposes of those Acts.
 
 <details><summary>Amendment history</summary>
 
 - Section 119A: inserted, on 1 October 1989, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 (1989 No 74).
-- Heading: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 119A heading: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 119A: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 119A: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 119A: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 119A: amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 119A: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 119A: amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -2125,18 +2397,11 @@ Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law
 
 #### 120 Repeals and amendments
 
-(1) The enactments set out in [Schedule 4](#DLM58286) to this Act are hereby consequentially repealed.
+(1) The enactments set out in [Schedule 4](#DLM58286) are hereby consequentially repealed.
 
-(2) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) is hereby consequentially amended—
+(2) *\[Repealed\]*
 
-- (a) *\[Repealed\]*
-- (b) by omitting the words “Minister of Railways” wherever they occur (other than in [section 119(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)), and substituting in each case the words “New Zealand Railways Corporation”:
-- (c) *\[Repealed\]*
-
-(3) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is hereby amended—
-
-- (a) by omitting from [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 the item relating to the New Zealand Government Railways Department:
-- (b) by inserting in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, after the item relating to the New Zealand Patriotic Fund Board, the item “The New Zealand Railways Corporation.”.
+(3) *Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM430983)*.
 
 (4) Every reference in any enactment or document whatever to the New Zealand Government Railways Department shall, unless the context otherwise requires, hereafter be read as a reference to the New Zealand Railways Corporation.
 
@@ -2144,8 +2409,7 @@ Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law
 
 <details><summary>Amendment history</summary>
 
-- Section 120(2)(a): repealed, on 1 November 1983, by section 20(2) of the Transport Amendment Act (No 2) 1983 (1983 No 33).
-- Section 120(2)(c): repealed, on 1 November 1983, by section 20(2) of the Transport Amendment Act (No 2) 1983 (1983 No 33).
+- Section 120(2): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -2153,13 +2417,13 @@ Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law
 
 ## Schedule 1 Appointments of officers
 
+[ss 2](#DLM57011), [75(1)](#DLM57960)
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1: repealed, on 10 November 1987, by section 20(3)(d) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM58282"></a>
 
@@ -2169,9 +2433,9 @@ Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law
 
 <a id="DLM58283"></a>
 
-### Part 1 Wellington-Johnsonville railway area
+### Part 1 Wellington–Johnsonville railway area
 
-All that area in the Wellington Land District: bounded by a line commencing at the intersection of the left bank of the Kaiwharwhara Stream with the north-western side of the Hutt Road and proceeding north-easterly along that roadside to its intersection with the north-eastern boundary of Section 7, Harbour Registration District; thence generally north-westerly along the north-eastern and north-western boundaries of the said Section 7, and the north-eastern boundary of Section 4, Porirua Registration District, to the eastern boundary of the Johnsonville Branch Railway (formerly Wellington-Manawatu Railway); thence north-easterly along a right line to Mitchell's Trig. (Johnsonville No 1); thence northerly along a right line to a point on the north side of Helston (formerly Aurora) Road, being the south-eastern corner of Section 41 (formerly Section 3A), Paparangi Settlement; thence north-westerly along a right line to a point on Porirua Road, being the original north-eastern corner of Section 3, Block III, Hawtrey Settlement; thence westerly and southerly along the northern and western boundaries of Hawtrey Settlement to the south-western corner of Section 4, Block I, Hawtrey Settlement; thence along the eastern boundary of Section 105, Ohariu Registration District, to the southern-most corner of the said Section 105; thence north-westerly along the south-western boundary of the said Section 105 to the northern corner of Section 96, Ohariu Registration District; thence south-westerly along the north-western boundary of the said Section 96 to the north-eastern side of old Ohariu Road; thence north-westerly along that roadside to the southern-most corner of Section 91, Ohariu Registration District; thence south-westerly along a right line to the northern-most corner of the former Section 93, Ohariu Registration District; thence along the north-western boundary to the western-most corner of the said Section 93; thence along a right line to the northern-most corner of Section 9, Kaiwharawhara Registration District; thence along the north-western boundary to and south-easterly along the south-western boundary of the said Section 9, to the northern-most corner of Section 7, Kaiwharawhara Registration District; thence south-westerly along the north-western boundary of the said Section 7, to and south-easterly along the south-western boundary of that section to the northern-most corner of Lot 1, Kaiwharawhara Registration District; thence south-westerly along the north-western boundaries of Lots I, II and III, Kaiwharawhara Registration District to the western-most corner of Lot III aforesaid; thence south-easterly along the south-western boundary of the said Lot III and its production to the left bank of the Kaiwharawhara Stream; thence generally easterly along that bank to the point of commencement: as the same is delineated on a plan marked LO 3697B, deposited in the office of the Corporation, Wellington, and thereon bordered red.
+All that area in the Wellington Land District: bounded by a line commencing at the intersection of the left bank of the Kaiwharwhara Stream with the north-western side of the Hutt Road and proceeding north-easterly along that roadside to its intersection with the north-eastern boundary of Section 7, Harbour Registration District; thence generally north-westerly along the north-eastern and north-western boundaries of the said Section 7, and the north-eastern boundary of Section 4, Porirua Registration District, to the eastern boundary of the Johnsonville Branch Railway (formerly Wellington–Manawatu Railway); thence north-easterly along a right line to Mitchell's Trig (Johnsonville No 1); thence northerly along a right line to a point on the north side of Helston (formerly Aurora) Road, being the south-eastern corner of Section 41 (formerly Section 3A), Paparangi Settlement; thence north-westerly along a right line to a point on Porirua Road, being the original north-eastern corner of Section 3, Block III, Hawtrey Settlement; thence westerly and southerly along the northern and western boundaries of Hawtrey Settlement to the south-western corner of Section 4, Block I, Hawtrey Settlement; thence along the eastern boundary of Section 105, Ohariu Registration District, to the southernmost corner of the said Section 105; thence north-westerly along the south-western boundary of the said Section 105 to the northern corner of Section 96, Ohariu Registration District; thence south-westerly along the north-western boundary of the said Section 96 to the north-eastern side of old Ohariu Road; thence north-westerly along that roadside to the southernmost corner of Section 91, Ohariu Registration District; thence south-westerly along a right line to the northernmost corner of the former Section 93, Ohariu Registration District; thence along the north-western boundary to the westernmost corner of the said Section 93; thence along a right line to the northernmost corner of Section 9, Kaiwharawhara Registration District; thence along the north-western boundary to and south-easterly along the south-western boundary of the said Section 9, to the northernmost corner of Section 7, Kaiwharawhara Registration District; thence south-westerly along the north-western boundary of the said Section 7, to and south-easterly along the south-western boundary of that section to the northernmost corner of Lot 1, Kaiwharawhara Registration District; thence south-westerly along the north-western boundaries of Lots I, II and III, Kaiwharawhara Registration District to the westernmost corner of Lot III aforesaid; thence south-easterly along the south-western boundary of the said Lot III and its production to the left bank of the Kaiwharawhara Stream; thence generally easterly along that bank to the point of commencement: as the same is delineated on a plan marked LO 3697B, deposited in the office of the Corporation, Wellington, and thereon bordered red.
 
 <a id="DLM58284"></a>
 
@@ -2197,119 +2461,107 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 [s 120(1)](#DLM58277)
 
-<a id="DLM2931700"></a>
+<a id="DLM2931719"></a>
 
-#### Government Railways Act 1949 (Reprinted 1973, Vol 2 p 1403) (1949 No 40)
+#### Age of Majority Act 1970 (1970 No 137)
 
-<a id="DLM2931701"></a>
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810)*.
 
-#### Government Railways Amendment Act 1950 (Reprinted 1973, Vol 2, p 1507) (1950 No 71)
+<a id="DLM2931729"></a>
 
-<a id="DLM2931702"></a>
+#### Carriage of Goods Act 1979 (1979 No 43)
 
-#### Government Railways Amendment Act 1951 (Reprinted 1973, Vol 2, p 1508) (1951 No 78)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)*.
 
 <a id="DLM2931703"></a>
 
 #### Fees and Travelling Allowances Act 1951 (1951 No 79)
 
-*Amendment(s) incorporated in the [Act(s)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).*
-
-<a id="DLM2931704"></a>
-
-#### Government Railways Amendment Act 1952 (Reprinted 1973, Vol 2, p 1508) (1952 No 82)
-
-<a id="DLM2931705"></a>
-
-#### Government Railways Amendment Act 1953 (Reprinted 1973, Vol 2, p 1509) (1953 No 63)
-
-<a id="DLM2931706"></a>
-
-#### Government Railways Amendment Act 1954 (Reprinted 1973, Vol 2, p 1510) (1954 No 87)
-
-<a id="DLM2931707"></a>
-
-#### Transport Amendment Act 1955 (1955 No 102)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2931708"></a>
-
-#### Government Railways Amendment Act 1956 (Reprinted 1973, Vol 2, p 1511) (1956 No 55)
+*Amendment(s) incorporated in the [Act(s)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952)*.
 
 <a id="DLM2931709"></a>
 
-#### Finance Act 1957 (Reprinted 1973, Vol 2, p 1515) (1957 No 106)
+#### Finance Act 1957 (1957 No 106) (Reprinted 1973, Vol 2, p 1515)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md)*.
 
 <a id="DLM2931710"></a>
 
-#### Finance Act 1958 (Reprinted 1973, Vol 2, p 1515) (1958 No 38)
+#### Finance Act 1958 (1958 No 38) (Reprinted 1973, Vol 2, p 1515)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/38-finance-act-1958.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/38-finance-act-1958.md)*.
+
+<a id="DLM2931700"></a>
+
+#### Government Railways Act 1949 (1949 No 40) (Reprinted 1973, Vol 2, p 1403)
+
+<a id="DLM2931701"></a>
+
+#### Government Railways Amendment Act 1950 (1950 No 71) (Reprinted 1973, Vol 2, p 1507)
+
+<a id="DLM2931702"></a>
+
+#### Government Railways Amendment Act 1951 (1951 No 78) (Reprinted 1973, Vol 2, p 1508)
+
+<a id="DLM2931704"></a>
+
+#### Government Railways Amendment Act 1952 (1952 No 82) (Reprinted 1973, Vol 2, p 1508)
+
+<a id="DLM2931705"></a>
+
+#### Government Railways Amendment Act 1953 (1953 No 63) (Reprinted 1973, Vol 2, p 1509)
+
+<a id="DLM2931706"></a>
+
+#### Government Railways Amendment Act 1954 (1954 No 87) (Reprinted 1973, Vol 2, p 1510)
+
+<a id="DLM2931708"></a>
+
+#### Government Railways Amendment Act 1956 (1956 No 55) (Reprinted 1973, Vol 2, p 1511)
 
 <a id="DLM2931711"></a>
 
-#### Government Railways Amendment Act 1959 (Reprinted 1973, Vol 2, p 1515) (1959 No 66)
+#### Government Railways Amendment Act 1959 (1959 No 66) (Reprinted 1973, Vol 2, p 1515)
 
 <a id="DLM2931712"></a>
 
-#### Government Railways Amendment Act 1961 (Reprinted 1973, Vol 2, p 1516) (1961 No 39)
+#### Government Railways Amendment Act 1961 (1961 No 39) (Reprinted 1973, Vol 2, p 1516)
 
 <a id="DLM2931713"></a>
 
-#### Government Railways Amendment Act 1962 (Reprinted 1973, Vol 2, p 1516) (1962 No 13)
+#### Government Railways Amendment Act 1962 (1962 No 13) (Reprinted 1973, Vol 2, p 1516)
 
 <a id="DLM2931714"></a>
 
-#### Government Railways Amendment Act 1963 (Reprinted 1973, Vol 2, p 1517) (1963 No 124)
+#### Government Railways Amendment Act 1963 (1963 No 124) (Reprinted 1973, Vol 2, p 1517)
 
 <a id="DLM2931715"></a>
 
-#### Government Railways Amendment Act 1964 (Reprinted 1973, Vol 2, p 1518) (1964 No 38)
+#### Government Railways Amendment Act 1964 (1964 No 38) (Reprinted 1973, Vol 2, p 1518)
 
 <a id="DLM2931716"></a>
 
-#### Government Railways Amendment Act 1967 (Reprinted 1973, Vol 2, p 1519) (1967 No 158)
+#### Government Railways Amendment Act 1967 (1967 No 158) (Reprinted 1973, Vol 2, p 1519)
 
 <a id="DLM2931717"></a>
 
-#### Government Railways Amendment Act 1968 (Reprinted 1973, Vol 2, p 1519) (1968 No 40)
-
-<a id="DLM2931718"></a>
-
-#### Sale of Liquor Amendment Act 1969 (Reprinted 1975, Vol 4, p 2932) (1969 No 129)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2931719"></a>
-
-#### Age of Majority Act 1970 (1970 No 137)
-
-*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810).*
+#### Government Railways Amendment Act 1968 (1968 No 40) (Reprinted 1973, Vol 2, p 1519)
 
 <a id="DLM2931720"></a>
 
-#### Government Railways Amendment Act 1971 (Reprinted 1973, Vol 2, p 1521) (1971 No 13)
+#### Government Railways Amendment Act 1971 (1971 No 13) (Reprinted 1973, Vol 2, p 1521)
 
 <a id="DLM2931721"></a>
 
-#### Government Railways Amendment Act (No 2) 1971 (Reprinted 1973, Vol 2, p 1521) (1971 No 41)
+#### Government Railways Amendment Act (No 2) 1971 (1971 No 41) (Reprinted 1973, Vol 2, p 1521)
 
 <a id="DLM2931722"></a>
 
-#### Government Railways Amendment Act 1972 (Reprinted 1973, Vol 2, p 1524) (1972 No 64)
-
-<a id="DLM2931723"></a>
-
-#### Industrial Relations Act 1973 (1973 No 19)
-
-*Amendment(s) incorporated in the Act(s).*
+#### Government Railways Amendment Act 1972 (1972 No 64) (Reprinted 1973, Vol 2, p 1524)
 
 <a id="DLM2931724"></a>
 
-#### Government Railways Amendment Act 1973 (Reprinted 1973, Vol 2, p 1525) (1973 No 65)
+#### Government Railways Amendment Act 1973 (1973 No 65) (Reprinted 1973, Vol 2, p 1525)
 
 <a id="DLM2931725"></a>
 
@@ -2319,126 +2571,90 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 #### Government Railways Amendment Act 1976 (1976 No 34)
 
-<a id="DLM2931727"></a>
-
-#### Public Finance Act 1977 (1977 No 65)
-
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM2931728"></a>
 
 #### Government Railways Amendment Act 1978 (1978 No 11)
-
-<a id="DLM2931729"></a>
-
-#### Carriage of Goods Act 1979 (1979 No 43)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).*
-
-<a id="DLM2931730"></a>
-
-#### Local Government Amendment Act 1979 (1979 No 59)
-
-*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34678).*
 
 <a id="DLM2931731"></a>
 
 #### Government Railways Amendment Act 1980 (1980 No 15)
 
-**Public Transport Management Act 2008**
+<a id="DLM2931723"></a>
 
-2008-09-25
+#### Industrial Relations Act 1973 (1973 No 19)
 
-see section 2
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM1788837"></a>
+<a id="DLM2931730"></a>
 
-#### 1 Title
+#### Local Government Amendment Act 1979 (1979 No 59)
 
-This Act is the Public Transport Management Act 2008.
+*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34678)*.
 
-<a id="DLM1788838"></a>
+<a id="DLM2931727"></a>
 
-#### 2 Commencement
+#### Public Finance Act 1977 (1977 No 65)
 
-This Act comes into force on 1 January 2009.
+*Amendment(s) incorporated in the Act(s)*.
 
-## Part 2 Regulation of public transport
+<a id="DLM2931718"></a>
 
-### Subpart 3 Miscellaneous
+#### Sale of Liquor Amendment Act 1969 (1969 No 129) (Reprinted 1975, Vol 4, p 2932)
 
-### Transitional and savings provisions
+*Amendment(s) incorporated in the Act(s)*.
 
-<a id="DLM1788704"></a>
+<a id="DLM2931707"></a>
 
-#### 64 Transitional provision for existing registered services
+#### Transport Amendment Act 1955 (1955 No 102)
 
-(1) A passenger service (or any part of a passenger service) that, before the commencement of this Act, was not a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 but was registered under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as a registered commercial public transport service under this Act.
-
-(2) Subsection (1) does not apply to the following services:
-
-- (a) taxi services; and
-- (b) shuttle services; and
-- (c) private hire services.
-
-(3) A passenger service that, before the commencement of this Act, was a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, and a registered service under that Act, is to be treated as a contracted public transport service that is a registered service under this Act.
-
-(4) For the purposes of this section, **passenger service** means a passenger service as defined in [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, as if that Act were still in force.
-
-<a id="DLM1788710"></a>
-
-#### 65 Transitional provision for notifications received but not processed before commencement of Act
-
-A notification received under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) but not processed before the commencement of this Act is to be treated as a notification received under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), as the case may require.
-
-<a id="DLM1788711"></a>
-
-#### 66 Transitional provision for existing regional passenger transport plans
-
-(1) Except in the Auckland region, a regional council must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
-
-(2) In the Auckland region, ARTA must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) as soon as is reasonably practicable after the Auckland Regional Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
-
-(3) A regional passenger transport plan prepared by a regional council under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires when the regional council adopts a regional public transport plan in accordance with subsection (1) or (2) or 3 years after the commencement of this Act, whichever is earlier.
-
-(4) Subject to subsection (5) or (6), until a regional council’s regional passenger transport plan prepared under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires under subsection (3), that regional passenger transport plan remains in effect as if that Act (immediately before the commencement of this Act) was still in force.
-
-(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under section 13.
-
-(6) [Sections 14(a)(iii)(B)](../2003/118-land-transport-management-act-2003.md#DLM227162), [18J(2)(c)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471095), [19B(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), [20(3)(c)](../2003/118-land-transport-management-act-2003.md#DLM227180), [48(1)(c)(i)](../2003/118-land-transport-management-act-2003.md#DLM227552), [58(1)(c)](../2003/118-land-transport-management-act-2003.md#DLM227565), [65J(b)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1472477), [82](../2003/118-land-transport-management-act-2003.md#DLM228022), [105(13)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of that Act were not repealed under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) if a regional passenger transport plan (other than a plan that relates to the Auckland region) continues in effect under subsection (4) and—
-
-- (a) is or, immediately before the commencement of this Act, was contained in a regional land transport strategy that has been approved or continued in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
-- (b) would have been required to be contained in a regional land transport strategy but for the repeal of [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of the Land Transport Management Act 2003.
-
-<a id="DLM1788712"></a>
-
-#### 67 Transitional provisions for register of services
-
-(1) Subject to subsection (2), the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as the register of services established under this Act.
-
-(2) All entries in the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 in relation to taxi services, shuttle services, and private hire services are to be treated as expunged and deleted.
-
-<a id="DLM1788713"></a>
-
-#### 68 Transitional provisions for regional councils and ARTA
-
-(1) Except in the Auckland region, a regional council may adopt a regional public transport plan for the first time under this Act at the same time as it approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
-
-(2) ARTA may prepare and adopt a regional public transport plan for the first time under this Act at the same time as it prepares and approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+*Amendment(s) incorporated in the Act(s)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the New Zealand Railways Corporation Act 1981. The eprint incorporates all the amendments to the Act as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
@@ -2447,3 +2663,51 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md#DLM343101)
+
+Land Transport Management Act 2003 (2003 No 118): [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040)
+
+[New Zealand Railways Corporation Amendment Act 2003](../2003/88-new-zealand-railways-corporation-amendment-act-2003.md#DLM218118) (2003 No 88)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17): [section 11](../1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md#DLM22732)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Customs and Excise Act 1996 (1996 No 27): [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
+
+Railway Safety and Corridor Management Act 1992 (1992 No 111): section 28(1), (2)(b)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [section 34](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223140)
+
+Transport Services Licensing Act 1989 (1989 No 74): [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+Sale of Liquor Act 1989 (1989 No 63): [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+New Zealand Railways Corporation Amendment Act 1989 (1989 No 55)
+
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [83(7)](../1989/44-public-finance-act-1989.md#DLM163167), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Telecommunications Amendment Act 1988 (1988 No 164): section 25(2)
+
+Rating Powers Act 1988 (1988 No 97): section 209(1)
+
+New Zealand Railways Corporation Amendment Act 1988 (1988 No 76)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+New Zealand Railways Corporation Amendment Act 1987 (1987 No 80)
+
+State Services Conditions of Employment Amendment Act 1987 (1987 No 17): section 20(3)(a), (c), (d)
+
+State-Owned Enterprises Act 1986 (1986 No 124): [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
+
+New Zealand Railways Corporation Amendment Act 1985 (1985 No 105)
+
+New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127)
