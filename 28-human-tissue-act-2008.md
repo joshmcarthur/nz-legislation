@@ -9,9 +9,9 @@ assent: "2008-04-18"
 
 # Human Tissue Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 10 May 2011
 
 **Assent:** 18 April 2008
 
@@ -1505,7 +1505,7 @@ An inspector may, at any reasonable time, visit and inspect the school of anatom
 
 (5) [Section 199(5)](../1998/110-land-transport-act-1998.md#DLM435603) is repealed; and section 199(7) and (8) are consequentially amended by omitting “any of subsections (4) to (6)” and substituting in each case “subsection (4) or (6)”.
 
-(6) [Section 199](../1998/110-land-transport-act-1998.md#DLM435603) is amended by adding the following subsections:
+(6) [Section 199](../1998/110-land-transport-act-1998.md#DLM435603) is amended by inserting the following subsections after subsection (8):
 
 > (9) The national register may, but need not, continue to show organ donor information, despite the repeals and revocations effected by sections 87 and 88 of the Human Tissue Act 2008, while that information continues to be shown on the relevant driver licence in accordance with section 28B.
 >
@@ -1521,6 +1521,12 @@ OIC
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
 Section 89 of this Act is the commencement prov for this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 87(6): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM1154301"></a>
 
@@ -1991,9 +1997,9 @@ Section 100(2)(vii): omit “Human Tissue Act 1964” and substitute “[Human T
 
 ### 1 General
 
-This is a reprint of the Human Tissue Act 2008. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Tissue Act 2008. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2003,7 +2009,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2031,5 +2037,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Human Tissue Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608000) (SR 2008/311)
