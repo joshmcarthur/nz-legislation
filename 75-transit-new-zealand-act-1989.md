@@ -9,19 +9,29 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Former title:** Transit New Zealand Act 1989
 
 **Assent:** 28 September 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Transport.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Act name: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+Title
 
 <details><summary>Amendment history</summary>
 
@@ -35,7 +45,7 @@ This Act is administered in the Ministry of Transport.
 
 (1) This Act may be cited as the Government Roading Powers Act 1989.
 
-(2) This Act shall come into force on the 1st day of October 1989.
+(2) This Act shall come into force on 1 October 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -59,7 +69,7 @@ This Act is administered in the Ministry of Transport.
 
 **excise duty** means excise duty payable on motor spirits, compressed natural gas, and liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-**financial year**, in relation to the Agency, means the period of 12 months commencing on the 1st day of July in any year and ending with the close of the 30th day of June in the next year
+**financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July in any year and ending with the close of 30 June in the next year
 
 **land transport** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
 
@@ -81,11 +91,11 @@ This Act is administered in the Ministry of Transport.
 
 **regional land transport committee** means a regional land transport committee established under [section 178](../1998/110-land-transport-act-1998.md#DLM435441) of the Land Transport Act 1998
 
-**road** means, subject to [sections 43(1)](#DLM175232), [51(1)](#DLM175285), [54(1)](#DLM175293), and [55](#DLM175402) of this Act, any road as defined in [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; and **roading** has a corresponding meaning
+**road** means, subject to [sections 43(1)](#DLM175232), [51(1)](#DLM175285), [54(1)](#DLM175293), and [55](#DLM175402), any road as defined in [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; and **roading** has a corresponding meaning
 
 **Secretary** means the Secretary for Transport
 
-**state highway** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
+**State highway** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -101,7 +111,7 @@ This Act is administered in the Ministry of Transport.
 
 (5) For the purposes of exercising any function or performing any power in relation to the construction, maintenance, financial assistance, or control under this Act, the Agency may from time to time determine, either generally or in relation to any specified road or to any portion or side of any specified road, what part of a road is a carriageway, footway, water table, drain, dividing strip, traffic island, safety zone, plantation, verge, shoulder, parking space, curb, channel, or other thing, and every such determination of the Agency is final but may at any time be amended or revoked by the Agency.
 
-(6) A determination by the Agency for the purposes of subsection (5) of this section in relation to any road or portion of a road may be made by express resolution of the Agency or by way of approval of a plan that delineates the several parts of the road or portion of the road.
+(6) A determination by the Agency for the purposes of subsection (5) in relation to any road or portion of a road may be made by express resolution of the Agency or by way of approval of a plan that delineates the several parts of the road or portion of the road.
 
 (7) All references to a main highway in any other Act or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document whatsoever shall, unless inconsistent with the context or with the provisions of this Act, be read as references to a State highway.
 
@@ -109,6 +119,7 @@ This Act is administered in the Ministry of Transport.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): substituted, on 1 July 1996, by [section 13(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368096) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 2(1) **administration**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **approved**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -116,7 +127,6 @@ This Act is administered in the Ministry of Transport.
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **Board**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **capital project**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) **Commissioner**: inserted, on 1 July 1992, by section 2(1) of the Transit New Zealand Amendment Act 1992 (1992 No 70).
 - Section 2(1) **competitive pricing procedure**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **council-controlled organisation**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Director of Land Transport**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -141,19 +151,17 @@ This Act is administered in the Ministry of Transport.
 - Section 2(1) **performance agreement**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **planning, design, and supervision**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) “**regional land transport committee**”: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **regional land transport committee**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **regional land transport strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **regional programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **registered service**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **safety (administration)**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **safety (administration) programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) **state highway**: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **State highway**: substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **State Highways Account**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) **state highways programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) **State highways programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **traffic officer**: inserted, on 29 July 1995, by [section 2](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368081) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 2(1) “**traffic officer**”: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1): substituted, on 1 July 1996, by [section 13(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368096) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 2(1) **traffic officer**: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(2): repealed, on 1 July 1996, by [section 13(2)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368096) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 2(3): repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -255,7 +263,7 @@ This Act shall bind the Crown.
 
 <a id="DLM174454"></a>
 
-#### 3G Use of words **Transfund New Zealand**
+#### 3G Use of words Transfund New Zealand
 
 <details><summary>Amendment history</summary>
 
@@ -381,7 +389,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7A: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7A: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -393,7 +401,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7B: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7B: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -405,7 +413,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7C: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7C: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -417,7 +425,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7D: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7D: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -429,7 +437,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7E: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7E: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -466,6 +474,12 @@ This Act shall bind the Crown.
 </details>
 
 ### Land transport funding
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
 
 <a id="DLM174809"></a>
 
@@ -516,6 +530,12 @@ This Act shall bind the Crown.
 *\[Repealed\]*
 
 ### National Roads Account
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
 
 <a id="DLM174825"></a>
 
@@ -591,6 +611,12 @@ This Act shall bind the Crown.
 
 ### Payments from National Roads Account to Authority
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
 <a id="DLM174846"></a>
 
 #### 19 Payments to Authority
@@ -665,6 +691,12 @@ This Act shall bind the Crown.
 
 ### Payments from National Roads Account to local authorities
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
 <a id="DLM174871"></a>
 
 #### 23 Payments to local authorities
@@ -690,6 +722,12 @@ This Act shall bind the Crown.
 *\[Repealed\]*
 
 ### Restrictions on payments from State Highways Account and Land Transport Disbursement Accounts
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
 
 <a id="DLM174880"></a>
 
@@ -722,6 +760,18 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 27: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM3794221"></a>
+
+#### 27A Regional land transport committees
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: repealed, on 1 July 1996, by [section 18(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368302) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 
 </details>
 
@@ -847,6 +897,12 @@ This Act shall bind the Crown.
 
 ### Safety (administration) programme
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
 <a id="DLM174949"></a>
 
 #### 37 Safety (administration) programme
@@ -921,6 +977,12 @@ This Act shall bind the Crown.
 
 ### National roading programme
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
 <a id="DLM174978"></a>
 
 #### 42A National roading programme
@@ -958,6 +1020,12 @@ This Act shall bind the Crown.
 *\[Repealed\]*
 
 ### State highways, regional, and district roading programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
 
 <a id="DLM174991"></a>
 
@@ -1069,6 +1137,12 @@ This Act shall bind the Crown.
 
 ### Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+
+</details>
+
 <a id="DLM175223"></a>
 
 #### 42M Agreements regarding passenger transport operations
@@ -1101,7 +1175,7 @@ This Act shall bind the Crown.
 
 #### 43 Interpretation
 
-(1) In this Part of this Act,—
+(1) In this Part,—
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes the Chief Surveyor's deputy
 
@@ -1124,34 +1198,34 @@ This Act shall bind the Crown.
 **road** means a public highway, whether carriageway, bridle path, or footpath; and includes the soil of—
 
 - (a) Crown land over which a road is laid out and marked on the record maps:
-- (b) Land over which right of way has in any manner been granted or dedicated to the public by any person entitled to make such grant or dedication:
-- (c) Land taken for road under the provisions of this Act, the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or any other Act or Provincial Ordinance formerly in force:
-- (d) Land over which a road has been or is in use by the public which has been formed or improved out of the public funds, or out of the funds of any former province, or out of the ordinary funds of any local authority, for the width formed, used, agreed upon, or fenced, and a sufficient plan of which, approved by the Chief Surveyor of the land district in which such road is situated, has been or is hereafter registered by the District Land Registrar against the properties affected by it; and the Registrar is hereby authorised and required to register any such plans accordingly, anything in any other Act notwithstanding, when the plans are presented for registration by or on behalf of the Minister:
-- (e) Land over which any road, notwithstanding any legal or technical informality in its taking or construction, has been taken, constructed, or used under the authority of the Government of any former province, or of any local authority, and a sufficient plan of which is registered in the manner provided for in paragraph (d) of this subsection,—
+- (b) land over which right of way has in any manner been granted or dedicated to the public by any person entitled to make such grant or dedication:
+- (c) land taken for road under the provisions of this Act, the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), or any other Act or Provincial Ordinance formerly in force:
+- (d) land over which a road has been or is in use by the public which has been formed or improved out of the public funds, or out of the funds of any former province, or out of the ordinary funds of any local authority, for the width formed, used, agreed upon, or fenced, and a sufficient plan of which, approved by the Chief Surveyor of the land district in which such road is situated, has been or is hereafter registered by the District Land Registrar against the properties affected by it; and the Registrar is hereby authorised and required to register any such plans accordingly, anything in any other Act notwithstanding, when the plans are presented for registration by or on behalf of the Minister:
+- (e) land over which any road, notwithstanding any legal or technical informality in its taking or construction, has been taken, constructed, or used under the authority of the Government of any former province, or of any local authority, and a sufficient plan of which is registered in the manner provided for in paragraph (d),—
 
 and, unless repugnant to the context, includes all roads which have been or may hereafter be set apart, defined, proclaimed, or declared roads under any law or authority for the time being in force, and all bridges, culverts, drains, ferries, fords, gates, buildings, and other things thereto belonging, upon the line and within the limits of the road
 
 **stopping**, in relation to a road, includes diverting
 
-**urban area** means any area within the boundaries of any district within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that immediately before the 1st day of November 1989 was or formed part of any borough, town district, or community as those terms were then defined in that Act
+**urban area** means any area within the boundaries of any district within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that immediately before 1 November 1989 was or formed part of any borough, town district, or community as those terms were then defined in that Act
 
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) Any day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- (b) any day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 (2) Where land is taken or acquired under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the functioning indirectly of any road, the land so taken or acquired shall not constitute a road for the purposes of frontage to any land; and no person shall have any right of access to, on, under, over, or through the land so taken or acquired without the consent of the authority taking or acquiring the land.
 
+1981 No 35 [s 121](../1981/35-public-works-act-1981.md#DLM47338)
+
 <details><summary>Amendment history</summary>
 
-- Section 43 **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 43 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 43 **road**: amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
-- Section 43 **urban area**: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 43(1) **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 43(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 43(1) **road** paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
+- Section 43(1) **urban area**: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
-
-1981 No 35 [s 121](../1981/35-public-works-act-1981.md#DLM47338)
 
 ### Roads
 
@@ -1165,7 +1239,7 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 
 <a id="DLM175269"></a>
 
-#### 45
+#### 45 Provisions relating to construction of motorways to apply to roads constructed pursuant to middle line
 
 <details><summary>Amendment history</summary>
 
@@ -1203,7 +1277,7 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 
 (1) All roads in any area or district for which the Minister of Local Government is the territorial authority and which are not State highways shall be deemed to be Government roads under the control of the Minister.
 
-(2) Nothing in subsection (1) of this section shall apply to any road under the control of a Harbour Board.
+(2) Nothing in subsection (1) shall apply to any road under the control of a Harbour Board.
 
 1981 No 35 [s 125](../1981/35-public-works-act-1981.md#DLM47348)
 
@@ -1213,7 +1287,7 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 
 (1) All rights and powers vested in any local authority under [sections 331](../1974/66-local-government-act-1974.md#DLM420447), [332](../1974/66-local-government-act-1974.md#DLM420453), [334](../1974/66-local-government-act-1974.md#DLM420459), [335](../1974/66-local-government-act-1974.md#DLM420465), [337 to 341](../1974/66-local-government-act-1974.md#DLM420487), and [353](../1974/66-local-government-act-1974.md#DLM420693) of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may, in respect of any Government road, be exercised by the Minister.
 
-(2) The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject-matters referred to in paragraphs (13) to (20) and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974.
+(2) The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject matters referred to in paragraphs (13) to (20) and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974.
 
 (3) The Minister shall have power to do all things necessary to construct and maintain in good repair any road under the Minister's control, and in particular, but without limiting any power conferred on the Minister elsewhere in this Act, to do the following things:
 
@@ -1227,15 +1301,15 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 - (h) to stop, divert, or otherwise control the traffic upon any road temporarily while any work or investigation is being undertaken or for the structural protection of any part of the road:
 - (i) to close to traffic any road, or any part of a road, for such period as the Minister considers necessary to execute repairs or to remove any obstruction:
 - (j) to enter on any land and make such ditches, drains, and conduits as may be required to drain water from any road, and to keep such ditches, drains, and conduits open at all times for the flow of water; and to erect floodgates therein and to open or close them as the Minister thinks fit, doing as little damage as possible:
-- (k) to exercise the powers given by [section 74](#DLM175446) of this Act as if the road were a motorway:
+- (k) to exercise the powers given by [section 74](#DLM175446) as if the road were a motorway:
 - (l) to enter on any land so as to gain access to other land for the purposes of this subsection:
 - (m) to enter on any land and to remove from any culvert, river, stream, lake, or other water, any material which may be lodged in its bed or against its banks or against any bridge, dam, ford, or weir, and which may impede the free flow of water in its natural channel whereby any part of a road under the Minister's control may be damaged.
 
 (3A) Before exercising any power under subsection (3) that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the Minister (or an officer of the Agency acting on the Minister's behalf) must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
-(4) Entry shall not be made under subsection (3) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
+(4) Entry shall not be made under subsection (3) without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-(5) Before entering on any land pursuant to any power conferred by subsection (3) of this section, the Minister or an officer of the Agency acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+(5) Before entering on any land pursuant to any power conferred by subsection (3), the Minister or an officer of the Agency acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
 
 - (a) a description of the land affected; and
 - (b) the nature of any work to be carried out; and
@@ -1243,12 +1317,12 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 - (d) the approximate quantity of any material required; and
 - (e) the use proposed to be made of any material to be removed; and
 - (f) how and when entry is to be made; and
-- (g) a statement of the owner's or occupier's rights under subsection (6) of this section; and
+- (g) a statement of the owner's or occupier's rights under subsection (6); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the Minister or officer to appear before the Court at a time and place to be named in the summons.
+(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
 
-(7) If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+(7) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
 - (a) order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 - (b) direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit—
@@ -1263,9 +1337,6 @@ and all persons concerned shall be bound by any such order.
 
 - Section 48(3A): inserted, on 6 August 2010, by [section 22](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924936) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(5): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
-- Section 48(5): amended, on 1 July 1996, by [section 19(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368374) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 48(5): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 48(8): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1284,13 +1355,13 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 (1) The Agency (in the case of a bridge or culvert under its control) and the Minister (in the case of a bridge or culvert under the Minister's control) may give to the owner or to the occupier of any land situated within 200 metres of any such bridge or culvert and abutting upon any river or stream, notice in writing not to remove or permit to be removed any stone, earth, or other material from any part of his or her land in such manner as may be likely to cause damage to the bridge or culvert.
 
-(2) Nothing in subsection (1) of this section shall apply in respect of any mining operations carried out pursuant to a mining permit within the meaning of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+(2) Nothing in subsection (1) shall apply in respect of any mining operations carried out pursuant to a mining permit within the meaning of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 (3) Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to a District Court.
 
 (4) Every person so appealing, and the Agency or Minister, either personally or by their counsel, shall be entitled to be present and to be heard at the hearing of the appeal.
 
-(5) On hearing the appeal the Court may confirm, cancel, or vary the notice as it thinks fit.
+(5) On hearing the appeal the court may confirm, cancel, or vary the notice as it thinks fit.
 
 (6) Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on summary conviction to a fine not exceeding $500.
 
@@ -1301,9 +1372,6 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 - Section 50(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): substituted, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Section 50(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 50(4): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
-- Section 50(4): amended, on 1 July 1996, by [section 20(1)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368375) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 50(4): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 </details>
 
@@ -1331,7 +1399,7 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 and is liable on summary conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
 
-(3) Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the Court to pay the cost incurred by the Agency or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
+(3) Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the court to pay the cost incurred by the Agency or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
 
 (4) A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the information or complaint is laid—
 
@@ -1364,7 +1432,7 @@ and is liable on summary conviction to a fine not exceeding $1,000 and to a furt
 - (b) on any Government road, without the consent of the Minister; or
 - (c) on any road (including any State highway) under the control of a local authority, without the consent of the local authority.
 
-(2) Any consent under subsection (1) of this section may be given subject to such conditions as the Agency or the Minister or the local authority thinks fit for the protection and safety of the public or of the State highway, Government road, or road.
+(2) Any consent under subsection (1) may be given subject to such conditions as the Agency or the Minister or the local authority thinks fit for the protection and safety of the public or of the State highway, Government road, or road.
 
 (2A) The Agency and the Minister must each publish, on a publicly available Internet site, the criteria that the Agency and the Minister respectively will apply when considering whether to give consent under this section, and must apply those criteria when considering whether to give consent.
 
@@ -1390,14 +1458,14 @@ and is liable on summary conviction to a fine not exceeding $1,000 and to a furt
 
 #### 53 Poles, etc, on roads to be adjacent to boundaries
 
-(1) Notwithstanding anything to the contrary in any Act or rule of law but subject to paragraph (d) of this subsection, a pole or tower (other than a lighting standard required solely for effective road illumination or a support for a traffic sign or signal) shall not be erected or re-erected on any road outside the urban area of a district of a territorial authority otherwise than adjacent to the frontage line of the land adjoining the road, or as near thereto as is practicable, having regard to—
+(1) Notwithstanding anything to the contrary in any Act or rule of law but subject to paragraph (d), a pole or tower (other than a lighting standard required solely for effective road illumination or a support for a traffic sign or signal) shall not be erected or re-erected on any road outside the urban area of a district of a territorial authority otherwise than adjacent to the frontage line of the land adjoining the road, or as near thereto as is practicable, having regard to—
 
 - (a) the desirability of any cross-arms and wires not encroaching over the adjoining land:
 - (b) the necessity of ensuring that any telecommunications line or electricity transmission line is not susceptible to instability or to damage by, or interference from, natural causes, or trees or structures or other lines or transmission lines:
 - (c) the necessity of ensuring that any such line or transmission line is reasonably accessible for repair and maintenance:
 - (d) the necessity of complying with any other enactment by which express provision is made as to the distance of any pole or tower from any other thing, or as to the distance between poles or towers that support different lines or transmission lines.
 
-(2) Subsection (1) of this section shall not apply in any case—
+(2) Subsection (1) shall not apply in any case—
 
 - (a) when the Agency determines (after consultation with the authority having control of the road and the authority proposing to erect or re-erect a pole or tower) that the proposed position of any pole or tower, although not complying with that subsection, is such that the pole or tower will not be dangerous to vehicles and persons in them using any road; or
 - (b) if, in the public interest, it is essential that any pole or tower be re-erected without delay; or
@@ -1408,8 +1476,6 @@ and is liable on summary conviction to a fine not exceeding $1,000 and to a furt
 <details><summary>Amendment history</summary>
 
 - Section 53(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 53(2)(a): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
-- Section 53(2)(a): amended, on 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 </details>
 
@@ -1442,7 +1508,7 @@ the utility authority shall remove the structure within such period as may be sp
 
 (3) Where any structure that has been erected upon, in, over, or under any road by any utility authority, either before or after the commencement of this Act, is unsafe or is likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road as a public highway, the utility authority, after giving at least 5 working days' notice in writing to the controlling authority of its intention to do so, may remove the structure.
 
-(4) Subject to any agreement to the contrary, the reasonable costs incurred by a utility authority in so removing any structure and (where reasonably necessary) in re-erecting the structure (or an equivalent structure provided by the utility authority at its expense), including compensation payable to the owners and occupiers of the alternative site and a reasonable sum for proper overhead charges, shall, subject to subsection (5) of this section, be borne by the controlling authority and the utility authority in equal shares, and the amount payable to the utility authority may be recovered as a debt.
+(4) Subject to any agreement to the contrary, the reasonable costs incurred by a utility authority in so removing any structure and (where reasonably necessary) in re-erecting the structure (or an equivalent structure provided by the utility authority at its expense), including compensation payable to the owners and occupiers of the alternative site and a reasonable sum for proper overhead charges, shall, subject to subsection (5), be borne by the controlling authority and the utility authority in equal shares, and the amount payable to the utility authority may be recovered as a debt.
 
 (5) A controlling authority or a utility authority may apply to a District Court to vary the proportions in which the costs and compensation shall be borne; and, in exceptional circumstances where it is reasonable to do so, the District Court may, after hearing the parties, vary those proportions, and the decision of the District Court shall be final and binding on all parties.
 
@@ -1455,9 +1521,9 @@ the utility authority shall remove the structure within such period as may be sp
 
 shall be heard and determined by a District Court on application made to it in that behalf; and the decision of the District Court shall be final and binding on all parties. The costs and expenses of determining any dispute under this subsection shall be borne as the District Court may direct.
 
-(7) Notwithstanding anything to the contrary in subsection (6) of this section, the period within which any structure is required to be so removed may from time to time be extended by agreement between the parties or by a District Court on application made to it in that behalf.
+(7) Notwithstanding anything to the contrary in subsection (6), the period within which any structure is required to be so removed may from time to time be extended by agreement between the parties or by a District Court on application made to it in that behalf.
 
-(8) If the utility authority, after receiving notice under subsection (2) of this section, fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days' further notice of its intention to do so, may apply to a District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
+(8) If the utility authority, after receiving notice under subsection (2), fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days' further notice of its intention to do so, may apply to a District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
 
 (9) Nothing in the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or in any other Act or any rule of law shall cause or be deemed to have caused the right or title of the controlling authority of the road or of the authority in which the road is vested to be extinguished by reason of the road being occupied by any structure, and nothing in this or in any other Act or any rule of law shall entitle any utility authority to compensation otherwise than under this section for the removal of any structure from any road or in respect of the re-erection of any such structure (or equivalent structure), or in respect of any alteration of any road that necessitates any such removal or re-erection.
 
@@ -1474,7 +1540,7 @@ shall be heard and determined by a District Court on application made to it in t
 
 #### 55 Removal of trees, hedges, etc, that obscure visibility or interfere with public work
 
-(1) In this section and in [sections 56](#DLM175409) and [57](#DLM175410) of this Act, unless the context otherwise requires,—
+(1) In this section and in [sections 56](#DLM175409) and [57](#DLM175410), unless the context otherwise requires,—
 
 **cut down**, in relation to any tree, hedge, or shrub, includes the total removal of the tree, hedge, or shrub
 
@@ -1485,7 +1551,7 @@ shall be heard and determined by a District Court on application made to it in t
 
 and, in relation to a road, means the authority having control of the road
 
-**Road** includes a motorway, access way, and service lane.
+**road** includes a motorway, access way, and service lane.
 
 (2) The responsible authority may require the owner or occupier of any land adjoining a road or public work to do any of the following things:
 
@@ -1494,27 +1560,27 @@ and, in relation to a road, means the authority having control of the road
 - (c) to cut down, lower, or trim any tree, hedge, or shrub on any land that is in such a position that it interferes with or is damaging, or is likely to interfere with or damage, any road or public work or the construction, operation, or maintenance of any road or public work:
 - (d) to cut down or grub up, and remove any tree, hedge, or shrub that is obstructing a road or its drainage system owing to the growth of any vegetation or the spreading of roots upon or under the road up to its middle line:
 - (e) to cut down, lower, or trim any tree, hedge, or shrub or to lower or remove any wall, fence, or other structure, that in the opinion of the responsible authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
-- (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 51](#DLM175285) of this Act and notice of termination has not been issued.
+- (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 51](#DLM175285) and notice of termination has not been issued.
 
-(3) Within 10 working days after service of a notice under subsection (2) of this section, the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
+(3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
 
-(4) A copy of any such application shall be served on the responsible authority either before or immediately after it is lodged with the Court.
+(4) A copy of any such application shall be served on the responsible authority either before or immediately after it is lodged with the court.
 
-(5) The Registrar of the Court shall give notice of the time and place fixed for the hearing of the application to the applicant and the responsible authority, and they shall be entitled to be present and to be heard, either personally or by their counsel or by an officer of the responsible authority.
+(5) The Registrar of the court shall give notice of the time and place fixed for the hearing of the application to the applicant and the responsible authority, and they shall be entitled to be present and to be heard, either personally or by their counsel or by an officer of the responsible authority.
 
-(6) On hearing the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+(6) On hearing the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
 (7) Every person on whom a notice has been served under this section commits an offence against this Act if the person fails to comply with the requirement contained in the notice within 1 month after—
 
-- (a) the expiry of the time in which application may be made to a Court, if the person has not exercised that right; or
-- (b) the date of the Court's order, if an application to set aside the notice has been made and it has not been set aside; or
-- (c) the date on which any application to the Court has been withdrawn by the applicant—
+- (a) the expiry of the time in which application may be made to a court, if the person has not exercised that right; or
+- (b) the date of the court's order, if an application to set aside the notice has been made and it has not been set aside; or
+- (c) the date on which any application to the court has been withdrawn by the applicant—
 
 whichever is the later, and shall be liable on summary conviction to a fine not exceeding $500; and the responsible authority, by its employees or agents, may enter on the land in respect of which the requirement was made, carry out the required work, and recover the cost from the owner.
 
-(8) All costs and expenses incurred by a responsible authority in carrying out any work under subsection (7) of this section may be recovered from the person who failed to comply with the requirement as a debt due to the responsible authority.
+(8) All costs and expenses incurred by a responsible authority in carrying out any work under subsection (7) may be recovered from the person who failed to comply with the requirement as a debt due to the responsible authority.
 
-(9) The power of entry conferred by subsection (7) of this section may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
+(9) The power of entry conferred by subsection (7) may be exercised in addition to or instead of the laying of an information for an offence under that subsection.
 
 1981 No 35 [s 133](../1981/35-public-works-act-1981.md#DLM47366)
 
@@ -1522,7 +1588,7 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 56 Service of notice
 
-(1) If, under the provisions of [section 55](#DLM175402) of this Act, a requirement is made by a responsible authority, the requirement shall be by notice in writing signed by any person appointed either generally or specially by the responsible authority for the purpose of giving such notices and shall be served in accordance with [section 4](../1981/35-public-works-act-1981.md#DLM45738) of the Public Works Act 1981.
+(1) If, under the provisions of [section 55](#DLM175402), a requirement is made by a responsible authority, the requirement shall be by notice in writing signed by any person appointed either generally or specially by the responsible authority for the purpose of giving such notices and shall be served in accordance with [section 4](../1981/35-public-works-act-1981.md#DLM45738) of the Public Works Act 1981.
 
 (2) If the notice is served by being published in a newspaper, the responsible authority shall also affix a copy of the notice upon a conspicuous part of the property in respect of which the notice is issued, or on some public road adjacent to it.
 
@@ -1532,13 +1598,13 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 57 Emergency work on trees, etc
 
-(1) Notwithstanding anything in [section 55](#DLM175402) of this Act, if there is imminent danger to life or property, or a likelihood of serious interference with any road or public work, arising from any tree, hedge, plant, or debris, the responsible authority may, on giving such oral notice to the occupier or (if there is no occupier) the owner of the land on which the tree, hedge, plant, or debris is situated as is practicable in the circumstances, enter on the land and do such work as is necessary and sufficient to remove the danger or serious interference for such period as will be sufficient to enable the responsible authority to take action under section 55 of this Act in respect of any further work that may be necessary.
+(1) Notwithstanding anything in [section 55](#DLM175402), if there is imminent danger to life or property, or a likelihood of serious interference with any road or public work, arising from any tree, hedge, plant, or debris, the responsible authority may, on giving such oral notice to the occupier or (if there is no occupier) the owner of the land on which the tree, hedge, plant, or debris is situated as is practicable in the circumstances, enter on the land and do such work as is necessary and sufficient to remove the danger or serious interference for such period as will be sufficient to enable the responsible authority to take action under section 55 in respect of any further work that may be necessary.
 
 (2) If any responsible authority exceeds the powers conferred by this section or causes any unnecessary damage to be done, the work shall be deemed not to have been authorised by this section.
 
-(3) If, under subsection (1) of this section, entry is made on any land without notice, advice that entry has been so made shall be given to the owner or occupier of the land as soon thereafter as is practicable, and if the owner or occupier cannot be found, the notice shall be displayed in a prominent place on the land.
+(3) If, under subsection (1), entry is made on any land without notice, advice that entry has been so made shall be given to the owner or occupier of the land as soon thereafter as is practicable, and if the owner or occupier cannot be found, the notice shall be displayed in a prominent place on the land.
 
-(4) All costs and expenses incurred by a responsible authority in lawfully carrying out any work under this section may be recovered as a debt due to the responsible authority from the person who would have been liable to pay if the work had been done under [section 55](#DLM175402) of this Act.
+(4) All costs and expenses incurred by a responsible authority in lawfully carrying out any work under this section may be recovered as a debt due to the responsible authority from the person who would have been liable to pay if the work had been done under [section 55](#DLM175402).
 
 1981 No 35 [s 135](../1981/35-public-works-act-1981.md#DLM47375)
 
@@ -1548,14 +1614,14 @@ whichever is the later, and shall be liable on summary conviction to a fine not 
 
 #### 58 Minister may construct access ways and service lanes
 
-(1) Subject to subsection (2) of this section the Minister may, in accordance with the provisions of [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, from time to time lay out and construct proposed access ways and service lanes on land belonging to the Crown, and may in respect of such access ways and service lanes exercise all the powers, rights, duties, and authorities conferred on a council under that Part of that Act.
+(1) Subject to subsection (2) the Minister may, in accordance with the provisions of [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, from time to time lay out and construct proposed access ways and service lanes on land belonging to the Crown, and may in respect of such access ways and service lanes exercise all the powers, rights, duties, and authorities conferred on a council under that Part.
 
-(2) An access way or service lane shall not be laid out or constructed on any land under subsection (1) of this section without the written consent of—
+(2) An access way or service lane shall not be laid out or constructed on any land under subsection (1) without the written consent of—
 
 - (a) the lessee or licensee, if the land is held under lease or licence:
 - (b) the Minister of Railways, if the land is held for a railway:
 - (c) the Minister of Conservation, if the land is a public reserve or part of a public reserve:
-- (d) the Minister in charge of any Department of State that administers the land:
+- (d) the Minister in charge of any department of State that administers the land:
 - (e) the Minister of Lands, if the land is Crown land.
 
 (3) Where under any Act or other lawful authority the Crown is empowered to—
@@ -1594,15 +1660,15 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 #### 61 Powers and duties of Agency in relation to State highways
 
-(1) Subject to [section 62](#DLM175425) of this Act, the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all State highways under this Act, and any such powers shall be exercisable only pursuant to this Act.
+(1) Subject to [section 62](#DLM175425), the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all State highways under this Act, and any such powers shall be exercisable only pursuant to this Act.
 
 (2) All rights and powers vested in any local authority under [sections 331](../1974/66-local-government-act-1974.md#DLM420447), [332](../1974/66-local-government-act-1974.md#DLM420453), [334](../1974/66-local-government-act-1974.md#DLM420459), [335](../1974/66-local-government-act-1974.md#DLM420465), [337 to 341](../1974/66-local-government-act-1974.md#DLM420487), and [353](../1974/66-local-government-act-1974.md#DLM420693) of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may in respect of any State highway be exercised by the Agency.
 
 (2A) For the purpose of erecting any swing gate or cattle stop across any State highway, the provisions of [section 344](../1974/66-local-government-act-1974.md#DLM420620) of the Local Government Act 1974 shall apply as if references in that section to the council were references to the Agency.
 
-(2B) Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), or under regulations or rules made under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
+(2B) Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations or rules made under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
 
-(3) The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject-matters referred to in paragraphs (13) to (20), and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807)of the Local Government Act 1974.
+(3) The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject matters referred to in paragraphs (13) to (20), and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974.
 
 (4) The Agency shall have power to do all things necessary to construct and maintain in good repair any State highway, and in particular, but without limiting any power conferred on the Agency elsewhere in this Act, to do the following things:
 
@@ -1616,7 +1682,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - (h) to stop, divert, or otherwise control the traffic upon any State highway temporarily while any work or investigation is being undertaken or for the structural protection of any part of the State highway:
 - (i) to close to traffic any State highway, or any part of it, for such period as the Agency considers necessary to execute repairs or to remove any obstruction:
 - (j) subject to this section, to enter on any land and make such ditches, drains, and conduits as may be required to drain water from any State highway, and to keep such ditches, drains, and conduits open at all times for the flow of water; and to erect floodgates therein and to open or close them as the Agency thinks fit, doing as little damage as possible:
-- (k) to exercise the powers given by [section 74](#DLM175446) of this Act as if the State highway were a motorway:
+- (k) to exercise the powers given by [section 74](#DLM175446) as if the State highway were a motorway:
 - (l) subject to this section, to enter on any land so as to gain access to other land for the purposes of this subsection:
 - (m) subject to this section, to enter on any land and to remove from any culvert, river, stream, lake, or other water, any material which may be lodged in its bed or against its banks or against any bridge, dam, ford, or weir, and which may impede the free flow of water in its natural channel whereby any part of a State highway may be damaged.
 
@@ -1624,9 +1690,9 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 (5A) Before exercising any power under subsection (4) that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the Agency (or an officer of the Agency acting on the Agency's behalf) must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
-(6) Entry shall not be made under subsection (4) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
+(6) Entry shall not be made under subsection (4) without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-(7) Before entering on any land pursuant to any power conferred by subsection (4) of this section, the Agency or an officer of the Agency acting on the Authority's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+(7) Before entering on any land pursuant to any power conferred by subsection (4), the Agency or an officer of the Agency acting on the Agency's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
 
 - (a) a description of the land affected; and
 - (b) the nature of any work to be carried out; and
@@ -1634,12 +1700,12 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - (d) the approximate quantity of any material required; and
 - (e) the use proposed to be made of any material to be removed; and
 - (f) how and when entry is to be made; and
-- (g) a statement of the owner's or occupier's rights under subsection (8) of this section; and
+- (g) a statement of the owner's or occupier's rights under subsection (8); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the Agency, through any officer, or the officer, to appear before the Court at a time and place to be named in the summons.
+(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
 
-(9) If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+(9) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
 - (a) order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 - (b) direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit.
@@ -1655,10 +1721,12 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - Section 61 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2A) and (2B): inserted, on 29 July 1995, by [section 7](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368089) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61(2A): inserted, on 29 July 1995, by [section 7](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368089) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 61(2A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2B): inserted, on 29 July 1995, by [section 7](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368089) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61(2B): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2B): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110),.
+- Section 61(2B): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 61(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1679,9 +1747,9 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 (1) If the whole or any part of any Government road or State highway is unformed, the controlling authority of the road or highway may grant a lease or tenancy of the land or a licence to occupy the land on such terms and conditions as the controlling authority thinks fit.
 
-(2) Every lease or tenancy or licence granted under subsection (1) of this section shall be subject to the condition that it may be revoked without compensation if the controlling authority gives the lessee or licensee not less than 6 months' notice of its intention to revoke the lease or licence.
+(2) Every lease or tenancy or licence granted under subsection (1) shall be subject to the condition that it may be revoked without compensation if the controlling authority gives the lessee or licensee not less than 6 months' notice of its intention to revoke the lease or licence.
 
-(3) While any lease or tenancy or licence granted under subsection (1) of this section is in force, the status of the land as a road or highway shall be suspended.
+(3) While any lease or tenancy or licence granted under subsection (1) is in force, the status of the land as a road or highway shall be suspended.
 
 (4) All rents and profits derived from land under this section shall—
 
@@ -1707,7 +1775,7 @@ as the case may require.
 
 (2) Any activity relating to a State highway or part of it that is the subject of a delegation under subsection (1) may be proposed for inclusion in the relevant regional land transport programme by the territorial authority to which a delegation has been made under this section, and included in the programme as if it were a State highway activity.
 
-(3) Any delegation under subsection (1) of this section may be made only with the consent of the territorial authority concerned.
+(3) Any delegation under subsection (1) may be made only with the consent of the territorial authority concerned.
 
 (4) *\[Repealed\]*
 
@@ -1723,7 +1791,9 @@ as the case may require.
 
 - Section 62(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(2): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 62(4)–(6): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(4): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(5): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(6): repealed, on 29 July 1995, by [section 9](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368091) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(7): added, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1732,7 +1802,7 @@ as the case may require.
 
 #### 63 Delegations
 
-(1) Any delegation by the Agency of its functions, duties, or powers under [section 62](#DLM175425) of this Act shall be effected by a resolution of the Agency, and may be either absolute or subject to such conditions as the Agency may by that or any subsequent resolution determine.
+(1) Any delegation by the Agency of its functions, duties, or powers under [section 62](#DLM175425) shall be effected by a resolution of the Agency, and may be either absolute or subject to such conditions as the Agency may by that or any subsequent resolution determine.
 
 (2) Any such delegation, and any such delegation made by the National Roads Board before the commencement of this Act, may at any time be revoked or varied by resolution of the Agency.
 
@@ -1742,7 +1812,7 @@ as the case may require.
 
 - (a) the territorial authority shall exercise the delegated powers in its own name and shall be liable accordingly; and
 - (b) neither the Agency nor the Crown shall be answerable for any act or default of the territorial authority in the exercise of any powers so delegated; and
-- (c) the Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2) of this section.
+- (c) the Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2).
 
 (5) Any delegation by the National Roads Board to any person or body other than a territorial authority before the commencement of this Act is hereby revoked.
 
@@ -1763,9 +1833,9 @@ as the case may require.
 
 #### 64 Territorial authority may surrender delegated powers and duties
 
-(1) A territorial authority to which a delegation of functions, duties, or powers has been made pursuant to [section 62](#DLM175425) of this Act may surrender all or any of such delegated functions, duties, or powers to the Agency by giving notice in writing to that effect not later than 6 months before the end of the financial year of the Agency; and such notice shall take effect on the commencement of the following financial year.
+(1) A territorial authority to which a delegation of functions, duties, or powers has been made pursuant to [section 62](#DLM175425) may surrender all or any of such delegated functions, duties, or powers to the Agency by giving notice in writing to that effect not later than 6 months before the end of the financial year of the Agency; and such notice shall take effect on the commencement of the following financial year.
 
-(2) Nothing in subsection (1) of this section shall affect the right of the Agency to delegate, or a territorial authority to request delegation, under [section 62](#DLM175425) of this Act.
+(2) Nothing in subsection (1) shall affect the right of the Agency to delegate, or a territorial authority to request delegation, under [section 62](#DLM175425).
 
 <details><summary>Amendment history</summary>
 
@@ -1778,7 +1848,7 @@ as the case may require.
 
 #### 65 Agency may require territorial authority to relinquish property in State highway
 
-Where any delegation is revoked under [section 63](#DLM175427) of this Act or surrendered under [section 64](#DLM175428) of this Act the Agency may require the territorial authority to exercise the power conferred on it by [section 316(2)](../1974/66-local-government-act-1974.md#DLM420361) of the Local Government Act 1974 and relinquish the property in any State highway concerned.
+Where any delegation is revoked under [section 63](#DLM175427) or surrendered under [section 64](#DLM175428) the Agency may require the territorial authority to exercise the power conferred on it by [section 316(2)](../1974/66-local-government-act-1974.md#DLM420361) of the Local Government Act 1974 and relinquish the property in any State highway concerned.
 
 <details><summary>Amendment history</summary>
 
@@ -1791,7 +1861,7 @@ Where any delegation is revoked under [section 63](#DLM175427) of this Act or su
 
 #### 66 State highway policy to remain with Agency
 
-The Agency shall have full power and control over State highway policy notwithstanding any delegation pursuant to [section 62](#DLM175425) of this Act, and every territorial authority to which any delegation is so made shall comply with such policy as is communicated to it by the Agency from time to time.
+The Agency shall have full power and control over State highway policy notwithstanding any delegation pursuant to [section 62](#DLM175425), and every territorial authority to which any delegation is so made shall comply with such policy as is communicated to it by the Agency from time to time.
 
 <details><summary>Amendment history</summary>
 
@@ -1816,7 +1886,7 @@ The Agency shall have full power and control over State highway policy notwithst
 
 #### 68 Provision of other facilities
 
-(1) Subject to [section 17](#DLM174838) of this Act, the Agency may—
+(1) Subject to [section 17](#DLM174838), the Agency may—
 
 - (a) construct any vehicle parking place or parking building on land adjacent to, over, or under any State highway:
 - (b) construct and operate, or allow to be constructed and operated, on, over, under, or adjacent to any State highway, any building, facility, amenity, or service that the Agency considers to be desirable for the convenience of State highway users:
@@ -1854,7 +1924,7 @@ Whenever any difference of opinion arises as to the class or classes of traffic 
 
 #### 70 Bylaws
 
-Every bylaw in force in respect of any State highway on the commencement of this Act shall continue in force as if made by the Agency in respect of that State highway, unless and until it is revoked by the Agency or a territorial authority acting pursuant to a delegation under [section 62](#DLM175425) of this Act.
+Every bylaw in force in respect of any State highway on the commencement of this Act shall continue in force as if made by the Agency in respect of that State highway, unless and until it is revoked by the Agency or a territorial authority acting pursuant to a delegation under [section 62](#DLM175425).
 
 <details><summary>Amendment history</summary>
 
@@ -1871,21 +1941,21 @@ Every bylaw in force in respect of any State highway on the commencement of this
 (1) At the request of the Agency, the Governor-General may from time to time, by Order in Council published in the *Gazette*,—
 
 - (a) authorise the construction of any motorway, and in doing so state as nearly as possible the route of the motorway, and its 2 termini:
-- (b) declare any land, or any part of the air space above or the subsoil below the surface of any land, or any road, whether then actually constructed as a motorway or not, to be a motorway.
+- (b) declare any land, or any part of the airspace above or the subsoil below the surface of any land, or any road, whether then actually constructed as a motorway or not, to be a motorway.
 
 (2) Every Order in Council under this section may in the same manner from time to time be amended or revoked.
 
-(3) No request may be made under subsection (1) that affects or is likely to affect Maori land, land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995, land subject to any other Maori claims settlement Act, or Maori historical, cultural, or spiritual interests, unless the Agency has consulted,—
+(3) No request may be made under subsection (1) that affects or is likely to affect Māori land, land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995, land subject to any other Māori claims settlement Act, or Māori historical, cultural, or spiritual interests, unless the Agency has consulted,—
 
 - (a) in the case of land registered in the name of Pootatau Te Wherowhero or interests relating to that land, the land holding trustee (as defined in [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995):
-- (b) if any other Maori claims settlement Act requires consultation about the request, in accordance with that Act:
-- (c) in any other case, every iwi or hapu that, in the opinion of Transit, will or may be affected by the request.
+- (b) if any other Māori claims settlement Act requires consultation about the request, in accordance with that Act:
+- (c) in any other case, every iwi or hapū that, in the opinion of the Agency, will or may be affected by the request.
 
 (3A) The Agency must be satisfied after such consultation that the request should be made.
 
-(4) The Minister shall cause a copy of every Order in Council made under subsection (1)(b) of this section, and of every plan referred to in it, to be deposited in the office of the District Land Registrar; and on receipt of it the District Land Registrar shall note the Order in Council upon the appropriate folio of the proper register.
+(4) The Minister shall cause a copy of every Order in Council made under subsection (1)(b), and of every plan referred to in it, to be deposited in the office of the District Land Registrar; and on receipt of it the District Land Registrar shall note the Order in Council upon the appropriate folio of the proper register.
 
-(5) Where any land affected by any Order in Council made under subsection (1)(b) of this section is Maori land, the Minister shall cause a copy of that order to be deposited in the office of the Registrar of the Maori Land Court who shall record it in the records of the Court.
+(5) Where any land affected by any Order in Council made under subsection (1)(b) is Maori land, the Minister shall cause a copy of that order to be deposited in the office of the Registrar of the Maori Land Court who shall record it in the records of the court.
 
 (6) Every motorway declared as such by the Governor-General under [section 138](../1981/35-public-works-act-1981.md#DLM47389) of the Public Works Act 1981 and having that status under that Act immediately before the commencement of this Act is hereby deemed to have been declared to be a motorway under this Act.
 
@@ -1896,6 +1966,7 @@ Every bylaw in force in respect of any State highway on the commencement of this
 - Section 71(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 71(3): substituted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 71(3A): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -1917,7 +1988,7 @@ Every bylaw in force in respect of any State highway on the commencement of this
 
 #### 73 Power to construct motorways
 
-Subject to the restrictions specified in this Part of this Act and subject to [section 17](#DLM174838) of this Act, the Agency may do the following things in respect of any motorway declared under this Act:
+Subject to the restrictions specified in this Part and subject to [section 17](#DLM174838), the Agency may do the following things in respect of any motorway declared under this Act:
 
 - (a) construct works of every description and material necessary to the making of the motorway:
 - (b) take machinery and vehicles of any kind on to and across any land within the area set out in the notice defining the route of the motorway, and use the machinery and vehicles on that land:
@@ -1929,15 +2000,17 @@ Subject to the restrictions specified in this Part of this Act and subject to [s
 - (h) make or construct all such buildings, bridges, roads, approaches, and other structures and works in connection with the motorway as the Agency thinks necessary:
 - (i) construct such roads as the Agency thinks desirable for the purpose of giving access to any motorway:
 - (j) construct such roads, service lanes, or access ways as the Agency thinks desirable for the purpose of giving access to any land whose access is severed by a motorway:
-- (k) exercise the powers, rights, duties, and liabilities vested in or imposed on the Minister as if the motorway were a Government road for the purposes of [section 48](#DLM175274) of this Act.
+- (k) exercise the powers, rights, duties, and liabilities vested in or imposed on the Minister as if the motorway were a Government road for the purposes of [section 48](#DLM175274).
 
 1981 No 35 [s 140](../1981/35-public-works-act-1981.md#DLM47393)
 
 <details><summary>Amendment history</summary>
 
 - Section 73: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(a) and (b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 73(e) and (f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 73(b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 73(d): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 73(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 73(f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 73(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(j): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1962,12 +2035,12 @@ Subject to the restrictions specified in this Part of this Act and subject to [s
 - (a) a description of the land affected; and
 - (b) a detailed statement of the use proposed to be made of the land; and
 - (c) when and for how long such use is intended; and
-- (d) a statement of the owner or occupier's rights under subsection (3) of this section; and
+- (d) a statement of the owner or occupier's rights under subsection (3); and
 - (e) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the Court at a time and place to be named in the summons; and upon any such application the Court may issue a summons accordingly.
+(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
 
-(4) If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+(4) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
 - (a) order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 - (b) direct that the land be occupied and used in such manner and subject to such limitations and restrictions as it thinks fit,—
@@ -1996,7 +2069,7 @@ if reasonable and sufficient access to the nearest road crossing over or under t
 
 (2) If any question arises as to whether other reasonable and sufficient access is so available, it shall be determined in such manner as is agreed upon between the owners and occupiers of the land, the territorial authority having the control of roads in the district, and the Agency.
 
-(3) If no such agreement is reached, all claims for compensation in respect of the matters referred to in subsection (1) of this section shall be determined in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), but no compensation shall be awarded if in the opinion of the Land Valuation Tribunal other reasonable and sufficient access is so available.
+(3) If no such agreement is reached, all claims for compensation in respect of the matters referred to in subsection (1) shall be determined in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), but no compensation shall be awarded if in the opinion of the Land Valuation Tribunal other reasonable and sufficient access is so available.
 
 1981 No 35 [s 142](../1981/35-public-works-act-1981.md#DLM47397)
 
@@ -2025,7 +2098,7 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 (3) Where the Agency is satisfied that alternative access has become available to any land that has been granted an access under this section, the Agency may close any access provided under this section on giving not less than 3 months' notice in writing to the owner and occupier of the land affected.
 
-(4) If the owner or occupier of the land to which subsection (1) of this section applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the Court thereon shall be final.
+(4) If the owner or occupier of the land to which subsection (1) applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the court thereon shall be final.
 
 1981 No 35 [s 143](../1981/35-public-works-act-1981.md#DLM47399)
 
@@ -2049,9 +2122,9 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 (2) Before commencing any such alteration, the Agency shall cause a plan of it to be prepared and to be submitted to the local authority having the control of the work proposed to be altered, or to the owner of the water supply pipe or gas supply pipe, power supply, or link, or other work, as the case may be.
 
-(3) If the local authority or owner objects to the proposed alteration, the Agency shall appoint a competent person to confer with the local authority or owner, and, if possible, to agree with the local authority or the owner as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the Court thereon shall be final.
+(3) If the local authority or owner objects to the proposed alteration, the Agency shall appoint a competent person to confer with the local authority or owner, and, if possible, to agree with the local authority or the owner as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the court thereon shall be final.
 
-(4) The Agency may at any time interfere with any such road, public work, pipe, power supply, or link so far as is necessary to effect all necessary repairs on any motorway lawfully constructed thereon, but shall give to such local authority or owner not less than 10 working days' notice of its intention to do so, except in the circumstances set out in subsection (5) of this section.
+(4) The Agency may at any time interfere with any such road, public work, pipe, power supply, or link so far as is necessary to effect all necessary repairs on any motorway lawfully constructed thereon, but shall give to such local authority or owner not less than 10 working days' notice of its intention to do so, except in the circumstances set out in subsection (5).
 
 (5) In any emergency or danger the Agency may carry out forthwith all such works as appear to it to be necessary, and shall as soon as possible give notice of doing so to such local authority or owner.
 
@@ -2101,16 +2174,16 @@ Neither the Crown nor any local authority nor any other person shall place any w
 
 (1) No part of any motorway shall be opened for public traffic until it has been inspected by some proper person appointed by the Agency for the purpose, and until that person has reported to the Agency that he or she has inspected the whole of that part and that it is in good and efficient repair and may safely and conveniently be used for public traffic.
 
-(2) If, in the opinion of the Agency or of any officer of the Agency, any part of any motorway cannot safely be used for public traffic, the Agency or officer may temporarily close that part for public traffic by such means as are immediately available pending inspection and action by the Agency in accordance with subsection (3) of this section.
+(2) If, in the opinion of the Agency or of any officer of the Agency, any part of any motorway cannot safely be used for public traffic, the Agency or officer may temporarily close that part for public traffic by such means as are immediately available pending inspection and action by the Agency in accordance with subsection (3).
 
-(3) If any part of any motorway has been inspected by some proper person appointed by the Agency for the purpose, and that person has reported to the Agency that he or she has inspected the part and that it cannot safely and conveniently be used for public traffic, the Agency may fence off and close such part of the motorway as it may consider necessary or expedient, and thereafter the provisions of subsection (1) of this section shall apply as if the part of the motorway so closed had not been opened for public traffic.
+(3) If any part of any motorway has been inspected by some proper person appointed by the Agency for the purpose, and that person has reported to the Agency that he or she has inspected the part and that it cannot safely and conveniently be used for public traffic, the Agency may fence off and close such part of the motorway as it may consider necessary or expedient, and thereafter the provisions of subsection (1) shall apply as if the part of the motorway so closed had not been opened for public traffic.
 
-(4) The Agency may open for the use of traffic or any specified category of traffic any land held for motorway purposes notwithstanding that it has not been declared to be a motorway under [section 71](#DLM175437) of this Act.
+(4) The Agency may open for the use of traffic or any specified category of traffic any land held for motorway purposes notwithstanding that it has not been declared to be a motorway under [section 71](#DLM175437).
 
-(5) While any land is open for the use of any traffic or category of traffic pursuant to subsection (4) of this section the land shall be deemed to be—
+(5) While any land is open for the use of any traffic or category of traffic pursuant to subsection (4) the land shall be deemed to be—
 
-- (a) a road for the purposes of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and of any regulations or rules in force under either of those Acts; and
-- (b) a motorway for the purposes of any regulations in force under this Act relating to motorways and of [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962.
+- (a) a road for the purposes of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and of any regulations or rules in force under either of those Acts; and
+- (b) a motorway for the purposes of any regulations in force under this Act relating to motorways.
 
 1981 No 35 [s 146](../1981/35-public-works-act-1981.md#DLM47705)
 
@@ -2120,7 +2193,9 @@ Neither the Crown nor any local authority nor any other person shall place any w
 - Section 79(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79(5)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(5)(a): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 79(5)(b): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -2128,9 +2203,9 @@ Neither the Crown nor any local authority nor any other person shall place any w
 
 #### 80 Maintenance and control of motorways
 
-(1) Subject to the provisions of this Part of this Act, the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all motorways, and for that purpose shall have all the powers and rights vested in it by this Act as if every motorway were a State highway.
+(1) Subject to the provisions of this Part, the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all motorways, and for that purpose shall have all the powers and rights vested in it by this Act as if every motorway were a State highway.
 
-(2) For the avoidance of doubt it is declared that all the provisions of [section 62](#DLM175425) of this Act, shall apply in respect of any motorway that is not a State highway.
+(2) For the avoidance of doubt it is declared that all the provisions of [section 62](#DLM175425), shall apply in respect of any motorway that is not a State highway.
 
 1981 No 35 [s 147](../1981/35-public-works-act-1981.md#DLM47707)
 
@@ -2147,15 +2222,15 @@ Neither the Crown nor any local authority nor any other person shall place any w
 
 (1) Except as provided in this section, motorways shall, for the purposes of the provisions of this Act relating to the cost of constructing and maintaining State highways, be deemed to be State highways, and no local authority shall be required to contribute to the cost of any motorway.
 
-(2) Any local authority that desires to construct a motorway within its district may include as a project in its land transport programme submitted pursuant to this Act its proposals as to the general route proposed to be followed and for financing the motorway if authorised, and, if the Agency is satisfied that the proposals are reasonable and that the local authority is in a position to carry them into effect, the Agency may request that the motorway be authorised under [section 71](#DLM175437) of this Act.
+(2) Any local authority that desires to construct a motorway within its district may include as a project in its land transport programme submitted pursuant to this Act its proposals as to the general route proposed to be followed and for financing the motorway if authorised, and, if the Agency is satisfied that the proposals are reasonable and that the local authority is in a position to carry them into effect, the Agency may request that the motorway be authorised under [section 71](#DLM175437).
 
 (3) If the motorway is so authorised before any work relating to the construction of the motorway is commenced, the Agency and the local authority or local authorities concerned shall agree upon the apportionment between them of the costs, powers, functions, duties, and liabilities relating to the construction, maintenance, and control of the motorway.
 
-(4) Every request by a local authority for financial assistance from the Agency in respect of a motorway referred to in subsection (2) of this section shall be included in the local roading part of the land transport programme of the local authority or local authorities proposing such motorway.
+(4) Every request by a local authority for financial assistance from the Agency in respect of a motorway referred to in subsection (2) shall be included in the local roading part of the land transport programme of the local authority or local authorities proposing such motorway.
 
 (5) Every agreement made under this section shall be subject to the construction of the motorway being deferred or accelerated from time to time by the Agency or the local authority, as the Agency or any local authority that is contributing to the cost of it is able to provide money to pay for the work:
 
-Provided that if any question arises as to whether any contributory other than the local authority at whose request the motorway was approved is able to find the whole or any part of its contribution in any year the question shall be determined by the Agency, whose decision shall be final.
+provided that if any question arises as to whether any contributory other than the local authority at whose request the motorway was approved is able to find the whole or any part of its contribution in any year the question shall be determined by the Agency, whose decision shall be final.
 
 1953 No 118 s 39
 
@@ -2177,7 +2252,7 @@ Provided that if any question arises as to whether any contributory other than t
 
 - (a) in or on a vehicle that is entitled to be on the motorway; or
 - (b) on the motorway as a result of any crash, breakdown, or other emergency; or
-- (c) on the motorway in connection with any work that is authorised by the Agency or under any enactment to be carried out on the motorway or any work that is being carried out pursuant to a delegation granted by the Agency under [section 62](#DLM175425) of this Act; or
+- (c) on the motorway in connection with any work that is authorised by the Agency or under any enactment to be carried out on the motorway or any work that is being carried out pursuant to a delegation granted by the Agency under [section 62](#DLM175425); or
 - (d) on the motorway for the purposes of enforcing any enactment.
 
 (2) No person shall cause or permit any animal or thing that is or ought to be under that person's control to be on any motorway unless—
@@ -2186,10 +2261,10 @@ Provided that if any question arises as to whether any contributory other than t
 - (b) it is on the motorway for the purposes of assisting at any crash, breakdown, or other emergency; or
 - (c) it is on the motorway in connection with any work that is—
   - (i) authorised by the Agency or under any enactment to be carried out on the motorway; or
-  - (ii) being carried out pursuant to a delegation by the Agency under [section 62](#DLM175425) of this Act; or
+  - (ii) being carried out pursuant to a delegation by the Agency under [section 62](#DLM175425); or
 - (d) it is expressly authorised by any enactment to be on a motorway.
 
-(3) The owner or person in charge of any animal or thing which is on a motorway in breach of subsection (2) of this section shall be liable for any damage that may result from collision with or attempted avoidance of the animal or thing, unless the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
+(3) The owner or person in charge of any animal or thing which is on a motorway in breach of subsection (2) shall be liable for any damage that may result from collision with or attempted avoidance of the animal or thing, unless the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
 
 1981 No 35 [s 148](../1981/35-public-works-act-1981.md#DLM47709)
 
@@ -2226,7 +2301,7 @@ A person may operate any vehicle or combination of vehicles on a motorway if—
 
 (1) A person driving a vehicle shall not enter, cross, or leave any motorway except at a motorway, State highway, or road from which vehicular access to the motorway has been constructed and is authorised by the Agency, and subject to such conditions as may be approved and publicly notified by the Minister on the recommendation of the Agency.
 
-(2) Notwithstanding subsection (1) of this section, the Agency may, in writing, subject to such conditions (whether as to payment or otherwise) as it thinks fit, authorise the construction and use of a special access to any property or any part of a property adjoining the motorway to which access is not reasonably available from another road.
+(2) Notwithstanding subsection (1), the Agency may, in writing, subject to such conditions (whether as to payment or otherwise) as it thinks fit, authorise the construction and use of a special access to any property or any part of a property adjoining the motorway to which access is not reasonably available from another road.
 
 1981 No 35 [s 148B](../1981/35-public-works-act-1981.md#DLM47709)
 
@@ -2261,14 +2336,14 @@ The engineer in charge of the construction or maintenance of any motorway shall 
 
 (1) Every person commits an offence who—
 
-- (a) acts in contravention of or fails to comply in any respect with any provision of [section 82](#DLM175457) of this Act; or
-- (b) acts in contravention of or fails to comply in any respect with any provision of [section 83](#DLM175458) of this Act; or
-- (c) fails to comply with any condition specified in any authorisation granted under [section 84](#DLM175459) of this Act; or
+- (a) acts in contravention of or fails to comply in any respect with any provision of [section 82](#DLM175457); or
+- (b) acts in contravention of or fails to comply in any respect with any provision of [section 83](#DLM175458); or
+- (c) fails to comply with any condition specified in any authorisation granted under [section 84](#DLM175459); or
 - (d) uses or makes any unauthorised crossing place on to a motorway,—
 
 and is liable on summary conviction to a fine not exceeding $500.
 
-(2) The owner or person in charge of any animal or thing which is on a motorway in breach of [section 82(2)](#DLM175457) of this Act shall not be guilty of an offence under subsection (1) of this section if the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
+(2) The owner or person in charge of any animal or thing which is on a motorway in breach of [section 82(2)](#DLM175457) shall not be guilty of an offence under subsection (1) if the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
 
 ### Limited access roads
 
@@ -2286,11 +2361,11 @@ and is liable on summary conviction to a fine not exceeding $500.
 
 (5) The Agency may from time to time, by notice in the *Gazette* and publicly notified, revoke the status of limited access road from any State highway or part of it—
 
-- (a) which has been created a limited access road under either subsection (1) or subsection (2) of this section, but subject to [section 96(1)](#DLM175476) of this Act; or
-- (b) which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to [section 96(1)](#DLM175476) of this Act; or
-- (c) whose administration has passed to the Agency under [section 96(2)](#DLM175476) of this Act.
+- (a) which has been created a limited access road under either subsection (1) or subsection (2), but subject to [section 96(1)](#DLM175476); or
+- (b) which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to [section 96(1)](#DLM175476); or
+- (c) whose administration has passed to the Agency under [section 96(2)](#DLM175476).
 
-(6) Where any land becomes State highway by virtue of [section 238(1)(c)](../1991/69-resource-management-act-1991.md#DLM237298) of the Resource Management Act 1991 and [section 60](#DLM175415) of this Act, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
+(6) Where any land becomes State highway by virtue of [section 238(1)(c)](../1991/69-resource-management-act-1991.md#DLM237298) of the Resource Management Act 1991 and [section 60](#DLM175415), and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
 1981 No 35 [s 153](../1981/35-public-works-act-1981.md#DLM47722)
 
@@ -2308,9 +2383,9 @@ and is liable on summary conviction to a fine not exceeding $500.
 
 #### 89 Provisions of Acts relating to roads to apply to limited access roads
 
-Subject to the provisions of this Part of this Act, the provisions of this Act and of every other enactment relating to roads shall, so far as they are applicable and with the necessary modifications, apply to—
+Subject to the provisions of this Part, the provisions of this Act and of every other enactment relating to roads shall, so far as they are applicable and with the necessary modifications, apply to—
 
-- (a) all limited access roads, whether declared under [section 88(1)](#DLM175464) of this Act, or purchased, set apart, acquired, or declared pursuant to section 88(2) of this Act, or created as such under section 4 of the Public Works Amendment Act 1963 or [section 153](../1981/35-public-works-act-1981.md#DLM47722) of the Public Works Act 1981, or whose administration has passed to the Agency under [section 96(2)](#DLM175476) of this Act; and
+- (a) all limited access roads, whether declared under [section 88(1)](#DLM175464), or purchased, set apart, acquired, or declared pursuant to section 88(2), or created as such under section 4 of the Public Works Amendment Act 1963 or [section 153](../1981/35-public-works-act-1981.md#DLM47722) of the Public Works Act 1981, or whose administration has passed to the Agency under [section 96(2)](#DLM175476); and
 - (b) the purchase and acquisition of land for limited access road, and the setting apart or declaring of land as limited access road.
 
 1981 No 35 [s 154](../1981/35-public-works-act-1981.md#DLM47724)
@@ -2325,9 +2400,9 @@ Subject to the provisions of this Part of this Act, the provisions of this Act a
 
 #### 90 Access to and from land
 
-(1) Each parcel of land that adjoins or has legal access to a State highway or part of a State highway which is a limited access road and that does not have reasonably practicable alternative legal access to some other road, shall be entitled to at least 1 crossing place at which vehicles are permitted to proceed to and from the limited access road from and to the parcel of land. The location of each crossing place shall be specified by the Agency from time to time by notice issued to the owner under [section 91](#DLM175469) of this Act.
+(1) Each parcel of land that adjoins or has legal access to a State highway or part of a State highway which is a limited access road and that does not have reasonably practicable alternative legal access to some other road, shall be entitled to at least 1 crossing place at which vehicles are permitted to proceed to and from the limited access road from and to the parcel of land. The location of each crossing place shall be specified by the Agency from time to time by notice issued to the owner under [section 91](#DLM175469).
 
-(2) In this section and in [section 91](#DLM175469) of this Act, the expression **parcel of land** means a parcel of land that can legally be transferred to a person other than an owner of adjoining land without the dedication of any further land as public road and without the deposit of any further plan, but the Agency may deem 2 or more adjoining parcels of land in the same certificate of title to be a parcel of land for the purposes of this section and of section 91 of this Act.
+(2) In this section and in [section 91](#DLM175469), the expression **parcel of land** means a parcel of land that can legally be transferred to a person other than an owner of adjoining land without the dedication of any further land as public road and without the deposit of any further plan, but the Agency may deem 2 or more adjoining parcels of land in the same certificate of title to be a parcel of land for the purposes of this section and of section 91.
 
 1981 No 35 [s 155](../1981/35-public-works-act-1981.md#DLM47726)
 
@@ -2346,12 +2421,12 @@ Subject to the provisions of this Part of this Act, the provisions of this Act a
 
 - (a) by notice to the owner of the parcel of land affected—
   - (i) authorise, subject to such conditions (if any) as it may impose, any crossing place, whether formed or not, at which vehicles may proceed to and from the limited access road from and to any specified parcel of land:
-  - (ii) specify the location of any crossing place, whether authorised under [section 90](#DLM175467) of this Act or under this section:
-  - (iii) cancel the right to use any crossing place, whether authorised under [section 90](#DLM175467) of this Act or under this section or located by a specification under subparagraph (ii) of this paragraph, if the parcel of land has reasonably practicable legal access to some other road or has another authorised crossing place:
+  - (ii) specify the location of any crossing place, whether authorised under [section 90](#DLM175467) or under this section:
+  - (iii) cancel the right to use any crossing place, whether authorised under [section 90](#DLM175467) or under this section or located by a specification under subparagraph (ii), if the parcel of land has reasonably practicable legal access to some other road or has another authorised crossing place:
   - (iv) cancel or vary all or any of the conditions imposed under this section, or impose further conditions, or vary the location of any authorised crossing place:
 - (b) construct any road or service lane that it may be expedient to construct to give access, whether additional or not, to any land adjoining or near the limited access road.
 
-(2) Any notice given by the Agency under this section may be registered by the Agency under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) against every certificate of title, provisional register, or other instrument of title registered or lodged in the District Land Registrar's office that is affected by the notice by lodging with the District Land Registrar two copies of the notice.
+(2) Any notice given by the Agency under this section may be registered by the Agency under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) against every certificate of title, provisional register, or other instrument of title registered or lodged in the District Land Registrar's office that is affected by the notice by lodging with the District Land Registrar 2 copies of the notice.
 
 (3) Each copy of any notice given under this section shall identify the land to which it relates, including the certificate of title reference for the land affected by the notice.
 
@@ -2364,16 +2439,20 @@ Subject to the provisions of this Part of this Act, the provisions of this Act a
 
 (5) The entry by the District Land Registrar on a certificate of title, provisional register, or other instrument of title registered or lodged in his or her office of the particulars of a notice is evidence of the existence of the notice but does not create any estate or interest under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-(6) Any notice entered by the District Land Registrar under subsection (4)(c) of this section may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
+(6) Any notice entered by the District Land Registrar under subsection (4)(c) may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
 
 1981 No 35 [s 156](../1981/35-public-works-act-1981.md#DLM47728)
 
 <details><summary>Amendment history</summary>
 
 - Section 91(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(2) to (6): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(2): added, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(3): added, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(4): added, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(5): added, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(6): added, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 91(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2386,7 +2465,7 @@ Without restricting any provision of any other Act, it is hereby declared that a
 
 - (a) at a motorway, road, or service lane from which vehicles might lawfully be driven or moved on to the State highway or part thereof immediately before its creation as a limited access road:
 - (b) at a motorway, road, or service lane from which vehicular access to the limited access road has been authorised by the Agency and subject to such conditions as it may approve:
-- (c) at a crossing place authorised and specified by the Agency and subject to such conditions as are for the time being imposed by the Agency in accordance with [section 91](#DLM175469) of this Act.
+- (c) at a crossing place authorised and specified by the Agency and subject to such conditions as are for the time being imposed by the Agency in accordance with [section 91](#DLM175469).
 
 1981 No 35 [s 157](../1981/35-public-works-act-1981.md#DLM47730)
 
@@ -2405,7 +2484,7 @@ Without restricting any provision of any other Act, it is hereby declared that a
 
 (2) Any person aggrieved at—
 
-- (a) the refusal of the Agency to request the Minister to issue a notice under subsection (1) of this section or at the refusal of the Minister to issue such a notice; or
+- (a) the refusal of the Agency to request the Minister to issue a notice under subsection (1) or at the refusal of the Minister to issue such a notice; or
 - (b) any condition subject to which any such notice is issued—
 
 may object in writing to the Environment Court within 30 days after being notified of such refusal or conditions.
@@ -2417,7 +2496,7 @@ may object in writing to the Environment Court within 30 days after being notifi
 <details><summary>Amendment history</summary>
 
 - Section 93(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- “Environment Court” in section 93(2): substituted, on 2 September 1996, for the words “Planning Tribunal” pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 93(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 93(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2426,17 +2505,17 @@ may object in writing to the Environment Court within 30 days after being notifi
 
 #### 94 Requirements relating to declaration of limited access road
 
-The following provisions shall apply in respect of the declaration under [section 88(1)](#DLM175464) of this Act of a limited access road:
+The following provisions shall apply in respect of the declaration under [section 88(1)](#DLM175464) of a limited access road:
 
 - (a) every such declaration shall refer to a plan showing—
   - (i) the road or part of a road to which the declaration relates:
   - (ii) any crossing places to be authorised:
   - (iii) the boundaries of all road frontages of each parcel of land adjoining the road or part to which the declaration relates:
   - (iv) the boundaries of all other types (if any) of legal access (whether rights of way, roadlines, private roads, or any other types whatever) connecting the road or part to any other parcel of land:
-  - (v) the title references of every parcel of land to which subparagraph (iii) or subparagraph (iv) of this paragraph applies:
+  - (v) the title references of every parcel of land to which subparagraph (iii) or subparagraph (iv) applies:
 - (b) every such declaration shall indicate where the plan is held and may be inspected:
 - (c) the Agency shall cause to be forwarded to the District Land Registrar a copy of the declaration as gazetted, together with a certificate signed by a duly authorised officer of the Agency, setting out by sufficient descriptions and title references every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the District Land Registrar shall record it against the titles to all the parcels of land described in it:
-- (d) where any land affected by the declaration is Maori land the authority shall cause to be deposited in the office of the Registrar of the Maori Land Court a copy of the declaration as gazetted, together with a certificate in the form and containing the details specified in paragraph (c) of this section, and the Registrar shall record the declaration and the certificate in the records of the Court:
+- (d) where any land affected by the declaration is Maori land the Agency shall cause to be deposited in the office of the Registrar of the Maori Land Court a copy of the declaration as gazetted, together with a certificate in the form and containing the details specified in paragraph (c), and the Registrar shall record the declaration and the certificate in the records of the court:
 - (e) the Agency shall cause a copy of the declaration and plan to be sent to every territorial authority in whose district the limited access road or part is situated:
 - (f) the Agency shall cause a copy of the declaration as published in the *Gazette* to be served on the owners and occupiers of all land which is affected by the declaration, so far as they can be ascertained.
 
@@ -2445,6 +2524,7 @@ The following provisions shall apply in respect of the declaration under [sectio
 <details><summary>Amendment history</summary>
 
 - Section 94(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 94(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 94(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 94(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -2454,19 +2534,19 @@ The following provisions shall apply in respect of the declaration under [sectio
 
 #### 95 Certificate of land affected to be forwarded to District Land Registrar
 
-(1) Where any land is purchased, set apart, or otherwise acquired for, or declared to be, a limited access road under [section 88(2)](#DLM175464) of this Act, there shall be forwarded to the District Land Registrar a certificate by a duly authorised officer of the Agency that the land referred to in it by sufficient descriptions and title references comprises every parcel of land that is affected by that limited access road, either by reason of—
+(1) Where any land is purchased, set apart, or otherwise acquired for, or declared to be, a limited access road under [section 88(2)](#DLM175464), there shall be forwarded to the District Land Registrar a certificate by a duly authorised officer of the Agency that the land referred to in it by sufficient descriptions and title references comprises every parcel of land that is affected by that limited access road, either by reason of—
 
 - (a) the parcel of land adjoining the limited access road; or
 - (b) the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road—
 
 and the District Land Registrar shall record the certificate against the titles so specified.
 
-(2) Where any land to which subsection (1) of this section applies is Maori land then the provisions of that subsection shall apply, in addition, as if the District Land Registrar were the Registrar of the Maori Land Court, who shall record the certificate in the records of that Court.
+(2) Where any land to which subsection (1) applies is Maori land then the provisions of that subsection shall apply, in addition, as if the District Land Registrar were the Registrar of the Maori Land Court, who shall record the certificate in the records of that court.
 
 (3) Where the Agency revokes the status of limited access road from any State highway or part, it shall cause a copy of the *Gazette* notice, together with a certificate signed by a duly authorised officer of the Agency setting out by sufficient descriptions and title references all parcels of land affected by the revocation, to be forwarded to—
 
 - (a) the District Land Registrar, who shall record the certificate against the titles to all the parcels of land so described; and
-- (b) the Registrar of the Maori Land Court, if any of the land affected is Maori land, who shall record the certificate in the records of the Court; and
+- (b) the Registrar of the Maori Land Court, if any of the land affected is Maori land, who shall record the certificate in the records of the court; and
 - (c) every territorial authority in whose district the State highway or part is situated; and
 - (d) the owner and occupier of each parcel of land so described.
 
@@ -2485,7 +2565,7 @@ and the District Land Registrar shall record the certificate against the titles 
 
 (1) If any limited access road which is a State highway ceases to be a State highway, it shall thereupon be deemed to be a limited access road created under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and the administration of that road shall pass to the territorial authority responsible for the control of roads in the district.
 
-(2) If any limited access road which is not a State highway becomes a State highway, it shall thereupon be deemed to be a limited access road created under this Part of this Act and the administration of that road shall pass to the Agency.
+(2) If any limited access road which is not a State highway becomes a State highway, it shall thereupon be deemed to be a limited access road created under this Part and the administration of that road shall pass to the Agency.
 
 1981 No 35 [s 161](../1981/35-public-works-act-1981.md#DLM47738)
 
@@ -2501,8 +2581,8 @@ and the District Land Registrar shall record the certificate against the titles 
 
 Every person commits an offence who—
 
-- (a) acts in contravention of or fails to comply in any respect with any provision of [section 92](#DLM175471) of this Act; or
-- (b) fails to comply with any condition specified in any authorisation granted under [section 91](#DLM175469) or [section 92](#DLM175471) of this Act; or
+- (a) acts in contravention of or fails to comply in any respect with any provision of [section 92](#DLM175471); or
+- (b) fails to comply with any condition specified in any authorisation granted under [section 91](#DLM175469) or [section 92](#DLM175471); or
 - (c) uses or makes any unauthorised crossing place on to a limited access road,—
 
 and is liable on summary conviction to a fine not exceeding $500.
@@ -2513,7 +2593,7 @@ and is liable on summary conviction to a fine not exceeding $500.
 
 #### 98 Compensation
 
-Every person having an estate or interest in land which is injuriously affected by the creation of a limited access road under [section 88](#DLM175464) of this Act shall, notwithstanding [section 60](../1981/35-public-works-act-1981.md#DLM46353) of the Public Works Act 1981, be entitled to full compensation from the Crown under [Part 5](../1981/35-public-works-act-1981.md#DLM46329) of that Act.
+Every person having an estate or interest in land which is injuriously affected by the creation of a limited access road under [section 88](#DLM175464) shall, notwithstanding [section 60](../1981/35-public-works-act-1981.md#DLM46353) of the Public Works Act 1981, be entitled to full compensation from the Crown under [Part 5](../1981/35-public-works-act-1981.md#DLM46329) of that Act.
 
 1981 No 35 [s 163](../1981/35-public-works-act-1981.md#DLM47742)
 
@@ -2523,7 +2603,7 @@ Every person having an estate or interest in land which is injuriously affected 
 
 <details><summary>Amendment history</summary>
 
-- Part 5: repealed, on 9 September 2004, by [section 44](../2003/118-land-transport-management-act-2003.md#DLM227546) of the Land Transport Management Act 2003 (2003 No 118)..
+- Part 5: repealed, on 9 September 2004, by [section 44](../2003/118-land-transport-management-act-2003.md#DLM227546) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -2591,13 +2671,13 @@ Every person having an estate or interest in land which is injuriously affected 
 
 #### 103 Amount of excise duty and refunds may be altered by Order in Council
 
-1962 No 135 [s 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
-
 <details><summary>Amendment history</summary>
 
 - Section 103: repealed, on 16 May 1998, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM175905"></a>
 
@@ -2621,7 +2701,7 @@ Every person having an estate or interest in land which is injuriously affected 
 
 <details><summary>Amendment history</summary>
 
-- Section 104A: repealed, on 13 November 2003, by [section 91(2)](../2003/118-land-transport-management-act-2003.md#DLM228041) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 104A: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -2641,7 +2721,6 @@ Where the Agency or any local authority is required under this Act to make any d
 
 - Section 105: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 105: amended, on 1 July 1996, by [section 24](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368379) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 
 </details>
 
@@ -2654,9 +2733,7 @@ Where the Agency or any local authority is required under this Act to make any d
 - (a) it may inquire into the circumstances; and
 - (b) if, in the opinion of the Agency, the territorial authority in control of the road, State highway, or motorway has not carried out work which the Agency considers necessary and justified in the interest of road users, having regard to the money available to the territorial authority, the Agency may by notice require the Agency or the territorial authority to undertake such work as it may specify and within such period as may be stated in the notice.
 
-(2) In the event of the Agency or the territorial authority not undertaking the work as required and within the period specified in the notice under subsection (1)(b) of this section, the Agency itself may arrange for the work to be carried out and may recover the costs of that work from the Agency or the territorial authority, either as a debt due to the Agency or by deducting the amount from payments then due or becoming due to the Agency or the territorial authority from the National Roads Account.
-
-1953 No 118 s 25
+(2) In the event of the Agency or the territorial authority not undertaking the work as required and within the period specified in the notice under subsection (1)(b), the Agency itself may arrange for the work to be carried out and may recover the costs of that work from the Agency or the territorial authority, either as a debt due to the Agency or by deducting the amount from payments then due or becoming due to the Agency or the territorial authority from the National Roads Account.
 
 <details><summary>Amendment history</summary>
 
@@ -2689,7 +2766,6 @@ The Secretary, the Agency and every local authority shall upon request by any of
 <details><summary>Amendment history</summary>
 
 - Section 108: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 108: amended, on 1 July 1996, by [section 26(a)](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368381) and (b) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 
 </details>
 
@@ -2699,9 +2775,9 @@ The Secretary, the Agency and every local authority shall upon request by any of
 
 (1) Every person who commits a breach of any bylaw made or deemed to have been made under this Act is liable to a fine not exceeding $500.
 
-(2) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, a District Court, on application by the Agency or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under [section 62](#DLM175425) of this Act, may grant an injunction restraining the further continuance of the breach by that person.
+(2) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, a District Court, on application by the Agency or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under [section 62](#DLM175425), may grant an injunction restraining the further continuance of the breach by that person.
 
-(3) An injunction may be granted under subsection (2) of this section,—
+(3) An injunction may be granted under subsection (2),—
 
 - (a) notwithstanding that proceedings for the offence constituted by the breach have not been taken; or
 - (b) where the person is convicted of such an offence, either,—
@@ -2726,13 +2802,13 @@ The Governor-General may from time to time, by Order in Council, make such regul
 
 (1) The following bodies are hereby abolished:
 
-- (a) The National Roads Board:
-- (b) The Urban Transport Council:
+- (a) the National Roads Board:
+- (b) the Urban Transport Council:
 - (c) every other body established by or under the National Roads Act 1953 or the Urban Transport Act 1980.
 
-(2) Every member of the bodies abolished by subsection (1) of this section shall vacate office on the commencement of this Act, and shall not be entitled to any compensation in respect of such loss of office.
+(2) Every member of the bodies abolished by subsection (1) shall vacate office on the commencement of this Act, and shall not be entitled to any compensation in respect of such loss of office.
 
-(3) Subject to [sections 113](#DLM175923) and [114](#DLM175924) of this Act, on the date of commencement of this Act—
+(3) Subject to [sections 113](#DLM175923) and [114](#DLM175924), on the date of commencement of this Act—
 
 - (a) all real and personal property belonging to or vested in the National Roads Board or the Urban Transport Council shall become vested in the Authority, subject to all encumbrances, liens, and other interests to which it is subject on that date:
 - (b) all money payable to the National Roads Board or the Urban Transport Council shall become payable to the Authority:
@@ -2789,16 +2865,16 @@ Notwithstanding the abolition of the Urban Transport Council and the National Ro
 
 #### 116 Repeals, savings, and consequential amendments
 
-(1) The enactments specified in [Schedule 3](#DLM175944) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 3](#DLM175944) are hereby repealed.
 
 (2) The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) is hereby revoked.
 
 (3) Every reference in any Act, regulation, order, or bylaw, or in any agreement, deed, instrument, application, notice, or document whatsoever to—
 
-- (a) The National Roads Board or the Urban Transport Council shall, unless the context otherwise requires, be hereafter read as a reference to the Agency:
-- (b) The National Roads Fund shall, unless the context otherwise requires, be hereafter read as a reference to the Land Transport Fund or, as appropriate, to the Land Transport Account.
+- (a) the National Roads Board or the Urban Transport Council shall, unless the context otherwise requires, be hereafter read as a reference to the Agency:
+- (b) the National Roads Fund shall, unless the context otherwise requires, be hereafter read as a reference to the Land Transport Fund or, as appropriate, to the Land Transport Account.
 
-(4) The enactments specified in [Schedule 4](#DLM175945) to this Act are hereby amended in the manner indicated in that Schedule.
+(4) The enactments specified in [Schedule 4](#DLM175945) are hereby amended in the manner indicated in that schedule.
 
 1953 No 118 s 43
 
@@ -2812,7 +2888,7 @@ Notwithstanding the abolition of the Urban Transport Council and the National Ro
 
 #### 117 Confirmation of Order in Council fixing refunds of excise duty
 
-The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuant to [section 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and revoked by [section 116(2)](#DLM175926) of this Act) is hereby confirmed.
+The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuant to [section 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and revoked by [section 116(2)](#DLM175926)) is hereby confirmed.
 
 <a id="DLM175928"></a>
 
@@ -2854,7 +2930,7 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 ## Schedule 2
 
-[s 101(7), (8), and (9)](#DLM175495)
+[s 101(7), (8), (9)](#DLM175495)
 
 <details><summary>Amendment history</summary>
 
@@ -2872,93 +2948,95 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 #### Conservation Act 1987 (1987 No 65)
 
-*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609).*
+*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609)*.
 
 <a id="DLM2786645"></a>
 
 #### Customs Amendment Act 1988 (1988 No 17)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786646"></a>
 
 #### Finance Act 1989 (1989 No 13)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md)*.
 
 <a id="DLM2786647"></a>
 
 #### Goods and Services Tax Amendment Act 1986 (1986 No 43)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786648"></a>
 
 #### Local Authorities Loans Act 1956 (1956 No 63)
 
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM2786649"></a>
 
 #### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1)
 
-*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)Act(s).*
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)Act(s)*.
 
 <a id="DLM2786650"></a>
 
 #### Local Government Amendment Act (No 2) 1977 (1977 No 109) (RS Vol 20, p 645)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786651"></a>
 
 #### Local Government Amendment Act 1979 (1979 No 59) (RS Vol 20, p 664)
 
-*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34653).*
+*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34653)*.
 
 <a id="DLM2786652"></a>
 
 #### Local Government Amendment Act (No 2) 1982 (1982 No 166)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786653"></a>
 
-#### National Roads Act 1953 (1953 No 118) (RS Vol 3, p 801.)
+#### National Roads Act 1953 (1953 No 118) (RS Vol 3, p 801)
 
 <a id="DLM2786654"></a>
 
-#### National Roads Amendment Act 1956 (1956 No 44) (RS Vol 3, p 835.)
+#### National Roads Amendment Act 1956 (1956 No 44) (RS Vol 3, p 835)
 
 <a id="DLM2786655"></a>
 
-#### National Roads Amendment Act 1957 (1957 No 64) (RS Vol 3, p 836.)
+#### National Roads Amendment Act 1957 (1957 No 64) (RS Vol 3, p 836)
 
 <a id="DLM2786656"></a>
 
-#### National Roads Amendment Act 1958 (1958 No 27) (RS Vol 3, p 836.)
+#### National Roads Amendment Act 1958 (1958 No 27) (RS Vol 3, p 836)
 
 <a id="DLM2786657"></a>
 
-#### National Roads Amendment Act 1959 (1959 No 104) (RS Vol 3, p 839.)
+#### National Roads Amendment Act 1959 (1959 No 104) (RS Vol 3, p 837)
 
 <a id="DLM2786658"></a>
 
-#### National Roads Amendment Act 1962 (1962 No 51) (RS Vol 3, p 839.)
+#### National Roads Amendment Act 1962 (1962 No 51) (RS Vol 3, p 839)
 
 <a id="DLM2786659"></a>
 
-#### National Roads Amendment Act 1964 (1964 No 51) (RS Vol 3, p 840.)
+#### National Roads Amendment Act 1964 (1964 No 51) (RS Vol 3, p 840)
 
 <a id="DLM2786660"></a>
 
-#### National Roads Amendment Act 1965 (1965 No 61) (RS Vol 3, p 840.)
+#### National Roads Amendment Act 1965 (1965 No 61) (RS Vol 3, p 840)
 
 <a id="DLM2786661"></a>
 
-#### National Roads Amendment Act 1970 (1970 No 130) (RS Vol 3, p 841.)
+#### National Roads Amendment Act 1970 (1970 No 130) (RS Vol 3, p 841)
 
 <a id="DLM2786662"></a>
 
-#### National Roads Amendment Act 1973 (1973 No 9) (RS Vol 3, p 841.)
+#### National Roads Amendment Act 1973 (1973 No 9) (RS Vol 3, p 841)
 
 <a id="DLM2786663"></a>
 
@@ -2976,73 +3054,73 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 #### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
-*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296).*
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296)*.
 
 <a id="DLM2786667"></a>
 
 #### Public Works Act 1981 (1981 No 35)
 
-*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426)*.
 
 <a id="DLM2786668"></a>
 
 #### Public Works Amendment Act 1982 (1982 No 182)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786669"></a>
 
 #### Public Works Amendment Act 1983 (1983 No 150)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786670"></a>
 
 #### Public Works Amendment Act 1988 (1988 No 43)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786671"></a>
 
 #### Rating Powers Act 1988 (1988 No 97)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786672"></a>
 
 #### Road User Charges Act 1977 (1977 No 124) (RS Vol 21, p 759)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)*.
 
 <a id="DLM2786673"></a>
 
 #### State-Owned Enterprises Act 1986 (1986 No 124)
 
-*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).*
+*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)*.
 
 <a id="DLM2786674"></a>
 
 #### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)*.
 
 <a id="DLM2786675"></a>
 
 #### Transport Amendment Act (No 2) 1983 (1983 No 33)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786676"></a>
 
 #### Transport Amendment Act 1986 (1986 No 49)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786677"></a>
 
 #### Transport Amendment Act (No 2) 1988 (1988 No 170)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786678"></a>
 
@@ -3068,722 +3146,122 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 <a id="DLM2786682"></a>
 
-#### Christchurch-Lyttelton RoadTunnel Authority Dissolution Act 1978 (1978 No 51)
+#### Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978 (1978 No 51)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md)*.
 
 <a id="DLM2786683"></a>
 
 #### Environment Act 1986 (1986 No 127)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786684"></a>
 
 #### Goods and Services Tax Act 1985 (1985 No 141) (RS Vol 19, p 369)
 
-*Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).*
+*Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)*.
 
 <a id="DLM2786685"></a>
 
 #### Hutt Road Act 1939 (1939 No 18)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1939/18-hutt-road-act-1939.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1939/18-hutt-road-act-1939.md)*.
 
 <a id="DLM2786686"></a>
 
-#### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1.)
+#### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1)
 
-*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531).*
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)*.
 
 <a id="DLM2786687"></a>
 
-#### Ministry of Transport Act 1968
+#### Ministry of Transport Act 1968 (1968 No 39) (RS Vol 18, p 531)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786688"></a>
 
-#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657.)
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
-*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205).*
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205)*.
 
 <a id="DLM2786689"></a>
 
-#### Petroleum Act 1937 (1937 No 27)
+#### Petroleum Act 1937 (1937 No 27) (RS Vol 7, p 647)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786690"></a>
 
 #### Public Works Act 1981 (1981 No 35)
 
-*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426)*.
+
+<a id="DLM3794223"></a>
+
+#### Town and Country Planning Act 1977 (1977 No 121) (RS Vol 16, p 521)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2786691"></a>
 
-#### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659.)
+#### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)*.
 
 <a id="DLM2786692"></a>
 
-#### Wildlife Act 1953 (1953 No 31) (RS Vol 7, p 819.)
+#### Wildlife Act 1953 (1953 No 31) (RS Vol 7, p 819)
 
-*Amendment(s) incorporated in the [Act(s)](../1953/31-wildlife-act-1953.md#DLM278704).*
-
-**Land Transport Management Amendment Act 2008**
-
-2008-07-14
-
-see section 2
-
-<a id="DLM1504700"></a>
-
-#### 1 Title
-
-This Act is the Land Transport Management Amendment Act 2008.
-
-<a id="DLM1504701"></a>
-
-#### 2 Commencement
-
-This Act comes into force on 1 August 2008.
-
-## Part 2 Miscellaneous provisions
-
-<a id="DLM1504702"></a>
-
-#### 47 Consequences of establishment of New Zealand Transport Agency
-
-(1) On 1 July 2008,—
-
-- (a) Land Transport New Zealand and Transit New Zealand are dissolved; and
-- (b) the office of the Director of Land Transport ceases to exist; and
-- (c) the [Transit New Zealand Act 1989](#DLM173368) is called the Government Roading Powers Act 1989.
-
-(2) [Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313640) applies to this section.
-
-<a id="DLM1504703"></a>
-
-#### 48 Transitional and savings provisions
-
-Other transitional and savings provisions relating to the coming into force of this Act are set out in [Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313640).
-
-<a id="DLM1504903"></a>
-
-## Schedule 2 Transitional and savings provisions
-
-ss [47](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313614), [48](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313615)
-
-### Interpretation
-
-<a id="DLM1504905"></a>
-
-#### 1 Interpretation
-
-(1) In this schedule, unless the context otherwise requires,—
-
-**Authority** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
-
-**board**, in relation to the new Agency, means the board specified in [section 98](../2003/118-land-transport-management-act-2003.md#DLM228049) of the Land Transport Management Act 2003
-
-**Director** means the Director of Land Transport
-
-**former agency** means (as the case may require)—
-
-- (a) Land Transport New Zealand:
-- (b) Transit New Zealand
-
-**land transport programme** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003 as in force immediately before 1 August 2008
-
-**new Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
-
-**property**—
-
-- (a) means every type of property; and
-- (b) includes—
-  - (i) every type of estate and interest in property; and
-  - (ii) money
-
-**suitable alternative position**, in relation to an employee, means a position—
-
-- (a) for which the employee has the appropriate skills and experience; and
-- (b) the pay and conditions of which are, in their overall effect, no less favourable to the employee than those applying to the employee immediately before the date of the employee’s transfer to that position
-
-**transferred employee** means a person who,—
-
-- (a) immediately before 1 August 2008, is employed by a former agency; and
-- (b) is transferred to the new Agency under [clause 26(1)(h)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715).
-
-(2) Any term or expression that is defined in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) and used, but not defined, in this schedule has, unless the context otherwise requires, the same meaning as in that Act.
-
-2004 No 97 Schedule 2 [cl 1](../2004/97-land-transport-management-amendment-act-2004.md#DLM321875)
-
-### National land transport fund
-
-<a id="DLM1504925"></a>
-
-#### 2 Treatment of certain land transport revenue
-
-(1) This clause applies to—
-
-- (a) all land transport revenue referred to in [section 9(6)](../2003/118-land-transport-management-act-2003.md#DLM227132) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held in the national land transport fund immediately before that date; and
-- (b) all amounts referred to in [section 10(3)(a)](../2003/118-land-transport-management-act-2003.md#DLM227138) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) and held by the Authority in the national land transport account immediately before that date.
-
-(2) On 1 August 2008, all land transport revenue and all amounts to which this clause applies must be treated as being part of the national land transport fund referred to in [section 10(1)](../2003/118-land-transport-management-act-2003.md#DLM227138) of the Land Transport Management Act 2003 (as in force on and from that date).
-
-<a id="DLM1504926"></a>
-
-#### 3 Crown may pay new Agency for certain liabilities incurred before 1 August 2008
-
-(1) This clause applies to all land transport revenue referred to in [section 9(6)](../2003/118-land-transport-management-act-2003.md#DLM227132) (as in force immediately before 1 August 2008) that has not been paid to the Authority before that date, in respect of the 2007/08 financial year.
-
-(2) Without limiting [clause 26(1)(d)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715), the Crown may, without further appropriation than this clause, pay to the new Agency an amount equal to the land transport revenue to which this clause applies, as if the 2007/08 financial year ended on 31 July 2008.
-
-<a id="DLM1504927"></a>
-
-#### 4 Crown’s authority to pay for certain expenditure using land transport revenue
-
-(1) The Crown may use land transport revenue to pay to—
-
-- (a) the Secretary the following amount in each of the following financial years for the purposes of Waikato rail works:
-
-  |  |  |
-  | --- | --- |
-  | **Financial year** | **Amount** <br>**($)** |
-  | 2008/09 | 5,000,000 |
-  | 2009/10 | 5,000,000 |
-
-- (b) the Secretary to the Treasury the following amount in each of the following financial years for the purposes of upgrades and renewal of the below track Auckland rail infrastructure:
-
-  |  |  |
-  | --- | --- |
-  | **Financial year** | **Amount** <br>**($)** |
-  | 2008/09 | 155,000,000 |
-  | 2009/10 | 130,000,000 |
-
-(2) In respect of the 2008/09 and 2009/10 financial years, the amount referred to in [section 9(3)](../2003/118-land-transport-management-act-2003.md#DLM227132) of the Land Transport Management Act 2003 is an amount equal to the land transport revenue for the relevant financial year less—
-
-- (a) any amounts that have been paid in respect of that year under subclause (1); and
-- (b) the amounts for that year that are referred to in [section 9(1)](../2003/118-land-transport-management-act-2003.md#DLM227132) and (2) of the Land Transport Management Act 2003.
-
-(3) In each of the 2008/09 and 2009/10 financial years, the amounts paid under subclause (1) must be deducted from the amount of land transport revenue that constitutes an inflow of the national land transport fund for the relevant financial year under [section 10(2)(a)](../2003/118-land-transport-management-act-2003.md#DLM227138) of the Land Transport Management Act 2003.
-
-(4) The Governor-General may, by Order in Council, reduce or increase any or all amounts or financial years specified in subclause (1), and this clause will apply or continue to apply (as the case may be), with the necessary modifications, in respect of any amended amount or financial year.
-
-### Land transport programmes
-
-<a id="DLM1504931"></a>
-
-#### 5 Completed land transport programmes for 2008/09 financial year to have effect until 1 July 2009
-
-(1) This clause applies to the following land transport programmes (as defined immediately before 1 August 2008):
-
-- (a) the land transport programme completed by an approved organisation for the 2008/09 financial year under [section 12](../2003/118-land-transport-management-act-2003.md#DLM227153) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008):
-- (b) the land transport programme completed by the Authority for the 2008/09 financial year under [section 12A](../2003/118-land-transport-management-act-2003.md#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) A land transport programme to which this clause applies has effect until 1 July 2009.
-
-(3) Subject to [clause 6](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313681), the relevant provisions of the Land Transport Management Act 2003 that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (2) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
-
-<a id="DLM1504932"></a>
-
-#### 6 Treatment of police activities and combinations of police activities in Authority’s completed land transport programme for 2008/09 financial year
-
-(1) This clause applies to the land transport programme referred to in [clause 5(1)(b)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313680).
-
-(2) Police activities and combinations of police activities that are included in the land transport programme to which this clause applies are to be treated as if they were recommendations of the new Agency that had been approved by the responsible Minister under [section 18L(1)](../2003/118-land-transport-management-act-2003.md#DLM1471097) of the Land Transport Management Act 2003.
-
-(3) However, to avoid doubt, the police activities and combinations of police activities referred to in subclause (2) are not to be treated as if they were the first approval referred to in [clause 9](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313686).
-
-<a id="DLM1504933"></a>
-
-#### 7 Completion of draft land transport programmes for 2008/09 financial year
-
-(1) This clause applies to any draft land transport programme under [section 12](../2003/118-land-transport-management-act-2003.md#DLM227153) or [12A](../2003/118-land-transport-management-act-2003.md#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008) that was in existence (but not completed) immediately before 1 August 2008.
-
-(2) Approved organisations must, unless it is impracticable to do so, comply with the relevant provisions of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (as in force immediately before 1 August 2008) when completing their land transport programmes for the 2008/09 financial year.
-
-(3) The new Agency must, unless it is impracticable to do so, comply with the relevant provisions of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (as in force immediately before 1 July 2008) when completing the land transport programme for each former agency for the 2008/09 financial year.
-
-(4) A land transport programme that is completed under this clause continues to have effect until 30 June 2009.
-
-(5) Subject to [clause 6](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313681), the relevant provisions of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) that were in force immediately before 1 August 2008 continue to apply, with all necessary modifications, to a land transport programme that is continued in effect by subclause (4) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the land transport programme completed by each of the former agencies for the 2008/09 financial year were completed by the new Agency.
-
-### First regional land transport programmes
-
-<a id="DLM1504935"></a>
-
-#### 8 First regional land transport programmes
-
-Each regional council and ARTA must ensure that their first regional land transport programmes are in place for the 3 financial years commencing on and from 1 July 2009.
-
-### Police activities or combinations of police activities
-
-<a id="DLM1504937"></a>
-
-#### 9 First approval of recommendations
-
-The Minister must ensure that the first approval under [section 18L(1)](../2003/118-land-transport-management-act-2003.md#DLM1471097) is for the 3 financial years commencing on and from 1 July 2009.
-
-### National land transport programme
-
-<a id="DLM1504939"></a>
-
-#### 10 National land transport programme for 2008/09 financial year to have effect until 1 July 2009
-
-(1) This clause applies to the national land transport programme that has been prepared and adopted by the Authority for the 2008/09 financial year under [section 19](../2003/118-land-transport-management-act-2003.md#DLM227174) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) The national land transport programme to which this clause applies has effect until 1 July 2009.
-
-(3) The relevant provisions of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (as in force immediately before 1 August 2008) continue to apply, with all necessary modifications, to a national land transport programme that is continued in effect by subclause (2) as if—
-
-- (a) a reference to the Authority were a reference to the new Agency; and
-- (b) the national land transport programme prepared and adopted by Land Transport New Zealand for the 2008/09 financial year were prepared and adopted by the new Agency.
-
-<a id="DLM1504940"></a>
-
-#### 11 First national land transport programme of new Agency
-
-The new Agency must ensure that its first national land transport programme is in place for the 3 financial years commencing on and from 1 July 2009.
-
-### Approval of activities or combinations of activities
-
-<a id="DLM1504942"></a>
-
-#### 12 Approvals in effect immediately before 1 August 2008
-
-Subject to [clause 42](#DLM1504979), approvals in effect under [sections 20](../2003/118-land-transport-management-act-2003.md#DLM227180) and [21](../2003/118-land-transport-management-act-2003.md#DLM227185) of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect.
-
-2004 No 97 Schedule 2 [cl 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM322111)
-
-<a id="DLM1504943"></a>
-
-#### 13 Approval of activities and combinations of activities for 2008/09 financial year
-
-Subject to [clauses 12](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313693) and [14 to 17](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313697), the new Agency must, unless it is impracticable to do so (for example, because there is no GPS), comply with the relevant provisions of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) when approving activities and combinations of activities for the 2008/09 financial year.
-
-<a id="DLM1504944"></a>
-
-#### 14 Approval of certain activities or combinations of activities
-
-(1) The new Agency must approve activities and combinations of activities as qualifying for payment from the national land transport fund up to the amount, which is subject to subclause (2), and by the financial year specified in the second column of the following table in order to fulfil the Crown’s commitment described in the first column of that table opposite that amount and financial year:
-
-|  |  |
-| --- | --- |
-| **The Crown’s commitment** | **Amount (which is subject to subclause (2)) and financial year by which amount is to be approved ($)** |
-| Auckland Land Transport—contribution to implementing Auckland’s regional land transport strategy: the Crown’s commitment was originally $898,000,000 over 2004/05–2014/15, including rail funding | 130,000,000 by 2012/13 |
-| Bay of Plenty—to address congestion and improve access and safety through investment in strategic roading, passenger transport, transport demand management, and walking and cycling: the Crown’s commitment was originally $150,000,000 over 2006/07–2014/15 | 135,000,000 by 2015/16 |
-| Waikato Land Transport—contribution to implementing Waikato’s regional land transport strategy: the Crown’s commitment was originally $215,000,000 over 2007/08–2016/17, including rail funding | 188,000,000 by 2017/18 |
-| Wellington Land Transport—contribution to implementing Wellington's regional land transport strategy: the Crown's commitment was originally $225,000,000 over 2005/06–2014/15 | 163,000,000 by 2015/16 |
-| Wellington Land Transport (Western Corridor)—contribution to improve safety and access reliability of the Wellington Western Corridor: the Crown's commitment was originally $660,000,000 over 2006/07–2015/16 | 640,000,000 by 2016/17 made up as follows:<br>- (a) up to 405,000,000 to be applied to advance a long-term solution to address access reliability for State Highway 1 between Kapiti and Wellington<br>- (b) up to 235,000,000 to be applied to passenger transport and roading to address congestion and to improve safety and access reliability of the Wellington Western Corridor. |
-
-(2) The Governor-General may, by Order in Council, increase any or all of the amounts or periods specified in the second column of the table in subclause (1).
-
-(3) The new Agency must include in its annual report on the national land transport fund under [section 11](../2003/118-land-transport-management-act-2003.md#DLM227150) of the Land Transport Management Act 2003 a statement of the total expenses or capital expenditure incurred from the 2008/09 financial year to date in fulfilling each of the Crown's commitments listed in subclause (1).
-
-(4) The reporting requirement in subclause (3) applies until all of the Crown's commitments listed in subclause (1) have been fulfilled.
-
-(5) To avoid doubt, compliance by the new Agency with this clause does not constitute a breach of [section 95(2)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003.
-
-<a id="DLM1504946"></a>
-
-#### 15 Approval of new Agency’s activities and combinations of activities (excluding those relating to State highways) for 2008/09 financial year
-
-(1) This clause applies to activities and combinations of activities (excluding those relating to State highways)―
-
-- (a) that the new Agency proposes to deliver, or to manage the delivery of, in the 2008/09 financial year; and
-- (b) for which funding is sought from the national land transport fund; and
-- (c) whether or not those activities or combinations of activities have been included in a land transport programme for the 2008/09 financial year that has been completed by the Authority under [section 12A](../2003/118-land-transport-management-act-2003.md#DLM227158) of the Land Transport Management Act 2003 (as in force immediately before 1 August 2008).
-
-(2) Despite [section 20(2)(a)](../2003/118-land-transport-management-act-2003.md#DLM227180), (b), (e), and (f) of the Land Transport Management Act 2003, the new Agency may approve any activities or combinations of activities to which this clause applies as qualifying for payment from the national land transport fund.
-
-<a id="DLM1504947"></a>
-
-#### 16 Treatment of certain costs and expenses of new Agency for 2008/09 financial year
-
-(1) This clause applies to costs and expenses of the new Agency for the 2008/09 financial year that arise out of the performance of its functions and duties under [subpart 1](../2003/118-land-transport-management-act-2003.md#DLM227128) of Part 2 of the Land Transport Management Act 2003.
-
-(2) Despite [section 20(2)(a)](../2003/118-land-transport-management-act-2003.md#DLM227180), (b), (e), and (f) of the Land Transport Management Act 2003, the new Agency may approve any costs and expenses of the new Agency to which this clause applies as qualifying for payment from the national land transport fund.
-
-<a id="DLM1504948"></a>
-
-#### 17 No Ministerial approval required for costs and expenses of new Agency for 2008/09 financial year
-
-(1) This clause applies despite anything to the contrary in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (as in force immediately before 1 August 2008 and as in force on and from that date).
-
-(2) The Minister’s approval of the costs and expenses of the new Agency for the 2008/09 financial year is not required.
-
-<a id="DLM1504949"></a>
-
-#### 18 Approved procurement procedures
-
-Subject to [clause 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313734), approved procurement procedures in effect under [section 25](../2003/118-land-transport-management-act-2003.md#DLM227500) or [95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003 immediately before 1 August 2008 continue to have effect as approved procurement procedures under that Act.
-
-2004 No 97 Schedule 2 [cl 21](../2004/97-land-transport-management-amendment-act-2004.md#DLM322116)
-
-<a id="DLM1504950"></a>
-
-#### 19 Reporting requirements for new Agency in 2008/09 and 2009/10 financial years
-
-Despite [section 26(2)(a)](../2003/118-land-transport-management-act-2003.md#DLM227502), the new Agency is required to report on the statement of inflows and expenses and capital expenditure of the national land transport fund as follows:
-
-- (a) for the 2008/09 financial year, for that financial year:
-- (b) for the 2009/10 financial year, for that financial year and the 2008/09 financial year.
-
-### Regional land transport committees and first regional transport committees
-
-<a id="DLM1504952"></a>
-
-#### 20 Temporary continuation of regional land transport committees (other than Auckland regional transport committee)
-
-(1) This clause applies to any regional land transport committee (other than the Auckland regional transport committee) that—
-
-- (a) was established under [section 178](../1998/110-land-transport-act-1998.md#DLM435441) of the Land Transport Act 1998 (as in force immediately before 1 August 2008); and
-- (b) was in existence immediately before that date.
-
-(2) A regional land transport committee to which this clause applies continues in existence until whichever is the earlier of the following:
-
-- (a) a regional transport committee for the region concerned is established under [section 105](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003:
-- (b) the close of 30 September 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
-
-<a id="DLM1504953"></a>
-
-#### 21 Establishment of first regional transport committees for each region (excluding Auckland region)
-
-(1) Every regional council, or unitary authority, must establish a regional transport committee, under [section 105](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003, for its region before 1 October 2008 or on a date, no later than 31 December 2008, that the Minister agrees.
-
-(2) If [section 105(11)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 applies, the relevant territorial authority must decide which regional transport committee to join before 1 October 2008.
-
-<a id="DLM1504954"></a>
-
-#### 22 Continuation of Auckland regional land transport committee
-
-The Auckland regional land transport committee established under [section 178](../1998/110-land-transport-act-1998.md#DLM435441) of the Land Transport Act 1998 (as in force immediately before 1 August 2008), and in existence immediately before that date, continues in existence as the Auckland regional transport committee under [clause 11](../2003/118-land-transport-management-act-2003.md#DLM1474997) of Schedule 7 (as in force from 1 August 2008).
-
-### Regional land transport strategies
-
-<a id="DLM1504956"></a>
-
-#### 23 Existing regional land transport strategies
-
-(1) This clause applies to regional land transport strategies in force under [Part 13](../1998/110-land-transport-act-1998.md#DLM435422) of the Land Transport Act 1998 immediately before the commencement of [Part 3](../2003/118-land-transport-management-act-2003.md#DLM227577) of the Land Transport Management Act 2003.
-
-(2) Subject to subclause (3) and [clause 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313734), a regional land transport strategy to which this clause applies continues to have effect until it would have ceased to be current under [section 176](../1998/110-land-transport-act-1998.md#DLM435436) of the Land Transport Act 1998 (as in force immediately before the commencement of [Part 3](../2003/118-land-transport-management-act-2003.md#DLM227577) of the Land Transport Management Act 2003).
-
-(3) The Minister may approve the extension of a regional land transport strategy to which this clause applies by a period of up to 18 months.
-
-<a id="DLM1504957"></a>
-
-#### 24 First progress reports on regional land transport strategy
-
-Each regional transport committee must ensure that its first progress report on its regional land transport strategy is for the 3 consecutive financial years ending on 30 June 2011.
-
-### First GPS
-
-<a id="DLM1504959"></a>
-
-#### 25 First GPS
-
-(1) Despite [section 86](../2003/118-land-transport-management-act-2003.md#DLM1473924) of the Land Transport Management Act 2003, the first GPS must be issued with effect on and from 1 July 2009.
-
-(2) Despite [section 87(1)(c)](../2003/118-land-transport-management-act-2003.md#DLM228034) and (2) of the Land Transport Management Act 2003, in preparing the first GPS, the Minister may, but need not,—
-
-- (a) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers (including representative groups of coastal shipping users and providers):
-- (b) consult with the new Agency.
-
-### Dissolution of Land Transport New Zealand and Transit New Zealand
-
-<a id="DLM1504961"></a>
-
-#### 26 Consequences of dissolution
-
-(1) On 1 August 2008,—
-
-- (a) the functions, duties, and powers of the former agencies under any enactment vest in the new Agency; and
-- (b) all property belonging to the former agencies vests in the new Agency; and
-- (c) all information held by the former agencies is held by the new Agency; and
-- (d) all money payable to or by the former agencies becomes payable to or by the new Agency; and
-- (e) all rights, liabilities, contracts, entitlements, and engagements of the former agencies become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
-- (f) all directions to the former agencies in effect immediately before 1 August 2008 become directions to the new Agency; and
-- (g) any delegation by Transit under [section 62](#DLM175425) of the Transit New Zealand Act 1989 has effect as if it were a delegation by the new Agency; and
-- (h) subject to [clause 31](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313721), every employee of the former agencies becomes an employee of the new Agency on the same terms and conditions as applied immediately before becoming an employee of the new Agency; and
-- (i) anything done, or omitted to be done, or that is to be done, by, or in relation to, the former agencies is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the new Agency; and
-- (j) the commencement, continuation, or enforcement of proceedings by or against the former agencies may instead be commenced, continued, or enforced by or against the new Agency without amendment to the proceedings; and
-- (k) the completion of a matter or thing that would, but for this clause, have been completed by the former agencies, may be completed by the new Agency.
-
-(2) Despite anything in subclause (1), the board of the new Agency may appoint a new chief executive after 1 August 2008.
-
-(3) The transfer of information from the former agencies to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(4) The dissolution of the former agencies does not, by itself, affect any of the following matters:
-
-- (a) any decision made, or anything done or omitted to be done, by a former agency in relation to the performance or the exercise of the former agency’s functions, duties, or powers under any enactment:
-- (b) any proceedings commenced by or against a former agency:
-- (c) any other matter or thing arising out of a former agency’s performance or exercise, or purported performance or exercise, of the former agency’s functions, duties, or powers under any enactment.
-
-2004 No 97 Schedule 2 [cl 2](../2004/97-land-transport-management-amendment-act-2004.md#DLM321897)
-
-<a id="DLM1504962"></a>
-
-#### 27 Operating principles
-
-(1) Despite [section 96(1)(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM228047) of the Land Transport Management Act 2003, for the 2008/09 and 2009/10 financial years the new Agency must, but only if and to the extent that it is practicable and reasonable to do so, comply with the operating principle set out in that provision.
-
-(2) However, the Minister may extend the application of subclause (1) to the new Agency for the 2010/11 financial year.
-
-(3) Despite [section 96(2)](../2003/118-land-transport-management-act-2003.md#DLM228047) of the Land Transport Management Act 2003, the new Agency is only required to comply with that provision after 30 September 2008 or on a date, no later than 31 October 2008, that the Minister agrees.
-
-<a id="DLM1504963"></a>
-
-#### 28 References to former agency
-
-(1) This clause applies to—
-
-- (a) things that are in force or existing on 1 August 2008 (whether coming into force, entered into, or created before or after the commencement of this clause); and
-- (b) references in any thing, including (without limitation) enactments, rules, bylaws, deeds, agreements, proceedings, instruments, documents and notices.
-
-(2) If this clause applies, every reference in any thing specified in subclause (1) to a former agency is, on or after 1 August 2008, to be read as a reference to the new Agency unless the context otherwise requires.
-
-2004 No 97 Schedule 2 [cl 3](../2004/97-land-transport-management-amendment-act-2004.md#DLM321898)
-
-<a id="DLM1504964"></a>
-
-#### 29 New Agency replaces Transit New Zealand as requiring authority
-
-(1) This clause applies to any Order in Council, notice, or other instrument that approves of Transit New Zealand as a requiring authority and that was in effect immediately before 1 August 2008, including (without limitation)—
-
-- (a) the [Resource Management (Approval of Transit New Zealand as Requiring Authority) Order 1992](../../../secondary-legislation/pco-drafted/1992/348-resource-management-approval-of-transit-new-zealand-as-requiring-authority.md#DLM169162); and
-- (b) the Resource Management (Approval of Transit as Requiring Authority) Notice 1994.
-
-Not linked because not in LENZ (SH)
-
-(2) Without limiting [clauses 26](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715) and [28](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313717), on 1 August 2008,—
-
-- (a) the new Agency replaces Transit New Zealand as a requiring authority under any Order in Council, notice, or other instrument to which this clause applies; and
-- (b) every reference to Transit New Zealand in any Order in Council, notice, or other instrument to which this clause applies, is, unless the context otherwise requires, to be read as a reference to the new Agency; and
-- (c) anything done, or omitted to be done, or that is to be or may be done (under or in relation to an Order in Council, notice, or other instrument to which this clause applies) by Transit New Zealand is to be treated as having been done, or having been omitted to be done, or to be or may be done, by the new Agency; and
-- (d) every notice of requirement and designation of Transit New Zealand is transferred to and held by the new Agency, with the same status and priority as if Transit New Zealand and the new Agency were the same entity.
-
-<a id="DLM1504965"></a>
-
-#### 30 First members of new Agency
-
-In appointing the first members of the new Agency, the Minister may, but need not, consult in accordance with [section 98(2)](../2003/118-land-transport-management-act-2003.md#DLM228049) of the Land Transport Management Act 2003.
-
-2004 No 97 Schedule 2 [cl 4](../2004/97-land-transport-management-amendment-act-2004.md#DLM321899)
-
-<a id="DLM1504966"></a>
-
-#### 31 Transferred employees
-
-(1) The terms and conditions of employment of a transferred employee immediately before 1 August 2008 continue to apply in relation to that employee until—
-
-- (a) those terms and conditions are varied by agreement between the transferred employee and the new Agency; or
-- (b) the transferred employee accepts a subsequent appointment with the new Agency.
-
-(2) For the purposes of every enactment, law, determination, contract, and agreement relating to the employment of a transferred employee,—
-
-- (a) the employment agreement of that employee is to be treated as unbroken; and
-- (b) the employee’s period of service with a former agency, and every other period of service of that employee that is recognised by a former agency as continuous service, is to be treated as a period of service with the new Agency.
-
-(3) To avoid doubt, the employment of a transferred employee by the new Agency does not constitute new employment for the purposes of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
-
-(4) A transferred employee is not entitled to receive any payment or any other benefit because—
-
-- (a) the position held by the employee in a former agency has ceased to exist; or
-- (b) the employee has ceased (as a result of the transfer to the new Agency) to be an employee of a former agency; or
-- (c) the employee has been transferred to a suitable alternative position.
-
-2004 No 97 Schedule 2 [cls 5–8](../2004/97-land-transport-management-amendment-act-2004.md#DLM322100)
-
-<a id="DLM1504967"></a>
-
-#### 32 Government Superannuation Fund
-
-(1) This clause applies to every person who, immediately before 1 August 2008, was an employee of a former agency.
-
-(2) Nothing in this Act affects any entitlement under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) of a person to whom this clause applies.
-
-(3) This clause is for the avoidance of doubt.
-
-2004 No 97 Schedule 2 [cl 9](../2004/97-land-transport-management-amendment-act-2004.md#DLM322104)
-
-<a id="DLM1504968"></a>
-
-#### 33 Final reports and accounts
-
-(1) As soon as practicable after the commencement of this Act, the new Agency must arrange for the final report of each former agency to be delivered to the Minister.
-
-(2) The report must—
-
-- (a) describe the former agency’s operation for the period beginning on 1 July 2007 and ending with 30 June 2008; and
-- (b) include—
-  - (i) financial statements of that agency prepared, in accordance with [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004, for that period; and
-  - (ii) an audit report prepared by the Auditor-General and a statement of responsibility relating to those financial statements.
-
-(3) The Minister must present a copy of the final report of each former agency to the House of Representatives as soon as is reasonably practicable after receiving it from the new Agency.
-
-2004 No 97 Schedule 2 [cl 10](../2004/97-land-transport-management-amendment-act-2004.md#DLM322105)
-
-<a id="DLM1504969"></a>
-
-#### 34 Responsibility for reports and accounts of former agencies from 1 July 2008
-
-(1) The new Agency must include in its initial annual report the information in respect of each former agency for the period commencing 1 July 2008 and ending on 31 July 2008 that each former agency would have had to include in the former agency's annual report under [section 151](../2004/115-crown-entities-act-2004.md#DLM330553) of the Crown Entities Act 2004 had it continued in existence.
-
-(2) To avoid doubt, the new Agency may, if it so decides, present the information referred to in subclause (1) in a combined form for the whole of the financial year ended 30 June 2009.
-
-(3) For the purposes of subclause (1), [section 45J(1)](44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989 does not apply to each former agency in respect of the period commencing 1 July 2008 and ending on 31 July 2008.
-
-<a id="DLM1504970"></a>
-
-#### 35 Statements of intent
-
-A former agency is not required to produce a statement of intent for the financial year commencing 1 July 2008.
-
-2004 No 97 Schedule 2 [cl 12](../2004/97-land-transport-management-amendment-act-2004.md#DLM322107)
-
-<a id="DLM1504971"></a>
-
-#### 36 Directions to former agencies continue to have effect as directions to new Agency
-
-Subject to [clause 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313734), directions to any former agency in effect immediately before 1 August 2008 under any enactment continue to have effect as directions to the new Agency.
-
-2004 No 97 Schedule 2 [cl 13](../2004/97-land-transport-management-amendment-act-2004.md#DLM322108)
-
-<a id="DLM1504972"></a>
-
-#### 37 Delegations
-
-Subject to [clause 42](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313734), delegations in effect immediately before 1 August 2008 under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or any other Act continue to have effect despite the dissolution of Land Transport New Zealand or Transit New Zealand or the disestablishment of the office of the Director of Land Transport.
-
-2004 No 97 Schedule 2 [cl 14](../2004/97-land-transport-management-amendment-act-2004.md#DLM322109)
-
-<a id="DLM1504973"></a>
-
-#### 38 Continuation of certain appointments
-
-A person who holds office as an enforcement officer or a dangerous goods enforcement officer under [section 208](../1998/110-land-transport-act-1998.md#DLM435637) of the Land Transport Act 1998 immediately before the commencement of this Act is to continue in office and holds office, until his or her appointment would have expired under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), as if this Act had not been passed.
-
-2004 No 97 Schedule 2 [cl 15(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM322110)
-
-### Disestablishment of office of Director of Land Transport
-
-<a id="DLM1504975"></a>
-
-#### 39 Consequences of disestablishing office of Director of Land Transport
-
-(1) On 1 August 2008,—
-
-- (a) the functions, duties, and powers of the Director under any enactment vest in the new Agency; and
-- (b) all property belonging to the Director vests in the new Agency; and
-- (c) all information held by the Director is held by the new Agency; and
-- (d) all money payable to or by the Director becomes payable to or by the new Agency; and
-- (e) all rights, liabilities, contracts, entitlements, and engagements of the Director become the rights, liabilities, contracts, entitlements, and engagements of the new Agency; and
-- (f) anything done, or omitted to be done, or that is to be done, by, or in relation to, the Director is to be treated as having been done, or having been omitted to be done, or to be done, by, or in relation to, the new Agency; and
-- (g) the commencement, continuation, or enforcement of proceedings by or against the Director may instead be commenced, continued, or enforced by or against the new Agency without amendment to the proceedings; and
-- (h) the completion of a matter or thing that would, but for this clause, have been completed by the Director, may be completed by the new Agency.
-
-(2) The transfer of information from the Director to the new Agency under subclause (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(3) The disestablishment of the office of the Director of Land Transport does not, by itself, affect any of the following matters:
-
-- (a) any decision made, or anything done, or omitted to be done, by the Director in relation to the performance or the exercise of the Director’s functions, duties, or powers under any enactment:
-- (b) any proceedings commenced by or against the Director:
-- (c) any other matter or thing arising out of the Director’s performance or exercise, or purported performance or exercise, of the Director’s functions, duties, or powers under any enactment.
-
-<a id="DLM1504976"></a>
-
-#### 40 References to Director
-
-(1) This clause applies to—
-
-- (a) things that are in force or existing on 1 August 2008 (whether coming into force, entered into, or created before or after the commencement of this clause); and
-- (b) references in any thing, including (without limitation) enactments, rules, bylaws, deeds, agreements, proceedings, instruments, documents, and notices.
-
-(2) If this clause applies, every reference in any thing specified in subclause (1) to the Director (or to the Director of Land Transport) is, on and after 1 August 2008, to be read as a reference to the new Agency unless the context otherwise requires.
-
-### Miscellaneous
-
-<a id="DLM1504978"></a>
-
-#### 41 General savings provision
-
-Except as otherwise expressly provided in this Act, nothing in this Act affects the completion of a matter or thing, or the bringing or completion of proceedings, that relates to an existing right, liability, contract, entitlement, interest, title, immunity, or duty.
-
-2004 No 97 [s 20](../2004/97-land-transport-management-amendment-act-2004.md#DLM322115)
-
-<a id="DLM1504979"></a>
-
-#### 42 Matters continued by this Act have effect until replaced or revoked
-
-If a matter or thing is continued with a specified effect by this Act, the matter or thing continues to have that effect until revoked or replaced under the relevant empowering enactment.
-
-2003 No 118 [s 111](../2003/118-land-transport-management-act-2003.md#DLM228065)
-
-<a id="DLM1504980"></a>
-
-#### 43 Transitional regulations
-
-(1) The Governor-General may, by Order in Council, make regulations—
-
-- (a) prescribing transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in this Act:
-- (b) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms have the meaning given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
-
-(2) This clause expires on 1 January 2012.
-
-2012-01-01
-
-Skeleton
-
-**Infrastructure (Amendments Relating to Utilities Access) Act 2010**
-
-2010-08-05
-
-see section 2
-
-<a id="DLM3165510"></a>
-
-#### 1 Title
-
-This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
-
-<a id="DLM3165511"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-### Transitional provision
-
-<a id="DLM3165513"></a>
-
-#### 28 Transitional provision
-
-To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
+*Amendment(s) incorporated in the [Act(s)](../1953/31-wildlife-act-1953.md#DLM278704)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Government Roading Powers Act 1989. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Government Roading Powers Act 1989. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
@@ -3794,3 +3272,29 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sect
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
+
+Land Transport Management Act 2003 (2003 No 118): [sections 44](../2003/118-land-transport-management-act-2003.md#DLM227546), [90](../2003/118-land-transport-management-act-2003.md#DLM228040), [91(2)](../2003/118-land-transport-management-act-2003.md#DLM228041)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
+
+Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+[Transit New Zealand Amendment Act 1995](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368074) (1995 No 42)
+
+Land Transport Act 1993 (1993 No 88): section 35(1)
+
+Transit New Zealand Amendment Act (No 2) 1992 (1992 No 73)
+
+Crown Minerals Act 1991 (1991 No 70): [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Transit New Zealand Amendment Act 1990 (1990 No 122)
