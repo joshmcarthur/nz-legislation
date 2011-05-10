@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 10 May 2011
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -4017,10 +4017,17 @@ The amendments made to this Act by the [Criminal Investigations (Bodily Samples)
 | Receiving (if the value of the property does not exceed $1,000) | [section 246](../1961/43-crimes-act-1961.md#DLM330408) |
 | Threatening acts | [section 308](../1961/43-crimes-act-1961.md#DLM330792) |
 |  | *Land Transport Act 1998* |
-| Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) or [section 22](../1998/110-land-transport-act-1998.md#DLM434540) involving injury or death | [section 36](../1998/110-land-transport-act-1998.md#DLM434651) |
+| Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) or [section 22](../1998/110-land-transport-act-1998.md#DLM434540) involving injury | [section 36](../1998/110-land-transport-act-1998.md#DLM434651) |
+| Contravention of [section 7](../1998/110-land-transport-act-1998.md#DLM434511) by causing death of another person | section 36AA |
 | Person in charge of motor vehicle causing injury or death | [section 61](../1998/110-land-transport-act-1998.md#DLM434807) |
 |  | *Summary Offences Act 1981* |
 | Peeping or peering into dwellinghouse | [section 30](../1981/113-summary-offences-act-1981.md#DLM53594) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 **Criminal Investigations (Bodily Samples) Amendment Act 2009**
 
@@ -4064,7 +4071,7 @@ For the purposes of Part 3 of the principal Act, a conviction entered by any cou
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4104,6 +4111,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 55](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117)
 
