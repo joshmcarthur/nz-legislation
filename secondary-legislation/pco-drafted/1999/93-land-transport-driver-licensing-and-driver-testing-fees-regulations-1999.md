@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 10 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -342,10 +342,12 @@ The fee to be paid by a person required to undertake a medical examination under
 |  |  | - (i) if the new licence will be valid for more than 8 years but not more than 9 years | 30.00 |
 |  |  | - (j) if the new licence will be valid for more than 9 years but not more than 11 years | 43.00 |
 | 5 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is aged 75 years or over at the time of application | 18.30 |
+| 6 | [3(1)(a)](#DLM279505) | Fee to reinstate a licence | 66.40 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 1 item 3: amended, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/282-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations (No 2) 2010 (SR 2010/282).
+- Schedule Part 1 item 6: added, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -601,7 +603,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -641,6 +643,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/282-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2010/282)
 
