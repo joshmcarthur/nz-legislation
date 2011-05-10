@@ -9,9 +9,9 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 10 May 2011
 
 **Assent:** 1 October 1998
 
@@ -12882,7 +12882,7 @@ Except as expressly provided in this Act, this statutory acknowledgement does no
 | Arawhata site (No 2) | All that land situated in Westland Land District, Westland District, comprising—<br>- (a) 5.52 hectares, approximately, being Part Reserve 1692:<br>- (b) 1505 square metres, more or less, being Section 1, SO 12284:<br>- (c) 3.65 hectares, approximately, being Part Reserve 1692.<br>Subject to survey, as shown on Allocation Plan A 206 (SO 12589). | None. |
 | Bruce Bay site (No 1) | All that land situated in Westland Land District, Westland District, comprising 1 hectare, approximately, being legal road adjoining Reserve 2113 and Section 1, SO 12347. Subject to survey, as shown on Allocation Plan A 480, 481 & 482 (SO 12507). | None. |
 | Bruce Bay site (No 2) | All that land situated in Westland Land District, Westland District, comprising 0.1500 hectares, more or less, being Part Reserve 2113 (SO 5201). Part *Gazette* 1986, page 4859. Subject to survey, as shown on Allocation Plan A 480, 481 & 482 (SO 12507), that is not used for hall purposes. | None. |
-| Bruce Bay site (No 3) | All that land situated in Westland Land District, Westland District, comprising 0.4100 hectares, more or less, being Section 1, SO 12347. Subject to survey, as shown on Allocation Plan A 480, 481 & 482 (SO 12507). | Subject to encroachment agreement dated 5 October 1993 between Transit New Zealand and Brian David Ronald Titheridge allowing the encroaching party to construct and maintain a residence, shed, and workshop on the Bruce Bay site (No 3). |
+| Bruce Bay site (No 3) | All that land situated in Westland Land District, Westland District, comprising 0.4100 hectares, more or less, being Section 1, SO 12347. Subject to survey, as shown on Allocation Plan A 480, 481 & 482 (SO 12507). | Subject to encroachment agreement dated 5 October 1993 between New Zealand Transport Agency and Brian David Ronald Titheridge allowing the encroaching party to construct and maintain a residence, shed, and workshop on the Bruce Bay site (No 3). |
 | Bruce Bay site (No 4) | All that land situated in Westland Land District, Westland District, comprising 21.5 hectares, approximately, being legal road adjoining State Highway No 6 and Makatata Stream. Subject to survey, as shown on Allocation Plan A 483 & 485 (SO 12508) and bounded on one side by the track marked RP 670/10.2. | None. |
 | Bruce Bay site (No 5) | All that land situated in Westland Land District, Westland District, comprising 3 hectares, approximately, being legal road adjoining State Highway 6 and Rural Section 5736, Section 1, SO 12348 and Makatata Stream. Subject to survey, as shown on Allocation Plan A 484 (SO 12501). | None. |
 | Bruce Bay site (No 6) | All that land situated in Westland Land District, Westland District, comprising 35.5086 hectares, more or less, being Reserve 1219. Subject to survey, as shown on Allocation Plan A 483 & 485 (SO 12508). | Subject to grazing licence dated 4 April 1994 between the Minister of Conservation and Bannock Brae Farms Limited. |
@@ -12918,6 +12918,12 @@ Except as expressly provided in this Act, this statutory acknowledgement does no
 | Waimumu site (No 3) | The part of the Waimumu site (No 2) as shown marked “Site 3” on Allocation Plan A 215 (SO 12241). | Subject to a lease granted by the Crown in favour of Broadcast Communications Limited, entered into pursuant to clause 14.22.3(c)(i) of the deed of settlement.<br>Subject to a transmission line easement in favour of The Power Company Limited to convey electricity through overhead lines and underground cables, entered into pursuant to clause 14.22.3(c)(vi) of the deed of settlement.<br>Subject to a substation easement in favour of The Power Company Limited to convey electricity through a transformer and radio repeater, entered into pursuant to clause 14.22.3(c)(vii) of the deed of settlement. |
 | Wainono site | All that land situated in the Canterbury Land District, Waimate District, comprising 1.6187 hectares, more or less, being Reserve 2688 (SO 4399). Part *Gazette* 1886, page 209. As shown on Allocation Plan A 199 (SO 19864). | None. |
 | Wildlife sanctuary | All that land situated in Otago Land District, Dunedin City, comprising 7400 square metres, more or less, being Section 74, Block II, Portobello Survey District (SO 18782). Proclamation 519375. As shown adjoining site 2 on Allocation Plan A 188 (SO 24692). | None. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 111: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM431388"></a>
 
@@ -13414,7 +13420,7 @@ The vesting of the Taiaroa Head Site (No 1) and the Taiaroa Head Site (No 2) and
 
 ### 1 General
 
-This is a reprint of the Ngāi Tahu Claims Settlement Act 1998. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ngāi Tahu Claims Settlement Act 1998. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -13454,6 +13460,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), [clause 28(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313717) Schedule 2
 
