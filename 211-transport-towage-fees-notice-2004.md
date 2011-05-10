@@ -10,9 +10,9 @@ gazetted: "2004-07-08"
 
 # Transport (Towage Fees) Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/211/en/2004-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/211-transport-towage-fees-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/211/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2004
+**Version as at:** 10 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -48,9 +48,15 @@ This notice applies to parking offences committed on or after 5 August 2004.
 
 In this notice, unless the context otherwise requires,—
 
-**Act** means the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+**Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **public holiday** means a day listed as a public holiday in [section 44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4 **Act**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM273513"></a>
 
@@ -87,18 +93,6 @@ Dated at Wellington this 23rd day of June 2004.
 
 Robin Dunlop,<br>Secretary for Transport.
 
-<a id="DLM273518"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 5 August 2004, fixes the maximum towage fees payable in respect of parking offences under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
-
-The towage fees apply only to offences committed on or after 5 August 2004.
-
-This notice revokes the Transport (Towage Fees) Notice (No 2) 1990 (SR 1990/173) (the **1990 notice**). However, the 1990 notice continues to apply to offences committed before 5 August 2004.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 8 July 2004.
@@ -107,9 +101,9 @@ Date of notification in *Gazette*: 8 July 2004.
 
 ### 1 General
 
-This is a reprint of the Transport (Towage Fees) Notice 2004. The reprint incorporates all the amendments to the notice as at 9 July 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Transport (Towage Fees) Notice 2004. The reprint incorporates all the amendments to the notice as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -119,7 +113,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -147,3 +141,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
