@@ -10,9 +10,9 @@ gazetted: "1995-09-26"
 
 # Wellington International Airport Bylaws Approval Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/197/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/197-wellington-international-airport-bylaws-approval-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/197/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 10 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -74,7 +74,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **airport official** means the chief executive and any person appointed or authorised by the company or the chief executive to assist in the management or control of persons and property at the airport
 
-**airport road** means any area within the airport made available by the company for the movement, or standing, or parking of motor vehicles; and includes a road as defined in section 2 of the Transport Act 1962
+**airport road** means any area within the airport made available by the company for the movement, or standing, or parking of motor vehicles; and includes a road as defined in [section 2(1) of the Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619)
 
 **apron** means those parts of the airport that are intended to accommodate aircraft for the purpose of loading or unloading passengers or cargo, refuelling, parking or maintenance
 
@@ -94,7 +94,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **manoeuvring area** means that part of the airport used for the taking-off and landing of aircraft and the movement of aircraft associated with taking-off and landing; but does not include loading or unloading areas and areas set aside for aircraft maintenance
 
-**motor vehicle** means a motor vehicle as defined in section 2 of the Transport Act 1962; but does not include an aircraft
+**motor vehicle** means a motor vehicle as defined in [section 2(1) of the Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619); but does not include an aircraft
 
 **movement area** means any part of the airport that is intended for the movement of aircraft on the ground; and includes the manoeuvring area, maintenance areas, and aprons
 
@@ -113,11 +113,19 @@ and **park** has a corresponding meaning
 
 **restricted area** means the movement area and any other part of the airport to which entry by members of the public is prohibited or restricted pursuant to these bylaws; but does not include any area (other than the movement area) to which entry by members of the public is subject to payment of a fee or charge
 
-**vehicle** means a vehicle as defined in section 2 of the Transport Act 1962; and includes a large passenger service vehicle and a small passenger service vehicle.
+**vehicle** means a vehicle as defined in [section 2(1) of the Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619); and includes a large passenger service vehicle and a small passenger service vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 2 **airport road**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Schedule bylaw 2 **motor vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Schedule bylaw 2 **vehicle**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM2229204"></a>
 
-## Part General
+## Part 1 General
 
 <a id="DLM2229178"></a>
 
@@ -176,7 +184,7 @@ and **park** has a corresponding meaning
 
 <a id="DLM2229205"></a>
 
-## Part Roads and motor vehicles
+## Part 2 Roads and motor vehicles
 
 <a id="DLM2229182"></a>
 
@@ -244,7 +252,7 @@ The driver or person in charge of a motor vehicle that is involved in an acciden
 
 <a id="DLM2229206"></a>
 
-## Part Aircraft operation and gate position
+## Part 3 Aircraft operation and gate position
 
 <a id="DLM2229189"></a>
 
@@ -352,7 +360,13 @@ commits an offence and shall be liable on conviction to a fine not exceeding $50
 
 #### 24 Enforcement by other means not affected
 
-Nothing in [bylaw 23](#DLM2229199) limits or affects and provisions of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that provide for the enforcement of these bylaws.
+Nothing in [bylaw 23](#DLM2229199) limits or affects and provisions of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) that provide for the enforcement of these bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 24: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 The above bylaws were made by Wellington International Airport Limited by a resolution of its Board of Directors passed at a duly constituted meeting held on 25 July 1995.
 
@@ -368,7 +382,7 @@ Date of notification in *Gazette*: 26 September 1995.
 
 ### 1 General
 
-This is a reprint of the Wellington International Airport Bylaws Approval 1995. The reprint incorporates all the amendments to the bylaws as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wellington International Airport Bylaws Approval Order 1995. The reprint incorporates all the amendments to the bylaws as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -408,5 +422,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
