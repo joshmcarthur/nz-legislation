@@ -9,17 +9,19 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 23 December 1977
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Transport.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
 
 An Act to impose a charge for the use of roads by heavy vehicles and certain other vehicles; and to abolish mileage tax and heavy-traffic licensing
 
@@ -59,7 +61,7 @@ An Act to impose a charge for the use of roads by heavy vehicles and certain oth
 - (a) any weight specified (subsequent to the latest modification thereof, if any) as the gross laden weight of the vehicle by the manufacturer thereof:
 - (b) any weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by the Secretary for Transport, by notice in the *Gazette* or by notice to an owner of the vehicle:
 
-  provided that if, in respect of a motor vehicle, no evidence of any such weight has been adduced, the term **gross laden weight** means, in relation to that vehicle, the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
+provided that if, in respect of a motor vehicle, no evidence of any such weight has been adduced, the term **gross laden weight** means, in relation to that vehicle, the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
 
 **gross weight**, in relation to a motor vehicle, means the weight which is transmitted to the road surface through the axle or group of axles of the vehicle, and includes all weight exerted on that vehicle by any other vehicle:
 
@@ -84,8 +86,6 @@ provided that—
 
 - (a) a vehicle that the Director has declared is not a motor vehicle under [section 168A](../1998/110-land-transport-act-1998.md#DLM435415) of the Land Transport Act 1998; or
 - (b) a mobility device as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
-
-**motor spirits duty** has the same meaning as in [section 187(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 (as substituted by section 2 of the Transport Amendment Act 1975)
 
 **off-road motor vehicle** means a motor vehicle of a class specified in [Schedule 2](#DLM20013)
 
@@ -134,7 +134,7 @@ but does not include diesel or electricity
 
 **vehicle type number**, in relation to a motor vehicle, means the number prescribed, in [Schedule 2](#DLM20013) (in the case of an off-road motor vehicle) or [Schedule 1](#DLM19698) (in the case of any other motor vehicle), as the vehicle type number for the class of motor vehicle to which the motor vehicle belongs
 
-**weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight, or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term **weight** in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and used in a manner prescribed by the Minister of Police by notice in the Gazette for the purposes of that term under that Act
+**weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term weight in [the Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), and used in a manner prescribed by the Minister of Police by notice in the *Gazette* for the purposes of that term under that Act
 
 **year** means a period of 12 months ending with the last day of June.
 
@@ -154,14 +154,13 @@ but does not include diesel or electricity
 - Section 2(1) **Commissioner**: repealed, on 1 April 1988, by section 2(1) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 2(1) **distance licence**: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) **distance to which the licence relates**: substituted, on 1 April 1993, by section 2(2) of the Road User Charges Amendment Act 1992 (1992 No 114).
-- Section 2(1) **gross laden weight**: amended, on 1 April 1982, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) of the Road User Charges Amendment Act 1981 (1981 No 29).
+- Section 2(1) **gross laden weight** proviso: amended, on 1 April 1982, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) of the Road User Charges Amendment Act 1981 (1981 No 29).
 - Section 2(1) **gross weight**: substituted, on 28 October 1986, by section 2(1) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 2(1) **issuing officer**: substituted, on 1 April 1988, by section 2(2) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 2(1) **licence category**: repealed, on 21 October 1982, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/29-road-user-charges-amendment-act-1982.md) of the Road User Charges Amendment Act 1982 (1982 No 29).
 - Section 2(1) **light electric motor vehicle**: inserted, on 11 August 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
+- Section 2(1) **motor spirits duty**: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **motor vehicle**: amended, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **motor vehicle** paragraph (a): inserted, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **motor vehicle** paragraph (b): inserted, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **owner**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **petrol**: substituted, on 1 October 1982, by section 4(1) of the Transport Amendment Act (No 2) 1982 (1982 No 10).
 - Section 2(1) **petrol** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
@@ -175,7 +174,6 @@ but does not include diesel or electricity
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **weight**: substituted, on 28 October 1986, by section 2(2) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 2(1) **weight**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) **weight**: amended, on 30 April 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) **year**: amended, on 1 October 1989, by section 2 of the Road User Charges Amendment Act 1989 (1989 No 79).
 - Section 2(3): repealed, on 1 October 1989, by section 3(1) of the Road User Charges Amendment Act 1989 (1989 No 79).
 
@@ -302,25 +300,26 @@ the maximum gross weight specified in the distance licence shall be deemed to be
 (2) Without limiting subsection (1)(b), any such regulations may—
 
 - (a) specify the persons who are entitled to make applications and hold licences:
-- (b) require an applicant to furnish the chief executive with a completed bank authority, on a form provided by the chief executive or by a bank, directing a specified bank to effect an automatic transfer of funds to the Crown Bank Account, where an applicant wishes to make payments under this Act in that manner:
+- (b) require an applicant to furnish the chief executive with a completed bank authority, on a form provided by the chief executive or by a bank, directing a specified bank to effect an automatic transfer of funds to a Crown Bank Account, where an applicant wishes to make payments under this Act in that manner:
 - (c) prescribed the manner of calculating the distance to which the licence relates, in the case of a distance licence.
 
-(3) In every application under this section for a distance licence for a motor vehicle, the minimum reading to be specified in the licence shall not be greater than the maximum reading specified in the last properly issued licence for that vehicle. Where an application for a distance licence is made in contravention of this subsection, the amount arrived at by multiplying the distance in kilometres by which the minimum reading was overstated by the road user charge per kilometre for that licence shall, until paid in full to, or remitted by, the chief executive, constitute a debt to the Crown by the applicant for the licence, and may be recovered accordingly in any Court of competent jurisdiction.
+(3) In every application under this section for a distance licence for a motor vehicle, the minimum reading to be specified in the licence shall not be greater than the maximum reading specified in the last properly issued licence for that vehicle. Where an application for a distance licence is made in contravention of this subsection, the amount arrived at by multiplying the distance in kilometres by which the minimum reading was overstated by the road user charge per kilometre for that licence shall, until paid in full to, or remitted by, the chief executive, constitute a debt to the Crown by the applicant for the licence, and may be recovered accordingly in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 April 1993, by section 5(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 8(2)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(3): added, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 
 </details>
 
 <a id="DLM19124"></a>
 
-#### 9 Road User Charges
+#### 9 Road user charges
 
 (1) Subject to subsection (3) and to any regulations made under this Act, every application under [section 8](#DLM19119) for a licence shall be accompanied by the appropriate road user charge for that licence calculated in accordance with [Schedule 3](#DLM20018) together with the prescribed administration fee.
 
-(2) Subject to subsection (3), where a licence is issued under this Act, the amount of the appropriate road user charge for the licence and the prescribed administration fee shall, until paid in full to the Registrar or the chief executive, constitute a debt due to the Crown by the applicant for the licence, and may be recovered accordingly in any Court of competent jurisdiction.
+(2) Subject to subsection (3), where a licence is issued under this Act, the amount of the appropriate road user charge for the licence and the prescribed administration fee shall, until paid in full to the Registrar or the chief executive, constitute a debt due to the Crown by the applicant for the licence, and may be recovered accordingly in any court of competent jurisdiction.
 
 (3) Where the chief executive is of the opinion, after considering the road wear that is likely to be caused by the vehicle to which the licence relates, that a road user charge calculated in accordance with [Schedule 3](#DLM20018) is excessive in respect of any particular licence, he may, in his absolute discretion, remit part of the charge; and if the full charge has been paid may cause the part remitted to be refunded to the applicant for the licence.
 
@@ -337,7 +336,7 @@ the maximum gross weight specified in the distance licence shall be deemed to be
 
 (1) Every licence shall be in the prescribed form and colour and contain the prescribed information.
 
-(2) No licence shall relate to more than one vehicle.
+(2) No licence shall relate to more than 1 vehicle.
 
 (3) Licences may be issued—
 
@@ -445,7 +444,8 @@ Where an issuing officer is satisfied that a mistake has been made by an issuing
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 15(1): amended, on 28 October 1986, by section 5 of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 15(1): amended, on 28 October 1986, by section 5(a) of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 15(1): amended, on 28 October 1986, by section 5(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 15(2): amended, on 23 November 1979, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
 - Section 15(3): added, on 1 October 1989, by section 6 of the Road User Charges Amendment Act 1989 (1989 No 79).
 
@@ -524,17 +524,19 @@ the chief executive shall, as soon as practicable after application to surrender
 <details><summary>Amendment history</summary>
 
 - Section 17(1): substituted, on 23 November 1979, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
-- Section 17(1): amended, on 1 April 1986, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 17(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(a): amended, on 28 October 1986, by section 8(a) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(b): repealed, on 25 March 2002, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) of the Road User Charges Amendment Act 2002 (2002 No 4).
+- Section 17(1)(c): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(c)(i): amended, on 28 October 1986, by section 8(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(c)(ii): repealed, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 17(1)(c)(iii): repealed, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 17(1)(c)(iv): amended, on 28 October 1986, by section 8(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(c)(v): repealed, on 1 April 1993, by section 7(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 17(1)(d): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(d): amended, on 28 October 1986, by section 8(d) of the Road User Charges Amendment Act 1986 (1986 No 77).
-- Section 17(2): amended, on 1 April 1986, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 17(2): amended, on 23 November 1979, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 17(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 17(2): amended, on 23 November 1979, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
 - Section 17(3)(a): amended, on 25 March 2002, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) of the Road User Charges Amendment Act 2002 (2002 No 4).
 - Section 17(3)(b): amended, on 25 March 2002, by [section 5(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) of the Road User Charges Amendment Act 2002 (2002 No 4).
 - Section 17(4): added, on 1 October 1989, by section 8 of the Road User Charges Amendment Act 1989 (1989 No 79).
@@ -612,7 +614,9 @@ Notwithstanding any other provision of this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 22 December 1980, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) of the Road User Charges Amendment Act 1980 (1980 No 71).
+- Section 18A heading: amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18A(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18A(1)(b): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18A(2): substituted, on 1 April 1993, by section 9 of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 18A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 
@@ -627,39 +631,42 @@ Notwithstanding any other provision of this Act,—
 - (a) summon before him any person or persons (including, where the inquiry relates to a body corporate, any director or employee of the body) to give evidence; and
 - (b) require any person to produce for the inspection of the Judge, or of any other person authorised by the Judge for this purpose, any books, papers, accounting records, or other documents, or things, that are relevant to the inquiry.
 
-if any District Court Judge is satisfied that any person who has been summoned under paragraph (a) will not attend to give evidence without being compelled to do so, he may issue a warrant (in the same form, with all necessary modifications, as is prescribed for the purposes of [section 20(4)](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957) for the attendance of that person at the inquiry.
+If any District Court Judge is satisfied that any person who has been summoned under paragraph (a) will not attend to give evidence without being compelled to do so, he may issue a warrant (in the same form, with all necessary modifications, as is prescribed for the purposes of [section 20(4)](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957) for the attendance of that person at the inquiry.
 
 (2) At any inquiry under [section 18A](#DLM19170),—
 
-- (a) the District Court Judge may examine on oath any person; and for that purpose the Judge or a Registrar of a Court may administer an oath; and
+- (a) the District Court Judge may examine on oath any person; and for that purpose the Judge or a Registrar of a court may administer an oath; and
 - (b) the District Court Judge may receive as evidence any statement, document, information, matter, or thing, that in his opinion may assist him to deal effectively with the subject of the inquiry, whether or not it would ordinarily be admissible as evidence; and
 - (c) the chief executive, and the person specified in the chief executive's application under [section 18A](#DLM19170), may each be represented by a counsel or agent; and
 - (d) the chief executive and the person specified in the chief executive's application, or any counsel or agent representing them, may examine, cross-examine, and re-examine, in accordance with the ordinary practice, any person summoned pursuant to subsection (1).
 
 (3) Every inquiry under [section 18A](#DLM19170) shall take place in chambers and at such time or times as the District Court Judge determines.
 
-(4) The statement of every person examined under this section shall be taken down in writing, and signed by him in the presence of the District Court Judge and copies thereof shall be delivered to the chief executive and to the person specified in the chief executive's application. The statement shall not form part of the records of the Court.
+(4) The statement of every person examined under this section shall be taken down in writing, and signed by him in the presence of the District Court Judge, and copies thereof shall be delivered to the chief executive and to the person specified in the chief executive's application. The statement shall not form part of the records of the court.
 
 (5) No person examined under this section shall be excused from answering any question on the ground that the answer may incriminate him or render him liable to any penalty.
 
 (6) No statement made by any person in answer to any question put to him in examination under this section, or document or thing produced pursuant to a requirement under this section, shall in criminal proceedings be admissible in evidence against him, except upon a charge of perjury against him in respect of his testimony upon that examination.
 
-(7) A District Court Judge may, for the purpose of assisting him in the exercise of his powers under [section 18C](#DLM19177), appoint any Registrar of a Court, chartered accountant, or other person or persons to inspect documents and things produced pursuant to a requirement under subsection (1)(b) and consider statements made during the inquiry, and to report to him thereon.
+(7) A District Court Judge may, for the purpose of assisting him in the exercise of his powers under [section 18C](#DLM19177), appoint any Registrar of a court, chartered accountant, or other person or persons to inspect documents and things produced pursuant to a requirement under subsection (1)(b) and consider statements made during the inquiry, and to report to him thereon.
 
 (8) A District Court Judge may order that any costs (or such part thereof as is specified by the Judge) incurred by—
 
 - (a) the chief executive; or
 - (b) the person specified in the chief executive's application; or
-- (c) any person summoned, or required to produce a document or thing under this section,—
+- (c) any person summoned, or required to produce a document or thing, under this section,—
 
 in respect of an inquiry to which this section relates, shall be paid by the chief executive or the person specified in the chief executive's application, or both (in proportions specified by the Judge); and in any such case the costs so awarded shall be recoverable as a debt due by the person against whom they have been awarded to the person in whose favour they have been awarded.
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 22 December 1980, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) of the Road User Charges Amendment Act 1980 (1980 No 71).
-- Section 18B(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18B(2)(c): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18B(2)(d): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18B(4): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18B(8): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18B(8)(a): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18B(8)(b): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 
 </details>
 
@@ -671,11 +678,11 @@ in respect of an inquiry to which this section relates, shall be paid by the chi
 
 (2) In giving reasons for an assessment under this section a District Court Judge need not indicate how the assessment is calculated or what licences he considers ought to have been obtained.
 
-(3) Every assessment made by a District Court Judge under this section shall be delivered by him in open Court.
+(3) Every assessment made by a District Court Judge under this section shall be delivered by him in open court.
 
 (4) A District Court Judge may, when delivering an assessment, state the date from which the amount of the assessment shall be payable to the chief executive pursuant to subsection (5), which date may be earlier than the date the assessment is so delivered.
 
-(5) Where a District Court Judge makes an assessment under this section, the amount of the assessment shall, from the date the Judge delivers his assessment (or such other date, if any, as the Judge specifies pursuant to subsection (4)), be payable to the chief executive by the person specified in the chief executive's application under [section 18A](#DLM19170); and, until paid in full to the chief executive, the amount shall constitute a debt due to the Crown by the person and may be recovered accordingly in any Court of competent jurisdiction.
+(5) Where a District Court Judge makes an assessment under this section, the amount of the assessment shall, from the date the Judge delivers his assessment (or such other date, if any, as the Judge specifies pursuant to subsection (4)), be payable to the chief executive by the person specified in the chief executive's application under [section 18A](#DLM19170); and, until paid in full to the chief executive, the amount shall constitute a debt due to the Crown by the person and may be recovered accordingly in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
@@ -730,8 +737,9 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 - Section 19(1)(b): amended, on 28 October 1986, by section 11(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 19(1)(b)(i): amended, on 28 October 1986, by section 11(c) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 19(2): added, on 1 October 1989, by section 10(2) of the Road User Charges Amendment Act 1989 (1989 No 79).
+- Section 19(2): amended, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
 - Section 19(3): added, on 1 April 1993, by section 10 of the Road User Charges Amendment Act 1992 (1992 No 114).
-- Section 19(3): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 19(3)(a): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 19(4): added, on 1 April 1993, by section 10 of the Road User Charges Amendment Act 1992 (1992 No 114).
 
 </details>
@@ -744,12 +752,12 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 
 (1A) An Order in Council made under this section that increases all or any of the rates of road user charges specified in [Schedule 3](#DLM20018) comes into force 42 days after the date of its notification in the *Gazette*, or on any later date that may be specified in the order.
 
-(2) Every Order in Council made under this section shall be laid before the House of Representatives not later than the sixteenth sitting day of the House of Representatives after the day on which it is made.
+(2) Every Order in Council made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
 
 (3) Every Order in Council made under this section shall,—
 
-- (a) where the Order in Council is made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
-- (b) where the Order in Council is made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
+- (a) where the Order in Council is made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
+- (b) where the Order in Council is made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
 
 (4) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (3), the road user charge rate or rates altered by that Order in Council or provision shall, from the expiry of that Order in Council or provision and until it is or they are again altered, be the same as it was or they were immediately before that Order in Council or provision came into force.
 
@@ -782,9 +790,9 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 
 <a id="DLM19198"></a>
 
-#### 21A Additional charges for default in payment of amounts due
+#### 21A Additional charges for default in payment of amounts due under principal Act
 
-(1) Subject to subsection (3), if any debt due to the Crown by virtue of this Act (being a road user charge, administration fee, assessment under [section 18C](#DLM19177) or [section 18D](#DLM19180), amount payable under [section 8(3)](#DLM19119), or part thereof) is not paid to the Crown within 3 months of the date it first becomes due, an amount calculated in accordance with subsection (2) shall be added to the debt by way of an additional charge and may be recovered accordingly by the Crown from the person who owed the debt in any Court of competent jurisdiction.
+(1) Subject to subsection (3), if any debt due to the Crown by virtue of this Act (being a road user charge, administration fee, assessment under [section 18C](#DLM19177) or [section 18D](#DLM19180), amount payable under [section 8(3)](#DLM19119), or part thereof) is not paid to the Crown within 3 months of the date it first becomes due, an amount calculated in accordance with subsection (2) shall be added to the debt by way of an additional charge and may be recovered accordingly by the Crown from the person who owed the debt in any court of competent jurisdiction.
 
 (2) For the purposes of subsection (1), an additional charge shall be an amount equal to 10% of the debt.
 
@@ -831,7 +839,7 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 
 (2) Amounts to which this section applies must be paid to the relevant prescribed recipient.
 
-(3) However, if there is no prescribed recipient to whom any amounts to which this section applies must be paid, those amounts must be paid into the Crown Bank Account.
+(3) However, if there is no prescribed recipient to whom any amounts to which this section applies must be paid, those amounts must be paid into a Crown Bank Account.
 
 (4) For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under this Act or any other enactment as the person to whom any amounts to which this section applies are payable.
 
@@ -856,11 +864,10 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 23 November 1979, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) of the Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 22A(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(1): amended, on 28 October 1986, by section 13 of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 22A(2): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 22A(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 22A(2): amended, on 30 April 1986, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
-- Section 22A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(3): amended, on 1 April 1988, by section 4(1) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(4): substituted, on 1 April 1988, by section 4(2) of the Road User Charges Amendment Act 1988 (1988 No 46).
 
@@ -889,6 +896,36 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 
 </details>
 
+<a id="DLM3783524"></a>
+
+#### 22C Removal and retention of hubodometers for enforcement purposes
+
+(1) An authorised enforcement officer or a person authorised by the chief executive may—
+
+- (a) remove, or require the removal of, any hubodometer from any motor vehicle on any road for the purpose of determining whether the hubodometer has been tampered with or modified:
+- (b) seize and retain for the purposes of any criminal proceedings, or any proceedings under [section 18A](#DLM19170),—
+  - (i) any hubodometer on any motor vehicle on any road, or any hubodometer removed from a vehicle under paragraph (a), if the authorised enforcement officer or authorised person believes on reasonable grounds that the hubodometer—
+    - (A) has been tampered with or modified (otherwise than in accordance with [section 22A](#DLM19615)); or
+    - (B) bears a serial number common to any other hubodometer of the same make:
+  - (ii) any licence carried or displayed in or on any motor vehicle on any road, or produced to the authorised enforcement officer or authorised person by any person, if the authorised enforcement officer or authorised person believes on reasonable grounds that the licence has been altered, is expired, is invalid, or is a forgery.
+
+(2) If a hubodometer or licence is retained by an authorised enforcement officer or authorised person under subsection (1),—
+
+- (a) the operator of the vehicle from which the hubodometer is removed or to which the licence relates may cause the vehicle to be moved for a distance, not exceeding 100 kilometres, that may be necessary for the purpose of obtaining a replacement hubodometer or licence, or both; and
+- (b) the vehicle is to be treated as being fitted with a proper hubodometer or to have a valid licence displayed or both (as the case may be) while it is being moved.
+
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who fails to comply with or does any act in contravention of any direction given under this section.
+
+(4) For the purposes of this section, **enforcement officer** has the same meaning as in[section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+1962 No 135 [s 69D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
 <a id="DLM19625"></a>
 
 #### 23 Offences
@@ -900,8 +937,8 @@ All road user charges (excluding applicable refunds, and goods and services tax 
 - (ba) contravenes [section 10A](#DLM19128); or
 - (c) operates on a road any motor vehicle bearing a licence that has been altered or defaced or that is in any way obscured or not easily distinguishable; or
 - (ca) operates on a road any motor vehicle for which a licence is required that does not have such a licence displayed as required by [section 19](#DLM19183); or
-- (d) displays or causes to be displayed on any motor vehicle anything (not being a licence) that is likely to be mistaken for a licence; or any licence that is not current (other than a licence that immediately precedes, or immediately follows the current licence) or is no longer valid or that does not relate to the motor vehicle; or
-- (e) operates any motor vehicle that has displayed on it anything (not being a licence) that is likely to be mistaken for a licence, or any licence that is not current (other than a licence that immediately precedes, or immediately follows the current licence) or is no longer valid or that does not relate to the motor vehicle; or
+- (d) displays or causes to be displayed on any motor vehicle anything (not being a licence) that is likely to be mistaken for a licence; or any licence that is not current (other than a licence that immediately precedes, or immediately follows, the current licence) or is no longer valid or that does not relate to the motor vehicle; or
+- (e) operates any motor vehicle that has displayed on it anything (not being a licence) that is likely to be mistaken for a licence, or any licence that is not current (other than a licence that immediately precedes, or immediately follows, the current licence) or is no longer valid or that does not relate to the motor vehicle; or
 - (ea) fails without reasonable excuse to comply with any requirement made under [section 17A(1)](#DLM19162); or
 - (eb) fails to produce any licence when required to do so under [section 19(2)](#DLM19183); or
 - (f) makes any application under this Act that he knows or ought to know is incorrect in a material particular; or
@@ -922,20 +959,20 @@ commits an offence against this Act, and is liable on summary conviction to a fi
 
 the owner of the motor vehicle commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $15,000.
 
-(2A) It shall be a defence in proceedings for an offence against paragraph (d) or paragraph (e) or paragraph (eb) of subsection (1) of this section if the defendant produces proof of purchase of a licence under [section 10(5)](#DLM19126).
+(2A) It shall be a defence in proceedings for an offence against paragraph (d) or paragraph (e) or paragraph (eb) of subsection (1) if the defendant produces proof of purchase of a licence under [section 10(5)](#DLM19126).
 
 (3) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road without the appropriate distance licence or supplementary licence if the defendant proves that—
 
 - (a) it was not possible to obtain the licence at any time during the period between the time when the need for the licence was reasonably foreseeable by the defendant or any employee or agent thereof, and the time when the alleged offence was committed; and
 - (b) an appropriate licence covering the distance for which the motor vehicle was on a road in contravention of this Act was obtained for the motor vehicle forthwith after the commission of the alleged offence.
 
-(3A) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the reading of the distance recorder is more than the maximum reading specified in the licence displayed in the vehicle at the time of the offence, if the Court is satisfied that—
+(3A) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the reading of the distance recorder is more than the maximum reading specified in the licence displayed in the vehicle at the time of the offence, if the court is satisfied that—
 
 - (a) the reading of the distance recorder did not exceed by more than 500 kilometres that maximum reading; and
 - (b) the gross weight of the motor vehicle was not more than the maximum gross weight specified in that licence; and
 - (c) as soon as reasonably practical after the offence was drawn to the attention of the defendant, a further licence was purchased specifying not less than the maximum gross weight of the motor vehicle and for a distance of not less than the amount by which the reading of the distance recorder exceeded the maximum reading of the licence displayed in the vehicle at the time of the offence.
 
-(3B) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the gross weight of that motor vehicle is more than the maximum gross weight specified in the licence carried or displayed on that motor vehicle, if the Court is satisfied that, having regard to the maximum gross weights specified in the licences carried or displayed on any other attached vehicles, and to the actual gross weights of those attached vehicles, sufficient payment has been made in total to cover the charges that apply for the actual loadings on the individual vehicles at the time of the offence.
+(3B) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the gross weight of that motor vehicle is more than the maximum gross weight specified in the licence carried or displayed on that motor vehicle, if the court is satisfied that, having regard to the maximum gross weights specified in the licences carried or displayed on any other attached vehicles, and to the actual gross weights of those attached vehicles, sufficient payment has been made in total to cover the charges that apply for the actual loadings on the individual vehicles at the time of the offence.
 
 (3C) It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the distance licence carried or displayed on the motor vehicle specifies the wrong vehicle type number of that motor vehicle if the defendant proves that—
 
@@ -964,11 +1001,11 @@ provided that no person shall be convicted of an offence against paragraph (a) u
 
 (5) Notwithstanding [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made thereunder may be laid at any time within 2 years from the time when the matter of the information arose.
 
-(6) Any offence against this Act that is specified in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of Schedule 2 to the Transport Act 1962 as an excess weight offence or a distance recorder offence or as an infringement offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) may be proceeded with as an infringement offence in accordance with [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of that Act or the Land Transport Act 1998.
+(6) Any offence against this Act that is specified in [Schedule 4](#DLM3783526) as an excess weight offence or a distance recorder offence or as an infringement offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) may be proceeded with as an infringement offence in accordance with the Land Transport Act 1998.
 
-(7) For the avoidance of doubt, it is hereby declared that, in any proceedings for an offence of operating a motor vehicle on a road in contravention of [section 5](#DLM19106) or [section 6](#DLM19111), it is not necessary for the prosecution to prove that any licence required to be carried on the vehicle either had been or had not been displayed in accordance with [section 19](#DLM19183) of this Act.
+(7) For the avoidance of doubt, it is hereby declared that, in any proceedings for an offence of operating a motor vehicle on a road in contravention of [section 5](#DLM19106) or [section 6](#DLM19111), it is not necessary for the prosecution to prove that any licence required to be carried on the vehicle either had been or had not been displayed in accordance with [section 19](#DLM19183).
 
-(8) Where a person breaches the requirements of a licence in more than one particular, each such breach, to the extent that it constitutes an offence against this Act, constitutes a separate offence.
+(8) Where a person breaches the requirements of a licence in more than 1 particular, each such breach, to the extent that it constitutes an offence against this Act, constitutes a separate offence.
 
 <details><summary>Amendment history</summary>
 
@@ -999,8 +1036,7 @@ provided that no person shall be convicted of an offence against paragraph (a) u
 - Section 23(3D): inserted, on 28 October 1986, by section 14(3) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 23(4): substituted, on 22 December 1980, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) of the Road User Charges Amendment Act 1980 (1980 No 71).
 - Section 23(4A): inserted, on 22 December 1980, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) of the Road User Charges Amendment Act 1980 (1980 No 71).
-- Section 23(6): added, on 1 October 1989, by section 14(6) of the Road User Charges Amendment Act 1989 (1989 No 79).
-- Section 23(6): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 23(6): substituted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 23(7): added, on 29 July 1995, by section 2 of the Road User Charges Amendment Act 1995 (1995 No 46).
 - Section 23(8): added, on 30 April 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) of the Road User Charges Amendment Act 1997 (1997 No 7).
 
@@ -1013,7 +1049,7 @@ provided that no person shall be convicted of an offence against paragraph (a) u
 (1) A document certified by an officer or employee of the Ministry of Transport, or by a person authorised by the chief executive for the purpose, to be a record held for the purposes of this Act shall be received as prima facie evidence—
 
 - (a) in any inquiry under [section 18A](#DLM19170):
-- (b) in any proceedings for an offence against this Act or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) or any regulations made under any of those Acts:
+- (b) in any proceedings for an offence against this Act or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) or any regulations made under either of those Acts:
 - (c) in any proceedings for the revocation of a transport services licence under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
 
 (2) For the purposes of this section, a record held for the purposes of this Act includes a copy of a licence issued under this Act and a computer record held for the purposes of this Act; and, in this subsection, **computer record** includes a microfiche, a microfiche printout, a computer printout, or any other document produced by a device by means of which information is recorded or stored.
@@ -1022,7 +1058,7 @@ provided that no person shall be convicted of an offence against paragraph (a) u
 
 - Section 23A: inserted, on 1 April 1993, by section 13 of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 23A(1): amended, on 30 April 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) of the Road User Charges Amendment Act 1997 (1997 No 7).
-- Section 23A(1)(b): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 23A(1)(b): substituted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -1030,7 +1066,7 @@ provided that no person shall be convicted of an offence against paragraph (a) u
 
 #### 23B Admissibility of certain statements
 
-(1) Notwithstanding any enactment or rule of law, any statement that is made to a constable or a traffic officer who is a non-sworn member of the Police by the driver of any vehicle to which this Act applies that relates to—
+(1) Notwithstanding any enactment or rule of law, any statement that is made to a constable or a traffic officer who is a Police employee who is not a constable by the driver of any vehicle to which this Act applies that relates to—
 
 - (a) the identity of the employer of that driver; or
 - (b) any matter that is by any enactment to be specified in any logbook—
@@ -1048,10 +1084,10 @@ may be given in evidence by that authorised employee and shall be admissible in 
 <details><summary>Amendment history</summary>
 
 - Section 23B: inserted, on 1 April 1993, by section 13 of the Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 23B(1): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23B(2): added, on 29 July 1995, by section 3 of the Road User Charges Amendment Act 1995 (1995 No 46).
 - Section 23B(2): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 23B(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23B(2)(a): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 23B(2)(a): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
@@ -1154,7 +1190,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 <details><summary>Amendment history</summary>
 
-- Section 25(2): repealed, on 1 August 1987, by section 22(5) of the Transport Amendment Act 1987 (1987 No 96).
+- Section 25(2): repealed, on 1 August 1987, by section 22(5) of the  Transport Amendment Act 1987  (1987 No 96).
 
 </details>
 
@@ -1162,7 +1198,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 #### 26 Repeal of provisions relating to heavy-traffic licences
 
-(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)*
+(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)*.
 
 (2) Notwithstanding any other provision of this Act, heavy-traffic licences that are issued pursuant to regulations made under paragraphs (l) and (m) of [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 for a term expiring after 28 February 1978 may be surrendered, and part of the licence fee paid in respect thereof may be refunded to the licensee, as if this Act had not been passed.
 
@@ -1172,7 +1208,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 <details><summary>Amendment history</summary>
 
-- Section 27: repealed, on 6 August 1982, by section 5 of the Transport Amendment Act (No 2) 1982 (1982 No 10).
+- Section 27: repealed, on 6 August 1982, by section 5(1) of the Transport Amendment Act (No 2) 1982 (1982 No 10).
 
 </details>
 
@@ -1184,7 +1220,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 <details><summary>Amendment history</summary>
 
-- Section 28: repealed, on 6 August 1982, by section 5 of the Transport Amendment Act (No 2) 1982 (1982 No 10).
+- Section 28: repealed, on 6 August 1982, by section 5(1) of the Transport Amendment Act (No 2) 1982 (1982 No 10).
 
 </details>
 
@@ -1196,7 +1232,7 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 <details><summary>Amendment history</summary>
 
-- Section 29: repealed, on 6 August 1982, by section 5 of the Transport Amendment Act (No 2) 1982 (1982 No 10).
+- Section 29: repealed, on 6 August 1982, by section 5(1) of the Transport Amendment Act (No 2) 1982 (1982 No 10).
 
 </details>
 
@@ -1220,13 +1256,16 @@ may be given in evidence by that authorised employee and shall be admissible in 
 
 The following enactments are hereby consequentially repealed—
 
-- (a) section 13 of, and the Schedule to, the Transport Amendment Act 1965:
-- (b) section 20 of the Transport Amendment Act 1971:
-- (c) section 29 of the Transport Amendment Act 1974:
-- (d) section 3 of the Transport Amendment Act 1975:
+- (a)–(d) *Amendment(s) incorporated in the Act(s)*.
 - (e) the Transport Amendment Act (No 2) 1976.
 
 ### Amendments to National Roads Act 1953
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1989, pursuant to [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+
+</details>
 
 <a id="DLM19688"></a>
 
@@ -1234,7 +1273,7 @@ The following enactments are hereby consequentially repealed—
 
 <details><summary>Amendment history</summary>
 
-- Section 32: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 32: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -1246,7 +1285,7 @@ The following enactments are hereby consequentially repealed—
 
 <details><summary>Amendment history</summary>
 
-- Section 33: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 33: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -1258,7 +1297,7 @@ The following enactments are hereby consequentially repealed—
 
 <details><summary>Amendment history</summary>
 
-- Section 34: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 34: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -1270,7 +1309,7 @@ The following enactments are hereby consequentially repealed—
 
 <details><summary>Amendment history</summary>
 
-- Section 35: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 35: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -1282,7 +1321,7 @@ The following enactments are hereby consequentially repealed—
 
 <details><summary>Amendment history</summary>
 
-- Section 36: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 36: repealed, on 1 October 1989, by [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 
 </details>
 
@@ -1300,7 +1339,11 @@ The following enactments are hereby consequentially repealed—
 
 </details>
 
-Definitions—In this Schedule,—
+<a id="DLM4182601"></a>
+
+##### Definitions
+
+In this schedule,—
 
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and in particular—
 
@@ -1320,24 +1363,24 @@ Definitions—In this Schedule,—
 
 | **Class of motor vehicle** |  |  | **Vehicle type number** |
 | --- | --- | --- | --- |
-| 1. | Powered vehicles with 2 axles with: |  |  |
+| 1 | Powered vehicles with 2 axles with: |  |  |
 |  | (a) | 1 single-tyred spaced axle and 1 twin-tyred spaced axle | 2 |
 |  | (b) | any other configuration | 1 |
-| 2. | Powered vehicles with 3 axles with: |  |  |
+| 2 | Powered vehicles with 3 axles with: |  |  |
 |  | (a) | 1 single-tyred axle and 2 twin-tyred axles | 6 |
 |  | (b) | any other configuration | 5 |
-| 3. | Powered vehicles with 4 axles |  | 14 |
-| 4. | Powered vehicles with 5 or more axles |  | 19 |
-| 5. | Unpowered vehicles with 1 axle |  | 24 |
-| 6. | Unpowered vehicles with 2 axles with: |  |  |
+| 3 | Powered vehicles with 4 axles |  | 14 |
+| 4 | Powered vehicles with 5 or more axles |  | 19 |
+| 5 | Unpowered vehicles with 1 axle |  | 24 |
+| 6 | Unpowered vehicles with 2 axles with: |  |  |
 |  | (a) | single-tyred spaced axles | 27 |
 |  | (b) | twin-tyred close axles | 29 |
 |  | (c) | twin-tyred spaced axles | 30 |
 |  | (d) | any other configuration | 28 |
-| 7. | Unpowered vehicles with 3 axles with: |  |  |
+| 7 | Unpowered vehicles with 3 axles with: |  |  |
 |  | (a) | twin-tyred close axles | 33 |
 |  | (b) | any other configuration | 37 |
-| 8. | Unpowered vehicles with 4 or more axles |  | 43 |
+| 8 | Unpowered vehicles with 4 or more axles |  | 43 |
 
 <a id="DLM20013"></a>
 
@@ -1353,28 +1396,28 @@ Definitions—In this Schedule,—
 
 | **Class of motor vehicle** |  | **Vehicle type number** |
 | --- | --- | --- |
-| 1. | Trailer scrapers | 70 |
-| 2. | Plant for servicing oil filled cables | 71 |
-| 3. | Road rollers | 72 |
-| 4. | Tractors other than those owned and operated by farmers on their own farms | 73 |
-| 5. | Post debarkers | 74 |
-| 6. | Saw bench apparatus | 75 |
-| 7. | Forestry chippers | 76 |
-| 8. | Sawing or shearing apparatus for tree cutting | 77 |
-| 9. | Stone and gravel crushing and screening plant | 78 |
-| 10. | Asphalt mixing and paving plant | 79 |
-| 11. | Bulldozers and angle dozers | 80 |
-| 12. | Tractor mounted mobile cranes and log skidders. | 81 |
-| 13. | Front end loaders | 82 |
-| 14. | Mobile pile drivers | 83 |
-| 15. | Motor scrapers | 84 |
-| 16. | Self-propelled water carts that are always unladen on the road | 85 |
-| 17. | Self-propelled trench diggers and excavators | 86 |
-| 18. | Self-propelled vehicles that are always unladen on the road and that are designed exclusively for carrying earth or other bulk materials | 87 |
-| 19. | Mobile cranes (excluding mobile vehicle recovery units, truck mounted cranes, and cranes to which a distance recording device is or could readily be fitted) | 88 |
-| 20. | Motor graders | 89 |
-| 21. | Unregistered motor vehicles operated under trade plates | 90 |
-| 22. | Cable jinkers | 91 |
+| 1 | Trailer scrapers | 70 |
+| 2 | Plant for servicing oil filled cables | 71 |
+| 3 | Road rollers | 72 |
+| 4 | Tractors other than those owned and operated by farmers on their own farms | 73 |
+| 5 | Post debarkers | 74 |
+| 6 | Saw bench apparatus | 75 |
+| 7 | Forestry chippers | 76 |
+| 8 | Sawing or shearing apparatus for tree cutting | 77 |
+| 9 | Stone and gravel crushing and screening plant | 78 |
+| 10 | Asphalt mixing and paving plant | 79 |
+| 11 | Bulldozers and angle dozers | 80 |
+| 12 | Tractor mounted mobile cranes and log skidders | 81 |
+| 13 | Front end loaders | 82 |
+| 14 | Mobile pile drivers | 83 |
+| 15 | Motor scrapers | 84 |
+| 16 | Self-propelled water carts that are always unladen on the road | 85 |
+| 17 | Self-propelled trench diggers and excavators | 86 |
+| 18 | Self-propelled vehicles that are always unladen on the road and that are designed exclusively for carrying earth or other bulk materials | 87 |
+| 19 | Mobile cranes (excluding mobile vehicle recovery units, truck mounted cranes, and cranes to which a distance recording device is or could readily be fitted) | 88 |
+| 20 | Motor graders | 89 |
+| 21 | Unregistered motor vehicles operated under trade plates | 90 |
+| 22 | Cable jinkers | 91 |
 
 <details><summary>Amendment history</summary>
 
@@ -1389,9 +1432,21 @@ Definitions—In this Schedule,—
 
 [s 9](#DLM19124)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
+</details>
+
 <a id="DLM20019"></a>
 
 ### Part 1 Charge rates for distance licences
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
+</details>
 
 | **Maximum gross weight (in tonnes) to be specified in licence** | **Vehicle type number ($ per 1 000 kilometres or 621 miles of distance to which licence relates)**<br>**1** | **2** | **5** | **6** | **14** |
 | --- | --- | --- | --- | --- | --- |
@@ -1512,24 +1567,18 @@ Definitions—In this Schedule,—
 
 - Schedule 3 Part 1: amended, on 15 October 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/287-road-user-charges-rates-order-no-2-2010.md) of the Road User Charges (Rates) Order (No 2) 2010 (SR 2010/287).
 - Schedule 3 Part 1: amended, on 1 October 2010, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) of the Road User Charges (Rates) Order 2010 (SR 2010/243).
-- Schedule 3 Part 1: amended, on 1 October 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) of the Road User Charges (Rates) Order 2009 (SR 2009/220).
-- Schedule 3 Part 1: amended, on 1 July 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/178-road-user-charges-rates-order-2008.md) of the Road User Charges (Rates) Order 2008 (SR 2008/178).
-- Schedule 3 Part 1: amended, on 1 April 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/82-road-user-charges-rates-order-no-2-2007.md) of the Road User Charges (Rates) Order (No 2) 2007 (SR 2007/82).
-- Schedule 3 Part 1: amended, on 1 April 2007, by clause 4 of the Road User Charges (Rates) Order 2007 (SR 2007/38).
-- Schedule 3 Part 1: amended, on 1 April 2006, by clause 4 of the Road User Charges (Rates) Order 2006 (SR 2006/31).
-- Schedule 3 Part 1: amended, on 1 April 2005, by clause 4 of the Road User Charges (Rates) Order 2005 (SR 2005/39).
-- Schedule 3 Part 1: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
-- Schedule 3 Part 1: amended, on 1 July 1998, by clause 2 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
-- Schedule 3 Part 1: amended, on 8 July 1996, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/138-road-user-charges-rates-order-1996.md) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-- Schedule 3 Part 1: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-- Schedule 3 Part 1: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-- Schedule 3 Part 1: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
 
 </details>
 
 <a id="DLM20032"></a>
 
 ### Part 2 Charge rates for supplementary licences
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
+</details>
 
 | **Maximum gross weight (in tonnes) to be specified in licence** | **Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)**<br>**1** | **2** | **5** | **6** | **14** |
 | --- | --- | --- | --- | --- | --- |
@@ -1568,12 +1617,11 @@ Definitions—In this Schedule,—
 | Incremental rate | 405.21 | 265.12 | 72.65 | 61.21 | 27.16 |
 | 50 | 6,870.81 | 4,498.00 | 1,237.92 | 1,044.21 | 467.50 |
 | Incremental rate | 736.72 | 481.98 | 131.98 | 111.18 | 49.26 |
-|  | **19** | **24** | **27** | **28** | **29** |
-| 1 | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
-| 2 | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
 
 | **Maximum gross weight (in tonnes) to be specified in licence** | **Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)**<br>**19** | **24** | **27** | **28** | **29** |
 | --- | --- | --- | --- | --- | --- |
+| 1 | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
+| 2 | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
 | 3 | 2.25 | 1.21 | 1.00 | 0.98 | 0.94 |
 | 4 | 2.25 | 2.01 | 1.34 | 1.29 | 1.18 |
 | 5 | 2.25 | 3.51 | 1.88 | 1.77 | 1.48 |
@@ -1607,33 +1655,34 @@ Definitions—In this Schedule,—
 | Incremental rate | 11.71 | 1,335.25 | 374.60 | 305.60 | 136.83 |
 | 50 | 205.78 | 22,622.00 | 6,350.82 | 5,182.13 | 2,323.50 |
 | Incremental rate | 21.16 | 2,427.92 | 681.05 | 555.58 | 248.68 |
-|  | **30** | **33** | **37** | **43** |  |
-| 1 | 0.75 | 0.75 | 0.75 | 0.75 |  |
-| 2 | 0.75 | 0.75 | 0.75 | 0.75 |  |
-| 3 | 0.95 | 0.92 | 0.92 | 0.92 |  |
-| 4 | 1.20 | 1.11 | 1.11 | 1.09 |  |
-| 5 | 1.53 | 1.31 | 1.33 | 1.28 |  |
-| 6 | 1.99 | 1.55 | 1.58 | 1.48 |  |
-| 7 | 2.47 | 1.71 | 1.76 | 1.58 |  |
-| 8 | 3.38 | 2.08 | 2.16 | 1.87 |  |
-| 9 | 4.60 | 2.52 | 2.66 | 2.18 |  |
-| 10 | 6.36 | 3.03 | 3.25 | 2.49 |  |
-| 11 | 8.84 | 3.66 | 3.97 | 2.86 |  |
-| 12 | 11.80 | 4.42 | 4.88 | 3.29 |  |
-| 13 | 15.51 | 5.35 | 5.99 | 3.80 |  |
-| 14 | 20.13 | 6.48 | 7.36 | 4.40 |  |
-| 15 | 25.82 | 7.90 | 9.17 | 5.11 |  |
-| 16 | 32.73 | 9.69 | 11.24 | 5.95 |  |
-| 17 | 41.03 | 11.70 | 13.67 | 6.92 |  |
-| 18 | 50.90 | 14.07 | 16.54 | 8.04 |  |
-| 19 | 62.53 | 16.85 | 19.92 | 9.37 |  |
-| 20 | 76.12 | 20.07 | 23.86 | 10.94 |  |
-| 21 | 91.88 | 23.85 | 28.36 | 12.69 |  |
-| 22 | 110.04 | 28.09 | 33.53 | 14.69 |  |
-| 23 | 130.82 | 32.92 | 39.42 | 16.96 |  |
 
-| **Maximum gross weight (in tonnes) to be specified in licence**<br>24<br>25 | **Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)**<br>**30**<br>154.48<br>181.26 | **33**<br>38.41<br>44.60 | **37**<br>46.11<br>53.67 | **43**<br>19.53<br>22.42 |
+|  | **30** | **33** | **37** | **43** |
 | --- | --- | --- | --- | --- |
+| 1 | 0.75 | 0.75 | 0.75 | 0.75 |
+| 2 | 0.75 | 0.75 | 0.75 | 0.75 |
+| 3 | 0.95 | 0.92 | 0.92 | 0.92 |
+| 4 | 1.20 | 1.11 | 1.11 | 1.09 |
+| 5 | 1.53 | 1.31 | 1.33 | 1.28 |
+| 6 | 1.99 | 1.55 | 1.58 | 1.48 |
+| 7 | 2.47 | 1.71 | 1.76 | 1.58 |
+| 8 | 3.38 | 2.08 | 2.16 | 1.87 |
+| 9 | 4.60 | 2.52 | 2.66 | 2.18 |
+| 10 | 6.36 | 3.03 | 3.25 | 2.49 |
+| 11 | 8.84 | 3.66 | 3.97 | 2.86 |
+| 12 | 11.80 | 4.42 | 4.88 | 3.29 |
+| 13 | 15.51 | 5.35 | 5.99 | 3.80 |
+| 14 | 20.13 | 6.48 | 7.36 | 4.40 |
+| 15 | 25.82 | 7.90 | 9.17 | 5.11 |
+| 16 | 32.73 | 9.69 | 11.24 | 5.95 |
+| 17 | 41.03 | 11.70 | 13.67 | 6.92 |
+| 18 | 50.90 | 14.07 | 16.54 | 8.04 |
+| 19 | 62.53 | 16.85 | 19.92 | 9.37 |
+| 20 | 76.12 | 20.07 | 23.86 | 10.94 |
+| 21 | 91.88 | 23.85 | 28.36 | 12.69 |
+| 22 | 110.04 | 28.09 | 33.53 | 14.69 |
+| 23 | 130.82 | 32.92 | 39.42 | 16.96 |
+| 24 | 154.48 | 38.41 | 46.11 | 19.53 |
+| 25 | 181.26 | 44.60 | 53.67 | 22.42 |
 | 26 | 211.44 | 51.57 | 62.18 | 25.66 |
 | 27 | 245.28 | 59.36 | 71.70 | 29.29 |
 | 28 | 283.09 | 68.05 | 82.32 | 33.31 |
@@ -1648,18 +1697,6 @@ Definitions—In this Schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 2: amended, on 1 October 2010, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) of the Road User Charges (Rates) Order 2010 (SR 2010/243).
-- Schedule 3 Part 2: amended, on 1 October 2009, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) of the Road User Charges (Rates) Order 2009 (SR 2009/220).
-- Schedule 3 Part 2: amended, on 1 July 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/178-road-user-charges-rates-order-2008.md) of the Road User Charges (Rates) Order 2008 (SR 2008/178).
-- Schedule 3 Part 2: amended, on 1 April 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/82-road-user-charges-rates-order-no-2-2007.md) of the Road User Charges (Rates) Order (No 2) 2007 (SR 2007/82).
-- Schedule 3 Part 2: amended, on 1 April 2007, by clause 5 of the Road User Charges (Rates) Order 2007 (SR 2007/38).
-- Schedule 3 Part 2: amended, on 1 April 2006, by clause 5 of the Road User Charges (Rates) Order 2006 (SR 2006/31).
-- Schedule 3 Part 2: amended, on 1 April 2005, by clause 5 of the Road User Charges (Rates) Order 2005 (SR 2005/39).
-- Schedule 3 Part 2: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
-- Schedule 3 Part 2: amended, on 1 July 1998, by clause 3 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
-- Schedule 3 Part 2: amended, on 8 July 1996, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/138-road-user-charges-rates-order-1996.md) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-- Schedule 3 Part 2: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-- Schedule 3 Part 2: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-- Schedule 3 Part 2: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
 
 </details>
 
@@ -1667,7 +1704,13 @@ Definitions—In this Schedule,—
 
 ### Part 3 Charge rates for time licences
 
-| **Maximum gross weight (in tonnes) to be specified in licence** | **Vehicle type number ($ per annum)**<br>**70-81** | **82-87** | **88-91** |
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3: substituted, on 1 April 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
+</details>
+
+| **Maximum gross weight (in tonnes) to be specified in licence** | **Vehicle type number ($ per annum)**<br>**70–81** | **82–87** | **88–91** |
 | --- | --- | --- | --- |
 | 1 | 22.62 | 56.57 | 113.15 |
 | 2 | 25.27 | 63.17 | 126.35 |
@@ -1703,12 +1746,8 @@ Definitions—In this Schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 3: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
-- Schedule 3 Part 3: amended, on 1 July 1998, by clause 4 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
+- Schedule 3 Part 3: amended, on 1 April 2002, by clause 5 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
 - Schedule 3 Part 3: amended, on 8 July 1996, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/138-road-user-charges-rates-order-1996.md) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-- Schedule 3 Part 3: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-- Schedule 3 Part 3: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-- Schedule 3 Part 3: amended, on 1 April 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
 
 </details>
 
@@ -1716,11 +1755,17 @@ Definitions—In this Schedule,—
 
 ### Part 4 Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
+</details>
+
 <a id="DLM20055"></a>
 
 #### 1 Definition of incremental rate
 
-In this Schedule, the term **incremental rate** means the incremental rate per tonne for maximum gross weights between the immediately preceding maximum gross weight and the immediately following gross weight (if any).
+In this schedule, the term **incremental rate** means the incremental rate per tonne for maximum gross weights between the immediately preceding maximum gross weight and the immediately following gross weight (if any).
 
 <a id="DLM20057"></a>
 
@@ -1728,40 +1773,167 @@ In this Schedule, the term **incremental rate** means the incremental rate per t
 
 In calculating the road user charges payable in respect of a time licence for a period that has already commenced, the amount arrived at in accordance with [Part 3](#DLM20045) shall be reduced by one-third (in the case of a licence for a quarter) or one-twelfth (in the case of a licence for a year) for every whole month between the commencement of the period and the date of issue.
 
+<a id="DLM3783526"></a>
+
+## Schedule 4 Offences against Act
+
+[s 23(6)](#DLM19625)
+
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 4: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-- Schedule 3 Part 4: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-- Schedule 3 Part 4: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+- Schedule 4: added, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
+
+<a id="DLM3783527"></a>
+
+### Part 1 Excess weight offences
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: added, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+| **Excess weight offence** | **Infringement fee**<br>**($)\*** |
+| --- | --- |
+| Where the gross weight of the vehicle, reduced by an amount equal to 5% of the maximum gross weight specified in the licence, exceeds the maximum gross weight specified in a distance licence, supplementary licence, or time licence by— |  |
+| not more than 1 000 kg | 200 |
+| more than 1 000 kg but not more than 2 000 kg | 400 |
+| more than 2 000 kg but not more than 3 000 kg | 600 |
+| more than 3 000 kg but not more than 4 000 kg | 1,000 |
+| more than 4 000 kg but not more than 5 000 kg | 1,500 |
+| more than 5 000 kg but not more than 6 000 kg | 2,000 |
+| more than 6 000 kg but not more than 7 000 kg | 2,500 |
+| more than 7 000 kg but not more than 8 000 kg | 3,000 |
+| more than 8 000 kg but not more than 9 000 kg | 3,500 |
+| more than 9 000 kg but not more than 10 000 kg | 4,000 |
+| more than 10 000 kg but not more than 11 000 kg | 5,000 |
+| more than 11 000 kg but not more than 12 000 kg | 6,500 |
+| more than 12 000 kg but not more than 13 000 kg | 8,000 |
+| more than 13 000 kg | 10,000 |
+| \*If the infringement offence notice is issued in respect of an offence against [section 23(1)(a)](#DLM19625) (being an offence of operating a motor vehicle in excess of the maximum weight specified in a distance licence or a supplementary licence or a time licence), the infringement fee may not exceed $3,000 or any lesser applicable amount that is specified in this table. |  |
+
+<a id="DLM3783528"></a>
+
+### Part 2 Distance recorder offences
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: added, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+| **Distance recorder offence** | **Infringement fee ($)\*** |
+| --- | --- |
+| Subject to [section 23(3A)](#DLM19625), operating a motor vehicle, or being the owner of a motor vehicle on a road, when the reading of a distance recorder exceeds the maximum reading specified in the licence carried in the vehicle at the time of the offence (being an offence against section 23(1) or (2)). | An amount calculated at 3 times the road user charges payable for the particular vehicle type number as specified in [Part 1](#DLM20019) of Schedule 3. For the purposes of this calculation, the road user charges must be determined on the difference between the reading on the distance recorder and the maximum reading specified in the licence, in integral multiples of 1 000 kilometres. |
+| \*If the infringement offence notice is issued in respect of an offence against [section 23(1)(a)](#DLM19625) (being an offence of operating a motor vehicle where the reading on the distance recorder exceeds the maximum reading specified in the distance licence), the infringement fee may not exceed $3,000. |  |
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Road User Charges Act 1977. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Road User Charges Act 1977. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Road User Charges (Rates) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/287-road-user-charges-rates-order-no-2-2010.md) (SR 2010/287)
 
 [Road User Charges (Rates) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) (SR 2010/243)
 
-[Road User Charges (Rates) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/220-road-user-charges-rates-order-2009.md) (SR 2009/220)
-
 [Road User Charges Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) (2009 No 27)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
+
+Policing Act 2008 (2008 No 72): [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-[Road User Charges (Rates) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/178-road-user-charges-rates-order-2008.md) (SR 2008/178)
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+[Road User Charges Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) (2002 No 4)
+
+Road User Charges (Rates) Order 2002 (SR 2002/48)
+
+Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+[Road User Charges Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) (1997 No 7)
+
+[Road User Charges (Rates) Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/138-road-user-charges-rates-order-1996.md) (SR 1996/138)
+
+Road User Charges Amendment Act 1995 (1995 No 46)
+
+Land Transport Act 1993 (1993 No 88): section 35(1)
+
+Road User Charges Amendment Act 1992 (1992 No 114)
+
+Transport Amendment Act (No 2) 1992 (1992 No 67): section 36
+
+Road User Charges Amendment Act 1989 (1989 No 79)
+
+Government Roading Powers Act 1989 (1989 No 75): [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+Road User Charges Amendment Act 1988 (1988 No 46)
+
+Transport Amendment Act 1987 (1987 No 96): sections 22(5), 36(2)(d)
+
+Road User Charges Amendment Act 1986 (1986 No 77)
+
+Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6): section 56(1)
+
+Road User Charges Amendment Act (No 2) 1984 (1984 No 23)
+
+Road User Charges Amendment Act 1984 (1984 No 5)
+
+Road User Charges Amendment Act 1982 (1982 No 29)
+
+Transport Amendment Act (No 2) 1982 (1982 No 10): sections 4(1), 5(1)
+
+Road User Charges Amendment Act 1981 (1981 No 29)
+
+Road User Charges Amendment Act 1980 (1980 No 71)
+
+Road User Charges Amendment Act 1979 (1979 No 65)
