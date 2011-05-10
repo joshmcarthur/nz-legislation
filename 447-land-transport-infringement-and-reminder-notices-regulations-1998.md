@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -387,7 +387,7 @@ The following regulations are revoked:
 
 ### Stationary vehicle offence infringement notice
 
-(Issued under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and [section 139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998)
+(Issued under [section 139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998)
 
 |  |  |  |
 | --- | --- | --- |
@@ -443,6 +443,7 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 4: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 4: amended, on 1 October 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 
@@ -458,7 +459,7 @@ The following regulations are revoked:
 
 ### Reminder notice in respect of infringement offence
 
-([Section 42A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962, [section 140](../../../act/public/1998/110-land-transport-act-1998.md#DLM435156) of the Land Transport Act 1998)
+([Section 140](../../../act/public/1998/110-land-transport-act-1998.md#DLM435156) of the Land Transport Act 1998)
 
 |  |  |
 | --- | --- |
@@ -492,8 +493,9 @@ The following regulations are revoked:
 | fee): |  | $ | 3 | A stationary vehicle infringement offence | □ |
 | Towage fee: |  | $ | 4 | Any offence (other than a moving vehicle infringement | □ |
 | Other (*specify*): |  | $ |  | offence, overloading infringement offence or stationary |  |
-| Total payable: |  | $ |  | vehicle infringement offence) specified in Schedule 2 |  |
-| Demerit points: |  |  |  | of the Transport Act 1962 |  |
+| Total payable: |  | $ |  | vehicle infringement offence) specified in Schedule 1 |  |
+| Demerit points: |  |  |  | of the Land Transport (Offences and |  |
+|  |  |  |  | Penalties) Regulations 1999 |  |
 | OTHER PENALTIES: |  |  | 5 | Any other offence specified as an infringement | □ |
 |  |  |  |  | offence against the Land Transport Act 1998 |  |
 |  |  |  | \[*Mark box beside relevant offence*\] |  |  |
@@ -518,23 +520,23 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 | IN YOUR OWN INTERESTS YOU SHOULD READ THE NOTES ON THIS FORM. |  |  |  |  |  |
 
-###### **Notes to defendant** Information about all infringement offences under the Transport Act 1962 and the Land Transport Act 1998
+###### **Notes to defendant** Information about all infringement offences under the Land Transport Act 1998
 
 **Note:** If, after reading these notes, you do not understand anything in the notes, you should consult a lawyer immediately.
 
-**Note:** Infringement offence notices may be issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) in respect of—
+**Note:** Infringement offence notices may be issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) in respect of—
 
 - moving vehicle offences:
 - overloading offences:
 - stationary vehicle offences:
-- any offence (other than a moving vehicle offence, overloading offence, or stationary vehicle offence) specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962:
+- any offence (other than a moving vehicle offence, overloading offence, or stationary vehicle offence) specified in the Land Transport Act 1998:
 - any other offence specified as an infringement offence against the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 **Note:** If, under [section 21(3A) or (3C)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, you enter or have entered into a time to pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 3 and 4 below do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
 
 **The type of infringement offence that you are alleged to have committed appears on the front of this form.**
 
-Paragraphs 1 to 6 and paragraph 8 below apply to *all* types of infringement offences under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+Paragraphs 1 to 6 and paragraph 8 below apply to *all* types of infringement offences under the the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
@@ -568,7 +570,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 ###### Information about stationary and moving vehicle offences
 
 - (7) The notes in this paragraph relate to **stationary and moving vehicle offences** only, and should be ignored if the offence alleged against you is not a stationary or moving vehicle offence.
-- (1) [Section 41A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and [section 133](../../../act/public/1998/110-land-transport-act-1998.md#DLM435145) of the Land Transport Act 1998 provide that proceedings for a stationary or moving vehicle offence may be taken against 1 or more of the following persons:
+- (1) Section 133 of the Land Transport Act 1998 provides that proceedings for a stationary or moving vehicle offence may be taken against 1 or more of the following persons:
   - (a) the person who allegedly committed the offence; or
   - (b) the person who, at the time of the alleged offence, was registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle involved in the offence (or, if the offence is alleged to have been committed before the commencement of [section 242](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of that Act, a person who, at the time of the alleged offence, was registered as the owner, or 1 of the owners, of that vehicle in a register kept under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986); or
   - (c) any person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not),—
@@ -603,7 +605,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
     - (i) identifying the driver, by giving the name and address of the driver or such other particulars within your knowledge as may lead to the identification of the driver; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
-**Note:** Paragraph 7 above summarises [section 41A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 and [section 133](../../../act/public/1998/110-land-transport-act-1998.md#DLM435145) of the Land Transport Act 1998. Those sections fully set out the law regarding liability for stationary and moving vehicle offences.
+**Note:** Paragraph 7 above summarises [section 133](../../../act/public/1998/110-land-transport-act-1998.md#DLM435145) of the Land Transport Act 1998. That section fully sets out the law regarding liability for stationary and moving vehicle offences.
 
 - (8) When writing, please include the date of the infringement, the reminder notice number, the vehicle registration number \[*if shown on the front of this form*\], and your address for replies.
 
@@ -611,6 +613,7 @@ Paragraph 7 relates only to *stationary* **and** *moving* vehicle offences.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 5: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5: amended, on 1 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/289-land-transport-infringement-and-reminder-notices-amendment-regulations-2009.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2009 (SR 2009/289).
 - Schedule 5: amended, on 10 October 2006, by [regulation 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
@@ -899,7 +902,7 @@ Date of notification in *Gazette*: 17 December 1998.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -939,6 +942,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/289-land-transport-infringement-and-reminder-notices-amendment-regulations-2009.md) (SR 2009/289)
 
