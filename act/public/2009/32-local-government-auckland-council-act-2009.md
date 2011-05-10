@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 10 May 2011
 
 **Assent:** 22 September 2009
 
@@ -1324,8 +1324,8 @@ The functions of Auckland Transport are to—
 
 (1) Auckland Transport has the following functions and powers in relation to the Auckland transport system:
 
-- (a) the functions and powers of a local authority and an enforcement authority under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) for the purposes of prosecuting stationary vehicle offences:
-- (b) the powers of a local authority under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962:
+- (a) the functions and powers of a local authority and an enforcement authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) for the purposes of prosecuting stationary vehicle offences:
+- (b) the powers of a local authority under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (c) the functions and powers of a council under [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, except—
   - (i) the power to name or alter the name of a road under [section 319(j)](../1974/66-local-government-act-1974.md#DLM420377) of that Act; and
   - (ii) the functions and powers under [sections 316(2)](../1974/66-local-government-act-1974.md#DLM420361), [319A](../1974/66-local-government-act-1974.md#DLM420382), [319B](../1974/66-local-government-act-1974.md#DLM420385), and [347 to 352](../1974/66-local-government-act-1974.md#DLM420673) of that Act:
@@ -1339,7 +1339,7 @@ The functions of Auckland Transport are to—
 
 (2) For the purposes of subsection (1), the enactments referred to in that subsection apply with any necessary modifications.
 
-(3) For the purposes of subsection (1)(f), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) in relation to a special vehicle lane, and, for that purpose,—
+(3) For the purposes of subsection (1)(f), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to a special vehicle lane, and, for that purpose,—
 
 - (a) [section 177](../2002/84-local-government-act-2002.md#DLM173454) of the Local Government Act 2002 applies to an appointment with any necessary modifications; and
 - (b) each person must be treated as an enforcement officer within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act.
@@ -1351,6 +1351,9 @@ The functions of Auckland Transport are to—
 <details><summary>Amendment history</summary>
 
 - Section 46: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 46(1)(a): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(1)(b): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(3): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -3306,7 +3309,7 @@ A delegation under [clause 28](#DLM3338736) may be revoked at will by—
 
 ### 1 General
 
-This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government (Auckland Council) Act 2009. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3347,6 +3350,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Local Government Act 2002 Amendment Act 2010 (2010 No 24): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Local Government (Auckland Council) Amendment Act 2010](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016016) (2010 No 36)
+
+Local Government Act 2002 Amendment Act 2010 (2010 No 24): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
