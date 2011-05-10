@@ -9,11 +9,23 @@ assent: "1992-06-15"
 
 # Transport Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/48-transport-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/48-transport-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/48-transport-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/48-transport-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/48-transport-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/48-transport-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/48/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 May 2011
 
 **Assent:** 15 June 1992
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport Amendment Act 1992: repealed, on 10 May 2011, pursuant to [section 98](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 An Act to amend the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -87,3 +99,19 @@ the following provisions shall apply:
 - (c) Sections [58F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [58G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the principal Act shall apply in all respects as if that blood specimen had been delivered to that Ministry analyst in a package properly addressed to that Ministry analyst; and
 - (d) That Ministry analyst shall be deemed, for the purposes of the principal Act, to be the Ministry analyst notified pursuant to section [58F(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the principal Act; and
 - (e) Any certificate of the kind referred to in section [58G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the principal Act that certifies that the blood specimen was sent or caused to be sent by registered post to the Dominion Analyst shall, for the purposes of the principal Act, be deemed to certify that the specimen was sent or caused to be sent to the Ministry analyst who received that specimen.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Transport Amendment Act 1992. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2011.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 98](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291)
