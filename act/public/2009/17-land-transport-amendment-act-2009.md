@@ -9,9 +9,9 @@ assent: "2009-06-25"
 
 # Land Transport Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/17-land-transport-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/17-land-transport-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/17/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 25 June 2009
 
@@ -1746,8 +1746,6 @@ Second and third columns of the items relating to the Land Transport Act 1998 in
 |  |  |
 | --- | --- |
 | “62(1) | Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
-| “62(1A) | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
-| “62(1B) | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine”. |
 
 <a id="DLM2015144"></a>
 
@@ -1807,6 +1805,12 @@ Clause 3 of Schedule 2A: repeal and substitute:
 > - (c) any regulations made under Part 17 of the Land Transport Act 1998 that specify an offence that relates to—
 >   - (i) using or permitting to be used on a road a motor vehicle that has unauthorised, deceptive, or obscured registration plates or an unauthorised licence; or
 >   - (ii) failing to display the appropriate licence or registration plate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM2015152"></a>
 
@@ -2143,7 +2147,7 @@ Clause 4.4(1): omit “, the registered owner of which” and substitute “in r
 
 ### 1 General
 
-This is a reprint of the Land Transport Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2183,6 +2187,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Land Transport Amendment Act 2009 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/78-land-transport-amendment-act-2009-commencement-order-2011.md#DLM3606710) (SR 2011/78)
 
