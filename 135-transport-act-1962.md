@@ -9,9 +9,9 @@ assent: "1962-12-14"
 
 # Transport Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 14 December 1962
 
@@ -23,6 +23,7 @@ This Act is administered in the Ministry of Transport.
 
 <details><summary>Amendment history</summary>
 
+- Transport Act 1962: repealed, on 10 May 2011, by [section 98](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Except in sections 2(1), 68A(2), (4), and (7), and 199B, the words “Secretary” and “Secretary for Transport” have been substituted wherever they occur with the word “Director” in accordance with section 35(1) Land Transport Act 1993 (1993 No 88).
 
 </details>
@@ -6395,7 +6396,7 @@ provided that any substantive differences between the new and former Parts or Sc
 
 ### 1 General
 
-This is an eprint of the Transport Act 1962. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Transport Act 1962. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6404,6 +6405,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 98](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231291)
 
 Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 39(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710)
 
