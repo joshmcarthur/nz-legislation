@@ -9,9 +9,9 @@ assent: "1953-11-23"
 
 # Insurance Companies' Deposits Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/50/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/50-insurance-companies-deposits-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/50/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 10 May 2011
 
 **Assent:** 23 November 1953
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Commerce
+This Act is administered in the Ministry of Commerce.
 
 An Act to consolidate and amend the law relating to deposits required from companies and persons carrying on various classes of insurance business
 
@@ -1107,7 +1107,7 @@ Section [4](#DLM278790)
 | 1. | *Preliminary*—For the purposes of this Schedule, insurance business shall be divided into 4 classes, as follows: |  |  |  |  |
 |  | Class 1: |  | Fire insurance business. |  |  |
 |  | Class 2: |  | Employers' liability insurance business. |  |  |
-|  | Class 3: |  | Third party risks insurance business under Part [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md). |  |  |
+|  | Class 3: |  | Third party risks insurance business. |  |  |
 |  | Class 4: |  | All other kinds of insurance business, except- |  |  |
 |  |  |  | (a) | Life insurance, including endowment and annuity contracts; and |  |
 |  |  |  | (b) | Marine insurance; and |  |
@@ -1146,6 +1146,7 @@ Section [4](#DLM278790)
 <details><summary>Amendment history</summary>
 
 - In clause 1, Part 6A of the Transport Act 1962, being the corresponding enactment in force, has been substituted for Part 5 of the repealed Transport Act 1949. *See* also Part 4 of the Accident Compensation Act 1972 (reprinted 1975, Vol 2, p 1505).
+- Schedule 1 clause 1: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 3 was amended, as from 7 October 1955, by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) Mutual Insurance Act 1955 (1955 No 23) by inserting the words “Subject to the provisions of the Mutual Insurance Act 1955”.
 
 </details>
@@ -1269,12 +1270,16 @@ Section [25](#DLM280018)
 
 ### 1 General
 
-This is an eprint of the Insurance Companies' Deposits Act 1953. It incorporates all the amendments to the Insurance Companies' Deposits Act 1953 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Insurance Companies' Deposits Act 1953. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
