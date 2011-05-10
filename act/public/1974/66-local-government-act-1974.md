@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 **Assent:** 8 November 1974
 
@@ -16619,45 +16619,13 @@ and each of those expressions includes all necessary approaches and means of ent
 
 #### 591A Bylaws as to parking places and transport stations
 
-(1) Without limiting the power to make bylaws conferred by [section 684](#DLM423807), the council may make such bylaws as it thinks fit as to the use of parking places and transport stations, and in particular—
-
-- (a) as to the vehicles or classes of vehicles that may be entitled to use any parking place or transport station:
-- (b) reserving any specified parking place or transport station for use, either generally or at specified times, only by members of the judiciary, medical practitioners, members of the diplomatic corps or consular corps, or disabled persons as defined in [section 2](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436795) of the Disabled Persons Community Welfare Act 1975:
-- (c) where in the council's opinion it would be reasonable to reserve parking places or transport stations for the use of persons residing in the vicinity, reserving specified parking places or transport stations for use, either generally or at specified times, only by such persons, and providing for payment to the council of fees, whether annual or otherwise, fixed by the bylaws for the use by such persons of such parking places or transport stations:
-
-  provided that such fees shall not exceed the reasonable cost to the council of the service involved in granting a permit to park in any such parking place or transport station, the collection of the fees, or otherwise in relation to the reserving of any such parking place or transport station:
-
-- (d) prohibiting or restricting parking (being the stopping or standing of a vehicle for a period in excess of that specified in the bylaws) on specified roads or part of roads in residential areas by specified classes of vehicles (not being motorcars or motor cycles as defined in subsection (5)), either generally or at specified times, where in the council's opinion such parking is likely to cause a nuisance or danger:
-- (e) as to the conditions upon or subject to which any parking place or transport station may be used:
-- (f) as to charges to be paid to the council in connection with the use of any parking place or transport station, as measured by parking meters or in any other manner specified in the bylaws:
-- (g) the removal from parking places or transport stations or roads of vehicles using the same in breach of the bylaws, and requiring the payment of the reasonable cost of such removal.
-
-(2) Where pursuant to subsection (1) any specified parking place or transport station has been appointed for the use of vehicles plying for hire or otherwise available for hire for the carriage of passengers or goods or for the use of any specified kind of such vehicles or for the use of vehicles used for any specified public purpose, the council may from time to time, by resolution publicly notified, limit that parking place or transport station or any specified part thereof to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes.
-
-(3) Where any parking place or transport station has been so limited to vehicles belonging to or used by particular persons or classes of persons or to vehicles used for particular public purposes, no person in charge of any other vehicle shall allow that vehicle to stand in that parking place or transport station.
-
-(4) In this section the terms **parking place** and **transport station** have the same meanings as in [section 591(6)](#DLM422372).
-
-(5) In this section,—
-
-**motorcar**—
-
-- (a) means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and
-- (b) includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats
-
-**motor cycle**—
-
-- (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a side car; and
-- (b) includes any vehicle with motor cycle controls that has an engine cylinder capacity exceeding 50 cubic centimetres or has a maximum speed exceeding 50 kilometres per hour; but
-- (c) does not include a moped.
-
 <details><summary>Amendment history</summary>
 
-- Part 34 (comprising sections 587 to 594) was inserted, as from 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1)(d) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 110), by substituting the words “subsection (5)” for the words “section 2 of the Transport Act 1962”.
-- Subsection (5) was inserted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 110).
+- Section 591A: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM422388"></a>
 
@@ -19506,118 +19474,13 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 #### 684 Subject-matter of bylaws
 
-(1) Without limiting the power to make bylaws conferred on the council by any other provision of this Act or by any other Act, the council may from time to time make such bylaws as it thinks fit for all or any of the following purposes:
-
-**Constitutional and Management of District**
-
-- (1) *\[Repealed\]*
-- (2) *\[Repealed\]*
-- (3) *\[Repealed\]*
-- (4) *\[Repealed\]*
-- (5) *\[Repealed\]*
-- (6) *\[Repealed\]*
-- (7) *\[Repealed\]*
-
-**Public Health and Wellbeing**
-
-- (8) *\[Repealed\]*
-- (9) *\[Repealed\]*
-- (10) *\[Repealed\]*
-- (11) *\[Repealed\]*
-- (12) *\[Repealed\]*
-
-**Roads**
-
-- (13) concerning roads and cycle tracks and the use thereof, and the construction of anything upon, over, or under a road or cycle track:
-- (14) regulating the use of any means of access constructed pursuant to [section 319(1)](#DLM420377):
-- (14A) requiring the owner or occupier of any area of land on which a building is situated or the owner or occupier of any building or part of a building, being land or a building or part of a building to which a number has been allocated under [section 319B](#DLM420385), to display that number in a position visible from the road:
-- (15) regulating, controlling, or prohibiting the display or continuance of the display, upon or over public buildings or bridges, or upon or over buildings, walls, fences, posts, trees, pavements, or hoardings, situated in or upon or adjoining any land or road the property of or under the control of the council, or the display or continuance of the display, in any manner so that it shall be visible from any such road or public place, of posters, placards, handbills, writings, pictures, or devices for advertising or other purposes:
-- (16) restricting or prohibiting the planting or erection, at or within a specified distance of corners, bends, or intersections on roads, of trees, shrubs, hedges, scrub, or other growth, or of fences or walls, which, in the opinion of the council are, or are likely to constitute, a source of nuisance or danger to traffic, and requiring the trimming or cutting down of such trees, shrubs, hedges, scrub, or other growth:
-- (17) requiring any allotment in such parts of the district as are specified in the bylaws to be fenced along its line of frontage to any road, and to be kept clear of noxious plants:
-- (18) prohibiting the cutting of grass for seed on roads or on any specified roads without the previous consent in writing of the council, either at all times or during any specified part of the year:
-- (19) regulating the use of, and protecting, grass plots, flower beds, and shrubberies laid out in roads or on land vested in or under the control of the council (whether laid out before or after the commencement of this Part) by or under the authority of the council, and protecting trees growing on any roads or on land vested in or under the control of the council (whether planted by the council or not):
-- (20) regulating or prohibiting the construction of cellars or the making of excavations within a specified distance from any road or any adjoining land, and preventing cellars and excavations from becoming a receptacle for stagnant water or other impure matter:
-
-**Land and Buildings**
-
-- (21) *\[Repealed\]*
-- (22) *\[Repealed\]*
-- (23) *\[Repealed\]*
-- (24) *\[Repealed\]*
-- (25) *\[Repealed\]*
-- (26) *\[Repealed\]*
-- (27) *\[Repealed\]*
-- (28) *\[Repealed\]*
-- (29) *\[Repealed\]*
-
-**Recreation and Community Development**
-
-- (30) *\[Repealed\]*
-- (31) *\[Repealed\]*
-- (32) *\[Repealed\]*
-- (33) *\[Repealed\]*
-- (33A) *\[Repealed\]*
-- (34) *\[Repealed\]*
-
-**Animals and Plants**
-
-- (35) *\[Repealed\]*
-- (36) *\[Repealed\]*
-- (37) *\[Repealed\]*
-
-**Licensing and Inspection**
-
-- (38) *\[Repealed\]*
-- (39) *\[Repealed\]*
-- (40) *\[Repealed\]*
-- (41) subject in the case of a State highway to the prior consent of the New Zealand Transport Agency and to any conditions imposed by the Agency, permitting hawkers, pedlars, keepers of stalls (including vehicles used as stalls) and keepers of mobile or travelling shops to occupy stands in such roads, public places, and State highways as the council thinks fit, and fixing charges in respect of those permits:
-- (41A) subject in the case of a State highway to the prior consent of the New Zealand Transport Agency, prohibiting hawkers, pedlars, keepers of stalls (including vehicles used as stalls), and keepers of mobile or travelling shops to occupy stands—
-  - (a) in specified roads or State highways or parts of specified roads or State highways; or
-  - (b) where the presence of the stall or stand is likely to cause an obstruction or a danger to traffic, in any public place adjoining specified roads or State highways or parts of specified roads or State highways:
-- (42) *\[Repealed\]*
-- (43) *\[Repealed\]*
-
-**Miscellaneous, and Fees**
-
-- (44) *\[Repealed\]*
-- (45) *\[Repealed\]*
-- (46) *\[Repealed\]*
-- (47) *\[Repealed\]*
-- (48) *\[Repealed\]*
-- (49) *\[Repealed\]*
-- (50) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) For the purposes of paragraphs (39) to (41A) of subsection (1),—
-
-**mobile or travelling shop** means a vehicle, whether self-propelled or not, from which goods, wares, or merchandise are offered or exposed for sale in the road, or from which goods, wares, or merchandise may be ordered in the road (whether or not in pursuance of any invitation to call with the goods, wares, or merchandise) or from which services are offered for sale in the road; but does not include any vehicle on or from which food is sold for consumption in or at the vehicle, or any vehicle used for the purpose of transporting and delivering goods, wares, or merchandise pursuant to a prior order placed for the delivery of the goods, wares, or merchandise
-
-**keeper**, in relation to any mobile or travelling shop, means the person by whom or on whose behalf any business is carried on by means of that mobile or travelling shop.
-
 <details><summary>Amendment history</summary>
 
-- Part 43 (comprising sections 679 to 692) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1)(9) was repealed, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (1)(12) was amended, as from 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94) by substituting the words “the Meat Act 1981 or the Animal Products Act 1999 and any regulations in force under those Acts” for the words “the Meat Act 1981 and to any regulations in force in that Act”.
-- Subsection (1)(14A) was inserted, as from 29 April 1985, by [section 37](../1985/60-local-government-amendment-act-1985.md#DLM75658) Local Government Amendment Act 1985 (1985 No 60).
-- Subsection (1)(22) was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (1)(24), (1)(25), and (1)(27) were repealed, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
-- Subsection (1)(28) was amended, as from 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by substituting the words “Subject to the Resource Management Act 1991,” for the words “Subject to the Water and Soil Conservation Act 1967,”.
-- Subsection (1)(33) was substituted and subsection (1)(33A) was inserted, as from 1 July 1992, by [section 61](../1992/42-local-government-amendment-act-1992.md#DLM261830) Local Government Amendment Act 1992 (1992 No 42).
-- Subsection (1)(37) was amended, as from 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) Conservation Law Reform Act 1990 (1990 No 31) by substituting the word “Conservation” for the word “Forests”.
-- Subsection (1)(37) was repealed, as from 1 January 2000, by [section 198](../1999/142-animal-welfare-act-1999.md#DLM51970) Animal Welfare Act 1999 (1999 No 142). *See* [section 200](../1999/142-animal-welfare-act-1999.md#DLM51974) of that Act as to certain bylaws continuing in force.
-- Subsection (1)(41) was substituted, as from 1 April 1980, by [section 49(1)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82).
-- Section 684(1)(41): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(41) was amended, as from 1 October 1989, by [section 116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”, and by substituting the word “Authority” for the word “Board”
-- Subsection (1)(41A) was inserted, as from 1 April 1980, by [section 49(1)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82).
-- Section 684(1)(41A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1)(41A) was amended, as from 1 October 1989, by [section 116(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75) by substituting the words “Transit New Zealand” for the words “the National Roads Board”, and by substituting the word “Authority” for the word “Board”.
-- Subsection (1)(49) was repealed, by section 26(2) Local Government Amendment Act (No 2) 1982.
-- Subsection (3) was amended, as from 1 April 1980, by [section 49(2)](../1980/82-local-government-amendment-act-1980.md#DLM39468) Local Government Amendment Act 1980 (1980 No 82) by substituting the expression “(39) to (41A)” for the expression “(39), (40), and (41)”.
-- Section 684 was amended, as from 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- Section 684: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423829"></a>
 
@@ -23092,7 +22955,7 @@ Where any road or part of a road is closed under [clause 11(e)](#DLM425712), the
 
 Where any road or part of a road is closed under [clause 11(e)](#DLM425712), the road or part of a road shall be deemed for the purposes of—
 
-- (a) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and any bylaws made under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of that Act:
+- (a) *\[Repealed\]*
 - (b) the [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037):
 - (c) the Transport (Drivers Licensing) Regulations 1985:
 - (d) *\[Repealed\]*
@@ -23107,6 +22970,7 @@ not to be a road; but nothing in this clause shall affect the status of the road
 - Clauses 11A to 11C were inserted, as from 14 August 1986, by [section 14(1)](../1986/50-local-government-amendment-act-no-3-1986.md#DLM93868) Local Government Amendment Act (No 3) 1986 (1986 No 50).
 - Paragraph (ea) was inserted, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Paragraph (f) was amended, as from 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the expression “paragraphs (a) to (ea)” for the expression “paragraphs (a) to (e)”.
+- Schedule 10 clause 11C(a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 10 clause 11C(d): repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
@@ -23443,7 +23307,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -23452,6 +23316,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
