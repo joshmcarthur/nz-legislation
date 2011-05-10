@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 10 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -136,7 +136,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 8 of Land Transport Rule: Vehicle Dimensions and Mass 2002, if that breach consists of an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM280504) of Schedule 1B.
 
-(7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 or [section 68BA(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
+(7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
 
 - (a) the amount specified [Schedule 1](#DLM280158) or [Schedule 1B](#DLM280197) in respect of the offence; and
 - (b) the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee).
@@ -152,6 +152,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(a)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(b)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(7): added, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 4(7): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -278,6 +279,18 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 (2) Nothing in [regulations 3](#DLM280128), [4](#DLM280135), or [6](#DLM280152) apply in respect of an offence committed before the commencement of these regulations, and every such offence must be dealt with as if these regulations had not been made.
 
+<a id="DLM3787461"></a>
+
+#### 10 Offences parking wardens may enforce
+
+For the purposes of sections 128E(1)(b)(iii) and [167(1)(i)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Act, the offences set out in [Schedule 7](#DLM3787469) are offences that a parking warden may enforce.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: added, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
 <a id="DLM280158"></a>
 
 ## Schedule 1 Offence provisions and penalties
@@ -292,17 +305,50 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 
 | **Provision** | **Brief description** | **Maximum penalty on summary conviction for individual**<br>**($)** | **Maximum penalty on summary conviction for body corporate**<br>**($)** | **Infringement fee for individual**<br>**($)** | **Infringement fee for body corporate**<br>**($)** |
 | --- | --- | --- | --- | --- | --- |
+| *Government Roading Powers Act 1989:* |  |  |  |  |  |
+| [87(1)(a)](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175462) | Acts in contravention of or fails to comply in any respect with any provision of [section 82](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175457) of the Government Roading Powers Act 1989 (restrictions on use of motorways) | — | — | 250 | — |
 | *Land Transport Act 1998:* |  |  |  |  |  |
+| 16B(a) | Using equipment in a motor vehicle that interferes with operation of speed measuring device | — | — | 50 | — |
+| 16B(b) | Possessing equipment in a motor vehicle that is designed to interfere with operation of speed measuring device | — | — | 50 | — |
 | [22A(3A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) | Contravention, without reasonable excuse, of a bylaw made under [section 22AB](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) or [22AC](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609707) | 1,000 | — | 150 | — |
-| [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | 400 |
-| [36B(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434655) | Person uses traction engine in a public place without appropriate qualification | — | — | 400 | — |
-| [36B(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434655) | Person uses traction engine in public place without displaying current certificate of inspection | — | — | 200 | 200 |
-| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1–5 omissions | — | — | 150 | — |
-| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6–10 omissions | — | — | 300 | — |
+| [31(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving without appropriate current driver licence | — | — | 400 | — |
+| [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | — |
+| [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Failing to produce driver licence | — | — | 55 | — |
+| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | — | — | 600 | — |
+| [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | — | — | 200 | — |
+| [36A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434651) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | — | — | 600 | — |
+| [42(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434667) | Failing to secure load | — | — | 600 | — |
+| [44(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434673) | Making a false or misleading statutory declaration, etc | — | — | 750 | — |
+| [46(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434675) | Contravening requirements, conditions, or directions about traffic surveys | — | — | 500 | — |
+| [47(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434676) | Failing to report damage to other vehicles or property | — | — | 370 | — |
+| [50(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434680) | Failing to release vehicle towed away, in certain circumstances | — | — | 280 | — |
+| [52(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Removing, obscuring, or rendering indistinguishable a notice directing that vehicle not be driven on road | — | — | 600 | — |
+| [52(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Driving vehicle contrary to notice under section 115 | — | — | 600 | — |
+| [52(1)(c) or (d)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | — | — | 750 | — |
+| [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | — | — | 1,000 | — |
+| [53(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434687) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | — | — | 370 | — |
+| [79M](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failure to pay passenger service fares | — | — | 150 | — |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
+| [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6 to 10 omissions | — | — | 300 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 11 or more omissions | — | — | 500 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person fails to produce logbook | — | — | 500 | — |
+| 128E(5) | Failure to release vehicle towed away, in certain circumstances | — | — | 280 | — |
 | *Land Transport Management Act 2003:* |  |  |  |  |  |
 | [54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) | Person fails or refuses to pay toll | — | — | 40 | 40 |
+| *Transport (Vehicle and Driver Registration and Licensing) Act 1986:* |  |  |  |  |  |
+| [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner | — | — | 200 | — |
+| [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc | — | — | 200 | — |
+| *Heavy Motor Vehicle Regulations 1974:* |  |  |  |  |  |
+| [5(5)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44377) | Unlawful use of Class C road | — | — | 370 | — |
+| [8(3)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44396) | Failure to comply with conditions of permit to exceed minimum tyre pressure | — | — | 150 | — |
+| [10](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44710) | Failure to comply with provisions concerning prohibition on certain heavy traffic | — | — | 370 | — |
+| [17](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44760) | Failure to comply with requirements of traffic officer, obstruction, etc | — | — | 370 | — |
+| *Goods Service (Constructional) Regulations 1936:* |  |  |  |  |  |
+| [11(1), (2), and (3)](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44715) | Failure to comply with any provision of the regulations, and related offences | — | — | 280 | — |
+| *Traffic Regulations 1976:* |  |  |  |  |  |
+| [48G](../1976/227-traffic-regulations-1976.md#DLM51185) | Failure to operate passenger service vehicle towing a trailer as required | — | — | 150 | — |
+| *Transport (Vehicular Traffic Road Closure) Regulations 1965:* |  |  |  |  |  |
+| [11(1)](../1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21351) | Use of closed road otherwise than in terms of permit | — | — | 280 | — |
 | *Dangerous Goods 2005 (45001/1):* |  |  |  |  |  |
 | 10.1(1) | Person or organisation involved in activity related to transport of dangerous goods must undertake activity safely and in compliance with Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
 | 10.1(2) | Person or organisation not specified in sections 10.2 to 10.6 of the rules but involved in activity relating to transport of dangerous goods must comply with relevant requirements of Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
@@ -930,11 +976,14 @@ A notice prohibiting the sale or disposal of a motor vehicle that is to be given
 | 6.6(5) | Employed drivers and contractors to comply with operating limits and countermeasures of alternative fatigue management scheme | 2,000 | 10,000 | 400 | 2,000 |
 | 6.6(6) | Drivers and contractors to keep records of alternative fatigue management scheme | 2,000 | 10,000 | 400 | 2,000 |
 | 8.1(2) | Failure to comply with existing exemptions from logbook use or driving hours | 2,000 | 10,000 | 400 | 2,000 |
+| *Bylaws:* |  |  |  |  |  |
+| Any provision of any bylaw involving the use of vehicles, other than a provision—<br>- (a) setting a speed limit; or<br>- (b) imposing a parking prohibition or restriction; or<br>- (c) for which any infringement fee is otherwise specified in this schedule | Failure to comply with relevant bylaw | — | — | 750 (or any lesser amount that may be set by relevant bylaw) | — |
 | \*Does not apply if breach in respect of section 2.6(8) of the rule, as this is a matter covered by [section 5.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303083) of the Land Transport (Road User) Rule 2004 (61001). |  |  |  |  |  |
 | †Does not apply if breach in respect of an overloading offence (*see* [regulations 3(4)](#DLM280128) and [4(6)](#DLM280135)). |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, on 1 April 2010, by [regulation 5](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756905) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 - Schedule 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 1: amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
@@ -1079,20 +1128,26 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <a id="DLM2093800"></a>
 
-## Part 1 Parking contrary to traffic sign, etc
+## Part 1 Offences parking wardens may enforce
 
-| **Offence** | **Infringement fee**<br>**($)** |
-| --- | --- |
-| Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
-| – not more than 30 minutes | 12\* |
-| – more than 30 minutes but not more than 1 hour | 15\* |
-| – more than 1 hour but not more than 2 hours | 21\* |
-| – more than 2 hours but not more than 4 hours | 30\* |
-| – more than 4 hours but not more than 6 hours | 42\* |
-| – more than 6 hours | 57\* |
-| Parked on a clearway | 60 |
-| All other parking offences | 40 |
-| \*or such lesser amount as is fixed by the local authority |  |
+| **Infringement offence** |  | **Infringement fee** |
+| --- | --- | --- |
+| 1 | Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
+|  | not more than 30 minutes | $12 or such lesser amount as is fixed by the local authority |
+|  | more than 30 minutes but not more than 1 hour | $15 or such lesser amount as is fixed by the local authority |
+|  | more than 1 hour but not more than 2 hours | $21 or such lesser amount as is fixed by the local authority |
+|  | more than 2 hours but not more than 4 hours | $30 or such lesser amount as is fixed by the local authority |
+|  | more than 4 hours but not more than 6 hours | $42 or such lesser amount as is fixed by the local authority |
+|  | more than 6 hours | $57 or such lesser amount as is fixed by the local authority |
+| 2 | Parking on or within 6 metres of an intersection | $60 |
+| 3 | Parking on or near a pedestrian crossing | $60 |
+| 4 | Parking on broken yellow lines | $60 |
+| 5 | Double parking | $60 |
+| 6 | Inconsiderate parking | $60 |
+| 7 | Parking on a clearway | $60 |
+| 8 | Parking on a bus-only lane | $60 |
+| 9 | All other parking offences | $40 |
+| *Towage fee*: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) or 128E of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |
 
 <a id="DLM2093801"></a>
 
@@ -1193,6 +1248,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1B Part 1: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1B clause 5: amended, on 27 June 2005, by [regulation 6](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330060) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
 
 </details>
@@ -1209,8 +1265,10 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 | **Enactment** |  | **Section or regulation** |  | **General description of offence** | **Number of demerit points** |
 | --- | --- | --- | --- | --- | --- |
-| 1. The Land Transport Act 1998 |  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |
-|  |  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |
+| 1. The Land Transport Act 1998 |  | 16B(a) |  | Using in a motor vehicle equipment that interferes with operation of speed measuring device | 25 |
+|  |  | 16B(b) |  | Possessing in a motor vehicle equipment that is designed to interfere with operation of speed measuring device | 25 |
+|  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |  |
+|  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |  |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
@@ -1270,6 +1328,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 2 Part 1 item 1: amended, on 1 May 2011, by [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458) of the Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2007, by [regulation 8(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972674) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 2 Part 1 item 1A: inserted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -1338,12 +1397,12 @@ Location:
   - □ (b) you have undergone a blood test under the Act and your blood alcohol concentration was found to exceed 130 milligrams of alcohol per 100 millilitres of blood; or
   - □ (c) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; or
   - □ (d) you drove a motor vehicle on a road at a speed exceeding the applicable permanent posted speed limit by more than 40 km/h (which speed was detected by a means other than approved vehicle surveillance equipment); or
-  - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
-  - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
+  - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
+  - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
   - □ (g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
 - 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency.
 - 2A If a blood sample has been taken, the suspension will cease to have effect when you are notified of the result of the blood test, but only if—
-  - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
+  - the blood test shows that you had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood or, if you have been convicted of 1 or more previous offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act in the last 4 years, 80 milligrams of alcohol per 100 millilitres of blood; and
   - the result of the blood test is notified to you before the close of the 28-day suspension period.
 - 3 If you drive while your driver licence is suspended, you commit an offence which, if it is your first or second offence against [section 32(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434641) of the Act, carries a maximum penalty of imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 6 months. If the offence is your third or subsequent offence against section 32(1) of the Act (or a corresponding provision under certain earlier enactments), it carries a maximum period of imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000 and, in general, a minimum period of disqualification from holding or obtaining a driver licence for 12 months. In addition, if you are stopped by an enforcement officer, the vehicle you are driving at the time will be impounded for 28 days.
 
@@ -1370,8 +1429,8 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
     - (ii) you had undergone a blood test under the Act and your blood-alcohol concentration was found to exceed 130 milligrams of alcohol per 100 millilitres of blood; or
     - (iii) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; or
     - (iv) you drove a motor vehicle on a road at a speed exceeding the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
-    - (v) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
-    - (vi) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
+    - (v) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
+    - (vi) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
     - (vii) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment); or
   - (c) the enforcement officer who suspended your driver licence did not give you a notice that complied with [section 95(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435024) of the Act.
 
@@ -1422,6 +1481,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 3 form: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 3 form: amended, on 1 August 2008, pursuant to [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 3 form: amended, on 16 January 2006, by [section 95(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1601,7 +1661,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 <a id="DLM2666039"></a>
 
-### Form of vehicle seizure and impoundment notice
+### Form Form of vehicle seizure and impoundment notice
 
 [Section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), Land Transport Act 1998
 
@@ -1650,8 +1710,8 @@ I am seizing and impounding, or seizing and authorising the impoundment of, the 
 - (\_\_(a) you were disqualified from holding or obtaining a driver licence authorising you to drive that vehicle.
 - (\_\_(b) your driver licence was for the time being suspended or was revoked.
 - (\_\_(c) you did not hold a driver licence and you were previously forbidden to drive on \[*date*\] because you were unlicensed or your driver licence had expired.
-- (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
-- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
+- (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
+- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
 
 ###### The vehicle driven by you is seized and impounded for 28 days.
 
@@ -1702,7 +1762,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
     - (iii) the driver did not hold a driver licence and was previously forbidden to drive because he or she was an unlicensed driver or his or her driver licence had expired; or
     - (iv) the driver—
       - (A) had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams per 100 millilitres of blood, or failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; and
-      - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
+      - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
   - (d) the registered person did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
   - (e) the registered person took all reasonable steps to prevent the driver from driving the vehicle; or
@@ -1752,6 +1812,12 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
   - (a) 10 days have elapsed since the close of the impoundment period; and
   - (b) the registered person of the vehicle or a person authorised by the registered person has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
   - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM1134344"></a>
 
@@ -2047,6 +2113,28 @@ The court may confirm or cancel the notice.
 
 Every notice appealed against continues in force pending the determination of the appeal, and no person is excused from complying with the notice on the ground that an appeal is pending.
 
+<a id="DLM3787469"></a>
+
+## Schedule 7 Stationary vehicle offences
+
+[r 10](#DLM3787461)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: added, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Provision** | **Brief description of offence** |
+| [Section 34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) of the Land Transport Act 1998 | Operating motor vehicle without displaying current evidence of vehicle inspection |
+| [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using or permitting on road unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in prescribed manner |
+| [Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using or permitting on road motor vehicle that has unauthorised, deceptive, or obscured registration plates, or unauthorised licence |
+| [Clause 8.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303651) of Land Transport (Road User) Rule 2004 | Failure to display light on parked goods-service vehicle |
+| Clause 2.3(5) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre with worn, damaged, or visible cords |
+| Clause 2.3(13) to (17) of Land Transport Rule: Tyres and Wheels 2001 | Using tyre without adequate tread pattern or depth |
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -2057,7 +2145,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2097,6 +2185,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 98](../2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938458)
 
