@@ -9,11 +9,19 @@ assent: "2009-10-27"
 
 # Land Transport (Enforcement Powers) Amendment Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/36/en/2009-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/36/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 May 2011
 
 **Assent:** 27 October 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,11 +35,17 @@ This Act is the Land Transport (Enforcement Powers) Amendment Act 2009.
 
 #### 2 Commencement
 
-(1) [Sections 9](#DLM2095536), [10](#DLM2095537), [17](#DLM2353702), [18](#DLM2353703), [20](#DLM2095542), [21](#DLM2095543), and [40(2)](#DLM2095564) come into force on a date appointed by the Governor-General by Order in Council.
+(1) [Sections 9](#DLM2095536), [10](#DLM2095537), [17](#DLM2353702), [20](#DLM2095542), [21](#DLM2095543), and [40(2)](#DLM2095564) come into force on a date appointed by the Governor-General by Order in Council.
 
 (2) [Sections 4(2) and (3)](#DLM2095518), [5](#DLM2475703), [13 to 16](#DLM2475707), [34](#DLM2475709), and [39(2)](#DLM2475710) come into force on 1 November 2009.
 
 (3) The rest of this Act comes into force on 1 December 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM2095516"></a>
 
@@ -259,26 +273,25 @@ The following heading and sections are inserted after [section 22A](../1998/110-
 
 #### 9 Certain driver licences have no effect
 
-[Section 29](../1998/110-land-transport-act-1998.md#DLM434565) is amended by repealing subsection (1) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (1) A driver licence has no effect if—
->
-> - (a) a person is disqualified from holding, or unqualified to hold, a driver licence:
-> - (b) the licence is invalid or is issued invalidly:
-> - (c) the licence is revoked, cancelled, superseded, or replaced:
-> - (d) the licence is for the time being suspended under any Act.
+- Section 9: repealed (without coming into force), on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2095537"></a>
 
 #### 10 Driver licences are property of Agency and are to be surrendered in certain circumstances
 
-[Section 30](../1998/110-land-transport-act-1998.md#DLM434583) is amended by repealing subsection (5) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (5) The Agency must, subject to sections 82A and 83 and as soon as practicable after being satisfied that a person is eligible to hold a driver licence,—
->
-> - (a) in the case where the person's driver licence is treated as cancelled, issue a new driver licence to the person when the disqualification or suspension expires or is removed; or
-> - (b) in the case where the person ceases to be licensed owing to a suspension (other than under section 90 for accumulated demerit points), reissue the person's driver licence to the person when the suspension expires or is removed; or
-> - (c) in the case where a court authorises the issue of a limited licence, issue a new licence to the person.
+- Section 10: repealed (without coming into force), on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2095538"></a>
 
@@ -347,32 +360,25 @@ The following section is inserted after [section 36A](../1998/110-land-transport
 
 #### 17 Effect of disqualification
 
-[Section 82](../1998/110-land-transport-act-1998.md#DLM434888) is amended by adding the following subsection:
+<details><summary>Amendment history</summary>
 
-> (3) If a disqualification relates to every class or endorsement specified on a driver licence or temporary driver licence held by a person, then that person's driver licence or temporary driver licence is to be treated as cancelled.
+- Section 17: repealed (without coming into force), on 10 May 2011, by [section 47](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231214) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2353703"></a>
 
 #### 18 New sections 82A and 82B inserted
 
-The following sections are inserted after [section 82](../1998/110-land-transport-act-1998.md#DLM434888):
+<details><summary>Amendment history</summary>
 
-> #### 82A Application for reinstatement if disqualified or suspended for a period not exceeding 12 months
->
-> (1) This section applies to a person if—
->
-> - (a) the person's driver licence or temporary driver licence is suspended or treated as cancelled under section 82; and
-> - (b) the person's period or periods of disqualification or suspension do not exceed 12 months; and
-> - (c) the person is not required to undergo any test or examination or undertake any course to renew his or her driver licence.
->
-> (2) If this section applies, a person may apply for reinstatement of the person's driver licence or temporary driver licence in accordance with the regulations and the rules.
->
-> #### 82B Transitional provision in relation to reinstatement fees
->
-> A person must reinstate his or her driver licence and pay the prescribed reinstatement fee if, before the commencement of this section,—
->
-> - (a) the person has been disqualified from holding or obtaining a driver licence, for a period of not more than 12 months; or
-> - (b) the person's driver licence is suspended under section 90.
+- Section 18: repealed (without coming into force), on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2095541"></a>
 
@@ -384,28 +390,25 @@ The following sections are inserted after [section 82](../1998/110-land-transpor
 
 #### 20 New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes
 
-(1) The heading to [section 84](../1998/110-land-transport-act-1998.md#DLM434893) is amended by omitting “**or endorsement**”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 84(1)(a)](../1998/110-land-transport-act-1998.md#DLM434893) is amended by omitting “section 83(1)” and substituting “section 82A or 83(1)”.
+- Section 20: repealed (without coming into force), on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
-(3) [Section 84](../1998/110-land-transport-act-1998.md#DLM434893) is amended by repealing subsection (2) and substituting the following subsection:
+</details>
 
-> (2) If this section applies, then the Agency must issue a new licence to that person to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified.
+*\[Repealed\]*
 
 <a id="DLM2095543"></a>
 
 #### 21 Suspension of licence or disqualification from driving under demerit points system
 
-(1) [Section 90](../1998/110-land-transport-act-1998.md#DLM435012) is amended by repealing subsection (1) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (1) If, in any 2-year period, a total of 100 or more demerit points have effect against a person, the Agency must give notice in writing to the person that,—
->
-> - (a) if the person holds a current driver licence or temporary driver licence on the date of the giving of the notice, suspends that person's driver licence or temporary driver licence for 3 months by informing the person that—
->   - (i) the person ceases to be licensed for 3 months owing to a suspension; and
->   - (ii) the person's driver licence or temporary driver licence is cancelled:
-> - (b) if the person does not hold a current driver licence or temporary driver licence on the date of the giving of the notice, disqualifies the person from holding or obtaining a driver licence or temporary driver licence for 3 months.
+- Section 21: repealed (without coming into force), on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
-(2) [Section 90(3)](../1998/110-land-transport-act-1998.md#DLM435012) is amended by inserting “, and the person's driver licence or temporary driver licence is cancelled,” after “starts”.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2095544"></a>
 
@@ -820,9 +823,13 @@ Item relating to [section 31(1)(b)](https://github.com/joshmcarthur/nz-legislati
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Item relating to section 62(1A) of the Land Transport Act 1998 in [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314307) of Schedule 1: omit.
+*Items repealed.*
 
-Item relating to section 62(1B) of the Land Transport Act 1998 in [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314307) of Schedule 1: omit “drugs or prescription medicine” and substitute “qualifying drug”.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 <a id="DLM2353711"></a>
 
@@ -993,62 +1000,63 @@ Heading to [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 [Regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md): omit “or renewal” and substitute “, renewal, or reinstatement”.
 
-[Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of Schedule: add:
-
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 7. | 3(1)(a) | Fee to reinstate a licence | 65.00 |
+*Item repealed.*
 
 <a id="DLM2301102"></a>
 
 #### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
-[Clause 11(1)](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281336): omit “or replace” and substitute “, replace, or reinstate”.
+*Items repealed.*
 
-[Clause 14](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281339): omit “or replace” and substitute “, replace, or reinstate”.
+<details><summary>Amendment history</summary>
 
-Heading to [clause 67A](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281902): insert “**with respect to those who have been disqualified for more than 12 months**” after “**driver licence**”.
+- Schedule 2 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
-New clause 67B: insert after clause 67A:
+</details>
 
-> #### 67B Reinstatement of driver licence after end of suspension or disqualification for a period of not more than 12 months
->
-> (1) The Agency may, on the application of a person who has been disqualified for a period of not more than 12 months, or whose licence has been suspended due to demerit points, reinstate that person's licence.
->
-> (2) A person is entitled to have his or her driver licence reinstated if—
->
-> - (a) the person has served their disqualification or suspension, and there are no further subsequent periods of disqualification or suspension left to serve as of the date of application; and
-> - (b) the person complies with clause 67(2)(a); and
-> - (c) in the case of an applicant of 75 years of age or over, the person produces a medical certificate in accordance with clause 44; and
-> - (d) the person passes the on-road safety test, if referred for the test under clause 44B; and
-> - (e) in the case of an applicant for a licence of any of Classes 2, 3, 4, or 5, the person produces a medical certificate in accordance with clause 44.
->
-> (3) A reinstated driver licence may be issued with an expiry date that is 10 years after the expiry date of the licence being reinstated if—
->
-> - (a) the driver licence being reinstated is due to expire within 12 months of the date of the application, or has expired within the 5 years immediately preceding the date of application; and
-> - (b) the applicant will be younger than 64 years on the date that the licence is due to expire.
->
-> (4) The expiry date specified on the reinstated licence must be the date of the person’s 75th birthday if—
->
-> - (a) the driver licence being reinstated is due to expire within 12 months of the date of the application, or has expired within the 5 years immediately preceding the date of application; and
-> - (b) the applicant will be older than 64 years, but younger than 75 on the date that the licence is due to expire.
->
-> (5) If a driver licence being reinstated has expired for more than 5 years immediately preceding the date of application, clause 67A(2) to (6) apply.
+**Notes**
 
-[Clause 75(1)](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281928): omit “The Agency must” and substitute “The Agency may, on the application of the holder of a driver licence or a driver identification card,”.
+### 1 General
 
-**Legislative history**
+This is a reprint of the Land Transport (Enforcement Powers) Amendment Act 2009. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
 
-2009-05-26 Introduction (Bill 40–1)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2009-06-02 First reading and referral to Transport and Industrial Relations Committee
+### 2 Status of reprints
 
-2009-09-15 Reported from Transport and Industrial Relations Committee (Bill 40–2)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2009-10-13 Second reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2009-10-20 Committee of the whole House, third reading
+### 3 How reprints are prepared
 
-2009-10-27 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered by the Ministry of Transport.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [sections 47](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231214), [100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
