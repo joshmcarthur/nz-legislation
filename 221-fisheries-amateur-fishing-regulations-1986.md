@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 12 May 2011
 
 Paul Reeves, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered in the Ministry of Agriculture and Fisheries.
+These regulations are administered by the Ministry of Fisheries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -102,7 +102,7 @@ In these regulations, unless the context otherwise requires,—
 - (g) black flounder (*Rhombosolea retiaria*):
 - (h) greenback flounder (*Rhombosolea tapirinia*)
 
-**fyke net** means any net, fish trap, or part of a net that is used or is capable of being used to take eels; and includes a Hinaki trap
+**fyke net** means any net, fish trap, or part of a net that is used or is capable of being used to take eels; and includes a hinaki trap
 
 **garfish** means the fish of which the scientific name is *Hyporhamphus ihi* (commonly known as piper)
 
@@ -143,7 +143,7 @@ In these regulations, unless the context otherwise requires,—
 
 **paua** means ordinary paua (*Haliotis iris*), yellow foot paua (*Haliotis australis*), and virgin paua (*Haliotis virginea*)
 
-**pilchard or sardine** means the fish of which the scientific name is *Sardinops neopilchardus*; and includes the fish commonly known as spratt (*Sprattus spp.*)
+**pilchard or sardine** means the fish of which the scientific name is *Sardinops neopilchardus*; and includes the fish commonly known as spratt (*Sprattus* spp.)
 
 **pipi** means the mollusc *Paphies australis*
 
@@ -159,7 +159,7 @@ In these regulations, unless the context otherwise requires,—
 
 **ring pot** or **hoop net** or **pull pot** means a circular frame across which netting is attached
 
-**river stream or channel** includes all waters that are contained by natural or artificial banks
+**river, stream, or channel** includes all waters that are contained by natural or artificial banks
 
 **rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters except a loop, bob, or ring pot
 
@@ -194,22 +194,22 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **bob**: inserted, on 16 December 2005, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
 - Regulation 3 **brown bullhead catfish**: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 - Regulation 3 **fishing gear**: amended, on 16 December 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
-- Regulation 3 **groper**: revoked by regulation 2(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 3 **hapuku/bass**: inserted by regulation 2(1) and (2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 3 **kingfish**: inserted by regulation 2(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 3(a) **length**: revoked by regulation 2(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
+- Regulation 3 **groper**: revoked, on 30 September 1993, by regulation 2(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 3 **hapuku/bass**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 3 **kingfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 3 **length** paragraph (a): revoked, on 1 April 1990, by regulation 2(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 3 **loop**: inserted, on 1 October 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
-- Regulation 3 **measuring device**: revoked by regulation 2(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
+- Regulation 3 **measuring device**: revoked, on 1 April 1990, by regulation 2(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 3 **net**: amended, on 16 December 2005, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
-- Regulation 3 **oyster**: amended, on 1 October 1994 by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178).
-- Regulation 3 **packhorse rock lobster**: inserted by regulation 2(3) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
+- Regulation 3 **oyster**: amended, on 1 October 1994, by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178).
+- Regulation 3 **packhorse rock lobster**: inserted, on 1 April 1990, by regulation 2(3) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 3 **red gurnard**: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 - Regulation 3 **rock lobster pot**: substituted, on 1 October 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
-- Regulation 3 **set net**: amended by regulation 2(3) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 3 **spiny rock lobster**: inserted by regulation 2(4) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
+- Regulation 3 **set net**: amended, on 30 September 1993, by regulation 2(3) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 3 **spiny rock lobster**: inserted, on 1 April 1990, by regulation 2(4) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 3 **trumpeter**: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
-- Regulation 3 **whitebait**: revoked by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172).
-- Regulation 3 **whitebait net**: revoked by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172).
+- Regulation 3 **whitebait**: revoked, on 26 September 1991, by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172).
+- Regulation 3 **whitebait net**: revoked, on 26 September 1991, by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172).
 
 </details>
 
@@ -235,7 +235,7 @@ In the event of any inconsistency between any of these regulations and any regul
 
 (1) A person must not use a net to take a species of fish specified in the following table unless the net mesh size used is at least the minimum net mesh size specified for the species of fish in the following table:
 
-| **Species of fish** | **Minimum net mesh size (mm)** |
+| **Species of fish** | **Minimum net mesh size**<br>**(mm)** |
 | --- | --- |
 | Blue cod | — |
 | Blue moki | 115 |
@@ -260,7 +260,7 @@ In the event of any inconsistency between any of these regulations and any regul
 
 (2) A person must not take or be in possession of a species of fish specified in the following table that is less than the minimum length specified for the species of fish in the following table:
 
-| **Species of fish** | **Minimum species length** |
+| **Species of fish** | **Minimum species length**<br>**(cm)** |
 | --- | --- |
 | Blue cod | 33 |
 | Blue moki | 40 |
@@ -288,13 +288,9 @@ In the event of any inconsistency between any of these regulations and any regul
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6: amended by regulation 3(1)(a) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 6: amended, on 18 September 1993, by regulation 3(1)(b), (c), (d) and (2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 6: amended, on 22 June 2000, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/77-fisheries-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2000 (SR 2000/77).
-- Regulation 6: amended, on 14 December 2000, by regulation 3 of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2000 (SR 2000/243).
 - Regulation 6: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
-- Regulation 6(2): amended, on 15 January 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/376-fisheries-amateur-fishing-amendment-regulations-no-3-2003.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 3) 2003 (SR 2003/376).
-- Regulation 6(2): amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
+- Regulation 6(2) table: amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
+- Regulation 6(2) table: amended, on 15 January 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/376-fisheries-amateur-fishing-amendment-regulations-no-3-2003.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 3) 2003 (SR 2003/376).
 
 </details>
 
@@ -310,7 +306,6 @@ In the event of any inconsistency between any of these regulations and any regul
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 1 October 1994, by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178).
 - Regulation 6A: substituted, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 
 </details>
@@ -333,17 +328,17 @@ No person shall set, pull, haul, or retrieve any net, or pull or haul any rope, 
 
 #### 9 Restrictions on nets in channels
 
-(1) No person shall use or set any net that, either by itself or together with any other net, extends more than one-quarter across the width of any river, stream, or channel measured at right-angles to the bank of that river, stream, or channel at that place at that time.
+(1) No person shall use or set any net that, either by itself or together with any other net, extends more than one-quarter across the width of any river, stream, or channel measured at right angles to the bank of that river, stream, or channel at that place at that time.
 
 (2) No person shall use or set any net that, at any time, either by itself or together with or in conjunction with any other net, wing, or leader extends more than one-quarter of the width of any arm of the sea, including any estuary, inlet, bay, or sound.
 
-(3) For the purposes of subclause (2) of this regulation, the width of any arm of the sea, including any estuary, inlet, bay, or sound, shall be the shortest line of any straight lines that may be drawn between any point on the water's edge and any point on the opposing water's edge, being a line that intersects the net at some point.
+(3) For the purposes of subclause (2), the width of any arm of the sea, including any estuary, inlet, bay, or sound, shall be the shortest line of any straight lines that may be drawn between any point on the water's edge and any point on the opposing water's edge, being a line that intersects the net at some point.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1): amended by regulation 4 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 9(2): inserted by regulation 4 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 9(3): inserted by regulation 4 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 9(1): amended, on 30 September 1993, by regulation 4(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 9(2): added, on 30 September 1993, by regulation 4(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 9(3): added, on 30 September 1993, by regulation 4(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
 
 </details>
 
@@ -374,19 +369,19 @@ No person shall erect any pole or stake for using in conjunction with any fishin
 (1) No person shall—
 
 - (a) use or possess in or adjacent to New Zealand fisheries waters a set net having a length exceeding 60 m; or
-- (b) use or possess in or adjacent to New Zealand fisheries waters more than one set net; or
+- (b) use or possess in or adjacent to New Zealand fisheries waters more than 1 set net; or
 - (c) set a net within 60 m of any other net; or
 - (d) use or possess in or adjacent to New Zealand fisheries waters any baited set net, other than a fyke net or hinaki trap.
 
-(2) Subject to subclause (3) of this regulation, no person on board any vessel shall take fish by using a set net if there is on board the vessel more than one set net.
+(2) Subject to subclause (3), no person on board any vessel shall take fish by using a set net if there is on board the vessel more than 1 set net.
 
 (3) Two set nets may be used from or possessed on board any vessel if one set net has a mesh size of less than 50 mm and does not exceed 10 m in length.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12(1)(d): substituted, on 5 November 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/302-fisheries-amateur-fishing-amendment-regulations-1998.md) of the Fisheries (Amateur Fishing) Amendment Regulations 1998 (SR 1998/302).
-- Regulation 12(2): inserted, on 30 September 1993, by regulation 5 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 12(3): inserted, on 30 September 1993, by regulation 5 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 12(2): added, on 30 September 1993, by regulation 5 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 12(3): added, on 30 September 1993, by regulation 5 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
 
 </details>
 
@@ -399,13 +394,13 @@ No person shall—
 - (a) use or possess in or adjacent to New Zealand fisheries waters a drag net unless—
   - (i) the net length does not exceed 40 m; and
   - (ii) the total warp length does not exceed 200 m:
-- (b) set, use, or possess in or adjacent to New Zealand fisheries waters more than one drag net at any one time.
+- (b) set, use, or possess in or adjacent to New Zealand fisheries waters more than 1 drag net at any one time.
 
 <a id="DLM113542"></a>
 
-#### 14 Fyke nets and Hinaki traps
+#### 14 Fyke nets and hinaki traps
 
-No person shall set, use, or possess in or adjacent to New Zealand fisheries waters more than one fyke net or more than one Hinaki trap at any one time.
+No person shall set, use, or possess in or adjacent to New Zealand fisheries waters more than 1 fyke net or more than 1 hinaki trap at any one time.
 
 <a id="DLM113543"></a>
 
@@ -413,14 +408,14 @@ No person shall set, use, or possess in or adjacent to New Zealand fisheries wat
 
 No person shall,—
 
-- (a) use or possess in or adjacent to New Zealand fisheries waters any line unless all the surface floats attached to it are clearly and legibly marked with that person's surname and initials, or
+- (a) use or possess in or adjacent to New Zealand fisheries waters any line unless all the surface floats attached to it are clearly and legibly marked with that person's surname and initials; or
 - (b) use or possess in or adjacent to New Zealand fisheries waters any line that has more than 25 hooks attached; or
 - (c) use or possess in or adjacent to New Zealand fisheries waters more than 1 line (other than rod and reel lines or hand lines); or
 - (d) at any time, use from or set from or possess on board a vessel in or adjacent to New Zealand fisheries waters a line (other than rod and reel lines or hand lines) if, at that time, more than 2 lines (other than rod and reel lines or hand lines) are being used from or are set from or possessed on board the vessel.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15: inserted, on 1 October 1994, by regulation 4 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178).
+- Regulation 15: substituted, on 1 October 1994, by regulation 4 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178).
 
 </details>
 
@@ -475,22 +470,21 @@ A person must not use or have on board any vessel or vehicle any pot, unless the
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16: revoked by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172).
-- Regulation 16: inserted, on 1 April 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
+- Regulation 16: substituted, on 1 April 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 
 </details>
 
 <a id="DLM113548"></a>
 
-#### 17 Quinnat Salmon fishing
+#### 17 Quinnat salmon fishing
 
 (1) No person shall take quinnat salmon by any method other than a rod and running line.
 
-(2) No person shall be in possession of any quinnat salmon taken in contravention of subclause (1) of this regulation.
+(2) No person shall be in possession of any quinnat salmon taken in contravention of subclause (1).
 
-(3) No person fishing for quinnat salmon shall be in possession or have control over more than one assembled rod and running line.
+(3) No person fishing for quinnat salmon shall be in possession or have control over more than 1 assembled rod and running line.
 
-(3A) Notwithstanding subclause 3 of this regulation, nothing in this regulation prohibits the use, by a person fishing for quinnat salmon, of another rod and running line to jig for sprat or other baitfish, so long as any salmon taken on that rod and running line is returned to the water immediately.
+(3A) Notwithstanding subclause (3), nothing in this regulation prohibits the use, by a person fishing for quinnat salmon, of another rod and running line to jig for sprat or other baitfish, so long as any salmon taken on that rod and running line is returned to the water immediately.
 
 (4) No person shall use a rod and running line to take quinnat salmon unless that person is within 15 metres of the rod and has the rod under visual observation.
 
@@ -500,14 +494,15 @@ A person must not use or have on board any vessel or vehicle any pot, unless the
 
 (5B) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit of quinnat salmon.
 
-(6) This regulation shall apply only to the taking of quinnat salmon, and the possession of quinnat salmon taken, from areas that are not within an acclimatisation district.
+(6) This regulation shall apply only to the taking of quinnat salmon, and the possession of quinnat salmon taken, from areas that are not within an area of jurisdiction of the Fish and Game Council for that area.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(3A): inserted by regulation 6 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
+- Regulation 17(3A): inserted, on 30 September 1993, by regulation 6 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
 - Regulation 17(5): substituted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 17(5A): inserted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 17(5B): inserted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
+- Regulation 17(6): amended, on 10 April 1990, pursuant to [section 39(1)(c)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
 
@@ -515,13 +510,13 @@ A person must not use or have on board any vessel or vehicle any pot, unless the
 
 #### 18 Prohibition on possession of fish in conjunction with unlawful nets, traps, or lines
 
-No person shall be in possession of any fish together with any net, trap, or line that the person is not permitted to set or use by [regulations 12 to 17](#DLM113538) of these regulations, whether or not that net, trap, or line is being used in fishing.
+No person shall be in possession of any fish together with any net, trap, or line that the person is not permitted to set or use by [regulations 12 to 17](#DLM113538), whether or not that net, trap, or line is being used in fishing.
 
 ### Shellfish
 
 <a id="DLM113553"></a>
 
-#### 19 Daily allowances of shellfish
+#### 19 Daily allowance of shellfish
 
 (1) The maximum number of shellfish that may be taken or possessed by a person on any day is the number specified in the following table:
 
@@ -545,7 +540,7 @@ No person shall be in possession of any fish together with any net, trap, or lin
 
 (4) The minimum length of shellfish (whether entire, chipped, or broken) that may be taken or possessed by any person on any day is specified in the following table:
 
-| **Species of shellfish** |  | **Minimum length (mm)** |
+| **Species of shellfish** |  | **Minimum length**<br>**(mm)** |
 | --- | --- | --- |
 | Cockles |  | — |
 | Kina |  | — |
@@ -566,8 +561,7 @@ No person shall be in possession of any fish together with any net, trap, or lin
 <details><summary>Amendment history</summary>
 
 - Regulation 19: substituted, on 1 October 2001, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
-- Regulation 19(3): inserted, on 30 September 1993, by regulation 7 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284).
-- Regulation 19(6): inserted, on 16 December 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 19(6): added, on 16 December 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
 
 </details>
 
@@ -618,7 +612,7 @@ No person shall be in possession of any fish together with any net, trap, or lin
 - Regulation 19A(3)(c): revoked, on 1 April 2007, by [regulation 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 - Regulation 19A(3A): inserted, on 1 April 2007, by [regulation 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 - Regulation 19A(3B): inserted, on 1 April 2007, by [regulation 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
-- Regulation 19A(4)(b) **daily limit**: amended, on 1 March 2006, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+- Regulation 19A(4) **daily limit** paragraph (b): amended, on 1 March 2006, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
 
 </details>
 
@@ -677,7 +671,10 @@ No person shall—
 <details><summary>Amendment history</summary>
 
 - Regulation 21 heading: amended, on 16 December 2005, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
-- Regulation 21: amended, on 16 December 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 21(a): amended, on 16 December 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 21(b): amended, on 16 December 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 21(c): amended, on 16 December 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 21(d): amended, on 16 December 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
 
 </details>
 
@@ -703,13 +700,13 @@ No person shall—
 
 (1) No person shall open any oyster while it adheres to the object or other oyster on which it grew or discard the shell of the oyster on or near such object or other oyster.
 
-(2) No person shall take or possess any oysters taken in the South Island during the period commencing with the 1st day of September in any year and ending with the last day of February (both days inclusive) in the following year.
+(2) No person shall take or possess any oysters taken in the South Island during the period commencing with 1 September in any year and ending with the last day of February (both days inclusive) in the following year.
 
 <a id="DLM113581"></a>
 
 #### 24 Scallops
 
-No person shall take or possess any scallops taken between the 15th day of February and the 14th day of July in the same year (both days inclusive).
+No person shall take or possess any scallops taken between 15 February and 14 July in the same year (both days inclusive).
 
 <a id="DLM113582"></a>
 
@@ -722,8 +719,8 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 - (c) any rock lobster that is carrying external eggs, or from which external eggs have been removed by artificial means:
 - (d) any rock lobster where—
   - (i) any egg-bearing appendage or pleopod or any part thereof has been removed from the lobster, or the tail is in such a state that the sex of the rock lobster cannot be determined; or
-  - (ii) the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is fractured, or the rock lobster is in such a state that its tail cannot be properly measured as required under these regulations: or
-  - (iii) in the case of a spiny rock lobster, the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured, or any part of any primary pleural spine of the second abdominal segment is broken.
+  - (ii) the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is fractured, or the rock lobster is in such a state that its tail cannot be properly measured as required under these regulations; or
+  - (iii) in the case of a spiny rock lobster, the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured, or any part of any primary pleural spine of the second abdominal segment is broken:
 - (e) any rock lobster in the soft shell stage.
 
 (1A) The maximum number of rock lobsters that may be taken or possessed by a person on any day is 6.
@@ -744,10 +741,9 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25: substituted by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
-- Regulation 25(1)(a): amended, on 26 July 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/148-fisheries-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2001 (SR 2001/148).
+- Regulation 25: substituted, on 1 April 1990, by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 25(1)(a): revoked, on 1 October 2001, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
-- Regulation 25(1)(e): inserted, on 8 September 1990, by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217).
+- Regulation 25(1)(e): added, on 8 September 1990, by regulation 2 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217).
 - Regulation 25(1A): inserted, on 1 October 2001, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 25(1B): inserted, on 1 October 2001, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 25(1C): inserted, on 1 October 2001, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
@@ -762,24 +758,24 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 
 #### 25A Undersize rock lobster
 
-(1) A rock lobster is undersize for the purposes of [regulations 25(1)(b)](#DLM113582) and [25B](#DLM113598) of these regulations if, in whatever state the rock lobster or tail is in when it is measured (whether alive or dead, or cooked, frozen, or chilled),—
+(1) A rock lobster is **undersize** for the purposes of [regulations 25(1)(b)](#DLM113582) and [25B](#DLM113598) if, in whatever state the rock lobster or tail is when it is measured (whether alive or dead, or cooked, frozen, or chilled),—
 
-- (a) in the case of a female spiny rock lobster, the width of its tail is less than 60 mm when measured in accordance with subclauses (2) and (3) of this regulation:
-- (b) in the case of a male spiny rock lobster, the width of its tail is less than 54 mm when measured in accordance with subclauses (2) and (3) of this regulation:
-- (c) in the case of a packhorse rock lobster of either sex, the length of its tail is less than 216 mm when measured in accordance with subclauses (4) and (5) of this regulation.
+- (a) in the case of a female spiny rock lobster, the width of its tail is less than 60 mm when measured in accordance with subclauses (2) and (3):
+- (b) in the case of a male spiny rock lobster, the width of its tail is less than 54 mm when measured in accordance with subclauses (2) and (3):
+- (c) in the case of a packhorse rock lobster of either sex, the length of its tail is less than 216 mm when measured in accordance with subclauses (4) and (5).
 
 (2) The width of the tail of a spiny rock lobster shall, for the purposes of this regulation, be the distance measured in a straight line from the tip of one primary pleural spine on the second abdominal segment of the tail to the tip of the other primary pleural spine on that segment.
 
-(3) In the case of any dispute as to whether a spiny rock lobster is undersize or not, the width of the tail of the rock lobster shall be measured, and the matter thereby determined as follows:
+(3) In the case of any dispute as to whether a spiny rock lobster is undersize or not, the width of the tail of the rock lobster shall be measured, and the matter thereby determined, as follows:
 
-- (a) the width shall be measured by means of a tail-width measuring device supplied by the Director-General bearing a D.S.I.R. mark or a MAF mark, or a measuring device supplied by the chief executive bearing an MFish mark, and an identifying number and consisting of a handle with an attachment comprising 2 sets of rigid caliper-type arms. Each such set has one arm that bears a raised L-shape projection (hereinafter called the measuring bar) and a second arm that is marked with a line some 2 mm away from and parallel to the projected edge of the central column of the device, and either—
+- (a) the width shall be measured by means of a tail-width measuring device supplied by the Director-General bearing a DSIR mark or a MAF mark, or a measuring device supplied by the chief executive bearing an MFish mark, and an identifying number and consisting of a handle with an attachment comprising 2 sets of rigid caliper-type arms. Each such set has one arm that bears a raised L-shaped projection (hereinafter called the measuring bar) and a second arm that is marked with a line some 2 mm away from and parallel to the projected edge of the central column of the device, and either—
   - (i) the expressions “60” and “F”; or
   - (ii) the expressions “54” and “M”:
 - (b) the tail width of a female rock lobster shall be measured by means of the set of caliper-type arms that contains the arm marked with the expressions “60” and “F”. The tail width of a male rock lobster shall be measured by means of the set of caliper-type arms that contains the arm marked with the expressions “54” and “M”:
 - (c) the tail width shall be measured, using the relevant set of caliper-type arms, by—
   - (i) holding the rock lobster, or tail, with the ventral side uppermost; and
   - (ii) bringing the tip of one of the primary pleural spines on the second abdominal segment into contact with the inside face of the longer section of the measuring bar (Note: in this position the measuring bar being used will not normally be visible to the person measuring); and
-  - (iii) while the tip of the spine is so in contact, rotating the measuring device to determine whether or not there is any position in which the tip of the other primary pleural spine on the second abdominal segment will reach that part of the inside edge of the other relevant arm of the device that extends from the line referred to in paragraph (a) of this subclause to the unattached end of the arm (which part is hereinafter called the measuring edge):
+  - (iii) while the tip of the spine is so in contact, rotating the measuring device to determine whether or not there is any position in which the tip of the other primary pleural spine on the second abdominal segment will reach that part of the inside edge of the other relevant arm of the device that extends from the line referred to in paragraph (a) to the unattached end of the arm (which part is hereinafter called the measuring edge):
 - (d) no pressure shall be applied to the tail or to the measuring device except such pressure as is necessary to—
   - (i) bring the tip of one of the primary pleural spines on the second abdominal segment into contact with the inside face of the longer section of the measuring bar; and
   - (ii) rotate the measuring device to determine whether or not the tip of the other such spine will reach the measuring edge of the other arm:
@@ -796,23 +792,22 @@ No person shall take or possess any scallops taken between the 15th day of Febru
   - (i) cause the calcified bars on the ventral surface of the tail to just touch the measuring device; and
   - (ii) bring the pin of the device and the bar of the device into contact with the relevant points of measurement.
 
-(6) Any measurement of the tail width of a spiny rock lobster shall be deemed not to be in accordance with subclause (3) of this regulation if it is carried out by means of a tail-width measuring device that, since having been supplied by the Director-General, has been altered or added to or adapted in such a way as to decrease the distance between the relevant measuring bar and measuring edge.
+(6) Any measurement of the tail width of a spiny rock lobster shall be deemed not to be in accordance with subclause (3) if it is carried out by means of a tail-width measuring device that, since having been supplied by the Director-General, has been altered or added to or adapted in such a way as to decrease the distance between the relevant measuring bar and measuring edge.
 
 (7) The diagrams in [Schedule 1](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78080) of the Fisheries (Commercial Fishing) Regulations 2001 depict the tail-width measuring device and the parts of the body of a rock lobster referred to in this regulation (other than the exoskeleton), and also the physical features by which male and female spiny rock lobster may be distinguished.
 
-(8) In any proceedings for an offence against [regulation 25(1)(b)](#DLM113582) of these regulations, it is a defence if the defendant proves that—
-
-- (a) the rock lobster or rock lobster tail in question was taken before the 1st day of July 1992; and
-- (b) the defendant would not have been guilty of an offence relating to the tail length of the rock lobster or rock lobster tail under the provisions of these regulations as they were in force immediately before that date.
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25A: inserted, by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
-- Regulation 25A: amended, on 1 July 1992, by regulation 3(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
+- Regulation 25A: inserted, on 1 April 1990, by regulation 3 of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40).
 - Regulation 25A(1): amended, on 1 July 1992, by regulation 3(1) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
+- Regulation 25A(1)(a): amended, on 1 July 1992, by regulation 3(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
 - Regulation 25A(3)(a): amended, on 22 June 2000, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/77-fisheries-amateur-fishing-amendment-regulations-2000.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2000 (SR 2000/77).
+- Regulation 25A(3)(a)(i): amended, on 1 July 1992, by regulation 3(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
+- Regulation 25A(3)(b): amended, on 1 July 1992, by regulation 3(2) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
 - Regulation 25A(7): amended, on 1 October 2001, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
-- Regulation 25A(8)(a): amended, on 1 July 1992, by regulation 3(3) of the Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
+- Regulation 25A(8): revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
 
 </details>
 
@@ -820,7 +815,7 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 
 #### 25B Apertures to be incorporated in rock lobster pots
 
-(1) No person shall use or have on any vessel or vehicle any rock lobster pot, unless the pot has at least two rectangular apertures (other than the mouth) through which undersize rock lobsters are able to escape.
+(1) No person shall use or have on any vessel or vehicle any rock lobster pot, unless the pot has at least 2 rectangular apertures (other than the mouth) through which undersize rock lobsters are able to escape.
 
 (2) No escape aperture shall—
 
@@ -830,10 +825,10 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 (3) Every rock lobster pot that is required to contain escape apertures shall be so constructed that—
 
 - (a) escape apertures shall be contained in at least 2 opposite faces of the pot:
-- (b) where the escape apertures are placed vertically, the total inside length of the escape aperture or apertures contained in any face of the pot shall not be less than 80 percent of the total height of the face of the pot in which the aperture or apertures are contained:
-- (c) where placed other than vertically, the total inside length of the escape aperture or apertures contained in any face of the pot shall not be less than 80 percent of the total length of the face of the pot in which the aperture or apertures are contained.
+- (b) where the escape apertures are placed vertically, the total inside length of the escape aperture or apertures contained in any face of the pot shall not be less than 80% of the total height of the face of the pot in which the aperture or apertures are contained:
+- (c) where placed other than vertically, the total inside length of the escape aperture or apertures contained in any face of the pot shall not be less than 80% of the total length of the face of the pot in which the aperture or apertures are contained.
 
-(4) Notwithstanding anything in subclause (1) or subclause (3) of this regulation, no person shall use or have on any vessel or vehicle any round rock lobster pot, unless—
+(4) Notwithstanding anything in subclause (1) or subclause (3), no person shall use or have on any vessel or vehicle any round rock lobster pot, unless—
 
 - (a) the pot contains at least 3 rectangular apertures (other than the mouth) through which undersize rock lobsters are able to escape; and
 - (b) each aperture has inside dimensions of not less than 54 mm by 200 mm.
@@ -924,7 +919,7 @@ No person shall take or possess any black coral.
 - (a) notice in writing of the chief executive's intention to do so; and
 - (b) a reasonable opportunity to comply with the reporting obligations that have not been complied with.
 
-(7) The chief executive may revoke the registration of a person as an amateur-fishing charter vessel operator if the person is subject to a current prohibition order relating to fishing made by the Court.
+(7) The chief executive may revoke the registration of a person as an amateur-fishing charter vessel operator if the person is subject to a current prohibition order relating to fishing made by the court.
 
 <details><summary>Amendment history</summary>
 
@@ -966,21 +961,23 @@ No person shall take or possess any black coral.
 - (a) the fish, aquatic life, or seaweed is or are taken for the purposes of a traditional non-commercial fishing use (except a hui or tangi) approved by the chief executive; and
 - (b) the fish are taken in accordance with any conditions considered by the chief executive to be necessary for the overall conservation and management of the fishery.
 
-(2) The chief executive may, in writing, delegate to one or more of the following, namely,—
+(2) The chief executive may, in writing, delegate to 1 or more of the following, namely,—
 
 - (a) any Maori Committee constituted by or under the [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md#DLM341044); or
 - (b) any marae committee that is an incorporated society under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); or
 - (c) any kaitiaki of the tangata whenua,—
 
-the power to approve a traditional non-commercial fishing use (except a hui or tangi) under subclause (1)(a) of this regulation.
+the power to approve a traditional non-commercial fishing use (except a hui or tangi) under subclause (1)(a).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: substituted, on 23 December 1992, by [section 37(1)](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281816) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
 - Regulation 27 heading: amended, on 1 March 2006, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
-- Regulation 27: amended, on 1 October 2001, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 27(1)(a): amended, on 1 March 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+- Regulation 27(1)(a): amended, on 1 October 2001, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
+- Regulation 27(1)(b): amended, on 1 October 2001, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Regulation 27(2): amended, on 1 March 2006, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+- Regulation 27(2): amended, on 1 October 2001, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 
 </details>
 
@@ -1027,8 +1024,8 @@ the power to approve a traditional non-commercial fishing use (except a hui or t
 
 - (a) the person is not an authorised representative and purports to issue an authorisation as if he or she were an authorised representative; or
 - (b) the person is an authorised person and—
-- (i) issues an authorisation in breach of subclauses (3), (4), or (6); or
-- (ii) fails to comply with subclause (5).
+  - (i) issues an authorisation in breach of subclauses (3), (4), or (6); or
+  - (ii) fails to comply with subclause (5).
 
 <details><summary>Amendment history</summary>
 
@@ -1053,7 +1050,7 @@ the power to approve a traditional non-commercial fishing use (except a hui or t
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28(2): inserted, on 1 April 2007, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
+- Regulation 28(2): added, on 1 April 2007, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2007 (SR 2007/33).
 
 </details>
 
@@ -1075,7 +1072,7 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 6](#DLM113517), [6A(2)](#DLM113527), [7 to 15](#DLM113530), [15A](#DLM2117201), [15B(2)(a)](#DLM2117202), 15B(3)(a), [16](#DLM113545), [17(1), (2), (3), (4), or (5A)](#DLM113548), [18](#DLM113551), [19(2), (4), or (5)](#DLM113553), [19B(3)](#DLM2414009), [20](#DLM113573), [21](#DLM113575), [22(2)](#DLM113578), [23](#DLM113580), [24](#DLM113581), [25(1), (1B), (2), or (3)](#DLM113582), [25B](#DLM113598), [25BA](#DLM2414016), [25C](#DLM113802), [26](#DLM113805), [26A](#DLM3292407), [26B](#DLM3292408), or [27A(7)](#DLM113813).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [15B(2)(b)](#DLM2117202) 15B(3)(b), [17(5B)](#DLM113548), [19(3)](#DLM113553), [19B(4)](#DLM2414009), [22(3)](#DLM113578), [25(1C)](#DLM113582), , or [28](#DLM113815).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [15B(2)(b)](#DLM2117202), 15B(3)(b), [17(5B)](#DLM113548), [19(3)](#DLM113553), [19B(4)](#DLM2414009), [22(3)](#DLM113578), [25(1C)](#DLM113582),  or [28](#DLM113815).
 
 (3) In the case of any person charged with being unlawfully in possession of more than the maximum number of any species of finfish, shellfish, or aquatic life to which the person is entitled, it is a defence if that person satisfies the court that the number of finfish, shellfish, or aquatic life in excess of the maximum was not taken in breach of these regulations.
 
@@ -1093,15 +1090,12 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 - Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
-- Regulation 29(1): amended, on 11 July 2002, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161).
-- Regulation 29(1): amended, on 11 July 2002, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161).
-- Regulation 29(1): amended, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/286-fisheries-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2004 (SR 2004/286).
 - Regulation 29(1): amended, on 1 March 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+- Regulation 29(1): amended, on 11 July 2002, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161).
 - Regulation 29(2): amended, on 1 October 2009, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
 - Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 29(2): amended, on 31 March 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/19-fisheries-amateur-fishing-amendment-regulations-2003.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2003 (SR 2003/19).
-- Regulation 29(2): amended, on 1 October 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/286-fisheries-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2004 (SR 2004/286).
 - Regulation 29(5): added, on 1 October 2009, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/239).
 
 </details>
@@ -1122,6 +1116,12 @@ The following regulations and notice are hereby revoked:
 ## Schedule Form for authorisation to take fish, aquatic life, or seaweed
 
 [r 27A(3)](#DLM113813)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: added, on 1 March 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+
+</details>
 
 <a id="DLM113835"></a>
 
@@ -1164,20 +1164,21 @@ Size limit for each species:
 
 Fishing method for each species:
 
-Actual quantity taken to be notified to authorised representative:
-
-†Yes/No
+Actual quantity taken to be notified to authorised representative: †Yes/No
 
 ###### Note
 
-The above harvester(s) is/are authorised to take quantities of fish or aquatic life, or seaweed as approved in this authorisation, provided that they are only taken from the area and for the purpose specified. This authorisation is not transferable. It must be carried at all times and be shown to any fishery officer on request. This authorisation is only valid for a 48-hour period, beginning from the date and time specified.
+The above harvester(s) is/are authorised to take quantities of fish *or* aquatic life, *or* seaweed as approved in this authorisation, provided that they are only taken from the area and for the purpose specified. This authorisation is not transferable. It must be carried at all times and be shown to any fishery officer on request. This authorisation is only valid for a 48-hour period, beginning from the date and time specified.
 
 Authorised by \[*print name of authorised representative*\] on behalf of †marae committee/Maori Committee/runanga/Maori Trust Board.
 
-|  |  |
-| --- | --- |
-| Address: | Phone No: |
-| Signature: | Date signed: |
+Address:
+
+Phone No:
+
+Signature:
+
+Date signed:
 
 Authorisation valid from \[*date*\], \[*time*\].
 
@@ -1188,13 +1189,13 @@ Authorisation valid from \[*date*\], \[*time*\].
 
 <details><summary>Amendment history</summary>
 
-- Schedule: inserted, on 1 March 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
+- Schedule form: added, on 1 March 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341).
 
 </details>
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1202,18 +1203,87 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Amateur Fishing) Regulations 1986. The eprint incorporates all the amendments to the regulations as at 1 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Fisheries (Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/294-fisheries-amateur-fishing-amendment-regulations-2010.md) (SR 2010/294)
 
 [Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/239-fisheries-amateur-fishing-amendment-regulations-no-2-2009.md) (SR 2009/239)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) (SR 2009/93)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/33-fisheries-amateur-fishing-amendment-regulations-2007.md) (SR 2007/33)
+
+[Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) (SR 2005/341)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) (SR 2005/322)
+
+[Fisheries (Amateur Fishing) Amendment Regulations (No 3) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/376-fisheries-amateur-fishing-amendment-regulations-no-3-2003.md) (SR 2003/376)
+
+[Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/229-fisheries-amateur-fishing-amendment-regulations-no-2-2003.md) (SR 2003/229)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/19-fisheries-amateur-fishing-amendment-regulations-2003.md) (SR 2003/19)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) (SR 2002/161)
+
+[Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) (SR 2001/254)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/77-fisheries-amateur-fishing-amendment-regulations-2000.md) (SR 2000/77)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/302-fisheries-amateur-fishing-amendment-regulations-1998.md) (SR 1998/302)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 6 (SR 1994/178)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1993/284)
+
+Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): [section 37(1)](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281816)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1991/172)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217)
+
+Conservation Law Reform Act 1990 (1990 No 31): [section 39(1)(c)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752)
+
+Fisheries (Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1990/40)
