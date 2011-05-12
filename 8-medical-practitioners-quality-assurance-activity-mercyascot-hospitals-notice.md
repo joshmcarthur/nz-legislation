@@ -10,9 +10,9 @@ gazetted: "2003-02-13"
 
 # Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/8/en/2007-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/8/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2008
+**Version as at:** 12 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,7 +22,7 @@ This notice is administered in the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003: expired, on 10 February 2008, pursuant to section 69 of the Medical Practitioners Act 1995 (1995 No 95).
+- Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003: revoked, on 12 May 2011 (after expiring on 10 February 2008), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
 
 </details>
 
@@ -144,10 +144,14 @@ Date of notification in *Gazette*: 13 February 2003.
 
 ### 1 General
 
-This is an eprint of the Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003. It incorporates all the amendments to the Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003 as at 10 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003. The eprint incorporates all the amendments to the notice as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
