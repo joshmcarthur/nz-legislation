@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 12 May 2011
 
 Paul Reeves, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-These regulations are administered in the Ministry of Agriculture and Fisheries.
+These regulations are administered by the Ministry of Fisheries.
 
 Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -52,7 +52,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **blue moki** means a fish of the species *Latridopsis ciliaris*
 
-**cardinal fish** means a fish of the Genus *Epigonus*
+**cardinal fish** means a fish of the genus *Epigonus*
 
 **Challenger Fisheries Management Area** means all that area of New Zealand fisheries waters enclosed by a line that—
 
@@ -69,7 +69,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **cod-end** means that end part of a net which is normally closed during fishing and is capable of holding fish while in the water; and includes, in respect of a net—
 
-- (a) carried on a vessel not exceeding 10 m overall length, not less than the last 3m of net:
+- (a) carried on a vessel not exceeding 10 m overall length, not less than the last 3 m of net:
 - (b) carried on a vessel 10 m or more but less than 20 m overall length, not less than the last 5 m of net:
 - (c) carried on a vessel 20 m or more but less than 30 m overall length, not less than the last 10 m of net:
 - (d) carried on a vessel 30 m or more but less than 40 m overall length, not less than the last 15 m of net:
@@ -87,7 +87,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - (a) has a buoyancy system on the top edge; and
 - (b) is weighted on the bottom edge; and
-- (c) is operated, without the use of any horizontal net opening device, by surrounding any fish and being drawn over the bed of any waters, or through any waters, to one or more vessels
+- (c) is operated, without the use of any horizontal net opening device, by surrounding any fish and being drawn over the bed of any waters, or through any waters, to 1 or more vessels
 
 **Danish seining** means the use of a Danish seine net
 
@@ -107,7 +107,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **garfish** means the fish (also commonly known as piper) that has the scientific name *Hyporhamphus ihi*
 
-**ghost shark** means a fish of the species of the Genera *Hydrolagus* and *Chimara*
+**ghost shark** means a fish of the species of the genera *Hydrolagus* and *Chimara*
 
 **green-lipped mussel** means a shellfish of the species *Perna canaliculus*; but excludes green-lipped mussel spat
 
@@ -117,13 +117,13 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **hand-gathering** includes shore picking, diving, hand digging for shellfish, and hand cutting of seaweed, but does not include diving using underwater breathing apparatus
 
-**Hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
+**hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
 **horse mussel** means a shellfish of the species *Atrina zelandica*
 
 **kahawai** means a fish of the species *Arripis trutta*
 
-**kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephanus rodgersii*; and also includes the sea egg of the Genus *Pseudechinus*
+**kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephanus rodgersii*; and also includes the sea egg of the genus *Pseudechinus*
 
 **low headline height trawl net** means a trawl net that—
 
@@ -156,11 +156,11 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **paddle crab** means a crab of the species *Ovalipes catharus*
 
-**pair trawling** means using a trawl net that is towed or hauled through the water by more than one vessel
+**pair trawling** means using a trawl net that is towed or hauled through the water by more than 1 vessel
 
 **pilchard** means the fish *Sardinops neopilchardus*
 
-**prawn** means a crustacean of the Order *Decapoda* which are natant (able to swim)
+**prawn** means a crustacean of the order *Decapoda* which are natant (able to swim)
 
 **ribaldo** means a fish of the species *Mora moro*
 
@@ -170,25 +170,25 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **rock oyster** means a mollusc of the species *Saccostrea glomerata* (formerly known as *Crassostrea glomerata* or *Saxostrea glomerata*)
 
-**rubyfish** means a fish of the speices *Phagiogeneion rubiginosus*
+**rubyfish** means a fish of the species *Phagiogeneion rubiginosus*
 
 **scallop** means the mollusc *Pecten novaezelandiae*
 
 **school shark** means a fish of the species *Galeorhinus australis*
 
-**sea cucumber** means a holothurian of the Genus *Stichopus*
+**sea cucumber** means a holothurian of the genus *Stichopus*
 
-**sea perch** means a fish of the Genus *Helicolenus*
+**sea perch** means a fish of the genus *Helicolenus*
 
-**set net** includes a gill net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
+**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
 **surrounding net** includes a drag net, Danish seine net, drum seine net, purse seine net, lampara net, and all modes of fishing whereby fish are encircled
 
 **trawl net** means any net or part of a net (including any warp, rope, chain, material, or device used in conjunction with or attached to the net) that—
 
-- (a) has a buoyancy system *on* the top edge; and
+- (a) has a buoyancy system on the top edge; and
 - (b) is weighted on the bottom edge; and
-- (c) is operated by being drawn over the bed of any waters or through any waters by one or more vessels underway—
+- (c) is operated by being drawn over the bed of any waters or through any waters by 1 or more vessels underway—
 
 but does not include a Danish seine net
 
@@ -198,52 +198,46 @@ but does not include a Danish seine net
 
 **yellow-eyed mullet** means a fish of the species *Aldichetta forsteri*.
 
-(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) to the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
+(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2: amended, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2: substituted, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/162).
-- Regulation 2: substituted, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 2: substituted, on 26 September 1991, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/162).
 - Regulation 2(1) **Act**: substituted, on 1 October 2001, by [regulation 3(1)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **albacore tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **bigeye tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **black (seal) shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **blue mackerel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **blue moki**: inserted, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2(1) **blue moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2(1) **broadbill swordfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **bronze whaler shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **butterfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **butterfly tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **catseye**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **Challenger Fisheries Management Area**: inserted, on 30 November 1995, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234).
 - Regulation 2(1) **Challenger Fisheries Management Area**: substituted, on 1 October 2008, by [regulation 4(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563507) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 2(1) **cockle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **cockle**: inserted, on 1 October 2002, by [regulation 3](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156364) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
-- Regulation 2(1) **commercial fisher**: this definition replaced the definition of the term **commercial fisherman**, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **commercial fisherman** paragraph (b): amended, on 26 July 2001, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/159).
-- Regulation 2(1) **commercial fisherman**: paragraph (c) inserted, on 26 July 2001, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/159).
-- Regulation 2(1) **commercial fisherman**: replaced by the definition of the term **commercial fisher**, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **cockle**: substituted, on 1 October 2002, by [regulation 3](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156364) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 2(1) **commercial fisher**: inserted, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **conger eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **cooks turban**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **Cooks turban**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **deepwater crab**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **dog cockle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **dredge oyster**: substituted, on 1 October 1994, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/177).
+- Regulation 2(1) **dredge oyster**: substituted, on 1 October 1994, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/177).
 - Regulation 2(1) **durvillea**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **ecklonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **flying fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **galaxids adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **galaxids, adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **gracilaria**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **greeneye dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **green-lipped mussel spat**: revoked, on 21 October 2004, by [regulation 3](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290860) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
-- Regulation 2(1) **grey mullet**: inserted by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2(1) **hapuku/bass**: inserted by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2(1) **greeneye dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **grey mullet**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2(1) **hapuku/bass**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2(1) **king clam**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **lamprey**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **leatherjacket**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **lessonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **limpet**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **longfinned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **long-finned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **lookdown dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **low headline height trawl net**: inserted, on 1 October 2008, by [regulation 4(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563507) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -258,21 +252,21 @@ but does not include a Danish seine net
 - Regulation 2(1) **red snapper**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **school shark**: inserted by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2(1) **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2(1) **sea hare**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **sea horse**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **sea slug**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **sea tulip**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234).
-- Regulation 2(1) **seven-gill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **shortfinned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234).
+- Regulation 2(1) **sevengill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **short-finned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **shovelnose spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **silver dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **six-gill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **sixgill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **skate and ray**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **skipjack tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **skipjack tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **smelt adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **slender tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **smelt, adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **southern bluefin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **sowfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -298,7 +292,7 @@ but does not include a Danish seine net
 
 Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Challenger Fishery Management Area shall not be less than the appropriate size specified in the following table:
 
-| **Species of fish** | **Minimum set net**<br>**mesh size (mm)** |
+| **Species of fish** | **Minimum set net mesh size**<br>**(mm)** |
 | --- | --- |
 | Blue moki | 114 |
 | Bluenose | 160 |
@@ -309,7 +303,7 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2A: inserted by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2A: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2A: amended, on 1 October 2001, by[regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
@@ -317,39 +311,39 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 <a id="DLM108693"></a>
 
-#### 2B Set nets exceeding 1000 m, and box or teichi nets, prohibited in defined areas
+#### 2B Set nets exceeding 1 000 m, and box or teichi nets, prohibited in defined areas
 
 (1) No commercial fisher shall use a box or teichi net in the following waters:
 
-- (a) *Port Underwood:* The waters of Port Underwood lying inside a straight line drawn from Robertson Point (at 41°21.02′S and 174°07.26′E) to the southern tip of Robin Hood Bay (at 41° 21.90′S and 174° 04.60′E):
-- (b) *Queen Charlotte Sound:* The waters lying inside a straight line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside a line drawn from East Head (at 41°12.60′S and 174°19.40′E) to West Head at the entrance to Tory Channel (at 41°12.79′S and 174°18.92′E):
-- (c) *Pelorus Sound:* The waters lying inside a straight line drawn from Paparoa Head (at 40°54.63′S and 174°01.34′E) to Alligator Head (at 40° 58.20′S and 174° 09.40′E):
-- (d) *Admiralty Bay:* The waters of Admiralty Bay lying inside a straight line drawn from Collinet Point (at 40°55.42′S and 173°50.59′E) to Clay Point (at 40°53.33′S and 173°58.71′E):
-- (e) *Catherines Cove:* The waters of Catherines Cove lying inside a straight line drawn from the southwestern point of D'Urville Peninsula (at 40°52.65′S and 173°53.76′E) to Reef Point (at 40°52.52′S and 173°52.71′E):
-- (f) *Port Hardy:* The waters of Port Hardy lying inside a straight line drawn from Nile Head (at 40°43.70′S and 173°52.25′E) to Cape Stephens (at 40°41.57′S and 173°57.21′E):
-- (g) *Griville Harbour:* The waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two Bay Point at the northern entrance of the harbour (at 40°48.90′S and 173°47.65′E):
-- (h) *Manuwhakapakapa Harbour:* The waters of Manuwhakapakapa Harbour lying inside a straight line drawn from Sauvage Point (at 40°56.47′S and 173°46.32′E) to Okarewa Point (at 40°53.72′S and 173°46.30′E):
-- (i) *Croisilles Harbour:* The waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (as 41° 03.20′S and 173° 35.60′E) to the outermost point of Motuanauru Island (at 41° 02.50′S and 173° 38.40′E) to the outermost point of Otuhaereroa Island (at 41° 02.30′S and 173° 39.60′E) to Kokaho Point (at 41°02.18′S and 173°40.33′E):
-- (j) *Nelson Harbour/Waimea Estuary:* The waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the eastern tip of Rabbit Island (at 41° 17.10′S and 173° 11.70′E) to the southernmost tip of Boulder Bank (41° 15.80′S and 173° 15.50′E):
-- (k) *Wainui Bay:* The waters of Wainui Bay lying inside a straight line drawn from Abel Tasman Point (at 40° 48.10′S and 172° 55.30′E) to Taupo Point (at 40°47.36′S and 172°57.24′E):
-- (l) *Whanganui Inlet:* The waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′E to a point on the east headland at 40°34.46′S and 172°33.05′E.
+- (a) *Port Underwood*: the waters of Port Underwood lying inside a straight line drawn from Robertson Point (at 41°21.02′S and 174°07.26′E) to the southern tip of Robin Hood Bay (at 41°21.90′S and 174°04.60′E):
+- (b) *Queen Charlotte Sound*: the waters lying inside a straight line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside a line drawn from East Head (at 41°12.60′S and 174°19.40′E) to West Head at the entrance to Tory Channel (at 41°12.79′S and 174°18.92′E):
+- (c) *Pelorus Sound*: the waters lying inside a straight line drawn from Paparoa Head (at 40°54.63′S and 174°01.34′E) to Alligator Head (at 40°58.20′S and 174°09.40′E):
+- (d) *Admiralty Bay*: the waters of Admiralty Bay lying inside a straight line drawn from Collinet Point (at 40°55.42′S and 173°50.59′E) to Clay Point (at 40°53.33′S and 173°58.71′E):
+- (e) *Catherines Cove*: the waters of Catherines Cove lying inside a straight line drawn from the south-western point of D'Urville Peninsula (at 40°52.65′S and 173°53.76′E) to Reef Point (at 40°52.52′S and 173°52.71′E):
+- (f) *Port Hardy*: the waters of Port Hardy lying inside a straight line drawn from Nile Head (at 40°43.70′S and 173°52.25′E) to Cape Stephens (at 40°41.57′S and 173°57.21′E):
+- (g) *Greville Harbour*: the waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two Bay Point at the northern entrance of the harbour (at 40°48.90′S and 173°47.65′E):
+- (h) *Manuwhakapakapa Harbour*: the waters of Manuwhakapakapa Harbour lying inside a straight line drawn from Sauvage Point (at 40°56.47′S and 173°46.32′E) to Okarewa Point (at 40°53.72′S and 173°46.30′E):
+- (i) *Croisilles Harbour*: the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.20′S and 173°35.60′E) to the outermost point of Motuanauru Island (at 41°02.50′S and 173°38.40′E) to the outermost point of Otuhaereroa Island (at 41°02.30′S and 173°39.60′E) to Kokaho Point (at 41°02.18′S and 173°40.33′E):
+- (j) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the eastern tip of Rabbit Island (at 41°17.10′S and 173°11.70′E) to the southernmost tip of Boulder Bank (at 41°15.80′S and 173°15.50′E):
+- (k) *Wainui Bay*: the waters of Wainui Bay lying inside a straight line drawn from Abel Tasman Point (at 40°48.10′S and 172°55.30′E) to Taupo Point (at 40°47.36′S and 172°57.24′E):
+- (l) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′E to a point on the east headland at 40°34.46′S and 172°33.05′E.
 
 (1A) A commercial fisher must not use set nets of a total length exceeding 1 000 m in the waters referred to in subclause (1)(c) to (l).
 
-(2) No commercial fisher shall set any net within 60 metres of any other net within any waters defined in subclause (1) of this regulation.
+(2) No commercial fisher shall set any net within 60 metres of any other net within any waters defined in subclause (1).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2B: inserted, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2B: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2B: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2B(1): amended, on 1 October 2008, by [regulation 5(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2B(1)(a): amended, on 1 October 2008, by [regulation 5(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(b): amended, on 1 October 2008, by [regulation 5(3)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 2B(1)(b): amended, by regulation 2(1)(a) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1993/352).
+- Regulation 2B(1)(b): amended, on 30 October 1993, by regulation 2(a) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2B(1)(c): amended, on 1 October 2008, by [regulation 5(4)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 2B(1)(c): amended, by regulation 2(1)(b) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1993/352).
+- Regulation 2B(1)(c): amended, on 30 October 1993, by regulation 2(b) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2B(1)(d): substituted, on 1 April 1995, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1995/34).
 - Regulation 2B(1)(d): amended, on 1 October 2008, by [regulation 5(5)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(e): amended, on 1 October 2008, by [regulation 5(6)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -362,6 +356,7 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 - Regulation 2B(1)(k): amended, on 1 October 2008, by [regulation 5(12)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1)(l): amended, on 1 October 2008, by [regulation 5(13)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2B(1A): inserted, on 1 October 2008, by [regulation 5(14)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563513) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2B(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -380,9 +375,9 @@ Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-
 
 <details><summary>Amendment history</summary>
 
-- Regulations 2BA: inserted, on 1 October 1996, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
+- Regulation 2BA: inserted, on 24 October 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
 - Regulation 2BA: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2BA: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 2001/266).
+- Regulation 2BA: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -394,9 +389,9 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2BB: inserted, on 1 October 1996, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
-- Regulation 2BB: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2BB: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266)..
+- Regulation 2BB: inserted, on 24 October 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
+- Regulation 2BB: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2BB: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -440,7 +435,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - (c) then proceeds in a straight line to the Whanganui Inlet west headland (at 40°35.00′S and 172°32.00′E); and
 - (d) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Little Wanganui east head (at 41°23.46′S and 172°03.63′E); and
 - (e) then proceeds in a straight line to the Little Wanganui west head (at 41°23.46′S and 172°03.19′E); and
-- (f) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Mokihinui River (at 41°31.18′S and171°56.31′E); and
+- (f) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Mokihinui River (at 41°31.18′S and 171°56.31′E); and
 - (g) then proceeds in a straight line to the south bank of the Mokihinui River (at 41°31.43′S and 171°56.11′E); and
 - (h) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the east head of the Orowaiti Lagoon (at 41°44.42′S and 171°40.16′E); and
 - (i) then proceeds in a straight line to the west head of the Orowaiti Lagoon (at 41°44.42′S at 171°39.37′E); and
@@ -483,7 +478,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2C Finfishing prohibited in inner Queen Charlotte Sound
 
-(1) Except as provided in subclauses (2) and (3) of this regulation, no commercial fisher shall take finfish from the waters of inner Queen Charlotte Sound lying inside a straight line drawn from Dieffenbach Point (at 41°14.00'S and 174° 08.70'E) to West Head at the easternmost entrance to Ruakaka Bay (at 41°12.93′S and 174°08.63′E)).
+(1) Except as provided in subclauses (2) and (3), no commercial fisher shall take finfish from the waters of inner Queen Charlotte Sound lying inside a straight line drawn from Dieffenbach Point (at 41°14.00′S and 174°08.70′E) to West Head at the easternmost entrance to Ruakaka Bay (at 41°12.93′S and 174°08.63′E).
 
 (2) Any commercial fisher may take finfish from such waters only during the period commencing on 1 April in each year and ending on 30 September in that year and by using a set net having a mesh size not less than 25 mm and not more than 50 mm, if the entire bottom length of the net is in direct contact with the seabed.
 
@@ -493,12 +488,14 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2C: inserted, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2C: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2C: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2C(1): amended, on 1 October 2008, by [regulation 7(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563517) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2C(1): amended, on 1 October 2008, by [regulation 7(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563517) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2C(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2C(2): amended, on 1 October 2008, by [regulation 7(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563517) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2C(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2C(2A): inserted, on 20 November 2008, by [regulation 6](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689409) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2C(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -506,15 +503,16 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2D Finfishing prohibited in Croisilles Harbour
 
-(1) Except as provided in subclause (2) of this regulation, no commercial fisher shall take finfish from the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41° 03.20′S and 173° 35.60′E) to the outermost point of Motuanauru Island (at 41° 02.50′S and 173° 38.40′E), to the outermost point of Otuhaereroa Island (at 41° 02.30′S and 173° 39.60′E), to Kokaho Point (at 41°02.18′S and 173°40.33′E).
+(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters of Croisilles Harbour lying inside a straight line drawn from Cape Soucis (at 41°03.20′S and 173°35.60′E) to the outermost point of Motuanauru Island (at 41°02.50′S and 173°38.40′E), to the outermost point of Otuhaereroa Island (at 41°02.30′S and 173°39.60′E), to Kokaho Point (at 41°02.18′S and 173°40.33′E).
 
 (2) Any commercial fisher may take finfish from such waters by using a set net that is not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2D: inserted, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2D: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2D: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 2D(1): amended, on 1 October 2008, by [regulation 8](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563518) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 2D(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2D(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -522,44 +520,43 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 2E Certain fishing prohibited in Pelorus Sound
 
-(1) Except as provided in subclause (2) of this regulation, no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Cregoe Point (at 41° 03.20′S and 173° 49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E), to Sheep Point (at 41° 01.20′S and 173° 48.80′E)
+(1) Except as provided in subclause (2), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E), to Sheep Point (at 41°01.20′S and 173°48.80′E).
 
 (2) Any commercial fisher may take finfish from such waters by using—
 
 - (a) the method of longlining; or
-- (b) aset net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
+- (b) a set net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
-(3) Except as provided in subclause (4) of this regulation, but without limiting subclause (1) of this regulation, no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-aputa Point (at 41°04.70′S and 173°58.50′E).
+(3) Except as provided in subclause (4), but without limiting subclause (1), no commercial fisher shall take finfish from the waters lying inside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-aputa Point (at 41°04.70′S and 173°58.50′E).
 
-(4) Any commercial fisher may take finfish from the waters referred to in subclause (3) of this regulation by using a set net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
+(4) Any commercial fisher may take finfish from the waters referred to in subclause (3) by using a set net of not more than 9 meshes in height, if the entire bottom length of the net is in direct contact with the seabed.
 
-(5) Without limiting subclauses (1) and (3) of this regulation, no commercial fisher shall use or possess a set net in the waters of Keneperu Sound—
+(5) Without limiting subclauses (1) and (3), no commercial fisher shall use or possess a set net in the waters of Keneperu Sound—
 
-- (a) during the period commencing on the day on which this subclause comes into force and ending with the close of the 31st day of March 1997; or
-- (b) during any period, after the 31st day of March 1997, commencing on the 1st day of October in any year and ending with the close of the 31st day of March in the next year.
+- (a) during the period commencing on the day on which this subclause comes into force and ending with the close of 31 March 1997; or
+- (b) during any period, after 31 March 1997, commencing on 1 October in any year and ending with the close of 31 March in the next year.
 
-(6) For the purposes of subclause (5) of this regulation, the waters of Keneperu Sound are the waters lying inside a straight line running from Koutuwai Point (at 41°12.53′S and 173°52.38′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.30′S and 173°51.70′E).
+(6) For the purposes of subclause (5), the waters of Keneperu Sound are the waters lying inside a straight line running from Koutuwai Point (at 41°12.53′S and 173°52.38′E) to an unnamed point at the southern entrance to Kenepuru Sound (at 41°13.30′S and 173°51.70′E).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2E: inserted, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2E: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2E: amended, on 7 November 1996, by regulation 2(1)(a) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 2E heading: amended, on 30 October 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2E(1): amended, on 1 October 2008, by [regulation 9(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2E(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2E(1): amended, on 7 November 1996, by regulation 2(1)(b) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
-- Regulation 2E(1): amended, on 30 October 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1993/352).
+- Regulation 2E(1): amended, on 30 October 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 2E(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2E(3): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(3): amended, on 1 October 2008, by [regulation 9(2)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2E(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2E(3): inserted, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E(4): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(4): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2E(4): inserted, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E(5): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(5): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2E(5): inserted, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
+- Regulation 2E(6): added, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 - Regulation 2E(6): amended, on 20 November 2008, by [regulation 7](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689410) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2E(6): amended, on 1 October 2008, by [regulation 9(3)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563519) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 2E(6): inserted, on 7 November 1996, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313).
 
 </details>
 
@@ -569,54 +566,43 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 (1) No commercial fisher shall take any snapper using a drag net, and no commercial fisher shall possess or convey any snapper taken by the use of a drag net at any time in those waters inside lines drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and from East Head (at 41°12.60′S and 174°19.40′E), to West Head (at 41°12.79′S and 174°18.92′E).
 
-(2) Nothing in subclause (1) of this regulation shall apply to the taking of fish, or the possession of fish taken, using a drag net with a combined warp length not exceeding 200m if the drag net is used only for the purpose of taking fish for bait.
+(2) Nothing in subclause (1) shall apply to the taking of fish, or the possession of fish taken, using a drag net with a combined warp length not exceeding 200 m if the drag net is used only for the purpose of taking fish for bait.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1): amended, on 20 November 2008, by [regulation 8](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689411) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 3(1): amended, on 1 October 2008, by [regulation 10(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563520) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3(1): amended, on 1 October 2008, by [regulation 10(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563520) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 3(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 3(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 3(1): amended, on 30 October 1993, by regulation 4 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 
 </details>
 
 <a id="DLM108821"></a>
 
-#### 3A Prohibitions relating to outer Queen Charlotte Sound
+#### 3A Prohibitions relating to other parts of Queen Charlotte Sound
 
 (1) No commercial fisher shall use for fishing or be in possession of a drag net at any time in those waters inside a line drawn from Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E), and inside East Head (at 41°12.60′S and 174°19.40′E) to West Head (at 41°12.79′S and 174°18.92′E) at the entrance to Tory Channel, and seaward of a straight line drawn from Dieffenbach Point (at 41°14.00′S and 174°08.70′E) to West Head, at the easternmost entrance to Ruakaka Bay (at 41°12.93′S and 174°08.63′E), if—
 
-- (a) the length of the net, excluding any attached warps, rope, chain or material, exceeds 165m; or
-- (b) the total length of the net exceeds 200m; or
+- (a) the length of the net, excluding any attached warps, rope, chain or material, exceeds 165 m; or
+- (b) the total length of the net exceeds 200 m; or
 - (c) the net contains a bag or cod-end.
 
-(2) No commercial fisher shall at any time take any snapper using a drag net in the waters described in subclause (1) of this regulation, or be in possession of any snapper taken by the use of a drag net in those waters.
+(2) No commercial fisher shall at any time take any snapper using a drag net in the waters described in subclause (1), or be in possession of any snapper taken by the use of a drag net in those waters.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: inserted, on 14 September 1989, by rule 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/241).
-- Regulation 3A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 3A: substituted, on 30 September 1993, by regulation 4(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 3A heading: amended, on 30 October 1993, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 3A(1): amended, on 1 October 2008, by [regulation 11(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563521) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 3A(1): amended, on 30 October 1993, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/352).
-- Regulation 3A(1): substituted, on 30 September 1993, by rule 4 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 3A(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 3A(1): amended, on 30 October 1993, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
+- Regulation 3A(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
-
-<a id="DLM108826"></a>
-
-#### 4 Drag netting restricted in Pelorus Sound
-
-<details><summary>Amendment history</summary>
-
-- First regulation 4: revoked, on 30 September 1993, by regulation 4(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-
-</details>
-
-*\[Revoked\]*
 
 <a id="DLM1654704"></a>
 
@@ -651,18 +637,18 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Second regulation 4: inserted, on 1 October 2008, by [regulation 12](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563522) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Second regulation 4(1): amended, on 20 November 2008, by [regulation 9(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(c): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(d): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(i): substituted, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(j): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(k): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(l): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1)(m): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(1A): inserted, on 20 November 2008, by [regulation 9(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Second regulation 4(2): amended, on 1 June 2009, by [regulation 5(a)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
-- Second regulation 4(2): amended, on 1 June 2009, by [regulation 5(b)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
+- Regulation 4: substituted, on 1 October 2008, by [regulation 12](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563522) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 4(1): amended, on 20 November 2008, by [regulation 9(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(c): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(d): substituted, on 20 November 2008, by [regulation 9(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(i): substituted, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(j): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(k): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(l): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1)(m): revoked, on 20 November 2008, by [regulation 9(3)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(1A): inserted, on 20 November 2008, by [regulation 9(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689412) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 4(2): amended, on 1 June 2009, by [regulation 5(a)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
+- Regulation 4(2): amended, on 1 June 2009, by [regulation 5(b)](../2009/100-fisheries-challenger-area-commercial-fishing-amendment-regulations-2009.md#DLM1939308) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/100).
 
 </details>
 
@@ -670,14 +656,14 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 #### 5 Trawling prohibited at certain times in Golden Bay
 
-No commercial fisher shall use a trawl net at any time during the period commencing with the 1st day of November in any year and expiring with the 30th day of April in the following year in Golden Bay inside straight lines drawn from Pakawau Bridge (at 40°35.20′S and 172°41.10′E) to the southernmost point of the southernmost island of the Tata Islands (at 40°48.31′S and 172°54.65′E); then in a straight line to the boat ramp at Tata Beach (at 40°48.70′S and 172°54.80′E).
+No commercial fisher shall use a trawl net at any time during the period commencing with 1 November in any year and expiring with 30 April in the following year in Golden Bay inside straight lines drawn from Pakawau Bridge (at 40°35.20′S and 172°41.10′E) to the southernmost point of the southernmost island of the Tata Islands (at 40°48.31′S and 172°54.65′E); then in a straight line to the boat ramp at Tata Beach (at 40°48.70′S and 172°54.80′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 5: amended, on 1 October 2008, by [regulation 13(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563524) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 5: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 5: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -687,7 +673,6 @@ No commercial fisher shall use a trawl net at any time during the period commenc
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 6: revoked, on 11 July 2002, by [regulation 3](../2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md#DLM130907) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/159).
 
 </details>
@@ -700,13 +685,13 @@ No commercial fisher shall use a trawl net at any time during the period commenc
 
 No commercial fisher shall use a trawl net or surrounding net in the following waters:
 
-- (a) *Greville Harbour:* The waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two-Bay Point on the northern entrance to the harbour (at 40°48.90′S and 173°47.65′E):
-- (b) *Nelson Harbour/Waimea Estuary:* The waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the easternmost tip of Rabbit Island (at 41° 17.10′S and 173° 11.70′E) to the southernmost tip of Boulder Bank (at 41° 15.80′S and 173° 15.50′E):
-- (c) *Whanganui Inlet:* The waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′S, to a point on the headland at 40°34.46′S and 172°33.05′S.
+- (a) *Greville Harbour*: the waters of Greville Harbour lying inside a straight line drawn from Ragged Point (at 40°50.00′S and 173°47.10′E) to Two-Bay Point on the northern entrance to the harbour (at 40°48.90′S and 173°47.65′E):
+- (b) *Nelson Harbour/Waimea Estuary*: the waters of Nelson Harbour/Waimea Estuary lying inside a straight line drawn from a point at the outer west channel entrance at Mapua (at 41°15.04′S and 173°06.42′E) to the easternmost tip of Rabbit Island (at 41°17.10′S and 173°11.70′E) to the southernmost tip of Boulder Bank (at 41°15.80′S and 173°15.50′E):
+- (c) *Whanganui Inlet*: the waters of Whanganui Inlet lying inside a straight line drawn from a point on the west headland at 40°35.00′S and 172°32.00′S, to a point on the headland at 40°34.46′S and 172°33.05′S.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
+- Regulation 6A: inserted, on 30 September 1993, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
 - Regulation 6A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 6A(a): amended, on 1 October 2008, by [regulation 14(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 6A(a): amended, on 1 October 2008, by [regulation 14(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563525) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -720,9 +705,9 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 #### 7 Trawling prohibited in Queen Charlotte Sound and restricted in Pelorus Sound
 
-(1) Except as provided in subclause (2) of this regulation, no commercial fisher shall use a trawl net at any time in those waters lying inside straight lines drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and from the east head of Tory Channel (at 41°12.60′S and 174°19.40′E) to the west head of Tory Channel (at 41°12.79′S and 174°18.92′E).
+(1) Except as provided in subclause (2), no commercial fisher shall use a trawl net at any time in those waters lying inside straight lines drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E) to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and from the east head of Tory Channel (at 41°12.60′S and 174°19.40′E) to the west head of Tory Channel (at 41°12.79′S and 174°18.92′E).
 
-(2) Any commercial fisher may use a trawl net in those waters lying inside a straight line drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E); but outside straight lines drawn from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E) to Sheep Point (at 41°01.07′S and 173°48.84′E); and outside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-Aputa Point (at 41° 04.70′S and 173° 58.50′E), during the period commencing with the 1st day of April in any year and expiring with the 31st day of August in the same year, if—
+(2) Any commercial fisher may use a trawl net in those waters lying inside a straight line drawn from Paparoa Point (at 40°54.63′S and 174°01.34′E) to Cape Jackson (at 40°59.70′S and 174°18.80′E); but outside straight lines drawn from Cregoe Point (at 41°03.20′S and 173°49.90′E) to Camel Point (at 41°01.91′S and 173°48.60′E) to Sheep Point (at 41°01.07′S and 173°48.84′E); and outside a straight line drawn from Tawero Point (at 41°03.80′S and 173°57.00′E) to Opani-Aputa Point (at 41°04.70′S and 173°58.50′E), during the period commencing with 1 April in any year and expiring with 31 August in the same year, if—
 
 - (a) *\[Revoked\]*
 - (b) pair trawling is not carried out; and
@@ -733,7 +718,6 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 - Regulation 7(1): amended, on 20 November 2008, by [regulation 10](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689413) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 7(1): amended, on 1 October 2008, by [regulation 15(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 7(1): amended, on 1 October 2008, by [regulation 15(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(1): amended, on 1 October 2008, by [regulation 15(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 7(1): amended, on 30 October 1993, by regulation 6 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
@@ -743,7 +727,7 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 15(2)(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563526) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 7(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 7(2): amended, on 1 April 1995, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1995/34).
-- Regulation 7(2)(a): revoked, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/177).
+- Regulation 7(2)(a): revoked, on 1 October 1994, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/177).
 
 </details>
 
@@ -753,15 +737,16 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 No commercial fisher shall use any New Zealand fishing vessel over 46 m in overall length for trawling at any time—
 
-- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42° 10′S; then in an easterley direction to a point 42° 10′S and 174° 34′E; then proceeding in a generally north-easterley direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Challenger Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement.
-- (b) in those waters enclosed by a line commencing at a point 43° 45.5′S and 168° 37.35′E; then proceeding directly in a northerly direction to a point 43° 32.5′S and 168° 37.35′E; then proceeding in a north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to a point 41° 44.9′S and 170° 53.6′E; then proceeding directly in an easterly direction to a point 41° 44.9′S and 171° 10.9′E; then proceeding in a southerly direction along the outer limits of the territorial sea to the point of commencement.
-- (c) in those waters enclosed by a line commencing at a point 40° 19.4′S and 173° 00.5′E; then proceeding directly in a south-easterly direction to a point 40° 27.8′S and 174° 00′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
+- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42°10′S; then in an easterly direction to a point 42°10′S and 174°34′E; then proceeding in a generally north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Challenger Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement:
+- (b) in those waters enclosed by a line commencing at a point 43°45.5′S and 168°37.35′E; then proceeding directly in a northerly direction to a point 43°32.5′S and 168°37.35′E; then proceeding in a north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to a point 41°44.9′S and 170°53.6′E; then proceeding directly in an easterly direction to a point 41°44.9′S and 171°10.9′E; then proceeding in a southerly direction along the outer limits of the territorial sea to the point of commencement:
+- (c) in those waters enclosed by a line commencing at a point 40°19.4′S and 173°00.5′E; then proceeding directly in a south-easterly direction to a point 40°27.8′S and 174°00′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 October 1986, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/253).
+- Regulation 7A heading: substituted, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 7A: amended, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
+- Regulation 7A: amended, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
 
 </details>
 
@@ -769,7 +754,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 #### 8 Pair trawling restricted in Tasman Bay
 
-No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125mm within those waters of Tasman Bay lying inside a straight line drawn from the northwesternmost point of Pepin Island (at 41°08.50′S and 173°24.80′E) to the easternmost extremity of Jules Point (at 40°58.58′S and 173°04.11′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.43′S and 173°02.88′E), during the period commencing with the 1st day of October in any year and expiring with the last day of February in the following year.
+No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125 mm within those waters of Tasman Bay lying inside a straight line drawn from the north-westernmost point of Pepin Island (at 41°08.50′S and 173°24.80′E) to the easternmost extremity of Jules Point (at 40°58.58′S and 173°04.11′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.43′S and 173°02.88′E), during the period commencing with 1 October in any year and expiring with the last day of February in the following year.
 
 <details><summary>Amendment history</summary>
 
@@ -785,12 +770,12 @@ No commercial fisher shall use a pair trawl net with a cod-end mesh size of less
 
 #### 8A Trawling in Port Underwood by vessels longer than 20 m prohibited
 
-No commercial fisher shall at any time use any New Zealand fishing vessel over 20 m in overall length for trawling in the waters of Port Underwood bounded by a straight line drawn from Robertson Point (at 41° 21.15′S and 174° 07.40′E) to the southern tip of Robin Hood Bay (at 41° 21.90′S and 174° 04.60′E).
+No commercial fisher shall at any time use any New Zealand fishing vessel over 20 m in overall length for trawling in the waters of Port Underwood bounded by a straight line drawn from Robertson Point (at 41°21.15′S and 174°07.40′E) to the southern tip of Robin Hood Bay (at 41°21.90′S and 174°04.60′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 30 September 1993, by regulation 6 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 8A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 8A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -804,7 +789,7 @@ No commercial fisher shall take any fish from those waters of Queen Charlotte So
 
 - Regulation 9: amended, on 1 October 2008, by [regulation 17(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563528) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9: amended, on 1 October 2008, by [regulation 17(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563528) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 9: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 9: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -812,26 +797,27 @@ No commercial fisher shall take any fish from those waters of Queen Charlotte So
 
 #### 9A Taking of shellfish and kina prohibited in certain parts of Queen Charlotte Sound
 
-(1) No commercial fisher shall take any shellfish or be in possession of any shellfish taken from the waters of Onauku Bay, Queen Charlotte Sound, lying inside a line drawn from the mean high water mark of the point of Ngakuta Bay (at 41°08.50′S and 174°21.50′E) and running due East to the mean high water mark on the opposite shore (at 41°08.50′S and 174°22.40′E).
+(1) No commercial fisher shall take any shellfish or be in possession of any shellfish taken from the waters of Onauku Bay, Queen Charlotte Sound, lying inside a line drawn from the mean high-water mark of the point of Ngakuta Bay (at 41°08.50′S and 174°21.50′E) and running due east to the mean high-water mark on the opposite shore (at 41°08.50′S and 174°22.40′E).
 
 (2) No commercial fisher shall take any kina or be in possession of any kina taken from the waters lying inside a straight line drawn from the northern extremity of Opani-Aputa Point (at 41°04.70′S and 173°58.50′E) to the southern extremity of Whakamawahi Point (at 41°03.35′S and 173°58.34′E).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9A was inserted by regulation 5 Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 9A: inserted, on 1 November 1989, by regulation 5 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
 - Regulation 9A(1): amended, on 1 October 2008, by [regulation 18(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9A(1): amended, on 1 October 2008, by [regulation 18(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 9A(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 9A(2): amended, on 1 October 2008, by [regulation 18(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 9A(2): amended, on 1 October 2008, by [regulation 18(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563529) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 9A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 9A(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
 <a id="DLM108855"></a>
 
-#### 10 Fishing restrictions in Separation Point Fisheries Area
+#### 10 Fishing restrictions in Separation Point fisheries area
 
-No commercial fisher shall use a trawl net, Danish seine net, or dredge in those waters of Golden Bay and Tasman Bay enclosed by a line drawn from a point at 40°49.00′S and 173°01.00′E on a true compass bearing of 076° to a point at 40°47.70′S and 173°07.70′E; then on an arc at a radius of 6 nautical miles from Separation Point light (at 40°47.00′S and 172°59.90′E) to a point at 40°41′S and 172°59.5′E; then on a true compass bearing of 195° to a point at 40°47.40′S and 172°57.30′E; then along the line of the mean low-water mark to the point of commencement.
+No commercial fisher shall use a trawl net, Danish seine net, or dredge in those waters of Golden Bay and Tasman Bay enclosed by a line drawn from a point at 40°49.00′S and 173°01.00′E on a true compass bearing of 076° to a point at 40°47.70′S and 173°07.70′E; then on an arc at a radius of 6 nautical miles from Separation Point light (at 40°47.00′S and 172°59.90′E) to a point at 40°41.00′S and 172°59.50′E; then on a true compass bearing of 195° to a point at 40°47.40′S and 172°57.30′E; then along the line of the mean low-water mark to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -860,26 +846,29 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 #### 12 Conditions for taking oysters
 
-(1) The taking of oysters from within the prescribed area (as defined in subclause (2) of this regulation) shall be subject to the following conditions:
+(1) The taking of oysters from within the prescribed area (as defined in subclause (2)) shall be subject to the following conditions:
 
 - (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for oysters may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
 - (b) no commercial fisher shall dredge for oysters between sunset and sunrise:
 - (c) no commercial fisher shall use any dredge on which there is any tine:
 - (d) no commercial fisher shall take any oyster, or possess any oyster taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.40′S and 173°03.80′E) to Adolphe Point (at 40°57.65′S and 173°04.07′E) to Jules Point (at 40°58.58′S and 173°04.11′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.15′S and 173°03.46′E) to the south-eastern tip of Fishermens Island (at 40°59.62′S and 173°03.14′E) to Guilbert Point (at 40°59.33′S and 173°02.15′E).
 
-(2) In subclause (1) of this regulation, the term **prescribed area** means those waters bounded by straight lines commencing at Kahurangi Point (at 40°46.70′S and 172°13.20′E) on the west coast of the South Island and proceeding westerly along the 40° 46.7′ south parallel of latitude to its intersection with the 171° 50′ east meridian of longitude; then northerly along that meridian of longitude to its intersection with the 40° 15′ south parallel of latitude; then easterly along that parallel of latitude to its intersection with the 174° 30′ east meridian of longitude; then southerly along that meridian of longitude to its intersection with the 41° 43.8′ south parallel of latitude; then westerly along that parallel of latitude to Cape Campbell (at 41°43.80′S and 174°16.60′E) on the east coast of the South Island; then generally northwesterly along the mean high-water mark of the sea to the point of commencement.
+(2) In subclause (1), the term **prescribed area** means those waters bounded by straight lines commencing at Kahurangi Point (at 40°46.70′S and 172°13.20′E) on the west coast of the South Island and proceeding westerly along the 40°46.7′ south parallel of latitude to its intersection with the 171°50′ east meridian of longitude; then northerly along that meridian of longitude to its intersection with the 40°15′ south parallel of latitude; then easterly along that parallel of latitude to its intersection with the 174°30′ east meridian of longitude; then southerly along that meridian of longitude to its intersection with the 41°43.8′ south parallel of latitude; then westerly along that parallel of latitude to Cape Campbell (at 41°43.80′S and 174°16.60′E) on the east coast of the South Island; then generally north-westerly along the mean high-water mark of the sea to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12 (as substituted by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1991/128)) was substituted by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
-- Regulation 12(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12: substituted, on 18 August 1992, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 5](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83220) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12(1)(b): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12(1)(c): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(1)(d): amended, on 20 November 2008, by [regulation 11](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689414) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(1)(d): amended, on 1 October 2008, by [regulation 21(1)(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12(1)(d): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 21(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 21(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563532) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 
@@ -889,12 +878,12 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 #### 12A Conditions and restrictions relating to scallops
 
-(1) The taking of scallops from within the prescribed area (as defined in [regulation 12(2)](#DLM108860) of these regulations) shall be subject to the following conditions:
+(1) The taking of scallops from within the prescribed area (as defined in [regulation 12(2)](#DLM108860)) shall be subject to the following conditions:
 
 - (a) notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredge requirements, any commercial fisher lawfully dredging for scallops may use not more than 2 dredges, and the bar or bit of any dredge used shall not exceed 2.5 m in length:
 - (b) no commercial fisher shall dredge for scallops between sunset and sunrise:
 - (c) no commercial fisher shall dredge for scallops on any Friday or Saturday:
-- (d) no commercial fisher shall use any dredge on which there is any tine:
+- (d) no commercial fisher shall use any dredge on which there is any tine.
 
 (2) No commercial fisher shall take any scallop, or possess any scallop taken, from those waters on the landward side of straight lines drawn from Foul Point (at 40°54.40′S and 173°03.80′E) to Adolphe Point (at 40°57.65′S and 173°04.07′E) to Jules Point (at 40°58.58′S and 173°04.11′E) on Adele Island; then along the mean high-water mark to the south-eastern tip of Adele Island (at 40°59.15′S and 173°03.46′E) to the south-eastern tip of Fishermens Island (at 40°59.62′S and 173°03.14′E) to Guilbert Point (at 40°59.33′S and 173°02.15′E).
 
@@ -904,32 +893,39 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 - (b) those waters of Queen Charlotte Sound on the landward side of a straight line drawn from the eastern point of Okahu Bay (at 41°13.35′S and 174°06.71′E) to a point on the shore on the eastern side of the mouth of Kahikatea Bay (at 41°14.30′S and 174°06.80′E); or
 - (c) those waters of East Bay Queen Charlotte Sound on the landward side of a straight line drawn due east from the easternmost point of Ngakuta Bay (at 41°08.32′S and 174°21.52′E) to the high tide mark on the opposite shore; or
 - (d) those waters of Kenepuru Sound on the landward side of a line drawn from Schnapper Point (at 41°12.20′S and 173°56.90′E) in a north-easterly direction to a point on the opposite shore at the south-west extremity of St Omer Bay (at 41°11.40′S and 173°58.10′E); or
-- (e) those waters of Nydia Bay, Pelorus Sound, on the landward side of a line drawn from a point on the shore at the north side of the mouth of the bay (at 41° 08.8′S and 173° 50.3′E) to a point on the shore at the side of the mouth of the bay (at 41°08.66′S and 173°50.14′E) to a point on the shore at the side of the mouth of the bay (at 41°09.25′S and 173°50.77′E).
+- (e) those waters of Nydia Bay, Pelorus Sound, on the landward side of a line drawn from a point on the shore at the north side of the mouth of the bay (at 41°08.66′S and 173°50.14′E) to a point on the shore at the side of the mouth of the bay (at 41°09.25′S and 173°50.77′E).
 
-(4) No commercial fisher shall dredge for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41° 12.3′S and 173° 19.4′E) off the Boulder Bank at Port Nelson.
+(4) No commercial fisher shall dredge for scallops in those waters within 3 kilometres in any direction of the Nelson sewage discharge at sea (at 41°12.3′S and 173°19.4′E) off the Boulder Bank at Port Nelson.
 
 (5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12A (as inserted by regulation 2 Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 4 (SR 1988/185) and variously substituted): substituted, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12A: substituted, on 18 August 1992, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 6](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83221) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(b): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(c): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(1)(d): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(2): amended, on 1 October 2008, by [regulation 22(1)(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12A(3)(a): amended, on 1 October 2008, by [regulation 22(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(a): amended, on 1 October 2008, by [regulation 22(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(b): amended, on 1 October 2008, by [regulation 22(3)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(b): amended, on 1 October 2008, by [regulation 22(3)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(3)(c): amended, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(c): amended, on 1 October 2008, by [regulation 22(4)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(3)(d): added, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(d): amended, on 1 October 2008, by [regulation 22(5)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 12A(3)(d): amended, on 1 October 2008, by [regulation 22(5)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 12A(3)(e): added, on 20 November 1992, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 - Regulation 12A(3)(e): amended, on 1 October 2008, by [regulation 22(6)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563533) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 12A(3)(d): inserted, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
-- Regulation 12A(3)(e): inserted, by regulation 2(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
-- Regulation 12A(5): revoked, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1992/321).
-- Regulation 12A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 6](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83221) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 12A(1)(a): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(4): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12A(5): revoked, on 20 November 1992, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321).
 
 </details>
 
@@ -946,8 +942,8 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12B (as inserted by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1989/241)): substituted, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1992/227).
-- Regulation 12B(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 12B: substituted, on 18 August 1992, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227).
+- Regulation 12B(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12B(1): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 12B(2): amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
@@ -961,9 +957,9 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 (2) In this section,—
 
-- (a) **Tapu Bay** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 41°04.7'S and approximately 173°00.6'E; then proceeding in a generally northerly direction along the mean high-water mark to the southernmost point of Anawere Point at 41°03.1'S and 173°01.1'E; then proceeding in a southerly direction along the line of longitude 173°01.1'E to a point at 41°04.01'S; then proceeding in a straight line to the point of origin:
-- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42'S and approximately 172°40.86'E; then proceeding generally in an easterly direction along the line of latitude 40°38.42'S to a point at 172°41.04'E; then proceeding generally north to a point at 40°37.76'S and 172°41.04'0'E; then proceeding west to the mean high-water mark at 40°37.76'S and approximately 172°40.86'E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
-- (c) **Pakawau Beach** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°31.1'S and approximately 172°44.33'E (the mouth of Puponga Inlet, Golden Bay); then proceeding south along the boundary of the Farewell Spit Nature Reserve to a point at 40°32.55'S and 172°44.67'E; then proceeding generally in a south-westerly direction to a point at 40°35.27'S and 172°42.13'E; then proceeding generally in an easterly direction to a point at 40°35.67'S and 172°41.33'E (Pakawau Inlet, Golden Bay); then proceeding generally in a north-easterly direction along the mean high-water mark to the point of origin.
+- (a) **Tapu Bay** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 41°04.7′S and approximately 173°00.6′E; then proceeding in a generally northerly direction along the mean high-water mark to the southernmost point of Anawere Point at 41°03.1′S and 173°01.1′E; then proceeding in a southerly direction along the line of longitude 173°01.1′E to a point at 41°04.01′S; then proceeding in a straight line to the point of origin:
+- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42′S and approximately 172°40.86′E; then proceeding generally in an easterly direction along the line of latitude 40°38.42′S to a point at 172°41.04′E; then proceeding generally north to a point at 40°37.76′S and 172°41.04′0′E; then proceeding west to the mean high-water mark at 40°37.76′S and approximately 172°40.86′E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
+- (c) **Pakawau Beach** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°31.1′S and approximately 172°44.33′E (the mouth of Puponga Inlet, Golden Bay); then proceeding south along the boundary of the Farewell Spit Nature Reserve to a point at 40°32.55′S and 172°44.67′E; then proceeding generally in a south-westerly direction to a point at 40°35.27′S and 172°42.13′E; then proceeding generally in an easterly direction to a point at 40°35.67′S and 172°41.33′E (Pakawau Inlet, Golden Bay); then proceeding generally in a north-easterly direction along the mean high-water mark to the point of origin.
 
 (3) A commercial fisher must not take cockle, or possess cockle taken, from within 150 metres of the mean high-water mark of Outer (Goat) Island in Tapu Bay.
 
@@ -989,13 +985,10 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 <a id="DLM108879"></a>
 
-#### 13A
+#### 13A Oyster fishing restrictions
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13A: inserted, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1987/109).
-- Regulation 13A: substituted, on 30 November 1995, by regulation 3 of the (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234).
-- Regulation 13A: amended, on 30 May 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 20 (SR 1996/80).
 - Regulation 13A: revoked, on 1 October 1996, by regulation 4 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
 
 </details>
@@ -1027,11 +1020,13 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 <details><summary>Amendment history</summary>
 
 - Regulation 14(1): amended, on 1 October 2008, by [regulation 23(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563534) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 14(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14(1): amended, on 30 October 1993, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 - Regulation 14(2): amended, on 20 November 2008, by [regulation 12](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689415) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 14(2): amended, on 1 October 2008, by [regulation 23(2)(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563534) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 14(2): amended, on 1 October 2008, by [regulation 23(2)(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563534) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 14: amended, by regulation 7(1) and (2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
-- Regulation 14: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14(2): amended, on 30 October 1993, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352).
 
 </details>
 
@@ -1041,9 +1036,6 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14A: substituted by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/162).
-- Regulation 14A(5): amended, on 1 October 1998, by [section 306(2)](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430220) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
 - Regulation 14A: revoked, on 1 October 2001, by [regulation 7](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83222) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -1056,10 +1048,6 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14AA: inserted, on 26 September 1991, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/162).
-- Regulation 14AA(1) : amended, on 5 November 1998, by [regulation 3](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262399) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
-- Regulation 14AA(1): amended, on 30 September 1993, by regulation 7(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 14AA(1)(2): inserted, on 30 September 1993, by regulation 7(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281)
 - Regulation 14AA: revoked, on 1 October 2001, by [regulation 8](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83223) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -1072,9 +1060,6 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14B: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14B: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 14B: amended, on 1 October 2001, by [regulation 9](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83224) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14B: revoked, on 1 October 2002, by [regulation 5](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156374) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 
 </details>
@@ -1087,11 +1072,6 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14C: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14C heading: amended, on 1 April 2004, by [regulation 3(1)](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250253) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
-- Regulation 14C: amended, on 1 April 2004, by [regulation 3(2)](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250253) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
-- Regulation 14C: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 14C: amended, on 5 November 1998, by [regulation 4](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262801) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
 - Regulation 14C: revoked, on 21 October 2004, by [regulation 4](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290861) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
 
 </details>
@@ -1104,9 +1084,6 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14D: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14D: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 14D: amended, on 1 October 2001, by [regulation 9](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83224) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14D: revoked, on 1 April 2004, by [regulation 4](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250254) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
 
 </details>
@@ -1121,7 +1098,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14E: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 14E: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
 - Regulation 14E: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -1130,19 +1107,21 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 #### 14F Restriction on method of taking of octopus, or hagfish
 
-(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any octopus, or hagfish in the waters of quota management area 7.
+(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any, octopus, or hagfish in the waters of quota management area 7.
 
-(2) Nothing in subclause [(1)](#DLM109219) of this regulation shall apply to any commercial fisher who is lawfully fishing for any rock lobster in those waters.
+(2) Nothing in subclause (1) shall apply to any commercial fisher who is lawfully fishing for any rock lobster in those waters.
 
-(3) Nothing in subclause [(1)](#DLM109219) of this regulation shall apply to any commercial fisher who takes any octopus, or hagfish as an inevitable consequence of the lawful taking of other fish, aquatic life, or seaweed.
+(3) Nothing in subclause (1) shall apply to any commercial fisher who takes any, octopus, or hagfish as an inevitable consequence of the lawful taking of other fish, acquatic life, or seaweed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14F: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14F heading: amended, on 1 October 2002, by [regulation 6(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276)
-- Regulation 14F: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14F heading: amended, on 1 October 2002, by [regulation 6(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 14F(1): amended, on 1 October 2002, by [regulation 6(2)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 14F(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14F(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14F(3): amended, on 1 October 2002, by [regulation 6(2)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 14F(3): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -1152,10 +1131,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14G: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14G: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 14G: amended, on 1 October 2001, by [regulation 9](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83224) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 14G: revoked, on 1 October 2002, by [regulation 7](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156376)of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 14G: revoked, on 1 October 2002, by [regulation 7](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156376) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 
 </details>
 
@@ -1165,16 +1141,13 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 #### 14H Restrictions on use of nets and dredges
 
-(1) No commercial fisher shall use any trawl net, set net, or surrounding net to take any fish or aquatic life from the waters of quota management area 7, unless that method of netting is specifically authorised by a fishing permit held by that commercial fisher.
-
-(2) No commercial fisher shall use any dredge to take any fish or aquatic life from the waters of quota management area 7, unless that method is specifically authorised by a fishing permit held by that commercial fisher.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14H: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14H: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14H: revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM109232"></a>
 
@@ -1182,12 +1155,12 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 (1) No commercial fisher shall take any seaweed from the waters of quota management area 7 by any method other than hand-gathering.
 
-(2) Nothing in subclause [(1)](#DLM109232) of this regulation shall apply to the taking of seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
+(2) Nothing in subclause (1) shall apply to the taking of seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14I: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 14I(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 14I(1): amended, on 24 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
 
@@ -1201,9 +1174,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14J: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- The original regulation 14J: revoked, on 1 April 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1996/19).
-- A new regulation 14J: inserted, on 1 October 1996, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
+- Regulation 14J: substituted, on 1 October 1996, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
 - Regulation 14J(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14J(2): amended, on 1 October 2008, by [regulation 24(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563535) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 14J(2): amended, on 1 October 2008, by [regulation 24(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563535) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
@@ -1220,31 +1191,26 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15: amended by regulation 8 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
-- Regulation 15: substituted by regulation 4(1) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1990/218).
 - Regulation 15: substituted, on 1 October 2001, by [regulation 10](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83225) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 15(1): amended, on 16 December 2010, by [regulation 5](../2010/403-fisheries-challenger-area-commercial-fishing-amendment-regulations-2010.md#DLM3346608) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/403).
 - Regulation 15(1): amended, on 21 October 2004, by [regulation 5](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290862) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
 - Regulation 15(1): amended, on 1 October 2002, by [regulation 8(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156377) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 15(1): amended, on 11 July 2002, by [regulation 4](../2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md#DLM130908) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/159).
 - Regulation 15(2): amended, on 20 November 2008, by [regulation 13](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689416) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
-- Regulation 15(2): amended, on 1 October 2008, by [regulation 25(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563536) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 15(2): amended, on 1 October 2008, by [regulation 25(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563536) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 15(2): amended, on 1 April 2004, by [regulation 5](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250255) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
 - Regulation 15(2): amended, on 1 October 2002, by [regulation 8(2)(a)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156377) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 15(2): amended, on 1 October 2002, by [regulation 8(2)(b)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156377) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
-- Regulation 15(2): amended, on 1 April 2004, by [regulation 5](../2004/72-fisheries-challenger-area-commercial-fishing-amendment-regulations-2004.md#DLM250255) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72).
 
 </details>
 
 <a id="DLM109251"></a>
 
-#### 15A Levies in respect of Southern Scallop Fishery
+#### 15A Levies in respect of southern scallop fishery
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15A: inserted by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1992/321).
-- Regulation 15A(1): amended, on 17 September 1993, by regulation 8 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 15A: revoked, on 15 August 1996, by regulation 3(1) of the Fisheries (Expiry of Southern Scallop Levy Provisions) Order 1996 (SR 1996/196).
+- Regulation 15A: revoked, on 15 August 1996, by clause 3(1) of the Fisheries (Expiry of Southern Scallop Levy Provisions) Order 1996 (SR 1996/196).
 
 </details>
 
@@ -1256,7 +1222,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 The Fisheries (Nelson Commercial Fishing) Regulations 1985 (SR 1985/210) are hereby revoked.
 
-P G MILLEN,<br>Clerk of the Executive Council.
+P G Millen,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -1266,15 +1232,48 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The eprint incorporates all the amendments to the regulations as at 16 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2010](../2010/403-fisheries-challenger-area-commercial-fishing-amendment-regulations-2010.md#DLM3346600) (SR 2010/403)
 
@@ -1283,3 +1282,43 @@ This eprint has not been officialised. For more information about eprints and of
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689400) (SR 2008/405)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563500) (SR 2008/271)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/72)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/159)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266)
+
+Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 22 (SR 1996/313)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277)
+
+Fisheries (Expiry of Southern Scallop Levy Provisions) Order 1996 (SR 1996/196): clause 3(1)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1995/34)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/177)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/352)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1992/321)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/227)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/162)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1987/262)
+
+Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/253)
