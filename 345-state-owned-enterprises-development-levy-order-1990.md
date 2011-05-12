@@ -10,9 +10,9 @@ gazetted: "1990-12-13"
 
 # State-Owned Enterprises (Development Levy) Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/345/en/1990-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/345-state-owned-enterprises-development-levy-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/345/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 1990
+**Version as at:** 12 May 2011
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- State-Owned Enterprises (Development Levy) Order 1990: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 28(1)(e)](../../../act/public/1986/124-state-owned-enterprises-act-1986.md#DLM98409) of the State-Owned Enterprises Act 1986, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -56,7 +62,7 @@ Date of notification in *Gazette*: 13 December 1990.
 
 ### 1 General
 
-This is a reprint of the State-Owned Enterprises (Development Levy) Order 1990. The reprint incorporates all the amendments to the order as at 14 December 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State-Owned Enterprises (Development Levy) Order 1990. The reprint incorporates all the amendments to the order as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -96,3 +102,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
