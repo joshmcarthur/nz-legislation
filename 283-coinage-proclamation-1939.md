@@ -2,6 +2,7 @@
 title: "Coinage Proclamation 1939"
 work: "secondary-legislation/pco-drafted/1939/283"
 number: "SR 1939/283"
+made: "1939-12-22"
 gazetted: "1940-01-11"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1940-01-11"
 
 # Coinage Proclamation 1939
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1939/283/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1939/283-coinage-proclamation-1939.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1939/283/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Coinage Proclamation 1939: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 PURSUANT to section 8 of the Coinage Act, 1933, and for the purposes of determining first, the dimensions and general designs for the silver coins mentioned in the Schedule to the said Act, secondly, the design for a silver half-crown to be made and issued during the year 1940, and thirdly, the denominations, compositions, weights, dimensions, and designs of bronze coins to be made and issued under the said Act, and the amount of the remedy to be allowed in the making thereof, I, George Vere Arundell, Viscount Galway, Governor-General, do hereby proclaim as follows:—
 
@@ -122,3 +135,19 @@ GOD SAVE THE KING!
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 11th day of January, 1940.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Coinage Proclamation 1939. The eprint incorporates all the amendments to the proclamation as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
