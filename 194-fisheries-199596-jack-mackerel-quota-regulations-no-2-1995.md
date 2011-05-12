@@ -10,7 +10,9 @@ gazetted: "1995-09-21"
 
 # Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/194/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/194-fisheries-199596-jack-mackerel-quota-regulations-no-2-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/194/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -20,11 +22,15 @@ At Wellington this 18th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 These regulations are administered in the Ministry of Fisheries.
 
 <details><summary>Amendment history</summary>
 
-- Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995: spent, on 1 October 1996, by [regulation 3](#DLM205129).
+- Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995: revoked, on 12 May 2011 (after being spent on 1 October 1996), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
 
 </details>
 
@@ -143,3 +149,21 @@ Those regulations were intended to specify quotas that were the same as those fo
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 September 1995.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995. The eprint incorporates all the amendments to the regulations as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
+
+Fisheries (1995–96 Jack Mackerel Quota) Regulations (No 2) 1995 (SR 1995/195): [clause 3](#DLM205129)
