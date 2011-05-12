@@ -10,9 +10,9 @@ gazetted: "1997-04-10"
 
 # Estate and Gift Duties (Termination of Exemption) Order 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/58/en/1997-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/58-estate-and-gift-duties-termination-of-exemption-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/58/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 1997
+**Version as at:** 12 May 2011
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Estate and Gift Duties (Termination of Exemption) Order 1997: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 73(2)(k)](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM387126) of the Estate and Gift Duties Act 1968, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following order.
 
@@ -64,7 +70,7 @@ Date of notification in *Gazette*: 10 April 1997.
 
 ### 1 General
 
-This is a reprint of the Estate and Gift Duties (Termination of Exemption) Order 1997. The reprint incorporates all the amendments to the order as at 11 April 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Estate and Gift Duties (Termination of Exemption) Order 1997. The reprint incorporates all the amendments to the order as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -104,3 +110,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
