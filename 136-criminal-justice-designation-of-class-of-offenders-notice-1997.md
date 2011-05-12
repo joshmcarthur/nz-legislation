@@ -10,15 +10,21 @@ gazetted: "1997-07-17"
 
 # Criminal Justice (Designation of Class of Offenders) Notice 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/136/en/1997-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/136-criminal-justice-designation-of-class-of-offenders-notice-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/136/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 1997
+**Version as at:** 12 May 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Criminal Justice (Designation of Class of Offenders) Notice 1997: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 97(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, the Minister of Justice gives the following notice.
 
@@ -74,7 +80,7 @@ Date of notification in *Gazette*: 17 July 1997.
 
 ### 1 General
 
-This is a reprint of the Criminal Justice (Designation of Class of Offenders) Notice 1997. The reprint incorporates all the amendments to the notice as at 18 July 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Justice (Designation of Class of Offenders) Notice 1997. The reprint incorporates all the amendments to the notice as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -114,3 +120,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
