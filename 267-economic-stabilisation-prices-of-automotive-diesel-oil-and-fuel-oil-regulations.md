@@ -2,6 +2,7 @@
 title: "Economic Stabilisation (Prices of Automotive Diesel Oil and Fuel Oil) Regulations 1975"
 work: "secondary-legislation/pco-drafted/1975/267"
 number: "SR 1975/267"
+made: "1975-11-17"
 gazetted: "1975-11-20"
 ---
 
@@ -9,11 +10,33 @@ gazetted: "1975-11-20"
 
 # Economic Stabilisation (Prices of Automotive Diesel Oil and Fuel Oil) Regulations 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/267/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1975/267-economic-stabilisation-prices-of-automotive-diesel-oil-and-fuel-oil-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/267/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
+
+Denis Blundell, Governor-General
+
+**Order in Council**
+
+At the Government House at Wellington this 17th day of November 1975
+
+Present:<br>His Excellency the Governor-General in Council.
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Trade and Industry.
 
-PURSUANT to the Economic Stabilisation Act 1948, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Economic Stabilisation (Prices of Automotive Diesel Oil and Fuel Oil) Regulations 1975: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
+
+Pursuant to the Economic Stabilisation Act 1948, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM48286"></a>
 
@@ -29,7 +52,7 @@ PURSUANT to the Economic Stabilisation Act 1948, His Excellency the Governor-Gen
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Bulk consumer**, in relation to Part [1](#DLM48706) of the Schedule to these regulations, means a person who purchases automotive diesel oil in lots of 1,000 litres or more:.
+**Bulk consumer**, in relation to [Part 1](#DLM48706) of the Schedule to these regulations, means a person who purchases automotive diesel oil in lots of 1,000 litres or more:.
 
 <details><summary>Amendment history</summary>
 
@@ -45,7 +68,7 @@ PURSUANT to the Economic Stabilisation Act 1948, His Excellency the Governor-Gen
 
 </details>
 
-**Price** includes every valuable consideration whatsoever whether direct or indirect; and **indirect consideration** includes every valuable consideration whatsoever, which, in effect relates to the sale of any automotive diesel oil or fuel oil, although ostensibly relating to any other matter or thing.
+**price** includes every valuable consideration whatsoever whether direct or indirect; and **indirect consideration** includes every valuable consideration whatsoever, which, in effect relates to the sale of any automotive diesel oil or fuel oil, although ostensibly relating to any other matter or thing.
 
 (2) For the purposes of these regulations, the price of automotive diesel oil or fuel oil shall be deemed to have been increased if there has been any variation in the nature, quality, or quantity of such goods or in the terms of sale of such goods, being a variation that is disadvantageous to the purchaser of the goods, without a corresponding reduction in price.
 
@@ -67,11 +90,11 @@ Any powers and functions which the Minister may exercise under the Economic Stab
 
 #### 3 Control of prices
 
-(1) The maximum prices that may be charged for automotive diesel oil of a kind described in Part 1 and for fuel oil of any of the kinds described in Part [2](#DLM48709) of the Schedule hereto shall be the appropriate prices specified in relation to such diesel oil or fuel oil and mode of sale in that Schedule:
+(1) The maximum prices that may be charged for automotive diesel oil of a kind described in Part 1 and for fuel oil of any of the kinds described in [Part 2](#DLM48709) of the Schedule hereto shall be the appropriate prices specified in relation to such diesel oil or fuel oil and mode of sale in that Schedule:
 
 Provided that the maximum price that may be charged for automotive diesel oil imported into and sold in the Chatham Islands shall be the appropriate maximum price specified in the [Schedule](#DLM48705) hereto reduced by 0.33c per litre and increased by any county dues levied on such automotive diesel oil under the Chatham Islands County Council Empowering Act 1980.
 
-(2) Where in any particular locality, at the commencement of these regulations, an additional charge was customarily included in the price of fuel oil of any of the kinds specified in Part [2](#DLM48709) of the Schedule hereto by reason of the locality in which it was sold, the appropriate maximum price may be increased by such locality price differential normally being charged in relation to sales of that kind in that locality.
+(2) Where in any particular locality, at the commencement of these regulations, an additional charge was customarily included in the price of fuel oil of any of the kinds specified in [Part 2](#DLM48709) of the Schedule hereto by reason of the locality in which it was sold, the appropriate maximum price may be increased by such locality price differential normally being charged in relation to sales of that kind in that locality.
 
 (3) Where the sum payable on any sales of automotive diesel oil or fuel oil if computed under the [Schedule](#DLM48705) to these regulations would amount to a sum containing part of 1c, then the sum so payable may be increased above the maximum lawful price to the whole cent above that price if the part amounts to half a cent or more, but the maximum lawful price shall be reduced to the whole cent below if the part is less than half a cent.
 
@@ -85,7 +108,7 @@ Provided that the maximum price that may be charged for automotive diesel oil im
 
 #### 3A Goods and services tax taken into account
 
-It is hereby declared that the amount of goods and services tax has been taken into account in fixing the maximum prices set out in the [Schedule](#DLM48705) to these regulations, and no amount shall be added to those prices pursuant to section [78(3)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM85298) of the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+It is hereby declared that the amount of goods and services tax has been taken into account in fixing the maximum prices set out in the [Schedule](#DLM48705) to these regulations, and no amount shall be added to those prices pursuant to [section 78(3)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM85298) of the Goods and Services Tax Act 1985.
 
 <details><summary>Amendment history</summary>
 
@@ -99,8 +122,8 @@ It is hereby declared that the amount of goods and services tax has been taken i
 
 No person shall—
 
-- (a) Enter into any transaction, or make any contract or arrangement, purporting to do, whether presently or at some future time or upon the happening of any event or contingency, anything that contravenes or will contravene the provisions of these regulations; or
-- (b) Enter into any transaction, or make any contract or arrangement, whether orally or in writing, or do any thing, for the purpose of or having the effect of, in any way, whether directly or indirectly, defeating, evading, avoiding, or even preventing the operation of these regulations in any respect.
+- (a) enter into any transaction, or make any contract or arrangement, purporting to do, whether presently or at some future time or upon the happening of any event or contingency, anything that contravenes or will contravene the provisions of these regulations; or
+- (b) enter into any transaction, or make any contract or arrangement, whether orally or in writing, or do any thing, for the purpose of or having the effect of, in any way, whether directly or indirectly, defeating, evading, avoiding, or even preventing the operation of these regulations in any respect.
 
 <a id="DLM48703"></a>
 
@@ -114,28 +137,28 @@ In any proceedings for an offence against these regulations in respect of the sa
 
 Without limiting the provisions of section 18 of the Economic Stabilisation Act 1948, every person commits an offence who without lawful justification or excuse, acts in contravention of or fails to comply with any provision of or requirement under these regulations, and is liable accordingly on summary conviction to the penalties specified in subsection (3) of the said section 18, namely:
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $400 and (if the offence is a continuing one) to a further fine not exceeding $10 for every day during which the offence continues, or to both such imprisonment and such fines:
-- (b) In the case of a company or other corporation, to a fine not exceeding $1,000 and (if the offence is a continuing one) to a further fine not exceeding $40 for every day during which the offence continues.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $400 and (if the offence is a continuing one) to a further fine not exceeding $10 for every day during which the offence continues, or to both such imprisonment and such fines:
+- (b) in the case of a company or other corporation, to a fine not exceeding $1,000 and (if the offence is a continuing one) to a further fine not exceeding $40 for every day during which the offence continues.
 
 <a id="DLM48705"></a>
 
 ## Schedule
 
-Regs [2(1)](#DLM48287), [3](#DLM48298)
+[r 2(1)](#DLM48287), [3](#DLM48298)
 
 <a id="DLM48706"></a>
 
-### 1 Maximum prices for automotive diesel oil
+### Part 1 Maximum prices for automotive diesel oil
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| By Wholesaler to Retailer | (footnote: Prices for sales in drums are for delivery at vendor's premises. Delivery elsewhere in drums may be charged extra for actual costs of delivery.)Sales to Bulk Consumers | Delivered for Home Heating | Retail Ex Pump or Drum |
+| By Wholesaler to Retailer | Sales to Bulk Consumers (Prices for sales in drums are for delivery at vendor's premises. Delivery elsewhere in drums may be charged extra for actual costs of delivery.) | Delivered for Home Heating | Retail Ex Pump or Drum |
 | Per Litre | Per Litre | Per Litre | Per Litre |
 | 64.6c | 66.8c | 69c | 69c |
 
 <a id="DLM48709"></a>
 
-### 2 Maximum prices for fuel oil to users
+### Part 2 Maximum prices for fuel oil to users
 
 <details><summary>Amendment history</summary>
 
@@ -148,9 +171,7 @@ Regs [2(1)](#DLM48287), [3](#DLM48298)
 | Light Fuel Oil (220 seconds) | 39.9c per litre |
 | Heavy Fuel Oil (1000 seconds) | 38.2c per litre |
 
-P G MILLEN,
-
-Clerk of the Executive Council.
+P G Millen,<br>Clerk of the Executive Council.
 
 <a id="DLM48713"></a>
 
@@ -163,3 +184,19 @@ These regulations fix the maximum prices that may be charged for automotive dies
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 20 November 1975.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Economic Stabilisation (Prices of Automotive Diesel Oil and Fuel Oil) Regulations 1975. The eprint incorporates all the amendments to the regulations as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
