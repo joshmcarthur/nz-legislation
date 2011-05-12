@@ -10,13 +10,19 @@ gazetted: "1996-09-24"
 
 # Electoral (Validation of Nominations) Order 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/263/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/263-electoral-validation-of-nominations-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/263/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Electoral (Validation of Nominations) Order 1996: spent, on 13 December 1996, pursuant to [section 231(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM310430) of the Electoral Act 1993 (1993 No 87).
+- Electoral (Validation of Nominations) Order 1996: revoked, on 12 May 2011 (after being spent on 13 December 1996), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
 
 </details>
 
@@ -78,3 +84,21 @@ This order, which comes into force on 24 September 1996, validates any nominatio
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in Gazette: 24 September 1996.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electoral (Validation of Nominations) Order 1996. The eprint incorporates all the amendments to the order as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
+
+Electoral Act 1993 (1993 No 87): [section 231(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM310430)
