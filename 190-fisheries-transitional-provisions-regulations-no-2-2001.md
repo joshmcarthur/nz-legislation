@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Transitional Provisions) Regulations (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/190/en/2002-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/190-fisheries-transitional-provisions-regulations-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/190/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2002
+**Version as at:** 12 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -30,7 +30,7 @@ These regulations are administered by the Ministry of Fisheries.
 
 <details><summary>Amendment history</summary>
 
-- Fisheries (Transitional Provisions) Regulations (No 2) 2001: expired, on 2 October 2002, by [regulation 4(1)](#DLM64880).
+- Fisheries (Transitional Provisions) Regulations (No 2) 2001: revoked, on 12 May 2011 (after expiring on 2 October 2002), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
 
 </details>
 
@@ -194,13 +194,17 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Transitional Provisions) Regulations (No 2) 2001. It incorporates all the amendments to the regulations as at 2 October 2002. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 July 2002. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+This is an eprint of the Fisheries (Transitional Provisions) Regulations (No 2) 2001. The eprint incorporates all the amendments to the regulations as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
 
 Fisheries (Transitional Provisions) Regulations (No 2) 2001 Amendment Regulations 2002 (SR 2002/166)
 
