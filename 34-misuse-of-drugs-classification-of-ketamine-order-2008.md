@@ -10,9 +10,9 @@ gazetted: "2008-02-28"
 
 # Misuse of Drugs (Classification of Ketamine) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/34/en/2009-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/34/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2009
+**Version as at:** 12 May 2011
 
 Anand Satyanand, Governor-General
 
@@ -26,11 +26,11 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order was administered by the Ministry of Health.
+This order is administered by the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Misuse of Drugs (Classification of Ketamine) Order 2008: lapsed, on 25 February 2009, pursuant to [section 4A(4)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436201) of the Misuse of Drugs Act 1975 (1975 No 116).
+- Misuse of Drugs (Classification of Ketamine) Order 2008: revoked, on 12 May 2011 (after lapsing on 25 February 2009), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
 
 </details>
 
@@ -66,15 +66,13 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 28 February 2008.
 
-This order is administered by the Ministry of Health.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs (Classification of Ketamine) Order 2008. The reprint incorporates all the amendments to the order as at 25 February 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs (Classification of Ketamine) Order 2008. The reprint incorporates all the amendments to the order as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -84,7 +82,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -112,5 +110,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
 
 Misuse of Drugs Act 1975 (1975 No 116): [section 4A(4)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436201)
