@@ -10,9 +10,9 @@ gazetted: "1996-10-10"
 
 # Airport Authorities (Wigram Aerodrome Limited) Order 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/314/en/1996-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/314-airport-authorities-wigram-aerodrome-limited-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/314/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 1996
+**Version as at:** 12 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Airport Authorities (Wigram Aerodrome Limited) Order 1996: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 3(3)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, by this order, which shall come into force on 8 November 1996, consents to the exercise by Wigram Aerodrome Limited of the powers conferred on local authorities by section 3 of that Act.
 
@@ -48,7 +54,7 @@ Date of notification in *Gazette*: 10 October 1996.
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Wigram Aerodrome Limited) Order 1996. The reprint incorporates all the amendments to the order as at 11 October 1996, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Airport Authorities (Wigram Aerodrome Limited) Order 1996. The reprint incorporates all the amendments to the order as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -60,7 +66,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -88,3 +94,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
