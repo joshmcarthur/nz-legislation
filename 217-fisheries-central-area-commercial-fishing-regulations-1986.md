@@ -3,24 +3,34 @@ title: "Fisheries (Central Area Commercial Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/217"
 number: "SR 1986/217"
 made: "1986-09-02"
-gazetted: "1970-03-25"
+gazetted: "1986-09-04"
 ---
 
 <a id="DLM106538"></a>
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2009
+**Version as at:** 12 May 2011
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Paul Reeves, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Fisheries.
+At Wellington this 2nd day of September 1986
 
-PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>The Right Hon G W R Palmer presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Fisheries.
+
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM106542"></a>
 
@@ -38,795 +48,215 @@ PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **Act** means the [Fisheries Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
-<details><summary>Amendment history</summary>
+**albacore tuna** means a fish of the species *Thunnus alalunga*
 
-- Act: this definition was substituted, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**anchovy** means the fish *Engraulis australis*
 
-</details>
+**blue moki** means a fish of the species *Latridopsis ciliaris*
 
-**Albacore tuna** means a fish of the species *Thunnus alalunga*
+**blue mussel** means a shellfish of the species *Mytilus edulis aoteanus*
 
-**Anchovy** means the fish *Engraulis australis*
+**cardinal fish** means a fish of the genus *Epigonus*
 
-**Bigeye tuna**
-
-<details><summary>Amendment history</summary>
-
-- Bigeye tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Black (seal) shark**
-
-<details><summary>Amendment history</summary>
-
-- Black (seal) shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Blue mackerel**
-
-<details><summary>Amendment history</summary>
-
-- Blue mackerel: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Blue moki** means a fish of the species *Latridopsis ciliaris*
-
-<details><summary>Amendment history</summary>
-
-- Blue moki: this definition was inserted by regulation 2(2) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-
-</details>
-
-**Blue mussel** means a shellfish of the species *Mytilus edulis aoteanus*
-
-**Blue shark**
-
-<details><summary>Amendment history</summary>
-
-- Blue shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Broad squid**
-
-<details><summary>Amendment history</summary>
-
-- Broad squid: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Broadbill swordfish**
-
-<details><summary>Amendment history</summary>
-
-- Broadbill swordfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Bronze whaler shark**
-
-<details><summary>Amendment history</summary>
-
-- Bronze whaler shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Butterfish**
-
-<details><summary>Amendment history</summary>
-
-- Butterfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Butterfly tuna**
-
-<details><summary>Amendment history</summary>
-
-- Butterfly tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Cardinal fish** means a fish of the Genus *Epigonus*
-
-**Catseye**
-
-<details><summary>Amendment history</summary>
-
-- Catseye: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Cockle**
-
-<details><summary>Amendment history</summary>
-
-- Cockle: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Commercial fisher** means
+**commercial fisher** means—
 
 - (a) any person who takes any fish, aquatic life, or seaweed for the purposes of sale:
 - (b) any person who is engaged in any capacity on a New Zealand fishing vessel:
-- (c) any person who has a fishing permit issued under section [91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) entitling the person to take any species or class of fish, aquatic life, or seaweed.
+- (c) any person who has a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 entitling the person to take any species or class of fish, aquatic life, or seaweed
 
-<details><summary>Amendment history</summary>
+**container** includes any barrel, box, bag, carton, can, crate, drum, tank, wrapper, or other package, receptacle, or covering
 
-- Commercial fisher: this definition was substituted for the definition of Commercial fisherman, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Commercial fisherman: paragraph (b) of this definition was amended, as from 26 July 2001, by regulation [3](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58740) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/156) by inserting the expression “; and”.
-- Commercial fisherman: paragraph (c) of this definition was inserted, as from 26 July 2001, by regulation [3](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58740) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/156).
-
-</details>
-
-**Container** includes any barrel, box, bag carton, can, crate, drum, tank, wrapper , or other package receptacle, or covering
-
-<details><summary>Amendment history</summary>
-
-- Container: this definition was inserted, as from 1 April 1996, by regulation 2 (1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-
-</details>
-
-**Cooks turban**
-
-<details><summary>Amendment history</summary>
-
-- Cooks turban: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Crab** means the paddle or swimming crab that has the scientific name *Ovalipes catharus*
+**crab** means the paddle or swimming crab that has the scientific name *Ovalipes catharus*
 
 **Danish seine net** means any net or part of a net (including any warp, rope, chain, material, or device used in conjunction with or attached to the net) that—
 
-- (a) Has a buoyancy system on the top edge; and
-- (b) Is weighted on the bottom edge; and
-- (c) Is operated, without the use of any horizontal net opening device, by surrounding any fish and being drawn over the bed of any waters, or through any waters, to one or more vessels:
+- (a) has a buoyancy system on the top edge; and
+- (b) is weighted on the bottom edge; and
+- (c) is operated, without the use of any horizontal net opening device, by surrounding any fish and being drawn over the bed of any waters, or through any waters, to 1 or more vessels
 
 **Danish seining** means the use of a Danish seine net
 
-**Day** means a period of 24 hours computed from midnight to midnight
+**day** means a period of 24 hours computed from midnight to midnight
 
-**Dog cockle**
+**eel** means the short-finned eel (*Anguilla australis*) and the long-finned eel (*Anguilla dieffenbachii*)
 
-<details><summary>Amendment history</summary>
+**finfish** includes the classes *Osteichthyes* (boney fishes), *Chondrichthyes* (cartilaginous fishes), and *Agnatha* (jawless fishes)
 
-- Dog cockle: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**garfish** means the fish (also commonly known as piper) that has the scientific name *Hyporhamphus ihi*
 
-</details>
+**green-lipped mussel** means a shellfish of the species *Perna canaliculus*; but excludes green-lipped mussel spat
 
-**Dredge oyster**
+**grey mullet** means a fish of the species *Mugil cephalus*
 
-<details><summary>Amendment history</summary>
+**hagfish** means the common hagfish, or the blind eel that has the scientific name *Eptatretus cirrhatus*
 
-- Dredge Oyster: this definition was substituted, as from 1 October 1994, by regulation 2 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1994/184).
-- Dredge oyster: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**hand-gathering** includes shore picking, diving, hand digging for shellfish, and hand cutting of seaweed, but does not include diving using underwater breathing apparatus
 
-</details>
+**hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
-**Durvillea**
+**horse mussel** means a shellfish of the species *Atrina zelandica*
 
-<details><summary>Amendment history</summary>
+**jack mackerel** means the fish that has the scientific name *Trachurus* spp.
 
-- Durvillea: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**kahawai** means a fish of the species *Arripis trutta*
 
-</details>
+**kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephanus rodgersii*
 
-**Ecklonia**
+**licensed fish receiver** means the person who is the holder of a fish receiver's licence or certificate of recognition pursuant to the Fisheries (Licensed Fish Receivers) Regulations 1986 (SR 1986/190)
 
-<details><summary>Amendment history</summary>
+**long-finned eel** means a fish of the species *Anguilla dieffenbachi*
 
-- Ecklonia: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**mussel** means the green-lipped mussel (*Perna canaliculus*), the blue mussel (*Mytilus edulis aoteanus*), and the horse mussel (*Atrina zelandica*)
 
-</details>
+**net** includes any net or part of a net used or capable of being used to take fish; but does not include a whitebait net
 
-**Eel** means the shortfinned eel (*Anguilla australis*) and the longfinned eel (*Anguilla dieffenbachii*)
+**octopus** means the shellfish *Octopus maorum*
 
-**Finfish** includes the classes *Osteichthyes* (boney fishes), *Chondrichthyes* (cartilaginous fishes), and *Agnatha* (jawless fishes)
+**overall length** means the length of a vessel measured by a straight middle line from the extreme forward end to the extreme aft end of the hull of the vessel
 
-**Flying fish**
+**paddle crab** means a crab of the species *Ovalipes catharus*
 
-<details><summary>Amendment history</summary>
+**pair trawling** means using a trawl net that is towed or hauled through the water by more than 1 vessel
 
-- Flying fish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**paua** includes ordinary paua (*Haliotis iris*) and yellow foot paua (*Haliotis australis*); but does not include virgin paua (*Haliotis virginea*)
 
-</details>
+**pilchard** means the fish *Sardinops neopilchardus*
 
-**Galaxids, adult**
+**quota management area 3** means the quota management area CRA3—Gisborne as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996
 
-<details><summary>Amendment history</summary>
+**ribaldo** means a fish of the species *Mora moro*
 
-- Galaxids, adult: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
 
-</details>
+**rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
 
-**Garfish** means the fish (also commonly known as piper) that has the scientific name *Hyporhamphus ihi*
+**rubyfish** means a fish of the species *Phagiogeneion rubiginosus*
 
-**Gisborne Concession Area**
+**school shark** means a fish of the species *Galeorhinus australis*
 
-<details><summary>Amendment history</summary>
+**sea cucumber** means a holothurian of the genus *Stichopus*
 
-- Gisborne Concession Area: this definition was inserted by Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Gisborne Concession Area: this definition was revoked, as from 31 March 2003, by regulation [3(1)](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183405) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+**sea perch** means a fish of the genus *Helicolenus*
 
-</details>
+**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
-**Gisborne concession pack**
+**short-finned eel** means a fish of the species *Anguilla australis*
 
-<details><summary>Amendment history</summary>
+**snapper** means the fish that has the scientific name *Chrysophrys auratus*
 
-- Gisborne concession pack: this definition was inserted by Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Gisborne concession pack: this definition was revoked, as from 1 April 1996, by regulation 2(2)Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+**spiny rock lobster** means the fish of the species *Jasus edwardsii* (commonly known as the spiny or red rock lobster); and includes any part thereof
 
-</details>
+**sprat** means a fish of the genus *Sprattus*
 
-**Gracilaria**
+**surrounding net** includes a drag net, Danish seine net, drum seine net, purse seine net, lampara net, and all modes of fishing whereby fish are encircled
 
-<details><summary>Amendment history</summary>
+**trawl net** means any net or part of a net (including any warp, rope, chain, material, or device used in conjunction with or attached to the net) that—
 
-- Gracilaria: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Green-lipped mussel** means a shellfish of the species *Perna canaliculus*; but excludes green-lipped mussel spat
-
-**Green-lipped mussel spat**
-
-<details><summary>Amendment history</summary>
-
-- Green-lipped mussel spat: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Greeneye dogfish**
-
-<details><summary>Amendment history</summary>
-
-- Greeneye dogfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Grey mullet** means a fish of the species *Mugil cephalus*
-
-<details><summary>Amendment history</summary>
-
-- Grey mullet: this definition was inserted by regulation 2(2) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-
-</details>
-
-**Hagfish** means the common hagfish, or the blind eel that has the scientific name *Eptatretus cirrhatus*
-
-**Hand-gathering** includes shore picking, diving, hand digging for shellfish, and hand cutting of seaweed, but does not include diving using underwater breathing apparatus
-
-**Hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
-
-<details><summary>Amendment history</summary>
-
-- Hapuku/bass: this definition was inserted by regulation 2(2) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-
-</details>
-
-**Horse mussel** means a shellfish of the species *Atrina zelandica*
-
-**Jack mackerel** means the fish that has the scientific name *Trachurus spp*
-
-**Kahawai** means a fish of the species *Arripis trutta*
-
-**Kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephanus rodgersii*
-
-**King clam**
-
-<details><summary>Amendment history</summary>
-
-- King clam: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Lamprey**
-
-<details><summary>Amendment history</summary>
-
-- Lamprey: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Leatherjacket**
-
-<details><summary>Amendment history</summary>
-
-- Leatherjacket: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Lessonia**
-
-<details><summary>Amendment history</summary>
-
-- Lessonia: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Licensed concession fish packing house**
-
-<details><summary>Amendment history</summary>
-
-- Licensed concession fish packing house: this definition was inserted by Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Licensed concession fish packing house: this definition was revoked, as from 1 April 1996, by regulation 2(2)Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-
-</details>
-
-**Licensed fish receiver** means the person who is the holder of a fish receiver's license or certificate of recognition pursuant to the Fisheries (Licensed Fish Receivers) Regulations 1986 (footnote: SR 1986/190:)
-
-<details><summary>Amendment history</summary>
-
-- Licensed fish receiver: this definition was inserted, as from 1 April 1996, by regulation 2(3) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-
-</details>
-
-**Limpet**
-
-<details><summary>Amendment history</summary>
-
-- Limpet: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Longfinned eel** means a fish of the species *Anguilla dieffenbachi*
-
-**Lookdown dory**
-
-<details><summary>Amendment history</summary>
-
-- Lookdown dory: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Macrocystis**
-
-<details><summary>Amendment history</summary>
-
-- Macrocystis: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Marblefish**
-
-<details><summary>Amendment history</summary>
-
-- Marblefish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Mud snail**
-
-<details><summary>Amendment history</summary>
-
-- Mud snail: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Munida**
-
-<details><summary>Amendment history</summary>
-
-- Munida: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Mussel** means the green-lipped mussel (*Perna Canaliculus*), the blue mussel (*Mytilus edulis aoteanus*), and the horse mussel (*Atrina zelandica*)
-
-**Net** includes any net or part of a net used or capable of being used to take fish; but does not include a whitebait net
-
-**Octopus** means the shellfish *Octopus maorum*
-
-**Overall length** means the length of a vessel measured by a straight middle line from the extreme forward end to the extreme aft end of the hull of the vessel
-
-**Pacific oyster**
-
-<details><summary>Amendment history</summary>
-
-- Pacific oyster: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Paddle crab** means a crab of the species *Ovalipes catharus*
-
-**Pair trawling** means using a trawl net that is towed or hauled through the water by more than one vessel
-
-**Paua** includes ordinary paua (*Haliotis iris*) and yellow foot paua (*Haliotis australis*); but does not include virgin paua (*Haliotis virginea*)
-
-**Periwinkle**
-
-<details><summary>Amendment history</summary>
-
-- Periwinkle: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Pilchard** means the fish *Sardinops neopilchardus*
-
-**Pipi**
-
-<details><summary>Amendment history</summary>
-
-- Pipi: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Porae**
-
-<details><summary>Amendment history</summary>
-
-- Porae: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Porphyra**
-
-<details><summary>Amendment history</summary>
-
-- Porphyra: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Prawn**
-
-<details><summary>Amendment history</summary>
-
-- Prawn: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Pterocladia**
-
-<details><summary>Amendment history</summary>
-
-- Pterocladia: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Queen scallop**
-
-<details><summary>Amendment history</summary>
-
-- Queen scallop: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Quota management area 3** means the Quota Management Area CRA3 — Gisborne as defined in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of the First Schedule of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
-
-<details><summary>Amendment history</summary>
-
-- Quota management area 3: this definition was inserted, as from 1 April 1996, by regulation 2(3) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-- Quota management area 3: this definition was substituted, as from 31 March 2003, by regulation [3(2)](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183405) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
-
-</details>
-
-**Ray's bream**
-
-<details><summary>Amendment history</summary>
-
-- Rays Bream: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Red moki**
-
-<details><summary>Amendment history</summary>
-
-- Red moki: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Ribaldo** means a fish of the species *Mora moro*
-
-**Rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
-
-**Rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
-
-**Rubyfish** means a fish of the species *Phagiogeneion rubiginosus*
-
-**Saury**
-
-<details><summary>Amendment history</summary>
-
-- Saury: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Scallop**
-
-<details><summary>Amendment history</summary>
-
-- Scallop: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Scampi**
-
-<details><summary>Amendment history</summary>
-
-- Scampi: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**School shark** means a fish of the species *Galeorhinus australis*
-
-<details><summary>Amendment history</summary>
-
-- School Shark: this definition was inserted by regulation 2(2) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-
-</details>
-
-**Sea cucumber** means a holothurian of the Genus *Stichopus*
-
-**Sea hare**
-
-<details><summary>Amendment history</summary>
-
-- Sea hare: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Sea horse**
-
-<details><summary>Amendment history</summary>
-
-- Sea horse: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Sea perch** means a fish of the Genus *Helicolenus*
-
-**Sea slug**
-
-<details><summary>Amendment history</summary>
-
-- Sea slug: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Sea tulip**
-
-<details><summary>Amendment history</summary>
-
-- Sea tulip: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Set net** includes a gill net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
-
-<details><summary>Amendment history</summary>
-
-- Set Net: this definition was further amended by regulation 2(1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280) by omitting the words “drift net, trammel net,”.
-- Set net: this definition was substituted, as from 30 November 1995, by regulation 2(1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1995/232).
-
-</details>
-
-**Seven-gill shark**
-
-<details><summary>Amendment history</summary>
-
-- Seven-gill shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Shortfinned eel** means a fish of the species *Anguilla australis*
-
-**Shovelnose spiny dogfish**
-
-<details><summary>Amendment history</summary>
-
-- Shovelnose spiny dogfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Silver dory**
-
-<details><summary>Amendment history</summary>
-
-- Silver dory: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Six-gill shark**
-
-<details><summary>Amendment history</summary>
-
-- Six-gill shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Skate and ray**
-
-<details><summary>Amendment history</summary>
-
-- Skate and ray: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Skipjack tuna**
-
-<details><summary>Amendment history</summary>
-
-- Skipjack tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Slender tuna**
-
-<details><summary>Amendment history</summary>
-
-- Slender tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Smelt adult**
-
-<details><summary>Amendment history</summary>
-
-- Smelt adult: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Snapper** means the fish that has the scientific name *Chrysophrys auratus*
-
-**Southern bluefin tuna**
-
-<details><summary>Amendment history</summary>
-
-- Southern bluefin tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Sowfish**
-
-<details><summary>Amendment history</summary>
-
-- Sowfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Spiny dogfish**
-
-<details><summary>Amendment history</summary>
-
-- Spiny dogfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Spiny rock lobster** means the fish of the species *Jasus edwardsii* (commonly known as the spiny or red rock lobster); and includes any part thereof
-
-<details><summary>Amendment history</summary>
-
-- Spiny rock lobster: this definition was inserted by Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-
-</details>
-
-**Sponge**
-
-<details><summary>Amendment history</summary>
-
-- Sponge: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Spotty**
-
-<details><summary>Amendment history</summary>
-
-- Spotty: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Sprat** means a fish of the Genus *Sprattus*
-
-**Surf clam**
-
-<details><summary>Amendment history</summary>
-
-- Surf clam: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Surrounding net** includes a drag net, Danish seine net, drum seine net, purse seine net, lampara net, and all modes of fishing whereby fish are encircled
-
-**Thresher shark**
-
-<details><summary>Amendment history</summary>
-
-- Thresher Shark: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Trawl net** means any net or part of a net (including any warp, rope, chain, material, or device used in conjunction with or attached to the net) that—
-
-- (a) Has a buoyancy system on the top edge; and
-- (b) Is weighted on the bottom edge; and
-- (c) Is operated by being drawn over the bed of any waters or through any waters by one or more vessels underway—
+- (a) has a buoyancy system on the top edge; and
+- (b) is weighted on the bottom edge; and
+- (c) is operated by being drawn over the bed of any waters or through any waters by 1 or more vessels underway—
 
 but does not include a Danish seine net
 
-**Trumpeter** means a fish of the species *Latris lineata*
+**trumpeter** means a fish of the species *Latris lineata*
 
-**Tuatua**
+**virgin paua** means the shellfish that has the scientific name *Haliotis virginea*
 
-<details><summary>Amendment history</summary>
+**whitebait net** means any net, contrivance, instrument, or device used or capable of being used to take the fish commonly called whitebait
 
-- Tuatua: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+**yellow-eyed mullet** means a fish of the species *Aldichetta forsteri.*
 
-</details>
-
-**Ulva**
+(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
 
 <details><summary>Amendment history</summary>
 
-- Ulva: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Undaria**
-
-<details><summary>Amendment history</summary>
-
-- Undaria: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Virgin paua** means the shellfish that has the scientific name *Haliotis virginea*
-
-**Volutes**
-
-<details><summary>Amendment history</summary>
-
-- Volutes: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Whelk**
-
-<details><summary>Amendment history</summary>
-
-- Whelk: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Whitebait net** means any net, contrivance, instrument, or device used or capable of being used to take the fish commonly called whitebait
-
-**Yellow-eyed mullet** means a fish of the species *Aldichetta forsteri*
-
-**Yellowfin tuna**
-
-<details><summary>Amendment history</summary>
-
-- Yellowfin tuna: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Yellowtailed kingfish**
-
-<details><summary>Amendment history</summary>
-
-- Yellowtailed kingfish: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-**Zostera**
-
-<details><summary>Amendment history</summary>
-
-- Zostera: this definition was revoked, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-
-</details>
-
-(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in Schedule [2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) to the [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116139) (S.R. 1986/267).
-
-<details><summary>Amendment history</summary>
-
-- Regulation 2 was substituted by regulation 2(1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292), and further substituted by regulation 2(1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1991/165).
+- Regulation 2: substituted, on 26 September 1991, by regulation 2(1) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1991/165).
+- Regulation 2(1) **Act**: substituted, on 1 October 2001, by [regulation 3(1)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116)of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **bigeye tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **black (seal) shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **blue mackerel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **blue moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 2(1) **blue shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **broad squid**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **broadbill swordfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **bronze whaler shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **butterfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **butterfly tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **catseye**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **cockle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **commercial fisher**: inserted, on 1 October 2001, by [regulation 3(3)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(3)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **container**: inserted, on 1 April 1996, by regulation 2(1) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 2(1) **Cooks turban**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **dog cockle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **dredge oyster**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **durvillea**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **ecklonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **flying fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **galaxids, adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **Gisborne concession area**: revoked, on 31 March 2003, by [regulation 3(1)](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183405) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 2(1) **Gisborne concession pack**: revoked, on 1 April 1996, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 2(1) **gracilaria**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **green-lipped mussel spat**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **greeneye dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **grey mullet**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 2(1) **hapuku/bass**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 2(1) **king clam**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **lamprey**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **leatherjacket**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **lessonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **licensed concession fish packing house**: revoked, on 1 April 1996, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 2(1) **licensed fish receiver**: inserted, on 1 April 1996, by regulation 2(3) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 2(1) **limpet**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **lookdown dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **marblefish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **mud snail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **munida**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **Pacific oyster**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **periwinkle**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **pipi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **porae**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **porphyra**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **prawn**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **queen scallop**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **quota management area 3**: substituted, on 31 March 2003, by [regulation 3(2)](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183405) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **red moki**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **scallop**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 2(1) **sea hare**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **sea horse**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **sea slug**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **sea tulip**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(1) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1995/232).
+- Regulation 2(1) **seven-gill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **shovelnose spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **silver dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **six-gill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **skate and ray**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **skipjack tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **slender tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **smelt, adult**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **southern bluefin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **sowfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **spiny rock lobster**: inserted, on 18 June 1993, by regulation 2 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
+- Regulation 2(1) **sponge**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **spotty**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **surf clam**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **thresher shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **tuatua**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **ulva**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **undaria**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **volutes**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **whelk**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **yellowfin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **yellowtailed kingfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **zostera**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -836,30 +266,30 @@ but does not include a Danish seine net
 
 (1) No commercial fisher shall take or have in possession any fish taken by any fishing method from the following waters:
 
-- (a) *Horokaka, Mahia Peninsula:* All those waters lying inside a line commencing at the point 39°05.37′S and 177°57.45′E near Auroa Point; then in a northwesterly direction to a point 39 degrees 04.20′S and 177 degrees 56.21′E; then in a southwesterly direction to the point 39 degrees 05.27′S and 177 degrees 55.42′E; then along the mean high-water mark to the point of commencement:
-- (b) *Pariokena Point to Rarohenga Stream, Mahia Peninsula*: All those waters lying inside a line commencing at Pariokena Point (at 39 degrees 05.30′S and 177 degrees 57.45′E); then in an easterly direction to a point 39 degrees 05.31′S and 177 degrees 59.40′E; then in a southerly direction to the mouth of the Rarohenga Stream (at 39°06.16′S and 177°59.72′E; then along the mean high-water mark to the point of commencement:
-- (c) *Te Hoe Point to Waikokopu Breakwater, Mahia Peninsula:* All those waters lying inside a straight line drawn from Te Hoe Point (at 39°07.12′S and 177°51.20′E) to the Waikokopu Breakwater (at 39 degrees 04.31′S and 177 degrees 49.45′E):
-- (d) *Waimarama:* All those waters lying inside a line commencing at the mouth of the Waipuka Stream (at 39°44.66′S and 177°00.64′E); then in a southeasterly direction to a point 39 degrees 50.1′S and 177 degrees 02.6′E; then in a southwesterly direction to a point 39 degrees 52′S and 176 degrees 58.8′E; then along the mean high-water mark to the point of commencement:
-- (e) *Ngapuhake*: A shallow area known as an upwelling being about 50 square metres in area and to the southeast of Bare Island.
+- (a) *Horokaka, Mahia Peninsula*: all those waters lying inside a line commencing at the point 39°05.37′S and 177°57.45′E near Auroa Point; then in a north-westerly direction to a point 39°04.20′S and 177°56.21′E; then in a south-westerly direction to the point 39°05.27′S and 177°55.42′E; then along the mean high-water mark to the point of commencement:
+- (b) *Pariokena Point to Rarohenga Stream, Mahia Peninsula*: all those waters lying inside a line commencing at Pariokena Point (at 39°05.30′S and 177°57.45′E); then in an easterly direction to a point 39°05.31′S and 177°59.40′E; then in a southerly direction to the mouth of the Rarohenga Stream (at 39°06.16′S and 177°59.72′E; then along the mean high-water mark to the point of commencement:
+- (c) *Te Hoe Point to Waikokopu Breakwater, Mahia Peninsula*: all those waters lying inside a straight line drawn from Te Hoe Point (at 39°07.12′S and 177°51.20′E) to the Waikokopu Breakwater (at 39°04.31′S and 177°49.45′E):
+- (d) *Waimarama*: all those waters lying inside a line commencing at the mouth of the Waipuka Stream (at 39°44.66′S and 177°00.64′E); then in a south-easterly direction to a point 39°50.1′S and 177°02.6′E; then in a south-westerly direction to a point 39°52′S and 176°58.8′E; then along the mean high-water mark to the point of commencement:
+- (e) *Ngapuhake*: a shallow area known as an upwelling being about 50 square metres in area and to the south-east of Bare Island.
 
 (2) No commercial fisher may take aquatic life by any fishing method, or be in possession of any aquatic life taken from, the following waters:
 
-- (a) the Mohaka River catchment, as described in Schedule [1](#DLM107946):
+- (a) the Mohaka River catchment, as described in [Schedule 1](#DLM107946):
 - (b) the Whakaki Lagoon (east of Wairoa):
-- (c) the Whanganui River catchment, as described in Schedule [2](#DLM107948), excluding the following areas:
+- (c) the Whanganui River catchment, as described in [Schedule 2](#DLM107948), excluding the following areas:
   - (i) the lower Whanganui River, and any tributaries from the lower Whanganui River, below the junction of the Kauarapaoa Stream with the Whanganui River (at NZMS 260-R22, 886538, and adjacent to the historic site Kemps Pole):
   - (ii) all ponds and dams within the Whanganui River catchment that are not connected at any time of the year to either any one of the tributaries leading into the Whanganui River or the Whanganui River itself:
 - (d) Lake Poukawa adjacent to Te Hauke:
-- (e) the catchments containing the Pencarrow lakes, as described in Schedule [3](#DLM107950).
+- (e) the catchments containing the Pencarrow lakes, as described in [Schedule 3](#DLM107950).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 3(1)(a): amended, on 1 October 2009, by [regulation 4(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271647) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 3(1)(b): amended, on 1 October 2009, by [regulation 4(2)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271647) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 3(1)(c): amended, on 1 October 2009, by [regulation 4(3)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271647) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 3(1)(d): amended, on 1 October 2009, by [regulation 4(4)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271647) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Subclause (2) was inserted, as from 13 January 2005, by regulation [3](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305315) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
+- Regulation 3(2): added, on 13 January 2005, by [regulation 3](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305315) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
 
 </details>
 
@@ -867,9 +297,9 @@ but does not include a Danish seine net
 
 #### 3A Minimum set net mesh size
 
-Notwithstanding regulation 31(1) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Central Fishery Management Area shall not be less than the appropriate size specified in the following table:
+Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Central fishery management area shall not be less than the appropriate size specified in the following table:
 
-| Species of fish | Minimum Set Net Mesh Size (mm) |
+| **Species of fish** | **Minimum set net mesh size** <br> **(mm)** |
 | --- | --- |
 | Blue moki | 114 |
 | Bluenose | 160 |
@@ -880,9 +310,9 @@ Notwithstanding regulation 31(1) of the Fisheries (Commercial Fishing) Regulatio
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3A was inserted by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulation 3A was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 31(1) of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 21 of the Fisheries (Commercial Fishing) Regulations 1986”.
+- Regulation 3A: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 3A: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 3A: amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -892,25 +322,25 @@ Notwithstanding regulation 31(1) of the Fisheries (Commercial Fishing) Regulatio
 
 No commercial fisher shall use a trawl net or a Danish seine net in any of the following waters:
 
-- (a) *Waipatiki Stream to Cape Kidnappers:* All those waters lying inside a straight line commencing at Cape Kidnappers Lighthouse (at 39°38.8′S and 177°05.5′E); then to the mouth of the Waipatiki Stream (at 39°18.05′S and 176°58.54′E); then proceeding along the mean high-water mark to the point of commencement:
+- (a) *Waipatiki Stream to Cape Kidnappers*: all those waters lying inside a straight line commencing at Cape Kidnappers Lighthouse (at 39°38.8′S and 177°05.5′E); then to the mouth of the Waipatiki Stream (at 39°18.05′S and 176°58.54′E); then proceeding along the mean high-water mark to the point of commencement:
 
-  Provided that nothing in this paragraph shall prohibit the use of a trawl net by a vessel of less than 13.5 m overall length:
+  provided that nothing in this paragraph shall prohibit the use of a trawl net by a vessel of less than 13.5 m overall length:
 
-- (b) *Petane Beach to Ahuriri Bluff:* All those waters of Hawke Bay lying inside a straight line drawn from Petane Beach (at 39°27.02′S and 176°52.29′E) to the easternmost point of Ahuriri Bluff (at 39°28.9′S and 176°55.15′E):
-- (c) *Ahuriri Bluff to Tuki Tuki River mouth:* All those waters of Hawke Bay lying inside a straight line drawn from the easternmost point of Ahuriri Bluff (at 39°28.9′S and 176°55.15′E) to the eastern bank of the mouth of the Tuki Tuki River (at 39°36.05′S and 176°56.8′E):
-- (d) *Mahia Peninsula:* All those waters lying within 2 nautical miles from a line commencing at Boat Harbour (at 39°0.7′S and 177°53.5′E); then along the mean high-water mark around Mahia Peninsula to the mouth of the Nuhaka River (at 39°03.5′S and 177°45′E):
-- (e) *Portland Island*: All those waters lying within 2 nautical miles from the mean high-water mark of the shore of Portland Island.
-- (f) *Cape Runaway:* All those waters within an area defined by a line commencing at the mean high-water mark at Potikirua Point at 37°32.53′S and 178°04.91′E; then proceeding in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37°30.6′S and 178°4.8′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway (at 37°30.3′S and 177°59′E); then in a straight line in a southerly direction to the mean high-water mark at Cape Runaway (at 37°32.3′S and 177°59′E); and then proceeding along the line of the mean high-water mark in a generally easterly direction to the point of commencement.
+- (b) *Petane Beach to Ahuriri Bluff*: all those waters of Hawke Bay lying inside a straight line drawn from Petane Beach (at 39°27.02′S and 176°52.29′E) to the easternmost point of Ahuriri Bluff (at 39°28.9′S and 176°55.15′E):
+- (c) *Ahuriri Bluff to Tuki Tuki River mouth*: all those waters of Hawke Bay lying inside a straight line drawn from the easternmost point of Ahuriri Bluff (at 39°28.9′S and 176°55.15′E) to the eastern bank of the mouth of the Tuki Tuki River (at 39°36.05′S and 176°56.8′E):
+- (d) *Mahia Peninsula*: all those waters lying within 2 nautical miles from a line commencing at Boat Harbour (at 39°0.7′S and 177°53.5′E); then along the mean high-water mark around Mahia Peninsula to the mouth of the Nuhaka River (at 39°03.5′S and 177°45′E):
+- (e) *Portland Island*: all those waters lying within 2 nautical miles from the mean high-water mark of the shore of Portland Island:
+- (f) *Cape Runaway*: all those waters within an area defined by a line commencing at the mean high-water mark at Potikirua Point at 37°32.53′S and 178°04.91′E; then proceeding in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37°30.6′S and 178°4.8′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway (at 37°30.3′S and 177°59′E); then in a straight line in a southerly direction to the mean high-water mark at Cape Runaway (at 37°32.3′S and 177°59′E); and then proceeding along the line of the mean high-water mark in a generally easterly direction to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 4(a): amended, on 1 October 2009, by [regulation 5(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 4(b): amended, on 1 October 2009, by [regulation 5(2)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Paragraph (f) was inserted, as from 23 October 1996, by clause [2](#DLM106543) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10.
+- Regulation 4(f): added, on 24 October 1996, by [regulation 2](#DLM106543) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 4(f): amended, on 1 October 2009, by [regulation 5(3)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 4(f): amended, on 1 October 2009, by [regulation 5(3)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 4(f): amended, on 1 October 2009, by [regulation 5(3)(c)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
 
 </details>
 
@@ -918,13 +348,13 @@ No commercial fisher shall use a trawl net or a Danish seine net in any of the f
 
 #### 5 Pair trawling prohibited from Cape Runaway to Castlepoint
 
-No commercial fisher shall use a trawl net towed by more than one vessel in all those waters lying within a line commencing at Cape Runaway (at 37°32.30′S and 177°59.00′E); then in a true North direction to the boundary of the Exclusive Economic Zone; then in a generally southerly direction along that boundary to a point 40°54.01′S and 173°45 W; then in a true West direction to Castlepoint (at 40°54.02′S and 176°13.88′E); then in a generally northerly direction along the mean high-water mark to the point of commencement.
+No commercial fisher shall use a trawl net towed by more than 1 vessel in all those waters lying within a line commencing at Cape Runaway (at 37°32.30′S and 177°59.00′E); then in a true north direction to the boundary of the exclusive economic zone; then in a generally southerly direction along that boundary to a point 40°54.01′S and 173°45′W; then in a true west direction to Castlepoint (at 40°54.02′S and 176°13.88′E); then in a generally northerly direction along the mean high-water mark to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: amended, on 1 October 2009, by [regulation 6(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271649) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 5: amended, on 1 October 2009, by [regulation 6(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271649) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 5: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -934,16 +364,16 @@ No commercial fisher shall use a trawl net towed by more than one vessel in all 
 
 No commercial fisher shall use a trawl net in the following waters:
 
-- (a) *Wellington Harbour:* The waters of Wellington Harbour lying inside a straight line drawn from Pencarrow Head low-level light (at 41°21.7′S and 174°50.9′E) to Palmer Head (at 41°20.68′S and 174°49.27′E):
-- (b) *Porirua Harbour:* The waters of Porirua Harbour lying inside a straight line drawn from the westernmost extremity of the North Head (at 41°03.88′S and 174°50.46′E) (otherwise known as Te Rewarewa Point) to the northernmost extremity of South Head (at 41°5.47′S and 174°50.9′E):
-- (c) *Urenui Bay:* The waters of Urenui Bay lying inside a straight line from Airedale Reef (at 174°14.5′E and 38°59′S) to the Tongaporutu River mouth (at 38°48.98′S and 174°35.23′E).
+- (a) *Wellington Harbour*: the waters of Wellington Harbour lying inside a straight line drawn from Pencarrow Head low-level light (at 41°21.7′S and 174°50.9′E) to Palmer Head (at 41°20.68′S and 174°49.27′E):
+- (b) *Porirua Harbour*: the waters of Porirua Harbour lying inside a straight line drawn from the westernmost extremity of the North Head (at 41°03.88′S and 174°50.46′E) (otherwise known as Te Rewarewa Point) to the northernmost extremity of South Head (at 41°5.47′S and 174°50.9′E):
+- (c) *Urenui Bay*: the waters of Urenui Bay lying inside a straight line from Airedale Reef (at 174°14.5′E and 38°59′S) to the Tongaporutu River mouth (at 38°48.98′S and 174°35.23′E).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 6(a): amended, on 1 October 2009, by [regulation 7(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271650) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 6(b): amended, on 1 October 2009, by [regulation 7(2)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271650) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 6(c): amended, on 1 October 2009, by [regulation 7(3)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271650) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
 
 </details>
 
@@ -953,17 +383,17 @@ No commercial fisher shall use a trawl net in the following waters:
 
 No commercial fisher shall use any New Zealand fishing vessel over 46 m in overall length for trawling at any time—
 
-- (a) In those waters of the Central Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412) east and north of a line drawn from Cape Palliser at 41°36.73′S and 175°16.44′E in a generally southern direction to a point 42 degrees 10′S and 174 degrees 42′E:
-- (b) In those waters commencing at a point 41 degrees 48.95′S and 175 degrees 17.4′E; then proceeding directly in a southerly direction to a point 42 degrees 01.95′S and 175 degrees 17.4′E; then proceeding directly in a northwesterly direction to a point 41 degrees 53.6′S and 174 degrees 49.4′E; then proceeding in a generally southwesterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Central Fishery Management Area (as so defined); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea off the south coast of the North Island; then proceeding along the outer limits of the territorial sea to the point of commencement:
-- (c) In those waters enclosed by a line commencing at a point 40 degrees 40.6′S and 174 degrees 44.6′E; then proceeding in a northwesterly direction to a point 40 degrees 34.8′S and 174 degrees 37.2′E; then proceeding along a line every point of which is 8 nautical miles seawards of the outer limits of the territorial sea to the boundary of the Central Fishery Management Area (as so defined) then proceeding in a generally easterly direction to the outer limits of the territorial sea; then proceeding in a generally southerly direction to the point of commencement.
+- (a) in those waters of the Central fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) east and north of a line drawn from Cape Palliser at 41°36.73′S and 175°16.44′E in a generally southern direction to a point 42°10′S and 174°42′E:
+- (b) in those waters commencing at a point 41°48.95′S and 175°17.4′E; then proceeding directly in a southerly direction to a point 42°01.95′S and 175°17.4′E; then proceeding directly in a north-westerly direction to a point 41°53.6′S and 174°49.4′E; then proceeding in a generally south-westerly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Central fishery management area (as so defined); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea off the south coast of the North Island; then proceeding along the outer limits of the territorial sea to the point of commencement:
+- (c) in those waters enclosed by a line commencing at a point 40°40.6′S and 174°44.6′E; then proceeding in a north-westerly direction to a point 40°34.8′S and 174°37.2′E; then proceeding along a line every point of which is 8 nautical miles seawards of the outer limits of the territorial sea to the boundary of the Central fishery management area (as so defined) then proceeding in a generally easterly direction to the outer limits of the territorial sea; then proceeding in a generally southerly direction to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6A was inserted, as from 1 October 1986, by regulation 2 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/252).
+- Regulation 6A: inserted, on 1 October 1986, by regulation 2 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/252).
+- Regulation 6A heading: substituted, on 5 November 1998, by [regulation 2](../1998/303-fisheries-central-area-commercial-fishing-amendment-regulations-1998.md#DLM262387) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/303).
+- Regulation 6A: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 6A: amended, on 5 November 1998, by [regulation 2](../1998/303-fisheries-central-area-commercial-fishing-amendment-regulations-1998.md#DLM262387) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/303).
 - Regulation 6A(a): amended, on 1 October 2009, by [regulation 8](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271651) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Paragraph (a) was amended, as from 23 October 1996, by clause [2](#DLM106543) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 by substituting the expression “175 degrees 17′E” for the expression “173 degrees 17′E”.
-- Regulation 6A was amended, as from 5 November 1998, by regulation [2](../1998/303-fisheries-central-area-commercial-fishing-amendment-regulations-1998.md#DLM262387) Fisheries (Central Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/303) by substituting the expression “46 m” for the expression “43 m”.
-- Regulations 3 to 6A were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
 
 </details>
 
@@ -976,15 +406,15 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 (2) In this regulation, **closed seamount area** means all waters within the following areas:
 
 - (a) the area located in fisheries management area 2 that is bounded by—
-  - (i) the latitudes 34°45'S and 34°56'S; and
-  - (ii) the longitudes 179°00'E and 179°10'E:
+  - (i) the latitudes 34°45′S and 34°56′S; and
+  - (ii) the longitudes 179°00′E and 179°10′E:
 - (b) the area located in fisheries management area 2 that is bounded by—
-  - (i) the latitudes 35°35'S and 35°55'S; and
-  - (ii) the longitudes 178°20'E and 178°40'E.
+  - (i) the latitudes 35°35′S and 35°55′S; and
+  - (ii) the longitudes 178°20′E and 178°40′E.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6B was inserted, as from 10 May 2001, by regulation [3](../2001/66-fisheries-central-area-commercial-fishing-amendment-regulations-2001.md#DLM24811) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/66).
+- Regulation 6B: inserted, on 10 May 2001, by [regulation 3](../2001/66-fisheries-central-area-commercial-fishing-amendment-regulations-2001.md#DLM24811) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/66).
 
 </details>
 
@@ -1000,7 +430,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); and
 - (e) then proceeds generally north-west 2 nautical miles to 38°52.23′S and 174°28.27′E; and
 - (f) then proceeds in a northerly direction along a line 2 nautical miles from the mean high-water mark to a point (at 38°22.84′S and 174°35.55′E); and
-- (g) then proceeds in a straight line along the Central Fishery Management Area boundary in an easterly direction to Tirua Point (at 38°23.22′S and 174°38.06′E).
+- (g) then proceeds in a straight line along the Central fishery management area boundary in an easterly direction to Tirua Point (at 38°23.22′S and 174°38.06′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
@@ -1018,13 +448,13 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 #### 7 Danish seining prohibited around lower North Island
 
-No commercial fisher shall use a Danish seine net within 3 nautical miles seaward of the mean high-water mark of the east coast of the North Island south of Cape Runaway (at 37°32.30′S and 177°59.00′E), the south coast of the North Island, and the west coast of the North Island south of the marine automatic light on Tirua Point (at 38 degrees 23′S and 174 degrees 38.5′E).
+No commercial fisher shall use a Danish seine net within 3 nautical miles seaward of the mean high-water mark of the east coast of the North Island south of Cape Runaway (at 37°32.30′S and 177°59.00′E), the south coast of the North Island, and the west coast of the North Island south of the marine automatic light on Tirua Point (at 38°23′S and 174°38.5′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: amended, on 1 October 2009, by [regulation 10](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271653) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulation 7 was amended by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1991/165) by substituting the expression “Tirua Point . . . 174 degrees 38.5′E)” for the expression “Tauroa Point (at 35 degrees 11.3′S and 173 degrees 3.5′E)”.
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 7: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 7: amended, on 26 September 1991, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1991/165).
 
 </details>
 
@@ -1032,20 +462,20 @@ No commercial fisher shall use a Danish seine net within 3 nautical miles seawar
 
 #### 7A Set netting prohibited in shallow waters
 
-Notwithstanding anything in regulation 65(8) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall use or possess in the waters of the Central Fishery Management Area a set net having a total length exceeding 500 metres unless—
+Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78028) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall use or possess in the waters of the Central fishery management area a set net having a total length exceeding 500 metres unless—
 
-- (a) The net is set in waters 30 metres or more in depth, and no part of the upper surface of the net, when set, is 2 metres or less from the surface of the water; or
-- (b) In any case where—
-  - (i) The net is set in waters less than 30 metres in depth; or
-  - (ii) Any part of the upper surface of the net, when set, is 2 metres or less from the surface of the water—
+- (a) the net is set in waters 30 metres or more in depth, and no part of the upper surface of the net, when set, is 2 metres or less from the surface of the water; or
+- (b) in any case where—
+  - (i) the net is set in waters less than 30 metres in depth; or
+  - (ii) any part of the upper surface of the net, when set, is 2 metres or less from the surface of the water—
 
   the set net has surface floats attached to it at intervals of not more than 500 metres or part thereof.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 7A, 7B, and 7C were inserted, as from 23 October 1996, by regulation [4](#DLM107701) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10.
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulation 7A was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 65(8) of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 42(4) of the Fisheries (Commercial Fishing) Regulations 1986”.
+- Regulation 7A: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 7A: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 7A: amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1053,13 +483,13 @@ Notwithstanding anything in regulation 65(8) of the Fisheries (Commercial Fishin
 
 #### 7B Set net soak time
 
-Notwithstanding anything in regulation 66 of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall leave any set net in the waters of the Central Fishery Management Area for more than 24 hours without underrunning the net and removing any fish that have been caught.
+Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78030) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall leave any set net in the waters of the Central fishery management area for more than 24 hours without underrunning the net and removing any fish that have been caught.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 7A, 7B, and 7C were inserted, as from 23 October 1996, by regulation [4](#DLM107701) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10.
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulation 7B was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 66 of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 42A of the Fisheries (Commercial Fishing) Regulations 1986”.
+- Regulation 7B: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 7B: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 7B: amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1067,14 +497,14 @@ Notwithstanding anything in regulation 66 of the Fisheries (Commercial Fishing) 
 
 #### 7C Set netting prohibited within 2 miles of Cape Runaway coast
 
-No commercial fisher shall use any set net within these waters defined by a line commencing at the mean high-water mark at Potikirua Point (at 37°32.53′S and 178°04.91′E); then proceeding in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37 degrees 30.6′S and 178 degrees 4.8′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway (at 37°30.3′S and 177°59′E); then in a straight line in a southerly direction to the mean high-water mark at Cape Runaway (at approximately 37°32.3′S and 177°59′E); and then proceeding along the line of the mean high-water mark in a generally easterly direction to the point of commencement.
+No commercial fisher shall use any set net within these waters defined by a line commencing at the mean high-water mark at Potikirua Point (at 37°32.53′S and 178°04.91′E); then proceeding in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37°30.6′S and 178°4.8′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway (at 37°30.3′S and 177°59′E); then in a straight line in a southerly direction to the mean high-water mark at Cape Runaway (at approximately 37°32.3′S and 177°59′E); and then proceeding along the line of the mean high-water mark in a generally easterly direction to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 7A, 7B, and 7C were inserted, as from 23 October 1996, by regulation [4](#DLM107701) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10.
+- Regulation 7C: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 7C: amended, on 1 October 2009, by [regulation 11(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271654) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 7C: amended, on 1 October 2009, by [regulation 11(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271654) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 7C: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1090,7 +520,7 @@ No commercial fisher shall use any set net within these waters defined by a line
 - (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); and
 - (e) then proceeds generally north-west 7 nautical miles to 38°49.23′S and 174°23.23′E; and
 - (f) then proceeds in a northerly direction along a line 7 nautical miles from the mean high-water mark to a point (at 38°21.80′S and 174°29.43′E); and
-- (g) then proceeds in a straight line along the Central Fishery Management Area boundary in an easterly direction to Tirua Point (at 38°23.22′S and 174°38.06′E).
+- (g) then proceeds in a straight line along the Central fishery management area boundary in an easterly direction to Tirua Point (at 38°23.22′S and 174°38.06′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
@@ -1110,12 +540,12 @@ No commercial fisher shall use any set net within these waters defined by a line
 
 No commercial fisher shall use a set net in the following waters:
 
-- (a) *Mahia Peninsula:* All those waters lying within 2 nautical miles from a line commencing at Boat Harbour (at 39 degrees 0.7′S and 177 degrees 53.5′E) and proceeding along the mean high-water mark around Mahia Peninsula to the mouth of the Nuhaka River (at 39 degrees 03.5′S and 177 degrees 45′E):
-- (b) *Portland Island*: All those waters lying within 2 nautical miles from the mean high water mark of the shore of Portland Island.
+- (a) *Mahia Peninsula*: all those waters lying within 2 nautical miles from a line commencing at Boat Harbour (at 39°0.7′S and 177°53.5′E) and proceeding along the mean high-water mark around Mahia Peninsula to the mouth of the Nuhaka River (at 39°03.5′S and 177°45′E):
+- (b) *Portland Island*: all those waters lying within 2 nautical miles from the mean high-water mark of the shore of Portland Island.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 8: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1123,24 +553,28 @@ No commercial fisher shall use a set net in the following waters:
 
 #### 9 Netting prohibited in Wellington Harbour
 
-(1) *Oriental Bay:* No commercial fisher shall at any time between the 1st day of November in any year and the 30th day of April in the following year (both days inclusive) use any net for taking fish in the waters of Oriental Bay in Wellington Harbour which lie within a straight line from the northeastern corner of the boat harbour (at 41 degrees 17.53′S and 174 degrees 47.36′E) to Post Point at the eastern end of Oriental Bay (at 41 degrees 17.45′S and 174 degrees 47.83′E).
+(1) *Oriental Bay*: no commercial fisher shall at any time between 1 November in any year and 30 April in the following year (both days inclusive) use any net for taking fish in the waters of Oriental Bay in Wellington Harbour which lie within a straight line from the north-eastern corner of the boat harbour (at 41°17.53′S and 174°47.36′E) to Post Point at the eastern end of Oriental Bay (at 41°17.45′S and 174°47.83′E).
 
-(2) *South of* *Matiu/Somes Island:* No commercial fisher shall use a set net in the waters of Wellington Harbour lying south of a line drawn from the eastern bank of the Hutt River mouth (at 41°14.75′S and 174°53.97′E), then to the southern extremity of Matiu/Somes Island (at 41°15.70′S and 174°51.96′E), then to a point on the foreshore immediately below the entrance to the Johnsonville rail tunnel (at 41 degrees 15.32′S and 174 degrees 48.32′E).
+(2) *South of* *Matiu/Somes Island*: no commercial fisher shall use a set net in the waters of Wellington Harbour lying south of a line drawn from the eastern bank of the Hutt River mouth (at 41°14.75′S and 174°53.97′E), then to the southern extremity of Matiu/Somes Island (at 41°15.70′S and 174°51.96′E), then to a point on the foreshore immediately below the entrance to the Johnsonville rail tunnel (at 41°15.32′S and 174°48.32′E).
 
-(3) *Palmer Head to Pencarrow Head:* No commercial fisher shall use a box or teichi net, trawl net, surrounding net, or set nets of a total length in excess of 1000 metres, in the waters of Wellington Harbour lying inside a straight line drawn from Palmer Head (at 41°20.68′S and 174°49.27′E) to Pencarrow Head (at 41°21.57′S and 174°50.95′E).
+(3) *Palmer Head to Pencarrow Head*: no commercial fisher shall use a box or teichi net, trawl net, surrounding net, or set nets of a total length in excess of 1 000 metres, in the waters of Wellington Harbour lying inside a straight line drawn from Palmer Head (at 41°20.68′S and 174°49.27′E) to Pencarrow Head (at 41°21.57′S and 174°50.95′E).
 
-(4) No commercial fisher shall set any net within 60 metres of any other net within the waters described in subclause [(1)](#DLM107736) or subclause [(3)](#DLM107736) of this regulation.
+(4) No commercial fisher shall set any net within 60 metres of any other net within the waters described in subclause (1) or subclause (3).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(2) was substituted and subclauses (3) and (4) were inserted by regulation 4 of Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 9(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 9(2): substituted, on 30 September 1993, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
 - Regulation 9(2): amended, on 1 October 2009, by [regulation 13(1)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271656) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 9(2): amended, on 1 October 2009, by [regulation 13(1)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271656) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Subclause (2) was amended, as from 26 July 2001, by regulation [4(a)](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58742) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/156) by substituting the expression “41°14.87'S” for the expression “41°17.87'S”.
-- Subclause (2) was amended, as from 26 July 2001, by regulation [4(b)](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58742) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/156) by substituting the words “Matiu/Somes Island” for the words “Soames Island”.
+- Regulation 9(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 9(2): amended, on 26 July 2001, by [regulation 4(b)](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58742) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/156).
+- Regulation 9(3): added, on 30 September 1993, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
 - Regulation 9(3): amended, on 1 October 2009, by [regulation 13(2)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271656) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 9(3): amended, on 1 October 2009, by [regulation 13(2)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271656) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 9(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 9(4): added, on 30 September 1993, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
+- Regulation 9(4): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1148,15 +582,16 @@ No commercial fisher shall use a set net in the following waters:
 
 #### 9A Certain fishing prohibited in Porirua Harbour
 
-(1) No commercial fisher shall take fish from the waters of Porirua Harbour lying inside a straight line drawn between the 2 un-named headland points, from West Head (at 41 degrees 05.50′S and 174 degrees 51.20′E) to East Head (at 41°04.98′S and 174°51.85′E).
+(1) No commercial fisher shall take fish from the waters of Porirua Harbour lying inside a straight line drawn between the 2 un-named headland points, from West Head (at 41°05.50′S and 174°51.20′E) to East Head (at 41°04.98′S and 174°51.85′E).
 
-(2) Notwithstanding subclause [(1)](#DLM107741) of this regulation, a commercial fisher may take crab from the waters described in that subclause by the method of potting.
+(2) Notwithstanding subclause (1), a commercial fisher may take crab from the waters described in that subclause by the method of potting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9A was inserted by regulation 5 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 9A: inserted, on 30 September 1993, by regulation 5 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280).
 - Regulation 9A(1): amended, on 1 October 2009, by [regulation 14](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271657) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
+- Regulation 9A(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 9A(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1170,8 +605,8 @@ No commercial fisher shall use a set net in the following waters:
 
 - (a) commences at a point on the coastline east of Wairaka Point at 41°01.84′S and 174°52.26′E; and
 - (b) then proceeds north to a prominent rock at 41°01.68′S and 174°52.26′E; and
-- (c) then proceeds generally northeast to a point on the coastline at 41°00.94′S and 174°54.96′E; and
-- (d) then proceeds generally southwest following the coastline to the point of commencement.
+- (c) then proceeds generally north-east to a point on the coastline at 41°00.94′S and 174°54.96′E; and
+- (d) then proceeds generally south-west following the coastline to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -1183,12 +618,12 @@ No commercial fisher shall use a set net in the following waters:
 
 #### 10 Taking paua and mussels prohibited from Cape Runaway to Blackhead Lighthouse
 
-No commercial fisher shall take or have in possession any paua or mussels taken from those waters below the mean high-water mark between Cape Runaway (at 37°32.30′S and 177°59.00′E) in the north, and Blackhead Lighthouse (at 40 degrees 13.2′S and 176 degrees 47.2′E) in the south, or from the waters within 1000 metres of the coast of Portland Island or the waters within 1000 metres of the coast of East Island.
+No commercial fisher shall take or have in possession any paua or mussels taken from those waters below the mean high-water mark between Cape Runaway (at 37°32.30′S and 177°59.00′E) in the north, and Blackhead Lighthouse (at 40°13.2′S and 176°47.2′E) in the south, or from the waters within 1 000 metres of the coast of Portland Island or the waters within 1 000 metres of the coast of East Island.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: amended, on 1 October 2009, by [regulation 16](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271661) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 7 to 10 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 10: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1196,7 +631,7 @@ No commercial fisher shall take or have in possession any paua or mussels taken 
 
 #### 11 Taking of finfish from Wairoa Hard prohibited
 
-No person shall take any finfish from all those waters of Hawke Bay enclosed by a line commencing at the mouth of the Moeangiangi River at a point 39°14.75′S and 177°01.32′E; then in a southeasterly direction to a point 39 degrees 16.6′S and 177 degrees 07.6′E; then in a northeasterly direction to a point 39 degrees 11.3′S and 177 degrees 21.2′E; then in a northwesterly direction to the Waihua River mouth to a point 39°05.51′S and 177°17.60′E; then along the mean high-water mark to the northernmost bank of the mouth of the Mohaka River (at 39 degrees 07.03′S and 177 degrees 11.03′E), then by a straight line to the southernmost bank of the mouth of the Mohaka River (at 39°07.22′S and 177°11.03′E); then along the mean high-water mark to the point of commencement.
+No person shall take any finfish from all those waters of Hawke Bay enclosed by a line commencing at the mouth of the Moeangiangi River at a point 39°14.75′S and 177°01.32′E; then in a south-easterly direction to a point 39°16.6′S and 177°07.6′E; then in a north-easterly direction to a point 39°11.3′S and 177°21.2′E; then in a north-westerly direction to the Waihua River mouth to a point 39°05.51′S and 177°17.60′E; then along the mean high-water mark to the northernmost bank of the mouth of the Mohaka River (at 39°07.03′S and 177°11.03′E), then by a straight line to the southernmost bank of the mouth of the Mohaka River (at 39°07.22′S and 177°11.03′E); then along the mean high-water mark to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -1210,44 +645,47 @@ No person shall take any finfish from all those waters of Hawke Bay enclosed by 
 
 #### 12 Shellfish prohibitions
 
-(1) *Paritu to Nuhaka River*: No commercial fisher shall take or have in possession any shellfish (except rock lobsters) taken from the area below the mean high-water mark between Paritu (at 38°56.90′S and 177°54.23′E) and the mouth of the Nuhaka River (at 39 degrees 03.5′S and 177 degrees 45′E), or from the waters within 2 nautical miles of Mahia Peninsula, or the waters within 2 nautical miles of Portland Island.
+(1) *Paritu to Nuhaka River*: no commercial fisher shall take or have in possession any shellfish (except rock lobsters) taken from the area below the mean high-water mark between Paritu (at 38°56.90′S and 177°54.23′E) and the mouth of the Nuhaka River (at 39°03.5′′S and 177°45′E), or from the waters within 2 nautical miles of Mahia Peninsula, or the waters within 2 nautical miles of Portland Island.
 
-(2) *Wellington Harbour:* No commercial fisher shall take by any fishing method or have in possession any shellfish (except rock lobsters and crabs) taken from the waters of Wellington Harbour lying inside a straight line drawn from Pencarrow Head low level light (at 41 degrees 21.7′S and 174 degrees 50.9′E) to Palmer Head (at 41°20.68′S and 174°49.27′E).
+(2) *Wellington Harbour*: no commercial fisher shall take by any fishing method or have in possession any shellfish (except rock lobsters and crabs) taken from the waters of Wellington Harbour lying inside a straight line drawn from Pencarrow Head low-level light (at 41°21.7′S and 174°50.9′E) to Palmer Head (at 41°20.68′S and 174°49.27′E).
 
-(3) *Wanganui River Mouth:* No commercial fisher shall take by any fishing method, or have in possession, any paua or mussels taken from those waters lying within 5 nautical miles due west of the mean high-water mark between Tirua Point (at 38°23.22′S and 174°38.06′E) and the Wanganui River mouth south mole (at 39 degrees 57.1′S and 174 degrees 59.9′E).
+(3) *Wanganui River mouth*: no commercial fisher shall take by any fishing method, or have in possession, any paua or mussels taken from those waters lying within 5 nautical miles due west of the mean high-water mark between Tirua Point (at 38°23.22′S and 174°38.06′E) and the Wanganui River mouth south mole (at 39°57.1′S and 174°59.9′E).
 
-(4) *Waikanae River Mouth:* No commercial fisher shall take by any fishing method, or have in possession, any paua, mussels, cockles, or pipis taken from those waters lying within 5 nautical miles due west of the mean high-water mark between the Waikanae River mouth (at 40 degrees 52.4′S and 175 degrees 00.4′E) and Turakirae Head (at 41°25.93′S and 174°55.10′E), and including those waters lying within 2 nautical miles of Mana Island (at 41 degrees 05.3′S and 174 degrees 47′E) and Kapiti Island (at 40 degrees 51.5′S and 174 degrees 55′E).
+(4) *Waikanae River mouth*: no commercial fisher shall take by any fishing method, or have in possession, any paua, mussels, cockles, or pipis taken from those waters lying within 5 nautical miles due west of the mean high-water mark between the Waikanae River mouth (at 40°52.4′S and 175°00.4′E) and Turakirae Head (at 41°25.93′S and 174°55.10′E); and including those waters lying within 2 nautical miles of Mana Island (at 41°05.3′S and 174°47′E) and Kapiti Island (at 40°51.5′S and 174°55′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12(1): amended, on 1 October 2009, by [regulation 18(1)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 12(1): amended, on 1 October 2009, by [regulation 18(1)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulation 12(1) was amended by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1991/165) by substituting the expression “2 nautical miles” for the expression “1000 metres” in both places where it occurred.
+- Regulation 12(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 12(1): amended, on 26 September 1991, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1991/165).
 - Regulation 12(2): amended, on 1 October 2009, by [regulation 18(2)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
+- Regulation 12(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 12(3): amended, on 1 October 2009, by [regulation 18(3)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
+- Regulation 12(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 12(4): amended, on 1 October 2009, by [regulation 18(4)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulations 12 to 14 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 12(4): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
 <a id="DLM107750"></a>
 
-#### 13 Taking of Kina prohibited in Wellington area
+#### 13 Taking of kina prohibited in Wellington area
 
-No commercial fisher shall take or have in possession any Kina taken from the following areas:
+No commercial fisher shall take or have in possession any kina taken from the following areas:
 
-- (a) Those waters enclosed by a straight line drawn from Paraparaumu Beach (at 40 degrees 53.20′S and 174 degrees 59.0′E) to the North Point of the entrance to Porirua Harbour (at 41°03.88′S and 174°50.46′E):
-- (b) Those waters enclosed by a straight line drawn from the North Point of the entrance to Porirua Harbour (at 41°03.88′S and 174°50.46′E) to Rock Point (at 41°07.77′S and 174°47.35′E):
-- (c) those waters enclosed by a straight line drawn from Red Rocks (at 41°21.6'S and 174°43.20'E) to Baring Head (at 41°24.60'S and 174°52.20'E) including Wellington Harbour.
+- (a) those waters enclosed by a straight line drawn from Paraparaumu Beach (at 40°53.20′S and 174°59.0′E) to the North Point of the entrance to Porirua Harbour (at 41°03.88′S and 174°50.46′E):
+- (b) those waters enclosed by a straight line drawn from the North Point of the entrance to Porirua Harbour (at 41°03.88′S and 174°50.46′E) to Rock Point (at 41°07.77′S and 174°47.35′E):
+- (c) those waters enclosed by a straight line drawn from Red Rocks (at 41°21.6′S and 174°43.20′E) to Baring Head (at 41°24.60′S and 174°52.20′E) including Wellington Harbour.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13 was substituted by regulation 6 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1993/280).
-- Regulations 12 to 14 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 13: substituted, on 30 September 1993, by regulation 6 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1993/280).
+- Regulation 13: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 13(a): amended, on 1 October 2009, by [regulation 19(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271664) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 13(b): amended, on 1 October 2009, by [regulation 19(2)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271664) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 13(b): amended, on 1 October 2009, by [regulation 19(2)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271664) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Paragraph (c) was substituted, as from 21 October 2004, by regulation [3](../2004/330-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290818) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/330).
+- Regulation 13(c): substituted, on 21 October 2004, by [regulation 3](../2004/330-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290818) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/330).
 
 </details>
 
@@ -1257,19 +695,19 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 (1) No commercial fisher shall take or have in possession any seaweed taken from any of the following areas:
 
-- (a) *Cape Kidnappers*: Within a 1 nautical mile radius of Cape Kidnappers (at 39°38.59′S and 177°05.73′E):
-- (b) *Porongahau Estuary*: Within a 3 nautical mile radius of Porongahau Estuary (at 40 degrees 15.4′S and 176 degrees 42.1′E):
-- (c) *Herbertville Beach*: Within a 2 nautical mile radius of Wainui River Mouth (at 40 degrees 29.8′S and 176 degrees 33.7′E):
-- (d) *Owahanga River Mouth and beach*: Within a 2 nautical mile radius of Owahanga River Mouth (at 40 degrees 40.8′S and 176 degrees 21.2′E):
-- (e) *Castlepoint*: Within a half nautical mile radius of the Castlepoint basin (at 40°54.02′S and 176°13.88′E):
-- (f) *Cape Palliser*: Within a 1 nautical mile radius of the Cape Palliser lighthouse (at 41°36.80′S and 175°17.40′E).
+- (a) *Cape Kidnappers*: within a 1 nautical mile radius of Cape Kidnappers (at 39°38.59′S and 177°05.73′E):
+- (b) *Porongahau Estuary*: within a 3 nautical mile radius of Porongahau River mouth (at 40°15.4′S and 176°42.1′E):
+- (c) *Herbertville Beach*: within a 2 nautical mile radius of Wainui River mouth (at 40°29.8′S and 176°33.7′E):
+- (d) *Owahanga River mouth and beach*: within a 2 nautical mile radius of Owahanga River mouth (at 40°40.8′S and 176°21.2′E):
+- (e) *Castlepoint*: within a half nautical mile radius of the Castlepoint basin (at 40°54.02′S and 176°13.88′E):
+- (f) *Cape Palliser*: within a 1 nautical mile radius of the Cape Palliser lighthouse (at 41°36.80′S and 175°17.40′E).
 
-(2) Nothing in subclause [(1)](#DLM107754) of this regulation shall apply to the taking of any seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
+(2) Nothing in subclause (1) shall apply to the taking of any seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13A was inserted by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1989/292).
-- Regulations 12 to 14 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 13A: inserted, on 1 November 1989, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 13A(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 13A(1)(a): amended, on 1 October 2009, by [regulation 20(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271665) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 13A(1)(e): amended, on 1 October 2009, by [regulation 20(2)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271665) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 13A(1)(f): amended, on 1 October 2009, by [regulation 20(3)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271665) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
@@ -1280,23 +718,26 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 #### 14 Restrictions on fishing around Sugar Loaf Islands
 
-(1) No commercial fisher shall take or have in possession any fish taken within the prescribed area other than as permitted under subclauses [(2)](#DLM107757) and [(3)](#DLM107757) of this regulation.
+(1) No commercial fisher shall take or have in possession any fish taken within the prescribed area other than as permitted under subclauses (2) and (3).
 
-(2) Subject to subclause [(3)](#DLM107757) of this regulation, any commercial fisher may take by trolling a combined total of 100 kingfish and kahawai within the prescribed area in any day.
+(2) Subject to subclause (3), any commercial fisher may take by trolling a combined total of 100 kingfish and kahawai within the prescribed area in any day.
 
-(3) Where more than one commercial fisher is on board any vessel, the maximum combined total of kingfish and kahawai that may be taken within the prescribed area from that vessel shall be 100.
+(3) Where more than 1 commercial fisher is on board any vessel, the maximum combined total of kingfish and kahawai that may be taken within the prescribed area from that vessel shall be 100.
 
 (4) No commercial fisher shall be in possession of any fishing gear within the prescribed area that is not permitted to be used in that area unless the gear is stowed or sealed in such a manner that it cannot readily be used for fishing.
 
 (5) For the purposes of this regulation—
 
-- (a) The expression **prescribed area** means the waters and islands bounded by a line commencing at the mean high-water mark drawn from a point 39°04.22′S and 174°01.19′E; then in a westerly direction to a point 39°03.83′S and 173°59.96′E then along the line of an arc of 900m radius from a point 39°03.38′S and 174°00.20′E on Waikaranga (Seal Rock) to a point 39°03.07′S and 173°59.72′E; then in a line to a point 39°02.43′S and 174°00.41′E; then along the line of an arc of 900 m radius from a point 39°02.74′S and 174°00.89′E on Matumahanga (Saddleback Island) to a point 39°02.37′S and 174°01.29′E; then along a line from the navigation light on the lee breakwater of Port Taranaki at 39°03.30′S and 174°02.68′E to a point where this line intersects the northwestern boundary of the New Plymouth Roadstead extended; then to a point where the northwestern boundary of the New Plymouth Roadstead crosses the mean high-water mark in the vicinity of Paritutu; then in a southwesterly direction along the mean high water mark to the point of commencement:
-- (b) The expression **trolling** means line fishing using an artificial lure with the line being towed by a vessel making way.
+- (a) the expression **prescribed area** means the waters and islands bounded by a line commencing at the mean high-water mark drawn from a point 39°04.22′S and 174°01.19′E; then in a westerly direction to a point 39°03.83′S and 173°59.96′E; then along the line of an arc of 900 m radius from a point 39°03.38′S and 174°00.20′E on Waikaranga (Seal Rock) to a point 39°03.07′S and 173°59.72′E; then in a line to a point 39°02.43′S and 174°00.41′E; then along the line of an arc of 900 m radius from a point 39°02.74′S and 174°00.89′E on Matumahanga (Saddleback Island) to a point 39°02.37′S and 174°01.29′E; then along a line from the navigation light on the lee breakwater of Port Taranaki at 39°03.30′S and 174°02.68′E to a point where this line intersects the north-western boundary of the New Plymouth Roadstead extended; then to a point where the north-western boundary of the New Plymouth Roadstead crosses the mean high-water mark in the vicinity of Paritutu; then in a south-westerly direction along the mean high-water mark to the point of commencement:
+- (b) the expression **trolling** means line fishing using an artificial lure with the line being towed by a vessel making way.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12 to 14 were amended, as from 1 October 2001, by regulation [4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulation 14(5)(a): amended, on 1 October 2009, by [regulation 21(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271666) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
+- Regulation 14(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14(4): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14(5)(a): amended, on 1 October 2009, pursuant to [regulation 21(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271666) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 14(5)(a): amended, on 1 October 2009, by [regulation 21(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271666) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 14(5)(a): amended, on 1 October 2009, by [regulation 21(c)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271666) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 14(5)(a): amended, on 1 October 2009, by [regulation 21(d)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271666) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
@@ -1313,7 +754,7 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14A was revoked, as from 1 October 2001, by regulation [5](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82122) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14A: revoked, on 1 October 2001, by [regulation 5](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82122) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1321,11 +762,11 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 <a id="DLM107765"></a>
 
-#### 14AA Fish, aquatic life, and seaweed that may be taken subject to competitive or individual quotas, method restrictions, etc.
+#### 14AA Fish, aquatic life, and seaweed that may be taken subject to competitive or individual quotas, method restrictions, etc
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14AA was revoked, as from 1 October 2001, by regulation [6](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82123) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” whenever they appear.
+- Regulation 14AA: revoked, on 1 October 2001, by [regulation 6](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82123) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1341,18 +782,20 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 (3) *\[Revoked\]*
 
-(4) No commercial fisher shall take any kina from the waters between the south bank of the Tukituki River at 39°36.1′S and 176°56.2′E) and the mouth of the Waipuka Stream (at 39°44.66′S and 177°00.64′E).
+(4) No commercial fisher shall take any kina from the waters between the south bank of the Tukituki River (at 39°36.1′S and 176°56.2′E) and the mouth of the Waipuka Stream (at 39°44.66′S and 177°00.64′E).
 
 (5) No commercial fisher shall take any kina from the waters of quota management area SUR2A or quota management area SUR2B or quota management area SUR8, for the purpose of sale, by any means other than hand-gathering.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulations 14B, 14C, 14F and 14L were amended, as from 1 October 2001, by regulation [7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “chief executive” for the words “Director General” whenever they appear.
-- Subclauses (1) to (3) were revoked, as from 2 October 2003, by regulation [4(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 14B: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 14B(1): revoked, on 2 October 2003, by [regulation 4(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 14B(2): revoked, on 2 October 2003, by [regulation 4(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 14B(3): revoked, on 2 October 2003, by [regulation 4(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
 - Regulation 14B(4): amended, on 1 October 2009, by [regulation 22](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271667) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Subclause (5) was amended, as from 2 October 2003, by regulation [4(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by substituting the words “quota management area SUR2A or quota management area SUR2B or quota management area SUR8” for the words “quota management area 2 or quota management area 8”.
+- Regulation 14B(4): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14B(5): amended, on 2 October 2003, by [regulation 4(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208862) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 14B(5): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1362,10 +805,7 @@ No commercial fisher shall take or have in possession any Kina taken from the fo
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulations 14B, 14C, 14F and 14L were amended, as from 1 October 2001, by regulation [7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “chief executive” for the words “Director General” whenever they appear.
-- Regulation 14C was revoked, as from 1 April 2004, by regulation [3](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250207) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
+- Regulation 14C: revoked, on 1 April 2004, by [regulation 3](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250207) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
 
 </details>
 
@@ -1379,8 +819,8 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 14D: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 14D: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1388,18 +828,21 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14E Restriction on method of fishing for octopus or hagfish
 
-(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock-lobster pot) to fish for any octopus or hagfish in the waters of quota management area 2 or quota management area 8.
+(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any octopus or hagfish in the waters of quota management area 2 or quota management area 8.
 
-(2) Nothing in subclause [(1)](#DLM107786) of this regulation shall apply to any commercial fisher who is lawfully fishing for any rock lobster in either of those waters.
+(2) Nothing in subclause (1) shall apply to any commercial fisher who is lawfully fishing for any rock lobster in either of those waters.
 
-(3) Nothing in subclause [(1)](#DLM107786) of this regulation shall apply to any commercial fisher who takes any octopus or hagfish as an inevitable consequence of the lawful taking of other fish, aquatic life, or seaweed.
+(3) Nothing in subclause (1) shall apply to any commercial fisher who takes any octopus or hagfish as an inevitable consequence of the lawful taking of other fish, aquatic life, or seaweed.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14E was inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Subclause (1) was amended, as from 1 October 2002, by regulation [3(1)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275), by substituting the words “octopus or hagfish” for the words “paddle crab, octopus, or hagfish”.
-- Subclause (3) was amended, as from 1 October 2002, by regulation [3(2)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275), by substituting the words “octopus or hagfish” for the words “paddle crab, octopus, or hagfish”.
+- Regulation 14E: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 14E heading: amended, on 1 October 2002, pursuant to [regulation 3](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14E(1): amended, on 1 October 2002, by [regulation 3(1)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14E(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14E(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14E(3): amended, on 1 October 2002, by [regulation 3(2)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14E(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1409,10 +852,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14F was inserted by regulation 4 Fisheries (Central Area Commercial Fishing) Regulation 1986, Amendment No 2 1989 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
-- Regulation 14F was amended, as from 1 October 2001, by regulation [7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “chief executive” for the words “Director General” whenever they appear.
-- Regulation 14F was revoked, as from 1 October 2002, by regulation [4](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156353) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14F: revoked, on 1 October 2002, by [regulation 4](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156353) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
 
 </details>
 
@@ -1422,43 +862,40 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14G Restrictions on use of nets and dredges
 
-(1) No commercial fisher shall use any trawl net, set net, or surrounding net to take any fish or aquatic life from the waters of quota management area 2 or quota management area 8, unless that method of netting is specifically authorised by a fishing permit held by that commercial fisher.
-
-(2) No commercial fisher shall use any dredge to take any fish or aquatic life from the waters of quota management area 2 or quota management area 8, unless that method is specifically authorised by a fishing permit held by that commercial fisher.
-
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14B to 14G were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 14G: revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM107799"></a>
 
 #### 14H Restriction on method of taking seaweed
 
-(1) No person shall take any seaweed from the waters of quota management area 2 or quota management area 8 by any method other than hand gathering.
+(1) No person shall take any seaweed from the waters of quota management area 2 or quota management area 8 by any method other than hand-gathering.
 
-(2) Nothing in subclause [(1)](#DLM107799) shall apply to the taking of seaweed of the class Rhodophyceae that is floating free and unattached, or that has been cast ashore.
+(2) Nothing in subclause (1) shall apply to the taking of seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 14H: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
 
 </details>
 
 <a id="DLM107901"></a>
 
-#### 14I Taking eels from waters of National Parks prohibited
+#### 14I Taking eels from waters of national parks prohibited
 
-(1) No commercial fisher shall take any eel from the waters of any National Park within quota management area 2 or quota management area 8.
+(1) No commercial fisher shall take any eel from the waters of any national park within quota management area 2 or quota management area 8.
 
-(2) For the purposes of this regulation, **National Park** means any area declared to be a National Park pursuant to the provisions of the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962).
+(2) For the purposes of this regulation, **national park** means any area declared to be a national park pursuant to the provisions of the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 14A to 14I were inserted, as from 1 November 1989, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulations 14I and 14J were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 14I: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
+- Regulation 14I: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1468,15 +905,15 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 (1) No commercial fisher shall take any rock lobster from the waters of quota management area 3, or be in possession of any rock lobster taken from those waters, or fish using any rock lobster pot in those waters, during—
 
-- (a) The month of May in any year
+- (a) the month of May in any year.
 - (b) *\[Revoked\]*
 - (c) *\[Revoked\]*
 
-(2) Notwithstanding subclause [(1)](#DLM107905) of this regulation, a commercial fisher may possess any rock lobster taken from the waters of quota management area 3 during any period specified in that subclause, if the rock lobster was taken from those waters on a day to which that subclause does not apply.
+(2) Notwithstanding subclause (1), a commercial fisher may possess any rock lobster taken from the waters of quota management area 3 during any period specified in that subclause, if the rock lobster was taken from those waters on a day to which that subclause does not apply.
 
-(3) No person shall sell or possess for sale or process rock lobster taken from the waters of quota management area 3 during any period specified in subclause [(1)](#DLM107905) of this regulation.
+(3) No person shall sell or possess for sale or process rock lobster taken from the waters of quota management area 3 during any period specified in subclause (1).
 
-(4) Notwithstanding subclause [(3)](#DLM107905) of this regulation, a person may sell or possess for sale or process any rock lobster taken from the waters of quota management area 3 in any period specified in subclause [(1)](#DLM107905) of this regulation, if the rock lobster was taken from those waters on a day to which subclause [(1)](#DLM107905) of this regulation does not apply.
+(4) Notwithstanding subclause (3), a person may sell or possess for sale or process any rock lobster taken from the waters of quota management area 3 in any period specified in subclause (1), if the rock lobster was taken from those waters on a day to which subclause (1) does not apply.
 
 (5) *\[Revoked\]*
 
@@ -1488,18 +925,16 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14J was inserted, as from 22 April 1993, by regulation 2 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 4 (SR 1993/46).
-- Regulation 14J was substituted, as from 18 June 1993, by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Regulation 14J was substituted, as from 1 April 1996, by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-- Subclause (1)(a) was amended, as from 31 August 2002, by regulation [3(1)(a)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246) by omitting the word “; or”.
-- Subclause (1)(b) was substituted, as from 1 September 2000, by regulation [3(1)](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6923) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158).
-- Subclause (1)(b) was revoked, as from 31 August 2002, by regulation [3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Subclause (1)(c) was inserted, as from 1 September 2000, by regulation [3(1)](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6923) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158).
-- Subclause (1)(c) was revoked, as from 31 August 2002, by regulation [3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Subclause (5) was revoked, as from 31 August 2002, by regulation [3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Subclauses (6) and (8) were amended, as from 1 September 2000, by regulation [3(2)](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6923) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158) by inserting the words “, or during the month of September in the year 2000”.
-- Subclauses (6) to (8) were revoked, as from 31 August 2002, by regulation [3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulations 14I and 14J were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they appear.
+- Regulation 14J: substituted, on 1 April 1996, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 14J(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14J(1)(a): amended, on 31 August 2002, by [regulation 3(1)(a)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(1)(b): revoked, on 31 August 2002, by [regulation 3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(1)(c): revoked, on 31 August 2002, by [regulation 3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14J(5): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(6): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(7): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J(8): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
 
 </details>
 
@@ -1507,24 +942,26 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14K Concession relating to male spiny rock lobster
 
-(1) Notwithstanding regulation 37 of the Fisheries (Commercial Fishing) Regulations 2001, but subject to regulation 41 of those regulations, any person authorised under a quota to take spiny rock lobster from quota management area 3 may take or be in possession of or sell to a licensed fish receiver an undersize male spiny rock lobster, if—
+(1) Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to regulation [41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised under a quota to take spiny rock lobster from quota management area 3 may take or be in possession of or sell to a licensed fish receiver an undersize male spiny rock lobster, if—
 
-- (a) The spiny rock lobster is taken from quota management area 3 during the months of June, July, or August in any year, or during the month of September in the year 2000; and
-- (b) Either—
-  - (i) The spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying within quota management area 3; or
-  - (ii) The spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying outside quota management area 3 with the prior approval of the chief executive of the Ministry of Fisheries, and in accordance with such conditions as the chief executive imposes; and
-- (c) The spiny rock lobster is, or (if on board a fishing vessel) is to be, delivered and sold to a licensed fish receiver; and
-- (d) The width of the tail of the spiny rock lobster is not less than 52mm when measured in accordance with regulation [14L](#DLM107924) of these regulations.
+- (a) the spiny rock lobster is taken from quota management area 3 during the months of June, July, or August in any year, or during the month of September in the year 2000; and
+- (b) either—
+  - (i) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying within quota management area 3; or
+  - (ii) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying outside quota management area 3 with the prior approval of the chief executive of the Ministry of Fisheries, and in accordance with such conditions as the chief executive imposes; and
+- (c) the spiny rock lobster is, or (if on board a fishing vessel) is to be, delivered and sold to a licensed fish receiver; and
+- (d) the width of the tail of the spiny rock lobster is not less than 52 mm when measured in accordance with [regulation 14L](#DLM107924).
 
-(2) Notwithstanding regulation 37(2) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to regulation [14M](#DLM107928) of these regulations, a licensed fish receiver may sell or possess or process a male spiny rock lobster, or male spiny rock lobster tail, taken in accordance with subclause [(1)](#DLM107918) of this regulation.
+(2) Notwithstanding [regulation 37(2)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 14M](#DLM107928) of these regulations, a licensed fish receiver may sell or possess or process a male spiny rock lobster, or male spiny rock lobster tail, taken in accordance with subclause (1) of this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14J was substituted and regulations 14K to 14M were inserted, as from 18 June 1993, by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Subclause (1) was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 37 of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 27 of the Fisheries (Commercial Fishing) Regulations 1986”. Subclause (1) was further amended, by substituting the expression “regulation 41” for the expression “regulation 29”.
-- Subclause (1) was amended, as from 31 March 2003, by regulation [4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23), by substituting the words “quota management area 3” for the words “the Gisborne Concession Area” wherever they occur.
-- Subclause (1)(a) was amended, as from 1 September 2000, by regulation [4](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6924) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158) by inserting, after the word “year”, the words “, or during the month of September in the year 2000”.
-- Subclause (2) was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 37(2) of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 27(2) of the Fisheries (Commercial Fishing) Regulations 1986”.
+- Regulation 14K: substituted, on 1 April 1996, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 14K(1): amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14K(1)(a): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14K(1)(a): amended, on 1 September 2000, by [regulation 4](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6924) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158).
+- Regulation 14K(1)(b)(i): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14K(1)(b)(ii): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14K(2): amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1532,21 +969,22 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14L Method of measurement of male spiny rock lobster tail
 
-(1) For the purposes of regulation [14K](#DLM107918) of these regulations the width of the tail of a male spiny rock lobster shall be measured in accordance with regulation 38 of the Fisheries (Commercial Fishing) Regulations 2001, subject to the following modifications:
+(1) For the purposes of [regulation 14K](#DLM107918), the width of the tail of a male spiny rock lobster shall be measured in accordance with [regulation 38](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77075) of the Fisheries (Commercial Fishing) Regulations 2001, subject to the following modifications:
 
-- (a) References in that regulation to the expression “54” (wherever it occurs) shall be read as if there were substituted for that expression (in each case) the expression “52”:
-- (b) Instead of measuring a male spiny rock lobster by means of the tail width measuring device referred to in that regulation, the rock lobster shall be measured by means of a tail width measuring device supplied by the chief executive and bearing a MAF mark and identifying number, and consisting of a handle with an attachment comprising one set of rigid calliper type arms. This set of calliper type arms has one arm that bears a raised L- shaped projection (hereinafter called the measuring bar), and a second arm that is marked with a line some 2mm away from and parallel to the projected edge of the central column of the device, and the expressions “52” and “M”, and is inscribed with the words “CRA3 Gisborne Concession”.
+- (a) references in that regulation to the expression “54” (wherever it occurs) shall be read as if there were substituted for that expression (in each case) the expression “52”:
+- (b) instead of measuring a male spiny rock lobster by means of the tail width measuring device referred to in that regulation, the rock lobster shall be measured by means of a tail width measuring device supplied by the chief executive and bearing a MAF mark and identifying number, and consisting of a handle with an attachment comprising 1 set of rigid calliper type arms. This set of calliper type arms has one arm that bears a raised L-shaped projection (hereinafter called the measuring bar), and a second arm that is marked with a line some 2 mm away from and parallel to the projected edge of the central column of the device, and the expressions “52” and “M”, and is inscribed with the words “CRA3 Gisborne concession”.
 
-(2) The measurement of the tail width of a male spiny rock lobster by a tail width measuring device supplied by the chief executive and bearing an MAF mark and an identifying number shall not be in accordance with subclause [(1)](#DLM107924) of this regulation unless the device is referred to in a report that—
+(2) The measurement of the tail width of a male spiny rock lobster by a tail width measuring device supplied by the chief executive and bearing an MAF mark and an identifying number shall not be in accordance with subclause (1) unless the device is referred to in a report that—
 
-- (a) Is issued by either the Measurement Standards Laboratory of New Zealand (as defined in the [National Standards Regulations 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md)) or an Inspector of Weights and Measures or accredited person as defined in section [2](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102247) of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241)); and
-- (b) Certifies the device as an accurate tail width measuring device.
+- (a) is issued by either the Measurement Standards Laboratory of New Zealand (as defined in the [National Standards Regulations 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md)) or an Inspector of Weights and Measures or accredited person (as defined in [section 2](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102247) of the Weights and Measures Act 1987); and
+- (b) certifies the device as an accurate tail width measuring device.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14J was substituted and regulations 14K to 14M were inserted, as from 18 June 1993, by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Subclause (1) was amended, as from 1 October 2001, by regulation [9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261), by substituting the words “regulation 38 of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 28 of the Fisheries (Commercial Fishing) Regulations 1986”.
-- Regulations 14B, 14C, 14F and 14L were amended, as from 1 October 2001, by regulation [7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “chief executive” for the words “Director General” whenever they appear.
+- Regulation 14L: inserted, on 18 June 1993, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
+- Regulation 14L(1): amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14L(1)(b): amended, on 1 October 2001, by [regulation 7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 14L(2): amended, on 1 October 2001, by [regulation 7](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82124) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
 
@@ -1554,18 +992,17 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14M Processing and sale of quota management area 3 male spiny rock lobster
 
-(1) Any person who sells or possesses or processes male spiny rock lobsters or male spiny rock lobster tails pursuant to the authority of regulation [14K](#DLM107918) of these regulations shall ensure that, except as otherwise authorised by these regulations,—
+(1) Any person who sells or possesses or processes male spiny rock lobsters or male spiny rock lobster tails pursuant to the authority of [regulation 14K](#DLM107918) shall ensure that, except as otherwise authorised by these regulations,—
 
-- (a) All tailing and processing of male spiny rock lobsters and processing of male spiny rock lobster tails is carried out by a licensed fish receiver; and
-- (b) Male spiny rock lobsters and male spiny rock lobster tails are held in a container clearly and legibly marked with the words “Gisborne Rock Lobsters”.
+- (a) all tailing and processing of male spiny rock lobsters and processing of male spiny rock lobster tails is carried out by a licensed fish receiver; and
+- (b) male spiny rock lobsters and male spiny rock lobster tails are held in a container clearly and legibly marked with the words “Gisborne rock lobsters”.
 
-(2) No licensed fish receiver shall sell or otherwise transfer to any person within New Zealand other than a licensed fish receiver any rock lobster with a tail, or any rock lobster tail, measuring less than 54mm.
+(2) No licensed fish receiver shall sell or otherwise transfer to any person within New Zealand other than a licensed fish receiver any rock lobster with a tail, or any rock lobster tail, measuring less than 54 mm.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14J was substituted and regulations 14K to 14M were inserted, as from 18 June 1993, by regulation 3 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Regulation 14M was substituted, as from 1 April 1996, by regulation 4 Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-- The heading to regulation 14M was amended, as from 31 March 2003, by regulation [5](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183409) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23), by substituting the words “quota management area 3” for the words “Gisborne Concession Area”.
+- Regulation 14M: substituted, on 1 April 1996, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 14M heading: amended, on 31 March 2003, by [regulation 5](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183409) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
 
 </details>
 
@@ -1575,8 +1012,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15 were amended, as from 1 October 2001, by regulation [3](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261) by substituting the words “commercial fisher” for the words “commercial fisherman”.
-- Regulation 15 was revoked, as from 5 January 2006, by regulation [3](../2005/315-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2005.md#DLM360053) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2005 (SR 2005/315).
+- Regulation 15: revoked, on 5 January 2006, by [regulation 3](../2005/315-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2005.md#DLM360053) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2005 (SR 2005/315).
 
 </details>
 
@@ -1586,22 +1022,21 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or [(5)](#DLM107772), [14D](#DLM107783), or [14E](#DLM107786).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or (5), [14D](#DLM107783), or [14E](#DLM107786).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [9B](#DLM2416035), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), and [14M](#DLM107928).
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [9B](#DLM2416035), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), and [14M](#DLM107928).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16 was substituted, as from 1 October 2001, by regulation [8](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82125) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Subclause (1) was amended, as from 2 October 2003, by regulation [5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by substituting the expression “14B(4) or (5)” for the expression “14B(3), (4), or (5)”.
-- Subclause (1) was amended, as from 1 April 2004, by regulation [4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69) by omitting the expression “14C(1),”.
+- Regulation 16: substituted, on 1 October 2001, by [regulation 8](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82125) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 16(1): amended, on 1 April 2004, by [regulation 4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
+- Regulation 16(1): amended, on 2 October 2003, by [regulation 5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
 - Regulation 16(2): amended, on 1 October 2009, by [regulation 23](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271668) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 16(2): amended, on 1 June 2009, by [regulation 4](../2009/101-fisheries-central-area-commercial-fishing-amendment-regulations-2009.md#DLM1934307) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/101).
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 6](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563211) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
-- Subclause (2) was amended, as from 11 July 2002, by regulation 3 Fisheries (Central Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/160) by inserting the expression “14B(1),” before the expression “14B(2),”.
-- Subclause (2) was amended, as from 1 October 2002, by regulation [5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275), by omitting the expression “14F,”.
-- Subclause (2) was amended, as from 2 October 2003, by regulation [5(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by omitting the expression “14B(1), 14B(2),”.
-- Subclause (2) was amended, as from 1 April 2004, by regulation [4(2)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69) by omitting the expression “14C(2) or (3),”.
+- Regulation 16(2): amended, on 1 April 2004, by [regulation 4(2)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
+- Regulation 16(2): amended, on 2 October 2003, by [regulation 5(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 16(2): amended, on 1 October 2002, by [regulation 5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
 
 </details>
 
@@ -1611,18 +1046,18 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 The following notices are hereby revoked—
 
-- (a) The Fisheries (Palmerston North Commercial Fishing Restrictions) Notice 1983 (SR 1983/312):
-- (b) The Fisheries (Hastings Commercial Fishing Restrictions) Notice 1984, published in the *Gazette* of 1984 at p 576.
+- (a) Fisheries (Palmerston North Commercial Fishing Restrictions) Notice 1983 (SR 1983/312):
+- (b) the Fisheries (Hastings Commercial Fishing Restrictions) Notice 1984, published in the *Gazette* of 1984 at p 576.
 
 <a id="DLM107946"></a>
 
 ## Schedule 1 Mohaka River catchment
 
-r [3(2)(a)](#DLM107693)
+[r 3(2)(a)](#DLM107693)
 
 <details><summary>Amendment history</summary>
 
-- Schedules 1 to 3 were inserted, as from 13 January 2005, by regulation [4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
+- Schedule 1: added, on 13 January 2005, by [regulation 4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
 
 </details>
 
@@ -1636,7 +1071,7 @@ The Mohaka River catchment comprises the waters enclosed by a line—
 - (6) following the high points along the ridge line adjacent to the Pukahu Road past a trig named Puketikitiki, along the high points adjacent to the Putere Road, passing on the eastern side of a trig named Pihanui No 2, around the headwaters of the Otara Stream, and following the ridge line through a trig named Pukakaramea; then
 - (7) in a generally westerly direction to a trig named Te Ihuorurumaioterangi, a trig named HML No 2, the high point Te Rata (598 m), and a high point of 682 m, and crossing the Te Hoe Road lying to the west of the headwaters of the Mangahopai Stream; then
 - (8) lying adjacent to the southern side of the Te Hoe Road before reaching a high point of approximately 942 m near the junction between Lake Road and Te Hoe Road (Maungataniwha Forest); then
-- (9i) proceeding in a generally northerly direction adjacent to the tributaries and headwaters of the Mangahouanga Stream, passing by a high point of approximately 957 m near the end of Stihl Road; then
+- (9) proceeding in a generally northerly direction adjacent to the tributaries and headwaters of the Mangahouanga Stream, passing by a high point of approximately 957 m near the end of Stihl Road; then
 - (10) proceeding to 2 high points of approximately 998 m and 730 m at the headwaters of the Tatua Stream; then
 - (11) proceeding in a generally westerly direction around the headwaters of the Mangahouanga Stream to the southern of 2 high points of approximately 1 020 m; then
 - (12) following the ridge line in a generally south-westerly direction to a high point of approximately 1 001 m, traversing a saddle in a generally northerly direction to high points of approximately 910 m, 962 m, 1 115 m, and 1 145 m at the headwaters of the Mangakahia Stream; then
@@ -1658,7 +1093,7 @@ The Mohaka River catchment comprises the waters enclosed by a line—
 - (28) proceeding in a generally southerly direction to a trig named Wairango No 2 at the headwaters of the Mangakahakaha Stream, and high points of approximately 876 m and 854 m, crossing Homestead Road; then
 - (29) continuing along the high points of approximately 1 005 m, crossing Clements Mill Road, to a high point named Manawakarau (1 009 m) at the headwaters of the Ngararanui Stream, continuing to high points of approximately 1 173 m, Te Iringa, around the headwaters of the Tikitiki Stream, to a high point named Whangatikitiki, continuing to follow the ridge line; then
 - (30) across the Kaipo Saddle, to a high point of approximately 1 097 m, around the headwaters of the Cascade Stream to a high point named Maungaorangi (1 436 m), and to a high point of approximately 1 319 m, around the headwaters of the Oamaru River to a high point named Pukekotare (1 266 m); then
-- (31) proceeding in a generally south-easterly direction to the Waitawhero Saddle, around the Waitawhero Stream head-waters to the Otorehinaiti Saddle, the Mangapapa Saddle, around the headwaters of the Mangatainoka River passing high points of approximately 1 260 m, 1 259 m, 1 269 m, and 1 429 m, the named high point Te Pukeohikarua (1 455 m), the headwaters of the Makino River (near a high point named Venison Top), a high point named Whetu (1 650 m), and a trig named North Kaweka 65A; then
+- (31) proceeding in a generally south-easterly direction to the Waitawhero Saddle, around the Waitawhero Stream headwaters to the Otorehinaiti Saddle, the Mangapapa Saddle, around the headwaters of the Mangatainoka River passing high points of approximately 1 260 m, 1 259 m, 1 269 m, and 1 429 m, the named high point Te Pukeohikarua (1 455 m), the headwaters of the Makino River (near a high point named Venison Top), a high point named Whetu (1 650 m), and a trig named North Kaweka 65A; then
 - (32) near the trig named Kaweka, proceeding in a generally easterly direction down the Makahu Spur around the southern side of the Pinnacle Stream to the end of the Kaweka Road; then
 - (33) generally following the high points adjacent to the road to an unnamed trig of approximately 1 083 m, a high point of approximately 869 m, and the road junction between Kaweka Road and Lotkow Road; then
 - (34) proceeding around the southern side of the tributaries of the Anawhenua Stream, crossing the Pakaututu Road at the northern end of the Balls Clearing Reserve, to a trig numbered 12411 at the headwaters of the Mangatutu Stream; then
@@ -1667,18 +1102,18 @@ The Mohaka River catchment comprises the waters enclosed by a line—
 - (37) proceeding in a generally north-easterly direction to a trig named A (812 m), and high points of approximately 767 m, 875 m, and 990 m (Te Waka Range), and a trig named Te Waka No 2, then across State Highway 5 near the Titiokura Summit to trigs named E No 2 (852 m), Wakaateo No 2, Kopua No 2, and Taraponui No 2, and following the Maungaharuru Range, passing through trigs named XIII and Kokohitoa XXVIII; then
 - (38) proceeding along the high ground adjacent to the southern-most section of Borrie Road, then along Anaura Road, Willowflat Road, across State Highway 2, to a trig named Kotaumataopurua (near Haliburton Road), along the high ground to a trig numbered XX (331 m), following Ponui Road, then around the headwaters of the Coquet Stream to a trig named Mohaka 85 (249 m); then
 - (39) proceeding along the Mohaka Coast Road to a point at NZMS 260-W19, 710230; then
-- (40) proceeding in a generally southerly direction to the coast adjacent to the end of Mclvor Road, and the mean high-water mark at approximately NZMS 260-W19, 714220; then
+- (40) proceeding in a generally southerly direction to the coast adjacent to the end of McIvor Road, and the mean high-water mark at approximately NZMS 260-W19, 714220; then
 - (41) proceeding along the mean high-water mark, across the mouth of the Mohaka River, to the point of commencement.
 
 <a id="DLM107948"></a>
 
 ## Schedule 2 Whanganui River catchment
 
-r [3(2)(c)](#DLM107693)
+[r 3(2)(c)](#DLM107693)
 
 <details><summary>Amendment history</summary>
 
-- Schedules 1 to 3 were inserted, as from 13 January 2005, by regulation [4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
+- Schedule 2: added, on 13 January 2005, by [regulation 4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
 
 </details>
 
@@ -1698,7 +1133,7 @@ The Whanganui River catchment comprises the waters enclosed by a line—
 - (12) proceeding in a generally southerly direction to high points of approximately 405 m (passing tributaries of the Whitianga Stream, and headwaters of the Kohuratahi Stream), and 314 m (near the junction of the Kohuratahi and Putikituna Roads), a trig numbered 11052, past Canoe Flat to a trig numbered 11081, then high points of approximately 395 m and 371 m; then
 - (13) proceeding in a generally easterly direction to a trig numbered 11085, then to the junction of the Tangarakau River with the Whanganui River (at NZMS 260-R20, 725168); then
 - (14) proceeding to a high point on the true right side of the Tangarakau River of approximately 243 m; then
-- (15) proceeding in a generally northeasterly direction to high points of approximately 399 m, 492 m (Waiamaru), 391 m (Heao), 518 m (Tukutahora), and 439 m (around the head-waters of the Ohuraiti Stream); then
+- (15) proceeding in a generally north-easterly direction to high points of approximately 399 m, 492 m (Waiamaru), 391 m (Heao), 518 m (Tukutahora), and 439 m (around the headwaters of the Ohuraiti Stream); then
 - (16) proceeding in a generally easterly direction to a high point of approximately 279 m (above the Ngatukuwaru Reach of the Whanganui River), to the junction of the Ohura River with the Whanganui River; then
 - (17) proceeding in a generally northerly direction to high points of approximately 380 m, 409 m (Taumatamaire), and 370 m, along Koiro Road (adjacent to a trig named Otu), across River Road to high points of approximately 397 m, and 398 m (adjacent to the Kururau Road), a trig numbered 10141 (named Parapara, at the southern side of the Nihoniho Forest), and further high points Te Tawa (554 m, at the headwaters of the Kakahi Stream) and Timi (553 m); then
 - (18) proceeding in a generally north-easterly direction to a high point named Opotiki (569 m); then
@@ -1715,7 +1150,7 @@ The Whanganui River catchment comprises the waters enclosed by a line—
 - (29) proceeding in a generally southerly direction around the western side of the Mangaetoroa Stream headwaters, crossing Mangaeturoa North Road, passing the headwaters of the Aramahoe Stream, reaching a trig named Okahurea (682 m), then to a high point of approximately 637 m, then a trig named Waipuna (749 m), following the Waipuna Road and ridge line to a trig called Ngarakauwhakarara (654 m, at the headwaters of the Whataumu Stream), then high points of approximately 576 m, and 650 m (at the headwaters of the Motuaruhe Stream), Te Konia (676 m), 621 m, and Harawera (681 m); then
 - (30) proceeding in a generally south-westerly direction along the Koriniti Harawira Road at the headwaters of the Raupiu Stream to high points of approximately 624 m, Paotamariki (615 m, on the southern side of the Aramaire Stream), and 593 m; then
 - (31) proceeding in a generally southerly direction to a trig named Tauakira (715 m), then to high points of approximately 620 m, 597 m, and 580 m, joining the Parihauhau Road at the headwaters of the Kahakaha Stream, continuing past high points of approximately 429 m and 275 m; then
-- (32) proceeding around the headwaters of the Kaparu Stream to high points of approximately 263 m, 268 m (where the line crosses State Highway 4), 391 m (north-eastern part of Lismore Forest), Tutu (372 m, at the headwaters of the Waimatao Stream), and 286 m, a trig named Mt Mitchell (315 m), high points of approximately 297 m (adjacent to the airstrip), 272 m (at the headwaters of the Kaukatea Stream), 239 m, and 224 m (at the end of Denlair Road), reaching the Kauangaroa Road, continuing around the head-waters of the Matarawa Stream; then
+- (32) proceeding around the headwaters of the Kaparu Stream to high points of approximately 263 m, 268 m (where the line crosses State Highway 4), 391 m (north-eastern part of Lismore Forest), Tutu (372 m, at the headwaters of the Waimatao Stream), and 286 m, a trig named Mt Mitchell (315 m), high points of approximately 297 m (adjacent to the airstrip), 272 m (at the headwaters of the Kaukatea Stream), 239 m, and 224 m (at the end of Denlair Road), reaching the Kauangaroa Road, continuing around the headwaters of the Matarawa Stream; then
 - (33) proceeding in a generally westerly direction over the Marton New Plymouth Railway tunnel, crossing Station Road (Fordell) and roads to Onedia and Aird, Union Line road, near the end of Holmwood Road, State Highway 3, and Kaitoke Road; then
 - (34) proceeding around the northern side of Kaitoke Lake, to a high point of approximately 42 m to the north of Kaitoke Stream, crossing Airport and Landguard Roads, to a trig named Landguard (38 m); then
 - (35) proceeding to the mean high-water mark of the Whanganui River directly below the trig named Landguard, and following the true west bank of the Whanganui River to the westernmost point of the southern mouth (at approximately NZMS 260-R22, 798378); then
@@ -1725,11 +1160,11 @@ The Whanganui River catchment comprises the waters enclosed by a line—
 
 ## Schedule 3 Catchments containing Pencarrow lakes
 
-r [3(2)(e)](#DLM107693)
+[r 3(2)(e)](#DLM107693)
 
 <details><summary>Amendment history</summary>
 
-- Schedules 1 to 3 were inserted, as from 13 January 2005, by regulation [4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
+- Schedule 3: added, on 13 January 2005, by [regulation 4](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305316) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004 (SR 2004/440).
 
 </details>
 
@@ -1740,14 +1175,12 @@ The catchments containing the Pencarrow lakes comprise the Pencarrow lakes (Lake
 - (3) proceeding in a north-westerly direction to the easternmost lighthouse for Pencarrow Head; then
 - (4) proceeding in a generally northerly direction along the ridge line to Mt Cameron, and high points of 188 m, a saddle above Camp Bay, a high point of 178 m, a trig named Hawtrey (AA; 343 m), and a trig called Lowry (BB; 373 m) at the headwaters of the Gollans Stream; then
 - (5) proceeding in a generally southerly direction along the ridge line to high points of approximately 360 m, 285 m, 232 m, 238 m, and Sugarloaf (302 m), and along the Link Ridge to the Valley View Hill (east of Lake Kohangatera), and Finger Hill (at NZMS 260-R28, 670799); then
-- (6) following a four-wheel drive track part-way down to the coast and continuing in a straight line to the memorial of the SS Paiaka (at NZMS 260-R28, 663795) and onto the mean high-water mark (at NZMS 260-R28, 663795); then
+- (6) following a four-wheel drive track part-way down to the coast and continuing in a straight line to the memorial of the *SS Paiaka* (at NZMS 260-R28, 663795) and onto the mean high-water mark (at NZMS 260-R28, 663795); then
 - (7) proceeding to the point of commencement.
 
-P G MILLEN,
+P G Millen,<br>Clerk of the Executive Council.
 
-Clerk of the Executive Council.
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1755,15 +1188,48 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271640) (SR 2009/241)
 
@@ -1771,4 +1237,46 @@ This eprint has not been officialised. For more information about officialisatio
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688273) (SR 2008/403)
 
-[Fisheries (Central Area Commercial Fishing) Amendment Regulations](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563200) 2008 (SR 2008/269)
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563200) (SR 2008/269)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2005](../2005/315-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2005.md#DLM360046) (SR 2005/315)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 4) 2004](../2004/440-fisheries-central-area-commercial-fishing-amendment-regulations-no-4-2004.md#DLM305308) (SR 2004/440)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2004](../2004/330-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290811) (SR 2004/330)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250200) (SR 2004/69)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208853) (SR 2003/225)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM181898) (SR 2003/23)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156345) (SR 2002/275)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142235) (SR 2002/246)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82109) (SR 2001/261)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2001](../2001/156-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM58733) (SR 2001/156)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2001](../2001/66-fisheries-central-area-commercial-fishing-amendment-regulations-2001.md#DLM24804) (SR 2001/66)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6916) (SR 2000/158)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 1998](../1998/303-fisheries-central-area-commercial-fishing-amendment-regulations-1998.md#DLM262381) (SR 1998/303)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1995/232)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1993/280)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1991/165)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292)
+
+Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/252)
