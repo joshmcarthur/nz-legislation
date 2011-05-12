@@ -10,9 +10,9 @@ gazetted: "1994-12-01"
 
 # Child Support (Specified Rate of Interest on Underestimations) Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/268/en/1994-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/268-child-support-specified-rate-of-interest-on-underestimations-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/268/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 1994
+**Version as at:** 12 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Child Support (Specified Rate of Interest on Underestimations) Regulations 1994: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 235(1)(ca)](../../../act/public/1991/142-child-support-act-1991.md#DLM257352) of the Child Support Act 1991, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -70,7 +76,7 @@ Date of notification in *Gazette*: 1 December 1994.
 
 ### 1 General
 
-This is a reprint of the Child Support (Specified Rate of Interest on Underestimations) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 2 December 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Child Support (Specified Rate of Interest on Underestimations) Regulations 1994. The reprint incorporates all the amendments to the regulations as at 12 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -110,3 +116,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
