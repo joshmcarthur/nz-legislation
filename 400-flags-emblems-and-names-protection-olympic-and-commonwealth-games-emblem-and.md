@@ -10,7 +10,9 @@ gazetted: "2001-12-19"
 
 # Flags, Emblems, and Names Protection (Olympic and Commonwealth Games Emblem and Words) Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/400/en/2001-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/400-flags-emblems-and-names-protection-olympic-and-commonwealth-games-emblem-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/400/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
 
 Silvia Cartwright, Governor-General
 
@@ -19,6 +21,18 @@ Silvia Cartwright, Governor-General
 At Wellington this 17th day of December 2001
 
 Present:<br>The Hon Jim Anderton presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This order is administered by the Ministry for Culture and Heritage.
+
+<details><summary>Amendment history</summary>
+
+- Flags, Emblems, and Names Protection (Olympic and Commonwealth Games Emblem and Words) Order 2001: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 Pursuant to [section 26A](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52252) of the Flags, Emblems, and Names Protection Act 1981, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -133,4 +147,18 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 19 December 2001.
 
-This order is administered by the Ministry for Culture and Heritage.
+**Notes**
+
+### 1 General
+
+This is an eprint of the Flags, Emblems, and Names Protection (Olympic and Commonwealth Games Emblem and Words) Order 2001. The eprint incorporates all the amendments to the order as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
