@@ -10,7 +10,21 @@ gazetted: "1996-05-30"
 
 # State-Owned Enterprises (Crown Forestry Management Limited) Order 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/122/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/122/en/2011-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This order is administered in the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- State-Owned Enterprises (Crown Forestry Management Limited) Order 1996: revoked, on 12 May 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md) of the Regulatory Reform (Revocations) Order 2011 (SR 2011/99).
+
+</details>
 
 PURSUANT to section [30A](../../../act/public/1986/124-state-owned-enterprises-act-1986.md#DLM98434) of the [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md#DLM97376) (as inserted by section 3 of the State-Owned Enterprises Amendment Act 1994), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister for State Owned Enterprises (that Minister being satisfied that the name of the State enterprise known as New Zealand Forestry Corporation Limited has been changed to Crown Forestry Management Limited and that a certificate of incorporation recording that change of name and dated 23 November 1995 has been issued to that State enterprise under section 32A(2)(b) of the Companies Act 1955), hereby makes the following order.
 
@@ -75,4 +89,18 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in Gazette: 30 May 1996.
 
-This order is administered in the Treasury.
+**Notes**
+
+### 1 General
+
+This is an eprint of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996. The eprint incorporates all the amendments to the order as at 12 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulatory Reform (Revocations) Order 2011 (SR 2011/99): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/99-regulatory-reform-revocations-order-2011.md)
