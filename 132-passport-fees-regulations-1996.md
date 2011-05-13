@@ -10,9 +10,9 @@ gazetted: "1996-05-30"
 
 # Passport (Fees) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/132/en/2005-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/132/en/2011-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 November 2005
+**Version as at:** 13 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -64,16 +64,18 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Fees
 
-(1) The fees set out in [Part 1](#DLM211697) of the Schedule are payable for the matters set out in that Part, with different fees payable for—
+(1) Subject to [regulation 7A](#DLM3818615), the fees set out in [Part 1](#DLM211697) of the Schedule are payable for the matters set out in that Part, with different fees payable for—
 
 - (a) an application lodged at a passports office in New Zealand or forwarded to a passports office in New Zealand from a New Zealand overseas mission or New Zealand overseas post; and
 - (b) an application lodged at a passports office in London or Sydney or forwarded to a passports office in London or Sydney from a New Zealand overseas mission or New Zealand overseas post.
 
-(2) The fees set out in [Part 2](#DLM211699) of the Schedule are payable for the matters set out in that Part, being services provided by a New Zealand overseas mission or New Zealand overseas post (not being a passports office in London or Sydney).
+(2) Subject to [regulation 7A](#DLM3818615), the fees set out in [Part 2](#DLM211699) of the Schedule are payable for the matters set out in that Part, being services provided by a New Zealand overseas mission or New Zealand overseas post (not being a passports office in London or Sydney).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: substituted, on 4 November 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
+- Regulation 3(1): amended, on 13 May 2011, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) of the Passport (Fees) Amendment Regulations 2011 (SR 2011/132).
+- Regulation 3(2): amended, on 13 May 2011, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) of the Passport (Fees) Amendment Regulations 2011 (SR 2011/132).
 
 </details>
 
@@ -81,12 +83,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Priority service fee
 
-(1) Subject to [regulation 7](#DLM211681), the priority service fee specified in item 6 of [Part 1](#DLM211697) of the Schedule shall be payable in respect of any application for the urgent issue of any passport or the urgent issue of a certificate of identity, being an application that is required to be processed within a time frame that requires that application to be given priority over other applications of the same type.
+(1) Subject to [regulations 7](#DLM211681) and [7A](#DLM3818615), the priority service fee specified in item 6 of [Part 1](#DLM211697) of the Schedule shall be payable in respect of any application for the urgent issue of any passport or the urgent issue of a certificate of identity, being an application that is required to be processed within a time frame that requires that application to be given priority over other applications of the same type.
 
 (2) The priority service fee may be payable either at the time at which the application is made or subsequently.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 13 May 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) of the Passport (Fees) Amendment Regulations 2011 (SR 2011/132).
 - Regulation 4(1): amended, on 4 November 2005, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
 - Regulation 4(1): amended, on 4 November 2005, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
 
@@ -96,10 +99,11 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Callout fee
 
-Subject to [regulation 7](#DLM211681), the callout fee specified in item 7 of [Part 1](#DLM211697) of the Schedule shall be payable in respect of any application for the urgent issue of any passport or the urgent issue of a certificate of identity, being an application that is required to be processed within a time frame that requires the attendance of officers outside of ordinary working hours.
+Subject to [regulations 7](#DLM211681) and [7A](#DLM3818615), the callout fee specified in item 7 of [Part 1](#DLM211697) of the Schedule shall be payable in respect of any application for the urgent issue of any passport or the urgent issue of a certificate of identity, being an application that is required to be processed within a time frame that requires the attendance of officers outside of ordinary working hours.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5: amended, on 13 May 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) of the Passport (Fees) Amendment Regulations 2011 (SR 2011/132).
 - Regulation 5: amended, on 4 November 2005, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
 - Regulation 5: amended, on 4 November 2005, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
 
@@ -133,6 +137,36 @@ then—
 
 - Regulation 7(c): amended, on 4 November 2005, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
 - Regulation 7(d): revoked, on 4 November 2005, by [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) of the Passport (Fees) Amendment Regulations 2005 (SR 2005/287).
+
+</details>
+
+<a id="DLM3818615"></a>
+
+#### 7A Certain fees not payable for urgent need to travel because of exceptional circumstances
+
+(1) This regulation applies to an applicant who is outside New Zealand at the time the relevant application is made.
+
+(2) A fee specified in subclause (3) is not payable in respect of an application for the urgent issue of a passport, or the issue of an emergency travel document, if the Secretary is satisfied that the timing of the application is dictated by the applicant's urgent need to travel because of exceptional circumstances that—
+
+- (a) require or may require the applicant to urgently leave the country in which he or she is present; and
+- (b) prevent the applicant from retrieving his or her valid passport (if one exists) because of the urgency of the situation or potential threat to the applicant's safety (or both).
+
+(3) The fees are—
+
+- (a) the priority service fee payable under [regulation 4](#DLM211674):
+- (b) the callout fee payable under [regulation 5](#DLM211677):
+- (c) the fee specified in item 2 of [Part 2](#DLM211699) of the Schedule payable under [regulation 3](#DLM211671).
+
+(4) For the purposes of this regulation, **exceptional circumstances** means—
+
+- (a) an invasion, *coup d'état*, violent uprising, terrorist act, or war affecting the country in which the applicant is present; or
+- (b) a natural disaster or serious outbreak of disease affecting the country in which the applicant is present; or
+- (c) the applicant having been the victim of kidnapping or human trafficking while in the country in which he or she is present; or
+- (d) any circumstances of a similar nature to those specified in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 13 May 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) of the Passport (Fees) Amendment Regulations 2011 (SR 2011/132).
 
 </details>
 
@@ -205,7 +239,7 @@ Date of notification in *Gazette*: 30 May 1996.
 
 ### 1 General
 
-This is a reprint of the Passport (Fees) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 4 November 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Passport (Fees) Regulations 1996. The reprint incorporates all the amendments to the regulations as at 13 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -217,7 +251,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -245,6 +279,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Passport (Fees) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) (SR 2011/132)
 
 [Passport (Fees) Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) (SR 2005/287)
 
