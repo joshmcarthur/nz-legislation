@@ -2,6 +2,7 @@
 title: "Disputes Tribunals Amendment Rules 1998"
 work: "secondary-legislation/pco-drafted/1998/224"
 number: "SR 1998/224"
+made: "1998-08-03"
 gazetted: "1998-08-06"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1998-08-06"
 
 # Disputes Tribunals Amendment Rules 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/224/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/224-disputes-tribunals-amendment-rules-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/224/en/2011-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department for Courts.
 
@@ -48,10 +55,16 @@ PURSUANT to section [60](../../../act/public/1988/110-disputes-tribunals-act-198
 
 #### 3 Forms
 
-Forms [1](../1989/34-disputes-tribunals-rules-1989.md#DLM129311), [2](../1989/34-disputes-tribunals-rules-1989.md#DLM129315), and [3](../1989/34-disputes-tribunals-rules-1989.md#DLM129319) in the Schedule of the principal rules are amended—
+[Form 2](../1989/34-disputes-tribunals-rules-1989.md#DLM129315) in the Schedule of the principal rules is amended—
 
-- (a) By omitting the expression “\$3,000” in the note under the heading **Agreement to Extend Jurisdiction**, and substituting the expression “\$7,500”; and
-- (b) By omitting the expression “\$5,000” in the note under the heading **Agreement to Extend Jurisdiction**, and substituting the expression “\$12,000”.
+- (a) by omitting the expression “\$3,000” in the note under the heading **Agreement to Extend Jurisdiction**, and substituting the expression “\$7,500”; and
+- (b) by omitting the expression “\$5,000” in the note under the heading **Agreement to Extend Jurisdiction**, and substituting the expression “\$12,000”.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3: amended, on 19 May 2011, by [rule 9(1)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 <a id="DLM256733"></a>
 
@@ -63,26 +76,22 @@ MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM256735"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 4 September 1998, amend the [Disputes Tribunals Rules 1989](../1989/34-disputes-tribunals-rules-1989.md#DLM128837) (**the principal rules**). The amendments are to reflect the increase in Disputes Tribunals' jurisdiction made by the [Disputes Tribunals Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md).
-
-*Rule [2](#DLM256729)* amends rule [5(1)](../1989/34-disputes-tribunals-rules-1989.md#DLM128848) of the principal rules to introduce the following new set of fees for a claim lodged with a Disputes Tribunal:
-
-- • $50, if the amount claimed is less than $1,000
-- • $100, if the amount claimed is $1,000 or more but less than $2,500
-- • $120, if the amount claimed is $2,500 or more but less than $5,000
-- • $160, if the amount claimed is $5,000 or more but less than $7,500
-- • $200, if the amount claimed is $7,500 or more.
-
-*Rule [3](#DLM256732)* amends forms [1](../1989/34-disputes-tribunals-rules-1989.md#DLM129311), [2](../1989/34-disputes-tribunals-rules-1989.md#DLM129315), and [3](../1989/34-disputes-tribunals-rules-1989.md#DLM129319) in the Schedule of the principal rules. The amendment clarifies that parties may only extend the jurisdiction of a Disputes Tribunal by agreement if the amount of a claim exceeds $7,500 but does not exceed $12,000. (Before the enactment of the [Disputes Tribunals Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) parties could only extend the jurisdiction of a Disputes Tribunal by agreement if the amount of a claim exceeded $3,000 but did not exceed $5,000.)
-
-*Rule [4](#DLM256733)* effects a consequential revocation.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 August 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Disputes Tribunals Amendment Rules 1998. The eprint incorporates all the amendments to the rules as at 19 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disputes Tribunals Amendment Rules 2011 (SR 2011/104): [rule 9(1)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137)
