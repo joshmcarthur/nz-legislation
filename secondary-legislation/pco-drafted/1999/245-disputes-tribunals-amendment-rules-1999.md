@@ -2,6 +2,7 @@
 title: "Disputes Tribunals Amendment Rules 1999"
 work: "secondary-legislation/pco-drafted/1999/245"
 number: "SR 1999/245"
+made: "1999-07-26"
 gazetted: "1999-07-29"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-07-29"
 
 # Disputes Tribunals Amendment Rules 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/245/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/245-disputes-tribunals-amendment-rules-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/245/en/2011-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department for Courts.
 
@@ -61,19 +68,29 @@ Rule [26](../1989/34-disputes-tribunals-rules-1989.md#DLM128883) of the principa
 
 #### 5 Forms substituted
 
-The Schedule of the principal rules is amended by revoking forms 1, 2, 3, 4, 9, and 10, and substituting the forms 1, 2, 3, 4, and 10 set out in the Schedule.
+The Schedule of the principal rules is amended by revoking form 2, and substituting the form 2 set out in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5: amended, on 19 May 2011, by [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 <a id="DLM290648"></a>
 
 ## Schedule Forms substituted in Schedule
 
-Rule [4](#DLM290647)
+[r 4](#DLM290647)
 
 <a id="DLM290649"></a>
 
-### 1
+### Form 1
 
-![Image](245-disputes-tribunals-amendment-rules-1999/reg_nzl_pub.1999_245_end_sch_frm.1_gph.3_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: revoked, on 19 May 2011, by [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 <a id="DLM290651"></a>
 
@@ -83,42 +100,54 @@ Rule [4](#DLM290647)
 
 <a id="DLM290653"></a>
 
-### 3
+### Form 3
 
-![Image](245-disputes-tribunals-amendment-rules-1999/reg_nzl_pub.1999_245_end_sch_frm.3_gph.5_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: revoked, on 19 May 2011, by [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 <a id="DLM290655"></a>
 
-### 4
+### Form 4
 
-![Image](245-disputes-tribunals-amendment-rules-1999/reg_nzl_pub.1999_245_end_sch_frm.4_gph.6_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule form 4: revoked, on 19 May 2011, by [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 <a id="DLM290657"></a>
 
-### 10
+### Form 10
 
-![Image](245-disputes-tribunals-amendment-rules-1999/reg_nzl_pub.1999_245_end_sch_frm.10_gph.7_v1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule form 10: revoked, on 19 May 2011, by [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137) of the Disputes Tribunals Amendment Rules 2011 (SR 2011/104).
+
+</details>
 
 MARIE SHROFF,
 
 Clerk of the Executive Council.
 
-<a id="DLM290660"></a>
-
-## Explanatory Note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules amend the [Disputes Tribunals Rules 1989](../1989/34-disputes-tribunals-rules-1989.md#DLM128837), and come into force on 13 September 1999.
-
-*Clause [2](#DLM290643)* removes the requirement for the application for a rehearing to be in a prescribed form (form 9). Section [50](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM134102) of the [Disputes Tribunals Act 1989](../../../act/public/1988/110-disputes-tribunals-act-1988.md#DLM133281) does not require the application to be in a prescribed form and the Department for Courts will instead provide a standard form as a matter of practice.
-
-*Clause [3](#DLM290645)* amends rule [26](../1989/34-disputes-tribunals-rules-1989.md#DLM128883), to substitute a more streamlined procedure for when proceedings are transferred from a District Court or the High Court to a Tribunal.
-
-*Clause [4](#DLM290646)* revokes rule [27](../1989/34-disputes-tribunals-rules-1989.md#DLM128885) which is no longer needed as a result of changes made to rule [26](../1989/34-disputes-tribunals-rules-1989.md#DLM128883).
-
-*Clause [5](#DLM290647)* substitutes 5 new prescribed forms. All are designed to fit on one page of A4 paper in portrait, and to be easy for both the public and court staff to use. Form 1, the claim form, no longer includes provision for an agreement to extend jurisdiction. This will now be printed on a separate form provided by the Department for Courts.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 29 July 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Disputes Tribunals Amendment Rules 1999. The eprint incorporates all the amendments to the rules as at 19 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disputes Tribunals Amendment Rules 2011 (SR 2011/104): [rule 9(2)](../2011/104-disputes-tribunals-amendment-rules-2011.md#DLM3651137)
