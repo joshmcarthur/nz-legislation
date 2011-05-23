@@ -1,0 +1,351 @@
+---
+title: "Legal Services Regulations 2011"
+work: "secondary-legislation/pco-drafted/2011/144"
+number: "SR 2011/144"
+made: "2011-05-23"
+gazetted: "2011-05-26"
+---
+
+<a id="DLM3743600"></a>
+
+# Legal Services Regulations 2011
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2011-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of May 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 114](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142961) of the Legal Services Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3743604"></a>
+
+#### 1 Title
+
+These regulations are the Legal Services Regulations 2011.
+
+<a id="DLM3743605"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2011.
+
+<a id="DLM3743606"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702)
+
+**applicant** means a person who has applied for or been granted legal aid
+
+**Commissioner** means the Legal Services Commissioner.
+
+(2) Any term that is defined in the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<a id="DLM3743613"></a>
+
+#### 4 Application
+
+These regulations apply to applications for legal aid made on or after 1 July 2011.
+
+### Financial eligibility for legal aid
+
+<a id="DLM3743615"></a>
+
+#### 5 Legal aid for civil matters: maximum levels of income
+
+(1) The maximum levels of income for the purposes of determining an applicant's eligibility for legal aid in respect of a civil matter are—
+
+- (a) $22,366 per year for a single applicant:
+- (b) $35,420 per year for an applicant with—
+  - (i) a spouse or partner; or
+  - (ii) 1 dependent child:
+- (c) $50,934 per year for an applicant with—
+  - (i) a spouse or partner, and 1 dependent child; or
+  - (ii) 2 dependent children:
+- (d) $57,880 per year for an applicant with—
+  - (i) a spouse or partner, and 2 dependent children; or
+  - (ii) 3 dependent children:
+- (e) $64,678 per year for an applicant with—
+  - (i) a spouse or partner, and 3 dependent children; or
+  - (ii) 4 dependent children:
+- (f) $72,302 per year for an applicant with—
+  - (i) a spouse or partner, and 4 dependent children; or
+  - (ii) 5 dependent children.
+
+(2) If an applicant has more than 5 dependent children, or has a spouse or partner and more than 4 dependent children, the maximum level of income for that applicant is calculated by adding to the amount specified in subclause (1)(f) a further $6,689 for each additional child.
+
+<a id="DLM3743616"></a>
+
+#### 6 Legal aid for civil matters: maximum levels of disposable capital
+
+(1) The maximum level of disposable capital for the purposes of determining an applicant’s eligibility for legal aid in respect of a civil matter is $3,500.
+
+(2) If the applicant has a spouse or partner, or 1 or more dependent children, the maximum level of disposable capital for that applicant is calculated by adding an allowance of $1,500 to the amount specified in subclause (1).
+
+### Calculation of resources
+
+<a id="DLM3743618"></a>
+
+#### 7 Determining disposable capital: home equity allowance
+
+The allowance for the purpose of [clause 3(1)(a)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3143029) of Schedule 1 of the Act is $80,000.
+
+<a id="DLM3743619"></a>
+
+#### 8 Determining capital and disposable capital: valuation of assets
+
+(1) This regulation applies for the purposes of valuing—
+
+- (a) an applicant's capital in accordance with [clause 1](../../../act/public/2011/4-legal-services-act-2011.md#DLM3143020) of Schedule 1 of the Act; and
+- (b) an applicant's disposable capital in accordance with [clause 3](../../../act/public/2011/4-legal-services-act-2011.md#DLM3143029) of that schedule.
+
+(2) The value of the assets is their fair market value at the date of the application for legal aid.
+
+(3) Any interest in a reversion or remainder (whether legal or equitable) in any property must be computed in a manner that is both fair and reasonable.
+
+(4) Any interest in any trust or other fund (whether the applicant's interest is held solely, jointly, or in common, and whether it is vested or contingent), or any benefit that the applicant might receive in connection with any trust (for example, a discretionary trust), must be assessed with regard to—
+
+- (a) how the trust arose or was created; and
+- (b) the terms and conditions of the trust; and
+- (c) the person or persons who have power to appoint and remove trustees or beneficiaries; and
+- (d) the history of the trust's transactions (for example, distributions); and
+- (e) any changes in the membership of the trustees; and
+- (f) any changes in the class of beneficiaries; and
+- (g) the source of income or capital that the trust receives.
+
+(5) For the purposes of subclause (4), the Commissioner may treat all or part of the assets and income of a trust as assets and income of the applicant regardless of the interest of any other person in the trust.
+
+(6) If the applicant, or a person whose resources are to be treated as the applicant's resources, is under a contingent liability under an enactment or instrument to pay a sum, then the Commissioner must make an allowance for any amount that is reasonably likely to become payable within 6 months of the date of the application for legal aid.
+
+(7) If, in the opinion of the Commissioner, the applicant, or a person whose resources are to be treated as the applicant's resources, stands in relation to a company in a position analogous to that of sole owner or partner in the business of that company, the Commissioner may, instead of ascertaining the value of the person's shares in the company, treat the person as if he or she were the sole owner or partner, and compute the amount of his or her capital in respect of that asset accordingly.
+
+<a id="DLM3743620"></a>
+
+#### 9 Resources that have been disposed of
+
+(1) This regulation applies to any resources that an applicant has disposed of (whether directly or indirectly) in order to become eligible for legal aid, or to reduce or avoid repayments due to the Commissioner.
+
+(2) The Commissioner may include in the applicant's resources the resources referred to in subclause (1) when calculating the applicant's income, disposable capital, or capital for the purposes of determining the applicant's eligibility for legal aid or the repayment payable by the applicant.
+
+(3) The resources referred to in subclause (1) include—
+
+- (a) any resources that the applicant has transferred to another person; and
+- (b) any resources that the applicant has converted into resources that would be wholly or partly disregarded under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+
+### Prescribed repayment amount
+
+<a id="DLM3743622"></a>
+
+#### 10 Prescribed repayment amount
+
+For the purposes of [sections 20](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142835) and [21](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142836) of the Act, the prescribed repayment amount is the total of—
+
+- (a) the maximum amount payable based on capital determined under [regulation 11](#DLM3743623); and
+- (b) the maximum amount payable based on income determined under [regulation 12](#DLM3743624).
+
+<a id="DLM3743623"></a>
+
+#### 11 Maximum amount payable based on capital
+
+(1) The maximum amount payable based on capital is the amount set out in the first column of the table in [Schedule 1](#DLM3743639) that corresponds to the capital thresholds—
+
+- (a) set out in the applicable column of the table; and
+- (b) that apply to the applicant's capital at the time that the grant is first approved.
+
+(2) If the applicant's capital exceeds the capital thresholds, the maximum amount payable based on capital is the total of—
+
+- (a) the highest maximum amount set out in the first column; and
+- (b) all of the applicant's capital that exceeds the highest capital threshold amount set out in the applicable column.
+
+<a id="DLM3743624"></a>
+
+#### 12 Maximum amount payable based on income
+
+(1) The maximum amount payable based on income is the amount set out in the first column of the relevant table in [Schedule 2](#DLM3743641) that corresponds to the income thresholds—
+
+- (a) set out in the applicable column of the table; and
+- (b) that apply in respect of the applicant's income at the time that the grant is first approved.
+
+(2) If the applicant's income exceeds the income thresholds, the maximum amount payable based on income is the total of—
+
+- (a) the highest maximum amount set out in the first column; and
+- (b) the total difference between—
+  - (i) the applicant's income; and
+  - (ii) the highest income threshold amount set out in the applicable column.
+
+### Debts due to Commissioner
+
+<a id="DLM3743626"></a>
+
+#### 13 Fees and expenses associated with charges
+
+(1) An aided person must reimburse the Commissioner for any fees and expenses reasonably incurred by the Commissioner—
+
+- (a) in preparing an agreement under [section 34(3)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142853) of the Act relating to a charge; and
+- (b) in registering a charge, whether the charge arises from an agreement made under [section 34(3)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142853) of the Act or arises under [section 36](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142855) of the Act.
+
+(2) If the aided person is not reasonably able to pay the fees and expenses as they arise, they may be added to, and recovered as part of, the amount payable under the charge.
+
+<a id="DLM3743627"></a>
+
+#### 14 Rate of interest on unpaid legal aid debt
+
+The rate of interest for the purposes of [section 40](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142859) of the Act is 6.75% per annum.
+
+### Victims' claims proceedings
+
+<a id="DLM3743629"></a>
+
+#### 15 Maximum grant to be specified for grants of legal aid
+
+(1) For the purposes of [section 23(4)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142838) of the Act, the maximum grant to be specified for every grant of legal aid in respect of victims' claims proceedings is the following number of hours of legal services from a provider at the applicable hourly rate set by the Commissioner:
+
+- (a) 4 hours to prepare written material (which may include a request to hear oral submissions) to be put before the Tribunal determining the relevant claim:
+- (b) if that Tribunal agrees to hear oral submissions from the parties (or from their representatives),—
+  - (i) 2 hours to prepare those submissions; and
+  - (ii) the hours or parts of hours necessary to present those submissions or to otherwise attend hearings agreed to under [section 38](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md#DLM351469) of the Prisoners' and Victims' Claims Act 2005.
+
+(2) In this regulation, **Tribunal**  means a tribunal within the meaning of [section 4](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md#DLM350828) of the Prisoners and Victims' Claims Act 2005.
+
+### Applications in respect of minors and others
+
+<a id="DLM3743631"></a>
+
+#### 16 Application by minors
+
+An application for legal aid in respect of a civil matter for a person aged under 16 must be made by—
+
+- (a) either of the person's parents; or
+- (b) the person's guardian; or
+- (c) a person who has the role of providing the day-to-day care for, or custody of, the person.
+
+<a id="DLM3743632"></a>
+
+#### 17 Application by persons incapable of completing application because of mental or physical infirmity
+
+An application for legal aid in respect of a civil matter for a person who, by reason of mental or physical infirmity, is incapable of completing an application for legal aid may be made on behalf of the person by any responsible person (including an officer of Public Trust) with sufficient knowledge of the applicant's affairs.
+
+<a id="DLM3743633"></a>
+
+#### 18 Application by non-residents
+
+(1) An application for legal aid by a person who is not resident in New Zealand (a **non-resident**) may be made by the applicant's lawyer or other person authorised by the applicant.
+
+(2) Despite subclause (1), the statement of financial means required by [section 14(1)(b)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142827) of the Act to be included in the application must be completed by the non-resident personally (unless [regulation 16](#DLM3743631) or [17](#DLM3743632) applies).
+
+(3) A person signing an application on behalf of a non-resident applicant must state in the application that the applicant has not signed it personally because he or she is not in New Zealand.
+
+### Payment for legal aid work
+
+<a id="DLM3743635"></a>
+
+#### 19 Claiming for payment for legal aid services
+
+(1) A claim for payment for legal aid services must be made for each day that the services are provided, unless the services are subject to a fixed fee arrangement, in which case the claim must be made for services that are completed in accordance with the fixed fee arrangement.
+
+(2) For the purposes of [section 98](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142941) of the Act, the time frame within which a claim for payment for legal aid services must be made to the Secretary for Justice is 3 months after the day that the services are provided or, in the case of a fixed fee arrangement, completed.
+
+(3) A claim for payment is deemed to have been made when it is received by the Secretary for Justice.
+
+### Waitangi Tribunal report
+
+<a id="DLM3743637"></a>
+
+#### 20 Information required in report of Waitangi Tribunal
+
+(1) A report of the Waitangi Tribunal that must be supplied to the Commissioner under [section 49](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142874) of the Act must contain the following information:
+
+- (a) whether the applicant has submitted a claim to the Waitangi Tribunal, and if so, the group (if any) for whose benefit the claim is submitted:
+- (b) a brief description of the claim including—
+  - (i) the allegations made against the Crown; and
+  - (ii) in relation to a specified period, the extent to which the Waitangi Tribunal has been engaged or is likely to be engaged (if this can be ascertained) in the claim:
+- (c) whether a provider representing the applicant has filed any documents or submissions in relation to the claim and, if so, whether the documents or submissions were filed solely in relation to the claim, or in relation to more than 1 claim:
+- (d) the extent to which the claim relates to other claims before the Waitangi Tribunal:
+- (e) whether the Waitangi Tribunal considers that the terms on which the applicant may be represented by a provider should be limited in any way and, if so, in what way.
+
+(2) In subclause (1)(b)(ii), **specified period** means a period specified by the Commissioner by reference to time, events, or both.
+
+<a id="DLM3743639"></a>
+
+## Schedule 1 Maximum amount payable based on capital
+
+[r 11](#DLM3743623)
+
+|  |  |  |
+| --- | --- | --- |
+| **Maximum amount payable based on capital**<br>**($)** | **Capital thresholds for single applicants without children**<br>**($)** | **Capital thresholds for all other applicants**<br>**($)** |
+| 0 | 0–1,500 | 0–2,000 |
+| 50 | 1,501–1,900 | 2,001–2,400 |
+| 145 | 1,901–2,300 | 2,401–2,800 |
+| 270 | 2,301–2,700 | 2,801–3,200 |
+| 430 | 2,701–3,100 | 3,201–3,600 |
+| 625 | 3,101–3,500 | 3,601–4,000 |
+| 850 | 3,501–3,900 | 4,001–4,400 |
+| 1,090 | 3,901–4,300 | 4,401–4,800 |
+| 1,270 | 4,301–4,500 | 4,801–5,000 |
+
+<a id="DLM3743641"></a>
+
+## Schedule 2 Maximum amount payable based on income
+
+[r 12](#DLM3743624)
+
+<a id="DLM3743642"></a>
+
+### Table 1 Maximum amount payable by applicant with spouse or partner
+
+|  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Maximum amount payable based on income**<br>**($)** |  | **Income thresholds** |  |  |  |  |  |  |  |  |
+|  | **No children**<br>**($)** |  | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
+| 0 |  | 0–23,004 |  | 0–26,784 |  | 0–28,944 |  | 0–31,104 |  | 0–33,156 |
+| 1,300 |  | 23,005–28,728 |  | 26,785–33,480 |  | 28,945–36,180 |  | 31,105–38,880 |  | 33,157–41,472 |
+| 2,860 |  | 28,729–31,104 |  | 33,481–35,748 |  | 36,181–38,448 |  | 38,881–41,148 |  | 41,473–43,740 |
+| 4,420 |  | 31,105–33,372 |  | 35,749–38,124 |  | 38,449–40,716 |  | 41,149–43,416 |  | 43,741–46,008 |
+| 5,980 |  | 33,373–35,748 |  | 38,125–40,392 |  | 40,717–42,984 |  | 43,417–45,684 |  | 46,009–48,276 |
+| 7,540 |  | 35,749–38,016 |  | 40,393–42,660 |  | 42,985–45,252 |  | 45,685–47,952 |  | 48,277–50,544 |
+| 10,000 |  | 38,017–39,420 |  | 42,661–43,416 |  | 45,253–49,572 |  | 47,953–55,620 |  | 50,545–61,776 |
+
+<a id="DLM3743644"></a>
+
+### Table 2 Maximum amount payable by single applicant
+
+|  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Maximum amount payable based on income**<br>**($)** |  | **Income thresholds** |  |  |  |  |  |  |  |  |
+|  | **No children**<br>**($)** |  | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
+| 0 |  | 0–14,364 |  | 0–26,676 |  | 0–28,944 |  | 0–31,104 |  | 0–33,156 |
+| 1,300 |  | 14,365–17,928 |  | 26,677–33,372 |  | 28,945–36,072 |  | 31,105–38,772 |  | 33,157–41,364 |
+| 2,860 |  | 17,929–19,980 |  | 33,373–34,128 |  | 36,073–36,828 |  | 38,773–39,420 |  | 41,365–42,120 |
+| 4,420 |  | 19,981–21,924 |  | 34,129–34,884 |  | 36,829–37,476 |  | 39,421–40,176 |  | 42,121–42,768 |
+| 5,980 |  | 21,925–23,976 |  | 34,885–35,532 |  | 37,477–38,232 |  | 40,177–40,824 |  | 42,769–43,524 |
+| 7,540 |  | 23,977–26,028 |  | 35,533–36,288 |  | 38,233–38,880 |  | 40,825–41,580 |  | 43,525–44,172 |
+| 10,000 |  | 26,029–27,540 |  | 36,289–37,260 |  | 38,881–43,416 |  | 41,581–49,572 |  | 44,173–55,620 |
+
+Michael Webster,<br> for Clerk of the Executive Council.
+
+<a id="DLM3743647"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 1 July 2011, replace the [Legal Services Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md), which were repealed by the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702). Under that Act, the Legal Services Commissioner (instead of the Legal Services Agency) will be administering grants of legal aid and determining legal aid repayments. These regulations carry forward [regulations 5 to 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) of the former regulations with little change. The following provisions, however, are new:
+
+- [regulation 19](#DLM3743635), which sets out the time frame within which a claim for payment for legal aid services must be made to the Secretary for Justice by a lead provider; and
+- [regulation 20](#DLM3743637), which describes the information that must be included in a report of the Waitangi Tribunal.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 26 May 2011.
+
+These regulations are administered by the Ministry of Justice.
