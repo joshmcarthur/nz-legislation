@@ -1,0 +1,543 @@
+---
+title: "Legal Services (Quality Assurance) Regulations 2011"
+work: "secondary-legislation/pco-drafted/2011/145"
+number: "SR 2011/145"
+made: "2011-05-23"
+gazetted: "2011-05-26"
+---
+
+<a id="DLM3744333"></a>
+
+# Legal Services (Quality Assurance) Regulations 2011
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2011-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of May 2011
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 114](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142961) of the Legal Services Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3744337"></a>
+
+#### 1 Title
+
+These regulations are the Legal Services (Quality Assurance) Regulations 2011.
+
+<a id="DLM3744328"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2011.
+
+<a id="DLM3744338"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702)
+
+**application**, other than in [Part 4](#DLM3744302), means an application for approval to provide legal aid services or specified legal services and **applicant** has the corresponding meaning
+
+**chairperson** means,—
+
+- (a) in relation to [Part 2](#DLM3744304), the chairperson of the selection committee appointed under [section 78(2)(a)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142913) of the Act:
+- (b) in relation to [Part 3](#DLM3744307), the chairperson of the performance review committee appointed under [section 79(5)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142914) of the Act
+
+**prescribed manner** means in the manner prescribed by the Secretary
+
+**provider** means a person who is approved by the Secretary to provide legal aid services, or specified legal services, or both
+
+**recent experience** means, in relation to an application from a lawyer, experience gained in the 5 years immediately before the date of application
+
+**Secretary** means the Secretary for Justice.
+
+(2) Any term that is defined in the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<a id="DLM3744352"></a>
+
+## Part 1 Applications for approval to provide legal aid services or specified legal services
+
+### Criteria that must be met by applicant
+
+<a id="DLM3744354"></a>
+
+#### 4 Criteria for approval
+
+[Regulations 5 to 9](#DLM3744312) and the [Schedule](#DLM3744314) set out the criteria to be met by an applicant.
+
+<a id="DLM3744312"></a>
+
+#### 5 Professional entry requirements
+
+(1) If the applicant is a lawyer, the applicant must provide a certified copy of the applicant's certificate of standing issued by the New Zealand Law Society. The certificate must—
+
+- (a) provide evidence of the applicant's current practising certificate; and
+- (b) include information about any complaints upheld against the applicant under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
+
+(2) If the applicant is applying for approval to provide legal aid services as an employment advocate, the applicant must provide documentary evidence of his or her membership of the Employment Law Institute of New Zealand Inc.
+
+<a id="DLM3744326"></a>
+
+#### 6 Experience and competence requirements
+
+(1) If the applicant is a lawyer and is applying to be a lead provider or to provide specified legal services, he or she must be experienced and competent in each area of law and category of proceedings (if any) in which he or she intends to provide legal aid services or specified legal services.
+
+(2) In deciding whether the applicant meets the criteria in subclause (1), the Secretary must—
+
+- (a) apply the relevant experience and competence requirements set out in the [Schedule](#DLM3744314); and
+- (b) take into account the applicant's experience as a lawyer in the private sector or as a provider; and
+- (c) be satisfied that the applicant has the appropriate level of knowledge and skill to provide legal aid services or specified legal services in each area or category of proceedings to which the application relates.
+
+(3) For the purposes of subclause (2)(c), the Secretary may take into account any course that the applicant has successfully completed and that the Secretary considers relevant to an area of law or category of proceedings to which the application relates.
+
+(4) The applicant must provide work samples as proof of the applicant's recent experience in each area of law or category of proceedings to which the application relates.
+
+(5) In subclause (4), **work samples** includes any—
+
+- (a) correspondence to or on behalf of a client:
+- (b) research notes:
+- (c) affidavits:
+- (d) opening and closing addresses:
+- (e) examination notes.
+
+<a id="DLM3744356"></a>
+
+#### 7 Where applicant applying for approval other than as lead provider
+
+(1) If the applicant is a lawyer and is applying to provide legal aid services other than as a lead provider, the applicant must—
+
+- (a) provide evidence to the satisfaction of the Secretary of the applicant's employment as a lawyer; or
+- (b) satisfy the Secretary that there are in place adequate arrangements for the supervision of the applicant's legal aid work.
+
+(2) For the purposes of subclause (1)(b), an adequate supervision arrangement may include an undertaking by a lead provider to supervise the applicant's legal aid work.
+
+<a id="DLM3744357"></a>
+
+#### 8 References
+
+(1) The applicant must provide at least 2 references.
+
+(2) If the applicant intends to provide legal aid services or specified legal services in more than 1 area of law, the applicant must provide 1 reference for each area.
+
+(3) The references provided must be based on the referee's direct experience and knowledge of the applicant's skill in the area of law or category of proceedings to which the application relates.
+
+<a id="DLM3744358"></a>
+
+#### 9 Service delivery systems
+
+(1) The applicant must have service delivery systems that support the applicant to provide and account for legal aid services or specified legal services in an effective, efficient, and ethical manner.
+
+(2) For the purposes of subclause (1), the Secretary may, without limitation, ask the applicant to provide information on 1 or more of the following:
+
+- (a) the arrangements the applicant has in place to manage scheduling conflicts:
+- (b) the arrangements the applicant has in place to manage conflicts of interest:
+- (c) a description of the applicant's internal complaints management process:
+- (d) if the applicant is a lawyer, a sample of the following documents that the applicant must provide to clients under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
+  - (i) an information for clients form:
+  - (ii) a standard letter of engagement to be provided to new clients at the commencement of a retainer:
+- (e) evidence of the applicant's existing office management practices.
+
+### Conditions that may be imposed by Secretary
+
+<a id="DLM3744360"></a>
+
+#### 10 Conditions on approval
+
+(1) The Secretary may impose any 1 or more of the following conditions on an approval to provide legal aid services or specified legal services:
+
+- (a) the condition that the provider must be supervised in a manner specified by the Secretary:
+- (b) the condition that the provider be mentored in a manner specified by the Secretary:
+- (c) the condition that the provider undergo training specified by the Secretary:
+- (d) where a provider has approval to provide legal aid services or specified legal services in an area of law or category of proceedings, the condition that the provider may provide those services only for the types of proceedings specified by the Secretary.
+
+(2) A condition imposed under subclause (1) may specify a period of time during which the condition is to have effect, or a date by which any act specified in the condition must be done.
+
+<a id="DLM3744304"></a>
+
+## Part 2 Selection committees
+
+<a id="DLM3744361"></a>
+
+#### 11 How applications for approval are assessed
+
+(1) A selection committee must only assess applications that are completed in the prescribed manner.
+
+(2) When assessing any application, a selection committee—
+
+- (a) must assess the application on the basis of the information provided in the application and the committee's knowledge of the applicant; and
+- (b) may verify any information provided with the application by seeking further evidence from the applicant and by referring any such information to any 1 or more of the following:
+  - (i) the New Zealand Law Society:
+  - (ii) any Judge:
+  - (iii) the applicant's peers:
+  - (iv) any other person or organisation that the committee considers relevant to the application.
+
+<a id="DLM3744362"></a>
+
+#### 12 Recommendations of selection committee
+
+(1) If a selection committee is not unanimous, the recommendation supported by a majority of the votes cast at a meeting of the committee is the recommendation of that committee.
+
+(2) A selection committee must give its recommendation to the Secretary in writing and provide reasons.
+
+<a id="DLM3744363"></a>
+
+#### 13 Confidentiality
+
+A selection committee must keep confidential all information provided or disclosed to it under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations except to the extent that disclosure is—
+
+- (a) required to enable the committee to carry out its obligations and duties under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations; or
+- (b) otherwise compelled by a law other than the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+
+<a id="DLM3744364"></a>
+
+#### 14 Chairperson
+
+(1) The functions of the chairperson are to—
+
+- (a) make such arrangements as are practicable to ensure the orderly and expeditious discharge of the functions of the selection committee; and
+- (b) ensure to the extent practicable, that each application is assessed by members of the committee with the appropriate expertise.
+
+(2) For the purpose of carrying out his or her function specified in subclause (1)(b), the chairperson must determine which members are to attend meetings of the committee in relation to a particular application and notify the members accordingly.
+
+<a id="DLM3744365"></a>
+
+#### 15 Meetings of selection committee
+
+(1) The chairperson of a selection committee must decide the dates, times, and method of the meetings of the committee.
+
+(2) A meeting of a selection committee may be held—
+
+- (a) by its members being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio-visual or electronic communication.
+
+<a id="DLM3744366"></a>
+
+#### 16 Acting chairperson
+
+(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent or incapacitated or has a conflict of interest, the chairperson of a selection committee must ensure that at all times he or she has nominated a member of the committee to serve as acting chairperson if the need arises.
+
+(2) The fact that a person purports to perform or exercise, or to have performed or exercised, any function or power of the chairperson under a delegation or nomination is, in the absence of proof to the contrary, sufficient evidence of the person's authority to do so.
+
+<a id="DLM3744367"></a>
+
+#### 17 Quorum
+
+The quorum of a selection committee is 3 members.
+
+<a id="DLM3744368"></a>
+
+#### 18 Conflicts of interest
+
+(1) If a member of a selection committee has a conflict of interest in relation to any matter before the committee,—
+
+- (a) the member must declare the conflict to the chairperson as soon as the member becomes aware of it; and
+- (b) the member must step aside from any involvement in the matter if the chairperson considers the conflict of interest is likely to materially affect the member's impartiality.
+
+(2) If a chairperson of a selection committee has a conflict of interest in relation to any matter before the committee, the chairperson must—
+
+- (a) declare the conflict to the Secretary; and
+- (b) step aside from any involvement in the matter if the Secretary considers that the conflict is likely to materially affect the chairperson's impartiality.
+
+<a id="DLM3744307"></a>
+
+## Part 3 Performance review committee
+
+<a id="DLM3744369"></a>
+
+#### 19 Recommendation of performance review committee
+
+(1) If the performance review committee is not unanimous, the recommendation supported by a majority of the votes cast at a meeting of the performance review committee is the recommendation of that committee.
+
+(2) The performance review committee must give its recommendation to the Secretary in writing and provide reasons.
+
+<a id="DLM3744370"></a>
+
+#### 20 Confidentiality
+
+The performance review committee must keep confidential all information provided or disclosed to it under the Act or these regulations except to the extent that disclosure is—
+
+- (a) required to enable the committee to carry out its obligations and duties under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations; or
+- (b) otherwise compelled by a law other than the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+
+<a id="DLM3744371"></a>
+
+#### 21 Chairperson
+
+The functions of the chairperson are to—
+
+- (a) make such arrangements as are practicable to ensure the orderly and expeditious discharge of the function of the performance review committee; and
+- (b) ensure to the extent practicable, that the meetings of the committee—
+  - (i) consist of members who, collectively, meet the requirements of [section 79(6)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142914) of the Act; and
+  - (ii) have sufficient members to constitute a quorum.
+
+<a id="DLM3744372"></a>
+
+#### 22 Meetings of performance review committee
+
+(1) The chairperson must decide the dates, times, and method of the meetings of the performance review committee.
+
+(2) The meetings of the performance review committee may be held—
+
+- (a) by its members being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio-visual or electronic communication.
+
+<a id="DLM3744373"></a>
+
+#### 23 Acting chairperson
+
+(1) For the purpose of ensuring that the functions and powers of the chairperson are performed or exercised during any period when the chairperson is absent, incapacitated, or has a conflict of interest, the chairperson must ensure that at all times he or she has nominated a member of the performance review committee to serve as acting chairperson if the need arises.
+
+(2) The fact that a person purports to perform or exercise, or to have performed or exercised, any function or power of the chairperson under a delegation or nomination is, in the absence of proof to the contrary, sufficient evidence of the person's authority to do so.
+
+<a id="DLM3744374"></a>
+
+#### 24 Quorum
+
+The quorum of the performance review committee is 3 members.
+
+<a id="DLM3744375"></a>
+
+#### 25 Conflicts of interest
+
+(1) If a member of the performance review committee has a conflict of interest in relation to any matter before the committee,—
+
+- (a) the member must declare the conflict to the chairperson as soon as the member becomes aware of it; and
+- (b) the member must step aside from any involvement in the matter if the chairperson considers the conflict of interest is likely to materially affect the member's impartiality.
+
+(2) If the chairperson of the performance review committee has a conflict of interest in relation to any matter before the committee, the chairperson must—
+
+- (a) declare the conflict to the Secretary; and
+- (b) step aside from any involvement in the matter if the Secretary considers that the conflict is likely to materially affect the chairperson's impartiality.
+
+<a id="DLM3744302"></a>
+
+## Part 4 Review Authority
+
+<a id="DLM3744376"></a>
+
+#### 26 Application for review
+
+An application under [section 82](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142917) of the Act for a review of a decision of the Secretary must—
+
+- (a) be in writing; and
+- (b) specify the part or parts of the decision for which the review is sought; and
+- (c) specify the grounds on which the application is made; and
+- (d) be accompanied by a copy of the decision and any supporting statement, document, or information (if any).
+
+<a id="DLM3744377"></a>
+
+#### 27 Conduct of review
+
+(1) In conducting a review, the Review Authority—
+
+- (a) must consider the application and any written submissions made by the person seeking the review; and
+- (b) must consider any written submissions made by the Secretary; and
+- (c) may consider any statement, document, information, or matter that in the Review Authority's opinion may assist the Authority to deal effectively with the subject of the review, whether or not it would be admissible in a court of law.
+
+(2) The Review Authority may—
+
+- (a) request further information from the Secretary or the person seeking the review; and
+- (b) have regard to that information; and
+- (c) specify a date by which the information must be provided; and
+- (d) refuse to consider any information provided after that date.
+
+<a id="DLM3744378"></a>
+
+#### 28 Decision on review
+
+As soon as practicable after making a decision on an application for review, the Review Authority must, in writing, give notice of the decision and the reasons for it to—
+
+- (a) the person who sought the review; and
+- (b) the Secretary.
+
+<a id="DLM3744379"></a>
+
+#### 29 Withdrawal of application for review
+
+A person who has made an application for review to the Review Authority may, at any time, withdraw the application by giving written notice to the Authority.
+
+<a id="DLM3744314"></a>
+
+## Schedule Experience and competence requirements
+
+[r 6](#DLM3744326)
+
+### Experience and competence requirements for criminal matters
+
+<a id="DLM3744381"></a>
+
+#### 1 Experience and competence requirements for criminal matters
+
+(1) In this clause and [clauses 2 to 7](#DLM3744328),—
+
+**Category 1 criminal proceedings** means any—
+
+- (a) proceeding, other than a jury trial or preliminary hearing for an offence, held in a District Court or the High Court; or
+- (b) proceeding in a Youth Court
+
+**Category 2 criminal proceedings** means any trial or indictment—
+
+- (a) before a jury or before a Judge alone; and
+- (b) where the person charged may be liable to a penalty of up to 10 years' imprisonment
+
+**Category 3 criminal proceedings** means any trial or indictment—
+
+- (a) before a jury or before a Judge alone; and
+- (b) where the person charged may be liable to a penalty of more than 10 years' imprisonment
+
+**Category 4 criminal proceedings** means any trial or indictment—
+
+- (a) before a jury or before a Judge alone; and
+- (b) where the person charged may be liable to a sentence of—
+  - (i) life imprisonment; or
+  - (ii) preventive detention.
+
+(2) For each category of criminal proceedings, the applicant must have acquired the experience and competence required for that category through his or her involvement in criminal proceedings in the High Court, a District Court, or a Youth Court.
+
+<a id="DLM3744390"></a>
+
+#### 2 Category 1 criminal proceedings
+
+For category 1 criminal proceedings, the applicant must have—
+
+- (a) at least 12 months' recent experience in criminal law practice; and
+- (b) appeared as counsel with substantial and active involvement in at least 3 defended hearings.
+
+<a id="DLM3744391"></a>
+
+#### 3 Category 2 criminal proceedings
+
+For category 2 criminal proceedings, the applicant must have—
+
+- (a) at least 24 months' recent experience working on category 1 criminal proceedings; and
+- (b) appeared as counsel with substantial and active involvement in at least 3 trials on indictment before a jury or before a Judge alone.
+
+<a id="DLM3744392"></a>
+
+#### 4 Category 3 criminal proceedings
+
+For category 3 criminal proceedings, the applicant must have—
+
+- (a) at least 36 months' recent experience working on category 2 criminal proceedings; and
+- (b) appeared as counsel with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings where—
+  - (i) at least 1 charge carries a maximum penalty of more than 10 years’ imprisonment (except life imprisonment or where the defendant, if convicted, is liable to preventive detention); or
+  - (ii) the defendant is likely to face cumulative sentences of more than 10 years' imprisonment.
+
+<a id="DLM3744393"></a>
+
+#### 5 Category 4 criminal proceedings
+
+(1) For category 4 criminal proceedings, the applicant must have—
+
+- (a) at least 24 months' recent experience working on category 3 criminal proceedings; and
+- (b) appeared as counsel for the defence with substantial and active involvement in at least 4 category 3 or 4 criminal proceedings.
+
+(2) The experience referred to in subclause (1) must be gained in relation to trials on indictment before a jury or before a Judge alone (including the committal hearing), where any charge carries a maximum penalty of life imprisonment or where the defendant, if convicted, is liable to a sentence of preventive detention.
+
+<a id="DLM3744394"></a>
+
+#### 6 Experience requirements for duty solicitor scheme
+
+For services under the duty solicitor scheme, the applicant must have—
+
+- (a) at least 12 months' recent experience in criminal law practice; and
+- (b) appeared as counsel with substantial and active involvement in at least 3 defended hearings.
+
+<a id="DLM3744395"></a>
+
+#### 7 Police detention legal assistance scheme
+
+For services under the Police detention legal assistance scheme, the applicant must have—
+
+- (a) at least 24 months' recent experience working on category 1 criminal proceedings; and
+- (b) appeared as counsel with substantial and active involvement in at least 3 trials on indictment before a jury or before a Judge alone.
+
+### Experience and competence requirements for civil matters
+
+<a id="DLM3744397"></a>
+
+#### 8 Civil
+
+For civil proceedings, the applicant must have—
+
+- (a) at least 18 months' recent experience working on civil cases; and
+- (b) appeared as counsel with substantial and active involvement in at least 3 civil proceedings; and
+- (c) assisted in the preparation of at least 2 other civil proceedings.
+
+<a id="DLM3744398"></a>
+
+#### 9 Family
+
+For family law proceedings, the applicant must have—
+
+- (a) at least 18 months' recent experience working on family cases; and
+- (b) had substantial and active involvement in at least 5 family cases of various types including, without limitation, interlocutory hearings, mediation conferences, judicial conferences, and proceedings where witnesses gave oral evidence.
+
+<a id="DLM3744399"></a>
+
+#### 10 Māori Land Court, Māori Appellate Court, or Waitangi Tribunal
+
+For proceedings before the Māori Land Court, Māori Appellate Court, or Waitangi Tribunal, the applicant must have—
+
+- (a) 18 months' recent experience working on Māori Land Court or Waitangi Tribunal cases; and
+- (b) had substantial and active involvement in at least 3 substantial Māori Land Court or Waitangi Tribunal proceedings, where at least 1 proceeding is a Waitangi Tribunal proceeding; and
+- (c) sound knowledge of the Treaty of Waitangi, Waitangi Tribunal jurisprudence and Māori land law; and
+- (d) an understanding of tikanga Māori and basic ability in te reo Māori.
+
+<a id="DLM3744500"></a>
+
+#### 11 Mental health
+
+For mental health proceedings, the applicant must have—
+
+- (a) at least 24 months' recent experience working on family law or criminal law cases; and
+- (b) observed at least 3 completed mental health cases.
+
+<a id="DLM3744501"></a>
+
+#### 12 Refugee and immigration
+
+For any refugee or immigration proceedings, the applicant must have—
+
+- (a) at least 18 months' recent experience working on refugee and protected persons cases; and
+- (b) had substantial and active involvement in at least 5 cases at the Refugee Status Branch level; and
+- (c) actively participated in at least 1 proceeding before the Immigration Protection Tribunal, the Deportation Review Tribunal, the Refugee Status Appeal Authority, or the Removal Review Authority.
+
+### Experience and competence requirements in relation to appeals (civil or criminal)
+
+<a id="DLM3744503"></a>
+
+#### 13 Court of Appeal and Supreme Court
+
+For proceedings before the Court of Appeal or Supreme Court, the applicant must have—
+
+- (a) at least 5 years' recent experience in litigation work; and
+- (b) had substantial and active involvement in 5 appeal proceedings of various types including, without limitation, pre-trial hearings, Solicitor-General’s appeal, and appeal by way of case stated.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+<a id="DLM3744505"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 1 July 2011, are made under the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) (the **Act**) and provide for matters relating to the quality assurance system established under the Act. These regulations—
+
+- prescribe the criteria to be met by a person applying for approval to provide legal aid services or specified legal services under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702); and
+- prescribe the conditions that the Secretary for Justice may impose on such an approval; and
+- prescribe matters relating to the procedure and administration of a selection committee, the performance review committee, and the Review Authority.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 26 May 2011.
+
+These regulations are administered by the Ministry of Justice.
