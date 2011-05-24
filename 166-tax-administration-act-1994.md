@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 24 May 2011
 
 **Assent:** 20 December 1994
 
@@ -10707,6 +10707,32 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 </details>
 
+### Determinations relating to family scheme income
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2011), on 24 May 2011, by [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
+<a id="DLM3822311"></a>
+
+#### 91AAS Declaration of emergency event for purposes of family scheme income
+
+(1) The Commissioner may determine that an event is an emergency event, for the purposes of [section MB 13(2)(r)(i)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, if the event meets the requirements of paragraphs (a) and (b) of the definition of **emergency** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+
+(2) The determination must set a period relating to the event, for the purposes of [section MB 13(2)(r)(ii)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, equal to or less than 12 months and beginning on the day of the event.
+
+(3) The determination may provide for the extension, limitation, variation, cancellation, or repeal of an earlier determination, except that the total period relating to an event may not exceed 12 months.
+
+(4) As soon as possible after issuing or changing a determination under this section, the Commissioner must publish the new or changed determination in a publication chosen by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AAS: inserted (with effect on 1 April 2011), on 24 May 2011, by [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
 <a id="DLM353678"></a>
 
 ## Part 5A Binding rulings
@@ -20715,7 +20741,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Tax Administration Act 1994. The eprint incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -20724,6 +20750,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
 
