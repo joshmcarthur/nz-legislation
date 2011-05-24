@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 24 May 2011
 
 **Assent:** 1 November 2007
 
@@ -11176,6 +11176,72 @@ interest , member , non-concessionary rate of interest , pay , prescribed rate o
 amount , business , deduction , dispose , geothermal energy proving period , geothermal well , income , income year
 
 2004 No 35 s [CZ 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM3824856"></a>
+
+#### CZ 23 Employee benefits for Canterbury earthquake relief: exempt income
+
+**Exempt income**
+
+(1) Income derived by an employee from an employer is exempt income to the extent given by subsection (2) if the income—
+
+- (a) would be assessable income in the absence of this section; and
+- (b) is provided by the employer for the purpose of relief of employees from the adverse effects of a Canterbury earthquake, as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, of 4 September 2010 or 22 February 2011; and
+- (c) is derived in the period of 8 weeks beginning on the day of that Canterbury earthquake; and
+- (d) does not replace a PAYE income payment; and
+- (e) does not depend on the seniority of the employee; and
+- (f) is available to another employee, who is not an associated person of the employer and is or was immediately before a Canterbury earthquake in full-time employment with the employer, if the employee is an associated person of the employer; and
+- (g) is treated by the employer as being exempt income for the employee.
+
+**Extent of exemption**
+
+(2) Income satisfying subsection (1) is exempt income to the extent that the income is—
+
+- (a) accommodation as defined in [section CE 1(2)](#DLM1512779) (Amounts derived in connection with employment):
+- (b) less than or equal to $3,200 in total, if the income is in a form other than accommodation.
+
+assessable income , employee , employer , exempt income , fringe benefit , income
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 23: added (with effect on 4 September 2010), on 24 May 2011, by [section 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
+<a id="DLM3824876"></a>
+
+#### CZ 24 Employee benefits for Canterbury earthquake relief: not fringe benefits
+
+**When this section applies**
+
+(1) This section applies when an employee receives from an employer a benefit that—
+
+- (a) would be a fringe benefit in the absence of this section; and
+- (b) is for the purpose of the relief of employees from the adverse effects of a Canterbury earthquake, as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, of 4 September 2010 or 22 February 2011; and
+- (c) is received in the period of 8 weeks beginning on the day of that Canterbury earthquake; and
+- (d) does not replace a PAYE income payment; and
+- (e) does not depend on the seniority of the employee; and
+- (f) is available to another employee, who is not an associated person of the employer and is or was immediately before a Canterbury earthquake in full-time employment with the employer, if the employee is an associated person of the employer; and
+- (g) is treated by the employer as not being a fringe benefit.
+
+**Benefits with known value for employee**
+
+(2) Benefits satisfying subsection (1) that would, in the absence of this section, be fringe benefits having a value for the employee that the employer could estimate, are not fringe benefits to the extent that their total value as fringe benefits for the period would be less than or equal to the amount by which $3,200 exceeds the income that is—
+
+- (a) exempt income under [section CZ 23(2)(b)](#DLM3824856); and
+- (b) derived by the employee from the employer in the same period.
+
+**Benefits with unknown value for employee**
+
+(3) Benefits satisfying subsection (1) that would, in the absence of this section, be fringe benefits having a value for the employee that the employer could not estimate, are not fringe benefits.
+
+associated person , employee , employer , exempt income , fringe benefit , income , PAYE income payment
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 24: added (with effect on 4 September 2010), on 24 May 2011, by [section 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
 
 <a id="DLM1513553"></a>
 
@@ -47526,7 +47592,7 @@ acquisition , amount , company , fixed-rate share , share , supply
 
 <a id="DLM1517123"></a>
 
-#### GZ 1 Limitation on [section GB 20](#DLM1516950): petroleum mining arrangements
+#### GZ 1 Limitation on section GB 20: petroleum mining arrangements
 
 [Section GB 20](#DLM1516950) (Arrangements involving petroleum mining) does not apply to an arrangement if—
 
@@ -47562,6 +47628,23 @@ amount , arrangement , company , CTR credit , CTR holding company , CTRA , incom
 <details><summary>Amendment history</summary>
 
 - Section GZ 2: added (with effect on 30 June 2009), on 6 October 2009, by [section 250(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400594) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM3825903"></a>
+
+#### GZ 3 Donations of trading stock for relief of Canterbury earthquakes
+
+[Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to the disposal of trading stock by a person to a person who is not an associated person—
+
+- (a) for the purpose of relief from the adverse effects of a Canterbury earthquake, as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) in the period beginning on 4 September 2010 and ending on 31 March 2012.
+
+associated person , trading stock
+
+<details><summary>Amendment history</summary>
+
+- Section GZ 3: added (with effect on 4 September 2010), on 24 May 2011, by [section 5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
 
@@ -62726,7 +62809,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 - (a) to the extent to which the income is derived from employment during all or part of the income year, it is treated as derived at a uniform daily rate during the period of the employment; and
 - (b) to the extent to which the income is derived as an income-tested benefit, it is treated as derived at a uniform daily rate during the period in the income year for which the benefit is paid to the person; and
-- (c) despite [section 38(1)](../1994/166-tax-administration-act-1994.md#DLM351171) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
+- (c) despite [section 38(1)](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994,—
   - (i) to the extent to which the income is derived otherwise than under paragraph (a) or (b), it is treated as derived at a uniform daily rate during the income year; and
   - (ii) any expenditure incurred in deriving the income referred to in subparagraph (i) that is allowed as a deduction is treated as incurred at a uniform daily rate during the income year.
 
@@ -63135,7 +63218,10 @@ civil union partner , de facto partner , family scheme income , income year , no
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
 - (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (p) included in the family scheme income of the person under another section:
-- (q) expressly excluded from the family scheme income of the person under another section.
+- (q) expressly excluded from the family scheme income of the person under another section:
+- (r) a payment—
+  - (i) to relieve the adverse effects of an event declared to be an emergency event by the Commissioner in a determination under [section 91AAS](../1994/166-tax-administration-act-1994.md#DLM3822311) of the Tax Administration Act 1994; and
+  - (ii) in the period set by the Commissioner in the determination as relating to the event.
 
 **Exception for total value of payments less than threshold**
 
@@ -63146,6 +63232,8 @@ assessable income , dispose , exempt income , family scheme income , income , in
 <details><summary>Amendment history</summary>
 
 - Section MB 13: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
 </details>
 
@@ -64750,9 +64838,12 @@ amount , Commissioner , family scheme , income tax liability , notice of entitle
 
 (1) The Governor-General may, by Order in Council,—
 
-- (a) increase the amounts appearing as items in the formulas for family tax credit listed in [section MD 3(3)](#DLM1518515) (Calculation of family tax credit) by amounts that—
+- (a) increase the amounts in [section MD 3(4)(a)(i) and (b)(i) and (ii)](#DLM1518515) (Calculation of family tax credit) by amounts that—
   - (i) correspond to the movement in the New Zealand Consumer Price Index that has not yet been taken into account by an increase:
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
+- (ab) increase the amount in—
+  - (i) [section MD 3(4)(a)(ii)](#DLM1518515) to equal the corresponding amount in section MD 3(4)(a)(i), if the amount in section MD 3(4)(a)(i) would otherwise be the greater:
+  - (ii) [section MD 3(4)(b)(iii)](#DLM1518515) to equal the corresponding amount in section MD 3(4)(b)(ii), if the amount in section MD 3(4)(b)(ii) would otherwise be the greater:
 - (b) increase the amounts appearing as items in the formula for the in-work tax credit set out in [section MD 10(3)](#DLM1518534) (Calculation of in-work tax credit):
 - (c) increase the amount appearing as an item in the formula for the parental tax credit set out in [section MD 12(3)](#DLM1518546) (Calculation of parental tax credit):
 - (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
@@ -64777,6 +64868,13 @@ amount , Commissioner , family scheme , income tax liability , notice of entitle
   - (i) the New Zealand Consumers Price Index all groups, if the period ends before 29 April 2010; and
   - (ii) the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
 
+**Order in Council under subsection (1)(ab)**
+
+(2C) An Order in Council must be made under subsection (1)(ab) if an Order in Council under subsection (1)(a) would otherwise result in—
+
+- (a) the amount in [section MD 3(4)(a)(i)](#DLM1518515) exceeding the amount in section MD 3(4)(a)(ii):
+- (b) the amount in section [MD 3(4)(b)(ii)](#DLM1518515) exceeding the amount in section MD 3(4)(b)(iii).
+
 **Timing of Order in Council**
 
 (3) An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
@@ -64798,10 +64896,12 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 
 <details><summary>Amendment history</summary>
 
+- Section MF 7(1)(a): substituted, on 24 May 2011, by [section 6(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by [section 114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123534) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by [section 114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123534) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(1)(ab): inserted, on 24 May 2011, by [section 6(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -64810,6 +64910,8 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 - Section MF 7(2)(b): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2C) heading: inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(2C): inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by [section 489(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **family support**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -65191,7 +65293,7 @@ employee , private domestic worker , salary or wages
 
 **Redundancy payments**
 
-(1) This subpart provides a tax credit for a person who derives a redundancy payment before 1 October 2010 for loss of employment.
+(1) This subpart provides a tax credit for a person who derives a redundancy payment before 1 October 2011 for loss of employment.
 
 **Exclusions**
 
@@ -65214,6 +65316,7 @@ employee , private domestic worker , salary or wages
 <details><summary>Amendment history</summary>
 
 - Section ML 1: inserted, on 1 April 2008, by [section 490](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172819) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Section ML 1(1): amended (with effect on 1 April 2011), on 24 May 2011, by [section 8](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691723) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section ML 1(1): amended, on 1 October 2010, by [section 10](../2010/27-taxation-budget-measures-act-2010.md#DLM2981025) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section ML 1(2)(b)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 369](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ML 1(2)(b)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 369](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -65227,7 +65330,7 @@ employee , private domestic worker , salary or wages
 
 **Tax credit**
 
-(1) A person who derives a redundancy payment before 1 April 2011 has a tax credit of an amount equal to 6 cents for every complete dollar of total redundancy payments derived by them before 1 April 2011. It does not matter whether—
+(1) A person who derives a redundancy payment before 1 October 2011 has a tax credit of an amount equal to 6 cents for every complete dollar of total redundancy payments derived by them before 1 October 2011. It does not matter whether—
 
 - (a) a redundancy payment is paid in a lump sum or by instalment:
 - (b) the total redundancy payments relate to 1 or more occasions of redundancy of the person.
@@ -65242,7 +65345,8 @@ amount , redundancy payment , tax credit
 
 - Section ML 2: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 370](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400918) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ML 2: inserted, on 1 April 2008, by [section 490](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172819) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
-- Section MF 2(1): amended (with effect on 1 October 2010), on 21 December 2010, by [section 116](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425645) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section ML 2(1): amended (with effect on 1 April 2011), on 24 May 2011, by [section 9](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691724) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section ML 2(1): amended (with effect on 1 October 2010), on 21 December 2010, by [section 116](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425645) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section ML 2(1): amended, on 1 October 2010, by [section 11](../2010/27-taxation-budget-measures-act-2010.md#DLM2981026) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -88436,7 +88540,7 @@ In this Act, unless the context requires otherwise,—
 
 **PAYE** means pay-as-you-earn and refers to an amount payable as income tax under the PAYE rules
 
-**PAYE income payment** is defined in [section RD 3](#DLM1519941) (PAYE income payments) for the purposes of the PAYE rules
+**PAYE income payment** is defined in [section RD 3](#DLM1519941) (PAYE income payments)
 
 **PAYE income payment form**, for an employer, means a form authorised by the Commissioner that shows—
 
@@ -90346,6 +90450,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **partnership**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership share**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **pay** paragraph (bb): inserted, on 6 January 2010, by [section 557(145)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **PAYE income payment**: amended (with effect on 4 September 2010), on 24 May 2011, by [section 11(2)](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691726) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -113717,7 +113822,7 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Income Tax Act 2007. The eprint incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -113726,6 +113831,10 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [sections 4](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691713), [5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718), [7–9](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722), [11(2)](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691726)
+
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 6](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
