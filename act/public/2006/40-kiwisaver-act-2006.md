@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 24 May 2011
 
 **Assent:** 6 September 2006
 
@@ -6123,6 +6123,21 @@ If, as a result of amendments in [Part 2](../2009/14-taxation-budget-tax-measure
 
 </details>
 
+<a id="DLM3824905"></a>
+
+#### 237 Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011
+
+If, as a result of amendments in [sections 7 to 14](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741013) of the Taxation (Annual Rates and Budget Measures) Act 2011, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2011 and does not continue on or after 31 July 2011, or if it relates to––
+
+- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) on or before 27 May 2011:
+- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated on or before 27 May 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 237: added, on 24 May 2011, by [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6965,7 +6980,7 @@ Unless the context otherwise requires, a reference (express or implied) to the d
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 24 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7005,6 +7020,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): [section 15](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3758002)
 
 [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116) (2011 No 8)
 
