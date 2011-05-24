@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 24 May 2011
 
 **Assent:** 25 November 1968
 
@@ -1521,6 +1521,22 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 </details>
 
+<a id="DLM3823207"></a>
+
+#### 73B Exemption for certain gifts of trading stock
+
+A gift by a person to a person who is not an associated person under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) shall not constitute a dutiable gift if the gift is—
+
+- (a) of trading stock as defined in [section EB 2](../2007/97-income-tax-act-2007.md#DLM1514284) of the Income Tax Act 2007; and
+- (b) made for the purpose of relief from the adverse effects of a Canterbury earthquake, as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (c) made within the period beginning on 4 September 2010 and ending on 31 March 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 73B: inserted (with effect on 4 September 2010), on 24 May 2011, by [section 13](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691736) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
 <a id="DLM387149"></a>
 
 #### 74 Exemption for certain elections by members of group superannuation schemes
@@ -2145,7 +2161,7 @@ Provided that where the interest of a donee is a future interest he shall not be
 
 <a id="DLM387410"></a>
 
-#### 90A Application of [Parts 4A](../1994/166-tax-administration-act-1994.md#DLM353135) and [8A](../1994/166-tax-administration-act-1994.md#DLM355922) of Tax Administration Act 1994
+#### 90A Application of Parts 4A and 8A of Tax Administration Act 1994
 
 (1) [Parts 4A](../1994/166-tax-administration-act-1994.md#DLM353135) and [8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 apply with respect to every notice of assessment or amended assessment issued by the Commissioner under this Act on or after the 1st day of October 1996.
 
@@ -3000,15 +3016,17 @@ the gift duty refunded under that paragraph shall not be included in the dutiabl
 
 ### 1 General
 
-This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Act as at 7 September 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Act as at 24 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 13](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691736)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [section 195](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546451)
 
