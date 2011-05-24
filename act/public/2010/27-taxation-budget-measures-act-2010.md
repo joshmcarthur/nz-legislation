@@ -9,9 +9,9 @@ assent: "2010-05-27"
 
 # Taxation (Budget Measures) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/27-taxation-budget-measures-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/27/en/2010-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/27-taxation-budget-measures-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/27-taxation-budget-measures-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/27/en/2011-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2010
+**Version as at:** 24 May 2011
 
 **Assent:** 27 May 2010
 
@@ -1777,7 +1777,13 @@ In [sections EE 7](../2007/97-income-tax-act-2007.md#DLM1514512), [EE 11](../200
 
 #### 95 Subpart ML repealed
 
-[Subpart ML](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172820) is repealed.
+<details><summary>Amendment history</summary>
+
+- Section 95: repealed, on 24 May 2011, by [section 14](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691739) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2981182"></a>
 
@@ -1823,7 +1829,7 @@ In [sections EE 7](../2007/97-income-tax-act-2007.md#DLM1514512), [EE 11](../200
 
 .
 
-(6) The definition of **redundancy payment** is repealed.
+(6) *\[Repealed\]*
 
 (7) After the definition of **special corporate entity**, the following is inserted:
 
@@ -1834,6 +1840,12 @@ In [sections EE 7](../2007/97-income-tax-act-2007.md#DLM1514512), [EE 11](../200
 (8) In the definition of **temporary building**, paragraph (a) is repealed.
 
 (9) Subsections (5), (7), and (8) apply for the 2011–12 and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(6): repealed, on 24 May 2011, by [section 15](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691740) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+
+</details>
 
 <a id="DLM2981200"></a>
 
@@ -1927,7 +1939,7 @@ After [section 177C(1C)](../1994/166-tax-administration-act-1994.md#DLM358357) o
 
 ### 1 General
 
-This is a reprint of the Taxation (Budget Measures) Act 2010. The reprint incorporates all the amendments to the Act as at 7 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation (Budget Measures) Act 2010. The reprint incorporates all the amendments to the Act as at 24 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1939,7 +1951,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1967,5 +1979,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [sections 14](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691739), [15](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691740)
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): [sections 174](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186461), [209](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186470), [210](109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186471)
