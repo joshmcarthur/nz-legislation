@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2005-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2011-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2005
+**Version as at:** 26 May 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -61,7 +61,7 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **breakdown** means changing a herd’s status from uninfected herd to infected herd
 
-**cattle** means any animal of the artiodactyla Bovidae
+**cattle** means any animal of the family Bovidae, subfamily Bovinae
 
 **chief technical officer** means a chief technical officer appointed under [section 101(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316050) of the Act
 
@@ -117,6 +117,7 @@ and, in respect of that herd, the information available from the subsequent test
 <details><summary>Amendment history</summary>
 
 - Clause 2(1) **breakdown**: inserted, on 30 September 2004, by [clause 3(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **cattle**: amended, on 26 May 2011, by [clause 4](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696907) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011 (SR 2011/151).
 - Clause 2(1) **herd**: substituted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **herd of origin**: inserted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **person in charge**: inserted, on 30 September 2004, by [clause 3(3)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
@@ -660,7 +661,7 @@ Date of notification in the *Gazette*: 30 June 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 22 December 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 26 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -672,7 +673,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -700,6 +701,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696900) (SR 2011/151)
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675)
 
