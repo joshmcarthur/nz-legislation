@@ -10,9 +10,9 @@ gazetted: "1995-03-02"
 
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2010-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2011-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2010
+**Version as at:** 31 May 2011
 
 Catherine A Tizard, Governor-General
 
@@ -111,9 +111,11 @@ The following regulations are revoked:
 | Quarter commencing 1 July 2009, and subsequent quarters | 6.41 |
 | Quarter commencing 1 October 2009, and subsequent quarters | 6.00 |
 | Quarter commencing 1 October 2010, and subsequent quarters | 6.24 |
+| Quarter commencing 1 April 2011, and subsequent quarters | 5.90 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/192-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2011.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2011 (SR 2011/192).
 - Schedule 1: amended, on 3 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/300-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2010.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2010 (SR 2010/300).
 - Schedule 1: amended, on 27 November 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/366-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2009.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2009 (SR 2009/366).
 - Schedule 1: amended, on 1 July 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/182-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2009.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2009 (SR 2009/182).
@@ -204,7 +206,7 @@ Date of notification in *Gazette*: 2 March 1995.
 
 ### 1 General
 
-This is a reprint of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 3 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 31 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -244,6 +246,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/192-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2011.md) (SR 2011/192)
 
 [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/300-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2010.md) (SR 2010/300)
 
