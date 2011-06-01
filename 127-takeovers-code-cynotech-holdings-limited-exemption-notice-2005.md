@@ -10,15 +10,21 @@ gazetted: "2005-05-19"
 
 # Takeovers Code (Cynotech Holdings Limited) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/127/en/2005-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/127-takeovers-code-cynotech-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/127/en/2011-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2005
+**Version as at:** 1 June 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Cynotech Holdings Limited) Exemption Notice 2005: revoked, on 1 June 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/191-takeovers-code-revocation-of-exemptions-notice-2011.md) of the Takeovers Code (Revocation of Exemptions) Notice 2011 (SR 2011/191).
+
+</details>
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -140,9 +146,9 @@ Date of notification in *Gazette*: 19 May 2005.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Cynotech Holdings Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 20 May 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Cynotech Holdings Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 1 June 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -152,7 +158,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -180,3 +186,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Takeovers Code (Revocation of Exemptions) Notice 2011 (SR 2011/191): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/191-takeovers-code-revocation-of-exemptions-notice-2011.md)
