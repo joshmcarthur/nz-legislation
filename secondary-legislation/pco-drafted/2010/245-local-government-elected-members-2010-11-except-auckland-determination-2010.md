@@ -10,9 +10,9 @@ gazetted: "2010-08-19"
 
 # Local Government Elected Members (2010/11) (Except Auckland) Determination 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/245/en/2011-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/245-local-government-elected-members-2010-11-except-auckland-determination-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/245/en/2011-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2011
+**Version as at:** 3 June 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -246,31 +246,9 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 [cl 5](#DLM3162131)
 
-|  |
-| --- |
-| **Southland Regional Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chair | 85,100 |
-| Councillor | 19,700 |
-
-|  |
-| --- |
-| **Chair car** |
-| N/A |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended (with effect on 11 November 2010), on 4 March 2011, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 3 November 2010), on 4 March 2011, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 26 October 2010), on 4 March 2011, by [clause 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 7 December 2010), on 4 March 2011, by [clause 4(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 3 November 2010), on 4 March 2011, by [clause 4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 2 November 2010), on 4 March 2011, by [clause 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 28 October 2010), on 4 March 2011, by [clause 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 19 January 2011), on 4 March 2011, by [clause 4(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 1: amended (with effect on 26 October 2010), on 4 March 2011, by [clause 4(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 1: revoked, on 3 June 2011, pursuant to [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/206-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination (No 2) 2011 (SR 2011/206).
 
 </details>
 
@@ -280,273 +258,9 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 [cl 6](#DLM3162133)
 
-|  |
-| --- |
-| **Christchurch City Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 159,527 |
-| Councillor | 69,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Akaroa/Wairewa Community Board*<br>*Lyttelton/Mt Herbert Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 10,100 |
-
-|  |
-| --- |
-| *Burwood/Pegasus Community Board*<br>*Fendalton/Waimairi Community Board*<br>*Hagley/Ferrymead Community Board*<br>*Riccarton/Wigram Community Board*<br>*Shirley/Papanui Community Board*<br>*Spreydon/Heathcote Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 15,300 |
-
-|  |
-| --- |
-| **Hutt City Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 111,554 |
-| Councillor | 33,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Eastbourne Community Board*<br>*Petone Community Board*<br>*Wainuiomata Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,400 |
-
-|  |
-| --- |
-| **Kaipara District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 72,600 |
-| Councillor | 20,600 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Otorohanga District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 58,500 |
-| Councillor | 9,500 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Kawhia Community Board* |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Member | 1,350 |
-
-|  |
-| --- |
-| *Otorohanga Community Board* |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Member | 6,700 |
-
-|  |
-| --- |
-| **South Wairarapa District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 59,900 |
-| Councillor | 10,400 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Mayoral use only |
-
-|  |
-| --- |
-| *Featherston Community Board*<br>*Greytown Community Board*<br>*Martinborough Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 1,160 |
-
-|  |
-| --- |
-| **Stratford District Council** |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 58,500 |
-| Councillor | 10,750 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| **Taupo District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 84,427 |
-| Councillor | 16,300 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Turangi/Tongariro Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 9,000 |
-
-|  |
-| --- |
-| **Thames–Coromandel District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 81,266 |
-| Councillor | 22,650 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Coromandel/Colville Community Board*<br>*Mercury Bay Community Board*<br>*Tairua/Pauanui Community Board*<br>*Thames Community Board*<br>*Whangamata Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 5,500 |
-
-|  |
-| --- |
-| **Whakatane District Council** |
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Mayor | 84,700 |
-| Councillor | 20,000 |
-
-|  |
-| --- |
-| **Mayoral car** |
-| N/A |
-
-|  |
-| --- |
-| *Murupara Community Board*<br>*Ohope Beach Community Board*<br>*Rangitaiki Community Board*<br>*Taneatua Community Board*<br>*Whakatane Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary ($)** |
-| Member | 2,200 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended (with effect from 1 November 2010), on 4 March 2011, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 4 November 2010), on 4 March 2011, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 11 November 2010), on 4 March 2011, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 25 November 2010), on 4 March 2011, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 4 November 2010), on 4 March 2011, by [clause 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 15 November 2010), on 4 March 2011, by [clause 5(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 26 November 2010), on 4 March 2011, by [clause 5(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 7 December 2010), on 4 March 2011, by [clause 5(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 21 October 2010), on 4 March 2011, by [clause 5(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 15 December 2010), on 4 March 2011, by [clause 5(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 5 November 2010), on 4 March 2011, by [clause 5(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 21 October 2010), on 4 March 2011, by [clause 5(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(28)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 3 December 2010), on 4 March 2011, by [clause 5(29)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(30)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(31)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(32)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(33)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 December 2010), on 4 March 2011, by [clause 5(34)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(35)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 25 November 2010), on 4 March 2011, by [clause 5(36)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(37)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 22 November 2010), on 4 March 2010, by [clause 5(38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 28 October 2010), on 4 March 2011, by [clause 5(39)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 30 November 2010), on 4 March 2011, by [clause 5(40)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 5 November 2010), on 4 March 2011, by [clause 5(41)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 November 2010), on 4 March 2011, by [clause 5(42)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 17 November 2010), on 4 March 2011, by [clause 5(43)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 6 December 2010), on 4 March 2011, by [clause 5(44)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(45)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 16 November 2010), on 4 March 2011, by [clause 5(46)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 3 November 2010), on 4 March 2011, by [clause 5(47)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 19 October 2010), on 4 March 2011, by [clause 5(48)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 17 December 2010), on 4 March 2011, by [clause 5(49)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 26 October 2010), on 4 March 2011, by [clause 5(50)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 2 November 2010), on 4 March 2011, by [clause 5(51)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 20 October 2010), on 4 March 2011, by [clause 5(52)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 10 November 2010), on 4 March 2011, by [clause 5(53)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 18 November 2010), on 4 March 2011, by [clause 5(54)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 2 December 2010), on 4 March 2011, by [clause 5(55)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 9 December 2010), on 4 March 2011, by [clause 5(56)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
-- Schedule 2: amended (with effect from 27 October 2010), on 4 March 2011, by [clause 5(57)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011 (SR 2011/30).
+- Schedule 2: revoked, on 3 June 2011, pursuant to [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/206-local-government-elected-members-2010-11-except-auckland-determination-2010.md) of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination (No 2) 2011 (SR 2011/206).
 
 </details>
 
@@ -564,6 +278,7 @@ A Foulkes,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **[Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/206-local-government-elected-members-2010-11-except-auckland-determination-2010.md)**
 - **Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
@@ -598,6 +313,7 @@ For these reasons, the level of remuneration for mayors and regional council cha
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **[Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/206-local-government-elected-members-2010-11-except-auckland-determination-2010.md)**
 - **Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011**
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
@@ -608,7 +324,7 @@ Date of notification in *Gazette*: 19 August 2010.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010. The reprint incorporates all the amendments to the determination as at 4 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2010/11) (Except Auckland) Determination 2010. The reprint incorporates all the amendments to the determination as at 3 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -648,5 +364,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/206-local-government-elected-members-2010-11-except-auckland-determination-2010.md) (SR 2011/206)
 
 [Local Government Elected Members (2010/11) (Except Auckland) Determination 2010 Amendment Determination 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/30-local-government-elected-members-2010-11-except-auckland-determination-2010.md) (SR 2011/30)
