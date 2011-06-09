@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 9 June 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1510,20 +1510,21 @@ Any notice, notification, demand, direction, or consent pursuant to or arising o
 
 | **Decorations** | **Allowances (per week)**<br>**$** |
 | --- | --- |
-| The Conspicuous Gallantry Medal (Flying) | 10.49 |
-| The Conspicuous Gallantry Medal (Navy) | 10.49 |
-| The Distinguished Conduct Medal | 10.49 |
-| The Distinguished Flying Cross | 10.49 |
-| The Distinguished Flying Medal | 10.49 |
-| The Distinguished Service Cross | 10.49 |
-| The Distinguished Service Medal | 10.49 |
-| The Distinguished Service Order | 10.49 |
-| The Military Cross | 10.49 |
-| The Military Medal | 10.49 |
-| The Victoria Cross | 10.49 |
+| The Conspicuous Gallantry Medal (Flying) | 30.00 |
+| The Conspicuous Gallantry Medal (Navy) | 30.00 |
+| The Distinguished Conduct Medal | 30.00 |
+| The Distinguished Flying Cross | 30.00 |
+| The Distinguished Flying Medal | 30.00 |
+| The Distinguished Service Cross | 30.00 |
+| The Distinguished Service Medal | 30.00 |
+| The Distinguished Service Order | 30.00 |
+| The Military Cross | 30.00 |
+| The Military Medal | 30.00 |
+| The Victoria Cross | 30.00 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10: amended, on 9 June 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/120-war-pensions-amendment-regulations-no-2-2011.md) of the War Pensions Amendment Regulations (No 2) 2011 (SR 2011/120).
 - Schedule 10: amended, on 1 April 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) of the War Pensions Amendment Regulations 2011 (SR 2011/10).
 - Schedule 10: amended, on 1 April 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/37-war-pensions-amendment-regulations-2010.md) of the War Pensions Amendment Regulations 2010 (SR 2010/37).
 - Schedule 10: amended, on 1 April 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/20-war-pensions-amendment-regulations-2009.md) of the War Pensions Amendment Regulations 2009 (SR 2009/20).
@@ -1584,7 +1585,7 @@ Date of notification of principal regulations in *Gazette*: 2 February 1956. Dat
 
 ### 1 General
 
-This is an eprint of the War Pensions Regulations 1956. The eprint incorporates all the amendments to the regulations as at 1 April 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the War Pensions Regulations 1956. The eprint incorporates all the amendments to the regulations as at 9 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1593,6 +1594,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[War Pensions Amendment Regulations (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/120-war-pensions-amendment-regulations-no-2-2011.md) (SR 2011/120)
 
 [War Pensions Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/10-war-pensions-amendment-regulations-2011.md) (SR 2011/10)
 
