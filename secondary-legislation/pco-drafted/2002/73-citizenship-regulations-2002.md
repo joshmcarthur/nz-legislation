@@ -10,9 +10,9 @@ gazetted: "2002-03-21"
 
 # Citizenship Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 9 June 2011
 
 Silvia Cartwright, Governor-General
 
@@ -48,7 +48,7 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683)
 
@@ -57,6 +57,14 @@ In these regulations, unless the context otherwise requires,—
 **Department** means the Department of Internal Affairs
 
 **Secretary** means the Secretary for Internal Affairs.
+
+(2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meanings as they have in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2): added, on 9 June 2011, by [regulation 4](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698607) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
+
+</details>
 
 ### Applications for and certificates of citizenship
 
@@ -102,7 +110,8 @@ An application under [section 21](../../../act/public/1977/61-citizenship-act-19
   - (v) the mayor or deputy mayor of a territorial authority; or
   - (vi) the chairperson or deputy chairperson of a regional council; or
   - (vii) the chairperson of a local board of the Auckland Council; or
-  - (viii) the Secretary:
+  - (viii) the Secretary; or
+  - (ix) an officer of the Armed Forces who holds a rank not below that of lieutenant-commander in the Navy, major in the Army, or squadron leader in the Air Force, in the case of a person who is a member of the regular forces, reserve forces, or territorial forces (as those terms are defined in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990):
 - (b) in any island of Tokelau, before the person elected as the Faipule for that island:
 - (c) in any other country, before a New Zealand representative or such other British overseas representative as is authorised for the purpose by the Minister.
 
@@ -122,6 +131,8 @@ An application under [section 21](../../../act/public/1977/61-citizenship-act-19
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1)(a): substituted, on 1 November 2010, by [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Regulation 7(1)(a)(viii): amended, on 9 June 2011, by [regulation 5](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698608) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
+- Regulation 7(1)(a)(ix): added, on 9 June 2011, by [regulation 5](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698608) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
 
 </details>
 
@@ -241,11 +252,35 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 
 </details>
 
+<a id="DLM3829424"></a>
+
+#### 13A Register of persons whose citizenship status confirmed under Act or obtained under other Act
+
+(1) There must be set up and maintained within the Department—
+
+- (a) a register of persons whose citizenship status (whether or not as a citizen) has been confirmed by a certificate issued under [section 21](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of the Act; and
+- (b) 1 or more registers of persons whose citizenship status (whether or not as a citizen) was obtained under the British Nationality and New Zealand Citizenship Act 1948; and
+- (c) a register of persons to whom [section 4(3)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59024) of the Citizenship (Western Samoa) Act 1982 applies.
+
+(2) The purpose of the registers is, respectively,—
+
+- (a) to provide a record of persons whose citizenship status has been confirmed under [section 21](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of the Act:
+- (b) to provide a record of persons whose citizenship status was obtained under the British Nationality and New Zealand Citizenship Act 1948:
+- (c) to provide a record of persons to whom [section 4(3)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59024) of the Citizenship (Western Samoa) Act 1982 applies.
+
+(3) Nothing in subclause (1)(b) requires the Department to keep a record of a person whose citizenship status was obtained under the British Nationality and Citizenship Act 1948 by birth or descent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 9 June 2011, by [regulation 6](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698609) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
+
+</details>
+
 <a id="DLM116670"></a>
 
 #### 14 Maintenance of registers
 
-(1) Subject to the direction of the Minister, the Secretary is responsible for keeping and maintaining the registers referred to in [regulations 11 to 13](#DLM116663).
+(1) Subject to the direction of the Minister, the Secretary is responsible for keeping and maintaining the registers referred to in [regulations 11 to 13A](#DLM116663).
 
 (2) The registers may be kept—
 
@@ -254,11 +289,17 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 - (c) in the form of information stored by electronic means that is readily retrievable; or
 - (d) a combination of those methods.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 9 June 2011, by [regulation 7](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698611) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
+
+</details>
+
 <a id="DLM116671"></a>
 
 #### 15 Public access to registers
 
-(1) Except as provided in subclause (2), information from a register referred to in [regulations 11 to 13](#DLM116663) (a **citizenship register**) may be disclosed—
+(1) Except as provided in subclause (2), information from a register referred to in [regulations 11 to 13A](#DLM116663) (a **citizenship register**) may be disclosed—
 
 - (a) only in respect of a named individual; and
 - (b) only on request, in a manner specified by the Secretary, by—
@@ -277,6 +318,7 @@ A notice by the Minister under [section 19](../../../act/public/1977/61-citizens
 <details><summary>Amendment history</summary>
 
 - Regulation 15: substituted, on 16 November 2006, by [regulation 7](../2006/324-citizenship-amendment-regulations-2006.md#DLM413817) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 15(1): amended, on 9 June 2011, by [regulation 8](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698612) of the Citizenship Amendment Regulations 2011 (SR 2011/131).
 
 </details>
 
@@ -403,7 +445,7 @@ Date of notification in *Gazette*: 21 March 2002.
 
 ### 1 General
 
-This is a reprint of the Citizenship Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizenship Regulations 2002. The reprint incorporates all the amendments to the regulations as at 9 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -443,6 +485,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Citizenship Amendment Regulations 2011](../2011/131-citizenship-amendment-regulations-2011.md#DLM3698600) (SR 2011/131)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
