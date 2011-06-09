@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2009-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2009
+**Version as at:** 9 June 2011
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -431,6 +431,7 @@ The following information must be contained in a name change certificate, in rel
 
 - (a) the person's full name before the name change:
 - (b) for each time that a name change has been registered, the person's full name after the name change:
+- (ba) the person's full name at birth:
 - (c) the person's date of birth:
 - (d) the person's place of birth:
 - (e) the date that the name change is registered.
@@ -438,6 +439,7 @@ The following information must be contained in a name change certificate, in rel
 <details><summary>Amendment history</summary>
 
 - Regulation 9: substituted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 9(ba): inserted, on 9 June 2011, by [regulation 4](../2011/130-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM3697112) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2011 (SR 2011/130).
 
 </details>
 
@@ -463,7 +465,7 @@ Date of notification in *Gazette*: 7 September 1995.
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 March 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 9 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -503,6 +505,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2011](../2011/130-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM3697105) (SR 2011/130)
 
 [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689137) (SR 2008/415)
 
