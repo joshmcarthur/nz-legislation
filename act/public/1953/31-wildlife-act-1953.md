@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2010-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2011-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2010
+**Version as at:** 9 June 2011
 
 **Assent:** 31 October 1953
 
@@ -3154,10 +3154,9 @@ Provided that all warrants under section 3 or section 4 of the Animals Protectio
 
 ## Schedule 1 Wildlife declared to be game
 
-Section [4](#DLM277092)
+[Section 4](#DLM277092)
 
 - Black swan (*Cygnus atratus*) (except on Chatham Islands).
-- Canada goose (*Branta canadensis*): except on Chatham Islands
 - Chukar (*Alectoris chukar*): except on Chatham Islands
 - Duck—
   - Australasian shoveler (*Anas rhynchotis*)
@@ -3177,6 +3176,7 @@ Section [4](#DLM277092)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 9 June 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506) of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 - Schedule 1: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - SCHEDULE 1: R 3 of Regulations 1986/7. This Schedule has been amended by adding a new item relating to red-legged partridge (Alectoris rufa rufa).
 - Canada goose: the words “in that portion of the North Canterbury Acclimatisation District that lies to the eastward of the South Island Main Trunk Railway line” have been omitted pursuant to regulation 2 of SR 1973/2, which deleted this bird from Schedule 3 below, and included it in this Schedule for all parts of New Zealand except as formerly specified here, to the intent that the bird be game throughout New Zealand.
@@ -3304,7 +3304,7 @@ Section [7(3)](#DLM277096)
     - Lesser redpoll (*Carduelis cabaret*)
   - Goose—
     - any bird of the genus *Anser*
-    - Canada goose (*Branta canadensis*): on Chatham Islands only
+    - Canada goose (*Branta canadensis*)
   - Guineafowl (*Numida meleagris*)
   - Gull—
     - Black-backed gull (*Larus dominicanus*).
@@ -3349,6 +3349,7 @@ Section [7(3)](#DLM277096)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 9 June 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507) of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 - Schedule 5: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - Schedule 2—
 - Add (in item relating to Birds):
@@ -3636,7 +3637,7 @@ Section [73](#DLM278542)
 
 ### 1 General
 
-This is an eprint of the Wildlife Act 1953. The eprint incorporates all the amendments to the Act as at 16 December 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+This is an eprint of the Wildlife Act 1953. The eprint incorporates all the amendments to the Act as at 9 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -3645,6 +3646,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wildlife (Canada Goose) Order 2011 (SR 2011/128): [clauses 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506), [4](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697507)
 
 Wildlife (Basking Shark) Order 2010 (SR 2010/411): [clause 3](../../../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md#DLM3347011)
 
