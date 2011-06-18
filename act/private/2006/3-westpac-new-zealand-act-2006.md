@@ -9,9 +9,9 @@ assent: "2006-09-13"
 
 # Westpac New Zealand Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2006/3-westpac-new-zealand-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/private/2006/3/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2006/3-westpac-new-zealand-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/private/2006/3/en/2011-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 18 June 2011
 
 **Assent:** 13 September 2006
 
@@ -51,7 +51,7 @@ This Act is the Westpac New Zealand Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 23 and 34 brought into force, on 31 October 2006, pursuant to [section 2](../../../secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md#DLM411564) of the Westpac New Zealand Proposal Approval Order 2006 (SR 2006/306).
+- Section 2(1): sections 23 and 34 brought into force, on 31 October 2006, pursuant to [clause 2](../../../secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md#DLM411564) of the Westpac New Zealand Proposal Approval Order 2006 (SR 2006/306).
 
 </details>
 
@@ -97,11 +97,11 @@ The purposes of this Act are to provide for—
 **document** means a document in any form; and includes—
 
 - (a) any writing on any material; and
-- (b) information recorded or stored by means of a tape-recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
+- (b) information recorded or stored by means of a tape recorder, computer, or other device; and material subsequently derived from information so recorded or stored; and
 - (c) a book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced
 
-**Inland Revenue Acts** has the meaning given to it by section YA 1 of the Income Tax Act 2007
+**Inland Revenue Acts** has the meaning given to it by [section YA 1](../../public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **instrument** includes—
 
@@ -134,7 +134,7 @@ The purposes of this Act are to provide for—
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **Inland Revenue Acts**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **Inland Revenue Acts**: amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -354,34 +354,34 @@ The purpose of [sections 18](#DLM123182) and [19](#DLM123187) is to ensure that 
 
 #### 18 Financial arrangements
 
-(1) For the purposes of the financial arrangements rules in the Income Tax Act 2007, for each financial arrangement to which Westpac Banking Corporation is a party immediately before the appointed day and which vests in Westpac New Zealand,—
+(1) For the purposes of the financial arrangements rules in the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300), for each financial arrangement to which Westpac Banking Corporation is a party immediately before the appointed day and which vests in Westpac New Zealand,—
 
 - (a) if the financial arrangement is an asset of Westpac Banking Corporation, Westpac New Zealand is to be treated as having paid to Westpac Banking Corporation, as consideration for the financial arrangement, an amount equal to the tax book value of the financial arrangement on the appointed day; and
 - (b) if the financial arrangement is a liability of Westpac Banking Corporation, Westpac Banking Corporation is to be treated as having paid to Westpac New Zealand, as consideration for the financial arrangement, an amount equal to the tax book value of the financial arrangement on the appointed day; and
-- (c) Westpac Banking Corporation must, on the appointed day, calculate a base price adjustment under section EW 31 of the Income Tax Act 2007; and
-- (d) when Westpac New Zealand is required to calculate a base price adjustment under section EW 31 of the Income Tax Act 2007, that base price adjustment must be calculated as if Westpac Banking Corporation and Westpac New Zealand were the same person; and
-- (e) sections EW 38, EW 42, and GB 21 of the Income Tax Act 2007 do not apply.
+- (c) Westpac Banking Corporation must, on the appointed day, calculate a base price adjustment under [section EW 31](../../public/2007/97-income-tax-act-2007.md#DLM1515304) of the Income Tax Act 2007; and
+- (d) when Westpac New Zealand is required to calculate a base price adjustment under [section EW 31](../../public/2007/97-income-tax-act-2007.md#DLM1515304) of the Income Tax Act 2007, that base price adjustment must be calculated as if Westpac Banking Corporation and Westpac New Zealand were the same person; and
+- (e) [sections EW 38](../../public/2007/97-income-tax-act-2007.md#DLM1515326), [EW 42](../../public/2007/97-income-tax-act-2007.md#DLM1515335), and [GB 21](../../public/2007/97-income-tax-act-2007.md#DLM1516953) of the Income Tax Act 2007 do not apply.
 
 (2) In subsection (1),—
 
-**financial arrangements rules** has the same meaning as in section EW 1(2) of the Income Tax Act 2007
+**financial arrangements rules** has the same meaning as in [section EW 1(2)](../../public/2007/97-income-tax-act-2007.md#DLM1515231) of the Income Tax Act 2007
 
-**tax book value** means, in respect of the appointed day and a financial arrangement, the value for tax purposes of that financial arrangement on the appointed day determined consistently with the method used in subpart EW of the Income Tax Act 2007 to calculate and allocate income and expenditure under that financial arrangement as if the day immediately preceding the appointed day were the last day of an income year.
+**tax book value** means, in respect of the appointed day and a financial arrangement, the value for tax purposes of that financial arrangement on the appointed day determined consistently with the method used in [subpart EW](../../public/2007/97-income-tax-act-2007.md#DLM1515229) of the Income Tax Act 2007 to calculate and allocate income and expenditure under that financial arrangement as if the day immediately preceding the appointed day were the last day of an income year.
 
-(3) For the avoidance of doubt, **tax book value** in subsection (2) includes any interest accrued immediately before the appointed day but, other than where an amount has been written off in accordance with section DB 31 of the Income Tax Act 2007, does not include any adjustment for—
+(3) For the avoidance of doubt, **tax book value** in subsection (2) includes any interest accrued immediately before the appointed day but, other than where an amount has been written off in accordance with [section DB 31](../../public/2007/97-income-tax-act-2007.md#DLM1513650) of the Income Tax Act 2007, does not include any adjustment for—
 
 - (a) a decline in the other party's creditworthiness between the date on which the financial arrangement was entered into and the appointed day; or
 - (b) an increase in the possibility that the other party will not meet an obligation under the financial arrangement between the date on which the financial arrangement was entered into and the appointed day.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(2) **financial arrangements rules**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(2) **tax book value**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 18(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(1): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(1)(c): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(1)(d): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(1)(e): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(2) **financial arrangements rules**: amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(2) **tax book value**: amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 18(3): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -389,21 +389,21 @@ The purpose of [sections 18](#DLM123182) and [19](#DLM123187) is to ensure that 
 
 #### 19 Application of provisions relating to taxes and duties
 
-(1) For the purposes of the Income Tax Act 2007,—
+(1) For the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300),—
 
-- (a) the amount of any expenditure in connection with any designated assets and liabilities for which Westpac Banking Corporation has been allowed a deduction and that is unexpired immediately before the appointed day (that amount to be calculated by applying section EA 3(4) to (7) of that Act as if the day immediately before the appointed day (the **preceding day**) were the last day of an income year) is—
-  - (i) income of Westpac Banking Corporation under section CH 2 of that Act in the income year in which the preceding day falls; and
-  - (ii) an amount for which Westpac New Zealand is allowed a deduction under section DB 50 of that Act in the income year which includes the appointed day; and
-- (b) for any income year the last day of which is the preceding day, section EA 3(3) of that Act does not apply to an amount of expenditure to which paragraph (a) applies; and
-- (c) for any income year the last day of which falls on or after the appointed day, section EA 3 of that Act applies—
+- (a) the amount of any expenditure in connection with any designated assets and liabilities for which Westpac Banking Corporation has been allowed a deduction and that is unexpired immediately before the appointed day (that amount to be calculated by applying [section EA 3(4) to (7)](../../public/2007/97-income-tax-act-2007.md#DLM1514272) of that Act as if the day immediately before the appointed day (the **preceding day**) were the last day of an income year) is—
+  - (i) income of Westpac Banking Corporation under [section CH 2](../../public/2007/97-income-tax-act-2007.md#DLM1512848) of that Act in the income year in which the preceding day falls; and
+  - (ii) an amount for which Westpac New Zealand is allowed a deduction under [section DB 50](../../public/2007/97-income-tax-act-2007.md#DLM1513728) of that Act in the income year which includes the appointed day; and
+- (b) for any income year the last day of which is the preceding day, [section EA 3(3)](../../public/2007/97-income-tax-act-2007.md#DLM1514272) of that Act does not apply to an amount of expenditure to which paragraph (a) applies; and
+- (c) for any income year the last day of which falls on or after the appointed day, [section EA 3](../../public/2007/97-income-tax-act-2007.md#DLM1514272) of that Act applies—
   - (i) to Westpac New Zealand as if Westpac New Zealand had been allowed a deduction under that Act for the amount of expenditure to which paragraph (a) applies; and
   - (ii) to Westpac Banking Corporation as if Westpac Banking Corporation had not been allowed a deduction for that amount.
 
-(2) For the purposes of the Income Tax Act 2007, if Westpac New Zealand incurs an amount of expenditure or loss on or after the appointed day in respect of a designated asset or designated liability, Westpac New Zealand is entitled to a deduction for the amount of that expenditure or loss if Westpac Banking Corporation would have been allowed a deduction for that amount if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had incurred the expenditure or loss.
+(2) For the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300), if Westpac New Zealand incurs an amount of expenditure or loss on or after the appointed day in respect of a designated asset or designated liability, Westpac New Zealand is entitled to a deduction for the amount of that expenditure or loss if Westpac Banking Corporation would have been allowed a deduction for that amount if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had incurred the expenditure or loss.
 
-(3) For the purposes of the Income Tax Act 2007, if Westpac New Zealand derives an amount on or after the appointed day in respect of a designated asset or designated liability, that amount is income of Westpac New Zealand if it would have been income of Westpac Banking Corporation if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had derived the amount.
+(3) For the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300), if Westpac New Zealand derives an amount on or after the appointed day in respect of a designated asset or designated liability, that amount is income of Westpac New Zealand if it would have been income of Westpac Banking Corporation if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had derived the amount.
 
-(4) For the purposes of [sections CG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [DB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, on and from the appointed day Westpac Banking Corporation and Westpac New Zealand must be treated as the same person in respect of any obligation that is owed to Westpac Banking Corporation immediately before the appointed day and that vests in Westpac New Zealand.
+(4) For the purposes of [sections CG 3](../../public/2007/97-income-tax-act-2007.md#DLM1512834) and [DB 31](../../public/2007/97-income-tax-act-2007.md#DLM1513650) of the Income Tax Act 2007, on and from the appointed day Westpac Banking Corporation and Westpac New Zealand must be treated as the same person in respect of any obligation that is owed to Westpac Banking Corporation immediately before the appointed day and that vests in Westpac New Zealand.
 
 (5) The amount of tax payable by Westpac New Zealand under the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) in respect of, or in relation to, any of the designated assets and liabilities must be determined as if Westpac New Zealand and Westpac Banking Corporation were the same person.
 
@@ -411,37 +411,39 @@ The purpose of [sections 18](#DLM123182) and [19](#DLM123187) is to ensure that 
 
 - (a) is to be treated as not being a supply for the purposes of the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034); and
 - (b) does not give rise to a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../../public/1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
-- (c) does not give rise to a dividend for the purposes of the Income Tax Act 2007.
+- (c) does not give rise to a dividend for the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300).
 
-(7) For the purposes of subpart EE of the Income Tax Act 2007, for any designated asset which is depreciable property,—
+(7) For the purposes of [subpart EE](../../public/2007/97-income-tax-act-2007.md#DLM1514489) of the Income Tax Act 2007, for any designated asset which is depreciable property,—
 
 - (a) Westpac Banking Corporation is entitled to a deduction for an amount of depreciation loss for the period beginning on the first day of the income year in which the appointed day occurs and ending on the day before the appointed day; and
-- (b) Westpac Banking Corporation does not derive any income or have any deductions under sections EE 44 to EE 49, and EE 51 and EE 52 as a result of the vesting of the designated assets and liabilities in Westpac New Zealand; and
+- (b) Westpac Banking Corporation does not derive any income or have any deductions under [sections EE 44 to EE 49](../../public/2007/97-income-tax-act-2007.md#DLM1514649), and [EE 51](../../public/2007/97-income-tax-act-2007.md#DLM1514688) and [EE 52](../../public/2007/97-income-tax-act-2007.md#DLM1514690) as a result of the vesting of the designated assets and liabilities in Westpac New Zealand; and
 - (c) on and from the appointed day, Westpac New Zealand must calculate its amount of depreciation loss and depreciation recovery income (if any) for the designated asset as if Westpac New Zealand and Westpac Banking Corporation were the same person.
 
-(8) For the purposes of the continuity provisions and of any other provision of the Income Tax Act 2007, the application of which depends on the extent of any person's shareholding or other ownership interest in any company, the question of whether any change in shareholding or ownership has occurred is to be determined as if the proposal approved in accordance with [section 6(1)](#DLM123168) had not been approved and as if the vesting of the designated assets and liabilities had not occurred.
+(8) For the purposes of the continuity provisions and of any other provision of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300), the application of which depends on the extent of any person's shareholding or other ownership interest in any company, the question of whether any change in shareholding or ownership has occurred is to be determined as if the proposal approved in accordance with [section 6(1)](#DLM123168) had not been approved and as if the vesting of the designated assets and liabilities had not occurred.
 
-(9) For the purposes of the Income Tax Act 2007, whether or not any designated asset or designated liability is revenue account property of Westpac New Zealand is to be determined as if Westpac Banking Corporation and Westpac New Zealand were the same person.
+(9) For the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300), whether or not any designated asset or designated liability is revenue account property of Westpac New Zealand is to be determined as if Westpac Banking Corporation and Westpac New Zealand were the same person.
 
-(10) For the purposes of the Income Tax Act 2007 and the [Stamp and Cheque Duties Act 1971](../../public/1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), any transaction that has been registered as a registered security by Westpac Banking Corporation, and any class of transactions that has been registered as registered securities by Westpac Banking Corporation, is to be treated as having also been registered as a registered security or registered securities by Westpac New Zealand; and Westpac New Zealand is deemed to be an approved issuer in respect of those registered securities.
+(10) For the purposes of the [Income Tax Act 2007](../../public/2007/97-income-tax-act-2007.md#DLM1512300) and the [Stamp and Cheque Duties Act 1971](../../public/1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), any transaction that has been registered as a registered security by Westpac Banking Corporation, and any class of transactions that has been registered as registered securities by Westpac Banking Corporation, is to be treated as having also been registered as a registered security or registered securities by Westpac New Zealand; and Westpac New Zealand is deemed to be an approved issuer in respect of those registered securities.
 
 (11) Westpac Banking Corporation and Westpac New Zealand are deemed to be the same person for the purposes of the making, giving, or receiving of any elections, notices, certificates, and filings required or provided for under the Inland Revenue Acts, except any returns that are required to be filed after the appointed day by either Westpac Banking Corporation or Westpac New Zealand with the Commissioner of Inland Revenue under the [Tax Administration Act 1994](../../public/1994/166-tax-administration-act-1994.md#DLM348342) or the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-(12) In this section, the terms **adjusted tax value**, **company**, **continuity provisions**, **depreciable property**, **depreciation loss**, **depreciation recovery income**, **registered security**, and **revenue account property** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+(12) In this section, the terms **company**, **continuity provisions**, **depreciable property**, **depreciation loss**, **depreciation recovery income**, **registered security**, and **revenue account property** have the same meanings as in [section YA 1](../../public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(1)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(6)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(7)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(8): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(9): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 19(12): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(1): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(1)(a)(ii): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(2): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(3): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(4): amended (applying with effect from 31 March 2008), on 18 June 2011, by [section 27(2)](../2011/1-westpac-new-zealand-act-2011.md#DLM3389293) of the Westpac New Zealand Act 2011 (2011 No 1 (P)).
+- Section 19(6)(c): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(7): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(7)(b): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(8): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(9): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(10): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 19(12): amended (applying with effect from 13 September 2006), on 18 June 2011, by [section 27(3)](../2011/1-westpac-new-zealand-act-2011.md#DLM3389293) of the Westpac New Zealand Act 2011 (2011 No 1 (P)).
+- Section 19(12): amended, on 1 April 2008, by [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -513,9 +515,9 @@ Nothing in this Act exempts Westpac Banking Corporation or Westpac New Zealand f
 
 ### 1 General
 
-This is a reprint of the Westpac New Zealand Act 2006. The reprint incorporates all the amendments to the Westpac New Zealand Act 2006 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Westpac New Zealand Act 2006. The reprint incorporates all the amendments to the Act as at 18 June 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -525,7 +527,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -554,6 +556,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Westpac New Zealand Act 2011 (2011 No 1 (P)): [section 27(2), (3)](../2011/1-westpac-new-zealand-act-2011.md#DLM3389293)
 
-Westpac New Zealand Proposal Approval Order 2006 (SR 2006/306): [section 2](../../../secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md#DLM411564)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
+
+Westpac New Zealand Proposal Approval Order 2006 (SR 2006/306): [clause 2](../../../secondary-legislation/pco-drafted/2006/306-westpac-new-zealand-proposal-approval-order-2006.md#DLM411564)
