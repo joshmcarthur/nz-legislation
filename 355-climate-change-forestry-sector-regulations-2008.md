@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2011-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 19 June 2011
 
 Anand Satyanand, Governor-General
 
@@ -60,6 +60,8 @@ These regulations apply on and after 1 January 2008.
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
+**area**, in relation to the measurement of land, means the area of that land as determined by planimetric measurement
+
 **basal area** means the cross-sectional area of the stem of a tree measured over bark at a point that is 1.4 metres from ground level on the uphill side of the tree and expressed in square metres
 
 **class** means a class defined in the International Code of Botanical Nomenclature (Vienna Code) 2006
@@ -71,6 +73,11 @@ These regulations apply on and after 1 January 2008.
 **exotic hardwoods** means exotic forest species in the class *Magnoliopsida* (angiosperms)
 
 **exotic softwoods** means exotic forest species in the class *Coniferopsida* (gymnosperms), other than *Pinus radiata* or Douglas fir
+
+**forest type**, in relation to a hectare of forest land, means the forest type determined under—
+
+- (a) [regulation 16(c)](#DLM1633719), if the forest land is pre-1990 forest land; or
+- (b) [regulation 22(c)](#DLM1633702), if the forest land is post-1989 forest land
 
 **post-1989 forest land participant** means a person who is a participant under section [54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1 of Schedule 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of the Act
 
@@ -90,7 +97,7 @@ These regulations apply on and after 1 January 2008.
   - (i) that has the same forest type; and
   - (ii) that is in one region, if the forest type is *Pinus radiata*; and
   - (iii) where the trees of the forest type are the same age; and
-- (b) in relation to post-1989 forest land, means any area of 1 or more hectares within a carbon accounting area—
+- (b) in relation to post-1989 forest land, means any area of 1 or more hectares within a single carbon accounting area—
   - (i) that has the same forest type; and
   - (ii) that is in one region, if the forest type is *Pinus radiata*; and
   - (iii) where the trees of the forest type are the same age; and
@@ -100,7 +107,9 @@ These regulations apply on and after 1 January 2008.
     - (C) were cleared in the same year; and
     - (D) are located in one region, if the trees cleared were *Pinus radiata*
 
-**timber** has the same meaning as in [section 2(1)](../../../act/public/1949/19-forests-act-1949.md#DLM255632) of the Forests Act 1949.
+**timber** has the same meaning as in [section 2(1)](../../../act/public/1949/19-forests-act-1949.md#DLM255632) of the Forests Act 1949
+
+**tree** means a tree of a forest species.
 
 (2) Examples used in these regulations have the following status:
 
@@ -111,9 +120,13 @@ These regulations apply on and after 1 January 2008.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **area**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **basal area**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **forest type**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **predominant forest species**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **regenerate**: substituted, on 1 October 2010, by [regulation 4(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 4(1) **sub-area** paragraph (b): amended, on 19 June 2011, by [regulation 4(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **tree**: added, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 </details>
@@ -168,10 +181,42 @@ If these regulations require an application, notice, or emissions return to be s
 
 (3) Subject to subclause (4), the fees and charges payable under these regulations are payable to the chief executive,—
 
-- (a) in the case of the fee for an application for registration or submission of an emissions return, at the time of making the application or submitting the return; and
+- (a) in the case of the fees for the following matters, at the time of making the application, notifying the chief executive, or submitting the return:
+  - (i) an application for—
+    - (A) registration as a participant:
+    - (B) the addition of a carbon accounting area:
+    - (C) the removal of a carbon accounting area:
+  - (ii) a notification of a transmission of interest:
+  - (iii) a submission of an emissions return; and
 - (b) in the case of any other charge, upon an invoice issued by or on behalf of the chief executive and within the time specified in the invoice.
 
 (4) The chief executive may approve other arrangements for the payment of fees or charges by any person under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3)(a): substituted, on 19 June 2011, by [regulation 6](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733403) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+<a id="DLM3836553"></a>
+
+#### 8A Waivers and refunds for fees and charges
+
+(1) The chief executive may, in whole or in part, waive or refund the payment of any fee or charge payable under these regulations if the chief executive is satisfied that—
+
+- (a) the services performed do not justify the payment or the payment in full; or
+- (b) the waiver or refund is reasonable in the circumstances.
+
+(2) The chief executive's decision must—
+
+- (a) be in writing; and
+- (b) specify the reason for the waiver or refund.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 19 June 2011, by [regulation 7](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733404) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
 
 <a id="DLM1633795"></a>
 
@@ -334,6 +379,7 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
   - (ii) Douglas fir if the predominant forest species on the land is Douglas fir; or
   - (iii) exotic softwoods if the predominant forest species on the land is an exotic softwood; or
   - (iv) exotic hardwoods if the predominant forest species on the land is an exotic hardwood:
+  - (v) indigenous forest if the predominant forest species on the land is indigenous:
 - (d) *\[Revoked\]*
 - (e) if trees cleared from land are older than the last age on the table for that forest type, the age for those trees is the last age on the table:
 
@@ -357,18 +403,25 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 
     A participant has a hectare of intermingled *Pinus radiata* of 2 ages: 30-year-old trees and 15-year-old trees. The 30-year-old trees comprise 70% of the total basal area and the 15-year-old trees comprise 30% of the total basal area. The age of the trees is their basal area-weighted average age of 25.5 years ((30 years × 0.7) + (15 years × 0.3) = 25.5 years), which is rounded to 26 years.
 
-- (g) if, under paragraph (f),—
+- (fa) if a hectare of forest land contains regenerating indigenous forest species of mixed ages as the predominant forest species, the age of all of the trees in that hectare is calculated from the time since regeneration of the first of the indigenous forest species in that hectare began:
+- (g) if, under paragraph (f) or (fa),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
 - (h) if a hectare of forest land contains trees of both mixed species and mixed ages, the average age of the trees in that hectare—
   - (i) is that of the predominant forest species; and
-  - (ii) is determined in the manner specified in paragraph (f) by using values of the basal area for the predominant forest species only.
+  - (ii) is determined—
+    - (A) in the manner specified in paragraph (f) by using values of the basal area for the predominant forest species only; or
+    - (B) in the case of regenerating indigenous forest species, in accordance with paragraph (fa).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(c)(v): added, on 19 June 2011, by [regulation 8(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 16(d): revoked, on 1 October 2010, by [regulation 6(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 16(f): substituted, on 1 October 2010, by [regulation 6(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 16(fa): inserted, on 19 June 2011, by [regulation 8(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 16(g): amended, on 19 June 2011, by [regulation 8(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 16(h): added, on 1 October 2010, by [regulation 6(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 16(h)(ii): substituted, on 19 June 2011, by [regulation 8(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
 
@@ -825,15 +878,25 @@ If a notice of any kind has been issued, or any other action taken, under any en
 
 <a id="DLM1633709"></a>
 
-## Schedule 2 Fees and charges payable for applications, and other matters relating to post-1989 forest land
+## Schedule 2 Fees and charges payable for applications and other matters relating to post-1989 forest land
 
-[r 8(1)](#DLM1633746)
+r 8
 
-| **Matter in relation to which fee or charge is payable** | **Fee or charge payable** | **Fee or charge payable by** |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 19 June 2011, by [regulation 12](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733349) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
+| **Matter for which fee or charge is payable** | **Fee or charge payable** | **Fee or charge payable by** |
 | --- | --- | --- |
-| Application for registration as a participant in respect of an activity listed in Part 1 of Schedule 4 of the Act | $550 plus $130 per hour in excess of 4.25 hours for checking and processing application | Applicant |
-| Submitting an emissions return under section 189, 191, or 193 of the Act | $100 plus $130 per hour in excess of 45 minutes for processing emissions return | Participant or other person who submits the return |
-| Travel for the purposes of checking that land is post-1989 forest land | $130 per hour plus disbursements at actual cost | Applicant or participant |
+| - (1) Except where item 7 applies, application for registration as participant in respect of activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of Act | $562.22 plus $132.88 per hour in excess of 4.25 hours for checking and processing application | Applicant |
+| - (2) Except where item 7 applies, submitting emissions return under [section 189](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782), [191](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662790), or [193](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662795) of Act | $102.22 plus $132.88 per hour in excess of 45 minutes for processing emissions return | Participant |
+| - (3) Travel for purpose of checking that land is post-1989 forest land | $132.88 per hour plus disbursements at actual cost | Applicant or participant |
+| - (4) Except where item 7 applies, an application to add 1 or more carbon accounting areas | $102.22 plus $132.88 per hour in excess of 45 minutes for processing application | Participant |
+| - (5) Application to remove 1 or more carbon accounting areas | No charge | – |
+| - (6) Notification of transmission of interest | $102.22 plus $132.88 per hour in excess of 45 minutes for processing notification | Transferor |
+| - (7) Application to be removed from the register as participant in respect of all carbon accounting areas for which participant is recorded as participant for activity in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of Act, combined with—<br>- (a) submission of emissions return under [section 191](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662790) of Act for those carbon accounting areas:<br>- (b) application to be registered as participant in relation to all the post-1989 forest land covered by return referred to in paragraph (a):<br>- (c) submission of emissions return under [section 189(4A)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of Act for all land referred to in paragraph (b) | $562.22 plus $132.88 per hour in excess of 4.25 hours for processing applications and emissions returns | Participant |
 
 <a id="DLM1633711"></a>
 
@@ -997,86 +1060,92 @@ Signature:
 
 <a id="DLM1634030"></a>
 
-### Table 2 Carbon stock per hectare for Douglas fir, exotic softwoods, and exotic hardwoods
+### Table 2 Carbon stock per hectare for Douglas fir, exotic softwoods, exotic hardwoods, and indigenous forest
 
 <a id="DLM1634031"></a>
 
 ##### (expressed as tonnes of carbon dioxide per hectare)
 
-| **Age (yrs)** | **Douglas fir** | **Exotic softwoods** | **Exotic hardwoods** |
-| --- | --- | --- | --- |
-| 9 | 131 | 137 | 282 |
-| 10 | 135 | 139 | 310 |
-| 11 | 143 | 144 | 337 |
-| 12 | 155 | 151 | 364 |
-| 13 | 170 | 161 | 390 |
-| 14 | 187 | 172 | 414 |
-| 15 | 208 | 185 | 438 |
-| 16 | 230 | 199 | 460 |
-| 17 | 254 | 214 | 481 |
-| 18 | 281 | 229 | 502 |
-| 19 | 293 | 245 | 522 |
-| 20 | 308 | 260 | 541 |
-| 21 | 326 | 276 | 559 |
-| 22 | 347 | 291 | 576 |
-| 23 | 370 | 307 | 594 |
-| 24 | 394 | 321 | 610 |
-| 25 | 420 | 335 | 626 |
-| 26 | 446 | 349 |  |
-| 27 | 454 | 363 |  |
-| 28 | 475 | 377 |  |
-| 29 | 500 | 390 |  |
-| 30 | 524 | 403 |  |
-| 31 | 550 | 416 |  |
-| 32 | 576 | 429 |  |
-| 33 | 601 | 442 |  |
-| 34 | 629 | 454 |  |
-| 35 | 654 | 466 |  |
-| 36 | 682 | 478 |  |
-| 37 | 706 | 490 |  |
-| 38 | 732 | 502 |  |
-| 39 | 732 | 513 |  |
-| 40 | 753 | 525 |  |
-| 41 | 774 | 536 |  |
-| 42 | 795 | 548 |  |
-| 43 | 816 | 559 |  |
-| 44 | 837 | 571 |  |
-| 45 | 858 | 582 |  |
-| 46 | 878 | 594 |  |
-| 47 | 899 | 606 |  |
-| 48 | 919 | 617 |  |
-| 49 | 938 | 629 |  |
-| 50 | 957 | 642 |  |
-| 51 | 976 |  |  |
-| 52 | 995 |  |  |
-| 53 | 1 013 |  |  |
-| 54 | 1 032 |  |  |
-| 55 | 1 050 |  |  |
-| 56 | 1 068 |  |  |
-| 57 | 1 086 |  |  |
-| 58 | 1 103 |  |  |
-| 59 | 1 121 |  |  |
-| 60 | 1 138 |  |  |
-| 61 | 1 155 |  |  |
-| 62 | 1 171 |  |  |
-| 63 | 1 188 |  |  |
-| 64 | 1 204 |  |  |
-| 65 | 1 220 |  |  |
-| 66 | 1 235 |  |  |
-| 67 | 1 251 |  |  |
-| 68 | 1 266 |  |  |
-| 69 | 1 281 |  |  |
-| 70 | 1 296 |  |  |
-| 71 | 1 310 |  |  |
-| 72 | 1 324 |  |  |
-| 73 | 1 338 |  |  |
-| 74 | 1 352 |  |  |
-| 75 | 1 366 |  |  |
-| 76 | 1 379 |  |  |
-| 77 | 1 392 |  |  |
-| 78 | 1 405 |  |  |
-| 79 | 1 417 |  |  |
-| 80 | 1 430 |  |  |
+| **Age (yrs)** | **Douglas**<br> **fir** | **Exotic** <br>**softwoods** | **Exotic** <br>**hardwoods** | **Indigenous** <br>**forest** |
+| --- | --- | --- | --- | --- |
+| 9 | 131 | 137 | 282 | 109 |
+| 10 | 135 | 139 | 310 | 107 |
+| 11 | 143 | 144 | 337 | 108 |
+| 12 | 155 | 151 | 364 | 111 |
+| 13 | 170 | 161 | 390 | 115 |
+| 14 | 187 | 172 | 414 | 121 |
+| 15 | 208 | 185 | 438 | 129 |
+| 16 | 230 | 199 | 460 | 137 |
+| 17 | 254 | 214 | 481 | 146 |
+| 18 | 281 | 229 | 502 | 155 |
+| 19 | 293 | 245 | 522 | 165 |
+| 20 | 308 | 260 | 541 | 175 |
+| 21 | 326 | 276 | 559 | 185 |
+| 22 | 347 | 291 | 576 | 195 |
+| 23 | 370 | 307 | 594 | 205 |
+| 24 | 394 | 321 | 610 | 214 |
+| 25 | 420 | 335 | 626 | 223 |
+| 26 | 446 | 349 |  | 232 |
+| 27 | 454 | 363 |  | 240 |
+| 28 | 475 | 377 |  | 248 |
+| 29 | 500 | 390 |  | 255 |
+| 30 | 524 | 403 |  | 262 |
+| 31 | 550 | 416 |  | 268 |
+| 32 | 576 | 429 |  | 274 |
+| 33 | 601 | 442 |  | 279 |
+| 34 | 629 | 454 |  | 284 |
+| 35 | 654 | 466 |  | 289 |
+| 36 | 682 | 478 |  | 293 |
+| 37 | 706 | 490 |  | 297 |
+| 38 | 732 | 502 |  | 300 |
+| 39 | 732 | 513 |  | 303 |
+| 40 | 753 | 525 |  | 306 |
+| 41 | 774 | 536 |  | 309 |
+| 42 | 795 | 548 |  | 311 |
+| 43 | 816 | 559 |  | 313 |
+| 44 | 837 | 571 |  | 315 |
+| 45 | 858 | 582 |  | 317 |
+| 46 | 878 | 594 |  | 319 |
+| 47 | 899 | 606 |  | 320 |
+| 48 | 919 | 617 |  | 322 |
+| 49 | 938 | 629 |  | 323 |
+| 50 | 957 | 642 |  | 324 |
+| 51 | 976 |  |  |  |
+| 52 | 995 |  |  |  |
+| 53 | 1 013 |  |  |  |
+| 54 | 1 032 |  |  |  |
+| 55 | 1 050 |  |  |  |
+| 56 | 1 068 |  |  |  |
+| 57 | 1 086 |  |  |  |
+| 58 | 1 103 |  |  |  |
+| 59 | 1 121 |  |  |  |
+| 60 | 1 138 |  |  |  |
+| 61 | 1 155 |  |  |  |
+| 62 | 1 171 |  |  |  |
+| 63 | 1 188 |  |  |  |
+| 64 | 1 204 |  |  |  |
+| 65 | 1 220 |  |  |  |
+| 66 | 1 235 |  |  |  |
+| 67 | 1 251 |  |  |  |
+| 68 | 1 266 |  |  |  |
+| 69 | 1 281 |  |  |  |
+| 70 | 1 296 |  |  |  |
+| 71 | 1 310 |  |  |  |
+| 72 | 1 324 |  |  |  |
+| 73 | 1 338 |  |  |  |
+| 74 | 1 352 |  |  |  |
+| 75 | 1 366 |  |  |  |
+| 76 | 1 379 |  |  |  |
+| 77 | 1 392 |  |  |  |
+| 78 | 1 405 |  |  |  |
+| 79 | 1 417 |  |  |  |
+| 80 | 1 430 |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 table 2: substituted, on 19 June 2011, by [regulation 13](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733358) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
 
 <a id="DLM1633728"></a>
 
@@ -1117,6 +1186,7 @@ Signature:
 
 | **Age (yrs)** | **Ak** | **W/T** | **BOP** | **Gis** | **H/SNI** | **N/M** | **C/W** | **O** | **S** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 1 | 0.5 | 0.4 | 0.4 | 0.6 | 0.5 | 0.2 | 0.2 | 0.3 | 0.2 |
 | 2 | 3 | 3 | 2 | 4 | 3 | 1 | 1 | 2 | 1 |
 | 3 | 8 | 7 | 6 | 10 | 9 | 3 | 2 | 5 | 3 |
@@ -1190,6 +1260,12 @@ Signature:
 
 **W/T** means Waikato/Taupo
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 1: amended, on 19 June 2011, by [regulation 14(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+
+</details>
+
 <a id="DLM1634047"></a>
 
 ### Table 2 Carbon stock per hectare for Douglas fir, exotic softwoods, exotic hardwoods, and indigenous forest
@@ -1200,6 +1276,7 @@ Signature:
 
 | **Age (yrs)** | **Douglas fir** | **Exotic softwoods** | **Exotic hardwoods** | **Indigenous forest** |
 | --- | --- | --- | --- | --- |
+| 0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | 1 | 0.1 | 0.2 | 0.1 | 0.6 |
 | 2 | 0.1 | 1 | 3 | 1.2 |
 | 3 | 0.4 | 3 | 13 | 2.5 |
@@ -1250,6 +1327,13 @@ Signature:
 | 48 | 918 | 617 |  | 321.1 |
 | 49 | 938 | 629 |  | 322.3 |
 | 50 | 957 | 641 |  | 323.4 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 table 2: amended, on 19 June 2011, by [regulation 14(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Schedule 6 table 2: amended, on 1 October 2010, by [regulation 11](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048731) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
 
 <a id="DLM1634050"></a>
 
@@ -1336,68 +1420,69 @@ Signature:
 
 <a id="DLM1634063"></a>
 
-### Table 4 Carbon stock per hectare in above ground residual wood and below ground roots from cleared Douglas fir, exotic softwoods, and exotic hardwoods
+### Table 4 Carbon stock per hectare in above ground residual wood and below ground roots from cleared Douglas fir, exotic softwoods, exotic hardwoods, and indigenous forest
 
 <a id="DLM1634064"></a>
 
 ##### (expressed as tonnes of carbon dioxide per hectare)
 
-| **Age (yrs)** | **Douglas fir** | **Exotic softwoods** | **Exotic hardwoods** |
-| --- | --- | --- | --- |
-| 1 | 0.1 | 0.2 | 0.1 |
-| 2 | 0.1 | 1 | 3 |
-| 3 | 0.4 | 3 | 13 |
-| 4 | 1 | 12 | 34 |
-| 5 | 2 | 26 | 48 |
-| 6 | 4 | 41 | 64 |
-| 7 | 7 | 52 | 83 |
-| 8 | 20 | 64 | 101 |
-| 9 | 31 | 73 | 119 |
-| 10 | 39 | 80 | 136 |
-| 11 | 48 | 83 | 152 |
-| 12 | 57 | 86 | 166 |
-| 13 | 67 | 90 | 178 |
-| 14 | 77 | 94 | 190 |
-| 15 | 89 | 99 | 200 |
-| 16 | 100 | 104 | 210 |
-| 17 | 112 | 110 | 219 |
-| 18 | 125 | 116 | 227 |
-| 19 | 159 | 122 | 234 |
-| 20 | 169 | 128 | 242 |
-| 21 | 187 | 134 | 248 |
-| 22 | 194 | 140 | 255 |
-| 23 | 200 | 146 | 262 |
-| 24 | 208 | 152 | 268 |
-| 25 | 216 | 157 | 274 |
-| 26 | 225 | 163 |  |
-| 27 | 233 | 168 |  |
-| 28 | 239 | 174 |  |
-| 29 | 247 | 179 |  |
-| 30 | 255 | 184 |  |
-| 31 | 265 | 190 |  |
-| 32 | 274 | 196 |  |
-| 33 | 283 | 202 |  |
-| 34 | 294 | 208 |  |
-| 35 | 303 | 213 |  |
-| 36 | 315 | 219 |  |
-| 37 | 324 | 224 |  |
-| 38 | 335 | 230 |  |
-| 39 | 342 | 235 |  |
-| 40 | 350 | 240 |  |
-| 41 | 357 | 246 |  |
-| 42 | 365 | 251 |  |
-| 43 | 373 | 256 |  |
-| 44 | 381 | 262 |  |
-| 45 | 389 | 267 |  |
-| 46 | 397 | 273 |  |
-| 47 | 405 | 278 |  |
-| 48 | 413 | 284 |  |
-| 49 | 421 | 289 |  |
-| 50 | 429 | 295 |  |
+| **Age (yrs)** | **Douglas**<br>**fir** | **Exotic** <br>**softwoods** | **Exotic** <br>**hardwoods** | **Indigenous** <br>**forest** |
+| --- | --- | --- | --- | --- |
+| 0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| 1 | 0.1 | 0.2 | 0.1 | 0.6 |
+| 2 | 0.1 | 1 | 3 | 1.2 |
+| 3 | 0.4 | 3 | 13 | 2.5 |
+| 4 | 1 | 12 | 34 | 4.6 |
+| 5 | 2 | 26 | 48 | 8 |
+| 6 | 4 | 41 | 64 | 12 |
+| 7 | 7 | 52 | 83 | 18 |
+| 8 | 20 | 64 | 101 | 24 |
+| 9 | 31 | 73 | 119 | 30 |
+| 10 | 39 | 80 | 136 | 31 |
+| 11 | 48 | 83 | 152 | 35 |
+| 12 | 57 | 86 | 166 | 38 |
+| 13 | 67 | 90 | 178 | 42 |
+| 14 | 77 | 94 | 190 | 46 |
+| 15 | 89 | 99 | 200 | 52 |
+| 16 | 100 | 104 | 210 | 56 |
+| 17 | 112 | 110 | 219 | 61 |
+| 18 | 125 | 116 | 227 | 66 |
+| 19 | 159 | 122 | 234 | 87 |
+| 20 | 169 | 128 | 242 | 94 |
+| 21 | 187 | 134 | 248 | 104 |
+| 22 | 194 | 140 | 255 | 107 |
+| 23 | 200 | 146 | 262 | 109 |
+| 24 | 208 | 152 | 268 | 111 |
+| 25 | 216 | 157 | 274 | 114 |
+| 26 | 225 | 163 |  | 116 |
+| 27 | 233 | 168 |  | 122 |
+| 28 | 239 | 174 |  | 124 |
+| 29 | 247 | 179 |  | 125 |
+| 30 | 255 | 184 |  | 127 |
+| 31 | 265 | 190 |  | 129 |
+| 32 | 274 | 196 |  | 130 |
+| 33 | 283 | 202 |  | 131 |
+| 34 | 294 | 208 |  | 132 |
+| 35 | 303 | 213 |  | 134 |
+| 36 | 315 | 219 |  | 135 |
+| 37 | 324 | 224 |  | 136 |
+| 38 | 335 | 230 |  | 137 |
+| 39 | 342 | 235 |  | 141 |
+| 40 | 350 | 240 |  | 142 |
+| 41 | 357 | 246 |  | 142 |
+| 42 | 365 | 251 |  | 143 |
+| 43 | 373 | 256 |  | 143 |
+| 44 | 381 | 262 |  | 143 |
+| 45 | 389 | 267 |  | 144 |
+| 46 | 397 | 273 |  | 144 |
+| 47 | 405 | 278 |  | 144 |
+| 48 | 413 | 284 |  | 144 |
+| 49 | 421 | 289 |  | 145 |
+| 50 | 429 | 295 |  | 145 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 table 2: amended, on 1 October 2010, by [regulation 11](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048731) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Schedule 6 table 4: substituted, on 19 June 2011, by [regulation 14(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
 
@@ -1484,7 +1569,7 @@ Date of notification in *Gazette*: 2 October 2008.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 19 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1524,6 +1609,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Forestry Sector) Amendment Regulations 2011](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733367) (SR 2011/138)
 
 [Climate Change (Forestry Sector) Amendment Regulations 2010](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048738) (SR 2010/183)
 
