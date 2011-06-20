@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 4 October 2007
 
@@ -4992,7 +4992,7 @@ A covenant is implied in an instrument under any of [sections 284 to 286](#DLM96
 
 #### 284 Covenants implied in instruments creating, transferring, or assigning estates or interests in land
 
-(1) An instrument contains the implied covenants in [Part 1](#DLM969716) of Schedule 4 if the instrument is one that, for valuable consideration,—
+(1) An instrument contains the implied covenants in [Part 1](#DLM3027702) of Schedule 4 if the instrument is one that, for valuable consideration,—
 
 - (a) creates an estate or interest in land, other than an encumbrance or a leasehold estate or interest; or
 - (b) transfers or assigns (otherwise than by way of encumbrance only) an estate or interest in land.
@@ -5026,7 +5026,7 @@ A covenant is implied in an instrument under any of [sections 284 to 286](#DLM96
 - (a) an instrument to which [section 284](#DLM969500) or [285](#DLM969501) applies and that is executed by a person in a fiduciary capacity (*see* [section 287](#DLM969503)) or as mortgagee:
 - (b) a mortgage discharge instrument, or memorandum of discharge of mortgage, relating to a mortgage over land and executed by a mortgagee.
 
-(2) An instrument to which this section applies contains the implied covenants in [Part 3](#DLM969723) of Schedule 4, instead of those in [Part 1](#DLM969716) or [2](#DLM969720) of Schedule 4.
+(2) An instrument to which this section applies contains the implied covenants in [Part 3](#DLM969723) of Schedule 4, instead of those in [Part 1](#DLM3027702) or [2](#DLM969720) of Schedule 4.
 
 (3) The covenants implied in an instrument by this section relate only to acts and omissions by the person executing the instrument.
 
@@ -5365,7 +5365,7 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 (1) This section applies to a covenant that—
 
 - (a) is a positive covenant or a restrictive covenant; and
-- (b) burdens land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); and
+- (b) burdens land under the Land Transfer Act 1952; and
 - (c) benefits other land (whether under that Act or not); and
 - (d) is expressed in an instrument coming into operation on or after the relevant date.
 
@@ -6474,13 +6474,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 364 Consequential amendments
 
-(1) The enactments specified in [Schedule 7](#DLM969757) are amended in the manner specified in that schedule.
+(1) The enactments specified in [Schedule 7](#DLM1435102) are amended in the manner specified in that schedule.
 
 2008-01-01
 
 [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Agricultural and Pastoral Societies Act 1908](../1908/4A-agricultural-and-pastoral-societies-act-1908.md#DLM137365) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Innkeepers Act 1962](../1962/140-innkeepers-act-1962.md#DLM345307) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) [Insurance Law Reform Act 1985](../1985/117-insurance-law-reform-act-1985.md#DLM75977) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Official Appointments and Documents Act 1919](../1919/18-official-appointments-and-documents-act-1919.md#DLM190782) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Protection of Personal and Property Rights Amendment Act 2007](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968896) [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves and Other Lands Disposal Act 1958](../1958/108-reserves-and-other-lands-disposal-act-1958.md#DLM321075) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) Trustee Companies Management Amendment Act 1978 [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
-(2) However, if [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849) of the Insolvency Act 2006 (which repeals the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) comes into force on or before 1 January 2008, all items in [Schedule 7](#DLM969757) that relate to the Insolvency Act 1967 are repealed on 1 January 2008.
+(2) However, if [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849) of the Insolvency Act 2006 (which repeals the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) comes into force on or before 1 January 2008, all items in [Schedule 7](#DLM1435102) that relate to the Insolvency Act 1967 are repealed on 1 January 2008.
 
 2008-01-01
 
@@ -6888,24 +6888,24 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
 
 #### 15 Unit titles
 
-(1) If the mortgage is of, or includes, any stratum estate under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), the mortgagor will—
+(1) If the mortgage is of, or includes, any stratum estate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), the mortgagor will—
 
-- (a) comply with all obligations of the mortgagor under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the rules of the body corporate; and
-- (b) duly and punctually pay to the body corporate all amounts payable by the mortgagor under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the rules of the body corporate; and
-- (c) arrange and maintain a mortgage redemption policy under [section 39(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972 for an amount not less than all of the amounts from time to time secured by the mortgage; and
-- (d) do all things reasonably necessary to enforce the obligations of the body corporate under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the rules of the body corporate; and
+- (a) comply with all obligations of the mortgagor under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) and the rules of the body corporate; and
+- (b) duly and punctually pay to the body corporate all amounts payable by the mortgagor under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) and the rules of the body corporate; and
+- (c) arrange and maintain a mortgage redemption policy under [section 137(1)(b)](../2010/22-unit-titles-act-2010.md#DLM1160730) of the Unit Titles Act 2010 for an amount not less than all of the amounts from time to time secured by the mortgage; and
+- (d) do all things reasonably necessary to enforce the obligations of the body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) and the rules of the body corporate; and
 - (e) give the mortgagee any information relating to the affairs of the body corporate that the mortgagee reasonably requires.
 
 (2) The mortgagee may call up as payable all of the principal amount, interest, and other amounts for the time being secured by the mortgage (even if the time or times appointed for payment may not have arrived), in the same manner and subject to the same conditions as if the power to do so were conferred by [clause 11](#DLM969668), if either—
 
 - (a) the principal unit is damaged or destroyed so that it is no longer habitable or usable; or
-- (b) an administrator is appointed by the High Court under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972.
+- (b) an administrator is appointed by the High Court under [section 141](../2010/22-unit-titles-act-2010.md#DLM1160739) of the Unit Titles Act 2010.
 
-(3) The mortgagor’s voting rights under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the rules of the body corporate (whether at a meeting or by entry in the minute book) may be exercised by the mortgagee, at the expense of the mortgagor.
+(3) The mortgagor’s voting rights under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) and the rules of the body corporate (whether at a meeting or by entry in the minute book) may be exercised by the mortgagee, at the expense of the mortgagor.
 
 (4) For the purposes of subclause (3), the mortgagor irrevocably appoints the mortgagee as the attorney of the mortgagor.
 
-(5) If any resolution put at a meeting of the body corporate requires a unanimous vote for its passing,—
+(5) If any resolution put at a meeting of the body corporate requires a special resolution for its passing,—
 
 - (a) the mortgagor will not vote on it without the prior consent of the mortgagee; and
 - (b) the mortgagor must vote on it only as directed by the mortgagee.
@@ -6913,6 +6913,19 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
 (6) The mortgagee, as attorney of the mortgagor, has power from time to time to appoint and remove 1 or more substitute attorneys.
 
 (7) The mortgagor agrees to ratify and confirm anything that the mortgagee or a substitute attorney lawfully does or causes to be done under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 clause 15(1): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(1)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(1)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(1)(c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(1)(d): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(2)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(3): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Schedule 2 Part 1 clause 15(5): amended, on 20 June 2011, pursuant to [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM969673"></a>
 
@@ -8474,7 +8487,7 @@ Section 7(d): omit “Foreclose,” and “distrain for rent,”.
 
 ### 1 General
 
-This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property Law Act 2007. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8486,7 +8499,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -8517,10 +8530,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
-
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 8](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925113)
 
 [Property Law Amendment Act 2010](../2010/76-property-law-amendment-act-2010.md#DLM3043300) (2010 No 76)
+
+Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 26](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968958)
