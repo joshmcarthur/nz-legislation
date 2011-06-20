@@ -9,17 +9,17 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 29 September 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Education.
 
@@ -14564,11 +14564,13 @@ The Qualifications Authority shall not consider an application for the registrat
 - (ba) the establishment—
   - (i) in the case of an establishment that is already operational, has acceptable financial management practices and performance; and
   - (ii) in the case of an establishment that is not already operational, is likely to have acceptable financial management practices and performance; and
-- (c) the establishment complies, or is capable of complying and likely to comply, with [section 236A](#DLM185759); and
+- (c) the establishment complies, or is capable of complying and likely to comply, with [section 236A](#DLM185759) and the notice made under [section 236AB](#DLM6616500); and
 - (d) the establishment—
   - (i) provides, or will provide, every prospective student with a written statement of the total course costs and other financial commitments associated with each course of study or training before accepting that student's enrolment; and
-  - (ii) allows, or will allow, every student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within 7 days after the first day of the course for which the attendance of students at the establishment is required; and
-  - (iii) refunds, or will refund, to every student who so withdraws, without deduction, so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the less; and
+  - (ii) allows, or will allow, every domestic student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within 7 days after the first day of the course for which the attendance of students at the establishment is required; and
+  - (iii) refunds, or will refund, to every domestic student who so withdraws, without deduction, so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the less; and
+  - (iiia) allows, or will allow, every foreign student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within the period specified in the notice made under [section 236AB](#DLM6616500); and
+  - (iiib) refunds, or will refund, to every foreign student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under [section 236AB](#DLM6616500); and
   - (iv) allows, or will allow, every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Authority, and refunds, or will refund, to any student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course; and
 - (e) the standard of instruction that is or will be provided in the courses of study or training will be not lower than the standard that would be expected to be provided if the courses were provided at a polytechnic or college of education.
 
@@ -14578,6 +14580,8 @@ The Qualifications Authority shall not consider an application for the registrat
 
 (4) The Authority must give written notice to a private training establishment when it grants or refuses to grant registration and, if it refuses registration, it must give reasons for the refusal.
 
+(5) For the purposes of this section, **first day of the course for which the attendance of students at the establishment is required** means, in relation to a student enrolled for a course of study or training at the establishment, the first day on which the establishment requires the student to attend the establishment to begin the course of study or training.
+
 <details><summary>Amendment history</summary>
 
 - Section 236: added, on 23 July 1990, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -14586,11 +14590,17 @@ The Qualifications Authority shall not consider an application for the registrat
 - Section 236(1)(b): amended, on 1 January 2003, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 236(1)(ba): inserted, on 1 January 1992, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 236(1)(c): substituted, on 1 January 1992, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236(1)(c): amended, on 20 June 2011, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236(1)(d)(ii): amended, on 20 June 2011, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 236(1)(d)(ii): amended, on 1 January 2003, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 236(1)(d)(ii): amended, on 1 January 1992, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 236(1)(d)(iii): amended, on 20 June 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236(1)(d)(iiia): inserted, on 20 June 2011, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236(1)(d)(iiib): inserted, on 20 June 2011, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 236(1)(d)(iv): added, on 1 January 2003, by [section 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 236(1)(e): amended, on 1 January 2003, by [section 22(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 236(4): added, on 1 January 2003, by [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 236(5): inserted, on 20 June 2011, by [section 31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -14628,22 +14638,60 @@ The Qualifications Authority shall not consider an application for the registrat
   - (i) the total fees for each course of study or training, including fees for class or lecture materials, books, special clothing, safety equipment, tools, and any other items that are or may be provided to students enrolled for that course, and including any students association membership fees; and
   - (ii) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the establishment to be bought or provided by students enrolled for each course of study or training; and
 - (b) provide every prospective student with a written statement of the total course costs and other financial commitments associated with each course of study or training before accepting that student's enrolment; and
-- (c) allow every student enrolled for a course of study or training (being a course of 3 months or more) to withdraw from it at any time within 7 days after the first day of the course for which attendance of students at the establishment is required; and
-- (d) refund to every student who so withdraws, without deduction, so much of any payment, or of the sum of any payments made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the lesser.
+- (c) allow every domestic student enrolled for a course of study or training (being a course of 3 months or more) to withdraw from it at any time within 7 days after the first day of the course for which attendance of students at the establishment is required; and
+- (d) refund to every domestic student who so withdraws, without deduction, so much of any payment, or of the sum of any payments made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the lesser; and
+- (e) allow every foreign student enrolled for a course of study or training that is a course of 3 months or more to withdraw from it at any time within the period specified in the notice made under [section 236AB](#DLM6616500); and
+- (f) refund to every foreign student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from the course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under [section 236AB](#DLM6616500); and
+- (g) allow every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Qualifications Authority; and
+- (h) refund to every foreign student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course.
 
-(2) Where, before the seventhth day after the first day of a course of study or training (being a course of 3 months or more) for which attendance of students at the establishment is required, a student has made any payment or payments (whether described as fees or otherwise howsoever) to the establishment in respect of the student's enrolment or participation in the course,—
+(2) If a student has made any payment or payments to an establishment in respect of the student's enrolment or participation in a course of study or training before the expiry of the period for withdrawal from the course specified in subsection (1)(c), (e), or (g) (as the case may be),—
 
-- (a) the establishment shall ensure that there is paid to an independent person approved by the Qualifications Authority for the purpose out of that payment or those payments, to be held in trust to be available for refund to the student under subsection (1)(d), an amount equal to so much of that payment or the sum of those payments as exceeds the lower of the following amounts:
-  - (i) 10% of that payment or the sum of those payments:
-  - (ii) $500:
-- (b) if, and only if, satisfied that the student withdrew from the course within 7 days after the first day of the course for which attendance of students at the establishment was required, the person shall pay the amount held to the student:
-- (c) if, and only if, satisfied that the student did not withdraw from the course within 7 days after the first day of the course for which attendance of students at the establishment was required, the person shall (as the case requires) pay the amount held to the establishment, or hold it for the establishment's creditors.
+- (a) the establishment must ensure that there is paid to an independent person approved by the Qualifications Authority for the purpose out of that payment or those payments, to be held in trust to be available for refund to the student under paragraph (d), (f), or (h) of subsection (1) (as the case may be), an amount equal to the amount required to be refunded to the student under that paragraph; and
+- (b) if satisfied that the student withdrew from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must pay the amount held to the student; and
+- (c) if satisfied that the student did not withdraw from the course within the period specified in subsection (1)(c), (e), or (g) (as the case may be), the person must (as the case requires) pay the amount held to the establishment, or hold it for the establishment's creditors.
+
+(3) For the purposes of this section, **first day of the course for which the attendance of students at the establishment is required** means, in relation to a student enrolled for a course of study or training at an establishment, the first day on which the establishment requires the student to attend the establishment to begin the course of study or training.
 
 <details><summary>Amendment history</summary>
 
 - Section 236A: inserted, on 1 January 1992, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 236A(1)(a)(i): amended, on 8 July 2000, by [section 26(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 236A(1)(a)(i): amended, on 11 August 1998, by section 6 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
+- Section 236A(1)(c): amended, on 20 June 2011, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(d): amended, on 20 June 2011, by [section 32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(d): amended, on 20 June 2011, by [section 32(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(e): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(f): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(g): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(1)(h): inserted, on 20 June 2011, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(2): replaced, on 20 June 2011, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 236A(3): inserted, on 20 June 2011, by [section 32(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+</details>
+
+<a id="DLM6616500"></a>
+
+#### 236AB Refund requirements set by *Gazette* notice
+
+(1) The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under [section 236A(1)(f)](#DLM185759),—
+
+- (a) the period within which a foreign student may withdraw from a course of 3 months or more and be entitled to a refund under that section; and
+- (b) the maximum percentage of the payment or payments that an establishment may retain; and
+- (c) the cost components of the fee total on which the maximum percentage is determined; and
+- (d) the expenses or categories of expense that the establishment must show that it has incurred in relation to a foreign student in order to deduct the maximum percentage.
+
+(2) Before giving notice in the *Gazette* under subsection (1), the Minister must consult with any 1 or more of the following, as he or she considers appropriate:
+
+- (a) private training establishments:
+- (b) sector and industry representative organisations:
+- (c) any other relevant bodies.
+
+(3) A notice under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 236AB: inserted, on 20 June 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -21534,6 +21582,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### Transitional provision in relation to Police vetting
 
+<a id="DLM6616545"></a>
+
 #### 75 Transitional provision in relation to Police vetting
 
 Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substituted by sections 21 and 69 of this Act), and section 319FB of the Education Act 1989 (as inserted by section 69 of this Act), the board of a State school, or the management of a school registered under section 35A, or a service provider of a licensed early childhood service (as the case may be) must, within 4 weeks after the date on which this Act comes into force, apply for a Police vet of any person in respect of whom—
@@ -21545,6 +21595,8 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
+<a id="DLM6616547"></a>
+
 #### 76 Validation in respect of Part 20
 
 The validity of any action of the Authority must be determined as if at all material times—
@@ -21553,6 +21605,8 @@ The validity of any action of the Authority must be determined as if at all mate
   - (i) contained the definition of **relevant school** inserted by section 52 of this Act; and
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
+
+<a id="DLM6616548"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -21596,50 +21650,21 @@ This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmca
 - (a) old section 35A had not been repealed by section 11 of this Act, but continued in force; and
 - (b) he or she were considering under old section 35A whether to fully register a provisionally registered school.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Education Act 1989. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Education Amendment Act (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) (2010 No 134)
 
