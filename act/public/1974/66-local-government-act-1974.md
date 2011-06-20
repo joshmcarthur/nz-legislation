@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 8 November 1974
 
@@ -11697,7 +11697,7 @@ The following provisions shall apply in respect of the declaration under [sectio
 Provided that the council may, by resolution, declare—
 
 - (a) 2 or more adjoining parcels of land, while remaining in 1 ownership; and
-- (b) all parcels of land included in 1 unit title plan deposited in accordance with the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)—
+- (b) all parcels of land included in 1 unit title plan deposited in accordance with the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400)—
 
 to be a single parcel of land for the purposes of this section and of [section 346E](#DLM420653).
 
@@ -11706,6 +11706,7 @@ to be a single parcel of land for the purposes of this section and of [section 3
 <details><summary>Amendment history</summary>
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) Local Government Amendment Act 1978 (1978 No 43).
+- Section 346D(3)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 
 </details>
 
@@ -23307,7 +23308,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Local Government Act 1974. The eprint incorporates all the amendments to the Act as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -23324,6 +23325,8 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [section 27](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924944)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md)
 
