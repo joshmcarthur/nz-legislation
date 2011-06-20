@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 19 September 1975
 
@@ -1382,11 +1382,12 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
 
 **evacuation scheme** means an evacuation scheme that complies with regulations made under [section 92(2)(nd)](#DLM434089)
 
-**owner**, in relation to a building for which a unit plan within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972 has been deposited, means the body corporate.
+**owner**, in relation to a building for which a unit plan within the meaning of [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010 has been deposited, means the body corporate.
 
 <details><summary>Amendment history</summary>
 
 - Section 21B: inserted, on 1 October 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21B(4) **owner**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 
 </details>
 
@@ -3944,7 +3945,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3986,6 +3987,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fire Service Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/65-fire-service-amendment-act-2010.md) (2010 No 65)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
