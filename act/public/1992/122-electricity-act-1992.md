@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 20 June 2011
 
 **Assent:** 17 December 1992
 
@@ -288,14 +288,14 @@ and, in this definition,—
 
 - (a) means the land within the boundary where the electricity is consumed:
 - (b) includes the whole of the property, if the property is occupied wholly or partially by tenants or licensees of the owner or occupier:
-- (c) includes the whole of any property that has been subdivided under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+- (c) includes the whole of any property that has been subdivided under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400)
 
 **specific agreement** may be an agreement—
 
 - (a) entered into by—
   - (i) the existing consumer; or
   - (ii) any person with a greater interest in the property than the consumer (such as the consumer's landlord); or
-  - (iii) any body corporate under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) or the registered proprietor of the land to which the unit plan relates; and
+  - (iii) any body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or the registered proprietor of the land to which the unit plan relates; and
 - (b) entered into by the electricity distributor or the electricity retailer; and
 - (c) entered into before or after the date on which this provision comes into force.
 
@@ -392,6 +392,8 @@ and, in this definition,—
 - Section 2(1) **works** paragraph (b): substituted, on 1 November 2010, by [section 162(2)](../2010/116-electricity-industry-act-2010.md#DLM2634602) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(2): repealed, on 1 April 2010, by [section 6(9)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 2(3) **property** paragraph (c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2011 No 22).
+- Section 2(3) **specific agreement** paragraph (a)(iii): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2011 No 22).
 - Section 2(4): added, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(5): added, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
 
@@ -7812,7 +7814,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Act 1992. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -7856,6 +7858,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Electricity Industry Act 2010 (2010 No 116): [sections 161–164](../2010/116-electricity-industry-act-2010.md#DLM3019759)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): [sections 14–16](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924924)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 [Electricity Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759116) (SR 2010/35)
 
