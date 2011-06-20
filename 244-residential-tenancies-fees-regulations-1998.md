@@ -10,9 +10,9 @@ gazetted: "1998-08-27"
 
 # Residential Tenancies (Fees) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/244/en/2006-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/244/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2006
+**Version as at:** 20 June 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,9 +44,15 @@ Pursuant to [section 140](../../../act/public/1986/120-residential-tenancies-act
 
 #### 2 Tenancy Tribunal application fee
 
-(1) The fee payable for the filing of an application with the Tenancy Tribunal under [section 86](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Residential Tenancies Act 1986 is $20.
+(1) The fee payable for the filing of an application with the Tenancy Tribunal under [section 86](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Residential Tenancies Act 1986 (except an application that relates to a unit title dispute within the meaning of [section 171](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160794) of the Unit Titles Act 2010) is $20.44.
 
 (2) The fee must be paid before the application is lodged.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1): substituted, on 20 June 2011, by [regulation 4](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697723) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+
+</details>
 
 <a id="DLM257592"></a>
 
@@ -54,12 +60,15 @@ Pursuant to [section 140](../../../act/public/1986/120-residential-tenancies-act
 
 The Tenancy Tribunal application fee may be paid—
 
-- (a) by deposit into a bank account nominated by the Ministry at any branch of Westpac New Zealand Limited, using the deposit slip printed on the application form provided by the Ministry; or
-- (b) by purchasing adhesive stamps from the chief executive of the Ministry, which stamps may be purchased by forwarding a cheque to an office nominated by the chief executive and which must be affixed to the receipt box on the application form; or
-- (c) by such other method as may be determined in advance by the chief executive of the Ministry.
+- (a) by deposit into a bank account nominated by the department at any branch of Westpac New Zealand Limited, using the deposit slip printed on the application form provided by the department; or
+- (b) *\[Revoked\]*
+- (c) by such other method as may be determined in advance by the chief executive of the department.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(a): amended, on 20 June 2011, by [regulation 5(1)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697724) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+- Regulation 3(b): revoked, on 20 June 2011, by [regulation 5(2)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697724) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+- Regulation 3(c): amended, on 20 June 2011, by [regulation 5(3)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697724) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
 - Regulation 3(a): amended, on 1 November 2006, by [section 23(1)](../../../act/private/2006/3-westpac-new-zealand-act-2006.md#DLM123501) of the Westpac New Zealand Act 2006 (2006 No 3 (P)).
 
 </details>
@@ -68,19 +77,33 @@ The Tenancy Tribunal application fee may be paid—
 
 #### 4 Records in Tribunal registry
 
-(1) The fee for inspecting the records and papers of the Tribunal relating to each application to the Tribunal is $10.
+(1) The fee for inspecting the records and papers of the Tribunal relating to each application to the Tribunal is $10.22.
 
-(2) The fee for a true copy of any such record or paper is 50 cents for each page.
+(2) The fee for a true copy of any such record or paper is 51 cents for each page.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 20 June 2011, by [regulation 6(1)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697725) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+- Regulation 4(2): amended, on 20 June 2011, by [regulation 6(2)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697725) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+
+</details>
 
 <a id="DLM257595"></a>
 
 #### 5 Fees for transcribing and copying of proceedings
 
-(1) The fee for transcribing an audio tape of any proceedings of the Tribunal is $25 for each hour or part of an hour of the hearing of those proceedings.
+(1) The fee for transcribing an audio tape of any proceedings of the Tribunal is $25.55 for each hour or part of an hour of the hearing of those proceedings.
 
-(2) The fee for copying an audio tape of any proceedings of the Tribunal is $10 for each hour or part of an hour of the hearing of those proceedings.
+(2) The fee for copying an audio tape of any proceedings of the Tribunal is $10.22 for each hour or part of an hour of the hearing of those proceedings.
 
 (3) The Registrar may charge for the cost of a cassette, if the person requesting the transcript does not supply a cassette.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 20 June 2011, by [regulation 7(1)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697726) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+- Regulation 5(2): amended, on 20 June 2011, by [regulation 7(2)](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697726) of the Residential Tenancies (Fees) Amendment Regulations 2011 (SR 2011/125).
+
+</details>
 
 <a id="DLM257596"></a>
 
@@ -98,9 +121,9 @@ Date of notification in *Gazette*: 27 August 1998.
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 November 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Residential Tenancies (Fees) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -138,5 +161,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Residential Tenancies (Fees) Amendment Regulations 2011](../2011/125-residential-tenancies-fees-amendment-regulations-2011.md#DLM3697716) (2011/125)
 
 Westpac New Zealand Act 2006 (2006 No 3 (P)): [section 23(1)](../../../act/private/2006/3-westpac-new-zealand-act-2006.md#DLM123501)
