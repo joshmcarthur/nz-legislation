@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # Anglican (Diocese of Christchurch) Church Property Trust Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/private/2003/1/en/2003-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/private/2003/1/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2003
+**Version as at:** 20 June 2011
 
 **Assent:** 5 May 2003
 
@@ -840,7 +840,7 @@ The costs, charges, disbursements, and expenses of preparing, promoting, and pas
 
 - (1) Power of sale by public auction, tender, or private contract, except where a sale is expressly forbidden by the terms of the trust; but subject to the express terms (if any) of the exercise of a power of sale.
 - (2) Power of exchange for any other property, whether real or personal, with power to pay or to receive any money for equality of exchange.
-- (3) Power to lend money with or without security, and without limitation, and in whatever manner the Church Property Trustees thinks fit; including power to lend without limitation, whether by contributory mortgage or not, on freehold or leasehold land or land held under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), despite any enactment to the contrary.
+- (3) Power to lend money with or without security, and without limitation, and in whatever manner the Church Property Trustees thinks fit; including power to lend without limitation, whether by contributory mortgage or not, on freehold or leasehold land or land held under the [Unit Titles Act 2010](../../public/2010/22-unit-titles-act-2010.md#DLM1160400), despite any enactment to the contrary.
 - (4) Power to lease in such manner and on such terms or conditions as the Church Property Trustees thinks fit for any term of years not exceeding 21 years.
 - (5) Power to accept, on such terms and conditions as the Church Property Trustees thinks fit, a surrender of any lease, whether with respect to the whole or to any part of the land comprised in the lease; with power if it thinks fit to expend trust funds in the purchase of any improvements of any such land.
 - (6) Power to invest in any manner authorised under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
@@ -857,6 +857,12 @@ The costs, charges, disbursements, and expenses of preparing, promoting, and pas
 - (17) Power to enter into such contracts and do or perform such things as in the opinion of the Church Property Trustees will be for the benefit of any trust administered by it.
 - (18) Power to act as an advisory trustee in accordance with [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
 - (19) Power to charge fees, including a percentage commission, on all assets administered and on income received.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: amended, on 20 June 2011, by [section 233(1)](../../public/2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM121993"></a>
 
@@ -923,7 +929,7 @@ A member of the Church Property Trustees is entitled to be paid all professional
 
 (1) The chairperson of the Church Property Trustees may reserve for the decision of the Synod any matter raised for consideration by the Church Property Trustees.
 
-(2) The Synod must not decide under subclause (1) to rescind or cancel any contract or agreement or any sale, mortgage, lease, or other disposition of any party of the property.
+(2) The Synod must not decide under subclause (1) to rescind or cancel any contract or agreement or any sale, mortgage, lease, or other disposition of any part of the property.
 
 <a id="DLM122300"></a>
 
@@ -1041,9 +1047,9 @@ A member of the Church Property Trustees is entitled to be paid all professional
 
 ### 1 General
 
-This is a reprint of the Anglican (Diocese of Christchurch) Church Property Trust Act 2003. The reprint incorporates all the amendments to the Act as at 6 May 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anglican (Diocese of Christchurch) Church Property Trust Act 2003. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1053,7 +1059,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1081,3 +1087,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../../public/2010/22-unit-titles-act-2010.md#DLM1160866)
