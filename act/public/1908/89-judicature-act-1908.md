@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 4 August 1908
 
@@ -14464,13 +14464,15 @@ Applications to the court under the following enactments must be made by origina
 - (y) [rule 7.81](#DLM1818951), [9.60](#DLM1819087), [24.11](#DLM1819707), [24.56](#DLM1819764), [28.4](#DLM1819965), or [32.2](#DLM1820061) of these rules:
 - (z) any repealed enactment if—
   - (i) the application under that enactment could have been made by originating application immediately before the commencement of these rules; and
-  - (ii) the enactment continues to apply to the applicant.
+  - (ii) the enactment continues to apply to the applicant:
+- (za) [sections 74](../2010/22-unit-titles-act-2010.md#DLM1160646), [140](../2010/22-unit-titles-act-2010.md#DLM1160736), [141](../2010/22-unit-titles-act-2010.md#DLM1160739), [165](../2010/22-unit-titles-act-2010.md#DLM1160787), [187](../2010/22-unit-titles-act-2010.md#DLM1160812), [193](../2010/22-unit-titles-act-2010.md#DLM1160828), [196](../2010/22-unit-titles-act-2010.md#DLM1160831), [197](../2010/22-unit-titles-act-2010.md#DLM1160832), [210](../2010/22-unit-titles-act-2010.md#DLM1160847), [211](../2010/22-unit-titles-act-2010.md#DLM2319292), and [214](../2010/22-unit-titles-act-2010.md#DLM2319293) of the Unit Titles Act 2010.
 
 1908 No 89 Schedule 2 r 458D(1)(a)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 19.2(r): substituted, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
+- Schedule 2 rule 19.2(za): added, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -28495,7 +28497,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
