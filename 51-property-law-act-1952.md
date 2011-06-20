@@ -9,9 +9,9 @@ assent: "1952-10-24"
 
 # Property Law Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 20 June 2011
 
 **Assent:** 24 October 1952
 
@@ -2140,11 +2140,12 @@ It is a defence to a director of any body corporate who is charged with an offen
 - (a) A lease of any land on which a dwellinghouse is erected if the lessee is entitled (whether beneficially or as trustee), on or before the termination of the tenancy, to remove the dwellinghouse or to receive compensation in respect of it:
 - (b) A licence to occupy within the meaning of section [121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
 - (c) A lease under which the lessor, or, where more persons than one are entitled as lessor, any of those persons is also entitled as lessee:
-- (d) A lease to which Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) for the time being applies:
+- (d) A lease to which [Part 3](../2010/22-unit-titles-act-2010.md#DLM1160776) of the Unit Titles Act 2010 for the time being applies:
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) lease: paragraph (b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 104A(1) **lease** paragraph (d): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 
 </details>
 
@@ -4260,13 +4261,17 @@ The following rights of the occupiers of the land for the benefit of which, and 
 
 ### 1 General
 
-This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property Law Act 1952. The eprint incorporates all the amendments to the Act as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Property Law Act 2007 (2007 No 91): [section 366(c)](../2007/91-property-law-act-2007.md#DLM969646)
 
