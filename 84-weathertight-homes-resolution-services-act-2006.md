@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 18 December 2006
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Weathertight Homes Resolution Services Act 2006 is administered by the Department of Building and Housing.
+This Act is administered by the Department of Building and Housing.
 
 <a id="DLM403533"></a>
 
@@ -156,13 +156,20 @@ In general terms, this Act provides for the following matters:
 - (b) every reference in it to the owner of a dwellinghouse included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or stand-alone complex concerned; and
 - (c) every reference in it to a party or parties included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or stand-alone complex concerned.
 
-(7) [Section 24](#DLM403952) ensures that, except for the voting relief in [sections 22](#DLM403950) and [23](#DLM403951), nothing in the Act limits any obligations of a body corporate or the obligations of any person under the rules or constitution of a body corporate or under any lease.
+(7) [Section 24](#DLM403952) ensures that, except for the voting relief in [sections 22](#DLM403950) and [23](#DLM403951), nothing in the Act limits any obligations of a body corporate or the obligations of any person under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or any body corporate operational rules made under that Act or under any lease.
 
-(8) Under [section 25](#DLM403953), nothing in the voting relief provisions in [sections 22](#DLM403950) and [23](#DLM403951) is to be taken into account when determining whether or not unit title rules are valid.
+(8) *\[Repealed\]*
 
 (9) Under [section 56](#DLM403993), the chief executive has power to terminate claims not pursued.
 
 (10) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(7): amended (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 7(8): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM403542"></a>
 
@@ -307,7 +314,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) for the owners of dwellinghouses in a company-share complex, means the company; and
 - (b) for the owners of dwellinghouses in a cross-lease complex, means any person (whether one of those owners or not) authorised (whether to replace another person earlier so authorised or not) under [section 19](#DLM403946) or [20](#DLM403947), to take action under this Act in respect of dwellinghouses, common areas, or both, in that complex; and
-- (c) for the owners of dwellinghouses in a unit title complex, means the body corporate (within the meaning of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)) of the units and common property shown on the unit plan whose deposit created the stratum estates under which they are held; and
+- (c) for the owners of dwellinghouses in a unit title complex, means the body corporate (within the meaning of the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400)) of the units and common property shown on the unit plan whose deposit created the stratum estates under which they are held; and
 - (d) for the owners of dwellinghouses in a stand-alone complex, despite paragraphs (a) to (c), means any person authorised (whether to replace another person earlier so authorised or not) by or under [section 21](#DLM403948) to take action under this Act in respect of dwellinghouses in that complex
 
 **respondent** means a person against whom a claim is made
@@ -327,7 +334,7 @@ In this Act, unless the context otherwise requires,—
 
 **tribunal** means the Weathertight Homes Tribunal established by [section 101](#DLM404152)
 
-**unit title complex** means a complex containing dwellinghouses held under stratum estates under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+**unit title complex** means a complex containing dwellinghouses held under stratum estates under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400)
 
 **working day** means any day other than—
 
@@ -343,6 +350,8 @@ In this Act, unless the context otherwise requires,—
 - Section 8 **general damages**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 **mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 **relevant mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 **representative** paragraph (c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 8 **unit title complex**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 
 </details>
 
@@ -538,12 +547,7 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
   - (i) the owners of 80% of the dwellinghouses in the complex:
   - (ii) the owners of the identifiable percentage of the dwellinghouses in the complex.
 
-(3) In the case of a unit title complex, a claim cannot be brought under [section 19](#DLM403946) or [20](#DLM403947) unless, at a general meeting of the body corporate of the complex, a resolution authorising the body corporate to take the actions stated in subsection (4) has been passed by the affirmative vote of at least the lower of the following:
-
-- (a) 80% of the persons entitled to vote:
-- (b) the percentage of the persons entitled to vote—
-  - (i) that is provided for in the rules of the body corporate; or
-  - (ii) that those rules have, in some other way, the effect of requiring.
+(3) In the case of a unit title complex, a claim cannot be brought under [section 19](#DLM403946) or [20](#DLM403947) unless a resolution has been passed in accordance with the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) authorising the body corporate to take the actions stated in subsection (4).
 
 (4) The actions referred to in subsections (1) to (3) are—
 
@@ -557,7 +561,14 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
 
 - (a) the constitution of a flat-owning or office-owning company; or
 - (b) the lease of any dwellinghouse in a cross-lease complex; or
-- (c) the rules of the body corporate of a unit title complex.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): substituted (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 22(6)(c): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM403951"></a>
 
@@ -565,21 +576,11 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
 
 (1) In this section, **administrative decision** means a decision relating to a claim under [section 19](#DLM403946) or [20](#DLM403947) made after the claim has been brought.
 
-(2) If the representative bringing a claim under [section 19](#DLM403946) or [20](#DLM403947) is a body corporate, every administrative decision relating to the claim must be made in accordance with its rules or constitution, but as modified by subsections (3), (4), and (7).
+(2) If the representative bringing a claim under [section 19](#DLM403946) or [20](#DLM403947) is a body corporate, every administrative decision relating to the claim must be made in accordance with the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or any body corporate operational rules made under that Act.
 
-(3) The governing or managing body of a body corporate can make an administrative decision by the affirmative vote of at least the lower of the following:
+(3) *\[Repealed\]*
 
-- (a) 80% of the members of the governing or managing body who are entitled to vote:
-- (b) the percentage of the members of the governing or managing body who are entitled to vote—
-  - (i) that is provided for in the rules or constitution of the body corporate; or
-  - (ii) that those rules have, or that constitution has, in some other way, the effect of requiring.
-
-(4) A general meeting of a body corporate can make an administrative decision by resolution passed by the affirmative vote of at least the lower of the following:
-
-- (a) 80% of the persons who are entitled to vote:
-- (b) the percentage of the members of the body corporate who are entitled to vote—
-  - (i) that is provided for in the rules or constitution of the body corporate; or
-  - (ii) that those rules have, or that constitution has, in some other way, the effect of requiring.
+(4) *\[Repealed\]*
 
 (5) To the extent (if any) that an administrative decision must be made by a representative in accordance with any lease or licence, it must be made in accordance with the lease or licence as modified by subsections (6) and (7).
 
@@ -590,11 +591,19 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
   - (i) that is provided for in the lease or licence; or
   - (ii) that the lease or licence has, in some other way, the effect of requiring.
 
-(7) Subsections (3), (4), and (6) override anything to the contrary in—
+(7) Subsection (6) overrides anything to the contrary in—
 
 - (a) the constitution of a flat-owning or office-owning company; or
-- (b) the lease of, or any licence relating to, any dwellinghouse in a cross-lease complex; or
-- (c) the rules of the body corporate of a unit title complex.
+- (b) the lease of, or any licence relating to, any dwellinghouse in a cross-lease complex.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): substituted (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 23(3): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 23(4): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 23(7): substituted (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM403952"></a>
 
@@ -602,22 +611,30 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
 
 The provisions of this Act (other than those of [sections 22(6)](#DLM403950) and [23(7)](#DLM403951)) do not limit or affect—
 
-- (a) any obligation of a body corporate, procedural or otherwise, under any enactment other than this Act, or under its rules or constitution; or
-- (b) any obligation of the governing or managing body of a body corporate, procedural or otherwise, under any enactment other than this Act, or under the rules or constitution of the body corporate; or
+- (a) any obligation of the body corporate or body corporate committee, procedural or otherwise, under any enactment other than this Act, or under any body corporate operational rules made under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400); or
+- (b) *\[Repealed\]*
 - (c) any obligation of any person, procedural or otherwise,—
   - (i) under any enactment other than this Act relating to leases or licences; or
   - (ii) under any lease or licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(a): substituted (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 24(b): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM403953"></a>
 
 #### 25 Voting provisions not to affect validity of unit title rules
 
-(1) In the determination of whether or not any rules of the body corporate of a unit title complex are valid, regard must not be had to—
+<details><summary>Amendment history</summary>
 
-- (a) subsection (3), (5), or (6) of [section 22](#DLM403950); or
-- (b) subsection (3), (4), or (7) of [section 23](#DLM403951).
+- Section 25: repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 
-(2) Subsection (1) applies to the body corporate of a unit title complex whether or not action has been taken under [section 19](#DLM403946) or [20](#DLM403947) in respect of the unit title complex.
+</details>
+
+*\[Repealed\]*
 
 ### Changes in owners involved in claim under section 19 or 21
 
@@ -3118,7 +3135,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Weathertight Homes Resolution Services Act 2006. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weathertight Homes Resolution Services Act 2006. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3160,6 +3177,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033100)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 [Weathertight Homes Resolution Services (Remedies) Amendment Act 2007](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967849) (2007 No 33)
 
