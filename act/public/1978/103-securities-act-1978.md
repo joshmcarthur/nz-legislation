@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 20 October 1978
 
@@ -688,7 +688,7 @@ shall not constitute an offer of securities to the public.
 (1) Nothing in [Part 2](#DLM28186) of this Act shall apply in respect of—
 
 - (a) *\[Repealed\]*
-- (b) any estate or interest in land for which a separate certificate of title can be issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), other than any such estate or interest that—
+- (b) any estate or interest in land for which a separate certificate of title can be issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), other than any such estate or interest that—
   - (i) forms part of a contributory scheme; and
   - (ii) does not entitle the holder to a right in respect of a specified part of the land for which a separate certificate of title can be so issued; or
 - (c) any proprietary right to chattels (other than any such right that forms part of a contributory scheme); or
@@ -843,6 +843,7 @@ shall not constitute an offer of securities to the public.
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(a): repealed, on 21 December 1988, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(1)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 5(1)(d): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(1)(g): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
@@ -6668,7 +6669,7 @@ If a trust deed or deed of participation was registered under the principal Act 
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Securities Act 1978. The eprint incorporates all the amendments to the Act as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -6689,6 +6690,8 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 [Securities Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/83-securities-amendment-act-2010.md) (2010 No 83)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 [Securities Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) (2009 No 56)
 
