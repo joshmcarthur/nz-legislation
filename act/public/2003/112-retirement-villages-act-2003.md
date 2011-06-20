@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2009
+**Version as at:** 20 June 2011
 
 **Assent:** 30 October 2003
 
@@ -214,7 +214,7 @@ In this Act, unless the context otherwise requires,—
 
 (4) For the avoidance of doubt, the following are not retirement villages for the purposes of this Act:
 
-- (a) owner-occupied residential units registered under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) or owner-occupied cross-lease residential units that in either case do not provide services or facilities to their occupants beyond those commonly provided by—
+- (a) owner-occupied residential units registered under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or owner-occupied cross-lease residential units that in either case do not provide services or facilities to their occupants beyond those commonly provided by—
   - (i) similar residential units that are not intended to provide accommodation predominantly for retired people and their spouses or partners; or
   - (ii) residential units occupied under tenancies to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies:
 - (b) boarding houses, guest houses, or hostels:
@@ -228,6 +228,12 @@ In this Act, unless the context otherwise requires,—
 - (b) a retirement village does not include any land or building that is under development as a retirement village, or as part of a retirement village, that is not occupied by any resident.
 
 (7) This section must be read in conjunction with [section 103](#DLM220974) (which authorises the making of regulations declaring specified property, buildings, or other premises, or property, buildings, or other premises of a specified class, to be or not to be a retirement village for the purposes of this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(4)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM220832"></a>
 
@@ -2495,9 +2501,9 @@ The matters that must be addressed in the code of practice are requirements in r
 
 ### 1 General
 
-This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -2507,7 +2513,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2535,6 +2541,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
