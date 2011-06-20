@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 20 June 2011
 
 **Assent:** 22 July 1991
 
@@ -590,9 +590,9 @@ and **production** has a corresponding meaning
 
 **Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in section 2 of the Treaty of Waitangi Act 1975
 
-**unit** has the same meaning as in section 2 of the Unit Titles Act 1972; and includes a future development unit as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md) of the Unit Titles Amendment Act 1979
+**unit** has the same meaning as in [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010; and includes a future development unit (also defined in section 5(1) of the Unit Titles Act 2010)
 
-**unit plan** has the same meaning as in section 2 of the Unit Titles Act 1972; and includes a proposed unit development plan within the meaning of that Act but does not include a stage unit plan or a complete unit plan within the meaning of that Act
+**unit plan** has the same meaning as in [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448) of the Unit Titles Act 2010
 
 **use**,—
 
@@ -787,6 +787,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **taking**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **unit**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 2(1) **unit plan**: substituted, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **use**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **variation**: substituted, on 1 October 2009, by [section 4(25)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **waste or other matter**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
@@ -12900,7 +12902,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
   - (ii) a consent notice has been issued in relation to such of the conditions to which [section 221](#DLM237203) applies:
   - (iii) a bond has been entered into by the subdividing owner in compliance with any condition of a subdivision consent imposed under [section 108(2)(b)](#DLM234810); and
 - (d) there is lodged for registration with the Registrar-General of Land a consent notice in respect of any conditions of a kind referred to in paragraph (c)(ii); and
-- (e) in relation to any unit plan, the requirements of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the [Unit Titles Amendment Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md) relating to the deposit of a unit plan have been complied with; and
+- (e) in relation to any unit plan, the requirements of the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) relating to the deposit of a unit plan have been complied with; and
 - (f) in the case of a subdivision of land to be effected by the grant of a cross lease or company lease, or by the deposit of a unit plan, the territorial authority is satisfied on reasonable grounds that every existing building or part of an existing building (including any building or part thereof under construction) to which the cross lease, company lease, or unit title plan relates complies with or will comply with the provisions of the building code described in [section 116A](../2004/72-building-act-2004.md#DLM306884) of the Building Act 2004, and a certificate signed by a person authorised by the territorial authority to sign such certificates is lodged with the Registrar-General of Land; and
 - (g) where land is shown upon the survey plan to be subject to an esplanade strip, there is lodged for registration with the Registrar-General of Land an instrument creating that strip; and
 - (h) less than 3 years has elapsed since the territorial authority approved the plan under [section 223](#DLM237213).
@@ -12919,6 +12921,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - Section 224(c)(iii): amended, on 17 December 1997, by [section 42(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421751) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 224(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 224(d): amended, on 7 July 1993, by [section 119(2)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 224(e): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 224(e): amended, on 7 July 1993, by [section 119(2)(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 224(f): substituted, on 7 July 1993, by [section 119(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303544) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 224(f): amended, on 1 October 2009, by [section 124(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218756) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -12956,7 +12959,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (ba) the plan has been approved under Part 25 of the Municipal Corporations Act 1954; or
 - (bb) the plan has been approved under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961; or
 - (bc) the plan did not require the approval of the Council under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and was deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) after the said Part 2 came into force; or
-- (c) the plan has been deposited in accordance with the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md); or
+- (c) the plan has been deposited in accordance with the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400); or
 - (d) the certificate of title is issued to enable effect to be given to any agreement for sale and purchase or agreement to lease or other contract to create an interest in land or a building or part of a building made before the commencement of this Act; or
 - (e) the territorial authority has given a certificate signed by the principal administrative officer or other authorised officer to the effect—
   - (i) that there is no district plan for the area to which the survey plan relates, and that the allotment is in accordance with the requirements and provisions of the proposed district plan; or
@@ -12972,6 +12975,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - Section 226(1)(ba): inserted, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226(1)(bb): inserted, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 226(1)(bc): inserted, on 7 July 1993, by [section 120](../1993/65-resource-management-amendment-act-1993.md#DLM303545) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 226(1)(c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 226(1)(e): amended, on 1 August 2003, by [section 72](../2003/23-resource-management-amendment-act-2003.md#DLM196362) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -18894,7 +18898,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 (1) Nothing in [section 11](#DLM231942) or [Part 10](#DLM236786) shall apply—
 
-- (a) to the deposit of a unit plan, or to the issue of a certificate of title for any unit on such a plan, where, before the date of commencement of this Act, a certificate has been given in respect of the plan under [section 5(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972 or [section 5(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md) of the Unit Titles Amendment Act 1979:
+- (a) to the deposit of a unit plan, or to the issue of a certificate of title for any unit on such a plan, where, before the date of commencement of this Act, a certificate has been given in respect of the plan under [section 32(2)(a)](../2010/22-unit-titles-act-2010.md#DLM2319251) of the Unit Titles Act 2010:
 - (b) to the deposit of a plan to give effect to the registration of a cross lease, or to the issue of a certificate of title for a cross lease in respect of a building or part of a building shown on a plan, where, before the date of commencement of this Act, a certificate has been given in respect of the plan under [section 314](../1974/66-local-government-act-1974.md#DLM420320) of the Local Government Act 1974:
 - (c) to the deposit of a plan to give effect to the grant of a company lease, or to the registration or issue of a certificate of title for a company lease in respect of a building or part of a building shown on a plan, where the plan is approved by the Chief Surveyor before the date of commencement of this Act.
 
@@ -18902,6 +18906,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 <details><summary>Amendment history</summary>
 
+- Section 408(1)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 408(2): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
@@ -23418,7 +23423,7 @@ This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23466,6 +23471,8 @@ Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 41(
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Corrections (Use of Court Cells) Amendment Act 2009 (2009 No 60): [section 5](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581010)
 
