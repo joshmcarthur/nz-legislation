@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2009
+**Version as at:** 20 June 2011
 
 **Assent:** 16 May 2002
 
@@ -208,24 +208,34 @@ Each computer freehold register must comprise—
 
 #### 11 Creation of computer unit title registers
 
-(1) The Registrar may create a computer unit title register for a stratum estate in freehold or a stratum estate in leasehold, within the meaning of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md).
+(1) The Registrar may create a computer unit title register for a stratum estate in freehold or a stratum estate in leasehold, within the meaning of the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400).
 
-(2) If a computer unit title register is created in respect of any principal unit (and any associated accessory units) and any future development units under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md),—
+(2) If a computer unit title register is created in respect of any principal unit (and any associated accessory units) and any future development units under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400),—
 
-- (a) the unit or units become subject to this Act and remain subject to the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and the principal Act; and
-- (b) the relevant folium established under section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is closed; and
-- (c) if the unit is not electronic transactions land, a certificate of title must be issued under section [15](#DLM140187), but, until that occurs, the certificate of title issued under the principal Act remains in force; and
-- (d) if any instrument has been registered or deposited under the principal Act in respect of the unit or units, or is subsequently lodged for registration or deposit, the Registrar may determine, for the purposes of section [27](#DLM141403), the definitive form in which the instrument may be held.
+- (a) the unit or units become subject to this Act and remain subject to the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) and the principal Act; and
+- (b) the relevant folium established under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is closed; and
+- (c) if the unit is not electronic transactions land, a certificate of title must be issued under [section 15](#DLM140187), but, until that occurs, the certificate of title issued under the principal Act remains in force; and
+- (d) if any instrument has been registered or deposited under the principal Act in respect of the unit or units, or is subsequently lodged for registration or deposit, the Registrar may determine, for the purposes of [section 27](#DLM141403), the definitive form in which the instrument may be held.
 
 (3) The provisions of this Part apply, to the extent that they are applicable, and with any necessary modifications, to any unit or units in respect of which a computer unit title register has been created as if that register were a computer freehold register.
 
 (4) On or after creating a computer unit title register in respect of a unit, the Registrar may also create, in any medium determined by the Registrar, a register—
 
-- (a) that must be treated as the supplementary record sheet kept for the relevant unit plan in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md); and
-- (b) that includes every entry on any supplementary record sheet kept in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) at the time the register is created; and
+- (a) that must be treated as the supplementary record sheet kept for the relevant unit plan in accordance with [section 47](../2010/22-unit-titles-act-2010.md#DLM1160610) of the Unit Titles Act 2010; and
+- (b) that includes every entry on any supplementary record sheet kept in accordance with [section 47](../2010/22-unit-titles-act-2010.md#DLM1160610) of the Unit Titles Act 2010 at the time the register is created; and
 - (c) that has a unique identifier determined by the Registrar.
 
 (5) The Registrar need not create a computer unit title register in respect of any unit in any particular case if, in his or her opinion, it is not expedient to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 11(2): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 11(2)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 11(4)(a): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 11(4)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM140183"></a>
 
@@ -236,10 +246,16 @@ Each computer unit title register must comprise—
 - (a) the unique identifier for that computer unit title register; and
 - (b) the number of the principal unit on the relevant unit plan and the letter allotted to any associated accessory unit and any future development unit on that plan; and
 - (c) the unique identifier for each instrument relevant to the principal unit and any associated accessory unit, and the information necessary to enable the priority of the instrument to be determined; and
-- (d) a statement that the stratum estate concerned is subject to the reservations, restrictions, encumbrances, liens, and interests that are notified by memorial or by a unique identifier on the computer unit title register and on the relevant unit plan and the supplementary record sheet for the plan kept in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md); and
+- (d) a statement that the stratum estate concerned is subject to the reservations, restrictions, encumbrances, liens, and interests that are notified by memorial or by a unique identifier on the computer unit title register and on the relevant unit plan and the supplementary record sheet for the plan kept in accordance with [section 47](../2010/22-unit-titles-act-2010.md#DLM1160610) of the Unit Titles Act 2010; and
 - (e) the name of the registered proprietor of the stratum estate concerned; and
 - (f) any minority or other legal restriction on the legal capacity of the registered proprietor that is known to the Registrar; and
 - (g) any other information that is required to be included by any Act or regulations, or that the Registrar considers appropriate to give effect to the requirements of any Act or regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(d): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM140184"></a>
 
@@ -308,13 +324,21 @@ A computer register may be held or stored in any medium or combination of media 
 
 (1) This section applies to references to certificates of title in relation to land subject to this Act that is not electronic transactions land.
 
-(2) A reference in the principal Act, or the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), to a certificate of title that is a reference to a folium of the register must be read as a reference to the appropriate computer register.
+(2) A reference in the principal Act to a certificate of title that is a reference to a folium of the register must be read as a reference to the appropriate computer register.
 
-(3) A reference in the principal Act, or the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), to a certificate of title or duplicate certificate of title that is a reference to a certificate of title issued or capable of being issued to the registered proprietor of an estate or interest in any land must be read in relation to an estate or interest for which a certificate of title has been issued under section [15](#DLM140187) as a reference to that certificate of title.
+(3) A reference in the principal Act to a certificate of title or duplicate certificate of title that is a reference to a certificate of title issued or capable of being issued to the registered proprietor of an estate or interest in any land must be read in relation to an estate or interest for which a certificate of title has been issued under [section 15](#DLM140187) as a reference to that certificate of title.
 
 (4) A reference in any enactment to the issue of a certificate of title must be read as a reference to the creation of a computer register and the issue of a certificate of title.
 
-(5) A reference in section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) or section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) to a certificate of title in relation to a stratum estate for which the Registrar has prepared a certificate of title under section [15](#DLM140187) must be read as a reference to that certificate of title.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 17(3): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 17(5): repealed, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 ### No certificates of title for electronic transactions land
 
@@ -367,7 +391,13 @@ A computer register may be held or stored in any medium or combination of media 
 
 (3) A reference to a certificate of title or duplicate certificate issued or capable of being issued to the registered proprietor of an estate or interest in any land must be read as a reference to the appropriate computer register.
 
-(4) A reference to a certificate of title in section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) in relation to a stratum estate must be read as a reference to the appropriate computer register.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 20(4): repealed, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 ### Easements
 
@@ -425,17 +455,17 @@ A computer register may be held or stored in any medium or combination of media 
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, apply this section to practitioners.
 
-(2) The Minister must not make a recommendation under subsection [(1)](#DLM140199) unless—
+(2) The Minister must not make a recommendation under subsection (1) unless—
 
 - (a) he or she is satisfied that the organisations that he or she considers are representative of practitioners have been consulted; and
 - (b) an electronic workspace is available.
 
 (3) If this section applies, practitioners may only lodge instruments of a specified class electronically and not otherwise unless—
 
-- (a) the practitioner has been barred from giving certifications under section [164B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; or
+- (a) the practitioner has been barred from giving certifications under [section 164B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; or
 - (b) the Registrar has determined that it is impractical or inappropriate to present an instrument electronically.
 
-(4) The Registrar may refuse to accept a paper instrument presented by any person if he or she believes on reasonable grounds that acceptance of the paper instrument would defeat the purpose of an Order in Council made under subsection [(1)](#DLM140199).
+(4) The Registrar may refuse to accept a paper instrument presented by any person if he or she believes on reasonable grounds that acceptance of the paper instrument would defeat the purpose of an Order in Council made under subsection (1).
 
 <details><summary>Amendment history</summary>
 
@@ -2172,7 +2202,7 @@ Insert in section [42(3)(a)](../1976/166-matrimonial-property-act-1976.md#DLM441
 
 ###### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
 
-Repeal section [223(3)](../1991/69-resource-management-act-1991.md#DLM237213) and [(4)](../1991/69-resource-management-act-1991.md#DLM237213) and substitute:
+Repeal [section 223(3) and (4)](../1991/69-resource-management-act-1991.md#DLM237213) and substitute:
 
 > (3) The principal officer or an authorised officer of the territorial authority must certify that a survey plan has been approved under this section.
 >
@@ -2187,11 +2217,11 @@ Repeal section [223(3)](../1991/69-resource-management-act-1991.md#DLM237213) an
 >
 > (6) Nothing in subsection (3) affects any obligation of the subdividing owner under any condition of a subdivision consent or bond entered into relating to the subdivision.
 
-Repeal section [224(a)](../1991/69-resource-management-act-1991.md#DLM237221).
+Repeal [section 224(a)](../1991/69-resource-management-act-1991.md#DLM237221).
 
-Insert in section [224(c)](../1991/69-resource-management-act-1991.md#DLM237221), after the words “stating that”, the words “, it has approved the survey plan under section 223 (which approval states the date of the approval), and”.
+Insert in [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221), after the words “stating that”, the words “, it has approved the survey plan under section 223 (which approval states the date of the approval), and”.
 
-Add to section [224(g)](../1991/69-resource-management-act-1991.md#DLM237221) the expression “; and” and add:
+Add to [section 224(g)](../1991/69-resource-management-act-1991.md#DLM237221) the expression “; and” and add:
 
 > - (h) less than 3 years has elapsed since the territorial authority approved the plan under section 223.
 
@@ -2199,12 +2229,14 @@ Add to section [224(g)](../1991/69-resource-management-act-1991.md#DLM237221) th
 
 ### 1 General
 
-This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 1 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 345(2)–347](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842), [389(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367899)
