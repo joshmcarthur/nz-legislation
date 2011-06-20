@@ -9,9 +9,9 @@ assent: "1998-05-19"
 
 # Auckland City Council (Newmarket Land Vesting) Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/local/1998/1/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/local/1998/1/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 20 June 2011
 
 **Assent:** 19 May 1998
 
@@ -65,11 +65,18 @@ as the case may be, or expressed on any certificate of title to the said land.
 
 (3) The stratum estate thirdly described in [Schedule 2](#DLM84234) vests in the Auckland City Council as a reserve within the meaning of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304) as if the stratum estate were land, and is to be held by that Council as a recreation reserve under [section 17](../../public/1977/66-reserves-act-1977.md#DLM444605) of that Act, provided that the stratum estate vests as reserve subject to the lease and sublease described in [Schedule 3](#DLM84238), and the provisions of the Reserves Act 1977 apply subject to that lease and sublease.
 
-(4) The unit plan creating the stratum estate thirdly described in [Schedule 2](#DLM84234) may not be cancelled in accordance with the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) until the reserve has been revoked in accordance with the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304).
+(4) The unit plan creating the stratum estate thirdly described in [Schedule 2](#DLM84234) may not be cancelled in accordance with the [Unit Titles Act 2010](../../public/2010/22-unit-titles-act-2010.md#DLM1160400) until the reserve has been revoked in accordance with the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304).
 
-(5) If a new unit plan is substituted, in accordance with [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972, for the unit plan creating the stratum estate thirdly described in [Schedule 2](#DLM84234), the reserve created in accordance with this Act then applies to the stratum estate that, on the new unit plan, contains the Newmarket olympic swimming pool and the attached memorial.
+(5) If a new unit plan is substituted, in accordance with [section 68](../../public/2010/22-unit-titles-act-2010.md#DLM1160639) of the Unit Titles Act 2010, for the unit plan creating the stratum estate thirdly described in [Schedule 2](#DLM84234), the reserve created in accordance with this Act then applies to the stratum estate that, on the new unit plan, contains the Newmarket olympic swimming pool and the attached memorial.
 
 (6) The provisions of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304) apply to the land first and secondly described in [Schedule 2](#DLM84234) vested in the Auckland City Council under this section in the same manner as if that Council had, pursuant to [section 14](../../public/1977/66-reserves-act-1977.md#DLM444482) of that Act, declared the land to be held as a recreation reserve under [section 17](../../public/1977/66-reserves-act-1977.md#DLM444605) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(4): amended, on 20 June 2011, by [section 233(1)](../../public/2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 3(5): amended, on 20 June 2011, by [section 233(1)](../../public/2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+
+</details>
 
 <a id="DLM84228"></a>
 
@@ -112,7 +119,7 @@ The District Land Registrar for the North Auckland Land Registration District is
 
 ### 1 General
 
-This is a reprint of the Auckland City Council (Newmarket Land Vesting) Act 1998. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland City Council (Newmarket Land Vesting) Act 1998. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -154,3 +161,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
+
+Unit Titles Act 2010 (2010 No 22): [section 233(1)](../../public/2010/22-unit-titles-act-2010.md#DLM1160866)
