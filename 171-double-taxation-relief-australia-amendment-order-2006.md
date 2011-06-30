@@ -2,6 +2,7 @@
 title: "Double Taxation Relief (Australia) Amendment Order 2006"
 work: "secondary-legislation/pco-drafted/2006/171"
 number: "SR 2006/171"
+made: "2006-06-26"
 gazetted: "2006-06-29"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-06-29"
 
 # Double Taxation Relief (Australia) Amendment Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/171/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/171/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2011
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Double Taxation Relief (Australia) Amendment Order 2006: revoked, on 30 June 2011, pursuant to [clause 6(3)](../2010/13-double-taxation-relief-australia-order-2010.md#DLM2708623) of the Double Taxation Relief (Australia) Order 2010 (SR 2010/13).
+
+</details>
 
 <a id="DLM393899"></a>
 
@@ -43,7 +54,7 @@ This order amends the [Double Taxation Relief (Australia) Order 1995](https://gi
 
 #### 4 Title and application
 
-Clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) and substituting the following subclause:
+[Clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) is amended by revoking subclause (2) and substituting the following subclause:
 
 > (2) This order applies according to the tenor of the agreement set out in Schedule 1 and of the protocol set out in Schedule 2.
 
@@ -74,7 +85,7 @@ The Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <a id="DLM394409"></a>
 
-## Schedule New Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) added
+## Schedule New Schedule 2 added
 
 cl [6](#DLM394408)
 
@@ -190,6 +201,20 @@ for Clerk of the Executive Council.
 
 This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, makes provision for giving effect to the protocol of 15 November 2005 between the New Zealand and Australian Governments. That protocol amends the double tax agreement between the 2 countries entered into in 1995.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 June 2006.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Double Taxation Relief (Australia) Amendment Order 2006 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Double Taxation Relief (Australia) Order 2010 (SR 2010/13): [clause 6(3)](../2010/13-double-taxation-relief-australia-order-2010.md#DLM2708623)
