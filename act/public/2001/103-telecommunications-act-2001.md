@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2010-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2010
+**Version as at:** 30 June 2011
 
 **Assent:** 19 December 2001
 
@@ -5259,7 +5259,7 @@ The following standard access principles apply to designated access services and
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | If TSLRIC is the final pricing principle, the Commission must, by notice in writing, require the access provider to calculate the price payable for the service in accordance with TSLRIC and any regulations relating to that principle not later than the time specified in the notice |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | In applying the initial pricing principle and final pricing principle, the Commission must consider—<br>- (a) incentives to terminate dial-up Internet traffic and other similar one-way traffic streams must be efficient; and<br>- (b) the effect of any obligation under the TSO instrument to provide price-capped unlimited calls |
 | **Retail services offered by means of Telecom's fixed telecommunications network** |  |
-| *Description of service:* | A non price-capped retail service offered by Telecom to end-users by means of its fixed telecommunications network in the following markets:<br>- (a) all markets in which Telecom faces limited, or is likely to face lessened, competition for that service:<br>- (b) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
+| *Description of service:* | A retail service that satisfies both of the following:<br>- (a) any of the following:<br>- (i) a non price-capped local access and calling service; or<br>- (ii) a non price-capped retail service (and its associated functions) supplying an access and calling service in a different form to the service described in subparagraph (i) (and including, for the avoidance of doubt, a service supplying ISDN digital access, or Centrex-based access or facsimile); or<br>- (iii) a value-added non price-capped retail service that is supplied in conjunction with a service described in subparagraph (i) or (ii) or a price-capped residential local access and calling service; and<br>- (b) a retail service offered by Telecom to end-users by means of its fixed telecommunications network in the following markets:<br>- (i) all markets in which Telecom faces limited, or is likely to face lessened, competition for that service:<br>- (ii) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service as determined by the Commission |
 | *Conditions:* | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for the particular retail service offered by Telecom to end-users; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition in a market for that particular retail service, and the Commission has decided to require that particular retail service to be wholesaled in that market |
 | *Access provider:* | Telecom |
 | *Access seeker:* | A service provider who seeks access to the service |
@@ -5278,17 +5278,6 @@ The following standard access principles apply to designated access services and
 | *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
 | *Initial pricing principle:* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of its fixed telecommunications network in the relevant market, minus 2% |
 | *Final pricing principle:* | Telecom's standard price for its price-capped residential local access and calling service offered to end-users by means of its fixed telecommunications network in the relevant market, minus actual costs saved |
-| *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
-| *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
-| **Bundle of retail services offered by means of Telecom's fixed telecommunications network** |  |
-| *Description of service:* | A bundle of retail services offered by Telecom to end-users by means of its fixed telecommunications network in the following markets:<br>- (a) all markets in which Telecom faces limited, or is likely to face lessened, competition for that bundle of retail services:<br>- (b) all, some, or no markets in which Telecom does not face limited, or is not likely to face lessened, competition for that bundle of retail services as determined by the Commission |
-| *Conditions:* | That either—<br>- (a) Telecom faces limited, or is likely to face lessened, competition in a market for the particular bundle of retail services offered by Telecom to end-users by means of its fixed telecommunications network; or<br>- (b) Telecom does not face limited, or is not likely to face lessened, competition in a market for that particular bundle of retail services, and the Commission has decided to require that particular bundle of retail services to be wholesaled in that market |
-| *Access provider:* | Telecom |
-| *Access seeker:* | A service provider who seeks access to the service |
-| *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) |
-| *Initial pricing principle:* | The wholesale price for the bundle is the amount calculated in accordance with the following formula:<br>![Image](103-telecommunications-act-2001/telecommunicationssch1pt2.jpg)<br>where—<br>*a* is the retail price for the bundle<br>*b* is the discount (as a percentage) off the retail price for the bundle calculated in accordance with the following:<br>- (a) if a bundle includes non price-capped services, the discount applied to non price-capped services within the bundle must be benchmarked against discounts applied to comparable bundles that do not include price-capped residential access and calling service in comparable countries; or<br>- (b) if a bundle includes Telecom's price-capped residential access and calling service, the discount applied to Telecom's price capped residential access and calling service within the bundle is 2%; or<br>- (c) if a bundle includes non price-capped services and Telecom's price-capped residential access and calling service, the overall discount b must be determined by weighting the discounts for each non price-capped and price-capped service (determined in accordance with paragraphs (a) and (b)) in proportion to the standard retail price for that service when it is offered outside the bundle<br>and any service within the bundles specified in paragraphs (a), (b), or (c) that is not a designated service under this Act must be weighted in proportion to the standard price of the service when it is offered outside the bundle and must not be discounted<br>*c* is the wholesale price |
-| *Final pricing principle:* | The wholesale price for the bundle is the amount calculated in accordance with the following formula:<br>a − b = c<br>where—<br>*a* is the retail price of the bundle<br>*b* is a discount off the retail price. This discount must be determined by using,—<br>- (a) in the case of a non price-capped service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service, avoided costs saved pricing; or<br>- (b) in the case of a non price-capped service offered by Telecom in markets in which Telecom does not face limited, or is not likely to face lessened, competition for that service, actual costs saved pricing; or<br>- (c) in the case of Telecom's price-capped residential access and calling service, actual costs saved pricing<br>*c* is the wholesale price |
 | *Requirement referred to in [section 45](#DLM126411) for final pricing principle:* | Nil |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
 | **Retail services offered by means of Telecom's fixed telecommunications network as part of bundle of retail services** |  |
@@ -5398,6 +5387,8 @@ The following standard access principles apply to designated access services and
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2 subpart 1: amended, on 30 June 2011, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md#DLM3774215) of the Telecommunications (Retail Services and Bundle of Retail Services) Order 2011 (SR 2011/200).
+- Schedule 1 Part 2 subpart 1: amended, on 30 June 2011, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md#DLM3774215) of the Telecommunications (Retail Services and Bundle of Retail Services) Order 2011 (SR 2011/200).
 - Schedule 1 Part 2 subpart 1: amended, on 23 September 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md#DLM3167638) of the Telecommunications (Mobile Termination Access Services) Order 2010 (SR 2010/262).
 
 </details>
@@ -6589,7 +6580,7 @@ To avoid doubt, the amendments made by this Act are intended to apply prospectiv
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 23 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications Act 2001. The reprint incorporates all the amendments to the Act as at 30 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6629,6 +6620,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Telecommunications (Retail Services and Bundle of Retail Services) Order 2011](../../../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md#DLM3774209) (SR 2011/200)
 
 [Telecommunications (Mobile Termination Access Services) Order 2010](../../../secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md#DLM3167648) (SR 2010/262)
 
