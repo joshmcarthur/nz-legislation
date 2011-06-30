@@ -10,9 +10,9 @@ gazetted: "2010-06-24"
 
 # Public Finance (Transfers Between Outputs) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/169/en/2011-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/169/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2011
+**Version as at:** 30 June 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Public Finance (Transfers Between Outputs) Order 2010: revoked, on 30 June 2011, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md) of the Public Finance (Transfers Between Outputs) Order 2011 (SR 2011/211).
+
+</details>
 
 Pursuant to [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -150,7 +156,7 @@ The [Public Finance (Transfers Between Outputs) Order 2009](https://github.com/j
 
 Michael Webster, <br>for Clerk of the Executive Council.
 
-<a id="DLM3625800"></a>
+<a id="DLM3852008"></a>
 
 ## Explanatory note
 
@@ -181,7 +187,7 @@ Date of notification in *Gazette*: 24 June 2010.
 
 ### 1 General
 
-This is a reprint of the Public Finance (Transfers Between Outputs) Order 2010. The reprint incorporates all the amendments to the order as at 26 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance (Transfers Between Outputs) Order 2010. The reprint incorporates all the amendments to the order as at 30 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -221,5 +227,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance (Transfers Between Outputs) Order 2011 (SR 2011/211): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md)
 
 Appropriation (2009/10 Financial Review) Act 2011 (2011 No 2): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/2-appropriation-2009-10-financial-review-act-2011.md)
