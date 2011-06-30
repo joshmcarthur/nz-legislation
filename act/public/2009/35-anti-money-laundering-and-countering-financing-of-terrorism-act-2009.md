@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 30 June 2011
 
 **Assent:** 16 October 2009
 
@@ -44,6 +44,12 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 (4) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
 (5) However, [section 162](#DLM2353138) may not be brought into force unless every provision of [Part 2](#DLM2140838) has been brought into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: subpart 5 of Part 2 brought into force, on 30 June 2011, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+
+</details>
 
 <a id="DLM2140725"></a>
 
@@ -3054,7 +3060,7 @@ Section 47A(1)(a): insert after subparagraph (i):
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009. The reprint incorporates all the amendments to the Act as at 30 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3094,6 +3100,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831000) (SR 2011/221)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
