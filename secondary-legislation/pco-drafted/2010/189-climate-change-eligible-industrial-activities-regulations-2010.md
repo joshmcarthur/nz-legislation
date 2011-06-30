@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2011
+**Version as at:** 30 June 2011
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -66,12 +66,15 @@ In these regulations, unless the context otherwise requires,—
 - (b) excludes any product that—
   - (i) is substandard and has been discarded by the person who produced the product:
   - (ii) is recycled while carrying out an eligible industrial activity:
-  - (iii) is scrapped or lost before it is packaged for sale.
+  - (iii) is scrapped or lost before it is packaged for sale
+
+**weight by weight**, in relation to a solution, means the weight of the solute relative to the weight of the final solution expressed as a percentage.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **dry-weight**: inserted, on 23 September 2010, by [regulation 4](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228618) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
 - Regulation 3 **fresh**: inserted, on 1 January 2011, by [regulation 4](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357707) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 3 **weight by weight**: added, on 30 June 2011, by [regulation 4](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685307) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
 
 </details>
 
@@ -622,6 +625,47 @@ The allocation factor for electricity used to determine—
 
 </details>
 
+<a id="DLM3858603"></a>
+
+#### 31 Production of lactose
+
+(1) The production of lactose is an eligible industrial activity.
+
+(2) The product produced by the production of lactose that must be used as the basis of allocation is the total tonnes of dry-weight lactose that is—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of lactose** means the separation and drying of lactose from permeate, where—
+
+- (a) permeate consists of milk solids in a dilute aqueous solution separated from milk or whey by permeation through ultrafiltration membranes and has a water content that does not exceed 96.5% weight by weight and a milk-derived protein content that does not exceed 0.5% weight by weight; and
+- (b) the output is lactose that meets the compositional standards of the lactose component of Codex Standard 212-1999 for sugars.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: added, on 30 June 2011, by [regulation 5](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685310) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
+
+</details>
+
+<a id="DLM3858605"></a>
+
+#### 32 Production of whey powder
+
+(1) The production of whey powder is an eligible industrial activity.
+
+(2) The product produced by the production of whey powder that must be used as the basis of allocation is the total tonnes of dry-weight whey powder that is—
+
+- (a) produced by carrying out the eligible industrial activity; and
+- (b) of saleable quality.
+
+(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of whey powder** means the physical and chemical transformation of whey, which consists of residual water and milk solids following the separation of curd from a milk-based coagulation process (for example, cheese or casein curd manufacture), into whey powder, where the output is whey powder that meets the compositional standards in the Codex Standard 289-1995 for whey powders and has a milk-derived protein content that does not exceed 33% weight by weight on an as-is basis.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: added, on 30 June 2011, by [regulation 5](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685310) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
+
+</details>
+
 <a id="DLM3075143"></a>
 
 ## Schedule Prescribed emissions intensity and allocative baselines
@@ -647,6 +691,7 @@ The allocation factor for electricity used to determine—
 | Production of gelatine |  | Moderate |  | 6.413 |
 | Production of glass containers |  | Moderate |  | 0.5884 |
 | Production of hydrogen peroxide |  | High |  | 1.381 |
+| Production of lactose |  | Moderate |  | 1.4210 |
 | Production of market pulp |  | High |  | Product A:<br> 0.5853<br>Product B:<br>1.338<br>Product C:<br>1.014 |
 | Production of methanol |  | High |  | 0.7847 |
 | Production of newsprint |  | High |  | Product A:<br>0.4911<br>Product B:<br>1.323 |
@@ -654,9 +699,11 @@ The allocation factor for electricity used to determine—
 | Production of protein meal |  | Moderate |  | 0.9183 |
 | Production of reconstituted wood panels |  | Moderate |  | 0.2066 |
 | Production of tissue paper |  | Moderate |  | Product A:<br>1.197<br>Product B:<br>0.7646 |
+| Production of whey powder |  | Moderate |  | 0.8427 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 30 June 2011, by [regulation 6](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685315) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
 - Schedule: amended, on 24 March 2011, by [regulation 5](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584609) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011 (SR 2011/55).
 - Schedule: amended, on 1 January 2011, by [regulation 6(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
 - Schedule: amended, on 2 December 2010, by [regulation 6(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357721) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
@@ -675,7 +722,7 @@ Date of notification in *Gazette*: 8 July 2010.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 24 March 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Eligible Industrial Activities) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 30 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -715,6 +762,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685300) (SR 2011/228)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584600) (SR 2011/55)
 
