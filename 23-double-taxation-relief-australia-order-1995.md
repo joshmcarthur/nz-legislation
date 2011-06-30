@@ -10,9 +10,9 @@ gazetted: "1995-02-23"
 
 # Double Taxation Relief (Australia) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/23/en/2010-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/23/en/2011-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2010
+**Version as at:** 30 June 2011
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Double Taxation Relief (Australia) Order 1995: revoked, on 30 June 2011, by [clause 6(3)](../2010/13-double-taxation-relief-australia-order-2010.md#DLM2708623) of the Double Taxation Relief (Australia) Order 2010 (SR 2010/13).
+
+</details>
 
 Pursuant to section 294 of the Income Tax Act 1976, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -567,7 +573,7 @@ Date of notification in *Gazette*: 23 February 1995.
 
 ### 1 General
 
-This is a reprint of the Double Taxation Relief (Australia) Order 1995. It incorporates all the amendments to the order as at 18 March 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Double Taxation Relief (Australia) Order 1995. It incorporates all the amendments to the order as at 30 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -608,6 +614,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Double Taxation Relief (Australia) Order 2010 (SR 2010/13): [clause 6(2)](../2010/13-double-taxation-relief-australia-order-2010.md#DLM2708623)
+Double Taxation Relief (Australia) Order 2010 (SR 2010/13): [clause 6](../2010/13-double-taxation-relief-australia-order-2010.md#DLM2708623)
 
 [Double Taxation Relief (Australia) Amendment Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) (SR 2006/171)
