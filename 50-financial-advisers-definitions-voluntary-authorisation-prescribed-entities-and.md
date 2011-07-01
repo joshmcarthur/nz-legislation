@@ -10,7 +10,9 @@ gazetted: "2011-03-24"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2011-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of March 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 154(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), (d), (e), (h), and (l) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting the Securities Commission in accordance with section 154(4) of that Act and being satisfied of the matters specified in section 154(5) of that Act, makes the following regulations.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+Pursuant to [section 154(1)(a), (d), (e), (h), and (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce made after consulting the Securities Commission in accordance with section 154(4) of that Act and being satisfied of the matters specified in section 154(5) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -96,11 +104,17 @@ These regulations come into force on 1 April 2011.
 **specified PIE** means a unit trust or group investment fund—
 
 - (a) that is a multi-rate PIE as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-- (b) in respect of which all of the money received from the public by way of subscriptions for specified units is invested in bank term deposits, call building society shares, or call debt securities issued by a specified bank
+- (b) in respect of which all of the money received from the public by way of subscriptions for specified units is invested in bank term deposits, debt securities that are bank notice products, call building society shares, or call debt securities issued by a specified bank
 
 **specified unit** means a unit in a specified PIE or in a fund of a specified PIE.
 
 (3) Unless the context otherwise requires, any term or expression that is defined in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and used, but not defined, in this regulation has the same meaning as in the Securities Act 1978 or the Securities Regulations 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2)  **specified PIE** paragraph (b): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
 
 <a id="DLM3598425"></a>
 
@@ -113,8 +127,25 @@ These regulations come into force on 1 April 2011.
 
 (2) In subclause (1), **pure risk contract of insurance** means a contract of insurance—
 
-- (a) for the payment of money on the happening of a contingency, other than a contingency dependent on the continuance of human life; and
-- (b) that does not, and never will, have a value on its cancellation or surrender that is greater than the value of an unexpired premium relating to a period after the date of cancellation or surrender.
+- (a) for the payment of money on the happening of a contingency not dependent on the continuance of human life; and
+- (b) that does not, and never will, have a value on its cancellation or surrender that is greater than the value of—
+  - (i) an unexpired premium relating to a period after the date of cancellation or surrender; or
+  - (ii) the sum of the premiums paid to the insurer.
+
+(3) Subclause (2)(b)(ii) is revoked on the close of 30 June 2016.
+
+2016-07-01
+
+[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](#DLM3598400)
+
+Regulation 5(2)(b)(ii) and regulation 7B are revoked on the close of 30 June 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): substituted, on 1 July 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+- Regulation 5(3): added, on 1 July 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
 
 <a id="DLM3598428"></a>
 
@@ -163,6 +194,57 @@ These regulations come into force on 1 April 2011.
 - (b) the credit union has an obligation to repay the value of the share in full in accordance with [section 107(4)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982; and
 - (c) the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
 - (d) no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time.
+
+<a id="DLM3910707"></a>
+
+#### 7A Public Trust term deposit is category 2 product
+
+For the purposes of paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, a fixed term deposit product offered by Public Trust is a category 2 product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 July 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
+
+<a id="DLM3910708"></a>
+
+#### 7B Bank notice product is category 2 product
+
+(1) For the purposes of paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, a bank notice product is a category 2 product.
+
+(2) In subclause (1), **bank notice product** means a debt security issued by a registered bank in New Zealand or a specified unit (as defined in [regulation 4](#DLM3598411)) under which—
+
+- (a) the security holder has the right to demand, at any time, repayment in full of the principal sum or withdrawal in full of the unit price or value of the units; and
+- (b) the issuer has an obligation to pay the amount demanded not later than any period (specified in the terms of issue) after the demand being made; and
+- (c) the rate of interest payable or any other benefit provided does not alter as a result of the demand being made; and
+- (d) no fee or other amount is payable as a result of the amount demanded not having been held by the issuer for a particular period of time.
+
+(3) Paragraphs (a) to (d) of subclause (2) may, in the case of a specified unit, be subject to the rights and requirements set out in paragraph (a)(i) to (viii) of the definition of PIE call fund unit in [regulation 4(2)](#DLM3598411) to the extent that they are described in the investment statement for the specified units.
+
+(4) This regulation is revoked on the close of 30 June 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 1 July 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
+
+<a id="DLM3910710"></a>
+
+#### 7C Certain building society fixed term redeemable shares are category 2 products
+
+For the purposes of paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, a share issued by a building society that is a registered bank is a category 2 product if—
+
+- (a) it is redeemable in cash at the end of a fixed term or on the liquidation of the building society; and
+- (b) it bears a rate of dividend set on the issue of the share; and
+- (c) on liquidation of the building society, the former holder ranks ahead of all other classes of shareholders for the consideration payable on redemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted, on 1 July 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
 
 ### Voluntary authorisation
 
@@ -220,30 +302,73 @@ Cases specified for the purposes of [section 55(1)(d)](https://github.com/joshmc
 
 (2) For the purposes of subclause (1), **relevant service** (which is defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) is limited to a service provided in connection with a financial product made available through an employee's workplace.
 
+<a id="DLM3910725"></a>
+
+#### 12 Exemption for retirement village operators
+
+(1) An operator of a retirement village is exempt from the application of the Act in respect of a service if—
+
+- (a) the retirement village is registered under the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364); and
+- (b) the service is provided in the ordinary course of business of an operator of a retirement village; and
+- (c) the service relates to acquiring or disposing of an occupation right agreement for that retirement village.
+
+(2) In this regulation, **occupation right agreement**, **operator**, and **retirement village** have the meanings set out in the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: added, on 1 July 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM3598451"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2011, provide for ancillary matters under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (the **Act**) that will assist in the full implementation of the financial advisers regime.
-
-*[Regulations 4 to 6](#DLM3598411)* define cash or term portfolio investment entity, investment-linked contract of insurance, and land investment product. An investment-linked contract of insurance and a land investment product are category 1 products (*see* paragraphs (b) and (d) of the definition of category 1 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act), and a unit in a cash or term portfolio investment entity is a category 2 product (*see* paragraph (g) of the definition of category 2 product in section 5 of the Act).
-
-*[Regulation 7](#DLM3598437)* specifies an FSCU share to be a category 2 product (*see* paragraph (k) of the definition of category 2 product in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act). *Regulation 7(2)* defines an FSCU share as being a share referred to in [section 107](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60804) of the Friendly Societies and Credit Unions Act 1982 (the **FSCU Act**), issued by a credit union, and meeting the requirements set out in *regulation 7(2)(a) to (d)*. FSCU shares do not fall within the definitions of call building society share or call credit union share in section 5 of the Act, because section 107(4) of the FSCU Act imposes a longer period for repayment of the value of the shares (60 days) than the definition in the Act (1 day).
-
-*[Regulation 8](#DLM3598440)* enables financial advisers providing services relating to category 2 products to seek, and be granted, authorisation under [sections 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act in relation to those services.
-
-*[Regulation 9](#DLM3598442)* enables brokers to pay client money into overseas banks, by prescribing overseas banks as prescribed entities for the purposes of [section 77P(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act. Overseas bank and overseas person are defined in *regulation 9(2)*.
-
-*[Regulation 10](#DLM3598448)* provides exemptions from the application of the Act for the board and trustees of the National Provident Fund (**NPF**) and Annuitas Management Limited (**AML**). The exemption for NPF is unconditional, but the exemption for AML is limited to financial adviser services it provides to, or on behalf of, the board of trustees of NPF, the Government Superannuation Fund Authority, or any other Crown organisation.
-
-*[Regulation 11](#DLM3598449)* mirrors the exemption for an employer providing a relevant service to its employees (*see* [section 14(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) by providing an exemption for a body corporate in respect of a relevant service provided to an employee of a related body corporate or a limited partnership (provided that the body corporate and the general partner are related bodies corporate). *Regulation 11(2)* limits the definition of relevant service (which is defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) for the purposes of this exemption.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 24 March 2011.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (SR 2011/212)
