@@ -9,11 +9,23 @@ assent: "2001-09-26"
 
 # Legal Services Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/70-legal-services-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/70-legal-services-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/70/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/70-legal-services-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/70-legal-services-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/70-legal-services-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/70/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 **Assent:** 26 September 2001
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Legal Services Amendment Act 2001: repealed, on 1 July 2011, pursuant to [section 145](../2011/4-legal-services-act-2011.md#DLM3143017) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -62,8 +74,18 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) Section [117(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the principal Act is consequentially amended by inserting, after the word “but,”, the words “subject to section 117A,”.
 
-**Legislative history**
+**Notes**
 
-20 September 2001 Divided from Statutes Amendment Bill (Bill 97-2), third reading
+### 1 General
 
-26 September 2001 Royal assent
+This is an eprint of the Legal Services Amendment Act 2001. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 145](../2011/4-legal-services-act-2011.md#DLM3143017)
