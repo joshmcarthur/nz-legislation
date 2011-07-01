@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2011
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -3437,15 +3437,13 @@ Where any person cannot be served with notice of an application made under any p
 
 (2) *\[Repealed\]*
 
-(3) A person is not entitled to assistance under the Police detention legal assistance scheme administered under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) merely because—
-
-- (a) a suspect request or a databank request has been made to that person; and
-- (b) the person has been informed that he or she may consult with a lawyer.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 67: substituted, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Section 67(2): repealed, on 15 April 2004, by [section 41](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222165) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 67(3): repealed, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 
 </details>
 
@@ -4071,7 +4069,7 @@ For the purposes of Part 3 of the principal Act, a conviction entered by any cou
 
 ### 1 General
 
-This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -4113,6 +4111,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
+
+Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 55](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117)
 
