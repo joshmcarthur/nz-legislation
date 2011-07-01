@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 3 June 2005
 
@@ -472,9 +472,9 @@ This subpart expires with the close of 30 June 2012.
 (1) On receiving money under [section 17](#DLM351436), the Secretary must, as soon as practicable,—
 
 - (a) first, pay out of that money any sum necessary to satisfy fully any relevant charge—
-  - (i) in favour of the Legal Services Agency; and
+  - (i) in favour of the Secretary for Justice; and
   - (ii) on proceeds of proceedings relating to the specified claim, and to which a grant of legal aid relates; and
-  - (iii) arising by operation of [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000; and
+  - (iii) arising by operation of [section 36](../2011/4-legal-services-act-2011.md#DLM3142855) of the Legal Services Act 2011; and
 - (b) second, pay out of that money any sum necessary to satisfy fully any amounts of reparation owed by the accused or the offender; and
 - (c) third, pay out of that money any sum necessary to satisfy fully any amounts owed by the accused or the offender under any relevant order made under [section 46](#DLM351477) following an earlier receipt of money under [section 17](#DLM351436); and
 - (d) fourth, pay any surplus remaining into the account.
@@ -500,6 +500,13 @@ This subpart expires with the close of 30 June 2012.
 - (a) whether the total amount of reparation to be paid is to be paid in 1 lump sum or in instalments:
 - (b) if the amount is to be paid in 1 lump sum, whether it is to be paid immediately or at some specified future date:
 - (c) if the amount is to be paid in instalments, the frequency and amounts of the instalments.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(a)(i): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)(a)(iii): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM351445"></a>
 
@@ -1399,7 +1406,7 @@ Despite [section 16](#DLM351432) of the principal Act (as in force immediately b
 
 ### 1 General
 
-This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prisoners’ and Victims’ Claims Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1439,6 +1446,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
