@@ -10,9 +10,9 @@ gazetted: "1997-12-04"
 
 # Administration (Fee) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/330/en/2001-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/330/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 October 2001
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,11 +44,11 @@ Pursuant to [section 18(4)](../../../act/public/1969/52-administration-act-1969.
 
 #### 2 Fee payable for certificate of administration
 
-The fee payable to a Registrar of the High Court for the issue of a certificate of administration under [section 18](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969 is $15.
+The fee payable to a Registrar of the High Court for the issue of a certificate of administration under [section 18](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969 is $18.10.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2: amended, on 15 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/104-administration-fee-amendment-regulations-2001.md) of the Administration (Fee) Amendment Regulations 2001 (SR 2001/104).
+- Regulation 2: amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/155-administration-fee-amendment-regulations-2011.md) of the Administration (Fee) Amendment Regulations 2011 (SR 2011/155).
 
 </details>
 
@@ -74,7 +74,7 @@ Date of notification in *Gazette*: 4 December 1997.
 
 ### 1 General
 
-This is a reprint of the Administration (Fee) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 15 October 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Administration (Fee) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -115,4 +115,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Administration (Fee) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/104-administration-fee-amendment-regulations-2001.md) (SR 2001/104)
+[Administration (Fee) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/155-administration-fee-amendment-regulations-2011.md) (SR 2011/155)
