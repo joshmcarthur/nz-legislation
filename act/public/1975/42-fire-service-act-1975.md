@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 19 September 1975
 
@@ -1286,7 +1286,7 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
 
 #### 21 Functions of Commission in relation to the promotion of fire safety
 
-(1) The Commission shall seek to achieve co-ordination between territorial authorities, government departments, the architectural profession, the engineering profession, the building industry, the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the Standards Association of New Zealand, the Building Research Association of New Zealand, the Environmental Risk Management Authority, and other bodies and organisations in matters relating to the promotion of fire safety, whether by making contributions to their expenses or otherwise.
+(1) The Commission shall seek to achieve co-ordination between territorial authorities, government departments, the architectural profession, the engineering profession, the building industry, the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the Standards Association of New Zealand, the Building Research Association of New Zealand, the Environmental Protection Authority, and other bodies and organisations in matters relating to the promotion of fire safety, whether by making contributions to their expenses or otherwise.
 
 (2) The functions of the Commission in relation to the promotion of fire safety shall include—
 
@@ -1306,11 +1306,11 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
   - (i) safeguards against fire:
   - (ii) fire resisting construction and means of escape in the event of fire:
   - (iii) the protection of persons and property from the danger of fire or other emergency:
-  - (iv) the installation and maintenance of hand-operated fire fighting equipment, riser mains for fire service use, fire detection systems, automatic sprinkler and other fixed fire extinguishing systems, and manual fire alarm systems:
+  - (iv) the installation and maintenance of hand-operated firefighting equipment, riser mains for fire service use, fire detection systems, automatic sprinkler and other fixed fire extinguishing systems, and manual fire alarm systems:
 - (b) the fire safety provisions for any proposed building or for additions or alterations to any existing building:
 - (c) the packing, marking, handling, carriage, storage, and use of hazardous materials.
 
-(4A) The Commission, before making any recommendation under subsection (4) that relates to a hazardous substance, shall consult with the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) about the contents of such recommendation.
+(4A) Before making any recommendation under subsection (4) that relates to hazardous substances, the Commission must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011.
 
 (5) Where a code of practice or standard is submitted pursuant to subsection (4) for the Minister's approval, the Minister may approve that code of practice or standard.
 
@@ -1318,14 +1318,13 @@ provided that, in the case of a person to whom paragraph (b) applies, he may app
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 21(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
-- Section 21(1): amended, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 21(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(3): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 21(3): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(4): amended, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A): inserted, as section 21(5), on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A) subsection number: substituted, on 17 May 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21(4A): substituted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 21(5): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(6): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(6): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -3945,7 +3944,7 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3985,6 +3984,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Fire Service Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/65-fire-service-amendment-act-2010.md) (2010 No 65)
 
