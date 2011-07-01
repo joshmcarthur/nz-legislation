@@ -9,17 +9,21 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
+
+**Former title:** Securities Amendment Act 1988
 
 **Assent:** 21 December 1988
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 <details><summary>Amendment history</summary>
 
@@ -63,15 +67,7 @@ Title
 - (b) includes agree to acquire; but
 - (c) in [Part 3](#DLM141754), has the meaning set out in [section 37(1)](#DLM141755)
 
-**advertisement** means an advice advertisement, a broker advertisement, or a product advertisement
-
-**advice advertisement** means a form of communication that—
-
-- (a) contains or refers to investment advice or is reasonably likely to induce persons to seek investment advice; and
-- (b) is authorised or instigated by, or on behalf of, an investment adviser or prepared with the co-operation of, or by arrangement with, an investment adviser; and
-- (c) is to be, or has been, distributed to a person
-
-**associated persons or persons associated with each other** has the meaning set out in subsection (2)
+**associated persons** or **persons associated with each other** has the meaning set out in subsection (2)
 
 **authorised advertisement** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
@@ -80,12 +76,6 @@ Title
 **authorised futures exchange** has the meaning set out in [section 37(1)](#DLM141755)
 
 **authorised futures market** has the meaning set out in [section 37(1)](#DLM141755)
-
-**broker advertisement** means a form of communication that—
-
-- (a) refers to an investment broker or is reasonably likely to induce persons to seek an investment broker service; and
-- (b) is authorised or instigated by, or on behalf of, an investment broker or prepared with the co-operation of, or by arrangement with, an investment broker; and
-- (c) is to be, or has been, distributed to a person
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
@@ -131,9 +121,9 @@ Title
 
 **co-operative company** means a company that is registered as a co-operative company under the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809)
 
-**Court** means, in relation to any matter, the Court before which the matter is to be determined
+**court** means, in relation to any matter, the court before which the matter is to be determined
 
-**deal**, in [Part 3](#DLM141754), in relation to a futures contract, has the meaning set out in [section 37(5)](#DLM141755) and (6)
+**deal**, in [Part 3](#DLM141754), in relation to a futures contract, has the meaning set out in [section 37(5) and (6)](#DLM141755)
 
 **dealings in securities**, in [subpart 2](#DLM1171393) of Part 1,—
 
@@ -204,52 +194,6 @@ Title
 
 **insider conduct prohibition** means any of [sections 8C to 8E](#DLM140407)
 
-**investment advice** and **advice**—
-
-- (a) mean a recommendation, opinion, or guidance given to a member of the public in relation to acquiring or disposing of (or not acquiring or disposing of) securities; and
-- (b) include any such recommendation, opinion, or guidance that is communicated by letter, newspaper, periodical, broadcasting, sound recording, television, cinematographic film, video, or any form of electronic or other means of communication; but—
-- (c) do not include—
-  - (i) any such recommendation, opinion, or guidance given by a person whose principal occupation is that of a journalist and that is given in that person's capacity as a journalist; or
-  - (ii) any such guidance about the procedure for taking any of the steps referred to in paragraph (a); or
-  - (iii) any of the following:
-    - (A) a prospectus; or
-    - (B) an investment statement; or
-    - (C) an authorised advertisement; or
-    - (D) a bank disclosure statement; or
-    - (E) a document or documents issued in lieu of a prospectus or investment statement in accordance with an exemption under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-
-**investment adviser** and **adviser**—
-
-- (a) mean a person (whether or not the person is also an investment broker) who, in the course of the person's business or employment, gives investment advice; and
-- (b) if a person is giving investment advice in the course of his or her employment, include both that person and his or her employer; but
-- (c) do not include an issuer or a promoter or a trustee (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)) or a statutory supervisor (within the meaning of the Securities Act 1978), of the particular securities to which the advice relates; but do include an employee or agent of, or person otherwise associated with, that issuer, promoter, trustee, or statutory supervisor if the employee, agent, or person associated falls within paragraph (a); and
-- (d) do not include a person who only transmits investment advice relating to particular securities given by the issuer or a promoter or a trustee (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)) or a statutory supervisor (within the meaning of the Securities Act 1978) of those securities; and
-- (e) do not include—
-  - (i) the offeror or target company in a takeover offer made under the takeovers code:
-  - (ii) an independent adviser in the exercise of that person's functions under the takeovers code
-
-**investment advisers' disclosure obligations** means any of [sections 41A to 41F](#DLM141809) and [sections 41J to 41N](#DLM141818) and any regulations with which those sections require compliance, and **investment advisers' obligations** means those sections and regulations and [sections 41O](#DLM141823) and [41S](#DLM141827)
-
-**investment broker and broker**—
-
-- (a) mean a person (whether or not the person is also an investment adviser) who, in the course of the person's business or employment, receives investment money or investment property; and
-- (b) if a person is receiving such investment money or investment property in the course of his or her employment, include both that person and his or her employer; but
-- (c) do not include, in relation to a security to which the investment money or investment property relates,—
-  - (i) an issuer or a trustee (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)); or
-  - (ii) a nominated person of a trustee (within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)); or
-  - (iii) a nominee of a nominated person of a trustee (within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)); or
-  - (iv) a statutory supervisor (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)); or
-  - (v) a security registrar appointed by the issuer; and
-- (d) do not include a person who only transmits investment money or investment property to a person to whom paragraph (c) applies without being able to apply the money or property for any other purpose
-
-**investment brokers' disclosure obligations** means any of [sections 41G to 41N](#DLM141815) and any regulations with which those sections require compliance, and **investment brokers' obligations** means those sections and regulations and [sections 41O](#DLM141823) and [41S](#DLM141827)
-
-**investment brokers service** means the receipt of investment money or investment property by an investment broker
-
-**investment money and money**, in relation to an investment broker, mean any money received from, or on account of, a member of the public in relation to acquiring or disposing of securities
-
-**investment property** and **property**, in relation to an investment broker, mean security certificates or other valuable property received from, or on account of, a member of the public in relation to acquiring or disposing of securities
-
 **issuer** has the meaning set out in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
 **listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on a registered market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
@@ -287,7 +231,7 @@ Title
 
 - (a) means a form of communication that—
   - (i) contains or refers to an offer of securities (including derivatives) to the public for subscription, or is reasonably likely to induce persons to subscribe for those securities, being securities to which the communication relates and that have been, or are to be, offered to the public for subscription; and
-  - (ii) is authorised or instigated by, or on behalf of, an investment adviser or prepared with the cooperation of, or by arrangement with, an investment adviser; and
+  - (ii) is authorised or instigated by, or on behalf of, an investment adviser or prepared with the co-operation of, or by arrangement with, an investment adviser; and
   - (iii) is to be, or has been, distributed to a person; but
 - (b) does not include a prospectus or an advertisement as defined in [sections 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 respectively
 
@@ -332,11 +276,8 @@ Title
   - (ii) the power to exercise, or control the exercise of, any right to vote attached to the security:
   - (iii) the power to acquire or dispose of, or control the acquisition or disposition of, the security:
   - (iv) any power which may exist or arise at any time under any trust, agreement, arrangement, or understanding relating to the security to do anything described in subparagraphs (i) to (iii); and
-- (e) in [Part 4](#DLM141807), means a security (as defined in paragraph (a)); but excludes—
-  - (i) a security exempted from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 under any of paragraphs (b) to (h) of [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act; and
-  - (ii) a call debt security as defined in regulations made under that Act; and
-  - (iii) a bank term deposit as defined in regulations made under this Act; and
-- (f) in [Part 5](#DLM1171391) has, when applied in relation to a contravention of a provision, the same meaning as **security** has in that provision
+- (e) *\[Repealed\]*
+- (f) in [Part 5](#DLM1171391) has, when applied in relation to a contravention of a provision, the same meaning as security has in that provision
 
 **subsidiary** has the same meaning as in [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993
 
@@ -359,13 +300,13 @@ Title
 
 **transacting shareholder** has the same meaning as in [section 4](../1996/24-co-operative-companies-act-1996.md#DLM376828) of the Co-operative Companies Act 1996
 
-**trustee corporation** means Public Trust or the Maori Trustee or any corporation authorised by any Act to administer the estates of deceased persons and other trust estates
-
-**voting right**, in [subpart 1](#DLM141327) of Part 2B, has the meaning set out in [section 36S](#DLM141373)
+**trustee corporation** means Public Trust or the Māori Trustee or any corporation authorised by any Act to administer the estates of deceased persons and other trust estates
 
 **unsolicited offer** has the meaning set out in [section 48DA(1)](#DLM3703248)
 
 **unsolicited offer obligation** means any provision of any regulations made under [section 48DB](#DLM3703253) that is stated by those regulations to be an unsolicited offer obligation
+
+**voting right**, in [subpart 1](#DLM141327) of Part 2B, has the meaning set out in [section 36S](#DLM141373)
 
 **voting security**, in relation to a public issuer or other body,—
 
@@ -396,7 +337,10 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 2(1) **advertisement**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **advice advertisement**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) **authorised futures market**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) **broker advertisement**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) **business rules**: substituted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **change**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -412,9 +356,16 @@ Title
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **futures contract**: amended, on 24 November 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **futures market**: inserted, on 24 November 2009, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **investment advice** and **advice**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment adviser** and **adviser**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment advisers' disclosure obligations** and **investment advisers’ obligations**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment broker** and **broker**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment brokers’ disclosure obligations** and **investment brokers’ obligations**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment brokers' service**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1)  **investment money** and **money**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) **investment property** and **property**: repealed, on 1 July 2011, by [section 164(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) **issuer**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **listed**: amended, on 1 May 2011, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) **listed**: amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **listing rules**: substituted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **market rules**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **operate**: amended, on 24 November 2009, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -427,13 +378,11 @@ Title
 - Section 2(1) **registered market**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **securities exchange**: repealed, on 24 November 2009, by [section 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) **security** paragraph (b): amended, on 1 May 2011, by [section 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) **security** paragraph (b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **security** paragraph (e): repealed, on 1 July 2011, by [section 164(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) **trading day**: amended, on 1 May 2011, by [section 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) **trading day**: amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) **trustee corporation**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **unsolicited offer**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) **unsolicited offer obligation**: inserted, on 1 May 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(2): added, on 1 December 2002, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 2(3): added, on 1 December 2002, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2(5): added, on 1 May 2011, by [section 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -503,7 +452,7 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 - (c) has the power to exercise, or to control the exercise of, a right to vote attached to the security; or
 - (d) has the power to acquire or dispose of, or to control the acquisition or disposition of, the security.
 
-(2) It does not matter whether the power or control is express or implied, direct or indirect, legally enforceable or not, related to a particular security or not, exercisable presently or in the future, or exercisable alone or jointly with another person or persons (but a power to cast merely 1 of many votes is not, in itself, a joint power of this kind).
+(2) It does not matter whether the power or control is express or implied, direct or indirect, legally enforceable or not, related to a particular security or not, exercisable presently or in the future, or exercisable alone or jointly with another person or persons (but a power to cast merely one of many votes is not, in itself, a joint power of this kind).
 
 (3) It also does not matter whether or not the power or control is or can be made subject to restraint or restriction or is exercisable only on the fulfilment of a condition.
 
@@ -577,7 +526,6 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 
 - Section 6: substituted, on 29 February 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 6(1)(b): amended, on 1 May 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 6(1)(b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 6(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -622,7 +570,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Subpart 1 heading: inserted, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -662,7 +610,7 @@ A person must not do any of the things set out in [sections 8C to 8E](#DLM140407
 
 #### 8A Who is information insider
 
-(1) A person is an information insider of a public issuer if that person—
+(1) A person is an **information insider** of a public issuer if that person—
 
 - (a) has material information relating to the public issuer that is not generally available to the market; and
 - (b) knows or ought reasonably to know that the information is material information; and
@@ -708,7 +656,7 @@ An information insider (**A**) of a public issuer must not directly or indirectl
 
 - (a) trade securities of the public issuer; or
 - (b) if B is already a holder of those securities, continue to hold them; or
-- (c) advise or encourage another person (C) to trade or hold them.
+- (c) advise or encourage another person (**C**) to trade or hold them.
 
 <details><summary>Amendment history</summary>
 
@@ -739,7 +687,7 @@ A person who contravenes any of [sections 8C to 8E](#DLM140407) commits an offen
 
 - (a) that the information is material information; and
 - (b) that the information is not generally available to the market; and
-- (c) in the case of a contravention of [section 8D](#DLM140408), of any of the matters set out in [section 8D(a)](#DLM140408) to (c).
+- (c) in the case of a contravention of [section 8D](#DLM140408), of any of the matters set out in [section 8D(a) to (c)](#DLM140408).
 
 <details><summary>Amendment history</summary>
 
@@ -1104,7 +1052,7 @@ This subpart applies, with the following modifications and exceptions, to inside
 - (d) the term **security** must be read as futures contract:
 - (e) the term **trade the securities of the public issuer** must be read as trade the futures contract:
 - (f) the term **trade or hold securities of the public issuer** must be read as trade or hold the futures contract:
-- (g) [section 8A(2)](#DLM140405) must be read as **A public issuer of a security underlying a futures contract may be an information insider in relation to that futures contract**:
+- (g) [section 8A(2)](#DLM140405) must be read as “A public issuer of a security underlying a futures contract may be an information insider in relation to that futures contract”:
 - (h) all other necessary modifications.
 
 <details><summary>Amendment history</summary>
@@ -1120,7 +1068,7 @@ This subpart applies, with the following modifications and exceptions, to inside
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2: inserted, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Subpart 2 heading: inserted, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -1208,13 +1156,13 @@ This subpart applies, with the following modifications and exceptions, to inside
 
 #### 17 Exception for disclosure by investment advisers or brokers
 
-[Section 13](#DLM140438) does not apply to conduct in relation to a disclosure under [Part 4](#DLM141807) or to conduct in relation to an advice advertisement, a broker advertisement, or a product advertisement to the extent that that conduct is regulated by Part 4.
-
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 17: repealed, on 1 July 2011, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 ### Territorial scope
 
@@ -1277,7 +1225,7 @@ This subpart applies, with the following modifications and exceptions, to inside
 
 <a id="DLM140459"></a>
 
-#### 18D Powers of Court for proceedings exercising public issuer's right of action
+#### 18D Powers of court for proceedings exercising public issuer's right of action
 
 <details><summary>Amendment history</summary>
 
@@ -1341,6 +1289,12 @@ A court hearing a proceeding brought against a person under the [Fair Trading Ac
 
 ### Purpose of this subpart
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+</details>
+
 <a id="DLM140475"></a>
 
 #### 19A Purpose of this subpart
@@ -1372,6 +1326,12 @@ A court hearing a proceeding brought against a person under the [Fair Trading Ac
 </details>
 
 ### Continuous disclosure obligation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2002, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+</details>
 
 <a id="DLM140478"></a>
 
@@ -1564,7 +1524,7 @@ For the purposes of this Act, **continuous disclosure provisions** means provisi
 
 <a id="DLM140910"></a>
 
-#### 19O General provisions as to Court's orders
+#### 19O General provisions as to court's orders
 
 <details><summary>Amendment history</summary>
 
@@ -1576,7 +1536,7 @@ For the purposes of this Act, **continuous disclosure provisions** means provisi
 
 <a id="DLM140912"></a>
 
-#### 19P Persons entitled to appear before Court
+#### 19P Persons entitled to appear before court
 
 <details><summary>Amendment history</summary>
 
@@ -1824,7 +1784,7 @@ The directors' and officers' disclosure obligations are subject to any exemption
 
 (2) The interests register must be open for inspection between the hours of 9 am and 5 pm on each working day during the inspection period.
 
-(3) In subsection (2), inspection period means the period commencing on the third working day after the day on which notice of intention to inspect is served on the public issuer by the person concerned and ending with the eighth working day after the day of service.
+(3) In subsection (2), **inspection period** means the period commencing on the third working day after the day on which notice of intention to inspect is served on the public issuer by the person concerned and ending with the eighth working day after the day of service.
 
 (4) A person may require a copy of, or extract from, an interests register to be sent to that person—
 
@@ -2158,7 +2118,7 @@ A person (**A**) need not comply with any of [sections 22 to 25](#DLM140965) in 
 
 #### 32A Exemption for persons under control or acting jointly with trustee corporations and nominee companies
 
-(1) A person (A) need not comply with any of [sections 22 to 25](#DLM140965) in relation to 1 or more substantial holdings in 1 or more public issuers if A has that substantial holding merely because A has, under [section 5B](#DLM139987), the relevant interests in securities that a trustee corporation or a nominee company that is exempt in relation to that substantial holding under [section 31](#DLM140991) has.
+(1) A person (**A**) need not comply with any of [sections 22 to 25](#DLM140965) in relation to 1 or more substantial holdings in 1 or more public issuers if A has that substantial holding merely because A has, under [section 5B](#DLM139987), the relevant interests in securities that a trustee corporation or a nominee company that is exempt in relation to that substantial holding under [section 31](#DLM140991) has.
 
 (2) Subsection (1) does not apply if A is currently designated by the FMA, by notice in the *Gazette* under [section 48C](#DLM142015), as a person that is not exempt under this section.
 
@@ -2242,7 +2202,7 @@ If a person is required to comply with [sections 22](#DLM140965), [23](#DLM14096
 
 <details><summary>Amendment history</summary>
 
-- Second section 35A: substituted, on 29 February 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 35A: substituted, on 29 February 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -2385,9 +2345,7 @@ A registered exchange must—
 
 - Section 35G: inserted, on 29 February 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 35G(a): amended, on 1 May 2011, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 35G(a): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 35G(b): amended, on 1 May 2011, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 35G(b): amended, on 24 November 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -2692,7 +2650,7 @@ No public issuer is liable for any false or misleading information published und
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1A: inserted, on 1 May 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Subpart 1A heading: inserted, on 1 May 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -2817,7 +2775,7 @@ A market rule, or part of a market rule, for a registered market has no effect, 
 
 (1) A registered exchange must provide any proposed change to its market rules for a registered market to the FMA before making that change.
 
-(2) A **change**, in relation to the market rules for a registered market for the purposes of this [subpart](#DLM3704235), includes a new market rule and an amendment to, and a revocation or cancellation of, an existing market rule.
+(2) A **change**, in relation to the market rules for a registered market for the purposes of this subpart, includes a new market rule and an amendment to, and a revocation or cancellation of, an existing market rule.
 
 1988 No 234 [s 36J](#DLM141352)
 
@@ -2897,7 +2855,7 @@ A market rule, or part of a market rule, for a registered market has no effect, 
 
 (2) The FMA may make a request under subsection (1) only—
 
-- (a) after carrying out a review under [section 36YB(1)](#DLM3702059) or (2); or
+- (a) after carrying out a review under [section 36YB(1) or (2)](#DLM3702059); or
 - (b) if it believes on reasonable grounds that it is urgent to do so at any other time.
 
 (3) The registered exchange must, as soon as practicable but, in any case, before the expiry of 60 working days after receiving the written notice (or any further time allowed by the FMA), do either or both of the following things:
@@ -2998,7 +2956,7 @@ To avoid doubt, market rules are not regulations for the purposes of the [Regula
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 May 2011, by section 17 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Subpart 1B heading: inserted, on 1 May 2011, by section 17 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3019,7 +2977,7 @@ To avoid doubt, market rules are not regulations for the purposes of the [Regula
 
 **control**, in relation to a voting right, means having, directly or indirectly, effective control of the voting right
 
-**voting right** means a currently exercisable right to cast a vote at meetings of members or shareholders of a body corporate, not being a right to vote that is exercisable only in 1 or more of the following circumstances
+**voting right** means a currently exercisable right to cast a vote at meetings of members or shareholders of a body corporate, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
 
 - (a) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
 - (b) on a proposal that affects rights attached to the security that confers the voting right:
@@ -3089,7 +3047,7 @@ To avoid doubt, market rules are not regulations for the purposes of the [Regula
 
 (3) The Minister may not make a recommendation for the purposes of subsection (2) unless,—
 
-- (a) if the body corporate is not the applicant or 1 of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
+- (a) if the body corporate is not the applicant or one of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
 - (b) he or she is satisfied that it is in the public interest to make the recommendation.
 
 (4) An approval granted under subsection (2)—
@@ -3145,74 +3103,6 @@ To avoid doubt, market rules are not regulations for the purposes of the [Regula
 
 *\[Repealed\]*
 
-<a id="DLM141390"></a>
-
-#### 36Y Revocation or amendment of authorisation
-
-<details><summary>Amendment history</summary>
-
-- Section 36Y: repealed, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM141392"></a>
-
-#### 36Z Offence for breach of terms or conditions of authorisation
-
-<details><summary>Amendment history</summary>
-
-- Section 36Z: repealed, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
-
-</details>
-
-*\[Repealed\]*
-
-### Enforcement of prohibition of certain statements relating to exchanges
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-</details>
-
-<a id="DLM141395"></a>
-
-#### 36ZA Commission may make orders prohibiting statements relating to exchanges or requiring corrective statements
-
-<details><summary>Amendment history</summary>
-
-- Section 36ZA: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM141397"></a>
-
-#### 36ZB Notice, submissions, and opportunity to be heard and represented on Commission's orders
-
-<details><summary>Amendment history</summary>
-
-- Section 36ZB: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM141399"></a>
-
-#### 36ZC Offence for contravening prohibition order
-
-<details><summary>Amendment history</summary>
-
-- Section 36ZC: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-</details>
-
-*\[Repealed\]*
-
 <a id="DLM141701"></a>
 
 ### Subpart 2 Obligations and oversight in respect of registered markets
@@ -3220,7 +3110,7 @@ To avoid doubt, market rules are not regulations for the purposes of the [Regula
 <details><summary>Amendment history</summary>
 
 - Subpart 2: inserted, on 1 December 2002, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Heading: substituted, on 1 May 2011, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Subpart 2 heading: substituted, on 1 May 2011, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3248,7 +3138,7 @@ A registered exchange must,—
 
 <details><summary>Amendment history</summary>
 
-- Section 36Y: inserted, on 1 May 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36Y: substituted, on 1 May 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3389,6 +3279,62 @@ A registered exchange must,—
 
 </details>
 
+<a id="DLM141392"></a>
+
+#### 36Z Offence for breach of terms or conditions of authorisation
+
+<details><summary>Amendment history</summary>
+
+- Section 36Z: repealed, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+</details>
+
+*\[Repealed\]*
+
+### Enforcement of prohibition of certain statements relating to exchanges
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+</details>
+
+<a id="DLM141395"></a>
+
+#### 36ZA Commission may make orders prohibiting statements relating to exchanges or requiring corrective statements
+
+<details><summary>Amendment history</summary>
+
+- Section 36ZA: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM141397"></a>
+
+#### 36ZB Notice, submissions, and opportunity to be heard and represented on Commission's orders
+
+<details><summary>Amendment history</summary>
+
+- Section 36ZB: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM141399"></a>
+
+#### 36ZC Offence for contravening prohibition order
+
+<details><summary>Amendment history</summary>
+
+- Section 36ZC: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+</details>
+
+*\[Repealed\]*
+
 ### Notification of disciplinary actions and suspected contraventions
 
 <details><summary>Amendment history</summary>
@@ -3425,7 +3371,7 @@ A registered exchange must,—
 
 #### 36ZE When notification required
 
-The registered exchange must give the notice under section [section 36ZD](#DLM141703) immediately after taking the disciplinary action or knowing or suspecting the person has committed, is committing, or is likely to commit the significant contravention.
+The registered exchange must give the notice under [section 36ZD](#DLM141703) immediately after taking the disciplinary action or knowing or suspecting the person has committed, is committing, or is likely to commit the significant contravention.
 
 <details><summary>Amendment history</summary>
 
@@ -3473,7 +3419,7 @@ The registered exchange must give the notice under section [section 36ZD](#DLM14
 
 <details><summary>Amendment history</summary>
 
-- Section36ZFA: inserted, on 1 May 2011, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZFA: inserted, on 1 May 2011, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3497,7 +3443,6 @@ If a registered exchange makes material information available to participants, o
 - Section 36ZG heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 36ZG: amended, on 1 May 2011, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 36ZG: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 36ZG: amended, on 24 November 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
 
@@ -3610,7 +3555,7 @@ The registered exchange must give the information under [section 36ZG](#DLM14171
 
 - (a) the determination exempts from, waives, or determines the meaning of a continuous disclosure provision of its listing rules for any of its registered markets (or varies or revokes a determination of that kind); and
 - (b) that continuous disclosure provision relates to material information that is not generally available to the market; and
-- (c) No regulations under [section 48E](#DLM142017) declare that [section 19C](#DLM140480) applies to that exchange.
+- (c) no regulations under [section 48E](#DLM142017) declare that [section 19C](#DLM140480) applies to that exchange.
 
 (2) The registered exchange must—
 
@@ -3699,7 +3644,7 @@ If the registered exchange thinks it necessary or desirable in the public intere
 (2) A direction may be given under [section 36ZO](#DLM141730) in accordance with [sections 36ZR to 36ZT](#DLM141737) if the FMA—
 
 - (a) has regard to the purpose of [subpart 1](#DLM140472) of Part 2, the criteria stated in [section 19A](#DLM140475), and any other matters it considers relevant; and
-- (b) is satisfied that 1 of the following grounds applies:
+- (b) is satisfied that one of the following grounds applies:
   - (i) a public issuer has contravened a continuous disclosure obligation or a term or condition of a continuous disclosure exemption; or
   - (ii) a determination by a registered exchange to which [section 36ZM](#DLM141725) applies does not achieve the purpose of [subpart 1](#DLM140472) of Part 2; or
   - (iii) the registered exchange's administration of the continuous disclosure provisions of its listing rules does not achieve the purpose of [subpart 1](#DLM140472) of Part 2 (and [section 19C](#DLM140480) does not apply to the exchange); or
@@ -3790,7 +3735,7 @@ If the FMA thinks it necessary or desirable in the public interest for a continu
 If a direction is given under [section 36ZO](#DLM141730), the FMA—
 
 - (a) must, as soon as reasonably practicable, give written notice to the registered exchange, and in the case of a direction to suspend the trading of securities or a class of securities, the public issuer or issuers concerned, of—
-  - (i) its opinion that the requirements of [section 36ZP](#DLM141732) or [section36ZQ](#DLM141735) are satisfied; and
+  - (i) its opinion that the requirements of [section 36ZP](#DLM141732) or [section 36ZQ](#DLM141735) are satisfied; and
   - (ii) the terms of the direction; and
   - (iii) the reasons for its opinion; and
 - (b) must, after the direction is given, give each of those persons or the person's representative an opportunity to make written submissions and to be heard on the matter; and
@@ -3812,7 +3757,7 @@ If a direction is given under [section 36ZO](#DLM141730), the FMA—
 
 (1) A direction under [section 36ZO](#DLM141730) has effect for the period specified in it (which may be up to 21 days) and, during that period, the registered exchange must comply with the direction and must not allow any trading to take place contrary to it.
 
-(2) If the registered exchange fails to comply with the direction or the FMA considers that the direction should have effect for a period longer than 21 days, it may apply to the Court for, and the Court may make, an order that the registered exchange comply with the direction for the period that the Court thinks fit.
+(2) If the registered exchange fails to comply with the direction or the FMA considers that the direction should have effect for a period longer than 21 days, it may apply to the court for, and the court may make, an order that the registered exchange comply with the direction for the period that the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -3856,7 +3801,7 @@ If a direction is given under [section 36ZO](#DLM141730), the FMA—
 <details><summary>Amendment history</summary>
 
 - Section 36ZW: inserted, on 1 December 2002, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 36ZW: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36ZW(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -3894,7 +3839,7 @@ If a direction is given under [section 36ZO](#DLM141730), the FMA—
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3: added, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Subpart 3: inserted, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3925,7 +3870,7 @@ If a direction is given under [section 36ZO](#DLM141730), the FMA—
 
 <details><summary>Amendment history</summary>
 
-- Section36ZY: added, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZY: inserted, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3942,7 +3887,7 @@ If a direction is given under [section 36ZO](#DLM141730), the FMA—
 
 <details><summary>Amendment history</summary>
 
-- Section36ZYA: added, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZYA: inserted, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -3956,7 +3901,7 @@ Every person who acts in contravention of a term or condition of an authorisatio
 
 <details><summary>Amendment history</summary>
 
-- Section36ZYB: added, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZYB: inserted, on 1 May 2011, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
 
@@ -4036,13 +3981,13 @@ and **disposes** and **disposition** have corresponding meanings
 - (c) a forward exchange rate contract to which a registered bank is a party:
 - (d) a forward interest rate contract to which a registered bank is a party.
 
-(3) An agreement or option of the kind described in paragraphs (a), (b), (c), (d), (e) or (f) of the definition of the term futures contract in subsection (1) is a futures contract whether or not it—
+(3) An agreement or option of the kind described in paragraphs (a), (b), (c), (d), (e), or (f) of the definition of the term futures contract in subsection (1) is a futures contract whether or not it—
 
 - (a) has any other effect; or
 - (b) contains any other provisions; or
 - (c) is capable of being varied or discharged before the time fixed for performance.
 
-(4) For the purposes of the definition of the term **futures contract** in subsection (1), **party**, in relation to an agreement, includes—
+(4) For the purposes of the definition of the term futures contract in subsection (1), **party**, in relation to an agreement, includes—
 
 - (a) an assignee:
 - (b) a nominee:
@@ -4099,7 +4044,10 @@ and **disposes** and **disposition** have corresponding meanings
 - Section 37(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 37(1) **registered bank**: amended, on 3 June 1998, by [section 2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(2): amended, on 24 November 2009, by [section 19(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 37(2): amended, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(a): amended, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(b): amended, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(c): amended, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(d): amended, on 3 June 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(5)(e): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(7): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(7)(a): amended, on 24 November 2009, by [section 19(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -4111,8 +4059,8 @@ and **disposes** and **disposition** have corresponding meanings
 - Section 37(8AB): inserted, on 1 May 2011, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37(8A): inserted, on 1 December 2002, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37(9): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 37(10): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(10): added, on 3 June 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(10): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4141,7 +4089,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
-- Section 37A: inserted, on 1 December 2002, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37A: inserted, on 1 December 2002, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37A(1)(b)(ii): amended, on 1 May 2011, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37A(2): substituted, on 1 May 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37A(2A): inserted, on 1 May 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
@@ -4162,7 +4110,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
-- Section 37B: inserted, on 1 December 2002, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37B: inserted, on 1 December 2002, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37B(2): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
@@ -4189,7 +4137,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
-- Section 37C: inserted, on 1 December 2002, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37C: inserted, on 1 December 2002, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37C(1)(c): amended, on 1 May 2011, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37C(1)(c): amended, on 1 May 2011, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37C(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -4218,7 +4166,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
-- Section 37D: inserted, on 1 December 2002, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37D: inserted, on 1 December 2002, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37D(2)(a)(ii): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4248,7 +4196,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 (1A) However, a person who receives approval under subsection (1)(b) may carry on the business of dealing in futures contracts only if that dealing is subject to the regulation and oversight of the authorised futures exchange that approved the person.
 
-(2) For the purposes of subsection (1)(a) of this section, any authorisation may be for—
+(2) For the purposes of subsection (1)(a), any authorisation may be for—
 
 - (a) specified futures contracts:
 - (b) a specified class or specified classes of futures contracts:
@@ -4283,7 +4231,7 @@ and **disposes** and **disposition** have corresponding meanings
 
 #### 39 Contravention of section 38 an offence
 
-Every person who contravenes [section 38](#DLM141794) commits an offence (*see* [section 43C](#DLM141874) for the maximum penalties of 3 years imprisonment and a $100,000 fine for an individual and a $300,000 fine for a body corporate).
+Every person who contravenes [section 38](#DLM141794) commits an offence (*see* [section 43C](#DLM141874) for the maximum penalties of 3 years' imprisonment and a $100,000 fine for an individual and a $300,000 fine for a body corporate).
 
 <details><summary>Amendment history</summary>
 
@@ -4317,7 +4265,7 @@ Every person who contravenes [section 38](#DLM141794) commits an offence (*see* 
 
 <details><summary>Amendment history</summary>
 
-- Part 4: substituted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Part 4: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4325,7 +4273,7 @@ Every person who contravenes [section 38](#DLM141794) commits an offence (*see* 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4333,19 +4281,19 @@ Every person who contravenes [section 38](#DLM141794) commits an offence (*see* 
 
 #### 41 When investment advice given to public, etc
 
-For the purpose of this Part, in determining whether investment advice is given to the public or investment money or investment property is received from the public, [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (which relates to the construction of references to offering securities to the public), except [section 3(2)(a)(iia)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), applies as if every reference in that section to an offer of securities were a reference to the giving of investment advice or receiving of investment money or investment property, as the case may be.
-
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Disclosure by investment advisers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4353,129 +4301,79 @@ For the purpose of this Part, in determining whether investment advice is given 
 
 #### 41A Investment advisers' disclosure obligation
 
-(1) An investment adviser must not give investment advice to a member of the public unless the adviser has first made disclosure to that person in accordance with—
-
-- (a) [sections 41B to 41F](#DLM141810); and
-- (b) any requirements specified by regulations made under [section 49C](#DLM142024).
-
-(2) However, the requirement in subsection (1) that disclosure must be made before investment advice is given does not apply to the extent that—
-
-- (a) disclosure subsequent to investment advice is permitted by regulations made under [section 49C](#DLM142024); and
-- (b) the disclosure is made in accordance with those regulations.
-
 <details><summary>Amendment history</summary>
 
-- Section 41A: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41A: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141810"></a>
 
 #### 41B Investment adviser must disclose experience, qualifications, professional standing, etc
 
-An investment adviser must disclose—
-
-- (a) the following information in relation to any qualifications of the adviser that are relevant to the giving of investment advice:
-  - (i) the nature of the qualifications; and
-  - (ii) when those qualifications were obtained; and
-  - (iii) a brief description of the extent to which the adviser has kept up to date the knowledge gained in obtaining those qualifications; and
-- (b) a brief description of the adviser's experience as an investment adviser; and
-- (c) whether the adviser is a member of a professional body that is relevant to the provision of investment advice; and
-- (d) whether the adviser has professional indemnity insurance, and the nature and scope of that insurance; and
-- (e) whether dispute resolution facilities are available to the adviser's clients.
-
 <details><summary>Amendment history</summary>
 
-- Section 41B: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41B: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141811"></a>
 
 #### 41C Investment adviser must disclose certain criminal convictions, etc
 
-(1) An investment adviser must disclose whether, during the period of 5 years before the investment advice is given, the investment adviser—
-
-- (a) has been convicted of an offence under this Act or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or of a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961); or
-- (b) was a principal officer of a body corporate, if a body corporate committed an offence referred to in paragraph (a), when the body corporate committed the offence; or
-- (c) has been adjudicated bankrupt; or
-- (d) has been prohibited by an Act or by a court from taking part in the management of a company or a business; or
-- (e) has been the subject of an adverse finding by a court in any proceeding that has been taken against the investment adviser in the adviser's professional capacity; or
-- (f) has been expelled from, or has been prohibited from being a member of, a professional body.
-
-(2) In the case of an investment adviser that is a body corporate or unincorporated, the investment adviser must also—
-
-- (a) make disclosure under subsection (1) for each principal officer of the investment adviser; and
-- (b) disclose whether, during the period of 5 years before the investment advice is given, the investment adviser has been placed in statutory management or receivership.
-
 <details><summary>Amendment history</summary>
 
-- Section 41C: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41C: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141812"></a>
 
 #### 41D Investment adviser must disclose fees
 
-An investment adviser must disclose the nature and level of the fee that the adviser will charge the person to whom the adviser gives investment advice.
-
 <details><summary>Amendment history</summary>
 
-- Section 41D: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41D: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141813"></a>
 
 #### 41E Investment adviser must disclose other interests and relationships
 
-(1) An investment adviser must disclose whether or not the adviser or an associated person has, or will or may have, any interest or relationship that a reasonable person would find reasonably likely to influence the adviser in giving the investment advice.
-
-(2) This includes an obligation to disclose—
-
-- (a) any relevant remuneration as defined in subsection (4); and
-- (b) whether the adviser is an associated person of, or has any other financial or other relationship with, any person connected with the investment; and
-- (c) a relationship with any other person (other than a professional body) who may reasonably be expected to influence the provision or content of the investment advice; and
-- (d) any other direct or indirect pecuniary or other interest in giving the investment advice.
-
-(3) An investment adviser must disclose the following information:
-
-- (a) the nature and extent of the interest or relationship; and
-- (b) in the case of remuneration, to the extent practicable, the amount or rate of the remuneration and the name of the person from whom the remuneration has been, or will or may be, received.
-
-(4) In this section,—
-
-**relevant remuneration** means any remuneration that the adviser or an associated person has received, or will or may receive, directly or indirectly, from a person other than the investor in connection with the giving of the investment advice or a transaction resulting from the giving of the advice
-
-**remuneration** means a commission, fee, or other benefit or advantage, whether pecuniary or not, and whether direct or indirect; but does not include a salary or wages of a fixed amount.
-
 <details><summary>Amendment history</summary>
 
-- Section 41E: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41E: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141814"></a>
 
 #### 41F Investment adviser must disclose details of securities about which advice given
 
-An investment adviser must disclose—
-
-- (a) the types of securities about which the adviser gives advice; and
-- (b) if the adviser gives advice only about securities of a particular issuer or particular issuers, a statement to this effect and the name of each of the issuers concerned.
-
 <details><summary>Amendment history</summary>
 
-- Section 41F: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41F: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Disclosure by investment brokers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4483,67 +4381,43 @@ An investment adviser must disclose—
 
 #### 41G Investment brokers' disclosure obligation
 
-An investment broker must not receive investment money or investment property from a member of the public unless the broker has first made disclosure to that person in accordance with—
-
-- (a) [sections 41H](#DLM141816) and [41I](#DLM141817); and
-- (b) any requirements specified by regulations made under [section 49C](#DLM142024).
-
 <details><summary>Amendment history</summary>
 
-- Section 41G: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41G: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141816"></a>
 
 #### 41H Investment broker must disclose certain criminal convictions, etc
 
-(1) An investment broker must disclose whether, during the period of 5 years before the investment money or investment property is received, the investment broker—
-
-- (a) has been convicted of an offence under this Act or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or of a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961); or
-- (b) was a principal officer of a body corporate, if a body corporate committed an offence referred to in paragraph (a), when the body corporate committed the offence; or
-- (c) has been adjudicated bankrupt; or
-- (d) has been prohibited by an Act or by a court from taking part in the management of a company or a business; or
-- (e) has been the subject of an adverse finding by a court in any proceeding taken against the broker in the broker's professional capacity; or
-- (f) has been expelled from, or has been prohibited from being a member of, a professional body.
-
-(2) In the case of an investment broker that is a body corporate or unincorporated, the investment adviser must also—
-
-- (a) make disclosure under subsection (1) for each principal officer of the investment broker; and
-- (b) disclose whether, during the period of 5 years before the investment money or investment property is received, the investment broker has been placed in statutory management or receivership.
-
 <details><summary>Amendment history</summary>
 
-- Section 41H: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41H: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141817"></a>
 
 #### 41I Investment broker must disclose procedures for dealing with investment money or investment property
 
-(1) An investment broker must disclose a brief description of the procedures of the broker (or, if the broker is acting in the course of his or her employment, of the employer) relating to the receipt and disbursement of the money or receipt and distribution of the property by the broker, including—
-
-- (a) how payment or delivery of money or delivery of property should be made to the broker; and
-- (b) whether or not the money or property received by the broker will be held on trust for the investor, and will be so held until it is disbursed or distributed in accordance with the investor's instructions; and
-- (c) what records will be kept by the broker in relation to the money or property, whether the investor has access to those records, and the terms of that access; and
-- (d) whether or not the receipt, holding, and disbursement of the money and the receipt, holding, and distribution of the property, by the broker will be audited by an auditor and, if so, the name of the auditor; and
-- (e) the extent, if any, to which the broker can use the money or property for the benefit of the broker or any other person; and
-- (f) any other information that must be disclosed under regulations made under this Act.
-
-(2) For the purposes of subsection (1)(d), **auditor** means a person who would, if the broker were an issuer of securities, be a qualified auditor within the meaning of [section 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
-
 <details><summary>Amendment history</summary>
 
-- Section 41I: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41I: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Method of disclosure
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4551,28 +4425,19 @@ An investment broker must not receive investment money or investment property fr
 
 #### 41J How disclosure must be made
 
-(1) Disclosure under this Part must be made in a disclosure statement.
-
-(2) The disclosure statement must—
-
-- (a) be in writing; and
-- (b) state when it was prepared; and
-- (c) in the case of an investment adviser or an investment broker, other than an employee of an investment adviser or investment broker, state the name, address, and business telephone number of the investment adviser or the investment broker concerned; and
-- (d) in the case of an investment adviser or an investment broker who is an employee of an investment adviser or an investment broker, state the name of that employee; and
-- (e) be either received by the investor, or delivered or sent to the investor, at the investor's last known address or an address (including an electronic address) specified by the investor for this purpose; and
-- (f) comply with any regulations prescribing the form or the contents of the statement.
-
 <details><summary>Amendment history</summary>
 
-- Section 41J: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41J: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Other requirements relating to disclosure
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4580,89 +4445,67 @@ An investment broker must not receive investment money or investment property fr
 
 #### 41K Disclosure must not be misleading
 
-Disclosure under this Part must not be deceptive, misleading, or confusing at the time that it is made.
-
 <details><summary>Amendment history</summary>
 
-- Section 41K: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41K: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141820"></a>
 
 #### 41L Disclosure of additional information
 
-(1) A disclosure statement may be accompanied by disclosure of additional information.
-
-(2) Additional information that accompanies a disclosure statement must not be deceptive, misleading, or confusing.
-
 <details><summary>Amendment history</summary>
 
-- Section 41L: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41L: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141821"></a>
 
 #### 41M No compliance with disclosure obligations if disclosure statement out of date
 
-(1) An investment adviser or an investment broker who has previously given a member of the public a disclosure statement does not comply with their respective disclosure obligations under this Part if the disclosure statement is out of date when—
-
-- (a) the investment adviser gives that person investment advice; or
-- (b) the investment broker receives investment money or investment property from that person.
-
-(2) The disclosure statement is out of date if—
-
-- (a) since the date of the disclosure statement there has been a material change in any matter that must be disclosed in the disclosure statement; and
-- (b) a reasonable person in the position of the person receiving advice or engaging the investment broker would consider that the change would materially affect any of the following decisions by that person:
-  - (i) in the case of disclosure by an investment adviser, a decision—
-    - (A) to proceed to be given investment advice by that adviser; or
-    - (B) to proceed with investment advice already given by the adviser; or
-    - (C) about the weight that the person gives to investment advice by that adviser:
-  - (ii) in the case of an investment broker, a decision—
-    - (A) to proceed with the receipt of investment money or investment property by that broker; or
-    - (B) to postpone or countermand the investment of investment money or investment property already received by that broker but not yet invested.
-
-(3) Subsection (1) does not apply if, before the investment advice is given or the investment money or investment property is received, as the case may be, the investment adviser or the investment broker gives the person concerned—
-
-- (a) a new disclosure statement that is up to date; or
-- (b) additional written information that, when read with the original disclosure statement, updates the disclosure statement.
-
 <details><summary>Amendment history</summary>
 
-- Section 41M: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41M: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141822"></a>
 
 #### 41N Advertisement must refer to disclosure statement
 
-Any advertisement by an investment adviser or an investment broker advertising that person's services as an investment adviser or investment broker must state that a disclosure statement is available, on request and free of charge.
-
 <details><summary>Amendment history</summary>
 
-- Section 41N: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41N: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141823"></a>
 
 #### 41O Advertisement must not be deceptive, misleading, or confusing
 
-An advertisement must not be deceptive, misleading, or confusing.
-
 <details><summary>Amendment history</summary>
 
-- Section 41O: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41O: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4670,89 +4513,67 @@ An advertisement must not be deceptive, misleading, or confusing.
 
 #### 41P Offence for failure to comply with disclosure obligation
 
-Every person who is aware or ought reasonably to be aware of information that the person must disclose under an investment advisers' or investment brokers' disclosure obligation, and who fails to disclose that information in accordance with this Part, commits an offence (*see* [section 43D](#DLM141875) for the maximum penalty of a $100,000 fine for an individual or a $300,000 fine for a body corporate).
-
 <details><summary>Amendment history</summary>
 
-- Section 41P: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41P: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141825"></a>
 
 #### 41Q Offence of deceptive, misleading, or confusing disclosure
 
-(1) An investment adviser or an investment broker who makes disclosure that contravenes [section 41K](#DLM141819) or [41L](#DLM141820) commits an offence (*see* [section 43D](#DLM141875) for the maximum penalty of a $100,000 fine for an individual or a $300,000 fine for a body corporate).
-
-(2) However, the adviser or the broker does not commit an offence under subsection (1) if the adviser or the broker proves that, at the time when the disclosure was made, the adviser or the broker believed on reasonable grounds that the disclosure was not deceptive, misleading, or confusing.
-
-(3) The defence in subsection (2) does not prevent the FMA from making a prohibition or corrective order under [section 42](#DLM141832) or a disclosure order under [section 42B](#DLM141835), or the Court from granting an injunction under [section 42K](#DLM141844), or making a corrective order under [section 42N](#DLM141847) or a disclosure order under [section 42P](#DLM141849).
-
 <details><summary>Amendment history</summary>
 
-- Section 41Q: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 41Q(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 41Q: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141826"></a>
 
 #### 41R Offence of deceptive, misleading, or confusing advertisement
 
-(1) An investment adviser or an investment broker commits an offence (*see* [section 43D](#DLM141875) for the maximum penalty of a fine of $300,000 and $10,000 per day in the case of a continuing offence) if an advertisement—
-
-- (a) contravenes [section 41O](#DLM141823); and
-- (b) has been distributed to a person; and
-- (c) was—
-  - (i) authorised or instigated by, or on behalf of, the adviser or the broker; or
-  - (ii) prepared with the co-operation of, or by arrangement with, the adviser or the broker.
-
-(2) However, the adviser or the broker does not commit an offence under subsection (1) if the adviser or the broker proves that, at the time when the advertisement was distributed, the adviser or the broker believed on reasonable grounds that the advertisement was not deceptive, misleading, or confusing.
-
-(3) The defence in subsection (2) does not prevent the FMA from making a prohibition or corrective order under [section 42](#DLM141832) or a disclosure order under [section 42B](#DLM141835), or the Court from granting an injunction under [section 42K](#DLM141844), or making a corrective order under [section 42N](#DLM141847) or a disclosure order under [section 42P](#DLM141849).
-
 <details><summary>Amendment history</summary>
 
-- Section 41R: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 41R(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 41R: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141827"></a>
 
 #### 41S Recommending, or receiving money for, acquisition of securities prohibited if offer for subscription illegal
 
-(1) An investment adviser must not recommend to a member of the public that that person acquire securities, and an investment broker must not receive investment money from a member of the public in respect of the acquisition of securities, if—
-
-- (a) when the securities were or are offered for subscription, the offer was or is illegal; and
-- (b) the illegality has not been remedied; and
-- (c) the adviser or the broker knows or ought to know that, when the securities were or are offered for subscription, the offer was or is illegal.
-
-(2) A person who contravenes subsection (1) commits an offence (*see* [section 43D](#DLM141875) for the maximum penalty of a fine of $300,000 and $10,000 per day in the case of a continuing offence).
-
 <details><summary>Amendment history</summary>
 
-- Section 41S: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41S: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141828"></a>
 
 #### 41T Defence of immateriality
 
-It is a defence to a charge of contravening any of [sections 41P to 41S](#DLM141824) if the contravention was in respect of matters that, in the opinion of the Court dealing with the charge, were immaterial.
-
 <details><summary>Amendment history</summary>
 
-- Section 41T: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41T: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Territorial scope of this Part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4760,27 +4581,19 @@ It is a defence to a charge of contravening any of [sections 41P to 41S](#DLM141
 
 #### 41U Territorial scope
 
-(1) This Part applies to investment advice offered to, or an investment brokers service performed for, or an investment adviser's or investment broker's advertisement received by, a person in New Zealand, regardless of—
-
-- (a) where any resulting investment occurs:
-- (b) where any investment money or investment property is received:
-- (c) where the adviser or broker is resident, is incorporated, or carries on business.
-
-(2) For the purposes of this Part, advice is offered, or an advertisement is made, to a person in New Zealand if the advice or the advertisement is received by a person in New Zealand, unless the adviser or broker shows that it took all reasonable steps to ensure that members of the public in New Zealand do not receive the advice or the advertisement.
-
-(3) [Sections 41O](#DLM141823) and [41S](#DLM141827) apply to investment advice offered to, or an investment brokers service performed for, or an advertisement made to, a person outside New Zealand by a person who is resident, is incorporated, or carries on business, in New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Section 41U: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41U: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Heading: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4788,27 +4601,25 @@ It is a defence to a charge of contravening any of [sections 41P to 41S](#DLM141
 
 #### 41V No contracting out
 
-The provisions of this Part have effect no matter what any agreement may say.
-
 <details><summary>Amendment history</summary>
 
-- Section 41V: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41V: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141831"></a>
 
 #### 41W No liability under Fair Trading Act 1986 if not liable under this Part
 
-(1) A court hearing a proceeding brought against a person under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) must not find that person liable for conduct that is regulated by this Part if that person would not be liable for that conduct under this Part.
-
-(2) Except as provided in subsection (1), nothing in this Part affects the liability of a person under any other law or enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 41W: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 41W: repealed, on 1 July 2011, by [section 164(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1171391"></a>
 
@@ -4816,7 +4627,7 @@ The provisions of this Part have effect no matter what any agreement may say.
 
 <details><summary>Amendment history</summary>
 
-- Part 5: added, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Part 5 heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -4826,7 +4637,7 @@ The provisions of this Part have effect no matter what any agreement may say.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Subpart 1 heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subpart 1 heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4889,13 +4700,14 @@ The FMA may make a disclosure order in accordance with this subpart if it is sat
 - (a) a continuous disclosure obligation or exemption:
 - (b) a directors' and officers' disclosure obligation or exemption:
 - (c) a substantial holding disclosure obligation or exemption:
-- (d) an investment advisers' or brokers' disclosure obligation or exemption.
+- (d) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 42B heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 42B: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42B(d): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -4926,36 +4738,25 @@ A disclosure order may order the person—
 
 #### 42D When FMA may make temporary banning orders for investment adviser or broker activities
 
-The FMA may make a temporary banning order against a person in accordance with this subpart if the FMA is satisfied that—
-
-- (a) the person has persistently contravened [section 13](#DLM140438) (general dealing misconduct prohibition), [Part 4](#DLM141807) (investment advisers and brokers), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
-- (b) the person has been prohibited in an overseas jurisdiction from carrying on activities that the FMA is satisfied are substantially similar to any of the activities referred to in [section 42E](#DLM141838).
-
 <details><summary>Amendment history</summary>
 
-- Section 42D: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 42D heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 42D: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 42D(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42D: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141838"></a>
 
 #### 42E Terms of temporary banning order for investment adviser and broker activities
 
-A temporary banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the FMA, for a period stated in the order of 14 days or less:
-
-- (a) giving investment advice to, or receiving investment money or investment property from, the public:
-- (b) acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, any incorporated or unincorporated body that is an investment adviser or an investment broker (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
-- (c) acting as an employee or agent of an investment adviser or an investment broker in a capacity that allows the person to take part in the giving of investment advice to, or receiving investment money or investment property from, the public.
-
 <details><summary>Amendment history</summary>
 
-- Section 42E: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section42E: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42E: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Unsolicited offer orders
 
@@ -5057,9 +4858,9 @@ The FMA may make an unsolicited offer order in accordance with this subpart if t
 (3) The orders are—
 
 - (a) a prohibition or corrective order for a contravention of a market manipulation prohibition or exemption or the general dealing misconduct prohibition:
-- (b) a prohibition or corrective order for an investment advisers' or brokers' obligation or exemption if that order is stated to apply for a period of 14 days or less:
+- (b) *\[Repealed\]*
 - (c) a disclosure order for a contravention of a continuous disclosure obligation or exemption:
-- (d) a temporary banning order.
+- (d) a temporary banning order:
 - (e) an unsolicited offer order.
 
 <details><summary>Amendment history</summary>
@@ -5069,6 +4870,7 @@ The FMA may make an unsolicited offer order in accordance with this subpart if t
 - Section 42G(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 42G(1)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 42G(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42G(3)(b): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 42G(3)(e): added, on 1 May 2011, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -5136,8 +4938,8 @@ The FMA may make an unsolicited offer order in accordance with this subpart if t
 (2) No person may be convicted of an offence against subsection (1) if—
 
 - (a) the person proves that the contravention occurred without the person's knowledge or without the person's knowledge of the order; or
-- (b) the contravention was in respect of matters that, in the Court's opinion, were immaterial; or
-- (c) the Court thinks that the contravention, in the circumstances of the case, ought reasonably to be excused.
+- (b) the contravention was in respect of matters that, in the court's opinion, were immaterial; or
+- (c) the court thinks that the contravention, in the circumstances of the case, ought reasonably to be excused.
 
 <details><summary>Amendment history</summary>
 
@@ -5167,9 +4969,9 @@ The FMA may make an unsolicited offer order in accordance with this subpart if t
 
 <a id="DLM141844"></a>
 
-#### 42K What Court may injunct
+#### 42K What court may injunct
 
-The Court may, on application by the FMA or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
+The court may, on application by the FMA or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5180,16 +4982,16 @@ The Court may, on application by the FMA or any other person, grant an injunctio
 
 <a id="DLM141845"></a>
 
-#### 42L When Court may grant injunctions and interim injunctions
+#### 42L When court may grant injunctions and interim injunctions
 
-(1) The Court may grant an injunction restraining a person from engaging in conduct of a particular kind if—
+(1) The court may grant an injunction restraining a person from engaging in conduct of a particular kind if—
 
 - (a) it is satisfied that the person has engaged in conduct of that kind; or
-- (b) it appears to the Court that, if an injunction is not granted, it is likely that the person will engage in conduct of that kind.
+- (b) it appears to the court that, if an injunction is not granted, it is likely that the person will engage in conduct of that kind.
 
-(2) The Court may grant an interim injunction restraining a person from engaging in conduct of a particular kind if in its opinion it is desirable to do so.
+(2) The court may grant an interim injunction restraining a person from engaging in conduct of a particular kind if in its opinion it is desirable to do so.
 
-(3) Subsections (1)(a) and (2) apply whether or not it appears to the Court that the person intends to engage again, or to continue to engage, in conduct of that kind.
+(3) Subsections (1)(a) and (2) apply whether or not it appears to the court that the person intends to engage again, or to continue to engage, in conduct of that kind.
 
 (4) Subsections (1)(b) and (2) apply whether or not the person has previously engaged in conduct of that kind or there is an imminent danger of substantial damage to any other person if that person engages in conduct of that kind.
 
@@ -5203,9 +5005,9 @@ The Court may, on application by the FMA or any other person, grant an injunctio
 
 #### 42M Undertaking as to damages not required by FMA
 
-(1) If the FMA applies to the Court for the grant of an interim injunction under this subpart, the Court must not, as a condition of granting an interim injunction, require the FMA to give an undertaking as to damages.
+(1) If the FMA applies to the court for the grant of an interim injunction under this subpart, the court must not, as a condition of granting an interim injunction, require the FMA to give an undertaking as to damages.
 
-(2) However, in determining the FMA's application for the grant of an interim injunction, the Court must not take into account that the FMA is not required to give an undertaking as to damages.
+(2) However, in determining the FMA's application for the grant of an interim injunction, the court must not take into account that the FMA is not required to give an undertaking as to damages.
 
 <details><summary>Amendment history</summary>
 
@@ -5227,20 +5029,21 @@ The Court may, on application by the FMA or any other person, grant an injunctio
 
 <a id="DLM141847"></a>
 
-#### 42N When Court may grant corrective orders
+#### 42N When court may grant corrective orders
 
-The Court may, on application by the FMA or any other person, make a corrective order if it is satisfied that a person has contravened—
+The court may, on application by the FMA or any other person, make a corrective order if it is satisfied that a person has contravened—
 
 - (a) a market manipulation prohibition or exemption or the general dealing misconduct prohibition:
-- (b) an investment advisers' or brokers' obligation or exemption:
+- (b) *\[Repealed\]*
 - (c) [section 36A(1)](#DLM141330) (no holding out as securities exchange unless registered) or an exemption from that section:
-- (d) [section 37A(1)](#DLM141786) (no holding out as futures exchange unless authorised) or an exemption from that section.
+- (d) [section 37A(1)](#DLM141786) (no holding out as futures exchange unless authorised) or an exemption from that section:
 - (e) an unsolicited offer obligation or exemption.
 
 <details><summary>Amendment history</summary>
 
 - Section 42N: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 42N: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42N(b): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 42N(e): added, on 1 May 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -5267,19 +5070,20 @@ A corrective order may direct the person in contravention to publish, at the per
 
 <a id="DLM141849"></a>
 
-#### 42P When Court may make disclosure orders
+#### 42P When court may make disclosure orders
 
-The Court may, on application by the FMA or any other person, make a disclosure order if it is satisfied that a person has contravened—
+The court may, on application by the FMA or any other person, make a disclosure order if it is satisfied that a person has contravened—
 
 - (a) a continuous disclosure obligation or exemption:
 - (b) a substantial holding disclosure obligation or exemption:
-- (c) an investment advisers' or brokers' disclosure obligation or exemption.
+- (c) *\[Repealed\]*
 - (d) an unsolicited offer obligation or exemption.
 
 <details><summary>Amendment history</summary>
 
 - Section 42P: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 42P: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42P(c): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 42P(d): added, on 1 May 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -5348,12 +5152,13 @@ In this subpart, a **civil remedy provision** is—
 - (c) the general dealing misconduct prohibition:
 - (d) a continuous disclosure obligation or exemption:
 - (e) a substantial holding disclosure obligation or exemption:
-- (f) an investment advisers' or brokers' obligation or exemption.
+- (f) *\[Repealed\]*
 - (g) an unsolicited offer obligation or exemption.
 
 <details><summary>Amendment history</summary>
 
 - Section 42S: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 42S(f): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 42S(g): added, on 1 May 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 </details>
@@ -5368,27 +5173,28 @@ In this subpart, a **civil remedy provision** is—
 
 <a id="DLM141853"></a>
 
-#### 42T When Court may make pecuniary penalty orders and declarations of contravention
+#### 42T When court may make pecuniary penalty orders and declarations of contravention
 
-(1) If the FMA applies for a pecuniary penalty order against a person under this Act, the Court—
+(1) If the FMA applies for a pecuniary penalty order against a person under this Act, the court—
 
 - (a) must determine whether the person has contravened a civil remedy provision; and
 - (b) must make a declaration of contravention (*see* [sections 42U](#DLM141854) and [42V](#DLM141855)) if satisfied that the person has contravened a civil remedy provision; and
-- (c) may order the person to pay a pecuniary penalty that the Court considers appropriate to the Crown (*see* [sections 42W to 42Y](#DLM141856)) if satisfied that the person has contravened a civil remedy provision and that the contravention—
+- (c) may order the person to pay a pecuniary penalty that the court considers appropriate to the Crown (*see* [sections 42W to 42Y](#DLM141856)) if satisfied that the person has contravened a civil remedy provision and that the contravention—
   - (i) materially prejudices the interests of acquirers or disposers of the securities or relevant interests involved; or
   - (ii) materially prejudices the public issuer or, if the public issuer is a body corporate, its members; or
   - (iii) is likely to materially damage the integrity or reputation of any of New Zealand's securities markets; or
   - (iv) is otherwise serious.
 
-(2) However, the Court must not make a declaration of contravention or a pecuniary penalty order under this section for a contravention of—
+(2) However, the court must not make a declaration of contravention or a pecuniary penalty order under this section for a contravention of—
 
 - (a) [section 13](#DLM140438) (general dealing misconduct prohibition); or
-- (b) an investment advisers' or broker's disclosure obligation or exemption.
+- (b) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 42T: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 42T(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42T(2)(b): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
 
@@ -5412,7 +5218,7 @@ In this subpart, a **civil remedy provision** is—
 
 A declaration of contravention must state the following:
 
-- (a) the Court that made the declaration; and
+- (a) the court that made the declaration; and
 - (b) the civil remedy provision to which the contravention relates or, if the contravention is of an exemption, both the term or condition contravened and the civil remedy provision to which the exemption relates; and
 - (c) the person who engaged in the contravention; and
 - (d) the conduct that constituted the contravention and, if a transaction constituted the contravention, the transaction; and
@@ -5445,7 +5251,7 @@ A declaration of contravention must state the following:
 
 <a id="DLM141857"></a>
 
-#### 42X Guidance for Court on how to determine gains made or losses avoided for purposes of maximum amount
+#### 42X Guidance for court on how to determine gains made or losses avoided for purposes of maximum amount
 
 (1) For the purposes of [section 42W(1)(b)](#DLM141856),—
 
@@ -5470,16 +5276,16 @@ A declaration of contravention must state the following:
 
 <a id="DLM141858"></a>
 
-#### 42Y Considerations for Court in determining pecuniary penalty
+#### 42Y Considerations for court in determining pecuniary penalty
 
-In determining an appropriate pecuniary penalty, the Court must have regard to all relevant matters, including—
+In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
 - (a) any purpose and criteria stated in this Act that apply to the civil remedy provision; and
 - (b) the nature and extent of the contravention; and
 - (c) the likelihood, nature, and extent of any damage to the integrity or reputation of any of New Zealand's securities markets because of the contravention; and
-- (d) the nature and extent of any loss or damage suffered by a person referred to in [section 42T(1)(c)(i)](#DLM141853) or (ii), or gains made or losses avoided by the person in contravention, because of the contravention; and
+- (d) the nature and extent of any loss or damage suffered by a person referred to in [section 42T(1)(c)(i) or (ii)](#DLM141853), or gains made or losses avoided by the person in contravention, because of the contravention; and
 - (e) the circumstances in which the contravention took place; and
-- (f) whether or not the person in contravention has previously been found by the Court in proceedings under this Act to have engaged in any similar conduct; and
+- (f) whether or not the person in contravention has previously been found by the court in proceedings under this Act to have engaged in any similar conduct; and
 - (g) the relationship of the parties to the transaction constituting the contravention.
 
 <details><summary>Amendment history</summary>
@@ -5492,7 +5298,7 @@ In determining an appropriate pecuniary penalty, the Court must have regard to a
 
 #### 42Z Court must order that recovery from pecuniary penalty be applied to FMA's actual costs
 
-If the Court orders that a person pay a pecuniary penalty, and the proceedings were brought (in whole or in part) by the FMA, the Court must also order that the penalty must be applied first to pay the FMA's actual costs in bringing the proceedings.
+If the court orders that a person pay a pecuniary penalty, and the proceedings were brought (in whole or in part) by the FMA, the court must also order that the penalty must be applied first to pay the FMA's actual costs in bringing the proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -5513,16 +5319,16 @@ If the Court orders that a person pay a pecuniary penalty, and the proceedings w
 
 <a id="DLM141860"></a>
 
-#### 42ZA When Court may make compensatory orders
+#### 42ZA When court may make compensatory orders
 
-(1) The Court may make a compensatory order, on application by the FMA or any other person, if the Court is satisfied that—
+(1) The court may make a compensatory order, on application by the FMA or any other person, if the court is satisfied that—
 
 - (a) there is a contravention of a civil remedy provision; and
 - (b) a person (the **aggrieved person**) has suffered, or is likely to suffer, loss or damage because of the contravention.
 
-(2) The Court may make a compensatory order whether or not the aggrieved person is a party to the proceedings.
+(2) The court may make a compensatory order whether or not the aggrieved person is a party to the proceedings.
 
-(3) However, the Court must not make a compensatory order under this section for a contravention of an investment advisers' and brokers' disclosure obligation or exemption.
+(3) However, the court must not make a compensatory order under this section for a contravention of an investment advisers' and brokers' disclosure obligation or exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -5535,14 +5341,14 @@ If the Court orders that a person pay a pecuniary penalty, and the proceedings w
 
 #### 42ZB Terms of compensatory orders
 
-If [section 42ZA](#DLM141860) applies, the Court may make any order it thinks just to compensate an aggrieved person in whole or in part for the loss or damage, or to prevent or reduce that loss or damage, including an order (without limitation) to—
+If [section 42ZA](#DLM141860) applies, the court may make any order it thinks just to compensate an aggrieved person in whole or in part for the loss or damage, or to prevent or reduce that loss or damage, including an order (without limitation) to—
 
 - (a) direct the person in contravention to pay to the aggrieved person the amount of the loss or damage:
 - (b) direct the person in contravention to refund money or return property to the aggrieved person:
 - (c) if a contract has been entered into between the person in contravention and the aggrieved person,—
-  - (i) vary the contract or any collateral arrangement as specified in the order and, if the Court thinks fit, declare the contract or arrangement to have had effect as so varied on and after a date before the order was made, as specified in the order:
-  - (ii) cancel the contract and, if the Court thinks fit, declare the cancellation to have had effect on and after a date before the order was made, as specified in the order:
-  - (iii) require the person in contravention to take any action the Court thinks fit to reinstate the parties as near as may be possible to their former positions.
+  - (i) vary the contract or any collateral arrangement as specified in the order and, if the court thinks fit, declare the contract or arrangement to have had effect as so varied on and after a date before the order was made, as specified in the order:
+  - (ii) cancel the contract and, if the court thinks fit, declare the cancellation to have had effect on and after a date before the order was made, as specified in the order:
+  - (iii) require the person in contravention to take any action the court thinks fit to reinstate the parties as near as may be possible to their former positions.
 
 <details><summary>Amendment history</summary>
 
@@ -5560,42 +5366,27 @@ If [section 42ZA](#DLM141860) applies, the Court may make any order it thinks ju
 
 <a id="DLM141862"></a>
 
-#### 42ZC When Court may make civil remedy order for investment advisers' or brokers' disclosure obligations
-
-(1) The Court may make a civil remedy order described in [section 42ZD](#DLM141863) against an investment adviser or investment broker, on application by an entitled person, if the Court is satisfied that—
-
-- (a) the adviser or broker has contravened an investment advisers' or brokers' disclosure obligation or exemption; and
-- (b) if the adviser or broker had complied with that obligation or exemption, a reasonable person in the position of the entitled person would have—
-  - (i) not used that adviser or proceeded with investment advice given by that adviser; or
-  - (ii) not used that broker or paid or delivered investment money or investment property to that broker; or
-  - (iii) acted in a way that was materially different from the way the entitled person acted in relation to the advice or services of the adviser or broker.
-
-(2) An **entitled person** is any person who has received investment advice from that investment adviser or whose investment money or investment property has been paid or delivered to that investment broker.
-
-(3) It does not matter whether or not the investment adviser or investment broker has previously contravened an investment advisers' or brokers' disclosure obligation or exemption, or whether or not the entitled person has suffered any loss as a result of the contravention.
+#### 42ZC When court may make civil remedy order for investment advisers' or brokers' disclosure obligations
 
 <details><summary>Amendment history</summary>
 
-- Section 42ZC: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 42ZC: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141863"></a>
 
 #### 42ZD Terms of civil remedy order for investment advisers' or brokers' disclosure obligations
 
-(1) A civil remedy order under [section 42ZC](#DLM141862) may order the investment adviser or investment broker to pay to the entitled person an amount determined by the Court.
-
-(2) The maximum amount of a civil remedy order under subsection (1) is,—
-
-- (a) in the case of an individual, $100,000; and
-- (b) in the case of a body corporate, $300,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 42ZD: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 42ZD: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 ### Other civil remedy orders
 
@@ -5607,11 +5398,11 @@ If [section 42ZA](#DLM141860) applies, the Court may make any order it thinks ju
 
 <a id="DLM141864"></a>
 
-#### 42ZE When Court may make other civil remedy orders
+#### 42ZE When court may make other civil remedy orders
 
-(1) The Court may, on application by the FMA or any other person, make a civil remedy order described in [section 42ZF](#DLM141865) if the Court is satisfied on reasonable grounds that a person has contravened or intends to contravene a civil remedy provision.
+(1) The court may, on application by the FMA or any other person, make a civil remedy order described in [section 42ZF](#DLM141865) if the court is satisfied on reasonable grounds that a person has contravened or intends to contravene a civil remedy provision.
 
-(2) However, the Court must not make a civil remedy order of that kind for a contravention of a continuous disclosure obligation or exemption or an investment advisers' or brokers' obligation or exemption.
+(2) However, the court must not make a civil remedy order of that kind for a contravention of a continuous disclosure obligation or exemption or an investment advisers' or brokers' obligation or exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -5651,14 +5442,15 @@ A civil remedy order under [section 42ZE](#DLM141864) may—
 
 #### 42ZG More than 1 civil remedy order may be made for same conduct
 
-The Court may make a civil remedy order of one kind against a person even though the Court has made another civil remedy order of a different kind against the person for the same conduct.
+The court may make a civil remedy order of one kind against a person even though the court has made another civil remedy order of a different kind against the person for the same conduct.
+
+**Example**
 
 **Examples**
 
-|  |
-| --- |
-| The Court may make a compensatory order and a pecuniary penalty order for the same conduct. |
-| The Court may make a civil remedy order requiring forfeiture of securities and declaring a previous exercise of voting rights attaching to those securities to be void. |
+The court may make a compensatory order and a pecuniary penalty order for the same conduct.
+
+The court may make a civil remedy order requiring forfeiture of securities and declaring a previous exercise of voting rights attaching to those securities to be void.
 
 <details><summary>Amendment history</summary>
 
@@ -5670,7 +5462,7 @@ The Court may make a civil remedy order of one kind against a person even though
 
 #### 42ZH Only 1 pecuniary penalty order may be made for same conduct
 
-If conduct by a person constitutes a contravention of 2 or more civil remedy provisions, proceedings may be brought against that person for the contravention of any one or more of the provisions, but no person is liable to more than one pecuniary penalty order for the same conduct.
+If conduct by a person constitutes a contravention of 2 or more civil remedy provisions, proceedings may be brought against that person for the contravention of any 1 or more of the provisions, but no person is liable to more than 1 pecuniary penalty order for the same conduct.
 
 <details><summary>Amendment history</summary>
 
@@ -5690,7 +5482,7 @@ If conduct by a person constitutes a contravention of 2 or more civil remedy pro
 
 #### 42ZI Standard of proof for civil remedies
 
-The proceedings under this subpart are civil proceedings and the usual rules of the Court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
+The proceedings under this subpart are civil proceedings and the usual rules of the court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
 
 <details><summary>Amendment history</summary>
 
@@ -5720,7 +5512,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Subpart 4 heading: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -5816,7 +5608,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 (2) A person who commits an offence against any of the following sections is liable on summary conviction to a fine not exceeding $10,000 for every day or part of a day during which the contravention occurs:
 
 - (a) [section 37A(1)](#DLM141786) (no holding out as futures exchange unless authorised):
-- (b) [section 37B(1)](#DLM141788) (no operation of futures markets unless authorised (if restriction applies)).
+- (b) [section 37B(1)](#DLM141788) (no operation of futures markets unless authorised (if restriction applies)):
 - (c) [section 37E(1)](#DLM3703209) (no operation by authorised futures exchange of unauthorised futures market).
 
 <details><summary>Amendment history</summary>
@@ -5830,26 +5622,13 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43D Penalties for failing to comply with Part 4
 
-(1) A person who commits an offence against either of the following sections is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued:
-
-- (a) [section 41R](#DLM141826) (offence of deceptive, misleading, or confusing advertisement):
-- (b) [section 41S](#DLM141827) (recommending, or receiving money for, illegal offer).
-
-(2) A person who commits an offence against either of the sections set out in subsection (3) is liable on summary conviction to a fine not exceeding,—
-
-- (a) in the case of an individual, $100,000; or
-- (b) in the case of a body corporate, $300,000.
-
-(3) The sections are—
-
-- (a) [section 41P](#DLM141824) (offence for failure to comply with disclosure obligation):
-- (b) [section 41Q](#DLM141825) (offence of deceptive, misleading, or confusing disclosure).
-
 <details><summary>Amendment history</summary>
 
-- Section 43D: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43D: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141876"></a>
 
@@ -5857,7 +5636,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 (1) An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 
-- (a) [section 43H](#DLM141879) (offence of contravening management banning order):
+- (a) *\[Repealed\]*
 - (b) [section 43I](#DLM141880) (persons automatically banned from management).
 
 (2) A person who commits an offence against any of the sections set out in subsection (3) is liable on conviction on indictment,—
@@ -5867,8 +5646,8 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 (3) The sections are—
 
-- (a) [section 43M](#DLM141884) (offence of contravening investment adviser or broker banning order):
-- (b) [section 43N](#DLM141885) (persons automatically banned from investment adviser or broker activities):
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) [section 43T](#DLM141891) (offence of contravening orders to preserve assets to satisfy claims).
 
 (4) A person who commits an offence against [section 42J](#DLM141843) (offence of failing to comply with FMA's orders) is liable on summary conviction to a fine not exceeding $30,000.
@@ -5876,13 +5655,16 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 <details><summary>Amendment history</summary>
 
 - Section 43E: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43E(1)(a): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(3)(a): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(3)(b): repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 43E(4): amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
 <a id="DLM1175302"></a>
 
-### Subpart 5 Other Court orders
+### Subpart 5 Other court orders
 
 <details><summary>Amendment history</summary>
 
@@ -5900,15 +5682,15 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 <a id="DLM141877"></a>
 
-#### 43F When Court may make management banning orders
+#### 43F When court may make management banning orders
 
-(1) The Court may, on application by an entitled person, make a management banning order against a person (**A**) if—
+(1) The court may, on application by an entitled person, make a management banning order against a person (**A**) if—
 
 - (a) A has been convicted of an offence against [Part 1](#DLM139997) (dealing misconduct) or a pecuniary penalty order has been made against A for a contravention of that Part; or
 - (b) A has, while a director of an incorporated or unincorporated body,—
   - (i) persistently contravened this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the takeovers code; or
   - (ii) if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
-- (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the Court is satisfied are substantially similar to any of the activities referred to in [section 43G](#DLM141878) in connection with a contravention of any law relating to the trading of securities.
+- (c) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 43G](#DLM141878) in connection with a contravention of any law relating to the trading of securities.
 
 (2) An **entitled person** is—
 
@@ -5931,7 +5713,7 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 43G Terms of management banning orders
 
-A management banning order may, for a period stated in the order of 10 years or less, prohibit or restrict the person (without the leave of the Court) from being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+A management banning order may, for a period stated in the order of 10 years or less, prohibit or restrict the person (without the leave of the court) from being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
 <details><summary>Amendment history</summary>
 
@@ -5957,7 +5739,7 @@ An individual who acts in contravention of a management banning order under [sec
 
 (1) This section applies to a person if the person has been convicted of an offence against [Part 1](#DLM139997) (dealing misconduct) or a pecuniary penalty order has been made against the person for a contravention of that Part.
 
-(2) The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the Court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+(2) The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
 (2A) The court may give leave for the purposes of subsection (2)—
 
@@ -5975,7 +5757,7 @@ An individual who acts in contravention of a management banning order under [sec
 
 <a id="DLM141881"></a>
 
-#### 43J Only one management ban may be made for same conduct
+#### 43J Only 1 management ban may be made for same conduct
 
 If conduct by a person constitutes grounds for making an order under any 1 or more of [section 43F](#DLM141877) of this Act, [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, [section 44F](../1993/107-takeovers-act-1993.md#DLM326702) of the Takeovers Act 1993, and [section 383](../1993/105-companies-act-1993.md#DLM323252) of the Companies Act 1993, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
@@ -5995,88 +5777,64 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 <a id="DLM141882"></a>
 
-#### 43K When Court may make banning orders for investment adviser or broker activities
-
-The Court may, on application by the FMA or any other person, make an investment adviser or broker banning order against a person if the Court is satisfied that—
-
-- (a) the person has been convicted of an offence against [Part 1](#DLM139997) (dealing misconduct) or a pecuniary penalty order has been made against the person for a contravention of that Part; or
-- (b) the person has been convicted of an offence against [section 41R](#DLM141826) (offence of deceptive, misleading, or confusing advertisement) or [section 41S](#DLM141827) (recommending, or receiving money for, illegal offer) or a pecuniary penalty order has been made against the person for a contravention of either of those sections; or
-- (c) the person has been convicted of an offence against any of [sections 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or [59A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 or a pecuniary penalty order has been made against the person under that Act; or
-- (d) the person has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
-- (e) the person has persistently contravened [section 13](#DLM140438) (general dealing misconduct prohibition), [Part 4](#DLM141807) (investment advisers and brokers), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
-- (f) the person has been prohibited in an overseas jurisdiction from carrying on activities that the Court is satisfied are substantially similar to any of the activities referred to in [section 43L](#DLM141883).
+#### 43K When court may make banning orders for investment adviser or broker activities
 
 <details><summary>Amendment history</summary>
 
-- Section 43K: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 43K: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 43K: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141883"></a>
 
 #### 43L Terms of investment adviser or broker banning orders
 
-An investment adviser or broker banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the Court, for a period stated in the order of 10 years or less:
-
-- (a) giving investment advice to, or receiving investment money or investment property from, the public:
-- (b) being a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, any incorporated or unincorporated body that is an investment adviser or an investment broker (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
-- (c) being an employee or agent of an investment adviser or an investment broker in a capacity that allows the person to take part in the giving of investment advice to, or receiving investment money or investment property from, the public.
-
 <details><summary>Amendment history</summary>
 
-- Section 43L: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43L: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141884"></a>
 
 #### 43M Offence of contravening investment adviser or broker banning order
 
-A person who acts in contravention of an investment adviser or a broker banning order under [section 43K](#DLM141882) commits an offence (*see* [section 43E](#DLM141876) for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
-
 <details><summary>Amendment history</summary>
 
-- Section 43M: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43M: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141885"></a>
 
 #### 43N Persons automatically banned from investment adviser or broker activities
 
-(1) This section applies to a person if—
-
-- (a) the person has been convicted of an offence against [Part 1](#DLM139997) (dealing misconduct) or a pecuniary penalty order has been made against the person for a contravention of that Part; or
-- (b) the person has been convicted of an offence against [section 41R](#DLM141826) (offence of deceptive, misleading, or confusing advertisement) or [section 41S](#DLM141827) (recommending, or receiving money for, illegal offer) or a pecuniary penalty order has been made against the person for a contravention of either of those sections; or
-- (c) the person has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961.
-
-(2) The person must not, for the period of 5 years after the conviction or making of the order, without the leave of the Court,—
-
-- (a) give investment advice to, or receive investment money or investment property from, the public:
-- (b) be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, any incorporated or unincorporated body that is an investment adviser or an investment broker (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand):
-- (c) be an employee or agent of an investment adviser or an investment broker in a capacity that allows the person to take part in the giving of investment advice to, or receiving investment money or investment property from, the public.
-
-(3) A person who acts in contravention of this section commits an offence (*see* [section 43E](#DLM141876) for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
-
 <details><summary>Amendment history</summary>
 
-- Section 43N: inserted, on 29 February 2008, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43N: repealed, on 1 July 2011, by [section 164(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM141886"></a>
 
 #### 43O General provisions for bans and banning orders
 
-(1) The Registrar of the Court must, as soon as practicable after the making of a banning order by a Court under this Part,—
+(1) The Registrar of the court must, as soon as practicable after the making of a banning order by a court under this Part,—
 
 - (a) give notice to the Registrar of Companies and the FMA that the order has been made; and
 - (b) give notice in the *Gazette* of the name of the person against whom the order is made and the period or dates for which the ban applies.
 
-(2) A person intending to apply for the leave of the Court to override a ban imposed by or under [section 43F](#DLM141877), [43I](#DLM141880), [43K](#DLM141882), or [43N](#DLM141885) must give to the FMA not less than 10 working days' written notice of that person's intention to apply.
+(2) A person intending to apply for the leave of the court to override a ban imposed by or under [section 43F](#DLM141877), [43I](#DLM141880), [43K](#DLM141882), or [43N](#DLM141885) must give to the FMA not less than 10 working days' written notice of that person's intention to apply.
 
-(3) The FMA, and any other person that the Court thinks fit, may attend and be heard at the hearing of the application.
+(3) The FMA, and any other person that the court thinks fit, may attend and be heard at the hearing of the application.
 
 <details><summary>Amendment history</summary>
 
@@ -6097,7 +5855,7 @@ A person who acts in contravention of an investment adviser or a broker banning 
 
 <a id="DLM141887"></a>
 
-#### 43P When Court may prohibit payment or transfer of money, securities, or other property
+#### 43P When court may prohibit payment or transfer of money, securities, or other property
 
 (1) This section applies if—
 
@@ -6105,7 +5863,7 @@ A person who acts in contravention of an investment adviser or a broker banning 
 - (b) a prosecution has begun against a person for a contravention of this Act; or
 - (c) a civil proceeding has begun against a person under this Act.
 
-(2) The Court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 43Q](#DLM141888) if the Court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
+(2) The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 43Q](#DLM141888) if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
 (3) In this section and [section 43Q](#DLM141888),—
 
@@ -6115,7 +5873,7 @@ A person who acts in contravention of an investment adviser or a broker banning 
 
 **relevant person** means a person referred to in subsection (1).
 
-Section 1323(1), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6138,10 +5896,10 @@ Section 1323(1), Corporations Act 2001 (Aust.)
 - (e) an order prohibiting the taking, sending, or transfer by a person of securities or other property of the relevant person, or of an associated person of the relevant person from a place in New Zealand to a place outside New Zealand (including the transfer of securities from a register in New Zealand to a register outside New Zealand):
 - (f) an order requiring the relevant person, or any person holding money, securities, or other property on behalf of the relevant person or an associated person if the relevant person, to pay or transfer money, securities, or other property to a specified person to be held on trust pending determination of the investigation, prosecution, or civil proceeding:
 - (g) an order appointing,—
-  - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the Court orders, of the property or of part of the property of that person; or
-  - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the Court orders, of the property or of part of the property of that person:
-- (h) if the relevant person is a natural person, an order requiring that person to deliver up to the Court his or her passport and any other documents that the Court thinks fit:
-- (i) if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the Court.
+  - (i) if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
+  - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
+- (h) if the relevant person is a natural person, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
+- (i) if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the court.
 
 (2) A reference in subsection (1)(e) or (g) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
 
@@ -6150,7 +5908,7 @@ Section 1323(1), Corporations Act 2001 (Aust.)
 
 (3) An order may be expressed to operate for a specified period or until the order is discharged by a further order under this section.
 
-Section 1323(1), (2A), (6), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(1), (2A), (6) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6162,13 +5920,13 @@ Section 1323(1), (2A), (6), Corporations Act 2001 (Aust.)
 
 #### 43R Interim orders
 
-(1) If an application is made to the Court for an order under [section 43P](#DLM141887), the Court may, if in the opinion of the Court it is desirable to do so, before considering the application, grant an interim order, being an order of the kind applied for that is expressed to have effect pending the determination of the application.
+(1) If an application is made to the court for an order under [section 43P](#DLM141887), the court may, if in the opinion of the court it is desirable to do so, before considering the application, grant an interim order, being an order of the kind applied for that is expressed to have effect pending the determination of the application.
 
-(2) The Court must not require the applicant or any other person, as a condition of granting an interim order under this section, to give an undertaking as to damages.
+(2) The court must not require the applicant or any other person, as a condition of granting an interim order under this section, to give an undertaking as to damages.
 
-(3) In determining an application for the grant of an interim order, the Court must not take into account that the applicant is not required to give an undertaking as to damages.
+(3) In determining an application for the grant of an interim order, the court must not take into account that the applicant is not required to give an undertaking as to damages.
 
-Section 1323(3), (4), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6180,11 +5938,11 @@ Section 1323(3), (4), Corporations Act 2001 (Aust.)
 
 #### 43S Relationship with other law
 
-(1) Nothing in [sections 43P to 43R](#DLM141887) affects the powers that the Court has apart from those sections.
+(1) Nothing in [sections 43P to 43R](#DLM141887) affects the powers that the court has apart from those sections.
 
 (2) This section has effect subject to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
 
-Section 1323(7), (8) Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(7), (8) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6196,9 +5954,9 @@ Section 1323(7), (8) Corporations Act 2001 (Aust.)
 
 #### 43T Offence
 
-A person commits an offence who contravenes an order by the Court under [section 43Q](#DLM141888) or [section 43R](#DLM141889) that is applicable to the person (*see* [section 43E](#DLM141876) for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
+A person commits an offence who contravenes an order by the court under [section 43Q](#DLM141888) or [section 43R](#DLM141889) that is applicable to the person (*see* [section 43E](#DLM141876) for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
 
-Section 1323(9), (10), Corporations Act 2001 (Aust.)
+Corporations Act 2001 s 1323(9), (10)  (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -6234,7 +5992,7 @@ Section 1323(9), (10), Corporations Act 2001 (Aust.)
 
 #### 43V Evidence not otherwise admissible
 
-In the exercise of its jurisdiction under this Act, the Court may receive in evidence any statement, document, or information that would not be otherwise admissible that may in its opinion assist it to deal effectively with the matter.
+In the exercise of its jurisdiction under this Act, the court may receive in evidence any statement, document, or information that would not be otherwise admissible that may in its opinion assist it to deal effectively with the matter.
 
 <details><summary>Amendment history</summary>
 
@@ -6244,9 +6002,9 @@ In the exercise of its jurisdiction under this Act, the Court may receive in evi
 
 <a id="DLM141894"></a>
 
-#### 43W Court may order payment of FMA'scosts
+#### 43W Court may order payment of FMA's costs
 
-If the FMA brings proceedings under this Part and the Court makes any order against a person under this Part, the Court may also order that person to pay the FMA's costs and expenses in bringing the proceedings.
+If the FMA brings proceedings under this Part and the court makes any order against a person under this Part, the court may also order that person to pay the FMA's costs and expenses in bringing the proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -6261,7 +6019,7 @@ If the FMA brings proceedings under this Part and the Court makes any order agai
 
 #### 43X Orders to secure compliance
 
-The Court may, for the purpose of securing compliance with any other order it makes under this Part, direct a person to do or refrain from doing a specified act.
+The court may, for the purpose of securing compliance with any other order it makes under this Part, direct a person to do or refrain from doing a specified act.
 
 <details><summary>Amendment history</summary>
 
@@ -6271,12 +6029,12 @@ The Court may, for the purpose of securing compliance with any other order it ma
 
 <a id="DLM141896"></a>
 
-#### 43Y Giving notice of applications for Court orders
+#### 43Y Giving notice of applications for court orders
 
-Before making an order under this Part, the Court may direct the person making the application for the order to—
+Before making an order under this Part, the court may direct the person making the application for the order to—
 
-- (a) give notice of the application to those persons the Court thinks fit:
-- (b) publish notice of the application in the manner the Court thinks fit.
+- (a) give notice of the application to those persons the court thinks fit:
+- (b) publish notice of the application in the manner the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -6286,11 +6044,11 @@ Before making an order under this Part, the Court may direct the person making t
 
 <a id="DLM141897"></a>
 
-#### 43Z General provisions as to Court's orders
+#### 43Z General provisions as to court's orders
 
-(1) An order under this Part may be made on the terms and conditions the Court thinks fit.
+(1) An order under this Part may be made on the terms and conditions the court thinks fit.
 
-(2) The Court may revoke, vary, or suspend an order made under this Part on the terms and conditions the Court thinks fit.
+(2) The court may revoke, vary, or suspend an order made under this Part on the terms and conditions the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -6300,9 +6058,9 @@ Before making an order under this Part, the Court may direct the person making t
 
 <a id="DLM141898"></a>
 
-#### 43ZA Persons entitled to appear before Court
+#### 43ZA Persons entitled to appear before court
 
-The following persons are entitled to appear and be heard at the hearing of an application to the Court under this Part:
+The following persons are entitled to appear and be heard at the hearing of an application to the court under this Part:
 
 - (a) the applicant:
 - (b) the public issuer:
@@ -6310,7 +6068,7 @@ The following persons are entitled to appear and be heard at the hearing of an a
 - (d) the FMA:
 - (e) the relevant registered exchange:
 - (f) a person directed to be given notice of the application:
-- (g) with the leave of the Court, any other person.
+- (g) with the leave of the court, any other person.
 
 <details><summary>Amendment history</summary>
 
@@ -6386,7 +6144,7 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 <details><summary>Amendment history</summary>
 
-- Section 45: inserted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 45: substituted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -6398,7 +6156,7 @@ A registered exchange, or an officer or employee of a registered exchange, is no
 
 <details><summary>Amendment history</summary>
 
-- Section 46: inserted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 46: substituted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 46 heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 46: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -6414,7 +6172,7 @@ A registered exchange, or an officer or employee of a registered exchange, is no
 
 <details><summary>Amendment history</summary>
 
-- Section 47: inserted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 47: substituted, on 1 December 2002, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 </details>
 
@@ -6430,7 +6188,7 @@ A registered exchange, or an officer or employee of a registered exchange, is no
 (2) A person to whom this section applies is not liable for any act done or omitted to be done by that person in good faith if the act or omission is—
 
 - (a) required by an unsolicited offer order made by the FMA; or
-- (b) required by an order made by the Court under [Part 5](#DLM1171391) in connection with a contravention of an unsolicited offer obligation or exemption; or
+- (b) required by an order made by the court under [Part 5](#DLM1171391) in connection with a contravention of an unsolicited offer obligation or exemption; or
 - (c) stated by the regulations made under [section 48DB](#DLM3703253) to be a protected act or omission for the purposes of this section.
 
 <details><summary>Amendment history</summary>
@@ -6546,7 +6304,7 @@ A person that considers that a decision of the FMA under any of the following pr
 
 #### 48C FMA may designate persons as not exempt from disclosure obligations
 
-(1) The FMA may, by notice in the *Gazette*, designate a person as a person that is not exempt under [section 6(1)(a)](#DLM139988) to (g) (in relation to either [subpart 2](#DLM140922) or [subpart 3](#DLM140956) of Part 2) or under [section 31](#DLM140991) or [section 32A](#DLM140995).
+(1) The FMA may, by notice in the *Gazette*, designate a person as a person that is not exempt under [section 6(1)(a) to (g)](#DLM139988) (in relation to either [subpart 2](#DLM140922) or [subpart 3](#DLM140956) of Part 2) or under [section 31](#DLM140991) or [section 32A](#DLM140995).
 
 (2) The FMA may exercise that power if it is satisfied that the exemption is being used for purposes of circumventing, evading, or defeating the purpose of the subpart that will (in whole or part) apply as a result of the designation, taking into account the nature, substance, and economic effect of the interest or relationship or other facts (and not the mere form).
 
@@ -6695,7 +6453,7 @@ The regulations made under [section 48DB](#DLM3703253) may, without limiting tha
 - (h) require fees and charges to be paid in connection with the performance or exercise of a function or power referred to in paragraph (f) or paragraph (g), and prescribe those fees and charges or a means by which they may be calculated or ascertained:
 - (i) provide for transitional provisions.
 
-(3) A failure to comply with [section 48F(3)](#DLM142018) or [section 48G(2)(b)](#DLM142019) to (d) does not invalidate any regulations made under this section.
+(3) A failure to comply with [section 48F(3)](#DLM142018) or [section 48G(2)(b) to (d)](#DLM142019) does not invalidate any regulations made under this section.
 
 <details><summary>Amendment history</summary>
 
@@ -6761,7 +6519,7 @@ The regulations made under [section 48DB](#DLM3703253) may, without limiting tha
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsection (2), make regulations for the purpose of—
 
-- (a) declaring any persons (whether described as a class or otherwise) not to be officers for the purpose of the definition of **officer** in [section 2](#DLM139735):
+- (a) declaring any persons (whether described as a class or otherwise) not to be officers for the purpose of the definition of officer in [section 2](#DLM139735):
 - (b) prescribing further matters relating to a relevant interest, or acquisition or disposal of a relevant interest, that must be disclosed by directors and officers under [subpart 2](#DLM140922) of Part 2, which may include (without limitation):
   - (i) the nature of the relevant interest:
   - (ii) the number and class of securities to which the relevant interest relates or related:
@@ -6841,25 +6599,13 @@ The regulations made under [section 48DB](#DLM3703253) may, without limiting tha
 
 #### 49C Regulations concerning investment advisers and brokers
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsection (2), make regulations for the purpose of—
-
-- (a) prescribing any further information that must be disclosed under [section 41A](#DLM141809) or [section 41G](#DLM141815):
-- (b) prescribing any further contents of the disclosure statement and the method of disclosure under [Part 4](#DLM141807):
-- (c) requiring an investment adviser to—
-  - (i) have a minimum level of professional indemnity insurance, and prescribing the amount of that minimum level; or
-  - (ii) give an undertaking that the adviser has adequate professional indemnity insurance for the protection of the persons to whom the adviser gives investment advice:
-- (d) exempting (on terms and conditions, if any) any person or class of persons, any class of transactions, or any class of investment advice (for example, advice given by telephone) or investment brokers services from compliance with any investment advisers' or investment brokers' disclosure obligation or obligations:
-- (e) prescribing how information disclosed in a disclosure statement must be set out:
-- (f) prescribing a form for use as a disclosure statement.
-
-(2) The Minister must consult with the FMA before making a recommendation under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 49C: inserted, on 29 February 2008, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 49C(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49C: repealed, on 1 July 2011, by [section 164(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM142025"></a>
 
@@ -6959,7 +6705,7 @@ Without limiting [sections 48 to 49D](#DLM142009), exemptions made under those s
 
 **Securities Markets Amendment Act 2006**
 
-26 October 2006
+24 October 2006
 
 see section 2
 
@@ -6975,9 +6721,13 @@ This Act is the [Securities Markets Amendment Act 2006](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Securities Markets Amendment Act 2006 brought into force, on 29 February 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md#DLM1061119) of the Securities Markets Amendment Act 2006 Commencement Order 2007 (SR 2007/367).
+- Section 2(1): this Act brought into force, on 29 February 2008, by the [Securities Markets Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md#DLM1061112) (SR 2007/367).
 
 </details>
+
+#### 3 Principal Act amended
+
+This Act amends the Securities Markets Act 1988.
 
 ### Miscellaneous
 
@@ -6991,7 +6741,7 @@ This Act is the [Securities Markets Amendment Act 2006](https://github.com/joshm
 - (d) a person who ceases to have a substantial holding only as a result of the commencement of new subpart 3 of Part 2 must disclose that fact in accordance with new section 25 (except that disclosure is not required until the expiry of 14 days after commencement):
 - (e) old subpart 3 and the rest of the Securities Markets Act 1988 continues to apply as they did immediately before commencement for the purposes of any disclosure required by old subpart 3 before commencement.
 
-(2) In this section, **new section** or **new subpart** means the section or subpart inserted by section 11 of this Act, and **old section** or **old subpart** means the section or subpart as they were immediately before commencement.
+(2) In this section, **new section** or **new subpart** means the section or subpart inserted by section 11, and **old section** or **old subpart** means the section or subpart as they were immediately before commencement.
 
 #### 16 Transitional provision for existing offences and contravention
 
@@ -7024,6 +6774,10 @@ This Act is the [Securities Markets Amendment Act 2011](https://github.com/joshm
 #### 2 Commencement
 
 This Act comes into force on 1 May 2011.
+
+#### 3 Principal Act amended
+
+This Act amends the Securities Markets Act 1988.
 
 ### Transitional provisions
 
@@ -7088,21 +6842,58 @@ This Act comes into force on 1 May 2011.
 
 ### 1 General
 
-This is an eprint of the Securities Markets Act 1988. It incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-### 2 About this eprint
+### 2 Status of reprints
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Securities Markets Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) (2011 No 7)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [84(3), (5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794)
 
+Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
+
 [Securities Markets Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) (2009 No 54)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
+Financial Advisers Act 2008 (2008 No 91): [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 121(4)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
@@ -7111,3 +6902,13 @@ Limited Partnerships Act 2008 (2008 No 1): [section 121(4)](../2008/1-limited-pa
 Companies Amendment Act (No 2) 2006 (2006 No 62): [section 16](../2006/62-companies-amendment-act-no-2-2006.md#DLM392176)
 
 [Securities Markets Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) (2006 No 47)
+
+Gambling Act 2003 (2003 No 51): section 374
+
+Securities Markets Amendment Act 2002 (2002 No 44)
+
+Securities Amendment Act 1998 (1998 No 59)
+
+Securities Amendment Act (No 2) 1997 (1997 No 54)
+
+Sharebrokers Amendment Act 1996 (1996 No 144): section 3(2)
