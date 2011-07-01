@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 4 August 1908
 
@@ -3389,6 +3389,7 @@ Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
 - Section 87(2): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
 - Section 87(2): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
 - Section 87(3): added, on 21 October 1974, by section 7(2) of the Judicature Amendment Act 1974 (1974 No 57).
+- Section 87(3): 5.0% per year prescribed as the rate for the purposes of section 87, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md) of the Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177).
 
 </details>
 
@@ -28497,7 +28498,7 @@ Date of notification in *Gazette*: 4 November 2010.
 
 ### 1 General
 
-This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicature Act 1908. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -28539,6 +28540,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
+
+Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md)
 
 [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016) (SR 2010/394)
 
