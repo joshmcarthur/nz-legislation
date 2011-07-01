@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Rates Rebate (Specified Amounts) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/82/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/82-rates-rebate-specified-amounts-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/82/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Rates Rebate (Specified Amounts) Order 2010: revoked, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md) of the Rates Rebate (Specified Amounts) Order 2011 (SR 2011/98).
+
+</details>
 
 Pursuant to [section 3(2)](../../../act/public/1973/5-rates-rebate-act-1973.md#DLM409673) of the Rates Rebate Act 1973, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -89,7 +95,7 @@ Date of notification in *Gazette*: 1 April 2010.
 
 ### 1 General
 
-This is a reprint of the Rates Rebate (Specified Amounts) Order 2010. The reprint incorporates all the amendments to the order as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Rates Rebate (Specified Amounts) Order 2010. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -129,5 +135,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Rates Rebate (Specified Amounts) Order 2011 (SR 2011/98): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/98-rates-rebate-specified-amounts-order-2011.md)
 
 [Rates Rebate (Specified Amounts) Amendment Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/139-rates-rebate-specified-amounts-amendment-order-2010.md) (SR 2010/139)
