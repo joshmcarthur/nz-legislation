@@ -9,9 +9,15 @@ assent: "2006-11-21"
 
 # Financial Reporting Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/64/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/64-financial-reporting-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/64/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 **Assent:** 21 November 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -27,11 +33,18 @@ This Act is the Financial Reporting Amendment Act 2006.
 
 #### 2 Commencement
 
-(1) Sections [4(3)](#DLM392409), [11](#DLM392437), [12](#DLM392443), and [19](#DLM392460) come into force on the day that is 2 months after the date on which this Act receives the Royal assent.
+(1) [Sections 4(3)](#DLM392409), [11](#DLM392437), [12](#DLM392443), and [19](#DLM392460) come into force on the day that is 2 months after the date on which this Act receives the Royal assent.
 
-(2) Sections [4(2)](#DLM392409), [5 to 7](#DLM392420), [9](#DLM392432), [13 to 18](#DLM392444), [20](#DLM392461), and [22](#DLM392468) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+(2) [Sections 4(2)](#DLM392409), [5 to 7](#DLM392420), [9](#DLM392432), [13 to 18](#DLM392444), [20](#DLM392461), and [22](#DLM392468) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Sections 4(2), 6, 9, 18, 20, and 22: brought into force, on 18 June 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) of the Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+- Sections 5 and 7: brought into force, on 11 August 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435719) of the Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
+
+</details>
 
 <a id="DLM392408"></a>
 
@@ -39,23 +52,17 @@ This Act is the Financial Reporting Amendment Act 2006.
 
 This Act amends the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
-OIC
-
-[Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
-
-Affects sections 13 to 17
-
 <a id="DLM392409"></a>
 
 #### 4 Interpretation
 
-(1) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by repealing the definition of **exempt company** and substituting the following definition:
+(1) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by repealing the definition of **exempt company** and substituting the following definition:
 
 > **exempt company** has the meaning given to it by section 6A
 
 .
 
-(2) Section [2(1)](#DLM392407) is amended by inserting the following definitions in their appropriate alphabetical order:
+(2) [Section 2(1)](#DLM392407) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **infringement fee**, in relation to an infringement offence, means $7,000
 >
@@ -65,7 +72,7 @@ Affects sections 13 to 17
 
 .
 
-(3) Section [2(1)](#DLM392407) is amended by repealing the definition of **turnover** and substituting the following definition:
+(3) [Section 2(1)](#DLM392407) is amended by repealing the definition of **turnover** and substituting the following definition:
 
 > **turnover**—
 >
@@ -78,7 +85,7 @@ Affects sections 13 to 17
 
 #### 5 Meaning of issuer
 
-Section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by inserting the following paragraph after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+[Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) every recipient of money from a conduit issuer (within the meaning of section 4A):
 
@@ -88,7 +95,7 @@ Section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 6 New sections 4A to 4D inserted
 
-The following sections are inserted after section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following sections are inserted after [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 4A Recipients of money from conduit issuers
 >
@@ -139,7 +146,7 @@ The following sections are inserted after section [4](https://github.com/joshmca
 
 #### 7 Persons ceasing to be issuers during accounting period
 
-Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by adding the following subsection as subsection (2):
+[Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by adding the following subsection as subsection (2):
 
 > (2) However, this section does not apply to a person who ceases to be an issuer as a result of an exemption under section 4B.
 
@@ -147,7 +154,7 @@ Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 
 #### 8 New section 6A inserted
 
-The following section is inserted after section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following section is inserted after [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 6A Meaning of exempt company
 >
@@ -173,7 +180,7 @@ The following section is inserted after section [6](https://github.com/joshmcart
 
 #### 9 New section 10A inserted
 
-The following section is inserted after section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following section is inserted after [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 10A Non-active entities not required to prepare financial statements
 >
@@ -201,13 +208,13 @@ The following section is inserted after section [10](https://github.com/joshmcar
 
 #### 10 Obligation to prepare group financial statements
 
-Section [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “and a balance date if the only shareholders of the company at that balance date” and substituting “if, on the balance date of the company, the company is not an issuer and the only shareholders of the company”.
+[Section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “and a balance date if the only shareholders of the company at that balance date” and substituting “if, on the balance date of the company, the company is not an issuer and the only shareholders of the company”.
 
 <a id="DLM392437"></a>
 
 #### 11 New sections 19 and 19A substituted
 
-Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed and the following sections are substituted:
+[Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed and the following sections are substituted:
 
 > #### 19 Overseas companies and certain other companies to register financial statements
 >
@@ -260,106 +267,73 @@ Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 12 Fees
 
-Section [20(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “section 19(2)” and substituting “section 19(3)”.
+[Section 20(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “section 19(2)” and substituting “section 19(3)”.
 
 <a id="DLM392444"></a>
 
 #### 13 Functions of Board
 
-Section [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by inserting the following paragraph after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+<details><summary>Amendment history</summary>
 
-> - (ea) to grant exemptions under section 29A:
+- Section 13: repealed (without coming into force), on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM392445"></a>
 
 #### 14 New sections 29A to 29D inserted
 
-The following sections are inserted after section [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+<details><summary>Amendment history</summary>
 
-> #### 29A Board may grant exemptions
->
-> (1) The Board may, by notice in the *Gazette*, exempt the directors of any class of reporting entities from ensuring that financial statements or group financial statements comply with any provision of an applicable financial reporting standard.
->
-> (2) The Board must not grant an exemption under this section unless it is satisfied that—
->
-> - (a) compliance with the relevant provision would, in the circumstances, result in financial statements or group financial statements that are misleading in a material way or are likely to be misleading in a material way; and
-> - (b) the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption; and
-> - (c) the person who applied for the exemption (if any) has taken reasonable steps to consult with persons or organisations or representatives of persons or organisations who, in the opinion of the Board, would be affected by the exemption.
->
-> (3) The exemption may be granted on any terms and conditions that the Board thinks fit.
->
-> (4) The Board may give notice of the exemption in any publications it thinks fit (in addition to notifying the exemption in the *Gazette*).
->
-> (5) The Board may vary or revoke an exemption in the same way as an exemption may be granted under this section.
->
-> #### 29B Exemption may apply to accounting period before exemption is granted
->
-> An exemption under section 29A may, if the Board thinks fit, apply to an accounting period that commenced before the exemption is granted (including an accounting period that ended before the exemption is granted) if,—
->
-> - (a) in the case of copies of financial statements or group financial statements for that period that are required to be delivered for registration under section 18 or 19, the exemption is granted before those documents are required to be delivered for registration under those sections; or
-> - (b) in any other case, the exemption is granted before the financial statements or group financial statements for that period are required to be completed.
->
-> #### 29C Failure to comply with applicable financial reporting standard must be disregarded if directors of reporting entity are exempt
->
-> In considering whether the financial statements of a reporting entity, or group financial statements of a group comprising a reporting entity and its subsidiaries, comply with generally accepted accounting practice or applicable financial reporting standards (or both), a failure of the financial statements or group financial statements to comply with a provision of an applicable financial reporting standard must be disregarded if the directors of the reporting entity—
->
-> - (a) are exempted under section 29A from ensuring that the financial statements or group financial statements comply with the provision of the applicable financial reporting standard; and
-> - (b) comply with the terms and conditions of that exemption.
->
-> #### 29D Board must notify reasons for exemption
->
-> (1) The Board's reasons for granting an exemption under section 29A (including why the exemption is appropriate) must be notified in the *Gazette* together with the exemption.
->
-> (2) However, the Board may defer notifying or not notify the reasons for granting an exemption if the Board is satisfied that it is proper to do so on the ground of commercial confidentiality.
+- Section 14: repealed (without coming into force), on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM392450"></a>
 
 #### 15 Consultation
 
-(1) Section [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) and substituting the following paragraphs:
+<details><summary>Amendment history</summary>
 
-> - (c) revoke the approval of any approved financial reporting standard; or
-> - (d) grant, amend, or revoke an exemption under section 29A.
+- Section 15: repealed (without coming into force), on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-(2) Section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by inserting the following subsection after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+</details>
 
-> (1A) The Board must, in deciding whether or not to grant, amend, or revoke an exemption under section 29A, consult with the Reserve Bank of New Zealand if the exemption concerns a registered bank (within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989).
+*\[Repealed\]*
 
 <a id="DLM392451"></a>
 
 #### 16 New section 33 substituted
 
-Section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 33 Disallowance of determinations and exemptions by House of Representatives
->
-> (1) The Regulations (Disallowance) Act 1989 applies to—
->
-> - (a) the following determinations of the Board as if the determination were a regulation within the meaning of that Act:
->   - (i) any approval of a financial reporting standard and any amendment to an approved financial reporting standard:
->   - (ii) any revocation of an approval of an approved financial reporting standard:
->   - (iii) any determination made under section 27(3A):
-> - (b) any notice published in the *Gazette* under section 29A (which relates to exemptions) as if the notice were a regulation within the meaning of that Act.
->
-> (2) The determinations and notices referred to in subsection (1) are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- Section 16: repealed (without coming into force), on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM392453"></a>
 
 #### 17 Certificates of Board
 
-Section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by inserting the following paragraph after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+<details><summary>Amendment history</summary>
 
-> - (ba) the granting, amendment, or revocation of an exemption under section 29A or the accounting period or interim accounting period in relation to which an exemption under that section applies; or
+- Section 17: repealed (without coming into force), on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM392454"></a>
 
 #### 18 New sections 35A to 35E inserted
 
-The following sections are inserted before section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following sections are inserted before [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 35A Securities Commission may grant exemptions to directors of issuers that are incorporated or constituted outside New Zealand
 >
@@ -423,15 +397,15 @@ The following sections are inserted before section [36](https://github.com/joshm
 
 #### 19 Offences by directors of overseas companies and subsidiaries of overseas companies
 
-(1) The heading to section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “**subsidiaries of overseas companies**” and substituting “**other companies to which section 19 applies**”.
+(1) The heading to [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “**subsidiaries of overseas companies**” and substituting “**other companies to which section 19 applies**”.
 
-(2) Section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “subsection (2) of that section” and substituting “subsection (3) of that section”.
+(2) [Section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by omitting “subsection (2) of that section” and substituting “subsection (3) of that section”.
 
 <a id="DLM392461"></a>
 
 #### 20 New sections 41A to 41D inserted
 
-The following sections are inserted after section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following sections are inserted after [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 41A Infringement offences
 >
@@ -487,7 +461,7 @@ The following sections are inserted after section [41](https://github.com/joshmc
 
 #### 21 New section 42B inserted
 
-The following section is inserted after section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+The following section is inserted after [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 
 > #### 42B Regulations
 >
@@ -509,7 +483,7 @@ The following section is inserted after section [42A](https://github.com/joshmca
 
 (1) This section amends the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(2) The definition of **infringement notice** in section [2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749) is amended by inserting the following paragraph after paragraph (b):
+(2) The definition of **infringement notice** in [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749) is amended by inserting the following paragraph after paragraph (b):
 
 > - (ba) section 41B of the Financial Reporting Act 1993; or
 
@@ -523,21 +497,33 @@ The following section is inserted after section [42A](https://github.com/joshmca
 
 #### 23 Accounting periods to which amendments apply
 
-(1) Sections [4(1)](#DLM392409) and [(3)](#DLM392408), [8](#DLM392429), [9](#DLM392432), [11](#DLM392437), [12](#DLM392443), and [19](#DLM392460) apply in respect of—
+(1) [Sections 4(1)](#DLM392409) and [(3)](#DLM392408), [8](#DLM392429), [9](#DLM392432), [11](#DLM392437), [12](#DLM392443), and [19](#DLM392460) apply in respect of—
 
 - (a) accounting periods that have not ended at the respective commencement of those provisions; and
 - (b) accounting periods that commence after the respective commencement of those provisions.
 
-(2) The requirements and provisions that would have applied if the provisions referred to in subsection [(1)](#DLM392470) had not been enacted continue to apply in respect of accounting periods that ended on or before the respective commencement of those provisions.
+(2) The requirements and provisions that would have applied if the provisions referred to in subsection (1) had not been enacted continue to apply in respect of accounting periods that ended on or before the respective commencement of those provisions.
 
-(3) Sections [4(2)](#DLM392409), [5 to 7](#DLM392420), [10](#DLM392436), [20](#DLM392461), and [22](#DLM392468) apply in respect of accounting periods that commence after the respective commencement of those provisions.
+(3) [Sections 4(2)](#DLM392409), [5 to 7](#DLM392420), [10](#DLM392436), [20](#DLM392461), and [22](#DLM392468) apply in respect of accounting periods that commence after the respective commencement of those provisions.
 
-(4) The requirements and provisions that would have applied if the provisions referred to in subsection [(3)](#DLM392470) had not been enacted continue to apply in respect of accounting periods that commenced on or before the respective commencement of those provisions.
+(4) The requirements and provisions that would have applied if the provisions referred to in subsection (3) had not been enacted continue to apply in respect of accounting periods that commenced on or before the respective commencement of those provisions.
 
 (5) Nothing in this Act limits sections 4C, 29B, and 35D of the principal Act (which allow an exemption to apply to an accounting period before the exemption is granted regardless of whether that accounting period commences before or after the respective commencement of those provisions).
 
-**Legislative history**
+**Notes**
 
-14 November 2006 Divided from Business Law Reform Bill (Bill 64-2) as Bill 64-3C
+### 1 General
 
-15 November 2006 Third reading
+This is an eprint of the Financial Reporting Amendment Act 2006. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+[Financial Reporting Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md#DLM435712) (SR 2007/110)
