@@ -9,9 +9,9 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 17 August 1989
 
@@ -71,8 +71,8 @@ In this Act, unless the context otherwise requires,—
 
 **generally accepted accounting practice** means—
 
-- (a) approved financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to licensing trusts or community trusts (as the case may require); and
-- (b) in relation to matters for which no provision is made in approved financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
+- (a) financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to licensing trusts or community trusts (as the case may require); and
+- (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
   - (i) are appropriate to the licensing trust or community trust; and
   - (ii) have authoritative support within the accounting profession in New Zealand
 
@@ -173,6 +173,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **defence area**: amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2 **Defence Council**: repealed, on 1 April 2000, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 2 **generally accepted accounting practice**: inserted, on 1 April 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 2 **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 2 **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2 **guardian**: inserted, on 1 December 1999, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 2 **guardian**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -6801,7 +6803,7 @@ Constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*G
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 20 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6813,7 +6815,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -6841,6 +6843,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123): [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md)
 
