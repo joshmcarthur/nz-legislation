@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2010-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 November 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 24 December 2002
 
@@ -115,8 +115,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **generally accepted accounting practice** means—
 
-- (a) approved financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to local authorities and council-controlled organisations; and
-- (b) in relation to matters for which no provision is made in approved financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
+- (a) financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) so far as those standards apply to local authorities and council-controlled organisations; and
+- (b) in relation to matters for which no provision is made in financial reporting standards (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) and that are not subject to any applicable rule of law, accounting policies that—
   - (i) are appropriate to the local authority or council-controlled organisation; and
   - (ii) have authoritative support within the accounting profession in New Zealand
 
@@ -248,6 +248,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **community facilities**: substituted, on 28 June 2006, by [section 4(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **community outcomes**: substituted, on 27 November 2010, by [section 4(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **equity security**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(1) **long-term council community plan**: repealed, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **long-term plan**: inserted, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **lump sum contribution**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
@@ -1979,7 +1981,7 @@ A summary of the information contained in a statement of proposal must—
 (7) A long-term plan adopted under this section must—
 
 - (a) cover a period of not less than 10 consecutive financial years; and
-- (b) include the information required by [Part 1](#DLM176047) of Schedule 10.
+- (b) include the information required by [Part 1](#DLM3419209) of Schedule 10.
 
 (8) A local authority must, in complying with the requirements of this Act in relation to the preparation and adoption of a long-term plan, act in such manner, and include in that plan such detail, as the local authority considers on reasonable grounds to be appropriate.
 
@@ -2145,7 +2147,7 @@ A summary of the information contained in a statement of proposal must—
 
 #### 98 Annual report
 
-(1) A local authority must prepare and adopt in respect of each financial year an annual report containing in respect of that year the information required by [Part 3](#DLM176073) of Schedule 10.
+(1) A local authority must prepare and adopt in respect of each financial year an annual report containing in respect of that year the information required by [Part 3](#DLM3419233) of Schedule 10.
 
 (2) The purposes of an annual report are—
 
@@ -2183,7 +2185,7 @@ A summary of the information contained in a statement of proposal must—
 
 - (a) the financial statements referred to in [clause 29](#DLM3419240) of Schedule 10; and
 - (b) the statement about budgeted and actual capital expenditure referred to in [clause 24](#DLM3419235)of Schedule 10; and
-- (c) the funding impact statement referred to in [clause 30](#DLM3419241) of Schedule 10; and
+- (c) the funding impact statement referred to in [clause 3](#DLM3419241)0 of Schedule 10; and
 - (d) the local authority's compliance with the requirements of [Schedule 10](#DLM3418900) that are applicable to the annual report.
 
 (2) In addition to the information required by [section 98(5)](#DLM172354), the summary required by section 98(4)(b) must contain the auditor's report on whether the summary represents, fairly and consistently, the information regarding the major matters dealt with in the annual report.
@@ -2193,6 +2195,28 @@ A summary of the information contained in a statement of proposal must—
 <details><summary>Amendment history</summary>
 
 - Section 99(1): substituted, on 27 November 2010, by [section 16](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922435) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
+
+<a id="DLM3863303"></a>
+
+#### 99A Pre-election report
+
+(1) The chief executive of a local authority must prepare a pre-election report containing the information required by [clause 36](#DLM3419249) of Schedule 10.
+
+(2) However, the chief executive of a local authority that has an ordinarily resident population of fewer than 20 000 people need not comply with [clause 36(1)(a) and (2)](#DLM3419249) of Schedule 10 for the financial year ending in the same year as the election.
+
+(3) Instead of complying with [clause 36(1)(a) and (2)](#DLM3419249) of Schedule 10, the chief executive of the local authority referred to in subsection (2) may include in a pre-election report the information set out in [clause 37](#DLM3419250) of Schedule 10.
+
+(4) The purpose of a pre-election report is to provide information to promote public discussion about the issues facing the local authority.
+
+(5) A pre-election report must be completed and published no later than the day that is 2 weeks before the nomination day for a triennial general election of members of a local authority under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+
+(6) A pre-election report must not contain a statement by, or a photograph of, an elected member of the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 99A: inserted, on 1 July 2011, by [section 17](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922436) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
 
@@ -7836,7 +7860,7 @@ The following provisions apply to each reorganisation scheme unless amended or d
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 69(6): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 3 clause 69(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -8833,7 +8857,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 | --- |
 | **Declaration by mayor or chairperson or member** |
 | “I, AB, declare that I will faithfully and impartially, and according to the best of my skill and judgment, execute and perform, in the best interests of \[*region or district*\], the powers, authorities, and duties vested in, or imposed upon, me as \[*mayor or chairperson or member*\] of the \[*local authority*\] by virtue of the Local Government Act 2002, the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or any other Act |
-| Dated at \[*place*\] this \[*number*\] day of \[*month*\] \[*year*\] |
+| Dated at: \[*place, date*\] |
 | Signature: |
 | Signed in the presence of: |
 | CD, \[*mayor or chairperson or member or chief executive of local authority*\]”. |
@@ -9729,12 +9753,12 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 clause 6 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 9 clause 6(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 9 clause 6(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 9 clause 6 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 9 clause 6(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 9 clause 6(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 9 clause 6(3): amended (with effect on 1 April 2008), on 7 September 2010 (applies for the 2008–09 and later income years), by [section 211(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546460) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 9 clause 6(3): amended (with effect on 1 April 2005), on 7 September 2010 (applies for the 2005–06 and later income years), by [section 211(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546460) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 9 clause 6(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 9 clause 6(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -9742,7 +9766,7 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 ## Schedule 10 Long-term plans, annual plans, and annual reports
 
-[ss 5(2)](#DLM170881), [75(f)](#DLM172316), [85(2)](#DLM172332), [93(7)(b)](#DLM172344), [95(6)(c)](#DLM172347), [98(1)](#DLM172354), 99A(1)
+[ss 5(2)](#DLM170881), [75(f)](#DLM172316), [85(2)](#DLM172332), [93(7)(b)](#DLM172344), [95(6)(c)](#DLM172347), [98(1)](#DLM172354), [99A(1)](#DLM3863303)
 
 <details><summary>Amendment history</summary>
 
@@ -15519,7 +15543,7 @@ A local authority is not required to comply with, or complete the compliance wit
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -15559,6 +15583,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 [Local Government Act 2002 Amendment Act 2010](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922402) (2010 No 124)
 
