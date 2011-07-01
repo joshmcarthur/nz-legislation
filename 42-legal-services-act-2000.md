@@ -9,9 +9,9 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 14 October 2000
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Legal Services Act 2000: repealed, on 1 July 2011, by [section 145](../2011/4-legal-services-act-2011.md#DLM3143017) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM71810"></a>
 
@@ -3484,7 +3490,7 @@ This Act comes into force on the date immediately after the expiry of the period
 
 ### 1 General
 
-This is a reprint of the Legal Services Act 2000. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services Act 2000. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3524,6 +3530,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 145](../2011/4-legal-services-act-2011.md#DLM3143017)
 
 [Legal Services Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/69-legal-services-amendment-act-2009.md) (2009 No 69)
 
