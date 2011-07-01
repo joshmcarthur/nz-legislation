@@ -10,15 +10,15 @@ gazetted: "2007-06-07"
 
 # Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/151/en/2008-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/151-securities-act-registered-banks-futures-contracts-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/151/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2008
+**Version as at:** 1 July 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -42,7 +42,7 @@ This notice comes into force on the day after the date of its notification in th
 
 This notice expires on the close of 31 July 2012.
 
-2012-08-01
+2017-06-01
 
 [Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007](#DLM439201)
 
@@ -60,13 +60,19 @@ This notice expires on the close of 31 July 2012.
 
 **recognised exchange** means an authorised futures exchange or any exchange in a country other than New Zealand that is authorised by the laws of that country to operate as a futures exchange
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
 **specified futures contract** means a futures contract other than one that is made on or effected through a recognised exchange
 
 **specified security** means each agreement and contract of the type described in [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988.
 
 (2) Any term or expression that is defined in the Act, [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, or the Regulations and used, but not defined, in this notice has the same meaning as in the Act, [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, or the Regulations, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **Regulations**: substituted, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md) of the Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011 (SR 2011/239).
+
+</details>
 
 <a id="DLM439223"></a>
 
@@ -75,7 +81,13 @@ This notice expires on the close of 31 July 2012.
 Every registered bank, and every person acting on behalf of a registered bank, is exempt, in respect of specified futures contracts or specified securities, from—
 
 - (a) [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act to the extent that every authorised advertisement relating to specified futures contracts or specified securities must refer to the registered bank's current disclosure statement published pursuant to [section 81](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387) of the Reserve Bank of New Zealand Act 1989; and
-- (b) [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and from the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)).
+- (b) [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and from the Regulations (except [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(b): amended, on 1 July 2011, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md) of the Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011 (SR 2011/239).
+
+</details>
 
 <a id="DLM439224"></a>
 
@@ -125,13 +137,17 @@ The exemption in [clause 5(a)](#DLM439223) is subject to the condition that ever
 
 [cl 7(1)(c)](#DLM439225)
 
-<a id="DLM1233708"></a>
+<details><summary>Amendment history</summary>
 
-##### **Important information** *(The information in this section is required under the Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007.)*
+- Schedule: substituted, on 1 July 2011, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md) of the Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011 (SR 2011/239).
+
+</details>
+
+**Important information**: The information in this section is required under the [Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007](#DLM439201).
 
 Decisions to enter into derivative or futures contracts are very important. They often have significant consequences. Read all documents carefully. Ask questions. Seek independent advice before committing yourself.
 
-<a id="DLM1233709"></a>
+<a id="DLM3906811"></a>
 
 ###### Choosing a product
 
@@ -141,30 +157,42 @@ When deciding whether to enter into a derivative or futures contract, consider c
 
 In addition to the information in this document, important information can be found in the current disclosure statement of \[*registered bank's name to be included here*\] that is published pursuant to the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). You are entitled to a copy of that disclosure statement on request.
 
-<a id="DLM1233710"></a>
+<a id="DLM3906812"></a>
 
-###### Choosing an investment adviser
+###### Financial advisers can help you make financial decisions
 
-Your adviser must provide you with a written disclosure statement setting out his or her experience and qualifications to give advice. That document will include—
+Using a financial adviser cannot prevent you from losing money, but it should help you make better decisions about entering into derivative or futures contracts.
 
-- the fees the adviser will charge; and
-- whether the adviser is a member of a professional body that is relevant to the provision of investment advice; and
-- whether the adviser has professional indemnity insurance, and the nature and scope of that insurance; and
-- whether dispute resolution facilities are available to the adviser's clients; and
-- whether the investment adviser—
-  - has any conviction for dishonesty; or
-  - has been adjudged bankrupt; or
-  - has been placed in statutory management or receivership; or
-  - has been the subject of an adverse finding by a court in any proceeding that has been taken against the investment adviser in the adviser's professional capacity; or
-  - has been expelled from, or has been prohibited from being a member of, a professional body; and
-- whether the adviser gives advice only about particular types of derivatives, futures contracts, or other investments; and
-- whether the advice is limited to the derivatives, futures contracts, or other investments offered by 1 or more particular financial organisations; and
-- whether the adviser will receive a commission or other benefit from advising you; and
-- the methods employed by the investment adviser if he or she receives any money or assets on your behalf.
+Tell the financial adviser what your purpose in entering into derivative or futures contracts is. This is important because different derivative and futures contracts are suitable for different purposes.
 
-It is important that you receive a copy of this disclosure statement from an investment adviser.
+A person advising you on derivative or futures contracts should be either—
 
-Tell the adviser what your purpose in entering into derivatives or futures contracts is. This is important because different derivatives and futures contracts are suitable for different purposes.
+- an entity that is authorised to carry on the business of dealing in futures contracts (**authorised futures dealer**), including an employee of the authorised futures dealer; or
+- a financial adviser.
+
+Financial advisers are regulated by the Financial Markets Authority to varying levels, depending on the type of adviser and the nature of the services they provide. Some financial advisers are only allowed to provide advice on a limited range of products.
+
+When seeking or receiving advice on derivative or futures contracts, you should check—
+
+- the type of adviser you are dealing with:
+- the services the adviser can provide you with:
+- the products the adviser can advise you on.
+
+A financial adviser who provides you with personalised financial adviser services may be required to give you a disclosure statement covering these and other matters. When dealing with an authorised futures dealer, you should ask about these matters. You should also ask your adviser about how he or she is paid and any conflicts of interest he or she may have.
+
+Financial advisers (or the financial service provider they work for) and authorised futures dealers should have a complaints process in place and must also belong to a dispute resolution scheme if they provide services to retail clients. So if there is a dispute over a service that has been provided, you can ask someone who is independent to resolve it.
+
+Most financial advisers (or the financial service provider they work for) and authorised futures dealers must also be registered on the financial service providers register. You can search for information about registered financial service providers at http://www.fspr.govt.nz
+
+You can also complain to the Financial Markets Authority if you have concerns about the behaviour of an authorised futures dealer or a financial adviser.
+
+<a id="DLM3906814"></a>
+
+###### The Financial Markets Authority regulates conduct in financial markets
+
+The Financial Markets Authority regulates conduct in New Zealand’s financial markets. The Financial Markets Authority’s main objective is to promote and facilitate the development of fair, efficient, and transparent financial markets.
+
+For more information about investing and financial advisers, go to http://www.fma.govt.nz
 
 Dated at Wellington this 5th day of June 2007.
 
@@ -177,6 +205,10 @@ C A N Beyer,<br>Member.
 <a id="DLM439229"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md)**
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 31 July 2012, relates to non-exchange traded futures contracts and to contracts of the type described in [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988. The notice exempts registered banks, subject to conditions, from—
 
@@ -199,17 +231,56 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - the exemptions have been granted in conjunction with an authorisation under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md). The combined effect of the 2 notices is to provide clarity as to the regulatory treatment of certain derivative products, which will give registered banks greater certainty about their obligations when offering and dealing in these products:
 - the exemptions will assist members of the public who may wish to subscribe for these derivative products by requiring registered banks to provide investors with a disclosure document that is aimed at the prudent but non-expert investor, and that clearly explains the products being offered, and the risks and potential benefits of investing in these.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md)**
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 June 2007.
+
+**Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011**
+
+Pursuant to sections 70B and 70D, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
+
+**Notice**
+
+<a id="DLM3906823"></a>
+
+#### 1 Title
+
+This notice is the [Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md).
+
+<a id="DLM3906824"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 1 July 2011.
+
+<a id="DLM3906826"></a>
+
+#### 7 Transitional provision
+
+(1) A registered bank may, for the purposes of clause 7(1)(c) of the principal notice, include at the front of a disclosure document a statement in the form set out in either of the following if the disclosure statement is dated before 1 August 2011:
+
+- (a) the Schedule of the principal notice as in force before 1 July 2011; or
+- (b) the Schedule of the principal notice as substituted by this notice.
+
+(2) However, a disclosure document provided to a person for the purposes of the principal notice after 31 December 2011 must include at the front of the disclosure document a statement in the form set out in the Schedule of the principal notice as substituted by this notice.
+
+Dated at Wellington this 28th day of June 2011.
+
+Sean Hughes,<br>Chief Executive.
+
+Date of notification in *Gazette*: 30 June 2011.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007. The reprint incorporates all the amendments to the Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007 as at 16 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Registered Banks Futures Contracts) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -219,7 +290,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -247,3 +318,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Registered Banks Futures Contracts) Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/239-securities-act-registered-banks-futures-contracts-exemption-amendment-notice.md) (SR 2011/239)
