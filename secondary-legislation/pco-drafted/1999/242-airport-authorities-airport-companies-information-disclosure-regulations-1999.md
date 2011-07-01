@@ -10,9 +10,9 @@ gazetted: "1999-07-29"
 
 # Airport Authorities (Airport Companies Information Disclosure) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/242/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -57,7 +57,7 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 
 **Act** means the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823)
 
-**applicable financial reporting standard**, in relation to an airport company and to an accounting period of an airport company, means an approved financial reporting standard (within the meaning of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) that applies to the airport company and the accounting period in accordance with a determination of the Accounting Standards Review Board for the time being in force or any election made under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act
+**applicable financial reporting standard** in relation to an airport company and to an accounting period of an airport company, means a financial reporting standard (within the meaning of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) that applies to the airport company and the accounting period in accordance with the financial reporting standard, a determination of the External Reporting Board for the time being in force, or any election made under [section 28(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act
 
 **balance date**, in relation to an airport company, means—
 
@@ -85,6 +85,7 @@ Pursuant to [section 9A](../../../act/public/1966/51-airport-authorities-act-196
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **applicable financial reporting standard**: substituted, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Regulation 2(1) **qualified auditor**: amended, on 1 July 2001, by [section 53](../../../act/public/2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Regulation 2(1) **SSAP 23**: amended, on 7 July 2010, by [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 
@@ -284,7 +285,13 @@ An airport company that is not a specified airport company must complete disclos
 
 (3) The Secretary for Transport may, by notice in the *Gazette*, amend or revoke a guideline.
 
-(4) Before issuing or amending a guideline, the Secretary for Transport must consult the Accounting Standards Review Board (established under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)), if the Secretary considers that the guideline or amendment may limit or affect the application, under these regulations, of generally accepted accounting practice to airport companies.
+(4) Before issuing or amending a guideline, the Secretary for Transport must consult the External Reporting Board (established under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)), if the Secretary considers that the guideline or amendment may limit or affect the application, under these regulations, of generally accepted accounting practice to airport companies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(4): amended, on 1 July 2011, by [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+</details>
 
 <a id="DLM290186"></a>
 
@@ -314,7 +321,7 @@ An airport company that complies with a guideline issued under [regulation 17](#
 
 <a id="DLM2095103"></a>
 
-#### Interpretation
+#### 1 Interpretation
 
 In this Schedule, unless the context otherwise requires,—
 
@@ -331,7 +338,7 @@ In this Schedule, unless the context otherwise requires,—
 
 <a id="DLM2095104"></a>
 
-#### Charges for identified airport activities
+#### 2 Charges for identified airport activities
 
 (1) The price per unit of the following charges payable to the specified airport company:
 
@@ -348,7 +355,7 @@ In this Schedule, unless the context otherwise requires,—
 
 <a id="DLM2095105"></a>
 
-#### Passenger charges
+#### 3 Passenger charges
 
 (1) The price per unit of passenger charges payable to the specified airport company.
 
@@ -361,19 +368,19 @@ In this Schedule, unless the context otherwise requires,—
 
 <a id="DLM2095106"></a>
 
-#### Allocation of assets
+#### 4 Allocation of assets
 
 The basis for allocating assets to each identified airport activity.
 
 <a id="DLM2095107"></a>
 
-#### Asset revaluation
+#### 5 Asset revaluation
 
 If an asset used in the specified airport company's identified airport activities has been revalued, the date of the revaluation, the date of any report on which the revaluation was based, and the new value of the asset.
 
 <a id="DLM2095108"></a>
 
-#### Operating costs
+#### 6 Operating costs
 
 (1) The following operating costs in relation to airfield activities, aircraft and freight activities, and specified passenger terminal activities:
 
@@ -433,7 +440,7 @@ Date of notification in *Gazette*: 29 July 1999.
 
 ### 1 General
 
-This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Airport Authorities (Airport Companies Information Disclosure) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -473,6 +480,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 11](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043114)
 
