@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers and Financial Advisers Transitional Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2010-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/233/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2010
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -70,13 +70,17 @@ In these regulations, unless the context requires otherwise, **FAA** means the [
 
 #### 5 Transitional application of section 20D of FAA
 
-(1) During the period on and from 16 August 2010 until the commencement of [sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA, [section 20D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be applied as if sections 17 to 20 of the FAA were in force.
-
-(2) This regulation expires on 1 July 2011.
-
 2011-07-01
 
 [Financial Service Providers and Financial Advisers Transitional Regulations 2010](#DLM3145333)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: expired, on 1 July 2011, by [regulation 5(2)](#DLM3145333).
+
+</details>
+
+*\[Expired\]*
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -88,7 +92,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers and Financial Advisers Transitional Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Service Providers and Financial Advisers Transitional Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -100,7 +104,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -129,4 +133,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Financial Service Providers and Financial Advisers Transitional Regulations 2010 (SR 2010/233): [clause 4(2)](#DLM3145310)
+Financial Service Providers and Financial Advisers Transitional Regulations 2010 (SR 2010/233): [regulations 4(2)](#DLM3145310), [5(2)](#DLM3145333)
