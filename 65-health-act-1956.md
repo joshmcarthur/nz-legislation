@@ -9,21 +9,21 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 25 October 1956
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-This Act is administered in the Ministry of Health
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health
 
 An Act to consolidate and amend the law relating to public health
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM305844"></a>
 
@@ -31,7 +31,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Health Act 1956.
 
-(2) Except as provided in section [113](#DLM307985) hereof, this Act shall come into force on the 1st day of January 1957.
+(2) Except as provided in [section 113](#DLM307985), this Act shall come into force on 1 January 1957.
 
 <a id="DLM305845"></a>
 
@@ -39,270 +39,119 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Aerodrome** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**aerodrome** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-<details><summary>Amendment history</summary>
+**aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-- Aerodrome: in this definition a reference to the Civil Aviation Act 1964 were substituted, as from 17 November 1964, for references to the Civil Aviation Act 1948 pursuant to section 34 Civil Aviation Act 1964 (1964 No 68). That reference was in turn substituted, as from 1 September 1990, by references to the “Civil Aviation Act 1990” pursuant to section [101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) Civil Aviation Act 1990 (1990 No 98).
+**animal** includes any bird, reptile, amphibian, or insect
 
-</details>
+**carrier**, in relation to any infectious disease, means any person having in his blood, or in his nose or throat, or in his excretions, or in his discharges, the specific infectious agent of that disease, though he may exhibit no other sign or symptom of that disease
 
-**Aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**cleansing**, in relation to any building, includes lime-washing, papering, painting, and the destruction of vermin
 
-<details><summary>Amendment history</summary>
+**communicable disease** includes any infectious disease, tuberculosis, venereal disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
 
-- Aircraft: in this definition a reference to the Civil Aviation Act 1964 were substituted, as from 17 November 1964, for references to the Civil Aviation Act 1948 pursuant to section 34 Civil Aviation Act 1964 (1964 No 68). That reference was in turn substituted, as from 1 September 1990, by references to the “Civil Aviation Act 1990” pursuant to section [101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) Civil Aviation Act 1990 (1990 No 98).
-
-</details>
-
-**Animal** includes any bird, reptile, amphibian, or insect
-
-**Board**
-
-<details><summary>Amendment history</summary>
-
-- Board: this definition was omitted, as from 1 October 1988, by section [4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99).
-
-</details>
-
-**Carrier**, in relation to any infectious disease, means any person having in his blood, or in his nose or throat, or in his excretions, or in his discharges, the specific infectious agent of that disease, though he may exhibit no other sign or symptom of that disease
-
-**Chemical works**
-
-<details><summary>Amendment history</summary>
-
-- Chemical works: this definition was omitted, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31).
-
-</details>
-
-**Cleansing**, in relation to any building, includes lime-washing, papering, painting, and the destruction of vermin
-
-**Communicable disease** includes any infectious disease, tuberculosis, venereal disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
-
-**Contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease within a period not exceeding the prescribed period of incubation of that disease
+**contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease within a period not exceeding the prescribed period of incubation of that disease
 
 **craft** means an aircraft, ship, or other device or machine, that can be used to carry or transport people or goods—
 
 - (a) by air; or
 - (b) on or under water
 
-<details><summary>Amendment history</summary>
-
-- craft: this definition was inserted, as from 19 December 2006, by section [4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
-
-</details>
-
 **Director-General** means the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
-<details><summary>Amendment history</summary>
+**district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-- Director-General: the original definition was amended, as from 30 November 1979, by section 2(2) Health Amendment Act 1979 (1979 No 64).
-- Director-General: this definition was substituted, as from 1 July 1993, by section [2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
+**dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
 
-</details>
+**environmental health officer** means an environmental health officer appointed under [section 28](#DLM306926) or a health protection officer
 
-**district health board** means a district health board established by or under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006
 
-<details><summary>Amendment history</summary>
+**epidemic notice** means a notice under [section 5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
-- district health board: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+**health protection officer** means a person designated by the Director-General as a health protection officer under this Act
 
-</details>
+**hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
-**Dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
-
-**Environmental Health Officer** means an Environmental Health Officer appointed under section [28](#DLM306926) of this Act or a Health Protection Officer
-
-<details><summary>Amendment history</summary>
-
-- Environmental Health Officer: the original definition was inserted, as from 26 July 1988, by section [2(1)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Environmental Health Officer: this definition was substituted, as from 1 July 1993, by section [2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
-
-</details>
-
-**epidemic management notice** means a notice under section [8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458)
-
-<details><summary>Amendment history</summary>
-
-- epidemic management notice: this definition was inserted, as from 19 December 2006, by section [4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
-
-</details>
-
-**epidemic notice** means a notice under section [5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458)
-
-<details><summary>Amendment history</summary>
-
-- epidemic notice: this definition was inserted, as from 19 December 2006, by section [4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
-
-</details>
-
-**Health Protection Officer** means a person designated by the Director-General as a Health Protection Officer under this Act
-
-<details><summary>Amendment history</summary>
-
-- Health Protection Officer: the original definition was inserted, as from 26 July 1988, by section [2(2)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99)
-- Health Protection Officer: this definition was substituted, as from 1 July 1993, by section [2(3)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
-
-</details>
-
-**hospital** means a hospital care institution within the meaning of section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
-
-<details><summary>Amendment history</summary>
-
-- Hospital: the original definition was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “an area health board or”.
-- Hospital: this definition was substituted, as from 1 July 1993, by section [2(4)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
-- Hospital: this definition was substituted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
-
-</details>
-
-**Infectious disease** means any disease for the time being specified in Part [1](#DLM306473) or Part [2](#DLM306679) of Schedule 1 to this Act
-
-**Inspector**
-
-<details><summary>Amendment history</summary>
-
-- Inspector: this definition was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Inspector: this definition was omitted, as from 26 July 1988, by section [2](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-
-</details>
-
-**Inspector of Health**
-
-<details><summary>Amendment history</summary>
-
-- Inspector of Health: this definition was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Inspector of Health: this definition was omitted, as from 26 July 1988, by section [2](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-
-</details>
+**infectious disease** means any disease for the time being specified in [Part 1](#DLM306473) or [Part 2](#DLM306679) of Schedule 1
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-<details><summary>Amendment history</summary>
+**medical officer of health** means the medical officer of health appointed under this Act for a health district, and includes any deputy medical officer of health; and, for the purposes of [Part 4](#DLM307455), includes any medical practitioner acting under the direction of the medical officer of health
 
-- Local authority: this definition was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Local authority: this definition was substituted, as from 1 July 1993, by section [2(5)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
-- Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
-**Medical Officer of Health** means the Medical Officer of Health appointed under this Act for a health district, and includes any Deputy Medical Officer of Health; and, for the purposes of Part [4](#DLM307455) of this Act, includes any medical practitioner acting under the direction of the Medical Officer of Health
-
-<details><summary>Amendment history</summary>
-
-- Medical Officer of Health: this definition was amended, as from 26 November 1982, by section 2(a) Health Amendment Act 1982 (1982 No 34) by omitting the words “except section 93 thereof,”.
-- Medical Officer of Health: this definition was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or appointed under the Area Health Boards Act 1983 by an area health board”.
-- Medical Officer of Health: this definition was amended, as from 1 July 1993, by section [2(6)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24) by omitting the words “or appointed under the Area Health Boards Act 1983 by an area health board”.
-
-</details>
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
-
-<details><summary>Amendment history</summary>
-
-- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of Health
 
 **Ministry of Health** means the department of the Public Service referred to by that name; and **Ministry** has a corresponding meaning
 
-<details><summary>Amendment history</summary>
+**notifiable disease** means any notifiable infectious disease, and any disease for the time being specified in [Schedule 2](#DLM308746)
 
-- Ministry of Health: this definition was inserted, as from 1 July 1993, by section [2(7)](../1993/24-health-amendment-act-1993.md#DLM295792) Health Amendment Act 1993 (1993 No 24).
+**notifiable infectious disease** means any infectious disease for the time being specified in [Part 1](#DLM308730) of Schedule 1
 
-</details>
+**offensive trade** means any trade, business, manufacture, or undertaking for the time being specified in [Schedule 3](#DLM308754)
 
-**Notifiable disease** means any notifiable infectious disease, and any disease for the time being specified in Schedule [2](#DLM308746) to this Act
-
-**Notifiable infectious disease** means any infectious disease for the time being specified in Part [1](#DLM308730) of Schedule 1 to this Act
-
-**Noxious or offensive gas**
-
-<details><summary>Amendment history</summary>
-
-- Noxious or offensive gas: this definition was omitted, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31).
-
-</details>
-
-**Offensive trade** means any trade, business, manufacture, or undertaking for the time being specified in Schedule [3](#DLM308754) to this Act
-
-**Owner**, in relation to any land or premises, means the person for the time being entitled to receive the rent of the land or premises, whether on his own account or as the agent of or trustee for any other person, or who would be so entitled if the land or premises were let at a rent, and includes any person for the time being registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as the proprietor of the land or premises
+**owner**, in relation to any land or premises, means the person for the time being entitled to receive the rent of the land or premises, whether on his own account or as the agent of or trustee for any other person, or who would be so entitled if the land or premises were let at a rent, and includes any person for the time being registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as the proprietor of the land or premises
 
 **passenger**, in relation to a craft means any person in or on it who is not a member of its crew
 
-<details><summary>Amendment history</summary>
+**personal health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-- passenger: this definition was inserted, as from 19 December 2006, by section [4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
+**personal health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-</details>
+**premises** includes a ship or an aircraft
 
-**personal health** has the same meaning as in section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**prescribed** means prescribed by this Act or by regulations or bylaws thereunder
 
-<details><summary>Amendment history</summary>
+**public health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-- personal health: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+**public health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-</details>
+**quarantinable disease** means a disease stated in [Part 3](#DLM308744) of Schedule 1
 
-**personal health services** has the same meaning as in section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**ship** includes every description of vessel used in navigation
 
-<details><summary>Amendment history</summary>
+**smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion
 
-- personal health services: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+**venereal disease** means gonorrhoea, gonorrhoeal ophthalmia, syphilis, soft chancre, venereal warts, or venereal granuloma.
 
-</details>
+(2) If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
-**Port Health Officer**
+(3) The Governor-General may, by Order in Council, amend [Part 3](#DLM308744) of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease.
 
-<details><summary>Amendment history</summary>
-
-- Port Health Officer: this definition was omitted, as from 26 November 1982, by section 2(b) Health Amendment Act 1982 (1982 No 34).
-
-</details>
-
-**Premises** includes a ship or an aircraft
-
-**Prescribed** means prescribed by this Act or by regulations or bylaws thereunder
-
-**public health** has the same meaning as in section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+1920 No 45 s 2; 1940 No 17 ss 4, 9, 11(1), 16, 18; SR 1951/282
 
 <details><summary>Amendment history</summary>
 
-- public health: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**public health services** has the same meaning as in section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
-
-<details><summary>Amendment history</summary>
-
-- public health services: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**quarantinable disease** means a disease stated in Part [3](#DLM308744) of Schedule 1
-
-<details><summary>Amendment history</summary>
-
-- Quarantinable disease: this definition was amended, as from 28 November 1982, by section 2(c) Health Amendment Act 1982 (1982 No 34) by substituting the words “or yellow fever” for the words “yellow fever, smallpox, typhus, or relapsing fever”.
-- Quarantinable disease: this definition was substituted, as from 19 December 2006, by section [4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
-
-</details>
-
-**Ship** includes every description of vessel used in navigation
-
-**Smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion
-
-**Venereal disease** means gonorrhoea, gonorrhoeal ophthalmia, syphilis, soft chancre, venereal warts, or venereal granuloma.
-
-(2) If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection [(1)](#DLM305845) of this section, the question shall be determined in accordance with the opinion of the Medical Officer of Health.
-
-(3) The Governor-General may, by Order in Council, amend Part [3](#DLM308744) of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease.
-
-<details><summary>Amendment history</summary>
-
-- Subsection (3) was inserted, as from 19 December 2006, by section [4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **aerodrome**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **Board**: repealed, on 1 October 1988, by [section 4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
+- Section 2(1) **chemical works**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) **craft**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **Director-General**: replaced, on 1 July 1993, by [section 2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **environmental health officer**: replaced, on 1 July 1993, by [section 2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **epidemic notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **health protection officer**: replaced, on 1 July 1993, by [section 2(3)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) **inspector**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 2(1) **inspector of health**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **medical officer of health**: amended, on 1 July 1993, by [section 2(6)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **medical officer of health**: amended, on 26 November 1982, by section 2(a) of the Health Amendment Act 1982 (1982 No 34).
+- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **Ministry of Health**: inserted, on 1 July 1993, by [section 2(7)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **noxious or offensive gas**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) **passenger**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **personal health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **personal health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **port health officer**: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
+- Section 2(1) **public health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **public health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(3): inserted, on 19 December 2006, by [section 4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -312,10 +161,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 The Governor-General may from time to time, by Order in Council,—
 
-- (a) Add to or omit from any of the lists of notifiable infectious diseases, infectious diseases, and notifiable diseases set out in Schedules [1](#DLM308729) and [2](#DLM308746) to this Act the name or description of any disease; or
-- (b) Add to or omit from the list of offensive trades set out in Schedule [3](#DLM308754) to this Act, or the list of chemical works set out in Schedule [4](#DLM308761) to this Act, or the list of noxious or offensive gases set out in Schedule [5](#DLM308763) to this Act, the name or description of any trade, business, manufacture, undertaking, works, gas, or fumes,—
+- (a) add to or omit from any of the lists of notifiable infectious diseases, infectious diseases, and notifiable diseases set out in [Schedules 1](#DLM308729) and [2](#DLM308746) the name or description of any disease; or
+- (b) add to or omit from the list of offensive trades set out in [Schedule 3](#DLM308754), or the list of chemical works set out in [Schedule 4](#DLM308761), or the list of noxious or offensive gases set out in [Schedule 5](#DLM308763), the name or description of any trade, business, manufacture, undertaking, works, gas, or fumes,—
 
 or otherwise amend any such list, and every such Order in Council shall have effect according to its tenor.
+
+1920 No 45 s 2
 
 <a id="DLM306473"></a>
 
@@ -325,7 +176,7 @@ or otherwise amend any such list, and every such Order in Council shall have eff
 
 <details><summary>Amendment history</summary>
 
-- The heading “Ministry of Health” was amended, as from 1 July 1993, by substituting the word “Ministry” for the word “Department” pursuant to section [3(a)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Heading: amended, on 1 July 1993, pursuant to [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -337,7 +188,7 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 3A: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -349,17 +200,17 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 (2) The Director of Public Health shall have the function of advising the Director-General on matters relating to public health, including—
 
-- (a) Personal health matters relating to public health; and
-- (b) Regulatory matters relating to public health.
+- (a) personal health matters relating to public health; and
+- (b) regulatory matters relating to public health.
 
 (3) Nothing in this section—
 
-- (a) Limits any other enactment or rule of law; or
-- (b) Limits the functions of the Ministry or of any other person or body.
+- (a) limits any other enactment or rule of law; or
+- (b) limits the functions of the Ministry or of any other person or body.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 3B: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -367,14 +218,14 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 #### 3C Director-General to produce annual report on current state of public health
 
-(1) Without limiting section [43](../1989/44-public-finance-act-1989.md#DLM162464) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), the Director-General shall in each year give to the Minister a report on the current state of public health in New Zealand.
+(1) Without limiting [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, the Director-General shall in each year give to the Minister a report on the current state of public health in New Zealand.
 
 (2) The Minister shall lay a copy of the report before the House of Representatives not later than the 12th sitting day of the House of Representatives after the date on which the Minister receives the report.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (1) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “section 43 of the Public Finance Act 1989” for the words “section 30(1) of the State Sector Act 1988”.
+- Section 3C: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3C(1): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -382,18 +233,18 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 #### 3D Director of Public Health may provide advice or reports to Minister
 
-(1) Without limiting section [3B](#DLM306478) of this Act, the Director of Public Health may from time to time, on the Director's own initiative (but only after consultation with the Director-General) or at the request of the Minister given after consultation with the Director-General,—
+(1) Without limiting [section 3B](#DLM306478), the Director of Public Health may from time to time, on the Director's own initiative (but only after consultation with the Director-General) or at the request of the Minister given after consultation with the Director-General,—
 
-- (a) Advise the Minister on any matter relating to public health:
-- (b) Report to the Minister on any matter relating to public health.
+- (a) advise the Minister on any matter relating to public health:
+- (b) report to the Minister on any matter relating to public health.
 
 (2) In exercising the functions of the Director under this section, the Director shall not be responsible to the Director-General, but shall act independently.
 
-(3) Nothing in subsection [(2)](#DLM306483) of this section limits the responsibility of the Director of Public Health to the Director-General for the efficient, effective, and economical management of the activities of the Director of Public Health.
+(3) Nothing in subsection (2) limits the responsibility of the Director of Public Health to the Director-General for the efficient, effective, and economical management of the activities of the Director of Public Health.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 3D: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -407,17 +258,17 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 (3) The Public Health Group shall have the function of advising the Director-General on matters relating to public health, including—
 
-- (a) Personal health matters relating to public health; and
-- (b) Regulatory matters relating to public health.
+- (a) personal health matters relating to public health; and
+- (b) regulatory matters relating to public health.
 
 (4) Nothing in this section—
 
-- (a) Limits any other enactment or rule of law; or
-- (b) Limits the functions of the Ministry or of any other person or body.
+- (a) limits any other enactment or rule of law; or
+- (b) limits the functions of the Ministry or of any other person or body.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 3E: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -425,12 +276,12 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 #### 3F Public Health Group to consult
 
-In order to ensure that the views of the public, persons involved in the provision of personal health services and public health services, and other persons are able to be considered in the formulation of the Public Health Group's advice to the Director-General under section [3E(3)](#DLM306485) of this Act, the Public Health Group shall institute a programme of regular consultation with such members of the public, persons involved in the provision of personal health services and public health services, and other persons as the Director-General (after consultation with the Minister) considers appropriate, but nothing in this section shall be taken to require such consultation before each and every occasion on which such advice is formulated.
+In order to ensure that the views of the public, persons involved in the provision of personal health services and public health services, and other persons are able to be considered in the formulation of the Public Health Group's advice to the Director-General under [section 3E(3)](#DLM306485), the Public Health Group shall institute a programme of regular consultation with such members of the public, persons involved in the provision of personal health services and public health services, and other persons as the Director-General (after consultation with the Minister) considers appropriate, but nothing in this section shall be taken to require such consultation before each and every occasion on which such advice is formulated.
 
 <details><summary>Amendment history</summary>
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Section 3F was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “personal health services and public health services” for the words “health services” in both places where they appear.
+- Section 3F: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3F: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -440,11 +291,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a), (b), and (e) were amended, by section 2(3) Health Amendment Act 1960 by substituting the word “Health” for the word “Hygiene”.
-- Subsection (3) was amended, by section 2(3) Health Amendment Act 1960 by substituting the word “Health” for the word “Hygiene”.
-- In subsection (3) the Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911.
-- Subsections (2) to (4) were repealed, as from 23 March 1987, by section [2(1)](../1987/10-health-amendment-act-1987.md#DLM101371) Health Amendment Act 1987 (1987 No 10)
-- Section 4 was repealed, as from 1 July 1993, by section [3(1)(a)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 4: repealed, on 1 July 1993, by [section 3(1)(a)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -456,9 +303,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) to (3) were substituted, as from 27 November 1970, by section 2(1) Health Amendment Act 1970 (1970 No 69).
-- Section 5 was substituted, as from 23 March 1987, by section [3(1)](../1987/10-health-amendment-act-1987.md#DLM101382) Health Amendment Act 1987 (1987 No 10).
-- Section 5 was repealed, as from 1 July 1993, by section [3(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 5: repealed, on 1 July 1993, by [section 3(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -470,8 +315,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 5A was inserted, as from 23 March 1987, by section [3(1)](../1987/10-health-amendment-act-1987.md#DLM101373) Health Amendment Act 1987 (1987 No 10).
-- Section 5A was repealed, as from 1 July 1993, by section [3(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 5A: repealed, on 1 July 1993, by [section 3(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -483,11 +327,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 5B was inserted (as section 5A), as from 30 November 1979, by section 2(1) Health Amendment Act 1979 (1979 No 64).
-- Subsection (1) was substituted, as from 3 December 1982, by section 3 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Subsection (1A) was inserted, as from 3 December 1982, by section 3 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Section 5B was renumbered (from 5A), as from 23 March 1987, by section [3(2)](../1987/10-health-amendment-act-1987.md#DLM101373) Health Amendment Act 1987 (1987 No 10).
-- Section 5B was repealed, as from 1 July 1993, by section [3(1)(c)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 5B: repealed, on 1 July 1993, by [section 3(1)(c)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -499,8 +339,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted for the original section 6 (as variously amended), as from 23 March 1987, by section [4(1)](../1987/10-health-amendment-act-1987.md#DLM101375) Health Amendment Act 1987 (1987 No 10).
-- Section 6 was repealed, as from 1 July 1993, by section [3(1)(d)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 6: repealed, on 1 July 1993, by [section 3(1)(d)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -508,12 +347,11 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306512"></a>
 
-#### 6A Part-time Deputy Medical Officers of Health
+#### 6A Part-time deputy medical officers of health
 
 <details><summary>Amendment history</summary>
 
-- Section 6A was inserted, as from 9 October 1975, by section 2 Health Amendment Act 1975 (1975 No 78).
-- Section 6A was repealed, as from 1 July 1993, by section [3(1)(e)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 6A: repealed, on 1 July 1993, by [section 3(1)(e)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -525,8 +363,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (da) was inserted, as from 16 December 1980, by section 2 Health Amendment Act 1980 (1980 No 79).
-- Section 7 was repealed, as from 1 July 1993, by section [3(1)(f)](../1993/24-health-amendment-act-1993.md#DLM295795) Health Amendment Act 1993 (1993 No 24).
+- Section 7: repealed, on 1 July 1993, by [section 3(1)(f)](../1993/24-health-amendment-act-1993.md#DLM295795) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -534,26 +371,26 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306518"></a>
 
-#### 7A Medical Officers of Health and other officers
+#### 7A Medical officers of health and other officers
 
-(1) The Director-General shall from time to time designate as Medical Officers of Health such persons as, in the opinion of the Director-General, are required.
+(1) The Director-General shall from time to time designate as medical officers of health such persons as, in the opinion of the Director-General, are required.
 
-(2) Each such person designated as a Medical Officer of Health shall be a medical practitioner suitably qualified and experienced in public health medicine.
+(2) Each such person designated as a medical officer of health shall be a medical practitioner suitably qualified and experienced in public health medicine.
 
-(3) The Director-General shall, at the time of designation of a Medical Officer of Health, determine the health district or health districts within which the powers and duties of that Medical Officer of Health may be exercised or performed.
+(3) The Director-General shall, at the time of designation of a medical officer of health, determine the health district or health districts within which the powers and duties of that medical officer of health may be exercised or performed.
 
-(4) The Director-General shall from time to time designate as Health Protection Officers such persons as, in the opinion of the Director-General, are required.
+(4) The Director-General shall from time to time designate as health protection officers such persons as, in the opinion of the Director-General, are required.
 
 (5) Notwithstanding any other enactment, the Director-General may from time to time designate, as officers who have functions, duties, or powers under any enactment administered by the Ministry that is specified in the designation, such persons as, in the opinion of the Director-General, are required.
 
-(6) Any designation by the Director-General under this section of any person as a Medical Officer of Health, Health Protection Officer, or other officer may be made on such terms and conditions as the Director-General considers appropriate; and that person shall exercise the functions, duties, and powers of that office in accordance with any direction of the Director-General.
+(6) Any designation by the Director-General under this section of any person as a medical officer of health, health protection officer, or other officer may be made on such terms and conditions as the Director-General considers appropriate; and that person shall exercise the functions, duties, and powers of that office in accordance with any direction of the Director-General.
 
-(7) Where by virtue of any enactment, a reasonable belief in any particular state of affairs is a prerequisite for the exercise of any power by a Medical Officer of Health, Health Protection Officer, or other officer designated by the Director-General, it shall be sufficient if that officer exercises that power at the direction of the Director-General (or any other person designated by the Director-General for the purposes of this subsection) so long as, at the time of giving the direction, the Director-General or other person held such a belief in that state of affairs.
+(7) Where by virtue of any enactment, a reasonable belief in any particular state of affairs is a prerequisite for the exercise of any power by a medical officer of health, health protection officer, or other officer designated by the Director-General, it shall be sufficient if that officer exercises that power at the direction of the Director-General (or any other person designated by the Director-General for the purposes of this subsection) so long as, at the time of giving the direction, the Director-General or other person held such a belief in that state of affairs.
 
 <details><summary>Amendment history</summary>
 
-- Section 7A was inserted, as from 1 July 1993, by section [4](../1993/24-health-amendment-act-1993.md#DLM295796) Health Amendment Act 1993 (1993 No 24).
-- Subsection (2) was substituted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Section 7A: inserted, on 1 July 1993, by [section 4](../1993/24-health-amendment-act-1993.md#DLM295796) of the Health Amendment Act 1993 (1993 No 24).
+- Section 7A(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 
 </details>
 
@@ -561,7 +398,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 #### 8 Conservation of public health in areas outside jurisdiction of local authorities
 
-(1) The improvement, promotion, and protection of public health in any outlying islands or other areas that are not for the time being within the jurisdiction of any local authority or of any Harbour Board shall be a function of the Ministry, which for the purposes of this section shall be deemed to be a local authority.
+(1) The improvement, promotion, and protection of public health in any outlying islands or other areas that are not for the time being within the jurisdiction of any local authority or of any harbour board shall be a function of the Ministry, which for the purposes of this section shall be deemed to be a local authority.
 
 (2) The powers of the Ministry for the purposes of this section shall be exercisable by the Director-General or by any other officer or officers of the Ministry acting with the authority of the Director-General.
 
@@ -571,11 +408,15 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 (5) Subject to the provisions of this section and to any regulations for the time being in force thereunder, all expenses incurred by the Ministry in the exercise of its powers and functions under this section shall be paid out of money to be appropriated by Parliament.
 
+1940 No 17 s 2
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1993, by section [5](../1993/24-health-amendment-act-1993.md#DLM295797) Health Amendment Act 1993 (1993 No 24) by substituting the word “Department” for the word “Ministry”.
-- Subsection (1) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “improvement, promotion, and protection of” for the words “promotion and conservation of the”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsections (2), (4) and (5) were amended, as from 1 July 1993, by section [5](../1993/24-health-amendment-act-1993.md#DLM295797) Health Amendment Act 1993 (1993 No 24) by substituting the word “Department” for the word “Ministry”.
+- Section 8(1): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 8(1): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
+- Section 8(2): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
+- Section 8(4): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
+- Section 8(5): amended, on 1 July 1993, by [section 5](../1993/24-health-amendment-act-1993.md#DLM295797) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -585,8 +426,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 by inserting the words “or to any officer of an area health board”.
-- Section 9 was repealed, as from 1 July 1993, by section [6(1)(a)](../1993/24-health-amendment-act-1993.md#DLM295798) Health Amendment Act 1993 (1993 No 24).
+- Section 9: repealed, on 1 July 1993, by [section 6(1)(a)](../1993/24-health-amendment-act-1993.md#DLM295798) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -594,13 +434,11 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306529"></a>
 
-#### 9A Advisory Committees and subcommittees
+#### 9A Advisory committees and subcommittees
 
 <details><summary>Amendment history</summary>
 
-- Section 9A was inserted, as from 8 December 1971, by section 2 Health Amendment Act 1971 (1971 No 100).
-- Section 9A was substituted, as from 26 July 1988, by section [3(1)](../1988/99-health-amendment-act-1988.md#DLM132549) Health Amendment Act 1988 (1988 No 99).
-- Section 9A was repealed, as from 1 July 1993, by section [6(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295798) Health Amendment Act 1993 (1993 No 24).
+- Section 9A: repealed, on 1 July 1993, by [section 6(1)(b)](../1993/24-health-amendment-act-1993.md#DLM295798) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -608,15 +446,23 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306533"></a>
 
-#### 10 Annual Report
+#### 10 Annual report
 
 <details><summary>Amendment history</summary>
 
-- Section 10 was repealed, as from 1 July 1993, by section [6(1)(c)](../1993/24-health-amendment-act-1993.md#DLM295798) Health Amendment Act 1993 (1993 No 24).
+- Section 10: repealed, on 1 July 1993, by [section 6(1)(c)](../1993/24-health-amendment-act-1993.md#DLM295798) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
 *\[Repealed\]*
+
+### Board of Health
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
+
+</details>
 
 <a id="DLM306535"></a>
 
@@ -624,8 +470,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was substituted for the former section 11 (as variously amended), as from 3 December 1982, by section 4(1) Health Amendment Act (No 2) 1982 (1982 No 35).
-- Section 11 and the preceding heading were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99).
+- Section 11: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -633,12 +478,11 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306538"></a>
 
-#### 11A Chairman and Deputy Chairman
+#### 11A Chairman and deputy chairman
 
 <details><summary>Amendment history</summary>
 
-- Section 11A was inserted, as from 3 December 1982, by section 5 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Section 11A was repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99).
+- Section 11A: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -650,8 +494,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 12 was substituted for the original section 12, as from 3 December 1982, by section 6 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 12: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -663,10 +506,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended by section 3(3) Health Amendment Act 1960, by substituting the figure “7” for the figure “6”.
-- Subsections (3) and (3A) were substituted for the original subsection (3), as from 3 December 1982, by section 7(1) Health Amendment Act (No 2) 1982 (1982 No 35).
-- Subsection 6 was amended as from 3 December 1982, by section 7(2) Health Amendment Act (No 2) 1982 (1982 No 35).
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 13: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -678,7 +518,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 14: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -690,7 +530,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 15: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -702,8 +542,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 16 was substituted, as from 3 December 1982. by section 8 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 16: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -711,11 +550,11 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306556"></a>
 
-#### 17 Board may be appointed as a Commission of Inquiry
+#### 17 Board may be appointed as a commission of inquiry
 
 <details><summary>Amendment history</summary>
 
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 17: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -727,8 +566,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 18 was substituted for the original section 18, as from 3 December 1982, by section 9 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Sections 12 to 18 were repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act (1988 No 99).
+- Section 18: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -740,8 +578,7 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 18A was inserted, as from 3 December 1982, by section 10 Health Amendment Act (No 2) 1982 (1982 No 35).
-- Section 18A was repealed, as from 1 October 1988, by section [4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99).
+- Section 18A: repealed, on 1 October 1988, by [section 4(2)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -761,20 +598,17 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 19 was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
-- Section 19 was amended, as from 26 July 1988, by section [5(1)](../1988/99-health-amendment-act-1988.md#DLM132552) Health Amendment Act 1988 (1988 No 99).
-- Section 19 was substituted, as from 1 July 1993, by section [7(1)](../1993/24-health-amendment-act-1993.md#DLM295799) Health Amendment Act 1993 (1993 No 24).
+- Section 19: replaced, on 1 July 1993, by [section 7(1)](../1993/24-health-amendment-act-1993.md#DLM295799) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
 <a id="DLM306569"></a>
 
-#### 20 Medical Officer of Health for every health district
+#### 20 Medical officer of health for every health district
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was substituted, as from 23 March 1987, by section [9](../1987/10-health-amendment-act-1987.md#DLM101384) Health Amendment Act 1987 (1987 No 10).
-- Section 20 was repealed, as from 1 July 1993, by section [8(1)](../1993/24-health-amendment-act-1993.md#DLM296600) Health Amendment Act 1993 (1993 No 24).
+- Section 20: repealed, on 1 July 1993, by [section 8(1)](../1993/24-health-amendment-act-1993.md#DLM296600) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -782,41 +616,40 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 <a id="DLM306572"></a>
 
-#### 21 Evidence of authority of Medical Officer or Health Protection Officer
+#### 21 Evidence of authority of medical officer or health protection officer
 
-The fact that any Medical Officer of Health or any Health Protection Officer exercises his functions in any health district shall be sufficient evidence of his authority to do so.
+The fact that any medical officer of health or any health protection officer exercises his functions in any health district shall be sufficient evidence of his authority to do so.
+
+1920 No 45 s 18
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was amended, as from 26 July 1988, pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99) by substituting the words “Health Protection Officer” for the words “Inspector of Health”.
+- Section 21 heading: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 21: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
 <a id="DLM306574"></a>
 
-#### 22 Certain officers to have functions of Medical Officers of health
+#### 22 Certain officers to have functions of medical officers of health
 
-(1) Every person who holds the office of Director-General of Health shall, if that person is a medical practitioner suitably experienced and qualified in public health medicine, have all the functions of a Medical Officer of Health, and may exercise those functions in any part of New Zealand.
+(1) Every person who holds the office of Director-General of Health shall, if that person is a medical practitioner suitably experienced and qualified in public health medicine, have all the functions of a medical officer of health, and may exercise those functions in any part of New Zealand.
 
-(2) Every person who holds the office of Director-General of Health and is not a medical practitioner suitably experienced and qualified in public health medicine shall designate a medical practitioner or medical practitioners who is or are employed in the Ministry and who is or are suitably experienced and qualified in public health medicine to exercise the functions of a Medical Officer of Health in any part of New Zealand.
+(2) Every person who holds the office of Director-General of Health and is not a medical practitioner suitably experienced and qualified in public health medicine shall designate a medical practitioner or medical practitioners who is or are employed in the Ministry and who is or are suitably experienced and qualified in public health medicine to exercise the functions of a medical officer of health in any part of New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Section 22 (as variously amended) was substituted, as from 23 March 1987, by section [10(1)](../1987/10-health-amendment-act-1987.md#DLM101386) Health Amendment Act 1987 (1987 No 10).
-- Subsection (2) was amended, as from 1 July 1993, by section [9](../1993/24-health-amendment-act-1993.md#DLM296601) Health Amendment Act 1993 (1993 No 24) by substituting the word “Ministry” for the words “Head Office of the Department of Health”.
-- Section 22 was substituted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Section 22: replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 
 </details>
 
 <a id="DLM306578"></a>
 
-#### 22A Powers of Departmental Officers under Factories and Commercial Premises Act 1981
+#### 22A Powers of departmental officers under Factories and Commercial Premises Act 1981
 
 <details><summary>Amendment history</summary>
 
-- Section 22A was inserted, as from 1 February 1982, by section 73(1) Factories and Commercial Premises Act 1981 (1981 No 25). *See* clause 2 Factories and Commercial Premises Act Commencement Order 1981 (SR 1981/277)).
-- Section 22A was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or, (as the case may require) of an area health board”.
-- Section 22A was repealed, as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 22A: repealed, on 1 April 1993, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
 
 </details>
 
@@ -826,7 +659,7 @@ The fact that any Medical Officer of Health or any Health Protection Officer exe
 
 <details><summary>Amendment history</summary>
 
-- The heading “Personal information” was inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
+- Heading: inserted, on 26 July 1988, by [section 6](../1988/99-health-amendment-act-1988.md#DLM132554) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -834,133 +667,50 @@ The fact that any Medical Officer of Health or any Health Protection Officer exe
 
 #### 22B Interpretation
 
-In this section and sections [22C to 22H](#DLM306636) of this Act, unless the context otherwise requires,—
+In this section and [sections 22C to 22H](#DLM306636), unless the context otherwise requires,—
 
-**Agency** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+**agency** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
-**Crown health enterprise**
+**document** has the same meaning as in [section 2](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
-<details><summary>Amendment history</summary>
+**Health Benefits Limited** has the same meaning as in section 2(1) of the Health Sector (Transfers) Act 1993
 
-- Crown Health Enterprise: this definition was repealed, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
+**health information**, in relation to an identifiable individual, means—
 
-</details>
+- (a) information about the health of that individual, including that individual's medical history:
+- (b) information about any disabilities that individual has, or has had:
+- (c) information about any services that are being provided, or have been provided, to that individual:
+- (d) information provided by that individual in connection with the donation, by that individual, of any body part, or any bodily substance, of that individual:
+- (e) for the purposes of [section 22E](#DLM306656) and for that purpose only, information—
+  - (i) derived from the testing or examination of any body part, or any bodily substance, donated by an individual; or
+  - (ii) otherwise relating to any part or substance so donated, or relating to the donor and relevant (whether directly or indirectly) to the donation
 
-**Disability services**
+**individual** means a natural person, and includes a deceased natural person
 
-<details><summary>Amendment history</summary>
+**representative**, in relation to any individual, means,—
 
-- Disability services: this definition was repealed, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- (a) where the individual is dead, that individual's personal representative:
+- (b) where the individual is under the age of 16 years, that individual's parent or guardian:
+- (c) subject to paragraphs (a) and (b), where the individual is unable to give his or her consent or authority, a person appearing to be lawfully acting on the individual's behalf or in that individual's interests
 
-</details>
-
-**Document** has the same meaning as in section [2](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
-
-**Funder**
-
-<details><summary>Amendment history</summary>
-
-- Funder: this definition was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Funder: this definition was repealed, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**Health Benefits Limited** has the same meaning as in section 2(1) of the [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914)
+**services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
 
 <details><summary>Amendment history</summary>
 
-- Health Benefits Limited: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**Health Funding Authority**
-
-<details><summary>Amendment history</summary>
-
-- Health Funding Authority: this definition was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Health Funding Authority: this definition was repealed, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**Health information**, in relation to an identifiable individual, means—
-
-- (a) Information about the health of that individual, including that individual's medical history:
-- (b) Information about any disabilities that individual has, or has had:
-- (c) Information about any services that are being provided, or have been provided, to that individual:
-- (d) Information provided by that individual in connection with the donation, by that individual, of any body part, or any bodily substance, of that individual:
-- (e) For the purposes of section [22E](#DLM306656) of this Act and for that purpose only, information—
-  - (i) Derived from the testing or examination of any body part, or any bodily substance, donated by an individual; or
-  - (ii) Otherwise relating to any part or substance so donated, or relating to the donor and relevant (whether directly or indirectly) to the donation:
-
-<details><summary>Amendment history</summary>
-
-- Health information: paragraph (c) of the definition this definition was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the word “services” for the words “health services or disability services”.
-
-</details>
-
-**Health services**
-
-<details><summary>Amendment history</summary>
-
-- Health services: this definition was repealed, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**Hospital and health service**
-
-<details><summary>Amendment history</summary>
-
-- Hospital and health service: this definition was inserted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Hospital and health service: this definition was repealed, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-**Individual** means a natural person, and includes a deceased natural person
-
-**Public Health Commission**
-
-<details><summary>Amendment history</summary>
-
-- Public Health Commission: this definition was omitted, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-
-</details>
-
-**Purchaser**
-
-<details><summary>Amendment history</summary>
-
-- Purchaser: this definition was repealed, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-
-</details>
-
-**Regional health authority**
-
-<details><summary>Amendment history</summary>
-
-- Regional health authority: this definition was repealed, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-
-</details>
-
-**Representative**, in relation to any individual, means,—
-
-- (a) Where the individual is dead, that individual's personal representative:
-- (b) Where the individual is under the age of 16 years, that individual's parent or guardian:
-- (c) Subject to paragraphs (a) and (b) of this definition, where the individual is unable to give his or her consent or authority, a person appearing to be lawfully acting on the individual's behalf or in that individual's interests.
-
-**services** has the same meaning as in section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
-
-<details><summary>Amendment history</summary>
-
-- services: this definition was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Section 22B was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the expression “22H” for the expression “22I”.
+- Section 22B: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22B: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **Crown health enterprise**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22B **disability services**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **funder**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **Health Benefits Limited**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **Health Funding Authority**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **health information** paragraph (c): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **health services**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **hospital and health service**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **Public Health Commission**: repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 22B **purchaser**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22B **regional health authority**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22B **services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -970,48 +720,45 @@ In this section and sections [22C to 22H](#DLM306636) of this Act, unless the co
 
 (1) Any person (being an agency that provides services or arranges the provision of services) may disclose health information—
 
-- (a) If that information—
-  - (i) Is required by any person specified in subsection [(2)](#DLM306636) of this section; and
-  - (ii) Is required (or, in the case of the purpose set out in paragraph [(j)](#DLM306636) of that subsection, is essential) for the purpose set out in that subsection in relation to the person so specified; or
-- (b) If that disclosure is permitted—
-  - (i) By or under a code of practice issued under section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
-  - (ii) If no such code of practice applies in relation to the information, by any of the information privacy principles set out in section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+- (a) if that information—
+  - (i) is required by any person specified in subsection (2); and
+  - (ii) is required (or, in the case of the purpose set out in paragraph (j) of that subsection, is essential) for the purpose set out in that subsection in relation to the person so specified; or
+- (b) if that disclosure is permitted—
+  - (i) by or under a code of practice issued under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (ii) if no such code of practice applies in relation to the information, by any of the information privacy principles set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
-(2) The persons and purposes referred to in subsection [(1)(a)](#DLM306636) of this section are as follows:
+(2) The persons and purposes referred to in subsection (1)(a) are as follows:
 
-- (a) Any medical officer of a prison within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), for the purposes of exercising or performing any of that person's powers, duties, or functions under that Act:
-- (b) Any probation officer within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), for the purposes of exercising or performing any of that person's powers, duties, or functions under any enactment:
-- (c) A Social Worker or a Care and Protection Co-ordinator within the meaning of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), for the purposes of exercising or performing any of that person's powers, duties, or functions under that Act:
-- (d) Any employee of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), for the purposes of administering section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-- (e) Any member of the New Zealand Defence Force, for the purposes of administering the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972):
-- (f) Any member of the Police, for the purposes of exercising or performing any of that person's powers, duties, or functions:
-- (g) Any employee of the Ministry of Health, for the purposes of—
-  - (i) Administering this Act or the Hospitals Act 1957; or
-  - (ii) Compiling statistics for health purposes:
-- (h) Any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
-- (i) Any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
+- (a) any medical officer of a prison within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), for the purposes of exercising or performing any of that person's powers, duties, or functions under that Act:
+- (b) any probation officer within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), for the purposes of exercising or performing any of that person's powers, duties, or functions under any enactment:
+- (c) a Social Worker or a Care and Protection Co-ordinator within the meaning of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), for the purposes of exercising or performing any of that person's powers, duties, or functions under that Act:
+- (d) any employee of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), for the purposes of administering [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (e) any member of the New Zealand Defence Force, for the purposes of administering the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972):
+- (f) any constable, for the purposes of exercising or performing any of that person's powers, duties, or functions:
+- (g) any employee of the Ministry of Health, for the purposes of—
+  - (i) administering this Act or the Hospitals Act 1957; or
+  - (ii) compiling statistics for health purposes:
+- (h) any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
+- (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 - (j) any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
-(3) For the purposes of principle [11(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the disclosure of health information about an individual may be authorised—
+(3) For the purposes of [principle 11(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, the disclosure of health information about an individual may be authorised—
 
-- (a) By that individual personally, if he or she has attained the age of 16 years; or
-- (b) By a representative of that individual.
+- (a) by that individual personally, if he or she has attained the age of 16 years; or
+- (b) by a representative of that individual.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsection (1) was amended, as from 30 June 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the word “funder” for the word “purchaser”.
-- Subsection (1) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “services or arranges the provision of services” for the words “health services, or disability services, or both, or being a funder”.
-- Subsection (2)(a) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “prison within the meaning of the Corrections Act 2004” for the words “penal institution within the meaning of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Subsection (2)(b) was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”, for the words “Department of Social Welfare”.
-- Subsection (2)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “any enactment” for the words “that Act”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
-- Subsection (2)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 22C: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22C(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 22C(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 22C(2)(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 22C(2)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 22C(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (2)(i) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “Land Transport Safety Authority of New Zealand” for the words “Ministry of Transport”.
-- Subsection (2)(i) was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words “Land Transport” for the words “the Land Transport Safety Authority of”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- Subsection (2)(j) was substituted, as from 30 June 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsection (2)(h) was substituted, as from 1 November 1999, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 22C(2)(j): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -1021,26 +768,25 @@ In this section and sections [22C to 22H](#DLM306636) of this Act, unless the co
 
 (1) The Minister may at any time, by notice in writing, require any district health board to provide, in such manner as may from time to time be required, such returns or other information as is specified in the notice concerning the condition or treatment of, or the services provided to, any individuals in order to obtain statistics for health purposes or for the purposes of advancing health knowledge, health education, or health research.
 
-(2) Subject to subsection [(3)](#DLM306649), it is the duty of a district health board to provide the returns or other information specified in a notice given to it under subsection [(1)](#DLM306649) within such time, and in such form, as is specified in the notice.
+(2) Subject to subsection (3), it is the duty of a district health board to provide the returns or other information specified in a notice given to it under subsection (1) within such time, and in such form, as is specified in the notice.
 
 (3) No information that would enable the identification of an individual may be provided under this section unless—
 
-- (a) The individual consents to the provision of such information; or
-- (b) The identifying information is essential for the purposes for which the information is sought.
+- (a) the individual consents to the provision of such information; or
+- (b) the identifying information is essential for the purposes for which the information is sought.
 
-(4) For the purposes of subsection [(3)(a)](#DLM306649) of this section, consent to the provision of information may be given—
+(4) For the purposes of subsection (3)(a), consent to the provision of information may be given—
 
-- (a) By the individual personally, if he or she has attained the age of 16 years; or
-- (b) By a representative of that individual.
+- (a) by the individual personally, if he or she has attained the age of 16 years; or
+- (b) by a representative of that individual.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsections (1) and (2) were substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsection (1) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board” for the words “funder or any hospital and health service”.
-- Subsection (1) was further amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the word “services” for the words “health services or disability services”.
-- Subsection (2) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board” for the words “funder or hospital and health service”.
+- Section 22D: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22D(1): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22D(2): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -1048,16 +794,13 @@ In this section and sections [22C to 22H](#DLM306636) of this Act, unless the co
 
 #### 22E Duty to provide information for purposes of blood collection
 
-The Minister may, at any time, by notice in writing, require a district health board to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in section 22B.
+The Minister may, at any time, by notice in writing, require a district health board to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in [section 22B](#DLM306584).
 
 <details><summary>Amendment history</summary>
 
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Section 22E was amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words “hospital and health service” for the words “Crown health enterprise”.
-- Section 22E was substituted, as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 22E: replaced, on 4 July 1998, by [section 2](../1998/86-health-amendment-act-1998.md#DLM428183) of the Health Amendment Act 1998 (1998 No 86).
 - Section 22E: amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
-- Section 22E was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board” for the words “hospital and health service”.
+- Section 22E: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -1069,27 +812,26 @@ The Minister may, at any time, by notice in writing, require a district health b
 
 (2) A person that holds health information may refuse to disclose that information under this section if—
 
-- (a) That person has a lawful excuse for not disclosing that information; or
-- (b) Where the information is requested by someone other than the individual about whom it is held (not being a representative of that individual), the holder of the information has reasonable grounds for believing that that individual does not wish the information to be disclosed; or
-- (c) Refusal is authorised by a code of practice issued under section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (a) that person has a lawful excuse for not disclosing that information; or
+- (b) where the information is requested by someone other than the individual about whom it is held (not being a representative of that individual), the holder of the information has reasonable grounds for believing that that individual does not wish the information to be disclosed; or
+- (c) refusal is authorised by a code of practice issued under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
-(3) For the purposes of subsection [(2)(a)](#DLM306662) of this section, neither—
+(3) For the purposes of subsection (2)(a), neither—
 
-- (a) The fact that any payment due to the holder of any information or to any other person has not been made; nor
-- (b) The need to avoid prejudice to the commercial position of the holder of any information or of any other person; nor
-- (c) The fact that disclosure is not permitted under any of the information privacy principles set out in section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)—
+- (a) the fact that any payment due to the holder of any information or to any other person has not been made; nor
+- (b) the need to avoid prejudice to the commercial position of the holder of any information or of any other person; nor
+- (c) the fact that disclosure is not permitted under any of the information privacy principles set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993—
 
 shall constitute a lawful excuse for not disclosing information under this section.
 
-(4) Where any person refuses to disclose health information in response to a request made under this section, the person whose request is refused may make a complaint to the Privacy Commissioner under Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and that Part of that Act, so far as applicable and with all necessary modifications, shall apply in relation to that complaint as if the refusal to which the complaint relates were a refusal to make information available in response to an information privacy request within the meaning of that Act.
+(4) Where any person refuses to disclose health information in response to a request made under this section, the person whose request is refused may make a complaint to the Privacy Commissioner under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and that Part of that Act, so far as applicable and with all necessary modifications, shall apply in relation to that complaint as if the refusal to which the complaint relates were a refusal to make information available in response to an information privacy request within the meaning of that Act.
 
-(5) Nothing in subsection [(4)](#DLM306662) of this section limits any other remedy that is available to any person who is aggrieved by any refusal to disclose information under this section.
+(5) Nothing in subsection (4) limits any other remedy that is available to any person who is aggrieved by any refusal to disclose information under this section.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section [6](../1988/99-health-amendment-act-1988.md#DLM132554) Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsection (1) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the word “services” for the words “health services or disability services”.
+- Section 22F: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22F(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -1114,14 +856,14 @@ shall constitute a lawful excuse for not disclosing information under this secti
 - (a) by a person authorised in writing by the Director-General or the chief executive of the district health board or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
 - (b) for the purpose of verifying the claim for payment.
 
-(3) Any person authorised in accordance with subsection [(2)](#DLM306666) to inspect the records of a provider may copy or take notes of those records for the purposes of the inspection.
+(3) Any person authorised in accordance with subsection (2) to inspect the records of a provider may copy or take notes of those records for the purposes of the inspection.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22G to 22J were inserted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsection (1) was substituted, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (1) was substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsections (1) and (2) were substituted, and subsection (3) was inserted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22G(1): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(2): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(3): inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
 
@@ -1133,7 +875,7 @@ Notwithstanding any enactment, rule of law, or other obligation, any person may 
 
 <details><summary>Amendment history</summary>
 
-- Sections 22G to 22J were inserted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22H: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 
 </details>
 
@@ -1143,7 +885,7 @@ Notwithstanding any enactment, rule of law, or other obligation, any person may 
 
 <details><summary>Amendment history</summary>
 
-- Sections 22G to 22J were inserted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32). *See* section [22J](#DLM306676) of this Act as to the expiry of this section.
+- Section 22I: repealed, on 1 January 1997, by [section 22J](#DLM306676).
 
 </details>
 
@@ -1151,24 +893,23 @@ Notwithstanding any enactment, rule of law, or other obligation, any person may 
 
 <a id="DLM306676"></a>
 
-#### 22J Expiry of section [22I](#DLM306674)
+#### 22J Expiry of section 22I
 
-Section [22I](#DLM306674) of this Act shall expire with the close of—
+[Section 22I](#DLM306674) shall expire with the close of—
 
-- (a) The 31st day of December 1996; or
-- (b) Such earlier date as may be appointed by the Governor-General by Order in Council,—
+- (a) 31 December 1996; or
+- (b) such earlier date as may be appointed by the Governor-General by Order in Council,—
 
 whichever is the earlier, and on—
 
-- (c) The 1st day of January 1997; or
-- (d) The day after any date appointed pursuant to paragraph [(b)](#DLM306676) of this section,—
+- (c) 1 January 1997; or
+- (d) the day after any date appointed pursuant to paragraph (b),—
 
-whichever is the earlier, section [22I](#DLM306674) of this Act shall be deemed to have been repealed.
+whichever is the earlier, [section 22I](#DLM306674) shall be deemed to have been repealed.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22G to 22J were inserted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Section 22J was substituted, as from 9 December 1994, by section 2(1) Health Amendment Act (No 2) 1994 (1994 No 133).
+- Section 22J: replaced, on 9 December 1994, by section 2(1) of the Health Amendment Act (No 2) 1994 (1994 No 133).
 
 </details>
 
@@ -1182,22 +923,22 @@ whichever is the earlier, section [22I](#DLM306674) of this Act shall be deemed 
 
 Subject to the provisions of this Act, it shall be the duty of every local authority to improve, promote, and protect public health within its district, and for that purpose every local authority is hereby empowered and directed—
 
-- (a) To appoint all such Environmental Health Officers and other officers and servants as in its opinion are necessary for the proper discharge of its duties under this Act:
-- (b) To cause inspection of its district to be regularly made for the purpose of ascertaining if any nuisances, or any conditions likely to be injurious to health or offensive, exist in the district:
-- (c) If satisfied that any nuisance, or any condition likely to be injurious to health or offensive, exists in the district, to cause all proper steps to be taken to secure the abatement of the nuisance or the removal of the condition:
-- (d) Subject to the direction of the Director-General, to enforce within its district the provisions of all regulations under this Act for the time being in force in that district:
-- (e) To make bylaws under and for the purposes of this Act or any other Act authorising the making of bylaws for the protection of public health:
-- (f) To furnish from time to time to the Medical Officer of Health such reports as to diseases, drinking water, and sanitary conditions within its district as the Director-General or the Medical Officer of Health may require.
+- (a) to appoint all such environmental health officers and other officers and servants as in its opinion are necessary for the proper discharge of its duties under this Act:
+- (b) to cause inspection of its district to be regularly made for the purpose of ascertaining if any nuisances, or any conditions likely to be injurious to health or offensive, exist in the district:
+- (c) if satisfied that any nuisance, or any condition likely to be injurious to health or offensive, exists in the district, to cause all proper steps to be taken to secure the abatement of the nuisance or the removal of the condition:
+- (d) subject to the direction of the Director-General, to enforce within its district the provisions of all regulations under this Act for the time being in force in that district:
+- (e) to make bylaws under and for the purposes of this Act or any other Act authorising the making of bylaws for the protection of public health:
+- (f) to furnish from time to time to the medical officer of health such reports as to diseases, drinking water, and sanitary conditions within its district as the Director-General or the medical officer of health may require.
+
+1920 No 45 s 20
 
 <details><summary>Amendment history</summary>
 
-- Section 23 was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “improve, promote, and protect” for the words “promote and conserve the”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- The words “Environmental Health Officers” in paragraph (a) were substituted, as from 26 July 1988, for the word “Inspectors” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Paragraph (d) was amended, as from 23 March 1987, by section [7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by omitting the words “of the Board of Health or”.
-- Paragraph (e) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “public health” for the words “the public health”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Paragraph (f) was amended, as from 1 October 1988, by section [4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99).
-- Paragraph (f) was substituted, as from 1 July 1993, by section [10](../1993/24-health-amendment-act-1993.md#DLM296603) Health Amendment Act 1993 (1993 No 24).
-- Paragraph (f) was substituted, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 23: amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 23(a): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 23(d): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 23(e): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 23(f): replaced, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 23(f): amended, on 1 July 2008, by [section 4](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969842) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
@@ -1208,15 +949,7 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) amended was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by inserting the words “or a District Council”.
-- Subsection (4) was substituted, as from 23 March 1987, by section [7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10).
-- Subsection (4) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “improvement, promotion, and protection of” for the words “promotion and conservation of the”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (5) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Subsection (5) was substituted, as from 1 July 1993, by section [11](../1993/24-health-amendment-act-1993.md#DLM296605) Health Amendment Act 1993 (1993 No 24).
-- Subsection (5) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “improvement, promotion, and protection of” for the words “promotion and conservation of the”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (6) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Subsection (6) was substituted, as from 1 July 1993, by section [11](../1993/24-health-amendment-act-1993.md#DLM296605) Health Amendment Act 1993 (1993 No 24).
-- Section 24 was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 24: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1230,63 +963,66 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 
 (1) For the purposes of this section, the term **sanitary works** means—
 
-- (a) Drainage works, sewerage works, and works for the disposal of sewage;
-- (b) Waterworks;
-- (c) Works for the collection and disposal of refuse, nightsoil, and other offensive matter;
-- (d) Sanitary conveniences for the use of the public;
-- (e) Swimming baths;
-- (f) Dressing sheds;
+- (a) drainage works, sewerage works, and works for the disposal of sewage;
+- (b) waterworks;
+- (c) works for the collection and disposal of refuse, nightsoil, and other offensive matter;
+- (d) sanitary conveniences for the use of the public;
+- (e) swimming baths;
+- (f) dressing sheds;
 - (g) *\[Repealed\]*
-- (h) Cemeteries;
-- (i) Crematoria;
-- (j) Disinfecting and cleansing stations established under this Act; and
-- (k) Any other works declared by the Governor-General by Order in Council to be sanitary works,
+- (h) cemeteries;
+- (i) crematoria;
+- (j) disinfecting and cleansing stations established under this Act; and
+- (k) any other works declared by the Governor-General by Order in Council to be sanitary works,
 
 and includes all lands, buildings, machinery, reservoirs, dams, tanks, pipes, and appliances used in connection with any such sanitary works.
 
 (2) The Minister may, by notice in the *Gazette*, from time to time require any local authority to provide for the benefit of its district, whether within or beyond the boundaries thereof, such sanitary works as the Minister may specify in the requisition or to alter or extend any sanitary works previously provided by the local authority. Any requisition issued under this subsection may specify a time, not being less than 3 months after the service of the requisition, within which proposals for the carrying out of the work shall be submitted to the Director-General under this section, and may contain such general directions relating to the carrying out of the work, including a direction as to the amount of expenditure to be incurred, as the Director-General thinks fit.
 
-(3) Any 2 or more local authorities may with the Director-General's approval, and shall if so required by the Director-General, combine for the purpose of providing, altering, or extending any sanitary works pursuant to this section; and where they have combined or have been required to combine for that purpose a requisition under subsection [(2)](#DLM306699) of this section may be issued to them jointly, and any reference in subsections [(4) to (9)](#DLM306699) of this section to a local authority shall be construed accordingly.
+(3) Any 2 or more local authorities may with the Director-General's approval, and shall if so required by the Director-General, combine for the purpose of providing, altering, or extending any sanitary works pursuant to this section; and where they have combined or have been required to combine for that purpose a requisition under subsection (2) may be issued to them jointly, and any reference in subsections (4) to (9) to a local authority shall be construed accordingly.
 
 (4) Every requisition issued under this section shall be in writing and shall be served on the local authority.
 
 (5) Any such requisition as aforesaid may at any time in like manner be withdrawn or modified by a further requisition under this section:
 
-Provided that—
+provided that—
 
-- (a) A requisition shall not, without the consent of the local authority to which it was issued, be modified or withdrawn after the Director-General has approved the proposals of that local authority:
-- (b) The modification of a requisition shall not prejudice the local authority's right to raise a loan under section [27(2)](#DLM306915).
+- (a) a requisition shall not, without the consent of the local authority to which it was issued, be modified or withdrawn after the Director-General has approved the proposals of that local authority:
+- (b) the modification of a requisition shall not prejudice the local authority's right to raise a loan under [section 27(2)](#DLM306915).
 
 (6) Any local authority to which a requisition is issued shall within the time specified in the requisition submit to the Director-General proposals for the provision, alteration, or extension of sanitary works in accordance with the requisition. The proposals shall include plans and specifications of the works and all other particulars of the work to be carried out, and an estimate of its cost.
 
 (7) The Director-General may approve the proposals with or without modifications, which may include conditions subject to which the work is to be carried out, and the local authority shall carry out the work in accordance with the proposals as approved.
 
-(8) If the local authority fails to submit proposals within the time specified in the requisition, or if the Director-General does not approve the proposals, the Director-General may himself make proposals, and any proposals so made by the Director-General shall have effect as if made and submitted by the local authority.
+(8) If the local authority fails to submit proposals within the time specified in the requisition, or if the Director-General does not approve the proposals, the Director-General may himself or herself make proposals, and any proposals so made by the Director-General shall have effect as if made and submitted by the local authority.
 
 (9) Before making or modifying any proposals the Director-General shall send a draft of the proposals or modifications to the local authority and shall give the local authority an opportunity of making representations in relation to the draft. Notice of the Director-General's final determination on the proposals shall be served on the local authority.
 
-(10) Any expenses actually incurred by the Director-General in making or modifying proposals under this section, together with a reasonable charge for services rendered by any officer or employee of the Director-General or of any Government Department in connection therewith, shall be defrayed by the local authority concerned in the proposals or, if there are 2 or more local authorities concerned, by those authorities in such proportions as the Director-General may, in default of agreement, determine. The expenses actually incurred may be paid in the first instance out of money appropriated by Parliament for the purpose.
+(10) Any expenses actually incurred by the Director-General in making or modifying proposals under this section, together with a reasonable charge for services rendered by any officer or employee of the Director-General or of any government department in connection therewith, shall be defrayed by the local authority concerned in the proposals or, if there are 2 or more local authorities concerned, by those authorities in such proportions as the Director-General may, in default of agreement, determine. The expenses actually incurred may be paid in the first instance out of money appropriated by Parliament for the purpose.
 
 (11) Any expenses so paid and any charges so made for services may be recovered as a debt due from the local authority or authorities to the Crown or may be deducted from any money payable by the Crown to the local authority or authorities.
 
-(12) Any person authorised in writing in that behalf by the Medical Officer of Health may at any time during the office hours of a local authority, but not so as to interfere unreasonably with the carrying out of his duties by any officer of that local authority, inspect all documents in the local authority's possession relating to any sanitary works which it is proposed, whether under this section or otherwise, to provide, alter, or extend.
+(12) Any person authorised in writing in that behalf by the medical officer of health may at any time during the office hours of a local authority, but not so as to interfere unreasonably with the carrying out of his duties by any officer of that local authority, inspect all documents in the local authority's possession relating to any sanitary works which it is proposed, whether under this section or otherwise, to provide, alter, or extend.
 
 (13) The obligation of a local authority to comply with the provisions of this section and with any requisition issued under this section shall not be limited by the fact that the local authority may not be empowered by any Act other than this Act to undertake works of the kind referred to in the requisition.
 
+1920 No 45 s 22; SR 1937/103; SR 1938/129; SR 1941/16; 1951 No 44 s 4
+
 <details><summary>Amendment history</summary>
 
-- Paragraph (1)(g) was repealed, as from 23 November 1973, by section 3 Health Amendment Act 1973 (1973 No 111).
-- Subsection (2) was amended, as from 23 March 1987, by section [7(3)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the words “Minister may, by notice in the *Gazette*,” for the words “Board of Health may”.
-- Subsection (2) was amended, as from 23 March 1987, by section [7(3)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Minister” for the word “Board”.
-- Subsections (2) and (3) were amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the word “Board”.
-- Subsection (3) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General's” for the word “Board's”.
-- Subsection (4) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by omitting the words “under the seal of the Board”.
-- Subsection (5) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the word “Board”.
-- Subsection (5)(b) was amended, as from 7 July 2004, by section [21](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304012) Local Government Act 1974 Amendment Act 2004 (2004 No 64) by substituting the words “raise a loan under section 27(2)” for the words “make a special order under section 27 of this Act”.
-- Subsections (6) to (9) were amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the word “Board”.
-- Subsection (9) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General's” for the word “Board's”.
-- Subsection (10) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the word “Board”.
-- Subsection (11) was substituted, as from 1 July 1993, by section [12](../1993/24-health-amendment-act-1993.md#DLM296607) Health Amendment Act 1993 (1993 No 24).
+- Section 25(1)(g): repealed, on 23 November 1973, by section 3(1) of the Health Amendment Act 1973 (1973 No 111).
+- Section 25(2): amended, on 23 March 1987, by [section 7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(2): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(4): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(5)(a): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(5)(b): amended, on 7 July 2004, by [section 21](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304012) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 25(6): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(7): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(8): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(9): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(10): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(11): replaced, on 1 July 1993, by [section 12](../1993/24-health-amendment-act-1993.md#DLM296607) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -1296,7 +1032,7 @@ Provided that—
 
 <details><summary>Amendment history</summary>
 
-- Section 26 was repealed, as from 23 March 1987, by section [7(3)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10).
+- Section 26: repealed, on 23 March 1987, by [section 7(3)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -1310,12 +1046,12 @@ Provided that—
 
 (2) Any local authority required by the Minister to provide, alter, or extend any sanitary works under this Act may raise a loan for that purpose.
 
+1920 No 45 s 24; 1951 No 44 s 6
+
 <details><summary>Amendment history</summary>
 
-- The reference to the Public Works Act 1981 in subsection (1) was substituted, as from 1 February 1982, for a reference to the Public Works Act 1928 pursuant to section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
-- Subsection (2) was amended, as from 28 March 1987, by section [7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the words “Board of Health” for the word “Minister”.
-- Subsection (2) was substituted, as from 1 July 1998, by section [16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) Local Government Amendment Act (No 3) 1996 (1996 No 83).
-- Subsection (2) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 27(1): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 27(2): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1329,45 +1065,45 @@ Provided that—
 
 <details><summary>Amendment history</summary>
 
-- Section 27A was inserted, as from 1 April 1970, by section 3(1) Health Amendment Act 1970 (1970 No 69).
-- Subsection (2) was substituted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59)
-- Section 27A was substituted, as from 23 March 1987, by section [11(1)](../1987/10-health-amendment-act-1987.md#DLM101388) Health Amendment Act 1987 (1987 No 10).
+- Section 27A: replaced, on 23 March 1987, by [section 11(1)](../1987/10-health-amendment-act-1987.md#DLM101388) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
-### Appointment of Environmental Health Officers
-
-<a id="DLM306926"></a>
-
-#### 28 Appointment of Environmental Health Officers by local authorities
-
-(1) For the purposes of this Part of this Act, every local authority shall, subject to the provisions of any regulations made under this Act, appoint one or more Environmental Health Officers, being not less in any case than the number required in that behalf by the Director-General.
-
-(2) Notwithstanding anything in subsection [(1)](#DLM306926) of this section or in any other enactment, the Minister may at any time, acting on the recommendation of the Director-General, by notice in writing given to 2 or more local authorities, require those local authorities to combine to appoint an Environmental Health Officer upon and subject to such terms and conditions as to payment of the salary and expenses of the Environmental Health Officer, and as to the apportionment of his or her duties among the local authorities, as may be agreed upon between the local authorities:
-
-Provided that no local authority whose district has a population of 15,000 or more shall be required, without its consent, to combine with any other local authority to appoint an Environmental Health Officer.
-
-(3) If the local authorities to whom any such notice is given fail to agree on any question relating to the salary, expenses, or apportionment of duties of any such Environmental Health Officer, the question shall be determined by the Director-General. If any such local authority is dissatisfied with the determination of the Director-General, it may appeal to the Minister against the determination by notice in writing given within one month after it has received notice of the Director-General's determination. Notice of the appeal shall at the same time be given to the other local authorities who are parties to the dispute. On any such appeal the Minister may either confirm the Director-General's determination or vary it as the Minister thinks fit, and the Minister's decision shall be final and binding on the parties to the dispute.
-
-(4) Every Environmental Health Officer appointed under subsection [(2)](#DLM306926) of this section shall be deemed for the purposes of this Part of this Act to be the Environmental Health Officer for each of the districts of the local authorities by whom he or she is appointed.
-
-(5) While any regulations are in force under this Act prescribing the qualifications to be possessed by persons appointed as Environmental Health Officers, no person shall be appointed by any local authority as an Environmental Health Officer who is not qualified for appointment as such in accordance with those regulations.
-
-(6) If any local authority fails to appoint or to continue to employ such number of Environmental Health Officers as the Director-General may require, or fails to appoint an Environmental Health Officer when required to do so by the Minister as aforesaid, any Health Protection Officer authorised in that behalf by the Director-General may carry out the duties of an Environmental Health Officer within the district of that local authority; and in any such case the salary and expenses of that Health Protection Officer for the period during which he or she so acts, or such proportion thereof as the Director-General may appoint, shall be payable by the local authority, and may be recovered accordingly as a debt due to the Crown, or may be deducted from any money payable to that local authority out of the Crown Bank Account or any departmental bank account.
-
-(7) Notwithstanding anything in the foregoing provisions of this section, any local authority may with the approval of the Director-General, instead of appointing any Environmental Health Officer as aforesaid, pay into the Crown Bank Account from time to time such sums as may be agreed on between the Director-General and the local authority towards the salary and expenses of a Health Protection Officer; and in any such case the powers, functions, and duties of an Environmental Health Officer within the district of that local authority shall be exercised and performed by such Health Protection Officer as for the time being is authorised in that behalf by the Director-General.
-
-(8) No agreement entered into by a local authority for the purposes of subsection [(7)](#DLM306926) of this section shall, except with the concurrence of the Director-General, be terminated unless at least 12 months' notice in writing of intention to terminate the agreement has been given to the Director-General by the local authority.
+### Appointment of environmental health officers
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(e) was substituted for the original paragraph (e) by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979.
-- Subsections (2A) - (2C) were inserted by section 4 Health Amendment Act 1960.
-- Subsections (2A) and (2B) were amended, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987, by substituting the word “Director-General” for the words “Board of Health”.
-- Subsection (2B) was amended, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987, by substituting the words “Director-General” and Director-General's for the words “Board” and “Boards” respectively.
-- Subsection (4) was amended by section 4(2) Health Amendment Act 1960, by inserting the words in square brackets.
-- Subsection (5) was amended by section 114(6) of the Public Finance Act 1979, by substituting a reference to the Consolidated Account for a reference to the “Consolidated Revenue Account” (as substituted for a reference to the “Consolidated Fund”).
-- Section 28 was substituted, as from 1 July 1993, by section [13](../1993/24-health-amendment-act-1993.md#DLM296608) Health Amendment Act 1993 (1993 No 24).
+- Heading: amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+
+</details>
+
+<a id="DLM306926"></a>
+
+#### 28 Appointment of environmental health officers by local authorities
+
+(1) For the purposes of this Part, every local authority shall, subject to the provisions of any regulations made under this Act, appoint 1 or more environmental health officers, being not less in any case than the number required in that behalf by the Director-General.
+
+(2) Notwithstanding anything in subsection (1) or in any other enactment, the Minister may at any time, acting on the recommendation of the Director-General, by notice in writing given to 2 or more local authorities, require those local authorities to combine to appoint an environmental health officer upon and subject to such terms and conditions as to payment of the salary and expenses of the environmental health officer, and as to the apportionment of his or her duties among the local authorities, as may be agreed upon between the local authorities:
+
+provided that no local authority whose district has a population of 15 000 or more shall be required, without its consent, to combine with any other local authority to appoint an environmental health officer.
+
+(3) If the local authorities to whom any such notice is given fail to agree on any question relating to the salary, expenses, or apportionment of duties of any such environmental health officer, the question shall be determined by the Director-General. If any such local authority is dissatisfied with the determination of the Director-General, it may appeal to the Minister against the determination by notice in writing given within 1 month after it has received notice of the Director-General's determination. Notice of the appeal shall at the same time be given to the other local authorities who are parties to the dispute. On any such appeal the Minister may either confirm the Director-General's determination or vary it as the Minister thinks fit, and the Minister's decision shall be final and binding on the parties to the dispute.
+
+(4) Every environmental health officer appointed under subsection (2) shall be deemed for the purposes of this Part to be the environmental health officer for each of the districts of the local authorities by whom he or she is appointed.
+
+(5) While any regulations are in force under this Act prescribing the qualifications to be possessed by persons appointed as environmental health officers, no person shall be appointed by any local authority as an environmental health officer who is not qualified for appointment as such in accordance with those regulations.
+
+(6) If any local authority fails to appoint or to continue to employ such number of environmental health officers as the Director-General may require, or fails to appoint an environmental health officer when required to do so by the Minister as aforesaid, any health protection officer authorised in that behalf by the Director-General may carry out the duties of an environmental health officer within the district of that local authority; and in any such case the salary and expenses of that health protection officer for the period during which he or she so acts, or such proportion thereof as the Director-General may appoint, shall be payable by the local authority, and may be recovered accordingly as a debt due to the Crown, or may be deducted from any money payable to that local authority out of a Crown Bank Account or any departmental bank account.
+
+(7) Notwithstanding anything in the foregoing provisions of this section, any local authority may with the approval of the Director-General, instead of appointing any environmental health officer as aforesaid, pay into a Crown Bank Account from time to time such sums as may be agreed on between the Director-General and the local authority towards the salary and expenses of a health protection officer; and in any such case the powers, functions, and duties of an environmental health officer within the district of that local authority shall be exercised and performed by such health protection officer as for the time being is authorised in that behalf by the Director-General.
+
+(8) No agreement entered into by a local authority for the purposes of subsection (7) shall, except with the concurrence of the Director-General, be terminated unless at least 12 months' notice in writing of intention to terminate the agreement has been given to the Director-General by the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 28: replaced, on 1 July 1993, by [section 13(1)](../1993/24-health-amendment-act-1993.md#DLM296608)of the Health Amendment Act 1993 (1993 No 24).
+- Section 28(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 28(7): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -1379,33 +1115,35 @@ Provided that no local authority whose district has a population of 15,000 or mo
 
 Without limiting the meaning of the term **nuisance**, a nuisance shall be deemed to be created in any of the following cases, that is to say:
 
-- (a) Where any pool, ditch, gutter, watercourse, sanitary convenience, cesspool, drain, or vent pipe is in such a state or is so situated as to be offensive or likely to be injurious to health:
-- (b) Where any accumulation or deposit is in such a state or is so situated as to be offensive or likely to be injurious to health:
-- (c) Where any premises, including any accumulation or deposit thereon, are in such a state as to harbour or to be likely to harbour rats or other vermin:
-- (d) Where any premises are so situated, or are in such a state, as to be offensive or likely to be injurious to health:
+- (a) where any pool, ditch, gutter, watercourse, sanitary convenience, cesspool, drain, or vent pipe is in such a state or is so situated as to be offensive or likely to be injurious to health:
+- (b) where any accumulation or deposit is in such a state or is so situated as to be offensive or likely to be injurious to health:
+- (c) where any premises, including any accumulation or deposit thereon, are in such a state as to harbour or to be likely to harbour rats or other vermin:
+- (d) where any premises are so situated, or are in such a state, as to be offensive or likely to be injurious to health:
 - (e) *\[Repealed\]*
-- (f) Where any building or part of a building is so overcrowded as to be likely to be injurious to the health of the occupants, or does not, as regards air space, floor space, lighting, or ventilation, conform with the requirements of this or any other Act, or of any regulation or bylaw under this or any other Act:
-- (g) Where any factory, workroom, shop, office, warehouse, or other place of trade or business is not kept in a clean state, and free from any smell or leakage from any drain or sanitary convenience:
-- (h) Where any factory, workroom, shop, office, warehouse, or other place of trade or business is not provided with appliances so as to carry off in a harmless and inoffensive manner any fumes, gases, vapours, dust, or impurities generated therein:
-- (i) Where any factory, workroom, shop, office, warehouse, or other place of trade or business is so overcrowded while work is carried on therein, or is so badly lighted or ventilated, as to be likely to be injurious to the health of the persons employed therein:
-- (j) Where any buildings or premises used for the keeping of animals are so constructed, situated, used, or kept, or are in such a condition, as to be offensive or likely to be injurious to health:
-- (k) Where any animal, or any carcass or part of a carcass, is so kept or allowed to remain as to be offensive or likely to be injurious to health:
-- (ka) Where any noise or vibration occurs in or is emitted from any building, premises, or land to a degree that is likely to be injurious to health:
-- (l) Where any trade, business, manufacture, or other undertaking is so carried on as to be unnecessarily offensive or likely to be injurious to health:
-- (m) Where any chimney, including the funnel of any ship and the chimney of a private dwelling-house, sends out smoke in such quantity, or of such nature, or in such manner, as to be offensive or likely to be injurious to health, or in any manner contrary to any regulation or Act of Parliament:
-- (n) Where the burning of any waste material, rubbish, or refuse in connection with any trade, business, manufacture, or other undertaking produces smoke in such quantity, or of such nature, or in such manner, as to be offensive or likely to be injurious to health:
-- (o) Where any street, road, right of way, passage, yard, premises, or land is in such a state as to be offensive or likely to be injurious to health:
-- (p) Where any well or other source of water supply, or any cistern or other receptacle for water which is used or is likely to be used for domestic purposes or in the preparation of food, is so placed or constructed, or is in such a condition, as to render the water therein offensive, or liable to contamination, or likely to be injurious to health:
-- (q) Where there exists on any land or premises any condition giving rise or capable of giving rise to the breeding of flies or mosquitoes or suitable for the breeding of other insects, or of mites or ticks, which are capable of causing or transmitting disease.
+- (f) where any building or part of a building is so overcrowded as to be likely to be injurious to the health of the occupants, or does not, as regards air space, floor space, lighting, or ventilation, conform with the requirements of this or any other Act, or of any regulation or bylaw under this or any other Act:
+- (g) where any factory, workroom, shop, office, warehouse, or other place of trade or business is not kept in a clean state, and free from any smell or leakage from any drain or sanitary convenience:
+- (h) where any factory, workroom, shop, office, warehouse, or other place of trade or business is not provided with appliances so as to carry off in a harmless and inoffensive manner any fumes, gases, vapours, dust, or impurities generated therein:
+- (i) where any factory, workroom, shop, office, warehouse, or other place of trade or business is so overcrowded while work is carried on therein, or is so badly lighted or ventilated, as to be likely to be injurious to the health of the persons employed therein:
+- (j) where any buildings or premises used for the keeping of animals are so constructed, situated, used, or kept, or are in such a condition, as to be offensive or likely to be injurious to health:
+- (k) where any animal, or any carcass or part of a carcass, is so kept or allowed to remain as to be offensive or likely to be injurious to health:
+- (ka) where any noise or vibration occurs in or is emitted from any building, premises, or land to a degree that is likely to be injurious to health:
+- (l) where any trade, business, manufacture, or other undertaking is so carried on as to be unnecessarily offensive or likely to be injurious to health:
+- (m) where any chimney, including the funnel of any ship and the chimney of a private dwellinghouse, sends out smoke in such quantity, or of such nature, or in such manner, as to be offensive or likely to be injurious to health, or in any manner contrary to any regulation or Act of Parliament:
+- (n) where the burning of any waste material, rubbish, or refuse in connection with any trade, business, manufacture, or other undertaking produces smoke in such quantity, or of such nature, or in such manner, as to be offensive or likely to be injurious to health:
+- (o) where any street, road, right of way, passage, yard, premises, or land is in such a state as to be offensive or likely to be injurious to health:
+- (p) where any well or other source of water supply, or any cistern or other receptacle for water which is used or is likely to be used for domestic purposes or in the preparation of food, is so placed or constructed, or is in such a condition, as to render the water therein offensive, or liable to contamination, or likely to be injurious to health:
+- (q) where there exists on any land or premises any condition giving rise or capable of giving rise to the breeding of flies or mosquitoes or suitable for the breeding of other insects, or of mites or ticks, which are capable of causing or transmitting disease.
+
+1920 No 45 s 26; 1940 No 17 s 18; 1943 No 20 s 15
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “are of such construction”.
-- Paragraph (e) was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Paragraph (ka) was inserted, as from 20 October 1978, by section 2 Health Amendment Act 1978 (1978 No 96).
-- Paragraph (ka) was amended, as from 23 July 1993, by section 2 Health Amendment Act (No 3) 1993 (1993 No 71) by omitting the words “is offensive or”.
-- Paragraph (m) was amended, as from 1 January 1983, by section 27(a) Clean Air Amendment Act 1982 (1982 No 31) by substituting the word “and” for the words “but not including”.
-- Paragraph (m) was amended, as from 1 January 1983, by section 27(b) Clean Air Amendment Act 1982 (1982 No 31).
+- Section 29(d): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 29(e): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 29(ka): inserted, on 20 October 1978, by section 2 of the Health Amendment Act 1978 (1978 No 96).
+- Section 29(ka): amended, on 23 July 1993, by section 2 of the Health Amendment Act (No 3) 1993 (1993 No 71).
+- Section 29(m): amended, on 1 January 1983, by section 27(a) of the Clean Air Amendment Act 1982 (1982 No 31).
+- Section 29(m): amended, on 1 January 1983, by section 27(b) of the Clean Air Amendment Act 1982 (1982 No 31).
 
 </details>
 
@@ -1415,7 +1153,9 @@ Without limiting the meaning of the term **nuisance**, a nuisance shall be deeme
 
 (1) Every person by whose act, default, or sufferance a nuisance arises or continues, whether that person is or is not the owner or occupier of the premises in respect of which the nuisance exists, commits an offence against this Act.
 
-(2) Whenever, after any conviction of any offence under this section, the person convicted can lawfully abate the nuisance and fails or neglects, or continues to fail or neglect, to do so, he shall be deemed to have committed a further offence and shall be liable therefor under subsection [(1)](#DLM306943) of this section.
+(2) Whenever, after any conviction of any offence under this section, the person convicted can lawfully abate the nuisance and fails or neglects, or continues to fail or neglect, to do so, he shall be deemed to have committed a further offence and shall be liable therefor under subsection (1).
+
+1920 No 45 s 27
 
 <a id="DLM306944"></a>
 
@@ -1423,17 +1163,21 @@ Without limiting the meaning of the term **nuisance**, a nuisance shall be deeme
 
 The provisions of this Act relating to nuisances shall be deemed not to abridge or affect any right, remedy, or proceeding under any other Act or at law or in equity:
 
-Provided that no person shall be punished for the same offence both under the provisions of this Act and under any other enactment or any bylaw.
+provided that no person shall be punished for the same offence both under the provisions of this Act and under any other enactment or any bylaw.
+
+1920 No 45 s 28
 
 <a id="DLM306945"></a>
 
 #### 32 Provisions of this Act as to nuisances to apply to Crown
 
-The provisions of this Act relating to nuisances including any regulations or bylaws thereunder, shall, unless otherwise specifically provided therein, apply to nuisances created by the Government or by any employee thereof in his capacity as such employee.
+The provisions of this Act relating to nuisances, including any regulations or bylaws thereunder, shall, unless otherwise specifically provided therein, apply to nuisances created by the Government or by any employee thereof in his capacity as such employee.
+
+1920 No 45 s 29
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was amended, as from 1 July 1993, by section [14](../1993/24-health-amendment-act-1993.md#DLM296609) Health Amendment Act 1993 (1993 No 24) by substituting the word “employee” for the word “officer”.
+- Section 32: amended, on 1 July 1993, by [section 14](../1993/24-health-amendment-act-1993.md#DLM296609) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -1443,32 +1187,35 @@ The provisions of this Act relating to nuisances including any regulations or by
 
 (1) All proceedings under this Act in respect of nuisances shall be heard and determined by a District Court presided over by a District Court Judge alone.
 
-(2) The Court, if satisfied that a nuisance exists on the premises, or that, though abated, it is likely to recur, may by order—
+(2) The court, if satisfied that a nuisance exists on the premises, or that, though abated, it is likely to recur, may by order—
 
-- (a) Require the owner and the occupier to abate the nuisance effectively:
-- (b) Prohibit the recurrence of the nuisance:
-- (c) Both require the abatement and prohibit the recurrence of the nuisance:
-- (d) Specify the works to be done in order to abate the nuisance or prevent its recurrence, and the time within which they shall be done.
+- (a) require the owner and the occupier to abate the nuisance effectively:
+- (b) prohibit the recurrence of the nuisance:
+- (c) both require the abatement and prohibit the recurrence of the nuisance:
+- (d) specify the works to be done in order to abate the nuisance or prevent its recurrence, and the time within which they shall be done.
 
-(3) If the Court is of opinion that by reason of the nuisance any dwelling or other building is unfit for human occupation, it may, by the same or any subsequent order, prohibit the use thereof for that purpose until the nuisance has been effectively abated to its satisfaction, or until provision has been made to its satisfaction to prevent the recurrence of the nuisance.
+(3) If the court is of opinion that by reason of the nuisance any dwelling or other building is unfit for human occupation, it may, by the same or any subsequent order, prohibit the use thereof for that purpose until the nuisance has been effectively abated to its satisfaction, or until provision has been made to its satisfaction to prevent the recurrence of the nuisance.
 
-(4) Any order made under subsection [(3)](#DLM306947) of this section may be rescinded by the Court when it is satisfied that the nuisance has been effectively abated, or, as the case may be, that due provision has been made to prevent its recurrence; but until the order is rescinded it shall not be lawful to let or occupy the house or building to which the order relates.
+(4) Any order made under subsection (3) may be rescinded by the court when it is satisfied that the nuisance has been effectively abated, or, as the case may be, that due provision has been made to prevent its recurrence; but until the order is rescinded it shall not be lawful to let or occupy the house or building to which the order relates.
 
 (5) Every person commits an offence against this Act who makes default in duly complying with any order made under the foregoing provisions of this section.
 
-(6) If the default consists of not doing the works necessary in order to abate the nuisance effectively, or to prevent its recurrence, the local authority, or the Medical Officer of Health on behalf of the local authority, shall cause the works to be done at the expense in all things of the owner and the occupier, who shall be jointly and severally liable for the cost of the works.
+(6) If the default consists of not doing the works necessary in order to abate the nuisance effectively, or to prevent its recurrence, the local authority, or the medical officer of health on behalf of the local authority, shall cause the works to be done at the expense in all things of the owner and the occupier, who shall be jointly and severally liable for the cost of the works.
 
-(7) If there is no known owner or occupier of the land or premises on which any such nuisance as aforesaid exists, or if the owner or occupier cannot be found, the Court may by order direct that the nuisance be abated by the local authority or Medical Officer of Health at the expense of the local authority.
+(7) If there is no known owner or occupier of the land or premises on which any such nuisance as aforesaid exists, or if the owner or occupier cannot be found, the court may by order direct that the nuisance be abated by the local authority or medical officer of health at the expense of the local authority.
 
 (8) All expenses incurred by or on behalf of the local authority under this section, together with reasonable costs in respect of the services of the local authority, shall be recoverable from the owner or the occupier of the premises in respect of which they are incurred as a debt due to the local authority, and until paid they shall by virtue of this Act be deemed to be a charge on the land on which the premises are situated.
 
-(9) All materials, refuse, and things removed by the local authority or the Medical Officer of Health in abating any such nuisance or doing any such works as aforesaid shall be sold, destroyed, or otherwise disposed of as the local authority or the Medical Officer of Health thinks fit. All money arising therefrom shall be applied in or towards satisfaction of the expenses incurred, and the surplus, if any, shall be carried to the account of the fund or rate applicable to works relating to sanitation, or, if there is no such fund or rate, shall form part of the general funds of the local authority.
+(9) All materials, refuse, and things removed by the local authority or the medical officer of health in abating any such nuisance or doing any such works as aforesaid shall be sold, destroyed, or otherwise disposed of as the local authority or the medical officer of health thinks fit. All money arising therefrom shall be applied in or towards satisfaction of the expenses incurred, and the surplus, if any, shall be carried to the account of the fund or rate applicable to works relating to sanitation, or, if there is no such fund or rate, shall form part of the general funds of the local authority.
 
 (10) In any proceedings under this section the District Court Judge may himself examine the premises or authorise any other person to do so, and may direct the owner and the occupier of any other premises to be summoned in respect of the nuisance, and join them as parties to the proceedings.
 
+1920 No 45 s 30
+
 <details><summary>Amendment history</summary>
 
-- The words “District Court” and “District Court Judge” were substituted for the words “Magistrates' Court” and “Magistrate” respectively, as from 1 April 1980 pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 33(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 33(10): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1476,13 +1223,15 @@ The provisions of this Act relating to nuisances including any regulations or by
 
 #### 34 Power to abate nuisance without notice
 
-(1) Where by reason of the existence of a nuisance on any premises within the district of any local authority immediate action for the abatement of the nuisance is necessary in the opinion of the Engineer or Environmental Health Officer of the local authority, the Engineer or Environmental Health Officer, with such assistants as may be necessary, and without notice to the occupier, may enter on the premises and abate the nuisance.
+(1) Where by reason of the existence of a nuisance on any premises within the district of any local authority immediate action for the abatement of the nuisance is necessary in the opinion of the engineer or environmental health officer of the local authority, the engineer or environmental health officer, with such assistants as may be necessary, and without notice to the occupier, may enter on the premises and abate the nuisance.
 
 (2) All expenses incurred in the abatement of a nuisance under this section shall be recoverable from the owner or the occupier of the premises in respect of which they are incurred, as a debt due to the local authority.
 
+1920 No 45 s 31
+
 <details><summary>Amendment history</summary>
 
-- The words “Environmental Health Officer” in subsection (1) were substituted, as from 26 July 1988, for the word “Inspector” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 34(1): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -1492,7 +1241,15 @@ The provisions of this Act relating to nuisances including any regulations or by
 
 In any case where it appears that a nuisance existing within the district of a local authority is wholly or partly caused by some act or default outside the district, proceedings may be taken against any person in respect of that act or default in the same manner and with the same incidents and consequences as if the act or default were wholly inside the district.
 
+1920 No 45 s 32
+
 ### Refuse and sanitary services
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 1980, pursuant to [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
+
+</details>
 
 <a id="DLM306953"></a>
 
@@ -1500,8 +1257,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964, by substituting the sum of “$20” for the sum of “£10”.
-- Section 36 was repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- Section 36: repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1513,8 +1269,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was amended, as from 10 July 1967, by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964, by substituting the sum of “$20” for the sum of “£10”.
-- Section 37 was repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- Section 37: repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1526,7 +1281,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 <details><summary>Amendment history</summary>
 
-- Section 38 was repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+- Section 38: repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1540,21 +1295,23 @@ In any case where it appears that a nuisance existing within the district of a l
 
 (1) It shall not be lawful for any person to erect or rebuild any building intended for use as a dwellinghouse, or for any person to sell, or let, or sublet, or permit to be occupied as a dwellinghouse, any building or part of a building, unless in every such case sufficient provision is made in accordance with the building code and the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for the following matters, that is to say:
 
-- (a) An adequate and convenient supply of water that is potable (as defined in [section 69G](#DLM1409680)), available for the inmates of the dwelling:
-- (b) Suitable appliances for the disposal of refuse water in a sanitary manner:
-- (c) Sufficient sanitary conveniences available for the inmates of the dwelling.
+- (a) an adequate and convenient supply of water that is potable (as defined in [section 69G](#DLM1409680)), available for the inmates of the dwelling:
+- (b) suitable appliances for the disposal of refuse water in a sanitary manner:
+- (c) sufficient sanitary conveniences available for the inmates of the dwelling.
 
 (2) Every person commits an offence and is liable to a fine not exceeding $500 who contravenes or fails to comply in any respect with any of the provisions of this section.
 
 (3) Where any building intended for use as a dwellinghouse is erected or rebuilt in contravention of this section, or where any building or part of a building is let or sublet as a dwellinghouse in contravention of this section, the owner of the building, or, in the case of any such subletting as aforesaid, the person for the time being entitled to receive the rent payable in respect of the subletting, shall be liable, in addition to any penalty under the last preceding subsection, to a fine not exceeding $50 for every day during which the building so erected or rebuilt or any part thereof, or, as the case may be, the building or part thereof so let or sublet, is inhabited while not in conformity with the requirements of this section.
 
+1920 No 45 s 36; 1945 No 40 s 32
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the words “the building code and the Building Act 1991” for the words “regulations or bylaws in force in the district, or, in the absence of such regulations or bylaws, to the satisfaction of the Medical Officer of Health,”.
-- Subsection (1) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 39(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 39(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 39(1)(a): amended, on 1 July 2008, by [section 5](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969843) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Subsection (2) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$500” for the expression “$100”.
-- Subsection (3) was amended by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$50” for the expression “$10”.
+- Section 39(2): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 39(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -1564,9 +1321,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 26 November 1982, by section 3(1) Health Amendment Act 1982 (1982 No 34), by substituting the words in square brackets for the words “members of both sexes are so employed”.
-- Subsection (1A) was inserted, as from 26 November 1982, by section 3(2) Health Amendment Act 1982 (1982 No 34).
-- Section 40 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 40: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1576,45 +1331,49 @@ In any case where it appears that a nuisance existing within the district of a l
 
 #### 41 Owners or occupiers may be required to cleanse premises
 
-(1) If any local authority is of opinion that the cleansing of any premises is necessary for preventing danger to health or for rendering the premises fit for occupation, it may cause an order (in this section referred to as a cleansing order) to be served on the owner or occupier of the premises requiring him to cleanse the same in the manner and within the time specified in the order in that behalf.
+(1) If any local authority is of opinion that the cleansing of any premises is necessary for preventing danger to health or for rendering the premises fit for occupation, it may cause an order (in this section referred to as a **cleansing order**) to be served on the owner or occupier of the premises requiring him to cleanse the same in the manner and within the time specified in the order in that behalf.
 
 (2) If the person on whom the cleansing order is served does not comply therewith, the local authority may cause the premises to be cleansed in the manner specified in the order at the cost in all things of the owner or occupier.
 
 (3) Every person commits an offence against this Act who fails to comply with any cleansing order served on him under this section.
 
+1920 No 45 s 39
+
 <a id="DLM306972"></a>
 
 #### 42 Local authority may require repairs and issue closing order
 
-(1) This section shall apply in any case where the Medical Officer of Health, or the Engineer of any local authority, or any other officer of a local authority duly authorised in that behalf, gives to the local authority a certificate to the effect—
+(1) This section shall apply in any case where the medical officer of health, or the engineer of any local authority, or any other officer of a local authority duly authorised in that behalf, gives to the local authority a certificate to the effect—
 
 - (a) *\[Repealed\]*
-- (b) That any dwellinghouse within that district is, by reason of its situation or insanitary condition, likely to cause injury to the health of any persons therein, or otherwise unfit for human habitation; or
+- (b) that any dwellinghouse within that district is, by reason of its situation or insanitary condition, likely to cause injury to the health of any persons therein, or otherwise unfit for human habitation; or
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) That any dwellinghouse within that district does not comply with any regulations made under section [120C](#DLM308431) of this Act.
+- (e) that any dwellinghouse within that district does not comply with any regulations made under [section 120C](#DLM308431).
 
-(2) In any case to which this section applies, the local authority may, and shall if so required by the Director-General, cause to be served on the owner of the premises, or his agent, a notice in writing requiring the owner to carry out any repairs, alterations, or works specified in the notice (hereinafter referred to as a repair notice) within a time to be specified in the notice, and stating that if the notice is not complied with an offence is committed and a closing order may be issued under this section. If the owner is not the occupier of the premises a copy of the notice shall be served on the occupier (if any). A copy of the notice shall also be served on every person having a registered interest in the land under any mortgage or other encumbrance.
+(2) In any case to which this section applies, the local authority may, and shall if so required by the Director-General, cause to be served on the owner of the premises, or his agent, a notice in writing requiring the owner to carry out any repairs, alterations, or works specified in the notice (hereinafter referred to as a **repair notice**) within a time to be specified in the notice, and stating that if the notice is not complied with an offence is committed and a closing order may be issued under this section. If the owner is not the occupier of the premises a copy of the notice shall be served on the occupier (if any). A copy of the notice shall also be served on every person having a registered interest in the land under any mortgage or other encumbrance.
 
-(3) Where any such notice is not complied with to the satisfaction of the local authority, the local authority may, and shall if so required by the Director-General, issue an order (hereinafter referred to as a closing order) prohibiting the use of the premises for human habitation or occupation from a time to be specified in the order (being not less than 21 days after the issue of the order) until such repairs, alterations, or works as may be specified in the closing order have been carried out to the satisfaction of the local authority. The closing order shall be served forthwith on the occupier of the premises; and if the occupier is not the owner a copy shall be served on the owner or his agent. If the premises are unoccupied, the closing order shall be served on the owner or his agent. A copy of the closing order shall also be served on every person having a registered interest in the land under any mortgage or other encumbrance.
+(3) Where any such notice is not complied with to the satisfaction of the local authority, the local authority may, and shall if so required by the Director-General, issue an order (hereinafter referred to as a **closing order**) prohibiting the use of the premises for human habitation or occupation from a time to be specified in the order (being not less than 21 days after the issue of the order) until such repairs, alterations, or works as may be specified in the closing order have been carried out to the satisfaction of the local authority. The closing order shall be served forthwith on the occupier of the premises; and if the occupier is not the owner a copy shall be served on the owner or his agent. If the premises are unoccupied, the closing order shall be served on the owner or his agent. A copy of the closing order shall also be served on every person having a registered interest in the land under any mortgage or other encumbrance.
 
-(4) Notwithstanding anything in subsection [(2)](#DLM306972) or subsection [(3)](#DLM306972) of this section, the Director-General may in any case to which this section applies, if in his opinion a closing order should be issued immediately, direct the local authority to issue a closing order under the said subsection [(3)](#DLM306972) without first giving notice under the said subsection [(2)](#DLM306972); and thereupon the local authority shall issue and serve a closing order accordingly.
+(4) Notwithstanding anything in subsection (2) or subsection (3), the Director-General may in any case to which this section applies, if in his opinion a closing order should be issued immediately, direct the local authority to issue a closing order under the said subsection (3) without first giving notice under the said subsection (2); and thereupon the local authority shall issue and serve a closing order accordingly.
 
 (5) If the owner of any premises to which this section applies cannot be found, or is out of New Zealand and has no known agent in New Zealand, the occupier (if any) of the premises shall be deemed for the purposes of this section to be the agent of the owner.
 
-(6) Without limiting anything in subsections [(3)](#DLM306972) and [(4)](#DLM306972) of this section, every owner commits an offence against this Act who fails without reasonable excuse to comply with a repair notice served on the owner under subsection [(2)](#DLM306972) of this section.
+(6) Without limiting anything in subsections (3) and (4), every owner commits an offence against this Act who fails without reasonable excuse to comply with a repair notice served on the owner under subsection (2).
+
+1920 No 45 s 40; 1940 No 17 s 6; 1949 No 51 s 23
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (1)(b) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “structure or state of disrepair or”.
-- Subsection (1)(d) was amended, as from 30 November 1979, by section 3(1) Health Amendment Act 1979 (1979 No 64) by inserting the word “; or”.
-- Subsection (1)(c) and (d) were repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (1)(e) was inserted, as from 30 November 1979, by section 3(1) Health Amendment Act 1979 (1979 No 64).
-- Subsection (2) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the words “Board of Health”.
-- Subsection (2) was amended, as from 23 March 1987, by section [12(1)](../1987/10-health-amendment-act-1987.md#DLM101389) Health Amendment Act 1987 (1987 No 10) by inserting the words “an offence is committed and”.
-- Subsection (3) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the words “Board of Health”.
-- Subsection (6) was inserted, as from 23 March 1987, by section [12](../1987/10-health-amendment-act-1987.md#DLM101389) Health Amendment Act 1987 (1987 No 10).
+- Section 42(1)(a): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 42(1)(b): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 42(1)(c): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 42(1)(d): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 42(1)(e): inserted, on 30 November 1979, by section 3(1) of the Health Amendment Act 1979 (1979 No 64).
+- Section 42(2): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 42(2): amended, on 23 March 1987, by [section 12(1)](../1987/10-health-amendment-act-1987.md#DLM101389) of the Health Amendment Act 1987 (1987 No 10).
+- Section 42(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 42(6): inserted, on 23 March 1987, by [section 12(2)](../1987/10-health-amendment-act-1987.md#DLM101389) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -1626,28 +1385,32 @@ In any case where it appears that a nuisance existing within the district of a l
 
 (2) Pending the determination of any such application the closing order shall be deemed to be suspended.
 
-(3) On the hearing of the application the Court, whose decision shall be final, may cancel the closing order, or may confirm it either absolutely or subject to such modifications and conditions as the Court thinks fit.
+(3) On the hearing of the application the court, whose decision shall be final, may cancel the closing order, or may confirm it either absolutely or subject to such modifications and conditions as the court thinks fit.
 
-(4) Every application to the Court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the provisions of those rules shall apply accordingly.
+(4) Every application to the court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the provisions of those rules shall apply accordingly.
+
+1920 No 45 ss 41, 42, 43
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrates' Court”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 43(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 43(4): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
 <a id="DLM306984"></a>
 
-#### 44 Issue of closing order by Medical Officer of Health
+#### 44 Issue of closing order by medical officer of health
 
-(1) Where a local authority fails to issue a repair notice or a closing order when required or directed to do so under section [42](#DLM306972) of this Act, the Medical Officer of Health, when authorised to do so by the Director-General, may issue a repair notice or, as the case may require, a closing order, which shall be served in the same manner and shall have the same effect, and, in the case of a closing order, shall be subject to appeal in the same manner, as if it were a repair notice or a closing order issued by the local authority, and the provisions of this Act relating thereto, so far as they are applicable and with the necessary modifications, shall apply accordingly.
+(1) Where a local authority fails to issue a repair notice or a closing order when required or directed to do so under [section 42](#DLM306972), the medical officer of health, when authorised to do so by the Director-General, may issue a repair notice or, as the case may require, a closing order, which shall be served in the same manner and shall have the same effect, and, in the case of a closing order, shall be subject to appeal in the same manner, as if it were a repair notice or a closing order issued by the local authority, and the provisions of this Act relating thereto, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
-(2) All costs incurred by or against the Medical Officer of Health on any appeal under this section shall be recoverable from the local authority as a debt due to the Crown or may be deducted from any money payable by the Crown to the local authority.
+(2) All costs incurred by or against the medical officer of health on any appeal under this section shall be recoverable from the local authority as a debt due to the Crown or may be deducted from any money payable by the Crown to the local authority.
+
+1920 No 45 s 45
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or (as the case may require) the area health board”.
-- Subsection (2) was substituted, as from 1 July 1993, by section [15](../1993/24-health-amendment-act-1993.md#DLM296610) Health Amendment Act 1993 (1993 No 24).
+- Section 44(2): replaced, on 1 July 1993, by [section 15](../1993/24-health-amendment-act-1993.md#DLM296610) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -1655,13 +1418,21 @@ In any case where it appears that a nuisance existing within the district of a l
 
 #### 45 Determination of closing order
 
-(1) As soon as the repairs, alterations, or works specified in a closing order have been carried out to the satisfaction of the Engineer or other authorised officer of the local authority or, as the case may require, the Medical Officer of Health, the local authority or Medical Officer of Health shall cancel the closing order, which shall then cease to have any force or effect.
+(1) As soon as the repairs, alterations, or works specified in a closing order have been carried out to the satisfaction of the Engineer or other authorised officer of the local authority or, as the case may require, the medical officer of health, the local authority or medical officer of health shall cancel the closing order, which shall then cease to have any force or effect.
 
-(2) Every person aggrieved by any refusal or failure of the local authority or Medical Officer of Health to cancel a closing order under this section may appeal against that refusal or failure by applying to a District Court for an order cancelling the closing order.
+(2) Every person aggrieved by any refusal or failure of the local authority or medical officer of health to cancel a closing order under this section may appeal against that refusal or failure by applying to a District Court for an order cancelling the closing order.
 
-(3) Every such application to the Court shall be made and dealt with in the same manner as if it were an appeal against the issue of a closing order.
+(3) Every such application to the court shall be made and dealt with in the same manner as if it were an appeal against the issue of a closing order.
 
-(4) On the hearing of any such application the Court, whose decision shall be final, may make such order as it thinks fit.
+(4) On the hearing of any such application the court, whose decision shall be final, may make such order as it thinks fit.
+
+1920 No 45 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM306988"></a>
 
@@ -1669,13 +1440,12 @@ In any case where it appears that a nuisance existing within the district of a l
 
 (1) This section shall apply to any premises, including any dwellinghouse, owned by any local authority.
 
-(2) Where in respect of any premises to which this section applies the Medical Officer of Health gives to the Director-General a certificate to the effect of any of the provisions of paragraphs [(a)](#DLM306972), [(b)](#DLM306972), and [(e)](#DLM306972) of subsection (1) of section 42 of this Act, the Director-General may cause to be served in respect of the premises a repair notice and, in default of compliance therewith by the local authority, a closing order. A repair notice and a closing order under this section shall be served in the same manner and shall have the same effect and, in the case of a closing order, be subject to appeal and be cancelled in the same manner, as if it were a repair notice or a closing order issued by a local authority, and the provisions of this Act relating thereto, so far as they are applicable and with the necessary modifications, shall apply accordingly.
+(2) Where in respect of any premises to which this section applies the medical officer of health gives to the Director-General a certificate to the effect of any of the provisions of paragraphs (a), (b), and (e) of subsection (1) of [section 42](#DLM306972), the Director-General may cause to be served in respect of the premises a repair notice and, in default of compliance therewith by the local authority, a closing order. A repair notice and a closing order under this section shall be served in the same manner and shall have the same effect and, in the case of a closing order, be subject to appeal and be cancelled in the same manner, as if it were a repair notice or a closing order issued by a local authority, and the provisions of this Act relating thereto, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 30 November 1979, by section 3(2) Health Amendment Act 1979 (1979 No 64) by substituting the expression “(e)” for the expression “d”.
-- Subsection (2) was amended, as from, 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the expression “, (b), and (e)” for the expression “to (e)”.
-- Subsection (2) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by omitting the words “, with the prior approval of the Board of Health,”.
+- Section 46(2): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 46(2): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -1685,8 +1455,10 @@ In any case where it appears that a nuisance existing within the district of a l
 
 Every person commits an offence against this Act who, being the owner or occupier of any premises in respect of which a closing order is in force—
 
-- (a) Inhabits or occupies the premises or any part thereof; or
-- (b) Permits or suffers any other person to inhabit or occupy the premises or any part thereof.
+- (a) inhabits or occupies the premises or any part thereof; or
+- (b) permits or suffers any other person to inhabit or occupy the premises or any part thereof.
+
+1920 No 45 s 44
 
 <a id="DLM306993"></a>
 
@@ -1694,8 +1466,7 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 23 March 1987, by section 7(2) Health Amendment Act 1980 (1980 No 10).
-- Section 48 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 48: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1707,7 +1478,7 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <details><summary>Amendment history</summary>
 
-- Section 49 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 49: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1715,13 +1486,11 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <a id="DLM306998"></a>
 
-#### 50 Issue of requisition by Medical Officer of Health
+#### 50 Issue of requisition by medical officer of health
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 23 March 1987 by section 7(2) Health Amendment Act 1987 (1987 No 34), by substituting the words “Director-General” for the words “Board of Health”.
-- Subsection (3) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134), by inserting the words in square brackets.
-- Section 50 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 50: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1733,8 +1502,7 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Section 51 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 51: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1746,7 +1514,7 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 52: repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1758,7 +1526,7 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 <details><summary>Amendment history</summary>
 
-- Section 53 was repealed, as from 1 July 1993, by section [16](../1993/24-health-amendment-act-1993.md#DLM296611) Health Amendment Act 1993 (1993 No 24).
+- Section 53: repealed, on 1 July 1993, by [section 16](../1993/24-health-amendment-act-1993.md#DLM296611) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -1768,20 +1536,20 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 #### 53A Mortgagee may do acts required of owner
 
-(1) Where, by or under any of sections [41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988) of this Act, the owner of any dwellinghouse or other premises is required to do any act or thing, and the owner fails or refuses to do that act or thing, any mortgagee of the land on which the dwellinghouse or other premises is situated may do the act or thing.
+(1) Where, by or under any of [sections 41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988), the owner of any dwellinghouse or other premises is required to do any act or thing and the owner fails or refuses to do that act or thing, any mortgagee of the land on which the dwellinghouse or other premises is situated may do the act or thing.
 
 (2) Notwithstanding any covenant or agreement to the contrary, any expenses incurred by any mortgagee pursuant to this section shall be recoverable by the mortgagee from the owner as a debt due to the mortgagee by the owner.
 
-(3) Without limiting subsection [(2)](#DLM307009) of this section, on notice in writing to the mortgagor by the mortgagee, any such expenses incurred by the mortgagee shall be deemed to be added to the principal sum owing under the mortgage and to be secured thereby; and, if the mortgagor is not the owner, the amount so deemed to be added shall be recoverable by the mortgagor from the owner as a debt due to the mortgagor by the owner.
+(3) Without limiting subsection (2), on notice in writing to the mortgagor by the mortgagee, any such expenses incurred by the mortgagee shall be deemed to be added to the principal sum owing under the mortgage and to be secured thereby; and, if the mortgagor is not the owner, the amount so deemed to be added shall be recoverable by the mortgagor from the owner as a debt due to the mortgagor by the owner.
 
-(4) The exercise by a mortgagee of the powers conferred by this section shall not relieve any person from liability to any penalty for failure to comply with the requirements of any of the provisions of this Act specified in subsection [(1)](#DLM307009) of this section.
+(4) The exercise by a mortgagee of the powers conferred by this section shall not relieve any person from liability to any penalty for failure to comply with the requirements of any of the provisions of this Act specified in subsection (1).
 
 (5) In this section the term **mortgagee**, in relation to a dwellinghouse, means a mortgagee of the land under a mortgage that is registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or in respect of which a caveat is lodged with the appropriate District Land Registrar; and includes the holder of any charge on the land that is duly registered pursuant to the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53C were inserted, as from 30 November 1979, by section 4(1) Health Amendment Act 1979 (1979 No 64).
-- Subsection (1) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the expression “sections 41, 42, 44, and 46” for the expression “sections 41, 42, 44, 46, 48, and 50”.
+- Section 53A: inserted, on 30 November 1979, by section 4(1) of the Health Amendment Act 1979 (1979 No 64).
+- Section 53A(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1789,19 +1557,19 @@ Every person commits an offence against this Act who, being the owner or occupie
 
 #### 53B Provisions where owner is a trustee
 
-Where any owner who is a trustee is served with an order or a notice under any of sections [41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988) of this Act, he may, notwithstanding anything to the contrary in the instrument (if any) creating the trust,—
+Where any owner who is a trustee is served with an order or a notice under any of [sections 41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988), he may, notwithstanding anything to the contrary in the instrument (if any) creating the trust,—
 
-- (a) Carry out such works as are specified in the notice:
-- (b) Demolish the dwellinghouse or other premises to which the order or notice relates and, if he thinks fit, erect another dwellinghouse or other premises in substitution therefor, or sell the land on which the dwellinghouse or other premises were erected:
-- (c) Pay or apply any capital money subject to the same trust for or towards any such purpose:
-- (d) Raise any money required for or towards any such purpose by obtaining an advance from the local authority or by sale, conversion, calling in, or mortgage of all or any part of the property subject to the same trust and for the time being in possession.
+- (a) carry out such works as are specified in the notice:
+- (b) demolish the dwellinghouse or other premises to which the order or notice relates and, if he thinks fit, erect another dwellinghouse or other premises in substitution therefor, or sell the land on which the dwellinghouse or other premises were erected:
+- (c) pay or apply any capital money subject to the same trust for or towards any such purpose:
+- (d) raise any money required for or towards any such purpose by obtaining an advance from the local authority or by sale, conversion, calling in, or mortgage of all or any part of the property subject to the same trust and for the time being in possession.
 
 <details><summary>Amendment history</summary>
 
-- Sections 53A to 53C were inserted, as from 30 November 1979, by section 4(1) Health Amendment Act 1979 (1979 No 64).
-- Section 53B was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the expression “and 46” for the expression “46, 48, and 50”.
-- Paragraph (a) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “repairs, alterations, or”.
-- Paragraph (d) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “local authority” for the word “council”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 53B: inserted, on 30 November 1979, by section 4(1) of the Health Amendment Act 1979 (1979 No 64).
+- Section 53B: amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 53B(a): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 53B(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1809,13 +1577,11 @@ Where any owner who is a trustee is served with an order or a notice under any o
 
 #### 53C Advances by local authority to owners
 
-A local authority may make advances to any owner upon whom an order or notice is served under any of sections [41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988) to enable that owner to comply in all respects with the requirements of the order or notice.
+A local authority may make advances to any owner upon whom an order or notice is served under any of [sections 41](#DLM306971), [42](#DLM306972), [44](#DLM306984), and [46](#DLM306988) to enable that owner to comply in all respects with the requirements of the order or notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 53C was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- Sections 53A to 53C were inserted, as from 30 November 1979, by section 4(1) Health Amendment Act 1979 (1979 No 64).
-- Subsection (1) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the expression “and 46” for the expression “46, 48, and 50”.
+- Section 53C: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1825,15 +1591,15 @@ A local authority may make advances to any owner upon whom an order or notice is
 
 #### 54 Restrictions on carrying on offensive trade
 
-(1) No person shall establish any offensive trade within the district of any local authority, or erect or extend any premises for the purposes of or in connection with any offensive trade, except with the prior consent in writing of the local authority and of the Medical Officer of Health and subject to such conditions as the local authority or the Medical Officer of Health may impose. For the purposes of this subsection a person who recommences an offensive trade in any premises after not less than 2 years' disuse of those premises for the purposes of any such trade shall be deemed to establish an offensive trade.
+(1) No person shall establish any offensive trade within the district of any local authority, or erect or extend any premises for the purposes of or in connection with any offensive trade, except with the prior consent in writing of the local authority and of the medical officer of health and subject to such conditions as the local authority or the medical officer of health may impose. For the purposes of this subsection a person who recommences an offensive trade in any premises after not less than 2 years' disuse of those premises for the purposes of any such trade shall be deemed to establish an offensive trade.
 
-(2) Where any local authority consents to the establishment of any offensive trade under this section, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, the consenting local authority shall forthwith give notice in writing to that other local authority of the fact that the consent has been given. In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under section [55](#DLM307030) of this Act, until the appeal is heard and the consent is confirmed by the Board of Appeal:
+(2) Where any local authority consents to the establishment of any offensive trade under this section, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, the consenting local authority shall forthwith give notice in writing to that other local authority of the fact that the consent has been given. In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under [section 55](#DLM307030), until the appeal is heard and the consent is confirmed by the Board of Appeal:
 
-Provided that if within the said period of 3 months that other local authority notifies the consenting local authority that it does not intend to appeal against the consent, the consent shall thereupon take effect.
+provided that if within the said period of 3 months that other local authority notifies the consenting local authority that it does not intend to appeal against the consent, the consent shall thereupon take effect.
 
 (3) No person shall carry on any offensive trade except on premises for the time being registered by the local authority in accordance with regulations made under this Act.
 
-(4) No person shall carry on any offensive trade established in contravention of subsection [(1)](#DLM307023) of this section, or carry on any offensive trade in any premises erected or extended in contravention of that subsection.
+(4) No person shall carry on any offensive trade established in contravention of subsection (1), or carry on any offensive trade in any premises erected or extended in contravention of that subsection.
 
 (5) Any local authority may, in its discretion, refuse to register or to renew the registration of any premises under this section, and, subject to any regulations made under this Act, may impose such conditions as it thinks fit in respect of the registration or renewal of registration of the premises.
 
@@ -1841,38 +1607,40 @@ Provided that if within the said period of 3 months that other local authority n
 
 (7) Nothing in this section relating to local authorities (including consents and registration) shall apply to any offensive trade where a resource consent for that activity has been granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
+1920 No 45 ss 54, 55(1), (2), 56; 1940 No 17 s 7
+
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 23 November 1973, by section 4(1) Health Amendment Act 1973 (1973 No 111) by substituting the expression “8 kilometres” for the expression “5 miles”.
-- The former proviso to subsection (5) was inserted, as from 22 October 1959, by section 2 Health Amendment Act 1959 (1959 No 67).
-- The former proviso to subsection (5) was repealed, as from 1 April 1974, by section 4(2) Health Amendment Act 1973 (1973 No 111).
-- Subsection (6) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expressions “$1,000” and “$100” for the expressions “$200” and “$20” respectively.
-- Subsection (7) was substituted, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31).
-- Subsection (7) was substituted, as from 23 July 1993, by section 3 Health Amendment Act (No 3) 1993 (1993 No 71).
+- Section 54(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
+- Section 54(5) proviso: repealed, on 1 April 1974, by section 4(2) of the Health Amendment Act 1973 (1973 No 111).
+- Section 54(6): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 54(7): replaced, on 23 July 1993, by section 3 of the Health Amendment Act (No 3) 1993 (1993 No 71).
 
 </details>
 
 <a id="DLM307030"></a>
 
-#### 55 Appeal against decision of local authority or Medical Officer of Health
+#### 55 Appeal against decision of local authority or medical officer of health
 
-(1) Any person who is aggrieved by the refusal of any local authority or of the Medical Officer of Health to consent to the establishment of any offensive trade or to the erection or extension of any premises, or by the refusal of any local authority to register or renew the registration of any premises, under section [54](#DLM307023) of this Act, may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a Board of Appeal under section [124](#DLM308459) of this Act, and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
+(1) Any person who is aggrieved by the refusal of any local authority or of the medical officer of health to consent to the establishment of any offensive trade or to the erection or extension of any premises, or by the refusal of any local authority to register or renew the registration of any premises, under [section 54](#DLM307023), may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
 
-(2) Where any local authority consents to the establishment of any offensive trade under section [54](#DLM307023) of this Act, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, that other local authority may, within 3 months after the date of the notice given to it under subsection [(2)](#DLM307023) of that section, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a Board of Appeal under section [124](#DLM308459) of this Act, and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the consenting local authority and the other on the recommendation of the appellant.
+(2) Where any local authority consents to the establishment of any offensive trade under [section 54](#DLM307023), and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, that other local authority may, within 3 months after the date of the notice given to it under subsection (2) of that section, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the consenting local authority and the other on the recommendation of the appellant.
+
+1920 No 45 ss 54(1), 55(3), (4); 1940 No 17 s 7
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 23 November 1973, by section 4(1) Health Amendment Act 1973 (1973 No 111) by substituting the expression “8 kilometres” for the expression “5 miles”.
+- Section 55(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
 
 </details>
 
 <a id="DLM307032"></a>
 
-#### 56
+#### 56 Local authority to notify medical officer of health of registered chemical works
 
 <details><summary>Amendment history</summary>
 
-- Section 56 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Section 56: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -1886,7 +1654,7 @@ Provided that if within the said period of 3 months that other local authority n
 
 <details><summary>Amendment history</summary>
 
-- Section 57 was repealed, as from 23 March 1987, by section [13](../1987/10-health-amendment-act-1987.md#DLM101390) Health Amendment Act 1987 (1987 No 10).
+- Section 57: repealed, on 23 March 1987, by [section 13](../1987/10-health-amendment-act-1987.md#DLM101390) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -1896,30 +1664,34 @@ Provided that if within the said period of 3 months that other local authority n
 
 #### 58 Restrictions on establishment of stock saleyards
 
-(1) No person shall establish any stock saleyard within the district of any local authority, or extend any stock saleyard, except with the prior consent in writing of the local authority and of the Medical Officer of Health and subject to such conditions as the local authority or the Medical Officer of Health may impose. For the purposes of this subsection a person who uses any premises as a stock saleyard after not less than 2 years' disuse of those premises for the purposes of such a saleyard shall be deemed to establish a stock saleyard.
+(1) No person shall establish any stock saleyard within the district of any local authority, or extend any stock saleyard, except with the prior consent in writing of the local authority and of the medical officer of health and subject to such conditions as the local authority or the medical officer of health may impose. For the purposes of this subsection a person who uses any premises as a stock saleyard after not less than 2 years' disuse of those premises for the purposes of such a saleyard shall be deemed to establish a stock saleyard.
 
 (2) No person shall use any premises as a stock saleyard unless the premises are for the time being registered by the local authority as a stock saleyard in accordance with regulations made under this Act.
 
 (3) Any local authority may refuse to register or to renew the registration of any premises under this section if—
 
-- (a) The Medical Officer of Health certifies that the premises are maintained in an insanitary condition; and
-- (b) The owner or occupier of the premises, after the certificate is given, fails to comply with a requisition from the local authority requiring the carrying out of such sanitary improvements as the Medical Officer of Health deems necessary.
+- (a) the medical officer of health certifies that the premises are maintained in an insanitary condition; and
+- (b) the owner or occupier of the premises, after the certificate is given, fails to comply with a requisition from the local authority requiring the carrying out of such sanitary improvements as the medical officer of health deems necessary.
 
 (4) Every person who acts in contravention of or fails to comply in any respect with any provision of this section or any condition prescribed under this section commits an offence and is liable to a fine not exceeding $1,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day on which the offence has continued.
 
 (5) For the purposes of this section, the expression **stock saleyard** means any premises used or intended to be used as a saleyard for cattle, horses, sheep, swine, or goats.
 
+1920 No 45 ss 58, 59, 60
+
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expressions “$1,000” and “$100” for the expressions “$200” and “$20” respectively.
+- Section 58(4): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
 <a id="DLM307040"></a>
 
-#### 59 Appeal against decision of local authority or Medical Officer of Health
+#### 59 Appeal against decision of local authority or medical officer of health
 
-Any person who is aggrieved by the refusal of any local authority or of the Medical Officer of Health to consent to the establishment or extension of any stock saleyard or by the refusal of any local authority to register or renew the registration of any premises, under section [58](#DLM307037) of this Act may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a Board of Appeal under section [124](#DLM308459) of this Act, and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
+Any person who is aggrieved by the refusal of any local authority or of the medical officer of health to consent to the establishment or extension of any stock saleyard, or by the refusal of any local authority to register or renew the registration of any premises, under [section 58](#DLM307037) may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
+
+1920 No 45 s 59(2)
 
 ### Pollution of watercourses, etc
 
@@ -1929,15 +1701,17 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 (1) Every person commits an offence and is liable to a fine not exceeding $1,000 who directly or indirectly pollutes the water supply of the district of any local authority, or any portion of that supply, in such a manner as to make the water dangerous to health, or offensive, or unfit for domestic use.
 
-(2) Every person commits an offence, and is liable to a fine not exceeding $1,000, who directly or indirectly pollutes any watercourse that passes through a borough, town district, urban area of the district of a district council, or a community within the meaning of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), whether or not that watercourse forms part of the water supply of the borough, town district, urban area, or community, unless he satisfies the Court that no part of the watercourse within the limits of the borough, town district, urban area, or community is thereby made dangerous to health or offensive.
+(2) Every person commits an offence, and is liable to a fine not exceeding $1,000, who directly or indirectly pollutes any watercourse that passes through a borough, town district, urban area of the district of a district council, or a community within the meaning of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), whether or not that watercourse forms part of the water supply of the borough, town district, urban area, or community, unless he satisfies the court that no part of the watercourse within the limits of the borough, town district, urban area, or community is thereby made dangerous to health or offensive.
 
-(3) In subsection [(2)](#DLM307042) of this section the term **urban area**, in relation to the district of a district council, means a part of the district that immediately before the constitution of the district was a borough or town district or part of a borough or town district.
+(3) In subsection (2) the term **urban area**, in relation to the district of a district council, means a part of the district that immediately before the constitution of the district was a borough or town district or part of a borough or town district.
+
+1920 No 45 s 61
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expressions “$1,000” and “$100” for the expressions “$200” and “$20” respectively.
-- Subsection (2) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64).
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Section 60(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 60(2): replaced, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 60(3): inserted, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1949,9 +1723,11 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 (2) The Governor-General may, if he thinks fit in the interests of public health, by Order in Council declare that any specified watercourse, stream, lake, or other source of water supply, or any specified portion thereof, shall be under the control of any local authority for the purpose of preventing the pollution thereof, notwithstanding that it may not be within the district of that local authority or on land belonging to that local authority, and every such notice, until it is in like manner revoked, shall have effect according to its tenor.
 
+1920 No 45 s 62
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
+- Section 61(1): repealed, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -1959,9 +1735,11 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 #### 62 Supply of water from polluted source
 
-(1) Where the Medical Officer of Health certifies in writing to a local authority that any watercourse, stream, lake, or other source of water supply, or any portion thereof, under the control of that local authority for the purposes of this Act is so polluted that the water therein or therefrom is dangerous to health, the local authority shall forthwith cease to supply or permit to be used for domestic purposes any water from that source or portion thereof, as the case may be, and shall not supply or permit to be used any such water so long as the certificate of the Medical Officer of Health remains in force.
+(1) Where the medical officer of health certifies in writing to a local authority that any watercourse, stream, lake, or other source of water supply, or any portion thereof, under the control of that local authority for the purposes of this Act is so polluted that the water therein or therefrom is dangerous to health, the local authority shall forthwith cease to supply or permit to be used for domestic purposes any water from that source or portion thereof, as the case may be, and shall not supply or permit to be used any such water so long as the certificate of the medical officer of health remains in force.
 
-(2) Any certificate by a Medical Officer of Health under this section may be at any time revoked as soon as the Medical Officer of Health is satisfied that the water from the source or portion thereof referred to in the certificate is no longer dangerous to health.
+(2) Any certificate by a medical officer of health under this section may be at any time revoked as soon as the medical officer of health is satisfied that the water from the source or portion thereof referred to in the certificate is no longer dangerous to health.
+
+1920 No 45 s 63
 
 <a id="DLM307050"></a>
 
@@ -1969,11 +1747,13 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 (1) If any local authority contravenes or fails to comply with any of the provisions of the last preceding section, the Director-General may, at the expense in all things of the local authority, cause all necessary measures to be taken for preventing the use of water from any polluted source of water supply, and for remedying any dangerous condition of that water supply.
 
-(2) All expenses incurred by the Director-General under this section, together with an additional amount not exceeding 5 percent thereof, may be recovered from the local authority as a debt due to the Crown, or may be deducted from any money payable by the Crown to that local authority.
+(2) All expenses incurred by the Director-General under this section, together with an additional amount not exceeding 5% thereof, may be recovered from the local authority as a debt due to the Crown, or may be deducted from any money payable by the Crown to that local authority.
+
+1920 No 45 s 64
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 1993, by section [17](../1993/24-health-amendment-act-1993.md#DLM296612) Health Amendment Act 1993 (1993 No 24) by substituting the words “by the Crown” for the words “out of the Public Account”.
+- Section 63(2): amended, on 1 July 1993, by [section 17](../1993/24-health-amendment-act-1993.md#DLM296612) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -1985,49 +1765,51 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 (1) Every local authority may, for the purposes of this Act, make bylaws for all or any of the following matters, namely:
 
-- (a) Improving, promoting, or protecting public health, and preventing or abating nuisances:
-- (b) Prescribing the minimum area of land on which a dwellinghouse may be erected in the district of the local authority or any specified part thereof:
-- (c) Prescribing the minimum air space adjacent to any dwellinghouse or to any specified class of dwellinghouse that shall be kept free of buildings or other structures; and generally for preventing the overcrowding of land with buildings:
-- (d) Prescribing for buildings a minimum frontage to a public or private street or road:
+- (a) improving, promoting, or protecting public health, and preventing or abating nuisances:
+- (b) prescribing the minimum area of land on which a dwellinghouse may be erected in the district of the local authority or any specified part thereof:
+- (c) prescribing the minimum air space adjacent to any dwellinghouse or to any specified class of dwellinghouse that shall be kept free of buildings or other structures; and generally for preventing the overcrowding of land with buildings:
+- (d) prescribing for buildings a minimum frontage to a public or private street or road:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) Regulating drainage and the collection and disposal of sewage, and prescribing conditions to be observed in the construction of approved drains :
-- (h) With respect to the cleansing of buildings, and the paving and sanitation of yards and other areas appurtenant to buildings:
-- (i) Regulating the situation of stables, cow sheds, and piggeries:
-- (j) Regulating the situation and sanitation of stock saleyards:
+- (g) regulating drainage and the collection and disposal of sewage, and prescribing conditions to be observed in the construction of approved drains:
+- (h) with respect to the cleansing of buildings, and the paving and sanitation of yards and other areas appurtenant to buildings:
+- (i) regulating the situation of stables, cow sheds, and piggeries:
+- (j) regulating the situation and sanitation of stock saleyards:
 - (k) *\[Repealed\]*
 - (l) *\[Repealed\]*
-- (m) Regulating, licensing, or prohibiting the keeping of any animals in the district or in any part thereof:
+- (m) regulating, licensing, or prohibiting the keeping of any animals in the district or in any part thereof:
 - (n) *\[Repealed\]*
-- (o) Regulating the handling and storage of noxious substances, or of goods which are or are likely to become offensive:
-- (p) Regulating the situation of buildings used for or in connection with offensive trades:
-- (q) Regulating the conduct of offensive trades, and of manufactures and processes which may be offensive or dangerous to the persons employed in or about the same or injurious to health:
-- (r) Making provision for the proper cleansing, ventilation, sanitation (including the provision of sanitary conveniences available for the use of the public), and disinfection of theatres, halls, and churches, and of places of public resort, and requiring such buildings and places to be closed for admission to the public at such intervals and during such periods as may be deemed necessary to enable such cleansing, ventilation, and disinfection to be effectively undertaken:
-- (s) Regulating and prescribing the cleansing and renovation of public conveyances:
-- (t) Prescribing the sanitary precautions to be adopted in respect of any business or trade:
-- (u) For preventing the outbreak or spread of disease by the agency of flies, mosquitoes, or other insects, or of rats, mice, or other vermin:
-- (v) For the protection from pollution of food intended for human consumption and of any water supply:
-- (w) Regulating the sending forth of smoke from the funnels of ships, and from chimneys other than the chimneys of private dwellinghouses:
-- (x) Providing for the inspection of any land or premises for the purposes of this Act:
-- (y) Generally, for the more effectual carrying out of any of the provisions of this Act relating to the powers and duties of local authorities.
+- (o) regulating the handling and storage of noxious substances, or of goods which are or are likely to become offensive:
+- (p) regulating the situation of buildings used for or in connection with offensive trades:
+- (q) regulating the conduct of offensive trades, and of manufactures and processes which may be offensive or dangerous to the persons employed in or about the same or injurious to health:
+- (r) making provision for the proper cleansing, ventilation, sanitation (including the provision of sanitary conveniences available for the use of the public), and disinfection of theatres, halls, and churches, and of places of public resort, and requiring such buildings and places to be closed for admission to the public at such intervals and during such periods as may be deemed necessary to enable such cleansing, ventilation, and disinfection to be effectively undertaken:
+- (s) regulating and prescribing the cleansing and renovation of public conveyances:
+- (t) prescribing the sanitary precautions to be adopted in respect of any business or trade:
+- (u) for preventing the outbreak or spread of disease by the agency of flies, mosquitoes, or other insects, or of rats, mice, or other vermin:
+- (v) for the protection from pollution of food intended for human consumption and of any water supply:
+- (w) regulating the sending forth of smoke from the funnels of ships, and from chimneys other than the chimneys of private dwellinghouses:
+- (x) providing for the inspection of any land or premises for the purposes of this Act:
+- (y) generally, for the more effectual carrying out of any of the provisions of this Act relating to the powers and duties of local authorities.
 
 (2) The powers conferred by this section are in addition to the powers conferred on any local authority by any other Act.
 
+1920 No 45 s 67
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “Improving, promoting, or protecting” for the word “Conserving”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsections (1)(e) and (f) were repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (1)(g) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “, septic tanks, sanitary conveniences, and sanitary appliances”.
-- Subs (1)(h) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “and repairing”.
-- Subs (1)(i) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “and construction”.
-- Subs (1)(j) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the word “, construction”.
-- Subsections (1)(k) and (l) were repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1)(n) was repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
-- Subsection (1)(p) was amended, as from 25 October 1960, by section 5(3)(a) Health Amendment Act 1960 (1960 No 96) by inserting the words “or chemical works”.
-- Subsection (1)(p) was amended, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31) by omitting the words “or chemical works”.
-- Subsection (1)(p) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “and structure”.
-- Subsection (1)(q) was amended, as from 25 October 1960, by section 5(3)(b) Health Amendment Act 1960 (1960 No 96) by inserting the words “or chemical works”.
-- Subsection (1)(q) was amended, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31) by omitting the words “or chemical works”.
+- Section 64(1)(a): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 64(1)(e): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(f): repealed, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(g): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(h): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(i): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(j): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(k): repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 64(1)(l): repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 64(1)(n): repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 64(1)(p): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(1)(p): amended, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 64(1)(q): amended, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -2037,16 +1819,18 @@ Any person who is aggrieved by the refusal of any local authority or of the Medi
 
 With respect to bylaws under this Act the following provisions shall apply:
 
-- (a) A bylaw may leave any matter or thing to be determined, applied, dispensed with, prohibited, or regulated by the local authority from time to time by resolution, either generally or for any classes of cases, or in any particular case:
-- (b) A bylaw providing for the licensing or registration of persons or property may provide for the payment of reasonable fees in respect thereof:
-- (c) A bylaw may provide for the payment of reasonable fees for inspections and other services, and may provide that where inspections and other services in respect of which a fee has been paid have not been made or given the local authority may refund any such fee or such portion thereof as it may determine:
-- (d) Every fee payable to a local authority under a bylaw shall be recoverable as a debt due to the local authority:
-- (e) A bylaw may apply to any land, building, work, or property under the control of the local authority, although situated beyond the district of the local authority:
-- (f) A bylaw may apply generally throughout the district of the local authority, or within any specified part or parts thereof.
+- (a) a bylaw may leave any matter or thing to be determined, applied, dispensed with, prohibited, or regulated by the local authority from time to time by resolution, either generally or for any classes of cases, or in any particular case:
+- (b) a bylaw providing for the licensing or registration of persons or property may provide for the payment of reasonable fees in respect thereof:
+- (c) a bylaw may provide for the payment of reasonable fees for inspections and other services, and may provide that where inspections and other services in respect of which a fee has been paid have not been made or given the local authority may refund any such fee or such portion thereof as it may determine:
+- (d) every fee payable to a local authority under a bylaw shall be recoverable as a debt due to the local authority:
+- (e) a bylaw may apply to any land, building, work, or property under the control of the local authority, although situated beyond the district of the local authority:
+- (f) a bylaw may apply generally throughout the district of the local authority, or within any specified part or parts thereof.
+
+1920 No 45 ss 68, 69
 
 <a id="DLM307068"></a>
 
-#### 65A Effect of [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) on bylaws
+#### 65A Effect of Building Act 2004 on bylaws
 
 (1) A local authority may not make any bylaw under this Act that purports to have the effect of requiring any building to achieve performance criteria additional to or more restrictive than those specified in the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) or the building code.
 
@@ -2054,8 +1838,10 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 <details><summary>Amendment history</summary>
 
-- Section 65A was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Section 65A was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991” wherever they appear. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 65A: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 65A heading: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 65A(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 65A(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
 
@@ -2065,13 +1851,15 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 (1) Every person who contravenes or fails to comply with any bylaw made under this Act commits an offence and is liable to a fine not exceeding $500 and, in the case of a continuing offence, to a further fine not exceeding $50 for every day on which the offence has continued.
 
-(2) The local authority may, after the conviction of any person for a continuing offence against any bylaw, apply to any Court of competent jurisdiction for an injunction to restrain the further continuance of the offence by the person so convicted.
+(2) The local authority may, after the conviction of any person for a continuing offence against any bylaw, apply to any court of competent jurisdiction for an injunction to restrain the further continuance of the offence by the person so convicted.
 
 (3) The continued existence of any work or thing in a state contrary to any bylaw shall be deemed to be a continuing offence within the meaning of this section.
 
+1920 No 45 ss 70, 71
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expressions “$500” and “$50” for the expressions “$100” and “$10” respectively.
+- Section 66(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -2081,11 +1869,13 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 (1) All bylaws made by a local authority under this Act must be made in the same manner in all respects as if they were bylaws made pursuant to the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(2) A copy of all bylaws proposed to be made under this Act shall be sent to the Medical Officer of Health for submission to the Director-General not less than 28 days before the bylaws are confirmed.
+(2) A copy of all bylaws proposed to be made under this Act shall be sent to the medical officer of health for submission to the Director-General not less than 28 days before the bylaws are confirmed.
+
+1920 No 45 s 73
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 67(1): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -2095,14 +1885,23 @@ With respect to bylaws under this Act the following provisions shall apply:
 
 The local authority shall cause printed copies of all its bylaws under this Act to be kept at its office, and to be sold at a reasonable charge to any person who applies for the same.
 
-<a id="DLM307079"></a>
+1920 No 45 s 72
 
-#### 69 Duties and powers of Harbour Boards
+### Duties and powers of harbour boards
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (1)(d) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by omitting the words “of the Board of Health or”.
-- Section 69 and the preceding heading “Duties and Powers of Harbour Boards” were repealed, as from 1 July 1993, by section [18](../1993/24-health-amendment-act-1993.md#DLM296613) Health Amendment Act 1993 (1993 No 24).
+- Heading: repealed, on 1 July 1993, by [section 18](../1993/24-health-amendment-act-1993.md#DLM296613) of the Health Amendment Act 1993 (1993 No 24).
+
+</details>
+
+<a id="DLM307079"></a>
+
+#### 69 Duties and powers of harbour boards
+
+<details><summary>Amendment history</summary>
+
+- Section 69: repealed, on 1 July 1993, by [section 18](../1993/24-health-amendment-act-1993.md#DLM296613) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -2191,7 +1990,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 - (b) the date on which the drinking-water standards are amended to make specific provision in respect of rural agricultural drinking-water supplies:
 - (c) any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
-(8) [sections 69S to 69ZC](#DLM1410277) do not apply to a drinking-water supplier who—
+(8) [Sections 69S to 69ZC](#DLM1410277) do not apply to a drinking-water supplier who—
 
 - (a) supplies drinking water from a supply that is smaller than a neighbourhood drinking-water supply; and
 - (b) is not a water carrier.
@@ -2199,13 +1998,13 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 <details><summary>Amendment history</summary>
 
 - Section 69C: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69C(1): 1 July 2012 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(2): 1 July 2012 appointed as later date for the purposes of section 69C(2) of the Health Act 1956, on 26 June 2009, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(3): 1 July 2013 appointed as later date for the purposes of section 69C(3) of the Health Act 1956, on 26 June 2009, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(4): 1 July 2014 appointed as later date for the purposes of section 69C(4) of the Health Act 1956, on 26 June 2009, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(5): 1 July 2015 appointed as later date for the purposes of section 69C(5) of the Health Act 1956, on 26 June 2009, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(6): 1 July 2016 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(7): 1 July 2016 appointed as later date for the purposes of section 69C(7) of the Health Act 1956, on 26 June 2009, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(1): 1 July 2012 appointed as date for the purposes of section 69C(1), on 26 June 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(2): 1 July 2012 appointed as date for the purposes of section 69C(2), on 26 June 2009, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(3): 1 July 2013 appointed as date for the purposes of section 69C(3), on 26 June 2009, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(4): 1 July 2014 appointed as date for the purposes of section 69C(4), on 26 June 2009, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(5): 1 July 2015 appointed as date for the purposes of section 69C(5), on 26 June 2009, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(6): 1 July 2016 appointed as date for the purposes of section 69C(6), on 26 June 2009, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(7): 1 July 2016 appointed as date for the purposes of section 69C(7), on 26 June 2009, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
 
 </details>
 
@@ -2299,7 +2098,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a substance or organism in water in circumstances where the extent to which any water contains that substance or organism may be determined or estimated reasonably accurately; or
 - (b) a characteristic or possible characteristic of water in circumstances where the extent to which any water exhibits that characteristic may be determined or estimated reasonably accurately
 
-**domestic and food preparation use**, in relation to water, means use for any of the following purposes
+**domestic and food preparation use**, in relation to water, means use for any of the following purposes:
 
 - (a) human consumption:
 - (b) preparing food or drink for human consumption:
@@ -2329,7 +2128,7 @@ In this Part, unless the context otherwise requires,—
 **drinking-water standards** means—
 
 - (a) standards issued or adopted under [section 69O](#DLM1410272); or
-- (b) if [section 14(5)](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970046) of the Health (Drinking Water) Amendment Act 2007 applies, the Drinking-Water Standards for New Zealand 2000
+- (b) if [section 14(5)](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970046) of the Health (Drinking Water) Amendment Act 2007 applies, the *Drinking-Water Standards for New Zealand 2000*
 
 **drinking-water supplier** means a person who supplies drinking water to people in New Zealand or overseas from a drinking-water supply, and—
 
@@ -2363,7 +2162,7 @@ In this Part, unless the context otherwise requires,—
 **neighborhood drinking-water supply** means a drinking-water supply that is used to supply drinking water to—
 
 - (a) between 25 and 100 people (inclusive) for at least 60 days per year; or
-- (b) any number of persons for at least 60 days per year if
+- (b) any number of persons for at least 60 days per year if—
   - (i) the number of those persons when multiplied by the number of days per year during which those persons receive water from that supply is 6 000 or greater; but
   - (ii) the number of those persons is not greater than 100 on 60 or more days in any year
 
@@ -2426,11 +2225,11 @@ In this Part, unless the context otherwise requires,—
 **small drinking-water supply** means a drinking-water supply that—
 
 - (a) is used to supply drinking water to between 101 and 500 people (inclusive) for at least 60 days per year; and
-- (b) is not a drinking-water supply to which paragraph (a) or (b) of the definition of **neighbourhood drinking-water supply** applies
+- (b) is not a drinking-water supply to which paragraph (a) or (b) of the definition of neighbourhood drinking-water supply applies
 
-**specified drinking-water supplier** has the meaning set out in section 69J(1)(a)
+**specified drinking-water supplier** has the meaning set out in [section 69J(1)(a)](#DLM1410266)
 
-**specified self-supplier** has the meaning set out in section 69J(1)(b)
+**specified self-supplier** has the meaning set out in [section 69J(1)(b)](#DLM1410266)
 
 **temporary drinking-water supplier**—
 
@@ -2488,7 +2287,7 @@ In this Part, unless the context otherwise requires,—
 
 (3) A person who wishes to rely on subsection (1)(a)(ii) as a reason for not taking any step or steps to achieve a result—
 
-- (a) must keep a full and complete record of that person's financial position and those of any associated person (as defined in section YA 1 of the Income Tax Act 2007); and
+- (a) must keep a full and complete record of that person's financial position and those of any associated person (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); and
 - (b) if a drinking-water assessor or designated officer asks why the person has failed to take that step or steps, must, as soon as practicable and in any event not more than 28 days later,—
   - (i) tell the assessor or officer that the step or steps are not affordable in light of the person's financial position; and
   - (ii) give a copy of the records referred to in paragraph (a) to the officer or assessor.
@@ -2751,7 +2550,7 @@ In this Part, unless the context otherwise requires,—
 
 Drinking-water standards (and any amendments to those standards) come into force on a day specified in a notice under [section 69Q(1)](#DLM1410272) that is,—
 
-- (a) unless paragraph (b) applies, at least 2 years after the date of publication of that notice in the *Gazette* ; or
+- (a) unless paragraph (b) applies, at least 2 years after the date of publication of that notice in the *Gazette*; or
 - (b) if [section 69P(2)](#DLM1410273) applies to the standards or amendments, at least 28 days after the date of publication of that notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
@@ -2992,7 +2791,7 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
 
 (4) The dates specified in accordance with subsection (3)(b) and (c) must be reasonable.
 
-(5) If a drinking-water supplier or temporary drinking-water supplier receives a notice under this section, that supplier must comply with that notice and the provisions of [section 69Z(4)](#DLM1410284) to (8) apply with any necessary modifications.
+(5) If a drinking-water supplier or temporary drinking-water supplier receives a notice under this section, that supplier must comply with that notice and the provisions of [section 69Z(4) to (8)](#DLM1410284) apply with any necessary modifications.
 
 (6) A medical officer of health may not make any requirement under subsection (1) in respect of any drinking-water supply unless—
 
@@ -3029,7 +2828,7 @@ A public health risk management plan approved under [section 69Z](#DLM1410284) o
 - (a) review it, to assess whether it needs to be altered for any reason or replaced with a new plan; and
 - (b) submit the existing, revised, or new plan to a drinking-water assessor under [section 69Z(4)](#DLM1410284).
 
-(2) The provisions of [section 69Z(4)](#DLM1410284) to (8) and [69ZA](#DLM1410285) apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
+(2) The provisions of [sections 69Z(4) to (8)](#DLM1410284) and [69ZA](#DLM1410285) apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
 
 (3) This section does not apply in respect of any person who, as at the date when the relevant public health risk management plan expires, has ceased to be—
 
@@ -3212,7 +3011,7 @@ Every drinking-water supplier who becomes aware that the drinking water supplied
 
 (3) A drinking-water assessor that is an agency carries out the functions of a drinking-water assessor through those of its employees and contractors who are accredited in the manner referred to in subsection (2)(b), and those employees and contractors have all the powers of a drinking-water assessor.
 
-(4) No person appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the public service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](47-superannuation-act-1956.md#DLM446000).
+(4) No person appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the Public Service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
@@ -3689,7 +3488,7 @@ No drinking-water emergency declaration may remain in force for longer than 28 d
 
 (5) If a designated officer decides to recover costs from a drinking-water supplier under subsection (2)(d), that drinking-water supplier may appeal to the District Court against that decision.
 
-(6) If a drinking-water supplier appeals, under subsection (5), against a decision to recover costs from that drinking-water supplier, the Court must inquire into the circumstances of the emergency work and must determine—
+(6) If a drinking-water supplier appeals, under subsection (5), against a decision to recover costs from that drinking-water supplier, the court must inquire into the circumstances of the emergency work and must determine—
 
 - (a) whether any costs are to be recovered from that drinking-water supplier; and
 - (b) the amount of the costs (if any) to be recovered.
@@ -3742,7 +3541,7 @@ No drinking-water emergency declaration may remain in force for longer than 28 d
 (4) Despite subsection (1), if, during any period while an exemption by the Minister is in force, a consent authority refuses to issue a resource consent in respect of the action which is the subject of the exemption, the exemption, if not expiring earlier, expires at the close of 5 working days after the date of the decision of the consent authority unless—
 
 - (a) regulations continuing the exemption are made under subsection (5); or
-- (b) any appeal is lodged against the decision of the consent authority, in which case the exemption expires on the determination of the appeal or at the time specified by the Court that determines the appeal.
+- (b) any appeal is lodged against the decision of the consent authority, in which case the exemption expires on the determination of the appeal or at the time specified by the court that determines the appeal.
 
 (5) If any action has been exempted from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 under subsection (1) and the Minister considers that it is necessary to continue the action beyond the duration of the exemption in order to prevent, reduce, or eliminate the risk of harm to people arising from the drinking-water supplied to them,—
 
@@ -4130,14 +3929,14 @@ Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of th
 
 #### 69ZZW Additional penalty for certain offences for commercial gain
 
-(1) If a person is convicted of an offence against [section 69ZZR](#DLM1410338) or [69ZZT](#DLM1410340), the Court may, if it is satisfied that the offence was committed in the course of producing a commercial gain, and in addition to any penalty that the Court may impose under [section 69ZZV](#DLM1410342), order that person to pay an amount not exceeding—
+(1) If a person is convicted of an offence against [section 69ZZR](#DLM1410338) or [69ZZT](#DLM1410340), the court may, if it is satisfied that the offence was committed in the course of producing a commercial gain, and in addition to any penalty that the court may impose under [section 69ZZV](#DLM1410342), order that person to pay an amount not exceeding—
 
 - (a) 3 times the value of any commercial gain resulting from the commission of the offence; or
 - (b) if the person is a body corporate, and the value of any gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (if any).
 
-(2) For the purposes of subsection (1), the value of any gain (if readily ascertainable) must be assessed by the Court, and any amount ordered to be paid under subsection (1)(a) or (b) is recoverable in the same manner as a fine.
+(2) For the purposes of subsection (1), the value of any gain (if readily ascertainable) must be assessed by the court, and any amount ordered to be paid under subsection (1)(a) or (b) is recoverable in the same manner as a fine.
 
-(3) In this section, interconnected and turnover have the same meaning as in the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
+(3) In this section, **interconnected** and **turnover** have the same meaning as in the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
 
 <details><summary>Amendment history</summary>
 
@@ -4339,24 +4138,24 @@ This Part does not apply to any water—
 
 <a id="DLM307083"></a>
 
-#### 70 Special powers of Medical Officer of Health
+#### 70 Special powers of medical officer of health
 
-(1) For the purpose of preventing the outbreak or spread of any infectious disease, the Medical Officer of Health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force,—
+(1) For the purpose of preventing the outbreak or spread of any infectious disease, the medical officer of health may from time to time, if authorised to do so by the Minister or if a state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force,—
 
-- (a) Declare any land, building, or thing to be insanitary, and prohibit its use for any specified purpose:
-- (b) Cause any insanitary building to be pulled down, and the timber and other materials thereof to be destroyed or otherwise disposed of as he thinks fit:
-- (c) Cause insanitary things to be destroyed or otherwise disposed of as he thinks fit:
-- (d) Cause infected animals to be destroyed in such manner as he thinks fit:
-- (e) Require persons to report themselves or submit themselves for medical examination at specified times and places:
+- (a) declare any land, building, or thing to be insanitary, and prohibit its use for any specified purpose:
+- (b) cause any insanitary building to be pulled down, and the timber and other materials thereof to be destroyed or otherwise disposed of as he thinks fit:
+- (c) cause insanitary things to be destroyed or otherwise disposed of as he thinks fit:
+- (d) cause infected animals to be destroyed in such manner as he thinks fit:
+- (e) require persons to report themselves or submit themselves for medical examination at specified times and places:
 - (ea) if the spread of the disease would be a significant risk to the public, require people to report, or submit themselves for medical testing, at stated times and places:
-- (f) Require persons, places, buildings, ships, vehicles, aircraft, animals, or things to be isolated, quarantined, or disinfected as he thinks fit:
+- (f) require persons, places, buildings, ships, vehicles, aircraft, animals, or things to be isolated, quarantined, or disinfected as he thinks fit:
 - (fa) if the spread of the disease would be a significant risk to the public, require people, places, buildings, ships, vehicles, aircraft, animals, or things to be tested as he or she thinks fit:
-- (g) Forbid persons, ships, vehicles, aircraft, animals, or things to come or be brought to any port or place in the health district from any port or place which is or is supposed to be infected with any infectious disease:
+- (g) forbid persons, ships, vehicles, aircraft, animals, or things to come or be brought to any port or place in the health district from any port or place which is or is supposed to be infected with any infectious disease:
 - (h) require people to remain in the health district or the place in which they are isolated or quarantined until they have been medically examined and found to be free from infectious disease, and until they have undergone such preventive treatment as he may in any such case prescribe:
-- (i) Forbid the removal of ships, vehicles, aircraft, animals, or things from the health district, or from one port or part thereof to another, or from the place where they are isolated or quarantined, until they have been disinfected or examined and found to be free from infection:
-- (j) Prohibit the keeping of animals or of any species of animal in any specified part of the health district:
-- (k) Forbid the discharge of sewage, drainage, or insanitary matter of any description into any watercourse, stream, lake, or source of water supply:
-- (l) Use or authorise any local authority to use as a temporary site for a special hospital or place of isolation any reserve or endowment suitable for the purpose, notwithstanding that such use may conflict with any trust, enactment, or condition affecting the reserve or endowment:
+- (i) forbid the removal of ships, vehicles, aircraft, animals, or things from the health district, or from one port or part thereof to another, or from the place where they are isolated or quarantined, until they have been disinfected or examined and found to be free from infection:
+- (j) prohibit the keeping of animals or of any species of animal in any specified part of the health district:
+- (k) forbid the discharge of sewage, drainage, or insanitary matter of any description into any watercourse, stream, lake, or source of water supply:
+- (l) use or authorise any local authority to use as a temporary site for a special hospital or place of isolation any reserve or endowment suitable for the purpose, notwithstanding that such use may conflict with any trust, enactment, or condition affecting the reserve or endowment:
 - (la) by written order to the person appearing to be in charge of the premises concerned, do either or both of the following:
   - (i) require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district):
   - (ii) require to be closed immediately, until further order or for a fixed period, any premises within the health district (or a stated area of the district) in which infection control measures described in the order are not operating:
@@ -4368,150 +4167,162 @@ This Part does not apply to any water—
 - (n) *\[Repealed\]*
 - (o) *\[Repealed\]*
 
-(1A) An order under paragraph [(la)](#DLM307083) or [(m)](#DLM307083) of subsection (1) does not apply to—
+(1A) An order under paragraph (la) or (m) of subsection (1) does not apply to—
 
 - (a) any premises that are, or any part of any premises that is, used solely as a private dwellinghouse; or
-- (b) any premises within the parliamentary precincts (within the meaning of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)); or
+- (b) any premises within the parliamentary precincts (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000); or
 - (c) any premises whose principal or only use is as a courtroom or judge's chambers, or a court registry; or
-- (d) any premises that are, or are part of, a prison (within the meaning of section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)).
+- (d) any premises that are, or are part of, a prison (within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004).
 
-(1B) An order under paragraph [(la)](#DLM307083) or [(m)](#DLM307083) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
+(1B) An order under paragraph (la) or (m) of subsection (1) may exempt people engaged in necessary work in the premises to which it relates.
 
-(1C) If the Medical Officer of Health publishes an order under subsection [(1)(m)](#DLM307083) in a newspaper circulating in the health district, he or she must also make reasonable efforts to have the contents or gist of the order published by announcement broadcast by a television channel or radio station that can be received by most households in the health district.
+(1C) If the medical officer of health publishes an order under subsection (1)(m) in a newspaper circulating in the health district, he or she must also make reasonable efforts to have the contents or gist of the order published by announcement broadcast by a television channel or radio station that can be received by most households in the health district.
 
-(1D) The Medical Officer of Health may publish in any other manner he or she thinks appropriate an order under paragraph [(la)](#DLM307083) or [(m)](#DLM307083) of subsection (1) or its gist.
+(1D) The medical officer of health may publish in any other manner he or she thinks appropriate an order under paragraph (la) or (m) of subsection (1) or its gist.
 
-(2) The Medical Officer of Health, and any Environmental Health Officer or other person authorised in that behalf by the Medical Officer of Health, may at any time, with or without assistants, enter on any lands, buildings, or ships, and inspect the same and all things thereon or therein; and may do, with respect to any persons, places, lands, buildings, ships, animals, or things, whatever in the opinion of the Medical Officer of Health is necessary or expedient for the purpose of carrying out the foregoing provisions of this section.
+(2) The medical officer of health, and any environmental health officer or other person authorised in that behalf by the medical officer of health, may at any time, with or without assistants, enter on any lands, buildings, or ships, and inspect the same and all things thereon or therein; and may do, with respect to any persons, places, lands, buildings, ships, animals, or things, whatever in the opinion of the medical officer of health is necessary or expedient for the purpose of carrying out the foregoing provisions of this section.
 
-(3) In no case shall the Medical Officer of Health, or any Environmental Health Officer or assistant or other person, incur any personal liability by reason of anything lawfully done by him under the powers conferred by this section.
+(3) In no case shall the medical officer of health, or any environmental health officer or assistant or other person, incur any personal liability by reason of anything lawfully done by him under the powers conferred by this section.
 
-(4) If satisfied that it is desirable in the circumstances to do so, the Director-General may authorise a Medical Officer of Health to operate in a stated area outside his or her district; and in that case, this section and section [71](#DLM307201) apply as if the area is part of both his or her district and the district of which it is in fact part.
+(4) If satisfied that it is desirable in the circumstances to do so, the Director-General may authorise a medical officer of health to operate in a stated area outside his or her district; and in that case, this section and [section 71](#DLM307201) apply as if the area is part of both his or her district and the district of which it is in fact part.
+
+1920 No 45 s 76
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 3 November 1964, by section [3](../1964/34-health-amendment-act-1964.md#DLM352241) Health Amendment Act 1964 (1964 No 34) by inserting the words “or if a state of national major disaster has been declared under the Civil Defence Act 1962”.
-- Subsection (1) was amended, as from 23 November 1973, by section 5(1) Health Amendment Act 1973 (1973 No 111) by substituting the words “civil defence emergency or a state of regional civil defence emergency” for the words “major disaster”.
-- Subsection (1) was amended, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33) by substituting the words “a state of emergency has been declared under the Civil Defence Emergency Management Act 2002” for the words “a state of national civil defence emergency or a state of regional civil defence emergency has been declared under the Civil Defence Act 1983”.
-- Subsection (1) was amended, as from 19 December 2006, by section [5(1)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86) by inserting the words “or while an epidemic notice is in force” after the words “the Civil Defence Emergency Management Act 2002”.
-- Subsection (1)(ea) was inserted, as from 19 December 2006, by section [5(2)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- Subsection (1)(f) was amended, as from 19 December 2006, by section [5(3)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86) by substituting the words “ships, vehicles, aircraft, animals, or things” for the words “ships, animals, and things”.
-- Subsection (1)(fa) was inserted, as from 19 December 2006, by section [5(4)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- Subsection (1)(g) was amended, as from 19 December 2006, by section [5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86) by substituting the words “ships, vehicles, aircraft, animals, or things” for the words “ships, animals, or things”.
-- Subsection (1)(h) was amended, as from 19 December 2006, by section [5(6)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86) by substituting the words “require people to remain in” for the words “Forbid persons to leave”.
-- Subsection (1)(i) was amended, as from 19 December 2006, by section [5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86) by substituting the words “ships, vehicles, aircraft, animals, or things” for the words “ships, animals, or things”.
-- Subsection (1)(la) was inserted, as from 19 December 2006, by section [5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- A reference to the “Sale of Liquor Act 1962” in subsection (1)(m) was substituted, as from 1 June 1963, for a reference to the “Licensing Act 1908” pursuant to section 301(13) Sale of Liquor Act 1962 (1962 No 139). That reference was in turn substituted, as from 1 April 1990, by a reference to the “Sale of Liquor Act 1989” pursuant to section [230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
-- Subsection (1)(m) was substituted, as from 19 December 2006, by section [5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- Subsection (1)(n) and (o) was repealed, as from 19 December 2006, by section [5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- Subsections (1A) to (1D) were inserted, as from 19 December 2006, by section [5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
-- The words “Environmental Health Officer” in subsections (2) and (3) were substituted, as from 26 July 1988, for the word “Inspector” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subsection (4) was inserted, as from 19 December 2006, by section [5(9)](../2006/86-health-amendment-act-2006.md#DLM404629) Health Amendment Act 2006 (2006 No 86).
+- Section 70(1): amended, on 19 December 2006, by [section 5(1)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 70(1): amended, on 3 November 1964, by [section 3](../1964/34-health-amendment-act-1964.md#DLM352241) of the Health Amendment Act 1964 (1964 No 34).
+- Section 70(1)(ea): inserted, on 19 December 2006, by [section 5(2)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(f): amended, on 19 December 2006, by [section 5(3)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(fa): inserted, on 19 December 2006, by [section 5(4)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(g): amended, on 19 December 2006, by [section 5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(h): amended, on 19 December 2006, by [section 5(6)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(i): amended, on 19 December 2006, by [section 5(5)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(la): inserted, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(m): replaced, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(n): repealed, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1)(o): repealed, on 19 December 2006, by [section 5(7)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1A): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1B): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1C): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(1D): inserted, on 19 December 2006, by [section 5(8)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
+- Section 70(2): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 70(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 70(4): inserted, on 19 December 2006, by [section 5(9)](../2006/86-health-amendment-act-2006.md#DLM404629) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
 <a id="DLM307201"></a>
 
-#### 71 Powers of Medical Officer of Health on outbreak of infectious disease
+#### 71 Powers of medical officer of health on outbreak of infectious disease
 
-(1) In the event of the outbreak of any infectious disease the Medical Officer of Health, with the authority in writing of the Minister or during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force, may—
+(1) In the event of the outbreak of any infectious disease the medical officer of health, with the authority in writing of the Minister or during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or while an epidemic notice is in force, may—
 
 - (a) by requisition in writing served on its owner or occupier, take possession of, occupy, and use any land or building (whether public or private) that in his or her opinion is required for the accommodation and treatment of patients:
 - (ab) by requisition in writing served on the owner, occupier, or other person for the time being in charge of it, take possession of, occupy, and use any land, building, vehicle, or craft (other than an aircraft), whether public or private, that in his or her opinion is required for the storage or disposal of bodies:
 - (b) by requisition in writing served on the owner or other person for the time being in charge of it, take possession of and use any vehicle or craft, whether public or private, that in his or her opinion is required for the transport of—
   - (i) patients, medical personnel, medicine, medical equipment or devices, food, or drink; or
   - (ii) clothing, bedding, or tents or other temporary facilities or structures; or
-  - (iii) personnel involved in loading, moving, unloading, distributing, erecting, or otherwise dealing with anything transported or to be transported under subparagraph [(i)](#DLM307201) or subparagraph [(ii)](#DLM307201):
-- (c) By requisition in writing served on the occupier of any premises or on any person for the time being in charge of any premises, require to be delivered to him or in accordance with his order such drugs and articles of food or drink, and such other materials, as he deems necessary for the treatment of patients.
+  - (iii) personnel involved in loading, moving, unloading, distributing, erecting, or otherwise dealing with anything transported or to be transported under subparagraph (i) or subparagraph (ii):
+- (c) by requisition in writing served on the occupier of any premises or on any person for the time being in charge of any premises, require to be delivered to him or in accordance with his order such drugs and articles of food or drink, and such other materials, as he deems necessary for the treatment of patients.
 
-(2) Every person who suffers any loss or damage by the exercise of any of the powers conferred on the Medical Officer of Health by this section shall be entitled to compensation to be determined in case of dispute by a District Court, whose decision shall be final.
+(2) Every person who suffers any loss or damage by the exercise of any of the powers conferred on the medical officer of health by this section shall be entitled to compensation to be determined in case of dispute by a District Court, whose decision shall be final.
 
-(3) Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the Medical Officer of Health or any person acting under the authority of the Medical Officer of Health in the exercise of any powers under this section, commits an offence and is liable on summary conviction before a District Court Judge to a fine not exceeding $1,000.
+(3) Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on summary conviction before a District Court Judge to a fine not exceeding $1,000.
+
+1920 No 45 s 75
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 3 November 1964, by section [4](../1964/34-health-amendment-act-1964.md#DLM352242) Health Amendment Act 1964 (1964 No 34) by inserting the words “or during a state of national major disaster under the Civil Defence Act 1962”.
-- Subsection (1) was amended, as from 18 December 1968, by section 19(3) Civil Defence Amendment Act 1968 (1968 No 133) by substituting the words “civil defence emergency” for the words “major disaster”.
-- Subsection (1) was amended, as from 23 November 1973, by section 5(2) Health Amendment Act 1973 (1973 No 111) by inserting the words “or a state of regional civil defence emergency”.
-- Subsection (1) was amended, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33) by substituting the words “a state of emergency under the Civil Defence Emergency Management Act 2002” for the words “a state of national civil defence emergency or a state of regional civil defence emergency has been declared under the Civil Defence Act 1983”.
-- Subsection (1) was amended, as from 19 December 2006, by section [6(1)](../2006/86-health-amendment-act-2006.md#DLM404630) Health Amendment Act 2006 (2006 No 86) by inserting the words “or while an epidemic notice is in force” after the words “the Civil Defence Emergency Management Act 2002”.
-- Subsection (1)(a) was substituted, as from 19 December 2006, by section [6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) Health Amendment Act 2006 (2006 No 86).
-- Subsection (1)(ab) was inserted, as from 19 December 2006, by section [6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) Health Amendment Act 2006 (2006 No 86).
-- Subsection (1)(b) was substituted, as from 19 December 2006, by section [6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) Health Amendment Act 2006 (2006 No 86).
-- Subsection (3) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$1,000” for the expression “$200”.
+- Section 71(1): amended, on 19 December 2006, by [section 6(1)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
+- Section 71(1): amended, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 71(1): amended, on 3 November 1964, by [section 4](../1964/34-health-amendment-act-1964.md#DLM352242) of the Health Amendment Act 1964 (1964 No 34).
+- Section 71(1)(a): replaced, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
+- Section 71(1)(ab): inserted, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
+- Section 71(1)(b): replaced, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
+- Section 71(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 71(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 71(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
 <a id="DLM307211"></a>
 
-#### 71A Power of members of police to assist Medical Officer of Health in relation to infectious diseases
+#### 71A Power of constables to assist medical officer of health in relation to infectious diseases
 
-(1) A member of the police may do any thing reasonably necessary (including the use of force)—
+(1) A constable may do any thing reasonably necessary (including the use of force)—
 
-- (a) to help a Medical Officer of Health or any person authorised by a Medical Officer of Health in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (b) to help a person to do a thing that a Medical Officer of Health or any person authorised by a Medical Officer of Health has caused or required to be done in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (c) to prevent people from obstructing or hindering a Medical Officer of Health or any person authorised by a Medical Officer of Health in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (d) to prevent people from obstructing or hindering a person doing a thing that a Medical Officer of Health or any person authorised by a Medical Officer of Health has caused or required to be done in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (e) to compel, enforce, or ensure compliance with a requirement made by a Medical Officer of Health or any person authorised by a Medical Officer of Health in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (f) to prevent, or reduce the extent or effect of, the doing of a thing that a Medical Officer of Health or any person authorised by a Medical Officer of Health has forbidden or prohibited in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201).
+- (a) to help a medical officer of health or any person authorised by a medical officer of health in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (b) to help a person to do a thing that a medical officer of health or any person authorised by a medical officer of health has caused or required to be done in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (c) to prevent people from obstructing or hindering a medical officer of health or any person authorised by a medical officer of health in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (d) to prevent people from obstructing or hindering a person doing a thing that a medical officer of health or any person authorised by a medical officer of health has caused or required to be done in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (e) to compel, enforce, or ensure compliance with a requirement made by a medical officer of health or any person authorised by a medical officer of health in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (f) to prevent, or reduce the extent or effect of, the doing of a thing that a medical officer of health or any person authorised by a medical officer of health has forbidden or prohibited in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201).
 
-(2) A member of the police acting under subsection [(1)](#DLM307211) may at any time do any or all of the following things:
+(2) A constable acting under subsection (1) may at any time do any or all of the following things:
 
 - (a) enter into or on any land, building, aircraft, ship, or vehicle:
 - (b) inspect any land, building, aircraft, ship, or vehicle, and any thing in or on it:
-- (c) whether for the purposes of paragraph [(a)](#DLM307211) or [(b)](#DLM307211) (or both) or in the exercise of a power conferred by subsection [(1)](#DLM307211),—
+- (c) whether for the purposes of paragraph (a) or (b) (or both) or in the exercise of a power conferred by subsection (1),—
   - (i) stop a ship or vehicle, or a taxiing aircraft; or
   - (ii) prevent a stationary aircraft, ship, or vehicle from moving; or
   - (iii) prevent an aircraft or ship from departing.
 
-(3) Subsection [(2)](#DLM307211) does not limit the generality of subsection [(1)](#DLM307211).
+(3) Subsection (2) does not limit the generality of subsection (1).
 
-(4) A member of the police may do a thing authorised by subsection [(1)](#DLM307211) or [(2)](#DLM307211) whether or not a Medical Officer of Health has asked him or her to do so.
+(4) A constable may do a thing authorised by subsection (1) or (2) whether or not a medical officer of health has asked him or her to do so.
 
-(5) Subsections [(2) to (6)](../1961/43-crimes-act-1961.md#DLM331223) of section 314B, and sections [314C](../1961/43-crimes-act-1961.md#DLM331225) and [314D](../1961/43-crimes-act-1961.md#DLM331227), of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), with any necessary modifications, apply to the powers conferred by subsection [(2)(c)](#DLM307211)—
+(5) Subsections (2) to (6) of [section 314B](../1961/43-crimes-act-1961.md#DLM331223), and [sections 314C](../1961/43-crimes-act-1961.md#DLM331225) and [314D](../1961/43-crimes-act-1961.md#DLM331227), of the Crimes Act 1961, with any necessary modifications, apply to the powers conferred by subsection (2)(c)—
 
-- (a) as if they were a statutory search power within the meaning of section [314A](../1961/43-crimes-act-1961.md#DLM331219) of that Act; but
+- (a) as if they were a statutory search power within the meaning of [section 314A](../1961/43-crimes-act-1961.md#DLM331219) of that Act; but
 - (b) as if a ship or taxiing aircraft were a vehicle.
 
-(6) A member of the police does not incur any personal liability by reason of anything done by him or her in good faith in the exercise or intended exercise of a power conferred by this section.
+(6) A constable does not incur any personal liability by reason of anything done by him or her in good faith in the exercise or intended exercise of a power conferred by this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 71A was inserted, as from 19 December 2006, by section [7](../2006/86-health-amendment-act-2006.md#DLM404631) Health Amendment Act 2006 (2006 No 86).
+- Section 71A: inserted, on 19 December 2006, by [section 7](../2006/86-health-amendment-act-2006.md#DLM404631) of the Health Amendment Act 2006 (2006 No 86).
+- Section 71A heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 71A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 71A(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 71A(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 71A(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM307213"></a>
 
-#### 72 Offences relating to obstructing Medical Officer of Health or people assisting Medical Officer of Health
+#### 72 Offences relating to obstructing medical officer of health or people assisting medical officer of health
 
 A person commits an offence and is liable to imprisonment for a term not exceeding 6 months, a fine not exceeding $4,000, or both who in any way (directly or indirectly, by act or default)—
 
-- (a) threatens, assaults, or intentionally obstructs or hinders a Medical Officer of Health or any person authorised by a Medical Officer of Health in the exercise or performance of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (b) threatens, assaults, or intentionally obstructs or hinders a member of the police acting under section [71A](#DLM307211); or
-- (c) does anything forbidden by a Medical Officer of Health or any person authorised by a Medical Officer of Health under section [70](#DLM307083) or [71](#DLM307201); or
-- (d) fails or refuses to comply with, or delays complying with, a direction or requirement of a Medical Officer of Health or any person authorised by a Medical Officer of Health given in the exercise of powers or functions under section [70](#DLM307083) or [71](#DLM307201); or
-- (e) does, or delays ceasing to do, a thing prohibited or forbidden by a Medical Officer of Health or any person authorised by a Medical Officer of Health in the exercise of powers or functions under section [70](#DLM307083) or [71](#DLM307201).
+- (a) threatens, assaults, or intentionally obstructs or hinders a medical officer of health or any person authorised by a medical officer of health in the exercise or performance of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (b) threatens, assaults, or intentionally obstructs or hinders a constable acting under [section 71A](#DLM307211); or
+- (c) does anything forbidden by a medical officer of health or any person authorised by a medical officer of health under [section 70](#DLM307083) or [71](#DLM307201); or
+- (d) fails or refuses to comply with, or delays complying with, a direction or requirement of a medical officer of health or any person authorised by a medical officer of health given in the exercise of powers or functions under [section 70](#DLM307083) or [71](#DLM307201); or
+- (e) does, or delays ceasing to do, a thing prohibited or forbidden by a medical officer of health or any person authorised by a medical officer of health in the exercise of powers or functions under [section 70](#DLM307083) or [71](#DLM307201).
 
 <details><summary>Amendment history</summary>
 
-- Section 72 was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expressions “$1,000” and “$500” for the expressions “$200” and “$100” respectively, as from 26 July 1988.
-- Paragraph (a) was amended, as from 26 July 1988, pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99) by substituting the words “Environmental Health Officer” for the word “Inspector”.
-- Section 72 was substituted, as from 19 December 2006, by section [7](../2006/86-health-amendment-act-2006.md#DLM404631) Health Amendment Act 2006 (2006 No 86).
+- Section 72: replaced, on 19 December 2006, by [section 7](../2006/86-health-amendment-act-2006.md#DLM404631) of the Health Amendment Act 2006 (2006 No 86).
+- Section 72(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM307217"></a>
 
-#### 73 Medical Officer of Health may cause sanitary works to be undertaken
+#### 73 Medical officer of health may cause sanitary works to be undertaken
 
-(1) Without limiting the liability of any person for an offence under the last preceding section, if any offence under that section consists in not doing any sanitary work or in failing to remedy any sanitary defect the Medical Officer of Health may himself cause the work to be done or the defect to be remedied at the expense in all things of the offender.
+(1) Without limiting the liability of any person for an offence under the last preceding section, if any offence under that section consists in not doing any sanitary work or in failing to remedy any sanitary defect the medical officer of health may himself cause the work to be done or the defect to be remedied at the expense in all things of the offender.
 
 (2) All such expenses shall be recoverable as a debt due to the Crown.
 
+1920 No 45 s 78
+
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or (as the case may require) the area health board”.
-- Subsection (2) was substituted, as from 1 July 1993, by section [19](../1993/24-health-amendment-act-1993.md#DLM296614) Health Amendment Act 1993 (1993 No 24).
+- Section 73(2): replaced, on 1 July 1993, by [section 19](../1993/24-health-amendment-act-1993.md#DLM296614) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -4521,26 +4332,24 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 (1) Every medical practitioner who has reason to believe that any person professionally attended by him is suffering from a notifiable disease or from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable disease shall—
 
-- (a) In the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the Medical Officer of Health, and, except where the disease is specified in Section [B](#DLM308730) of Part 1 of Schedule 1 to this Act, to the local authority of the district:
-- (b) In the case of a notifiable disease other than a notifiable infectious disease, forthwith give notice in the prescribed form to the Medical Officer of Health.
+- (a) in the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the medical officer of health, and, except where the disease is specified in [section B](#DLM308730) of Part 1 of Schedule 1, to the local authority of the district:
+- (b) in the case of a notifiable disease other than a notifiable infectious disease, forthwith give notice in the prescribed form to the medical officer of health.
 
 (2) *\[Repealed\]*
 
-(3) Every medical practitioner who by post-mortem examination or otherwise becomes aware that any deceased person was affected with a notifiable disease shall forthwith give notice in the prescribed form to the Medical Officer of Health.
+(3) Every medical practitioner who by post-mortem examination or otherwise becomes aware that any deceased person was affected with a notifiable disease shall forthwith give notice in the prescribed form to the medical officer of health.
 
 (4) Every medical practitioner commits an offence against this Act who fails to comply with the requirements of this section.
 
 (5) *\[Repealed\]*
 
+1920 No 45 s 79
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 6 December 1962, by section 2(1) Health Amendment Act 1962 (1962 No 76) by substituting the words “to the Medical Officer of Health, and, except where the disease is specified in Section B of Part 1 of Schedule 1 to this Act, to the local authority of the district” for the words “to the local authority of the district and to the Medical Officer of Health”.
-- Subsection (2) was amended as from, 3 November 1964, by section [5](../1964/34-health-amendment-act-1964.md#DLM352243) Health Amendment Act 1964 (1964 No 34) by substituting the words “to the Medical Officer of Health, and, except where the disease is specified in Section B of Part 1 of Schedule 1 to this Act, to the local authority of the district” for the words “to the local authority of the district and to the Medical Officer of Health”.
-- Subsection (2) was amended as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134), by inserting the words “area health board or the”.
-- Subsection (2) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Subsection (2) was repealed, as from 1 July 1993, by section [20(1)](../1993/24-health-amendment-act-1993.md#DLM296615) Health Amendment Act 1993 (1993 No 24).
-- Subsection (5) was inserted, as from 1 July 1993, by section [20(2)](../1993/24-health-amendment-act-1993.md#DLM296615) Health Amendment Act 1993 (1993 No 24).
-- Subsection (5) was repealed, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 74(1)(a): amended, on 6 December 1962, by section 2(1) of the Health Amendment Act 1962 (1962 No 76).
+- Section 74(2): repealed, on 1 July 1993, by [section 20(1)](../1993/24-health-amendment-act-1993.md#DLM296615) of the Health Amendment Act 1993 (1993 No 24).
+- Section 74(5): repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -4550,7 +4359,7 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 (1) The person in charge of a medical laboratory must take all reasonably practicable steps to ensure that there are in place in it efficient systems for reporting to him or her (or to any other person for the time being in charge of it) the results of a test or other procedure undertaken in it that indicate that a person or thing is, has been, or may be or have been, infected with a notifiable disease.
 
-(2) The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the Medical Officer of Health, of the infectious nature of the disease concerned.
+(2) The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the medical officer of health, of the infectious nature of the disease concerned.
 
 (3) A person who fails to comply with subsection (2)—
 
@@ -4569,10 +4378,7 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 74A was inserted, as from 1 July 1993, by section [21](../1993/24-health-amendment-act-1993.md#DLM296617) Health Amendment Act 1993 (1993 No 24).
-- Subsection (5)(f) was amended, as from 1 July 1994, by section (3)(1) Health Amendment Act 1994 (1994 No 37) by inserting the words “Subject to any regulations made under subsection (7)(b) of this section,”.
-- Subsection (7) was substituted, as from 1 July 1994, by section 3(2) Health Amendment Act 1994 (1994 No 37).
-- Section 74A was repealed, as from 7 March 2005, by section [3](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238120) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 74A: repealed, on 7 March 2005, by [section 3](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238120) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -4582,20 +4388,20 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 #### 74B Medical laboratories may be required to give notice of cases of disease during epidemic
 
-(1) Before the commencement of section [8](#DLM306521), an epidemic management notice may provide for this Act to have effect as if section [74AA](#DLM307228) (as to be inserted by that section) were already in force, but in relation only to the disease stated in the notice.
+(1) Before the commencement of [section 8](#DLM306521), an epidemic management notice may provide for this Act to have effect as if [section 74AA](#DLM307228) (as to be inserted by that section) were already in force, but in relation only to the disease stated in the notice.
 
-(2) Unless the notice provides that section [74AA](#DLM307228) is to apply to medical laboratories in stated parts of New Zealand only, the section applies to medical laboratories throughout New Zealand.
+(2) Unless the notice provides that [section 74AA](#DLM307228) is to apply to medical laboratories in stated parts of New Zealand only, the section applies to medical laboratories throughout New Zealand.
 
 (3) While the notice is in force, every provision of this Act (other than this section) has effect—
 
-- (a) as if section [74AA](#DLM307228) were in force; but
+- (a) as if [section 74AA](#DLM307228) were in force; but
 - (b) as if the references in that section to a notifiable disease were references to the quarantinable disease stated in the notice (or, if 2 or more notices are in force, to the quarantinable diseases stated in the notices).
 
 (4) The fact that the notice has expired does not affect any criminal or civil liability arising while it was in force.
 
 <details><summary>Amendment history</summary>
 
-- Sections 74B to 74D were inserted, as from 19 December 2006, by section [9](../2006/86-health-amendment-act-2006.md#DLM404636) Health Amendment Act 2006 (2006 No 86).
+- Section 74B: inserted, on 19 December 2006, by [section 9](../2006/86-health-amendment-act-2006.md#DLM404636) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -4607,18 +4413,18 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 (2) While an epidemic notice is in force,—
 
-- (a) the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection [(1)](#DLM307236) for the medicines, by notice in the *Gazette* require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
+- (a) the Director-General may, if satisfied that there is or is likely to be a shortage of medicines because of the outbreak of the disease stated in the epidemic notice, in accordance with a policy devised under subsection (1) for the medicines, by notice in the *Gazette* require persons administering, dispensing, prescribing, or supplying stated medicines that are under the control of the Crown or a Crown entity to administer, dispense, prescribe, or supply them in accordance with priorities, and subject to any conditions, stated in the notice; and
 - (b) every person administering, dispensing, prescribing, or supplying medicines stated in the notice that are under the control of the Crown or a Crown entity must—
   - (i) comply with the priorities; and
   - (ii) comply with any conditions, stated in the notice.
 
-(3) A notice under subsection [(2)](#DLM307236) must state whether it applies to—
+(3) A notice under subsection (2) must state whether it applies to—
 
 - (a) all persons administering, dispensing, prescribing, or supplying the medicines concerned; or
 - (b) particular classes of person administering, dispensing, prescribing, or supplying the medicines concerned; or
 - (c) particular persons administering, dispensing, prescribing, or supplying the medicines concerned.
 
-(4) A notice under subsection [(2)](#DLM307236) may relate to any medicine, whether or not it can be used in relation to the disease stated in the epidemic notice.
+(4) A notice under subsection (2) may relate to any medicine, whether or not it can be used in relation to the disease stated in the epidemic notice.
 
 (5) The Director-General must publish every policy; but may do so by making it available on the Internet.
 
@@ -4626,7 +4432,7 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 <details><summary>Amendment history</summary>
 
-- Sections 74B to 74D were inserted, as from 19 December 2006, by section [9](../2006/86-health-amendment-act-2006.md#DLM404636) Health Amendment Act 2006 (2006 No 86).
+- Section 74C: inserted, on 19 December 2006, by [section 9](../2006/86-health-amendment-act-2006.md#DLM404636) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -4634,9 +4440,9 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 #### 74D Redirection of aircraft
 
-(1) While an epidemic management notice providing for Medical Officers of Health to do so is in force, a Medical Officer of Health may by written or oral notice (in the case of an oral notice, whether given face-to-face or by radio) require the pilot in charge of an aircraft that has landed at a place in New Zealand to travel, as soon as practicable, to another stated place in New Zealand.
+(1) While an epidemic management notice providing for medical officers of health to do so is in force, a medical officer of health may by written or oral notice (in the case of an oral notice, whether given face-to-face or by radio) require the pilot in charge of an aircraft that has landed at a place in New Zealand to travel, as soon as practicable, to another stated place in New Zealand.
 
-(2) The Medical Officer of Health must not give the notice unless satisfied—
+(2) The medical officer of health must not give the notice unless satisfied—
 
 - (a) that—
   - (i) the disease stated in the epidemic management notice has or is likely to have broken out in a place the aircraft has come from (whether directly, or via other places); or
@@ -4647,7 +4453,7 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 <details><summary>Amendment history</summary>
 
-- Sections 74B to 74D were inserted, as from 19 December 2006, by section [9](../2006/86-health-amendment-act-2006.md#DLM404636) Health Amendment Act 2006 (2006 No 86).
+- Section 74D: inserted, on 19 December 2006, by [section 9](../2006/86-health-amendment-act-2006.md#DLM404636) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -4659,25 +4465,31 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 (2) Every person commits an offence against this Act who fails to comply with the provisions of this section.
 
+1920 No 45 s 80
+
 <a id="DLM307242"></a>
 
 #### 76 Duty of master of vessel in harbour as to infectious disease
 
-(1) When any person on board a ship in any harbour is suffering from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable infectious disease, it shall be the duty of the master of the ship to notify the Medical Officer of Health of the existence of a disease suspected to be a notifiable infectious disease.
+(1) When any person on board a ship in any harbour is suffering from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable infectious disease, it shall be the duty of the master of the ship to notify the medical officer of health of the existence of a disease suspected to be a notifiable infectious disease.
 
 (2) Every such master commits an offence against this Act who fails to comply with the provisions of this section.
 
+1920 No 45 s 81
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health” for the words “Port Health Officer”.
+- Section 76(1): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
 <a id="DLM307244"></a>
 
-#### 77 Medical Officer of Health may enter premises
+#### 77 Medical officer of health may enter premises
 
-The Medical Officer of Health, or any medical practitioner authorised in that behalf by the Medical Officer of Health or by the local authority of the district, may at all reasonable times enter any premises in which he has reason to believe that there is or recently has been any person suffering from a notifiable infectious disease or recently exposed to the infection of any such disease, and may medically examine any person on those premises for the purpose of ascertaining whether that person is suffering or has recently suffered from any such disease.
+The medical officer of health, or any medical practitioner authorised in that behalf by the medical officer of health or by the local authority of the district, may at all reasonable times enter any premises in which he has reason to believe that there is or recently has been any person suffering from a notifiable infectious disease or recently exposed to the infection of any such disease, and may medically examine any person on those premises for the purpose of ascertaining whether that person is suffering or has recently suffered from any such disease.
+
+1920 No 45 s 82
 
 <a id="DLM307245"></a>
 
@@ -4685,28 +4497,34 @@ The Medical Officer of Health, or any medical practitioner authorised in that be
 
 If the death of any person is suspected to have been due to a notifiable disease and the facts relating to the death cannot with certainty be ascertained without a post-mortem examination, or if it is desirable for preventing the occurrence or spread of a notifiable disease that the facts relating to the death of any person should be ascertained, the Director-General of Health may order a post-mortem examination of the body of the deceased person to be made by a medical practitioner.
 
+1920 No 45 s 83
+
 <a id="DLM307246"></a>
 
 #### 79 Isolation of persons likely to spread infectious disease
 
-(1) If the Medical Officer of Health or any Health Protection Officer has reason to believe or suspect that any person, whether suffering from an infectious disease or not, is likely to cause the spread of any infectious disease, he may make an order for the removal of that person to a hospital or other suitable place where he can be effectively isolated.
+(1) If the medical officer of health or any health protection officer has reason to believe or suspect that any person, whether suffering from an infectious disease or not, is likely to cause the spread of any infectious disease, he may make an order for the removal of that person to a hospital or other suitable place where he can be effectively isolated.
 
-(2) An order under this section shall be made in every case where the Medical Officer of Health or the Health Protection Officer is satisfied that any person who is likely to spread an infectious disease cannot, without removal, be effectively isolated or properly attended.
+(2) An order under this section shall be made in every case where the medical officer of health or the health protection officer is satisfied that any person who is likely to spread an infectious disease cannot, without removal, be effectively isolated or properly attended.
 
-(3) An order under this section may be executed by the Medical Officer of Health or the Health Protection Officer, or by any person authorised in that behalf by the Medical Officer of Health or the Health Protection Officer, and may be executed by force if necessary.
+(3) An order under this section may be executed by the medical officer of health or the health protection officer, or by any person authorised in that behalf by the medical officer of health or the health protection officer, and may be executed by force if necessary.
 
-(4) The medical officer or other person in charge of the hospital or other place to which any person is ordered to be removed as aforesaid shall, on the presentation of the order, receive the person to whom the order relates and shall arrange for his isolation in accordance with the requirements of the Medical Officer of Health or the Health Protection Officer and, in the case of a person requiring medical treatment, for such treatment, and, unless the Medical Officer of Health otherwise permits, shall detain him, by force if necessary, in isolation until he has been medically examined and found to be free from infectious disease and until he has undergone such preventive treatment as the Medical Officer of Health may prescribe.
+(4) The medical officer or other person in charge of the hospital or other place to which any person is ordered to be removed as aforesaid shall, on the presentation of the order, receive the person to whom the order relates and shall arrange for his isolation in accordance with the requirements of the medical officer of health or the health protection officer and, in the case of a person requiring medical treatment, for such treatment, and, unless the medical officer of health otherwise permits, shall detain him, by force if necessary, in isolation until he has been medically examined and found to be free from infectious disease and until he has undergone such preventive treatment as the medical officer of health may prescribe.
 
-(5) Any person who is isolated in accordance with this Act, whether pursuant to an order under this section or not, and who leaves the place of isolation while he is required to be so isolated, may be arrested by any officer of the Ministry of Health or by any member of the staff of the hospital or other place of isolation or by any constable, without warrant, and delivered forthwith to the same or another suitable place of isolation, and detained there pursuant to subsection [(4)](#DLM307246) of this section.
+(5) Any person who is isolated in accordance with this Act, whether pursuant to an order under this section or not, and who leaves the place of isolation while he is required to be so isolated, may be arrested by any officer of the Ministry of Health or by any member of the staff of the hospital or other place of isolation or by any constable, without warrant, and delivered forthwith to the same or another suitable place of isolation, and detained there pursuant to subsection (4).
 
 (6) Every person commits an offence against this Act who wilfully disobeys an order under this section, or who obstructs or delays or in any way interferes with the prompt execution thereof, or who, being isolated in accordance with this Act, leaves or attempts to leave the place of isolation without proper authority.
 
+1941 No 26 s 31
+
 <details><summary>Amendment history</summary>
 
-- The words “Health Protection Officer” in subsections (1) to (4) were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subsection (5) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or of an Area Health Board”.
-- Subsection (5) was amended, as from 1 July 1993, by section [22](../1993/24-health-amendment-act-1993.md#DLM296618) Health Amendment Act 1993 (1993 No 24) by omitting the words “or of an Area Health Board”.
-- The reference to the “Ministry of Health” in subsection (5) was substituted, as from 1 July 1993, for a reference to the “Department of Health” pursuant to section [38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) Health Amendment Act 1993 (1993 No 24).
+- Section 79(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 79(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 79(3): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 79(4): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 79(5): amended, on 1 July 1993, by [section 22](../1993/24-health-amendment-act-1993.md#DLM296618) of the Health Amendment Act 1993 (1993 No 24).
+- Section 79(5): amended, on 1 July 1993, pursuant to [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -4716,25 +4534,27 @@ If the death of any person is suspected to have been due to a notifiable disease
 
 (1) Every person commits an offence against this Act who—
 
-- (a) While to his own knowledge suffering from any infectious disease, wilfully is in any public place without having taken proper precautions against the spread of infection:
-- (b) While in charge of any person suffering as aforesaid, takes him into or allows him to be in any public place without having taken proper precautions against the spread of infection:
-- (c) While suffering as aforesaid, enters any public conveyance; or, while in charge of any person so suffering, takes him into any public conveyance without in every such case notifying the driver or conductor of the fact.
+- (a) while to his own knowledge suffering from any infectious disease, wilfully is in any public place without having taken proper precautions against the spread of infection:
+- (b) while in charge of any person suffering as aforesaid, takes him into or allows him to be in any public place without having taken proper precautions against the spread of infection:
+- (c) while suffering as aforesaid, enters any public conveyance; or, while in charge of any person so suffering, takes him into any public conveyance without in every such case notifying the driver or conductor of the fact.
 
 (2) Every person commits an offence against this Act who—
 
-- (a) Lends, sells, transmits, or exposes any things which to his knowledge have been exposed to infection from any communicable disease, unless they have first been effectively disinfected, or proper precautions have been taken against spreading the infection:
-- (b) Lets for hire any house or part of a house to be shared or occupied in common by or with any person who to his knowledge is suffering from any communicable disease:
-- (c) Lets for hire any house or part of a house in which there then is, or within the previous month has been, any person to his knowledge suffering from any communicable disease, unless the house or part thereof, as the case may be, and all things therein liable to infection have been effectively disinfected to the satisfaction of a Medical Officer of Health before the person hiring goes into occupation:
-- (d) When letting or negotiating to let to any person for hire any house in which any person suffering from an infectious disease is then living, or any part of any such house, does not disclose that fact.
+- (a) lends, sells, transmits, or exposes any things which to his knowledge have been exposed to infection from any communicable disease, unless they have first been effectively disinfected, or proper precautions have been taken against spreading the infection:
+- (b) lets for hire any house or part of a house to be shared or occupied in common by or with any person who to his knowledge is suffering from any communicable disease:
+- (c) lets for hire any house or part of a house in which there then is, or within the previous month has been, any person to his knowledge suffering from any communicable disease, unless the house or part thereof, as the case may be, and all things therein liable to infection have been effectively disinfected to the satisfaction of a medical officer of health before the person hiring goes into occupation:
+- (d) when letting or negotiating to let to any person for hire any house in which any person suffering from an infectious disease is then living, or any part of any such house, does not disclose that fact.
 
-(3) For the purposes of this section, the expression **public place** has the same meaning as in the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347).
+(3) For the purposes of this section, the expression **public place** has the same meaning as in [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981.
 
 (4) For the purposes of this section, the keeper of a lodginghouse or boardinghouse or the licensee or person charged with the management of any premises licensed or deemed to be licensed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) shall be deemed to let part of a house for hire to any person admitted as a guest or lodger to the lodginghouse or boardinghouse or premises.
 
+1920 No 45 ss 85(1)(a)–(c), (3), 86
+
 <details><summary>Amendment history</summary>
 
-- The reference to the “Summary Offences Act 1981” in subsection (3) was substituted, as from 1 February 1982, for a reference to “Part 2 Police Offences Act 1927” pursuant to section [51(3)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
-- A reference to the “Sale of Liquor Act 1962” in subsection (4) was substituted, as from 1 June 1963, for a reference to the “Licensing Act 1908” pursuant to section 301(13) Sale of Liquor Act 1962 (1962 No 139). That reference was in turn substituted, as from 1 April 1990, by a reference to the “Sale of Liquor Act 1989” pursuant to section [230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
+- Section 80(3): amended, on 1 February 1982, pursuant to [section 51(3)](../1981/113-summary-offences-act-1981.md#DLM53759) of the Summary Offences Act 1981 (1981 No 113).
+- Section 80(4): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 
 </details>
 
@@ -4742,29 +4562,32 @@ If the death of any person is suspected to have been due to a notifiable disease
 
 #### 81 Power of local authority to disinfect premises
 
-Where the local authority is of opinion that the cleansing or disinfection of any premises or of any article is necessary for preventing the spread or limiting or eradicating the infection of any infectious disease, the local authority may authorise any Environmental Health Officer, with or without assistants, to enter on the premises and to carry out such cleansing and disinfection.
+Where the local authority is of opinion that the cleansing or disinfection of any premises or of any article is necessary for preventing the spread or limiting or eradicating the infection of any infectious disease, the local authority may authorise any environmental health officer, with or without assistants, to enter on the premises and to carry out such cleansing and disinfection.
+
+1920 No 45 s 87
 
 <details><summary>Amendment history</summary>
 
-- The words “Environmental Health Officer” were substituted, as from 26 July 1988, for the word “Inspector” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99)
+- Section 81: amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
 <a id="DLM307257"></a>
 
-#### 82 Medical Officer of Health may order premises to be disinfected
+#### 82 Medical officer of health may order premises to be disinfected
 
-(1) Whenever the Medical Officer of Health is of opinion that the cleansing or disinfection of any premises or of any article is necessary for preventing the spread or limiting or eradicating the infection of any communicable disease, or otherwise for preventing danger to health, or for rendering any premises fit for occupation, he may, by notice in writing, require the local authority of the district to cleanse or disinfect the premises or article within a time specified in the notice.
+(1) Whenever the medical officer of health is of opinion that the cleansing or disinfection of any premises or of any article is necessary for preventing the spread or limiting or eradicating the infection of any communicable disease, or otherwise for preventing danger to health, or for rendering any premises fit for occupation, he may, by notice in writing, require the local authority of the district to cleanse or disinfect the premises or article within a time specified in the notice.
 
-(2) On receipt of a notice under subsection [(1)](#DLM307257) of this section it shall be the duty of the local authority, within the time specified in the notice in that behalf, to cleanse and disinfect the premises or article accordingly.
+(2) On receipt of a notice under subsection (1) it shall be the duty of the local authority, within the time specified in the notice in that behalf, to cleanse and disinfect the premises or article accordingly.
 
-(3) If the local authority fails to carry out any work within the time specified in the notice, or in any other case where the Medical Officer of Health thinks fit to do so, the Medical Officer of Health may authorise any Environmental Health Officer, with or without assistants, to enter on any premises and to carry out such disinfection and cleansing; and the cost of such disinfection or cleansing shall be recoverable from the local authority as a debt due to the Crown.
+(3) If the local authority fails to carry out any work within the time specified in the notice, or in any other case where the medical officer of health thinks fit to do so, the medical officer of health may authorise any environmental health officer, with or without assistants, to enter on any premises and to carry out such disinfection and cleansing; and the cost of such disinfection or cleansing shall be recoverable from the local authority as a debt due to the Crown.
+
+1920 No 45 s 88
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “or (as the case may require) the area health board”.
-- Subsection (3) was amended, as from 1 July 1993, by section [23](../1993/24-health-amendment-act-1993.md#DLM296619) Health Amendment Act 1993 (1993 No 24) by omitting the words “or (as the case may require) the area health board”.
-- The words “Environmental Health Officer” in subsection (3) were substituted, as from 26 July 1988, for the word “Inspector” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99)
+- Section 82(3): amended, on 1 July 1993, by [section 23](../1993/24-health-amendment-act-1993.md#DLM296619) of the Health Amendment Act 1993 (1993 No 24).
+- Section 82(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -4772,11 +4595,13 @@ Where the local authority is of opinion that the cleansing or disinfection of an
 
 #### 83 Infected articles may be destroyed
 
-Where any article dealt with by a local authority or any Environmental Health Officer under section [81](#DLM307255) or section [82](#DLM307257) of this Act is of such a nature that it cannot be effectively disinfected, the local authority or Environmental Health Officer may cause the article to be destroyed.
+Where any article dealt with by a local authority or any environmental health officer under [section 81](#DLM307255) or [section 82](#DLM307257) is of such a nature that it cannot be effectively disinfected, the local authority or environmental health officer may cause the article to be destroyed.
+
+1920 No 45 s 89
 
 <details><summary>Amendment history</summary>
 
-- The words “Environmental Health Officer” were substituted for “Inspector”, as from 26 July 1988, pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99)
+- Section 83: amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -4784,23 +4609,22 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 #### 84 Establishment of mortuaries and disinfecting stations
 
-(1) Any local authority may , either separately or jointly with any other local authority or local authorities,—
+(1) Any local authority may either separately or jointly with any other local authority or local authorities,—
 
 - (a) provide, equip, and maintain places for the reception of dead bodies (**mortuaries**) pending the carrying out of any post-mortem examination or until removal for interment, and provide facilities for carrying out in the mortuaries post-mortems authorised or directed under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) or under any other enactment and for making good for burial dead bodies on which post-mortems of that kind have been carried out:
-- (b) Provide, equip, and maintain disinfecting and cleansing stations, plant, equipment, and attendance for the cleansing of persons and for the disinfection of bedding, clothing, or other articles which have been exposed to or are believed to be contaminated with the infection of infectious disease, or which are dirty or verminous:
-- (c) Provide vehicles for the conveyance of infected articles and any other accommodation, equipment, or articles required for dealing with any outbreak of infectious disease:
-- (d) Provide disinfectants for public use.
+- (b) provide, equip, and maintain disinfecting and cleansing stations, plant, equipment, and attendance for the cleansing of persons and for the disinfection of bedding, clothing, or other articles which have been exposed to or are believed to be contaminated with the infection of infectious disease, or which are dirty or verminous:
+- (c) provide vehicles for the conveyance of infected articles and any other accommodation, equipment, or articles required for dealing with any outbreak of infectious disease:
+- (d) provide disinfectants for public use.
 
 (2) No building shall be erected or maintained under the foregoing provisions of this section as a mortuary or as a disinfecting or cleansing station unless the plans and specifications and the site thereof have been approved by the Director-General.
 
+1920 No 45 s 91; 1954 No 55 s 2
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 23 November 1973, by section 3(2) Health Amendment Act 1973 (1973 No 111) by omitting “, and when so required by the Board of Health shall,”
-- Subsection (1) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting “an area health board or”.
-- Subsection (1) was amended, as from 1 July 1993, by section [24](../1993/24-health-amendment-act-1993.md#DLM296620) Health Amendment Act 1993 (1993 No 24) by omitting “or with an area health board or a Hospital Board”.
-- Subsection (1)(a) amended, as from 1 January 1989, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) Coroners Act 1988 (1988 No 111) by adding “and for making good for burial dead bodies on which such post-mortem examinations have been carried out”.
-- The reference to the “Coroners Act 1988” in subsection (1)(a) was substituted, as from 1 January 1989, for a reference to the “Coroners Act 1951” pursuant to section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) Coroners Act 1988 (1988 No 111).
-- Section 84(1)(a): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 84(1): amended, on 1 July 1993, by [section 24](../1993/24-health-amendment-act-1993.md#DLM296620) of the Health Amendment Act 1993 (1993 No 24).
+- Section 84(1): amended, on 23 November 1973, by section 3(2) of the Health Amendment Act 1973 (1973 No 111).
+- Section 84(1)(a): replaced, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -4808,7 +4632,7 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 #### 85 Notice of death from infectious disease
 
-(1) When any person has died of an infectious disease, the funeral director or other person having charge of the funeral of the deceased shall forthwith, after having been informed of the cause of death and before the removal of the body from the building or other place in which it may then be, give to the Medical Officer of Health notice in the prescribed form and manner of the fact of the death and the cause thereof.
+(1) When any person has died of an infectious disease, the funeral director or other person having charge of the funeral of the deceased shall forthwith, after having been informed of the cause of death and before the removal of the body from the building or other place in which it may then be, give to the medical officer of health notice in the prescribed form and manner of the fact of the death and the cause thereof.
 
 (2) *\[Repealed\]*
 
@@ -4816,7 +4640,7 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 1 July 1993, by section [25](../1993/24-health-amendment-act-1993.md#DLM296621) Health Amendment Act 1993 (1993 No 24), and repealed, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 85(2): repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -4824,11 +4648,11 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 #### 86 Duties of local authorities as to burials
 
-(1) Where the body of any person who has died is in such a state as to be dangerous to health, the Medical Officer of Health may order the body to be buried forthwith, or within a time limited in the order, and may, if he thinks fit, order that the body, pending burial, be removed to the nearest mortuary.
+(1) Where the body of any person who has died is in such a state as to be dangerous to health, the medical officer of health may order the body to be buried forthwith, or within a time limited in the order, and may, if he thinks fit, order that the body, pending burial, be removed to the nearest mortuary.
 
 (2) If the order is not complied with, it shall be the duty of the local authority to cause the body to be buried forthwith or to be removed to a mortuary for the purpose of being thence buried.
 
-(3) Any order under this section may be complied with on behalf of and at the cost of the local authority by any Health Protection Officer, or any constable, or any person authorised in that behalf by the Medical Officer of Health or Health Protection Officer.
+(3) Any order under this section may be complied with on behalf of and at the cost of the local authority by any health protection officer, or any constable, or any person authorised in that behalf by the medical officer of health or health protection officer.
 
 (4) If the body is removed to the mortuary, it shall be the duty of the local authority to cause it to be buried.
 
@@ -4836,11 +4660,13 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 (6) Every person commits an offence against this Act who in any way prevents or obstructs the due and prompt execution of any order under this section or of any of the powers exercisable under this section.
 
-(7) In this section, references to burial shall be deemed to include references to cremation in any case where cremation may be lawfully carried out.
+(7) In this section, references to **burial** shall be deemed to include references to cremation in any case where cremation may be lawfully carried out.
+
+1920 No 45 s 93
 
 <details><summary>Amendment history</summary>
 
-- The words “Health Protection Officer” in subsection (3) were substituted, as from 26 July 1988, for the words “Inspectors of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 86(3): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -4848,7 +4674,7 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 #### 87 Compensation for persons injuriously affected
 
-(1) Subject to the provisions of this section, in every case where any building, animal, or thing is destroyed by or by order of the Medical Officer of Health, or a Health Protection Officer, or any local authority, pursuant to the powers conferred by this Part of this Act, every person injuriously affected thereby shall be entitled to compensation.
+(1) Subject to the provisions of this section, in every case where any building, animal, or thing is destroyed by or by order of the medical officer of health, or a health protection officer, or any local authority, pursuant to the powers conferred by this Part, every person injuriously affected thereby shall be entitled to compensation.
 
 (2) The compensation shall not exceed the actual market value of the building, animal, or thing in respect of which the claim is made.
 
@@ -4860,10 +4686,12 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 (6) All questions and disputes relating to claims for compensation shall be heard and determined by a District Court, whose decision shall be final.
 
+1920 No 45 s 94
+
 <details><summary>Amendment history</summary>
 
-- The words “a Health Protection Officer” in subsection (1) were substituted, as from 26 July 1988, for the words “an Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subs (6) amended by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 87(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 87(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -4873,9 +4701,9 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 (1) The Governor-General may from time to time by Order in Council specify the communicable diseases to which this section shall apply.
 
-(2) Every veterinary surgeon who has reason to believe that any animal professionally attended by him is suffering from a communicable disease to which this section applies shall forthwith give notice in the prescribed form to the Medical Officer of Health.
+(2) Every veterinary surgeon who has reason to believe that any animal professionally attended by him is suffering from a communicable disease to which this section applies shall forthwith give notice in the prescribed form to the medical officer of health.
 
-(3) Every person in charge of a laboratory who has reason to believe, as a result of investigations made in that laboratory, that any animal is suffering or has suffered from a communicable disease to which this section applies shall, unless he is satisfied that notice has been given pursuant to subsection [(2)](#DLM307278) of this section, forthwith give notice in the prescribed form to the Medical Officer of Health for the Health District in which that animal is or was so suffering.
+(3) Every person in charge of a laboratory who has reason to believe, as a result of investigations made in that laboratory, that any animal is suffering or has suffered from a communicable disease to which this section applies shall, unless he is satisfied that notice has been given pursuant to subsection (2), forthwith give notice in the prescribed form to the medical officer of health for the health district in which that animal is or was so suffering.
 
 (3A) *\[Repealed\]*
 
@@ -4883,13 +4711,14 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 (5) This section shall bind the Crown.
 
-(6) Notwithstanding anything in the preceding provisions of this section, or in any Order in Council made hereunder, nothing in those provisions shall apply in respect of any animal found to be suffering from a communicable disease in the course of any campaign for the eradication of that disease conducted by or at the instance of the Ministry of Agriculture and Fisheries.
+(6) Notwithstanding anything in the preceding provisions of this section, or in any Order in Council made hereunder nothing in those provisions shall apply in respect of any animal found to be suffering from a communicable disease in the course of any campaign for the eradication of that disease conducted by or at the instance of the responsible Ministry.
 
 <details><summary>Amendment history</summary>
 
-- Section 87A was inserted, as from 3 November 1964, by section [6](../1964/34-health-amendment-act-1964.md#DLM352245) Health Amendment Act 1964 (1964 No 34).
-- Subsection (3A) was inserted, as from 1 July 1993, by section [26](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24), and repealed, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (6) was inserted, as from 20 October 1972, by section 2 Health Amendment Act 1972 (1972 No 65).
+- Section 87A: inserted, on 3 November 1964, by [section 6](../1964/34-health-amendment-act-1964.md#DLM352245) of the Health Amendment Act 1964 (1964 No 34).
+- Section 87A(3A): repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 87A(6): inserted, on 20 October 1972, by section 2 of the Health Amendment Act 1972 (1972 No 65).
+- Section 87A(6): amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
 </details>
 
@@ -4909,7 +4738,7 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places it occurs. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 88(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -4919,15 +4748,15 @@ Where any article dealt with by a local authority or any Environmental Health Of
 
 Every medical practitioner who attends or advises any patient for or in respect of any venereal disease from which the patient is suffering shall, by written notice in the prescribed form delivered to the patient,—
 
-- (a) Direct the attention of the patient to the infectious character of the disease, and to the penalties prescribed by this Act for infecting any other person with that disease; and
-- (b) Warn the patient against having a sexual relationship until he has been cured of that disease or is free from that disease in a communicable form; and
-- (c) Give to the patient such printed information relating to the treatment of venereal disease, and to the duties of persons suffering from such disease, as may be issued by the directions of the Minister.
+- (a) direct the attention of the patient to the infectious character of the disease, and to the penalties prescribed by this Act for infecting any other person with that disease; and
+- (b) warn the patient against having a sexual relationship until he has been cured of that disease or is free from that disease in a communicable form; and
+- (c) give to the patient such printed information relating to the treatment of venereal disease, and to the duties of persons suffering from such disease, as may be issued by the directions of the Minister.
 
 1917 No 24 s 4
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “having a sexual relationship” for the words “contracting any marriage”.
+- Section 89(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -4945,7 +4774,8 @@ Every medical practitioner who attends or advises any patient for or in respect 
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 90(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 90(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -4953,15 +4783,16 @@ Every medical practitioner who attends or advises any patient for or in respect 
 
 #### 91 Persons other than medical practitioners treating venereal disease
 
-Every person, other than a medical practitioner, who undertakes for payment or other reward the treatment or cure of any venereal disease commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding one year, or to both.
+Every person, other than a medical practitioner, who undertakes for payment or other reward the treatment or cure of any venereal disease commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
 
 1917 No 24 s 7
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 91 was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-- Section 91 was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$1,000” for the expression “$200”.
-- Section 91 was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 91 heading: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 91: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 91: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 91: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -4969,13 +4800,14 @@ Every person, other than a medical practitioner, who undertakes for payment or o
 
 #### 92 Infecting any person with venereal disease
 
-Every person who knowingly infects any other person with a venereal disease, or knowingly does or permits or suffers any act likely to lead to the infection of any other person with any such disease, commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding one year, or to both.
+Every person who knowingly infects any other person with a venereal disease, or knowingly does or permits or suffers any act likely to lead to the infection of any other person with any such disease, commits an offence and is liable, on summary conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
 
 1917 No 24 s 8
 
 <details><summary>Amendment history</summary>
 
-- Section 92 was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$1,000” for the expression “$200”.
+- Section 92: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 92: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -5111,11 +4943,11 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 <a id="DLM307448"></a>
 
-#### 92K Exemption from Part [2](../1986/5-commerce-act-1986.md#DLM88261) of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
+#### 92K Exemption from Part 2 of Commerce Act 1986
 
 <details><summary>Amendment history</summary>
 
-- Section 92K: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92K: repealed, on 4 July 1998, by [section 3](../1998/86-health-amendment-act-1998.md#DLM428184) of the Health Amendment Act 1998 (1998 No 86).
 
 </details>
 
@@ -5127,7 +4959,7 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 <details><summary>Amendment history</summary>
 
-- Section 92L: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92L: repealed, on 4 July 1998, by [section 3](../1998/86-health-amendment-act-1998.md#DLM428184) of the Health Amendment Act 1998 (1998 No 86).
 
 </details>
 
@@ -5139,12 +4971,11 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 <a id="DLM307456"></a>
 
-#### 93 Port Health Officers
+#### 93 Port health officers
 
 <details><summary>Amendment history</summary>
 
-- The State Services Act 1962 and the Superannuation Act 1956 have been substituted for the repealed Public Service Act 1912 and the repealed Superannuation Act 1947.
-- Section 93 was repealed, as from 1 April 1983, by section 4(1) Health Amendment Act 1982 (1982 No 34).
+- Section 93: repealed, on 1 April 1983, by section 4(1) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5154,14 +4985,14 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 #### 94 Places of inspection for ships
 
-The Minister may from time to time, by notice in the *Gazette*, declare any specified portion of any harbour to be a place of inspection to which ships liable to quarantine shall be taken while awaiting inspection by the Medical Officer of Health or Health Protection Officer.
+The Minister may from time to time, by notice in the *Gazette*, declare any specified portion of any harbour to be a place of inspection to which ships liable to quarantine shall be taken while awaiting inspection by the medical officer of health or health protection officer.
 
 1920 No 45 s 95
 
 <details><summary>Amendment history</summary>
 
-- Section 94 was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 94: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 94: amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5169,7 +5000,7 @@ The Minister may from time to time, by notice in the *Gazette*, declare any spec
 
 #### 95 Infected places
 
-The Minister may from time to time, by notice in the *Gazette*, declare any place in New Zealand to be an infected place for the purposes of this Part of this Act, on the ground that the place is infected with a quarantinable disease.
+The Minister may from time to time, by notice in the *Gazette*, declare any place in New Zealand to be an infected place for the purposes of this Part, on the ground that the place is infected with a quarantinable disease.
 
 1920 No 45 s 98
 
@@ -5179,14 +5010,14 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 
 (1) Except as otherwise provided in any regulations made under this Act, the following ships shall be liable to quarantine:
 
-- (a) Every ship arriving in New Zealand from any port beyond New Zealand:
-- (b) Every ship arriving at any port in New Zealand from any infected place in New Zealand:
-- (c) Every ship on board which any quarantinable disease, or any disease reasonably believed or suspected to be a quarantinable disease, has broken out or been discovered.
+- (a) every ship arriving in New Zealand from any port beyond New Zealand:
+- (b) every ship arriving at any port in New Zealand from any infected place in New Zealand:
+- (c) every ship on board which any quarantinable disease, or any disease reasonably believed or suspected to be a quarantinable disease, has broken out or been discovered.
 
 (2) Except as otherwise provided in any regulations made under this Act, the following aircraft shall be liable to quarantine:
 
-- (a) Every aircraft arriving in New Zealand from any place beyond New Zealand:
-- (b) Every aircraft arriving at any aerodrome in New Zealand from any infected place in New Zealand.
+- (a) every aircraft arriving in New Zealand from any place beyond New Zealand:
+- (b) every aircraft arriving at any aerodrome in New Zealand from any infected place in New Zealand.
 
 1920 No 45 s 100; 1940 No 17 s 11
 
@@ -5196,15 +5027,14 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 
 (1) A person is liable to quarantine if he or she is on board, or disembarks from, a craft that is liable to quarantine.
 
-(2) This subsection applies to a person liable to quarantine if the Medical Officer of Health believes or suspects, on reasonable grounds,—
+(2) This subsection applies to a person liable to quarantine if the medical officer of health believes or suspects, on reasonable grounds,—
 
 - (a) that he or she is infected with a quarantinable disease; or
 - (b) that, within the 14 days before he or she arrived in New Zealand, he or she has been exposed to a disease that (whether or not it was a quarantinable disease at the time of the believed or suspected exposure) is a quarantinable disease.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by omitting the words “Port Health Officer or, in the case of an aircraft, by the”.
-- Section 97 was substituted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97: replaced, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5214,17 +5044,17 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 
 (1) A person who is liable to quarantine—
 
-- (a) must comply with all directions, requirements, or conditions given, made, or imposed by the Medical Officer of Health or a person authorised by the Medical Officer of Health under this Part; and
-- (b) must, on request by the Medical Officer of Health or a person authorised by the Medical Officer of Health, give any information the officer believes on reasonable grounds to be necessary to enable the management of risks to public health.
+- (a) must comply with all directions, requirements, or conditions given, made, or imposed by the medical officer of health or a person authorised by the medical officer of health under this Part; and
+- (b) must, on request by the medical officer of health or a person authorised by the medical officer of health, give any information the officer believes on reasonable grounds to be necessary to enable the management of risks to public health.
 
-(2) In the case of people arriving in New Zealand by craft, the Medical Officer of Health or a person authorised by the Medical Officer of Health may request information under subsection [(1)(b)](#DLM307467) by requiring the person appearing to the officer to be in charge of the craft to collect or supply some or all of it—
+(2) In the case of people arriving in New Zealand by craft, the medical officer of health or a person authorised by the medical officer of health may request information under subsection (1)(b) by requiring the person appearing to the officer to be in charge of the craft to collect or supply some or all of it—
 
 - (a) by requiring the person to distribute and collect cards or forms for passengers and crew to fill in; or
 - (b) in any other reasonable manner the officer may require.
 
-(3) A person required under subsection [(2)](#DLM307467) to collect or supply information must take all reasonably practicable steps to do so promptly.
+(3) A person required under subsection (2) to collect or supply information must take all reasonably practicable steps to do so promptly.
 
-(4) For the purposes of subsection [(1)(b)](#DLM307467), the information that may be requested from a person includes—
+(4) For the purposes of subsection (1)(b), the information that may be requested from a person includes—
 
 - (a) his or her name; and
 - (b) his or her recent travel history; and
@@ -5233,15 +5063,15 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 - (e) his or her movements during the 14 days before his or her arrival; and
 - (f) whether he or she is experiencing or has recently experienced particular symptoms.
 
-(5) Subsection [(2)](#DLM307467) does not limit subsection [(1)](#DLM307467).
+(5) Subsection (2) does not limit subsection (1).
 
-(6) The Medical Officer of Health or a person authorised by the Medical Officer of Health may obtain from the department of State responsible for keeping it (and the department may supply to the Medical Officer of Health or a Health Protection Officer) any information about a person who is liable to quarantine that the officer believes on reasonable grounds to be necessary to obtain in order to trace the person's movements or discover the contacts the person has had with other people.
+(6) The medical officer of health or a person authorised by the medical officer of health may obtain from the department of State responsible for keeping it (and the department may supply to the medical officer of health or a health protection officer) any information about a person who is liable to quarantine that the officer believes on reasonable grounds to be necessary to obtain in order to trace the person's movements or discover the contacts the person has had with other people.
 
-(7) Subsection [(1)(b)](#DLM307467) does not limit the generality of subsection [(1)(a)](#DLM307467).
+(7) Subsection (1)(b) does not limit the generality of subsection (1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97A: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5249,18 +5079,18 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 
 #### 97B Detention of craft and people
 
-(1) The Medical Officer of Health, a Health Protection Officer, or a person acting under the written directions of the Medical Officer of Health or a Health Protection Officer, may direct that a craft and its passengers and crew be detained for inspection if—
+(1) The medical officer of health, a health protection officer, or a person acting under the written directions of the medical officer of health or a health protection officer, may direct that a craft and its passengers and crew be detained for inspection if—
 
 - (a) the craft has arrived in New Zealand; and
 - (b) it appears to the officer that, during the voyage of the craft,—
   - (i) a person on it has died, or become ill, from a quarantinable disease; or
   - (ii) death not attributable to poison or other measures for destruction has occurred among birds, insects, or rodents on the craft.
 
-(2) The Medical Officer of Health or Health Protection Officer must tell the person in charge of the airport or port concerned of any direction he or she gives under subsection [(1)](#DLM307469); and that person must not allow the craft concerned to leave the airport or port until given written notice under section [97C](#DLM307471) of the lifting of the detention of the craft.
+(2) The medical officer of health or health protection officer must tell the person in charge of the airport or port concerned of any direction he or she gives under subsection (1); and that person must not allow the craft concerned to leave the airport or port until given written notice under [section 97C](#DLM307471) of the lifting of the detention of the craft.
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97B: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5268,33 +5098,33 @@ The Minister may from time to time, by notice in the *Gazette*, declare any plac
 
 #### 97C Lifting of detention of craft
 
-The detention of a craft under section [97B](#DLM307469) ceases when the Medical Officer of Health or a Health Protection Officer gives the person in charge of the airport or port written notice to that effect.
+The detention of a craft under [section 97B](#DLM307469) ceases when the medical officer of health or a health protection officer gives the person in charge of the airport or port written notice to that effect.
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97C: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
 <a id="DLM307473"></a>
 
-#### 97D Powers and duties of Medical Officer of Health or Health Protection Officer in relation to quarantinable diseases
+#### 97D Powers and duties of medical officer of health or health protection officer in relation to quarantinable diseases
 
-(1) If a craft arrives in New Zealand carrying a person to whom section [97(2)](#DLM307464) applies, the Medical Officer of Health or a Health Protection Officer may—
+(1) If a craft arrives in New Zealand carrying a person to whom [section 97(2)](#DLM307464) applies, the medical officer of health or a health protection officer may—
 
 - (a) require the person to be examined:
 - (b) require to be taken from the person any bodily sample the officer may reasonably require:
 - (c) require to be taken from the craft or any thing in or on it any reasonable sample the officer may require:
-- (d) require the captain of the craft to take or help take any steps that, in the opinion of the Medical Officer of Health or Health Protection Officer, are reasonably necessary—
+- (d) require the captain of the craft to take or help take any steps that, in the opinion of the medical officer of health or health protection officer, are reasonably necessary—
   - (i) to prevent the spread of infection by the person; or
   - (ii) to destroy birds, insects, or rodents; or
   - (iii) to remove or abate conditions on the craft likely to convey infection, including conditions that might facilitate the harbouring of vermin.
 
-(2) A person whom subsection [(1)](#DLM307473) empowers the Medical Officer of Health or a Health Protection Officer to examine or take a sample from must allow the officer to examine him or her or (as the case requires) take the sample.
+(2) A person whom subsection (1) empowers the medical officer of health or a health protection officer to examine or take a sample from must allow the officer to examine him or her or (as the case requires) take the sample.
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97D: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5304,37 +5134,37 @@ The detention of a craft under section [97B](#DLM307469) ceases when the Medical
 
 (1) This subsection applies to a person if—
 
-- (a) section [97(2)](#DLM307464) applies to him or her; or
-- (b) he or she is liable to quarantine and has been quarantined under section [70(1)(f)](#DLM307083).
+- (a) [section 97(2)](#DLM307464) applies to him or her; or
+- (b) he or she is liable to quarantine and has been quarantined under [section 70(1)(f)](#DLM307083).
 
-(2) A person to whom subsection [(1)](#DLM307475) applies must (whether or not he or she is detained under subsection [(3)(a)](#DLM307475) or kept under surveillance at large under subsection [(3)(b)](#DLM307475)) give to the Medical Officer of Health all information he or she reasonably requires to enable the management of risks to public health.
+(2) A person to whom subsection (1) applies must (whether or not he or she is detained under subsection (3)(a) or kept under surveillance at large under subsection (3)(b)) give to the medical officer of health all information he or she reasonably requires to enable the management of risks to public health.
 
-(3) The Medical Officer of Health or a Health Protection Officer may cause a person to whom subsection [(1)](#DLM307475) applies—
+(3) The medical officer of health or a health protection officer may cause a person to whom subsection (1) applies—
 
-- (a) to be removed to a hospital or other suitable place and detained under surveillance until the Medical Officer of Health or a Health Protection Officer is satisfied that he or she—
+- (a) to be removed to a hospital or other suitable place and detained under surveillance until the medical officer of health or a health protection officer is satisfied that he or she—
   - (i) is not infected with the disease concerned; or
   - (ii) is not able to pass that disease on; or
 - (b) to be kept under surveillance at large.
 
-(4) Detention under subsection [(3)(a)](#DLM307475)—
+(4) Detention under subsection (3)(a)—
 
 - (a) must not continue for more than 28 days; and
-- (b) must not continue for more than 14 days unless the Medical Officer of Health or a Health Protection Officer has considered the latest information available on the disease concerned, and is satisfied that the person is infected with it and still likely to be able to pass it on.
+- (b) must not continue for more than 14 days unless the medical officer of health or a health protection officer has considered the latest information available on the disease concerned, and is satisfied that the person is infected with it and still likely to be able to pass it on.
 
-(5) Before being placed under surveillance at large, a person must give an undertaking, in a form prescribed by regulations made under this Act, that he or she will report to the Medical Officer of Health or a medical practitioner at the times and places required.
+(5) Before being placed under surveillance at large, a person must give an undertaking, in a form prescribed by regulations made under this Act, that he or she will report to the medical officer of health or a medical practitioner at the times and places required.
 
 (6) While kept under surveillance at large, a person must—
 
-- (a) present himself or herself for and submit to any medical examination or testing required by the Medical Officer of Health in whose district he or she may be:
-- (b) give to the Medical Officer of Health all information he or she reasonably requires to enable the management of risks to public health:
-- (c) if instructed to do so by the Medical Officer of Health, do either or both of the following:
-  - (i) report on arrival in any district to the Medical Officer of Health or to a medical practitioner nominated by the Medical Officer of Health:
-  - (ii) report in person daily or at stated intervals to the Medical Officer of Health or a medical practitioner nominated by the Medical Officer of Health:
-- (d) if he or she leaves for another place, tell the Medical Officer of Health, or the medical practitioner nominated by the Medical Officer of Health, and give details of the address to which he or she is going.
+- (a) present himself or herself for and submit to any medical examination or testing required by the medical officer of health in whose district he or she may be:
+- (b) give to the medical officer of health all information he or she reasonably requires to enable the management of risks to public health:
+- (c) if instructed to do so by the medical officer of health, do either or both of the following:
+  - (i) report on arrival in any district to the medical officer of health or to a medical practitioner nominated by the medical officer of health:
+  - (ii) report in person daily or at stated intervals to the medical officer of health or a medical practitioner nominated by the medical officer of health:
+- (d) if he or she leaves for another place, tell the medical officer of health, or the medical practitioner nominated by the medical officer of health, and give details of the address to which he or she is going.
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97E: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5344,12 +5174,12 @@ The detention of a craft under section [97B](#DLM307469) ceases when the Medical
 
 Every person who has the custody or charge of a child or the role of providing day-to-day care for a child, or has charge of a person who is under disability,—
 
-- (a) must comply with every direction, requirement, or condition given, made, or imposed in respect of the child or person under disability under any of sections [97A to 97E](#DLM307467); and
+- (a) must comply with every direction, requirement, or condition given, made, or imposed in respect of the child or person under disability under any of [sections 97A to 97E](#DLM307467); and
 - (b) must give in respect of the child or person under disability all information required under any of those sections.
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97F: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5357,11 +5187,11 @@ Every person who has the custody or charge of a child or the role of providing d
 
 #### 97G Offences against this Part
 
-Every person who fails or refuses to comply with any of sections [97A(1)](#DLM307467), [97A(2)](#DLM307467), [97B(2)](#DLM307469), [97D(2)](#DLM307473), [97E(5)](#DLM307475), [97E(6)](#DLM307475), or [97F](#DLM307477) commits an offence against this Act
+Every person who fails or refuses to comply with any of [sections 97A(1)](#DLM307467), [97A(2)](#DLM307467), [97B(2)](#DLM307469), [97D(2)](#DLM307473), [97E(5)](#DLM307475), [97E(6)](#DLM307475), or [97F](#DLM307477) commits an offence against this Act
 
 <details><summary>Amendment history</summary>
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section [10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) Health Amendment Act 2006 (2006 No 86).
+- Section 97G: inserted, on 19 December 2006, by [section 10(1)](../2006/86-health-amendment-act-2006.md#DLM404641) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5379,30 +5209,22 @@ Every person who fails or refuses to comply with any of sections [97A(1)](#DLM30
 
 #### 99 Restrictions applying while ship liable to quarantine
 
-(1) Subject to the provisions of any regulations made under this Act, while any ship is liable to quarantine it shall not be lawful, except in the case of urgent necessity due to a marine casualty or other like emergency, or except with the authority of the Medical Officer of Health or Health Protection Officer,—
+(1) Subject to the provisions of any regulations made under this Act, while any ship is liable to quarantine it shall not be lawful, except in the case of urgent necessity due to a marine casualty or other like emergency, or except with the authority of the medical officer of health or health protection officer,—
 
-- (a) For the master, pilot, or other officer in charge of the navigation of that ship to bring that ship or allow that ship to be brought to any wharf or other landing place; or
-- (b) For any person to go on board that ship, except the Medical Officer of Health or Health Protection Officer, and the assistants of any such officer, or a pilot, or an officer of Customs, or a member of the Police, or an officer appointed or authorised under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), or an Inspector appointed under section 6 of the Ministry of Agriculture and Fisheries Act 1953; or
-- (c) For any person to leave that ship, except the persons specified in paragraph [(b)](#DLM307482) of this subsection; or
-- (d) For any goods, mails, or other articles whatsoever to be landed or transhipped from that ship; or
-- (e) For any boat, launch, or vessel, other than one in the service of the Police or the Ministry of Health, to be brought within 50 metres of that ship.
+- (a) for the master, pilot, or other officer in charge of the navigation of that ship to bring that ship or allow that ship to be brought to any wharf or other landing place; or
+- (b) for any person to go on board that ship, except the medical officer of health or health protection officer, and the assistants of any such officer, or a pilot, or an officer of Customs, or a constable, or an officer appointed or authorised under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), or an inspector appointed under [section 15](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366853) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995; or
+- (c) for any person to leave that ship, except the persons specified in paragraph (b); or
+- (d) for any goods, mails, or other articles whatsoever to be landed or transhipped from that ship; or
+- (e) for any boat, launch, or vessel, other than one in the service of the Police or the Ministry of Health, to be brought within 50 metres of that ship.
 
-(2) Any authority given by the Medical Officer of Health or Health Protection Officer under this section may be given subject to such exceptions and conditions as that officer thinks fit, and may be revoked by that officer at any time.
-
-1920 No 45 s 104; 1940 No 17 s 10(1)-(3)
+(2) Any authority given by the medical officer of health or health protection officer under this section may be given subject to such exceptions and conditions as that officer thinks fit, and may be revoked by that officer at any time.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were amended, as from 26 November 1982, by section 4(2) Health Amendment Act 1982 (1982 No 34), by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
+- Section 99: replaced, on 1 July 1993, by [section 28(1)](../1993/24-health-amendment-act-1993.md#DLM296627) of the Health Amendment Act 1993 (1993 No 24).
 - Section 99(1)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Paragraphs (1)(b) and (e) were amended, as from 1 December 1958, by section [66(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) Police Act 1958 (1958 No 109), by substituting a reference to the “Police Force” for a reference to the “Police”.
-- Paragraph (1)(b) was amended, as from 1 January 1964, by the Immigration Act 1964 (1964 No 43) by substituting the “Immigration Act 1964” for the “Immigration Restriction Act 1908”.
-- Paragraph (1)(b) was amended, by the Ministry of Agriculture and Fisheries Amendment Act 1972, by substituting the words “Ministry of Agriculture and Fisheries” for the words “Department of Agriculture” in the reference to the Ministry of Agriculture and Fisheries Act 1953.
-- Paragraph (1)(b) was amended by the Health Amendment Act 1962, by adding the words in the forth set of square brackets.
-- Paragraph (1)(b) was amended, as from 1 July 1995, by substituting the reference to “section 15 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995” for the reference to “section 6 of the Ministry of Agriculture and Fisheries Act 1953” pursuant to section [15](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366853) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Paragraph (1)(e) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134), by inserting the words “or area health board”.
-- Paragraph (1)(e) was amended, as from 23 November 1973, by section 6 Health Amendment Act 1973 (1973 No 111), by substituting the word “metres” for the word “yards”.
-- Section 99 was substituted, as from 1 July 1993, by section [28(1)](../1993/24-health-amendment-act-1993.md#DLM296627) Health Amendment Act 1993 (1993 No 24).
+- Section 99(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 99(1)(b): amended, on 1 July 1995, pursuant to [section 4(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
 </details>
 
@@ -5410,7 +5232,7 @@ Every person who fails or refuses to comply with any of sections [97A(1)](#DLM30
 
 #### 100 Quarantine signal for ships
 
-The master of every ship liable to quarantine shall cause the prescribed quarantine signal to be hoisted at the mainmast head of his ship before she comes within one league of any port at which she is about to call, and shall cause the signal to be kept so hoisted until pratique is granted.
+The master of every ship liable to quarantine shall cause the prescribed quarantine signal to be hoisted at the mainmast head of his ship before she comes within 1 league of any port at which she is about to call, and shall cause the signal to be kept so hoisted until pratique is granted.
 
 1920 No 45 s 105
 
@@ -5418,22 +5240,25 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 #### 101 Inspection of ship or aircraft liable to quarantine
 
-(1) Subject to the provisions of any regulations made under this Act, the Medical Officer of Health or Health Protection Officer, before granting pratique to any ship liable to quarantine, shall board that ship and inspect it for the purpose of ascertaining whether any infectious disease exists on the ship.
+(1) Subject to the provisions of any regulations made under this Act, the medical officer of health or health protection officer, before granting pratique to any ship liable to quarantine, shall board that ship and inspect it for the purpose of ascertaining whether any infectious disease exists on the ship.
 
-(2) Subject to the provisions of any regulations made under this Act, the Medical Officer of Health or Health Protection Officer may board any aircraft liable to quarantine and inspect it.
+(2) Subject to the provisions of any regulations made under this Act, the medical officer of health or health protection officer may board any aircraft liable to quarantine and inspect it.
 
-(3) Subject to the provisions of any regulations made under this Act, the Medical Officer of Health may examine any person who arrives by any such aircraft and who is suffering from any infectious disease, or is believed or suspected by him, on reasonable grounds, to be suffering from any quarantinable disease or to have been exposed to the infection of a quarantinable disease during such period as may be prescribed by any such regulations.
+(3) Subject to the provisions of any regulations made under this Act, the medical officer of health may examine any person who arrives by any such aircraft and who is suffering from any infectious disease, or is believed or suspected by him, on reasonable grounds, to be suffering from any quarantinable disease or to have been exposed to the infection of a quarantinable disease during such period as may be prescribed by any such regulations.
 
-(4) In respect of any such ship, aircraft, or person, the Medical Officer of Health or Health Protection Officer shall have for the purposes of this section such powers and duties as may be prescribed by regulations made under this Act.
+(4) In respect of any such ship, aircraft, or person, the medical officer of health or health protection officer shall have for the purposes of this section such powers and duties as may be prescribed by regulations made under this Act.
 
-(5) Every person to whom this section applies shall, when required to do so, present himself before the Medical Officer of Health and submit himself to such examination.
+(5) Every person to whom this section applies shall, when required to do so, present himself before the medical officer of health and submit himself to such examination.
 
-(6) The master of every such ship, and the pilot in command of every such aircraft, shall facilitate, by all reasonable means, the boarding of the ship or aircraft by the Medical Officer of Health or Health Protection Officer and the exercise of his powers and duties under this section.
+(6) The master of every such ship, and the pilot in command of every such aircraft, shall facilitate, by all reasonable means, the boarding of the ship or aircraft by the medical officer of health or health protection officer and the exercise of his powers and duties under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 101 was substituted, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
-- The words “Health Protection Officer” in subsections (1), (2), (4) and (6) were substituted for the words “Inspectors of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 101: replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 101(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 101(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 101(4): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 101(6): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -5443,28 +5268,25 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 (1) The master of any ship that is on its way to New Zealand from any port beyond New Zealand shall, before the ship arrives in New Zealand, ascertain the state of health of each person on board.
 
-(2) On arriving in New Zealand, the master shall complete and deliver to the Medical Officer of Health or the Health Protection Officer a maritime declaration in the prescribed form.
+(2) On arriving in New Zealand, the master shall complete and deliver to the medical officer of health or the health protection officer a maritime declaration in the prescribed form.
 
 (3) The form shall be countersigned by the ship's medical officer (if there is one).
 
-(4) The master, and the medical officer (if there is one), shall from time to time supply to the Medical Officer of Health, or to any person acting under the authority of that officer, any further information required by the Medical Officer of Health or the Health Protection Officer relating to the state of health of any person who was on board the ship on its arrival in New Zealand.
+(4) The master, and the medical officer (if there is one), shall from time to time supply to the medical officer of health, or to any person acting under the authority of that officer, any further information required by the medical officer of health or the health protection officer relating to the state of health of any person who was on board the ship on its arrival in New Zealand.
 
 (5) The master or the medical officer commits an offence and is liable to a fine not exceeding $1,000 if the master or medical officer—
 
-- (a) Refuses, or fails without reasonable excuse, to comply with any of the preceding provisions of this section; or
-- (b) Gives to the Medical Officer of Health, or to any person acting under the authority of that officer, any declaration, answer, or information that the master or medical officer knows to be false or misleading.
+- (a) refuses, or fails without reasonable excuse, to comply with any of the preceding provisions of this section; or
+- (b) gives to the medical officer of health, or to any person acting under the authority of that officer, any declaration, answer, or information that the master or medical officer knows to be false or misleading.
 
-(6) The master or medical officer, or any other person, commits an offence and is liable to a fine not exceeding $2,000 if the master, medical officer, or other person deceives or attempts to deceive the Medical Officer of Health, or any person acting under the authority of that officer, in respect of any matter with intent—
+(6) The master or medical officer, or any other person, commits an offence and is liable to a fine not exceeding $2,000 if the master, medical officer, or other person deceives or attempts to deceive the medical officer of health, or any person acting under the authority of that officer, in respect of any matter with intent—
 
-- (a) To obtain pratique; or
-- (b) To influence in any other respect the exercise by or on behalf of the Medical Officer of Health of any authority conferred on that officer by this Part of this Act.
-
-1920 No 45 s 107(1)-(3)
+- (a) to obtain pratique; or
+- (b) to influence in any other respect the exercise by or on behalf of the medical officer of health of any authority conferred on that officer by this Part.
 
 <details><summary>Amendment history</summary>
 
-- The original section 102 was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
-- Section 102 was substituted, as from 26 July 1988, by section [7(1)](../1988/99-health-amendment-act-1988.md#DLM132556) Health Amendment Act 1988 (1988 No 99).
+- Section 102: replaced, on 26 July 1988, by [section 7(1)](../1988/99-health-amendment-act-1988.md#DLM132556) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -5474,7 +5296,7 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 <details><summary>Amendment history</summary>
 
-- Section 103 was repealed, as from 23 March 1987, by section [14](../1987/10-health-amendment-act-1987.md#DLM101391) Health Amendment Act 1987 (1987 No 10).
+- Section 103: repealed, on 23 March 1987, by [section 14](../1987/10-health-amendment-act-1987.md#DLM101391) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -5486,11 +5308,7 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64), by substituting the expression “$1,000” for the expression “$200” (as substituted by section 7 Decimal Currency Act 1979).
-- Paragraph (1)(b) and (c) Was amended, as from 26 November 1982, by section 4(2) Health Amendment Act 1982 (1982 No 34), by omitting the words “Port Health Officer or”.
-- Subsection (2) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64), by substituting the expression “$2,000” for the expression “$400” (as substituted by section 7 Decimal Currency Act 1979).
-- Subsection (2) was amended, as from 26 November 1982, by section 4(2) Health Amendment Act 1982 (1982 No 34), by omitting the words “the Port Health Officer, or” and, in 2 places, the words “the Port Health Officer or”.
-- Section 104 was repealed, as from 26 July 1988, by section [7(2)(a)](../1988/99-health-amendment-act-1988.md#DLM132556) Health Amendment Act 1988 (1988 No 99).
+- Section 104: repealed, on 26 July 1988, by [section 7(2)(a)](../1988/99-health-amendment-act-1988.md#DLM132556) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -5500,14 +5318,14 @@ The master of every ship liable to quarantine shall cause the prescribed quarant
 
 #### 105 Ship arriving from infected place
 
-The master of any ship that arrives at any port from any infected place within New Zealand shall not suffer or permit the ship to be moored or berthed at any place except a place of inspection, unless he is otherwise instructed by the Medical Officer of Health or Health Protection Officer.
+The master of any ship that arrives at any port from any infected place within New Zealand shall not suffer or permit the ship to be moored or berthed at any place except a place of inspection, unless he is otherwise instructed by the medical officer of health or health protection officer.
 
-1920 No 45 s 108.
+1920 No 45 s 108
 
 <details><summary>Amendment history</summary>
 
-- Section 105 was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 105: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 105: amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5515,14 +5333,14 @@ The master of any ship that arrives at any port from any infected place within N
 
 #### 106 Ship with quarantinable disease on board
 
-Where any ship arrives at any port in New Zealand from any other port in New Zealand (not being an infected place), and there is on board the ship any person suffering from any quarantinable disease or any disease reasonably believed or suspected to be a quarantinable disease, the master shall not suffer or permit the ship to be moored or berthed at any place except a place of inspection, unless he is otherwise instructed by the Medical Officer of Health or Health Protection Officer.
+Where any ship arrives at any port in New Zealand from any other port in New Zealand (not being an infected place), and there is on board the ship any person suffering from any quarantinable disease or any disease reasonably believed or suspected to be a quarantinable disease, the master shall not suffer or permit the ship to be moored or berthed at any place except a place of inspection, unless he is otherwise instructed by the medical officer of health or health protection officer.
 
 1920 No 45 s 109
 
 <details><summary>Amendment history</summary>
 
-- Section 106 was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 106: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 106: amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5530,18 +5348,18 @@ Where any ship arrives at any port in New Zealand from any other port in New Zea
 
 #### 107 Grant of pratique
 
-(1) Subject to the provisions of any regulations made under this Act, when the Medical Officer of Health or Health Protection Officer is satisfied, with respect to any ship liable to quarantine, that no quarantinable disease exists on board the ship, he shall give to the master of the ship a certificate of pratique in the prescribed form.
+(1) Subject to the provisions of any regulations made under this Act, when the medical officer of health or health protection officer is satisfied, with respect to any ship liable to quarantine, that no quarantinable disease exists on board the ship, he shall give to the master of the ship a certificate of pratique in the prescribed form.
 
-(2) Subject to the provisions of any regulations made under this Act, when the Medical Officer of Health or Health Protection Officer is satisfied, with respect to any aircraft liable to quarantine, that no quarantinable disease exists on board the aircraft, he shall give to the pilot in command of the aircraft a certificate of pratique in the prescribed form.
+(2) Subject to the provisions of any regulations made under this Act, when the medical officer of health or health protection officer is satisfied, with respect to any aircraft liable to quarantine, that no quarantinable disease exists on board the aircraft, he shall give to the pilot in command of the aircraft a certificate of pratique in the prescribed form.
 
 1920 No 45 s 110; 1940 No 17 s 11
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” in subsection (1) were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subsection (2) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by inserting the words “or Inspector of Health”.
-- The words “Health Protection Officer” in subsection (2) were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 107(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 107(1): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 107(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 107(2): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5549,12 +5367,12 @@ Where any ship arrives at any port in New Zealand from any other port in New Zea
 
 #### 108 Persons suffering from quarantinable disease
 
-If any person on board any ship, or arriving by any aircraft, is found to be suffering from any quarantinable disease, or is believed or suspected by the Medical Officer of Health or Health Protection Officer, on reasonable grounds, to be suffering from any such disease, or to have been so recently exposed to the infection of any such disease that he may suffer therefrom in consequence, the Medical Officer of Health or Health Protection Officer may do all such things and give all such directions in respect of that person as may be prescribed by regulations made under this Act.
+If any person on board any ship, or arriving by any aircraft, is found to be suffering from any quarantinable disease, or is believed or suspected by the medical officer of health or health protection officer, on reasonable grounds, to be suffering from any such disease, or to have been so recently exposed to the infection of any such disease that he may suffer therefrom in consequence, the medical officer of health or health protection officer may do all such things and give all such directions in respect of that person as may be prescribed by regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 108 was substituted, as from 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
-- The words “Health Protection Officer” were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 108: replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 108: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -5562,20 +5380,18 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 109 Infected baggage, cargo, or stores
 
-(1) If the Medical Officer of Health or a Health Protection Officer believes that a quarantinable disease is likely to be spread by any baggage, bedding, cargo, clothing, drink, equipment, food, linen, luggage, stores, water, or other substance or thing that is on or has been removed from a craft, he or she may do any thing, and give any directions, in respect of it prescribed by regulations under this Act.
+(1) If the medical officer of health or a health protection officer believes that a quarantinable disease is likely to be spread by any baggage, bedding, cargo, clothing, drink, equipment, food, linen, luggage, stores, water, or other substance or thing that is on or has been removed from a craft, he or she may do any thing, and give any directions, in respect of it prescribed by regulations under this Act.
 
-(2) Subsection [(1)](#DLM307721) does not empower the Medical Officer of Health or a Health Protection Officer to enter a private dwellinghouse.
+(2) Subsection (1) does not empower the medical officer of health or a health protection officer to enter a private dwellinghouse.
 
-(3) A person who fails to comply with a direction under subsection [(1)](#DLM307721)—
+(3) A person who fails to comply with a direction under subsection (1)—
 
 - (a) commits an offence against this Act; and
 - (b) is liable to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
 
 <details><summary>Amendment history</summary>
 
-- Section 109 was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer or of the Medical Officer of Health”.
-- The words “Health Protection Officer” were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Sections 109 and 110 were substituted, as from 19 December 2006, by section [11](../2006/86-health-amendment-act-2006.md#DLM404650) Health Amendment Act 2006 (2006 No 86).
+- Section 109: replaced, on 19 December 2006, by [section 11](../2006/86-health-amendment-act-2006.md#DLM404650) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5583,34 +5399,26 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 110 Disinfection and fumigation of craft
 
-(1) The Medical Officer of Health or a Health Protection Officer may, if he or she believes that a craft is in an insanitary condition or in a condition favourable to the outbreak or spread of an infectious disease, sign and give to the master or pilot a written order requiring the craft to be cleansed, fumigated, disinfected, or treated, in a manner, within a time, and at a place stated in the order.
+(1) The medical officer of health or a health protection officer may, if he or she believes that a craft is in an insanitary condition or in a condition favourable to the outbreak or spread of an infectious disease, sign and give to the master or pilot a written order requiring the craft to be cleansed, fumigated, disinfected, or treated, in a manner, within a time, and at a place stated in the order.
 
 (2) The order may be given whether or not the craft is liable to quarantine.
 
 (3) If the order is not complied with,—
 
 - (a) the master or pilot commits an offence, and is liable to a fine not exceeding $10,000; and
-- (b) the Medical Officer of Health or a Health Protection Officer may have the craft cleansed, fumigated, disinfected, or treated (whether in accordance with the order or otherwise).
+- (b) the medical officer of health or a health protection officer may have the craft cleansed, fumigated, disinfected, or treated (whether in accordance with the order or otherwise).
 
-(4) All expenses incurred by the Crown in acting under subsection [(3)(b)](#DLM307725) are recoverable from the owner or agents of the craft as a debt due to the Crown.
+(4) All expenses incurred by the Crown in acting under subsection (3)(b) are recoverable from the owner or agents of the craft as a debt due to the Crown.
 
-(5) No action taken in respect of a craft under paragraph [(b)](#DLM307725) of subsection (3) limits the liability of its master or pilot under paragraph [(a)](#DLM307725) of that subsection.
+(5) No action taken in respect of a craft under paragraph (b) of subsection (3) limits the liability of its master or pilot under paragraph (a) of that subsection.
 
-(6) Regulations made under this Act may give the Medical Officer of Health and Health Protection Officers powers in respect of the destruction of birds, rodents, or insects on ships.
+(6) Regulations made under this Act may give the medical officer of health and health protection officers powers in respect of the destruction of birds, rodents, or insects on ships.
 
-(7) Subsection [(6)](#DLM307725) does not limit the general powers given by this section.
+(7) Subsection (6) does not limit the general powers given by this section.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” in subsection (1) were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subsection (2) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$1,000” for the expression “$200”.
-- Subsection (3) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
-- Subsection (3) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Subsection (3) was substituted, as from 1 July 1993, by section [29](../1993/24-health-amendment-act-1993.md#DLM296628) Health Amendment Act 1993 (1993 No 24).
-- Subsection (4) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” in subsection (4) were substituted, as from 26 July 1988, for the words “Inspector of Health” pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Sections 109 and 110 were substituted, as from 19 December 2006, by section [11](../2006/86-health-amendment-act-2006.md#DLM404650) Health Amendment Act 2006 (2006 No 86).
+- Section 110: replaced, on 19 December 2006, by [section 11](../2006/86-health-amendment-act-2006.md#DLM404650) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5618,18 +5426,16 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 111 Power to board any ship and inspect
 
-(1) The Medical Officer of Health or Health Protection Officer or any officer of the Ministry of Health or any person acting under the authority of a Medical Officer of Health or a Health Protection Officer may at any time board any ship in any port and enter and inspect any part of the ship, and inspect all animals and goods on board the ship, and the passenger list, and, with the prior authority of the Director-General, inspect the logbook and other ship's papers.
+(1) The medical officer of health or health protection officer or any officer of the Ministry of Health or any person acting under the authority of a medical officer of health or a health protection officer may at any time board any ship in any port and enter and inspect any part of the ship, and inspect all animals and goods on board the ship, and the passenger list, and, with the prior authority of the Director-General, inspect the logbook and other ship's papers.
 
-(2) Where the Medical Officer of Health boards any ship under this section he may require any person on board the ship who in his opinion may be suffering from any infectious disease to submit to any prescribed examination, and that person shall submit to such examination accordingly.
+(2) Where the medical officer of health boards any ship under this section he may require any person on board the ship who in his opinion may be suffering from any infectious disease to submit to any prescribed examination, and that person shall submit to such examination accordingly.
 
 1920 No 45 s 129
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
-- Subsection (1) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
-- Subsection (1) was substituted, as from 1 July 1993, by section [30(1)](../1993/24-health-amendment-act-1993.md#DLM296629) Health Amendment Act 1993 (1993 No 24).
-- Subsection (2) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by substituting the words “Medical Officer of Health” for the words “Port Health Officer”.
+- Section 111(1): replaced, on 1 July 1993, by [section 30(1)](../1993/24-health-amendment-act-1993.md#DLM296629) of the Health Amendment Act 1993 (1993 No 24).
+- Section 111(2): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -5637,25 +5443,28 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 112 Offences
 
-(1) The master of any ship who permits any person liable to quarantine to leave that ship without the authority of the Medical Officer of Health or Health Protection Officer commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
+(1) The master of any ship who permits any person liable to quarantine to leave that ship without the authority of the medical officer of health or health protection officer commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both.
 
-(2) Every person on any ship who, being liable to quarantine, leaves the ship without the authority of the Medical Officer of Health or Health Protection Officer commits an offence and is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the Medical Officer of Health or any person authorised by him in that behalf, and may be taken in custody to the ship or to any hospital or place of isolation, and may be detained until he is released from quarantine pursuant to section [98](#DLM307481) of this Act.
+(2) Every person on any ship who, being liable to quarantine, leaves the ship without the authority of the medical officer of health or health protection officer commits an offence and is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to the ship or to any hospital or place of isolation, and may be detained until he is released from quarantine pursuant to [section 98](#DLM307481).
 
-(3) Every person arriving by any aircraft who, being liable to quarantine, leaves the aerodrome, or that part of the aerodrome in which passengers are lawfully detained pending the granting of pratique, or any place where he is lawfully detained pending his release from quarantine, without the authority of the Medical Officer of Health commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the Medical Officer of Health or any person authorised by him in that behalf, and may be taken in custody to that aerodrome or place or to any hospital or place of isolation, and may be detained there until he is released from quarantine pursuant to section [98](#DLM307481) of this Act.
+(3) Every person arriving by any aircraft who, being liable to quarantine, leaves the aerodrome, or that part of the aerodrome in which passengers are lawfully detained pending the granting of pratique, or any place where he is lawfully detained pending his release from quarantine, without the authority of the medical officer of health commits an offence and is liable, on summary conviction before a District Court Judge, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000, or to both. Every person who commits an offence against this subsection may be arrested without warrant by any constable, or by the medical officer of health or any person authorised by him in that behalf, and may be taken in custody to that aerodrome or place or to any hospital or place of isolation, and may be detained there until he is released from quarantine pursuant to [section 98](#DLM307481).
 
-(4) Every person commits an offence against this Act who contravenes or fails to comply in any respect with any provision of this Part of this Act or with any requirement or direction of the Medical Officer of Health or Health Protection Officer pursuant to any such provision.
+(4) Every person commits an offence against this Act who contravenes or fails to comply in any respect with any provision of this Part or with any requirement or direction of the medical officer of health or health protection officer pursuant to any such provision.
 
 1920 No 45 ss 117, 118, 131; 1940 No 17 s 11
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$2,000” for the expression “$400”.
-- Subsection (1) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officer of Health or Inspector of Health” for the words “Port Health Officer”.
-- The words “Health Protection Officer” were substituted for the words “Inspector of Health”, as from 26 July 1988, pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
-- Subsection (2) was substituted, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
-- Subsection (3) was amended, as from 30 November 1979, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the expression “$2,000” for the expression “$400”.
-- The words “District Court Judge” were substituted for the word “Magistrate”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (4) was substituted, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34).
+- Section 112(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 112(1): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 112(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 112(1): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 112(2): replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 112(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 112(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 112(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 112(4): replaced, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
+- Section 112(4): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -5663,14 +5472,14 @@ If any person on board any ship, or arriving by any aircraft, is found to be suf
 
 #### 112AA Sections 70 and 71 and this Part operate independently
 
-The powers conferred by sections [70](#DLM307083) and [71](#DLM307201) and the powers conferred by this Part may be used in respect of the same situation; and—
+The powers conferred by [sections 70](#DLM307083) and [71](#DLM307201) and the powers conferred by this Part may be used in respect of the same situation; and—
 
-- (a) nothing in section [70](#DLM307083) or [71](#DLM307201) limits or affects the powers conferred by this Part; and
-- (b) nothing in this Part limits or affects the powers conferred by section [70](#DLM307083) or [71](#DLM307201).
+- (a) nothing in [section 70](#DLM307083) or [71](#DLM307201) limits or affects the powers conferred by this Part; and
+- (b) nothing in this Part limits or affects the powers conferred by [section 70](#DLM307083) or [71](#DLM307201).
 
 <details><summary>Amendment history</summary>
 
-- Section 112AA was inserted, as from 19 December 2006, by section [12](../2006/86-health-amendment-act-2006.md#DLM404653) Health Amendment Act 2006 (2006 No 86).
+- Section 112AA: inserted, on 19 December 2006, by [section 12](../2006/86-health-amendment-act-2006.md#DLM404653) of the Health Amendment Act 2006 (2006 No 86).
 
 </details>
 
@@ -5680,7 +5489,7 @@ The powers conferred by sections [70](#DLM307083) and [71](#DLM307201) and the p
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Part 4A: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5697,7 +5506,7 @@ The purpose of this Part is—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112A: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5707,7 +5516,7 @@ The purpose of this Part is—
 
 In this Part, unless the context otherwise requires,—
 
-**cancer** has the meaning set out in section [2](../1993/102-cancer-registry-act-1993.md#DLM318893) of the [Cancer Registry Act 1993](../1993/102-cancer-registry-act-1993.md#DLM318887)
+**cancer** has the meaning set out in [section 2](../1993/102-cancer-registry-act-1993.md#DLM318893) of the Cancer Registry Act 1993
 
 **cancer registry** means the cancer registry maintained under the [Cancer Registry Act 1993](../1993/102-cancer-registry-act-1993.md#DLM318887)
 
@@ -5718,30 +5527,30 @@ In this Part, unless the context otherwise requires,—
 - (a) a colposcopic procedure:
 - (b) an examination of a histological specimen taken from the woman
 
-**evaluate** has the meaning set out in section [112T(1)](#DLM307928)
+**evaluate** has the meaning set out in [section 112T(1)](#DLM307928)
 
 **evaluation material** means any information about, and any specimen taken from, an identifiable individual that was obtained by a screening programme evaluator under this Part
 
-**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in section [22B](#DLM306584)
+**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in [section 22B](#DLM306584)
 
-**health practitioner** has the meaning set out in section [5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
+**health practitioner** has the meaning set out in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**hospital** means a hospital care institution within the meaning of section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
+**hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **NCSP** means the programme that, at the date of commencement of this section, is operated by the Ministry of Health and known as the National Cervical Screening Programme
 
 **NCSP manager** means—
 
-- (a) the person appointed under section [112C(3)](#DLM307791) as the NCSP manager; or
+- (a) the person appointed under [section 112C(3)](#DLM307791) as the NCSP manager; or
 - (b) if no person has been appointed as the NCSP manager, the Director-General
 
-**NCSP register** means the National Cervical Screening Programme register maintained by the persons appointed under section [112C](#DLM307791)
+**NCSP register** means the National Cervical Screening Programme register maintained by the persons appointed under [section 112C](#DLM307791)
 
-**relevant woman**, for the purposes of sections [112X](#DLM307936), [112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950), has the meaning set out in section [112X(1)](#DLM307936)
+**relevant woman**, for the purposes of [sections 112X](#DLM307936), [112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950), has the meaning set out in [section 112X(1)](#DLM307936)
 
-**review committee** means an NCSP review committee established under section [112O](#DLM307917)
+**review committee** means an NCSP review committee established under [section 112O](#DLM307917)
 
-**screening programme evaluator** means a person designated as a screening programme evaluator under section [112U(1)](#DLM307930)
+**screening programme evaluator** means a person designated as a screening programme evaluator under [section 112U(1)](#DLM307930)
 
 **screening test** means a routine test, such as a cervical smear test, designed to identify women who may have cervical cancer or a precursor to cervical cancer
 
@@ -5749,29 +5558,35 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112B: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Operation of NCSP
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
+
 <a id="DLM307791"></a>
 
 #### 112C Appointment of persons to operate NCSP
 
-(1) All persons appointed to operate the NCSP, and to perform functions in relation to the operation of that programme, must be appointed under section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), unless it is not reasonably practicable to do so.
+(1) All persons appointed to operate the NCSP, and to perform functions in relation to the operation of that programme, must be appointed under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, unless it is not reasonably practicable to do so.
 
-(2) If the Director-General wishes to appoint a particular person to perform particular functions in relation to the operation of the NCSP, and it is not reasonably practicable to appoint that person under section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the Director-General may appoint that person to perform those functions under this subsection.
+(2) If the Director-General wishes to appoint a particular person to perform particular functions in relation to the operation of the NCSP, and it is not reasonably practicable to appoint that person under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director-General may appoint that person to perform those functions under this subsection.
 
-(3) The Director-General may appoint, either under section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or under subsection [(2)](#DLM307791), 1 person to be the manager of the NCSP.
+(3) The Director-General may appoint, either under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or under subsection (2), 1 person to be the manager of the NCSP.
 
-(4) The NCSP manager may direct a person appointed under section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or under subsection [(2)](#DLM307791) in relation to the performance of that person's functions, and that person must comply with the NCSP manager's direction.
+(4) The NCSP manager may direct a person appointed under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or under subsection (2) in relation to the performance of that person's functions, and that person must comply with the NCSP manager's direction.
 
 (5) The Director-General may direct the NCSP manager in relation to the performance of the NCSP manager's functions, and the NCSP manager must comply with the Director-General's direction.
 
 <details><summary>Amendment history</summary>
 
-- Section 112C was inserted, as from 1 July 2004, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112C: inserted, on 1 July 2004, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5792,7 +5607,7 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112D: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5807,15 +5622,15 @@ The objectives of the NCSP are to—
 
 (2) The NCSP manager may, at his or her discretion, enrol in the NCSP a woman who undergoes a surgical procedure during which a histological specimen is taken that includes a cervical component if the results of an analysis of that specimen are reported to the NCSP.
 
-(3) Subsections [(1)](#DLM307795) and [(2)](#DLM307795) do not apply if the woman to whom the results relate—
+(3) Subsections (1) and (2) do not apply if the woman to whom the results relate—
 
 - (a) is already enrolled in the NCSP; or
 - (b) has cancelled her enrolment in the NCSP; or
-- (c) has notified the NCSP manager, under section [112G(2)](#DLM307799), that she does not wish to be enrolled in the NCSP.
+- (c) has notified the NCSP manager, under [section 112G(2)](#DLM307799), that she does not wish to be enrolled in the NCSP.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112E: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5832,13 +5647,13 @@ The objectives of the NCSP are to—
   - (iii) who has access to information on the NCSP register, and the uses to which that information may be put; and
   - (iv) the objectives of the NCSP, including that of continuous quality improvement through evaluation; and
   - (v) the possible use by screening programme evaluators of evaluation material relevant to the woman for the purpose of evaluations of the NCSP; and
-- (c) advise the woman that she may cancel her enrolment by advising the NCSP manager under section [112G(1)](#DLM307799).
+- (c) advise the woman that she may cancel her enrolment by advising the NCSP manager under [section 112G(1)](#DLM307799).
 
 (2) The NCSP manager must record on the NCSP register every result that is reported to the NCSP manager from a screening test, or from a diagnostic test, if that result relates to a woman who is enrolled in the NCSP.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112F: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5850,14 +5665,14 @@ The objectives of the NCSP are to—
 
 (2) A woman who is not enrolled in the NCSP, and who does not wish to be enrolled, may, at any time, notify the NCSP that she does not wish to be enrolled.
 
-(3) A notification under subsection [(2)](#DLM307799) must—
+(3) A notification under subsection (2) must—
 
 - (a) be in the manner and form specified by the NCSP manager; and
 - (b) include information that will enable the NCSP manager, in the future, to identify the woman as a woman who must not be enrolled in the NCSP (which information may be kept on the NCSP register and used by the NCSP manager for that purpose).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112G: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5865,7 +5680,7 @@ The objectives of the NCSP are to—
 
 #### 112H Duties of NCSP manager when women cancel enrolment in NCSP
 
-(1) If a woman cancels her enrolment in the NCSP under section [112G(1)](#DLM307799), or notifies the NCSP manager that she does not wish to be enrolled under section [112G(2)](#DLM307799), the NCSP manager must—
+(1) If a woman cancels her enrolment in the NCSP under [section 112G(1)](#DLM307799), or notifies the NCSP manager that she does not wish to be enrolled under section 112G(2), the NCSP manager must—
 
 - (a) send a notice to the woman confirming that her enrolment in the NCSP has been cancelled or, as the case requires, that she will not be enrolled; and
 - (b) delete any information that relates to that woman from the current NCSP register; and
@@ -5876,18 +5691,18 @@ The objectives of the NCSP are to—
   - (i) ensure that no information that is provided to the NCSP and that relates to that woman is included on the NCSP register; and
   - (ii) return or destroy any information that is provided to the NCSP and that relates to that woman.
 
-(2) Subsection [(1)](#DLM307901) does not apply to information that the NCSP manager determines it is necessary to keep for the purpose of identifying the woman as a woman whose results must not be entered on the NCSP register, such as, for example, her name, address, date of birth, and national health index number, but the information that is retained must be no more than is required for that purpose.
+(2) Subsection (1) does not apply to information that the NCSP manager determines it is necessary to keep for the purpose of identifying the woman as a woman whose results must not be entered on the NCSP register, such as, for example, her name, address, date of birth, and national health index number, but the information that is retained must be no more than is required for that purpose.
 
-(3) Despite subsection [(1)(c)](#DLM307901), the NCSP manager may retain information that relates to a woman who cancels her enrolment in the NCSP if that information—
+(3) Despite subsection (1)(c), the NCSP manager may retain information that relates to a woman who cancels her enrolment in the NCSP if that information—
 
 - (a) is in hard copy format; and
 - (b) was received before the date of commencement of this section.
 
-(4) To avoid any doubt, subsection [(1)](#DLM307901) overrides the [Health (Retention of Health Information) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225615) (SR 1996/343).
+(4) To avoid any doubt, subsection (1) overrides the [Health (Retention of Health Information) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225615) (SR 1996/343).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112H: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5897,11 +5712,11 @@ The objectives of the NCSP are to—
 
 (1) A woman who has cancelled her enrolment in the NCSP may re-enrol, at any time, by advising the NCSP manager in the manner and form specified by the NCSP manager.
 
-(2) A woman who has notified the NCSP manager, under section [112G(2)](#DLM307799), that she does not wish to be enrolled in the NCSP may cancel that notification and enrol in the NCSP, at any time, by advising the NCSP manager in the manner and form specified by the NCSP manager.
+(2) A woman who has notified the NCSP manager, under [section 112G(2)](#DLM307799), that she does not wish to be enrolled in the NCSP may cancel that notification and enrol in the NCSP, at any time, by advising the NCSP manager in the manner and form specified by the NCSP manager.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112I: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5912,19 +5727,19 @@ The objectives of the NCSP are to—
 (1) No person may disclose information from the NCSP register, or information that is held by the NCSP as a result of an evaluation, if that information identifies a woman unless that information is disclosed—
 
 - (a) with the consent of the woman or her personal representative; or
-- (b) to a screening programme evaluator under section [112X(2)(a)](#DLM307936); or
-- (c) to a review committee, in accordance with a request from that committee under section [112Q(1)](#DLM307921); or
+- (b) to a screening programme evaluator under [section 112X(2)(a)](#DLM307936); or
+- (c) to a review committee, in accordance with a request from that committee under [section 112Q(1)](#DLM307921); or
 - (d) to a health practitioner who has been engaged by, or on behalf of, the woman, and the information is disclosed for the purpose of assisting that health practitioner to provide health services to that woman; or
 - (e) for the purpose of enabling results from a screening test or a diagnostic test to be followed up; or
 - (f) for the purpose of enabling notices related to the NCSP to be sent to women who are enrolled in the NCSP, including reminder notices to women who are due for another screening test; or
-- (g) for the purpose of giving access to the NCSP register, in accordance with regulations made under section [112ZF(1)(a)](#DLM307955), to persons researching cancer; or
-- (h) subject to any regulations made under section [112ZF(1)(b)](#DLM307955), for the purpose of enabling the compilation and publication of statistics that do not enable the identification of the women to whom those statistics relate.
+- (g) for the purpose of giving access to the NCSP register, in accordance with regulations made under [section 112ZF(1)(a)](#DLM307955), to persons researching cancer; or
+- (h) subject to any regulations made under [section 112ZF(1)(b)](#DLM307955), for the purpose of enabling the compilation and publication of statistics that do not enable the identification of the women to whom those statistics relate.
 
-(2) Despite subsection [(1)](#DLM307905), a screening programme evaluator may disclose information in accordance with section [112Y(2)(a) to (d)](#DLM307939).
+(2) Despite subsection (1), a screening programme evaluator may disclose information in accordance with [section 112Y(2)(a) to (d)](#DLM307939).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112J: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5932,7 +5747,7 @@ The objectives of the NCSP are to—
 
 #### 112K Delegation of functions and powers
 
-(1) The Director-General may, in writing, delegate to the NCSP manager any of his or her functions or powers under sections [112M(2)(b)](#DLM307912) and [(c)](#DLM307912), [112N(2)(b)](#DLM307914) and [(c)](#DLM307914), [112ZB(2)](#DLM307946), [112ZC(2)](#DLM307948), and [112ZD(2)](#DLM307950), on any conditions that the Director-General thinks fit.
+(1) The Director-General may, in writing, delegate to the NCSP manager any of his or her functions or powers under [sections 112M(2)(b) and (c)](#DLM307912), [112N(2)(b) and (c)](#DLM307914), [112ZB(2)](#DLM307946), [112ZC(2)](#DLM307948), and [112ZD(2)](#DLM307950), on any conditions that the Director-General thinks fit.
 
 (2) The NCSP manager may, in writing, delegate to any person any of his or her functions or powers under this Part, on any conditions that the NCSP manager thinks fit, except—
 
@@ -5941,7 +5756,7 @@ The objectives of the NCSP are to—
 
 (3) Subject to any general or special directions given or conditions attached by the NCSP manager or the Director-General, the person to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him or her directly under this Part and not by delegation.
 
-(4) Any delegation under subsection [(2)](#DLM307907) may be made to a specified person or to the holder or holders for the time being of a specified office or specified class of offices.
+(4) Any delegation under subsection (2) may be made to a specified person or to the holder or holders for the time being of a specified office or specified class of offices.
 
 (5) Every person who purports to act under a delegation under this section is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
@@ -5952,15 +5767,21 @@ The objectives of the NCSP are to—
 
 (7) A delegation under this section does not affect or prevent the performance or exercise of any function or power by the delegator, and does not affect the responsibility of the delegator for the actions of any person acting under that delegation.
 
-(8) Subsection [(1)](#DLM307907) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(8) Subsection (1) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112K: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Duties to provide information to women and to NCSP
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
 
 <a id="DLM307910"></a>
 
@@ -5969,15 +5790,15 @@ The objectives of the NCSP are to—
 (1) Every person who takes a specimen from a woman for the purpose of a screening test, and who believes that it is that woman's first screening test in New Zealand, must—
 
 - (a) explain the procedure and provide information about the importance of having regular screening tests, the objectives of the NCSP, the risks and benefits of participation in the NCSP, who has access to information on the NCSP register, and the uses to which that information may be put; and
-- (b) advise the woman that she will be enrolled in the NCSP, but that she may prevent or cancel that enrolment by advising the NCSP manager under section [112G](#DLM307799).
+- (b) advise the woman that she will be enrolled in the NCSP, but that she may prevent or cancel that enrolment by advising the NCSP manager under [section 112G](#DLM307799).
 
 (2) Every person who takes a specimen from a woman for the purpose of a screening test, and who believes that it is not that woman's first screening test in New Zealand, must provide that woman with information about the procedure and about the NCSP to the extent that is reasonable in the circumstances.
 
-(3) Subsections [(1)](#DLM307910) and [(2)](#DLM307910) do not limit any other obligation to provide information that arises under any other enactment or rule of law.
+(3) Subsections (1) and (2) do not limit any other obligation to provide information that arises under any other enactment or rule of law.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112L: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -5989,10 +5810,10 @@ The objectives of the NCSP are to—
 
 - (a) explain the procedure to the woman; and
 - (b) provide information, to the extent that is reasonable in the circumstances, about the objectives of the NCSP and the NCSP register, the importance of having regular screening tests, who has access to information on the NCSP register, and the uses to which that information may be put; and
-- (c) if he or she believes that the woman is not enrolled in the NCSP, advise her that she will be enrolled but that she may prevent or cancel that enrolment by notifying the NCSP manager under section [112G](#DLM307799); and
+- (c) if he or she believes that the woman is not enrolled in the NCSP, advise her that she will be enrolled but that she may prevent or cancel that enrolment by notifying the NCSP manager under [section 112G](#DLM307799); and
 - (d) cause a report in relation to that colposcopic procedure to be forwarded to the NCSP manager.
 
-(2) A report under subsection [(1)(d)](#DLM307912) must—
+(2) A report under subsection (1)(d) must—
 
 - (a) be provided free of charge; and
 - (b) contain the information specified by the Director-General; and
@@ -6000,7 +5821,7 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112M: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6016,7 +5837,7 @@ The objectives of the NCSP are to—
   - (i) was obtained during a surgical procedure; and
   - (ii) includes a cervical component.
 
-(2) A report under subsection [(1)](#DLM307914) must—
+(2) A report under subsection (1) must—
 
 - (a) be provided free of charge; and
 - (b) contain the information specified by the Director-General; and
@@ -6024,11 +5845,17 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112N: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Review of NCSP and duty of Director-General to report
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
 
 <a id="DLM307917"></a>
 
@@ -6037,7 +5864,7 @@ The objectives of the NCSP are to—
 (1) The Minister may from time to time, and must at least once every 3 years, establish a review committee of up to 3 persons to review—
 
 - (a) the operation of the NCSP; and
-- (b) evaluation activities of the kind described in section [112T](#DLM307928) that have been carried out or are proposed to be carried out.
+- (b) evaluation activities of the kind described in [section 112T](#DLM307928) that have been carried out or are proposed to be carried out.
 
 (2) The focus of a review committee must be the continuous quality improvement of components of the NCSP, with a view to reducing the incidence and mortality rates of cervical cancer.
 
@@ -6045,7 +5872,7 @@ The objectives of the NCSP are to—
 
 - (a) a member of Parliament; or
 - (b) an officer or employee of the Ministry of Health; or
-- (c) a person who is, or has been, designated under section [112U](#DLM307930) as a screening programme evaluator; or
+- (c) a person who is, or has been, designated under [section 112U](#DLM307930) as a screening programme evaluator; or
 - (d) a person who would have a material conflict of interest if appointed.
 
 (4) In order to facilitate the review being carried out in a timely and efficient manner, the Minister must appoint persons who collectively have an appropriate balance of skills and knowledge, including knowledge of cervical screening.
@@ -6057,7 +5884,7 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112O: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6070,7 +5897,7 @@ The objectives of the NCSP are to—
 (2) In preparing its review plan, the review committee must—
 
 - (a) ensure that the plan—
-  - (i) applies the focus referred to in section [112O(2)](#DLM307917); and
+  - (i) applies the focus referred to in [section 112O(2)](#DLM307917); and
   - (ii) takes into account the need for timeliness in the completion of the review; and
 - (b) consult with interested parties about any significant issues that may warrant review, in relation to the operation of the NCSP or evaluation activities that have been, or are proposed to be, carried out; and
 - (c) following that consultation, determine—
@@ -6089,7 +5916,7 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112P: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6099,13 +5926,13 @@ The objectives of the NCSP are to—
 
 (1) For the purposes of carrying out its review, a review committee may request any information held by the NCSP that is directly relevant to the subject matter of its review.
 
-(2) The NCSP manager must provide to a review committee any information held by the NCSP that is requested by that review committee under subsection [(1)](#DLM307921).
+(2) The NCSP manager must provide to a review committee any information held by the NCSP that is requested by that review committee under subsection (1).
 
-(3) To avoid doubt, the confidentiality obligations set out in section [112J](#DLM307905) apply to members of a review committee.
+(3) To avoid doubt, the confidentiality obligations set out in [section 112J](#DLM307905) apply to members of a review committee.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112Q: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6125,7 +5952,7 @@ The objectives of the NCSP are to—
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112R: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6137,27 +5964,33 @@ The Director-General must, from time to time, provide information to the public 
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112S: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Screening programme evaluators
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
+
 <a id="DLM307928"></a>
 
 #### 112T Meaning of evaluate
 
-(1) For the purposes of this Part, evaluate means to monitor and assess the service delivery and outcomes of the NCSP so as to promote the fulfilment of its objectives by determining whether there are any systemic issues to address within the programme or quality improvements that may be made to it.
+(1) For the purposes of this Part, **evaluate** means to monitor and assess the service delivery and outcomes of the NCSP so as to promote the fulfilment of its objectives by determining whether there are any systemic issues to address within the programme or quality improvements that may be made to it.
 
 (2) An evaluation may, from time to time, include a review of, and an investigation into, the cases of—
 
 - (a) any woman who is enrolled in the NCSP (whether or not she has developed any cervical cancer); and
 - (b) any woman who has developed any cervical cancer (whether or not she is enrolled in the NCSP); and
-- (c) any deceased persons to whom paragraph [(a)](#DLM307928) or paragraph [(b)](#DLM307928) applied at the time of death.
+- (c) any deceased persons to whom paragraph (a) or paragraph (b) applied at the time of death.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112T: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6173,7 +6006,7 @@ The Director-General must, from time to time, provide information to the public 
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112U: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6181,14 +6014,14 @@ The Director-General must, from time to time, provide information to the public 
 
 #### 112V Criteria for designating employees of Ministry
 
-Despite section [112U](#DLM307930), the Director-General must not designate a person who is an employee of the Ministry as a screening programme evaluator unless the Director-General is satisfied that—
+Despite [section 112U](#DLM307930), the Director-General must not designate a person who is an employee of the Ministry as a screening programme evaluator unless the Director-General is satisfied that—
 
 - (a) the person has the technical competence to undertake the functions of a screening programme evaluator; and
 - (b) the Ministry and the person will appropriately manage any conflicts of interest that arise.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112V: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6196,7 +6029,7 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112W Criteria for designating persons who are not Ministry employees
 
-Despite section [112U](#DLM307930), the Director-General must not designate a person who is not an employee of the Ministry as a screening programme evaluator unless the Director-General is satisfied that the person—
+Despite [section 112U](#DLM307930), the Director-General must not designate a person who is not an employee of the Ministry as a screening programme evaluator unless the Director-General is satisfied that the person—
 
 - (a) has, or employs persons who have, the technical competence to undertake the functions of a screening programme evaluator; and
 - (b) has in place effective arrangements to avoid or manage any conflicts of interest that may arise; and
@@ -6205,7 +6038,7 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112W: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6213,13 +6046,13 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112X Power of screening programme evaluators to access specimens and health information
 
-(1) For the purposes of this section, section [112ZB](#DLM307946), section [112ZC](#DLM307948), and section [112ZD](#DLM307950), a **relevant woman** is—
+(1) For the purposes of this section, [section 112ZB](#DLM307946), [section 112ZC](#DLM307948), and [section 112ZD](#DLM307950), a **relevant woman** is—
 
 - (a) a woman who is enrolled in the NCSP; or
 - (b) a woman who is not enrolled in the NCSP but who has developed any cervical cancer; or
-- (c) a deceased woman to whom paragraph [(a)](#DLM307936) or paragraph [(b)](#DLM307936) applied at the time of her death.
+- (c) a deceased woman to whom paragraph (a) or paragraph (b) applied at the time of her death.
 
-(2) Except to the extent that regulations have been made under section [112ZF(1)(c)](#DLM307955) or [(d)](#DLM307955) limiting access to certain information, or that the Director-General has limited a screening programme evaluator's access to certain information under section [112U(3)](#DLM307930), a screening programme evaluator has full access to—
+(2) Except to the extent that regulations have been made under [section 112ZF(1)(c) or (d)](#DLM307955) limiting access to certain information, or that the Director-General has limited a screening programme evaluator's access to certain information under [section 112U(3)](#DLM307930), a screening programme evaluator has full access to—
 
 - (a) all information held by the persons operating the NCSP; and
 - (b) all information on the cancer registry that relates to a relevant woman; and
@@ -6233,17 +6066,17 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 - (a) take copies of all information and records to which he or she has access; and
 - (b) take any specimen to which he or she has access, or take a part of that specimen.
 
-(4) A screening programme evaluator may only access or copy information and specimens under subsection [(2)](#DLM307936) or [(3)](#DLM307936) for the purpose of performing, and to the extent necessary to perform, that person's functions as a screening programme evaluator.
+(4) A screening programme evaluator may only access or copy information and specimens under subsection (2) or (3) for the purpose of performing, and to the extent necessary to perform, that person's functions as a screening programme evaluator.
 
-(5) Subsection [(4)](#DLM307936) is subject to section [112ZE](#DLM307953).
+(5) Subsection (4) is subject to [section 112ZE](#DLM307953).
 
-(6) When a screening programme evaluator accesses health information under subsection [(2)(c)(i)](#DLM307936) that is held by, or otherwise in the power or control of, a health practitioner, that health practitioner may oversee that access.
+(6) When a screening programme evaluator accesses health information under subsection (2)(c)(i) that is held by, or otherwise in the power or control of, a health practitioner, that health practitioner may oversee that access.
 
-(7) To avoid doubt, subsection [(2)](#DLM307936) does not affect the [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM198872) (SR 1995/29).
+(7) To avoid doubt, subsection (2) does not affect the [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM198872) (SR 1995/29).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112X: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6253,32 +6086,32 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 (1) No screening programme evaluator may use or disclose any evaluation material for a purpose other than performing that person's functions as a screening programme evaluator.
 
-(2) Despite subsection [(1)](#DLM307939), a screening programme evaluator may—
+(2) Despite subsection (1), a screening programme evaluator may—
 
 - (a) disclose evaluation material to a person who is assisting the screening programme evaluator to perform the screening programme evaluator's functions, and who requires the material for that purpose; and
 - (b) use and disclose evaluation material for the purpose of referring a concern about the competence of a health practitioner to the authority responsible for the registration of practitioners of the profession that the person concerned practises, if the screening programme evaluator has first obtained the consent of the Director-General to use and disclose the material for that purpose; and
 - (c) disclose evaluation material to the Accident Compensation Corporation or the Health and Disability Commissioner for the purpose of assisting an investigation into concerns about the competence of a health practitioner; and
 - (d) use and disclose evaluation material for the purpose of advising the NCSP manager that, in the screening programme evaluator's opinion, a particular person who is enrolled in the NCSP may benefit from follow-up action; and
-- (e) use evaluation material to prepare academic papers or articles for publication in accordance with section [112ZA](#DLM307943).
+- (e) use evaluation material to prepare academic papers or articles for publication in accordance with [section 112ZA](#DLM307943).
 
 (3) Every screening programme evaluator must—
 
-- (a) take appropriate measures to safeguard all evaluation material from use or disclosure for a purpose other than a purpose that is specified in subsection [(1)](#DLM307939) or subsection [(2)](#DLM307939); and
+- (a) take appropriate measures to safeguard all evaluation material from use or disclosure for a purpose other than a purpose that is specified in subsection (1) or subsection (2); and
 - (b) report to the Director-General any cases where evaluation material has been used or disclosed for an unauthorised purpose; and
 - (c) return all evaluation material that was provided in hard copy or electronic form to the supplier of that material as soon as it is no longer required for the purpose for which it was obtained, and destroy all copies of that material; and
 - (d) take appropriate measures to keep all specimens in a secure environment that will preserve their physical integrity, and return them to the person who supplied them as soon as they are no longer required for the purpose for which they were obtained; and
-- (e) advise each person to whom the screening programme evaluator discloses evaluation material under subsection [(2)(a)](#DLM307939) of the duties of the screening programme evaluator in relation to that information, and of the duties of that person under section [112Z](#DLM307941).
+- (e) advise each person to whom the screening programme evaluator discloses evaluation material under subsection (2)(a) of the duties of the screening programme evaluator in relation to that information, and of the duties of that person under [section 112Z](#DLM307941).
 
 (4) Every screening programme evaluator who is not an employee of the Ministry must—
 
 - (a) provide to the Director-General, as soon as practicable after completing an evaluation of a screening programme, a written report containing the results of that evaluation; and
-- (b) provide to the Director-General, as soon as practicable after being requested by the Director-General to do so, a statutory declaration as to whether or not the requirements of subsection [(3)(a) to (c)](#DLM307939) have been complied with, and, if not, to what extent they have not been complied with.
+- (b) provide to the Director-General, as soon as practicable after being requested by the Director-General to do so, a statutory declaration as to whether or not the requirements of subsection (3)(a) to (c) have been complied with, and, if not, to what extent they have not been complied with.
 
-(5) Subsections [(1)](#DLM307939) and [(3)(a)](#DLM307939) and [(c)](#DLM307939) are subject to section [112ZE](#DLM307953).
+(5) Subsections (1) and (3)(a) and (c) are subject to [section 112ZE](#DLM307953).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112Y: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6286,18 +6119,18 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112Z Duties of persons to whom evaluation material is supplied by screening programme evaluator
 
-(1) Every person to whom evaluation material is supplied by a screening programme evaluator, under section [112Y(2)(a)](#DLM307939), must—
+(1) Every person to whom evaluation material is supplied by a screening programme evaluator, under [section 112Y(2)(a)](#DLM307939), must—
 
 - (a) use that material only for the purpose for which it was supplied; and
 - (b) take appropriate measures to safeguard that material from disclosure to any other person; and
 - (c) return all evaluation material that was provided in hard copy or electronic form to the screening programme evaluator as soon as it is no longer required for the purpose for which it was supplied, and destroy all copies of it; and
 - (d) take appropriate measures to keep all specimens in a secure environment that will preserve their physical integrity, and return them to the screening programme evaluator as soon as they are no longer required for the purpose for which they were supplied.
 
-(2) Subsection [(1)](#DLM307941) is subject to section [112ZE](#DLM307953).
+(2) Subsection (1) is subject to [section 112ZE](#DLM307953).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112Z: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6305,21 +6138,27 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112ZA Screening programme evaluator may publish non-identifiable information obtained during evaluation
 
-(1) Despite section [112Y(1)](#DLM307939), a screening programme evaluator may publish academic papers or articles that are wholly or partly based on evaluation material obtained by the screening programme evaluator during an evaluation if—
+(1) Despite [section 112Y(1)](#DLM307939), a screening programme evaluator may publish academic papers or articles that are wholly or partly based on evaluation material obtained by the screening programme evaluator during an evaluation if—
 
 - (a) the paper or article does not contain information that could identify any individual person, without that person's consent; and
 - (b) the NCSP manager consents to the publication of the paper or article and to the timing of that publication; and
-- (c) the publication of the paper or article is in accordance with any regulations made under section [112ZF(1)(f)](#DLM307955).
+- (c) the publication of the paper or article is in accordance with any regulations made under [section 112ZF(1)(f)](#DLM307955).
 
-(2) The NCSP manager may not withhold consent under subsection [(1)(b)](#DLM307943) unless he or she believes, on reasonable grounds, that the publication of the paper or article, or the proposed timing of that publication, poses a serious risk to the effective operation of the NCSP.
+(2) The NCSP manager may not withhold consent under subsection (1)(b) unless he or she believes, on reasonable grounds, that the publication of the paper or article, or the proposed timing of that publication, poses a serious risk to the effective operation of the NCSP.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZA: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Duties to provide information to screening programme evaluators
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
 
 <a id="DLM307946"></a>
 
@@ -6327,11 +6166,11 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 (1) Every health practitioner must make available, free of charge, to a screening programme evaluator, for the purpose of enabling that screening programme evaluator to perform the screening programme evaluator's functions, any health information and specimens that relate to a relevant woman.
 
-(2) The Director-General may specify, by notice in writing to the health practitioner, the manner and form in which health information or specimens that are required to be made available under subsection [(1)](#DLM307946) must be made available, and that information or those specimens must be made available in that manner and form.
+(2) The Director-General may specify, by notice in writing to the health practitioner, the manner and form in which health information or specimens that are required to be made available under subsection (1) must be made available, and that information or those specimens must be made available in that manner and form.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZB: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6341,11 +6180,11 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 (1) The person in charge of a laboratory or other premises where specimens are held must make available, free of charge, to a screening programme evaluator, for the purpose of enabling that screening programme evaluator to perform the screening programme evaluator's functions, any health information and specimens that relate to a relevant woman.
 
-(2) The Director-General may specify, by notice in writing to the person in charge of the laboratory or other premises, the manner and form in which health information or a specimen that is required to be provided under subsection [(1)](#DLM307948) must be provided, and that information or that specimen must be provided in that manner and form.
+(2) The Director-General may specify, by notice in writing to the person in charge of the laboratory or other premises, the manner and form in which health information or a specimen that is required to be provided under subsection (1) must be provided, and that information or that specimen must be provided in that manner and form.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZC: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6355,15 +6194,21 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 (1) The person in charge of a hospital must make available, free of charge, to a screening programme evaluator, for the purpose of enabling that screening programme evaluator to perform the screening programme evaluator's functions, any health information and specimens that relate to a relevant woman.
 
-(2) The Director-General may specify, by notice in writing to the person in charge of the hospital, the manner and form in which health information or a specimen that is required to be provided under subsection [(1)](#DLM307950) must be provided, and that information or that specimen must be provided in that manner and form.
+(2) The Director-General may specify, by notice in writing to the person in charge of the hospital, the manner and form in which health information or a specimen that is required to be provided under subsection (1) must be provided, and that information or that specimen must be provided in that manner and form.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZD: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 ### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
 
 <a id="DLM307953"></a>
 
@@ -6375,14 +6220,14 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 - (b) information and evaluation material obtained by that employee for the purposes of performing an evaluation (including information obtained in his or her capacity as a screening programme evaluator or as a person assisting a screening programme evaluator); and
 - (c) information and evaluation material provided to the NCSP by a screening programme evaluator during or following an evaluation.
 
-(2) For the purposes of subsection [(1)](#DLM307953), a person is an employee of the NCSP if the person—
+(2) For the purposes of subsection (1), a person is an employee of the NCSP if the person—
 
 - (a) is appointed to operate that programme, or to perform particular functions in relation to the operation of that programme, by the Director-General or the Ministry; or
 - (b) is employed to work in that programme by the Ministry or by the persons appointed to operate the programme.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZE: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6393,32 +6238,32 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 (1) Regulations may be made under this Part for any 1 or more of the following purposes:
 
 - (a) regulating access to information held by the NCSP by persons researching cancer:
-- (b) prohibiting the disclosure, under section [112J(1)(h)](#DLM307905), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
+- (b) prohibiting the disclosure, under [section 112J(1)(h)](#DLM307905), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
 - (c) imposing restrictions, in addition to those imposed by this Part, on the use, disclosure, and publication of information held by the NCSP:
 - (d) prohibiting the use, disclosure, and publication of information from the NCSP register, or derived from the operation of the NCSP, if the information relates to any class or classes of person specified in the regulations, including prohibiting the use, disclosure, and publication of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
-- (e) providing for the establishment, appointment, procedures, and powers of any person or group of persons or body or organisation established to perform specific functions or to make specific decisions that relate to the NCSP or to the matters referred to in paragraphs [(b)](#DLM307955) and [(d)](#DLM307955):
-- (f) imposing restrictions on the publication by screening programme evaluators, under section [112ZA](#DLM307943), of academic papers or articles that are wholly or partly based on evaluation material obtained for the purposes of an evaluation:
+- (e) providing for the establishment, appointment, procedures, and powers of any person or group of persons or body or organisation established to perform specific functions or to make specific decisions that relate to the NCSP or to the matters referred to in paragraphs (b) and (d):
+- (f) imposing restrictions on the publication by screening programme evaluators, under [section 112ZA](#DLM307943), of academic papers or articles that are wholly or partly based on evaluation material obtained for the purposes of an evaluation:
 - (g) prescribing standards that must be met by providers of screening, diagnostic, and treatment services relevant to the NCSP, and the means of implementing those standards:
 - (h) prescribing offences for a breach of—
-  - (i) a regulation made under any of paragraphs [(a) to (f)](#DLM307955):
-  - (ii) a standard prescribed under paragraph [(g)](#DLM307955), or any part of that standard:
-- (i) setting out defences to offences prescribed under paragraph [(h)](#DLM307955):
-- (j) setting the maximum penalty for each offence prescribed under paragraph [(h)](#DLM307955), which must not exceed the maximum penalty specified in section [136](#DLM308720).
+  - (i) a regulation made under any of paragraphs (a) to (f):
+  - (ii) a standard prescribed under paragraph (g), or any part of that standard:
+- (i) setting out defences to offences prescribed under paragraph (h):
+- (j) setting the maximum penalty for each offence prescribed under paragraph (h), which must not exceed the maximum penalty specified in [section 136](#DLM308720).
 
-(2) Before making regulations under subsection [(1)](#DLM307955), the Governor-General must be satisfied that appropriate consultation has been carried out, including (without limitation),—
+(2) Before making regulations under subsection (1), the Governor-General must be satisfied that appropriate consultation has been carried out, including (without limitation),—
 
 - (a) adequate and appropriate notice of the intention to make the regulations; and
 - (b) a reasonable opportunity for interested persons to make submissions; and
 - (c) adequate and appropriate consideration of any submissions received.
 
-(3) Subsection [(2)](#DLM307955) does not apply to regulations made under subsection [(1)(g)](#DLM307955) that—
+(3) Subsection (2) does not apply to regulations made under subsection (1)(g) that—
 
 - (a) incorporate standards by reference; or
 - (b) state that an amendment to, or replacement of, standards incorporated by reference has legal effect as part of the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZF: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6426,7 +6271,7 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112ZG Incorporation of standards by reference in regulations
 
-(1) Regulations made under section [112ZF(1)(g)](#DLM307955) may incorporate by reference any standards prepared by or for the NCSP that apply to providers of screening, diagnostic, and treatment services (including, but not limited to, any New Zealand Standard).
+(1) Regulations made under [section 112ZF(1)(g)](#DLM307955) may incorporate by reference any standards prepared by or for the NCSP that apply to providers of screening, diagnostic, and treatment services (including, but not limited to, any New Zealand Standard).
 
 (2) Standards may be incorporated by reference in regulations—
 
@@ -6437,7 +6282,7 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZG: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6445,11 +6290,11 @@ Despite section [112U](#DLM307930), the Director-General must not designate a pe
 
 #### 112ZH Effect of amendments to, or replacement of, standards incorporated by reference in regulations
 
-An amendment to, or replacement of, standards incorporated by reference in regulations (**regulations A**) has legal effect as part of regulations A only if regulations made under section [112ZF(1)(g)](#DLM307955) after the making of regulations A state that the particular amendment or replacement has that effect.
+An amendment to, or replacement of, standards incorporated by reference in regulations (**regulations A**) has legal effect as part of regulations A only if regulations made under [section 112ZF(1)(g)](#DLM307955) after the making of regulations A state that the particular amendment or replacement has that effect.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZH: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6466,7 +6311,7 @@ An amendment to, or replacement of, standards incorporated by reference in regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZI: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6474,11 +6319,11 @@ An amendment to, or replacement of, standards incorporated by reference in regul
 
 #### 112ZJ Effect of expiry or revocation of standards incorporated by reference
 
-Standards incorporated by reference in regulations that expire or that are revoked or that cease to have effect cease to have legal effect as part of the regulations only if regulations made under section [112ZF(1)(g)](#DLM307955) state that the standards cease to have legal effect.
+Standards incorporated by reference in regulations that expire or that are revoked or that cease to have effect cease to have legal effect as part of the regulations only if regulations made under [section 112ZF(1)(g)](#DLM307955) state that the standards cease to have legal effect.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZJ: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6486,7 +6331,7 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 #### 112ZK Requirement to consult
 
-(1) This section applies to regulations made under section [112ZF(1)(g)](#DLM307955) that—
+(1) This section applies to regulations made under [section 112ZF(1)(g)](#DLM307955) that—
 
 - (a) incorporate standards by reference; or
 - (b) state that an amendment to, or replacement of, standards incorporated by reference in regulations has legal effect as part of the regulations.
@@ -6507,16 +6352,16 @@ Standards incorporated by reference in regulations that expire or that are revok
 (2A) Before regulations to which this section applies are made, the Director-General—
 
 - (a) may make copies of the proposed standards available in any other way that he or she considers appropriate in the circumstances (for example, on an Internet website); and
-- (b) must, if paragraph [(a)](#DLM307967) applies, give notice in the *Gazette* stating that the proposed standards are available in other ways and details of where or how they can be accessed or obtained.
+- (b) must, if paragraph (a) applies, give notice in the *Gazette* stating that the proposed standards are available in other ways and details of where or how they can be accessed or obtained.
 
 (3) A failure to comply with this section does not invalidate regulations that incorporate standards by reference.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (2)(d) was repealed, as from 14 April 2005, by section [3(1)(a)](../2005/34-health-amendment-act-2005.md#DLM341212) Health Amendment Act 2005 (2005 No 34).
-- Subsection (2)(e)(iii) was repealed, as from 14 April 2005, by section [3(1)(b)](../2005/34-health-amendment-act-2005.md#DLM341212) Health Amendment Act 2005 (2005 No 34).
-- Subsection (2A) was inserted, as from 14 April 2005, by section [3(2)](../2005/34-health-amendment-act-2005.md#DLM341212) Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZK(2)(d): repealed, on 14 April 2005, by [section 3(1)(a)](../2005/34-health-amendment-act-2005.md#DLM341212) of the Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK(2)(e)(iii): repealed, on 14 April 2005, by [section 3(1)(b)](../2005/34-health-amendment-act-2005.md#DLM341212) of the Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK(2A): inserted, on 14 April 2005, by [section 3(2)](../2005/34-health-amendment-act-2005.md#DLM341212) of the Health Amendment Act 2005 (2005 No 34).
 
 </details>
 
@@ -6526,74 +6371,80 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 (1) The Director-General—
 
-- (a) must make the standards referred to in subsection [(2)](#DLM307973) (**standards**) available for inspection during working hours free of charge at the head office of the Ministry of Health and at any other places that the Director-General determines are appropriate; and
+- (a) must make the standards referred to in subsection (2) (**standards**) available for inspection during working hours free of charge at the head office of the Ministry of Health and at any other places that the Director-General determines are appropriate; and
 - (b) must make copies of the standards available for purchase at a reasonable price; and
 - (c) may make copies of the standards available in any other way that the Director-General considers appropriate in the circumstances (for example, on an Internet website); and
 - (d) must give notice in the *Gazette* stating that—
   - (i) the standards are incorporated in the regulations and the date on which the regulations were made; and
   - (ii) the standards are available for inspection during working hours, free of charge, and the location of the place or places at which they can be inspected; and
   - (iii) copies of the standards can be purchased and the location of the place or places at which they can be purchased; and
-  - (iv) if copies of the standards are made available under paragraph [(c)](#DLM307973), the standards are available in other ways and details of where or how they can be accessed or obtained.
+  - (iv) if copies of the standards are made available under paragraph (c), the standards are available in other ways and details of where or how they can be accessed or obtained.
 
 (2) The standards are—
 
-- (a) standards incorporated by reference in regulations made under section [112ZF(1)(g)](#DLM307955):
-- (b) any amendment to, or replacement of, those standards that is incorporated in the regulations or the standards referred to in paragraph [(a)](#DLM307973) with the amendments or replacement standards incorporated.
+- (a) standards incorporated by reference in regulations made under [section 112ZF(1)(g)](#DLM307955):
+- (b) any amendment to, or replacement of, those standards that is incorporated in the regulations or the standards referred to in paragraph (a) with the amendments or replacement standards incorporated.
 
 (3) A failure to comply with this section does not invalidate regulations that incorporate standards by reference.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (1) was substituted, as from 14 April 2005, by section [4](../2005/34-health-amendment-act-2005.md#DLM341213) Health Amendment Act 2005 (2005 No 34).
+- Section 112ZL: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZL(1): replaced, on 14 April 2005, by [section 4](../2005/34-health-amendment-act-2005.md#DLM341213) of the Health Amendment Act 2005 (2005 No 34).
 
 </details>
 
 <a id="DLM307977"></a>
 
-#### 112ZM [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) not applicable to standards incorporated by reference
+#### 112ZM Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference
 
 The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to standards incorporated by reference in regulations or to an amendment to, or replacement of, those standards.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZM: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 <a id="DLM307979"></a>
 
-#### 112ZN Application of [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) to standards incorporated by reference
+#### 112ZN Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference
 
-(1) Nothing in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) requires standards that are incorporated by reference in regulations to be laid before the House of Representatives.
+(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires standards that are incorporated by reference in regulations to be laid before the House of Representatives.
 
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection [(1)](#DLM307979) of this section, applies to regulations that incorporate standards by reference.
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection (1) of this section, applies to regulations that incorporate standards by reference.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZN: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
 <a id="DLM307981"></a>
 
-#### 112ZO Application of [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) not affected
+#### 112ZO Application of Standards Act 1988 not affected
 
-Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections [22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md).
+[Sections 112ZG to 112ZN](#DLM307957) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 112ZO: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+</details>
 
 <a id="DLM307982"></a>
 
 #### 112ZP Offences
 
-(1) Every person commits an offence against this Act who, without reasonable excuse, fails to comply with the requirements of any of section [112J(1)](#DLM307905), section [112Y(1)](#DLM307939), [(3)(e)](#DLM307939), or [(4)(b)](#DLM307939), or section [112Z](#DLM307941).
+(1) Every person commits an offence against this Act who, without reasonable excuse, fails to comply with the requirements of any of [section 112J(1)](#DLM307905), [section 112Y(1)](#DLM307939), [(3)(e), or (4)(b)](#DLM307939), or [section 112Z](#DLM307941).
 
-(2) Every person commits an offence against this Act who, without reasonable excuse, fails to make available any information or specimens that the person is required to make available under any of sections [112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950).
+(2) Every person commits an offence against this Act who, without reasonable excuse, fails to make available any information or specimens that the person is required to make available under any of [sections 112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950).
 
-(3) Every person who commits an offence under subsection [(2)](#DLM307982) is liable on summary conviction to a fine not exceeding $10,000.
+(3) Every person who commits an offence under subsection (2) is liable on summary conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section [4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section [2(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238118) of that Act as to section [112C](#DLM307791) of this Act coming into force as from 1 July 2004. See sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZP: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6601,13 +6452,19 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 ## Part 5 Air pollution
 
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 1 April 1974, pursuant to section 56(2) of the Clean Air Act 1972 (1972 No 31).
+
+</details>
+
 <a id="DLM307985"></a>
 
-#### 113
+#### 113 Commencement of this Part
 
 <details><summary>Amendment history</summary>
 
-- Section 113 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Section 113: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -6615,11 +6472,11 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 <a id="DLM307987"></a>
 
-#### 114
+#### 114 Inspection of chemical works
 
 <details><summary>Amendment history</summary>
 
-- Section 114 was repealed, as from 1 April 1973, by section 56(4) Clean Air Act 1972 (1972 No 31).
+- Section 114: repealed, on 1 April 1973, by section 56(4) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -6627,11 +6484,11 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 <a id="DLM307989"></a>
 
-#### 115
+#### 115 Duties of occupier of chemical works
 
 <details><summary>Amendment history</summary>
 
-- Section 115 was repealed, as from 1 April 1973, by section 56(4) Clean Air Act 1972 (1972 No 31).
+- Section 115: repealed, on 1 April 1973, by section 56(4) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -6639,11 +6496,11 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 <a id="DLM307991"></a>
 
-#### 116
+#### 116 Duties of occupiers of fertiliser works and sulphuric acid works
 
 <details><summary>Amendment history</summary>
 
-- Section 116 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Section 116: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -6659,57 +6516,59 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 (1) The Governor-General may from time to time by Order in Council make such regulations as may in his opinion be necessary or expedient for giving full effect to the provisions of this Act, and for all or any of the following purposes:
 
-- (a) The improvement, promotion, and protection of public health:
-- (b) The inspection, cleansing, purifying, disinfection, fumigation, and isolation of ships, aircraft, houses, buildings, yards, conveyances, drains, sewers, and things:
-- (c) The destruction of insanitary things:
-- (d) The vaccination of persons for the prevention of quarantinable diseases and other diseases, and the adoption of any other measures for the prevention and mitigation of disease:
-- (e) The provision of medical aid, transport, accommodation, and curative treatment for the sick:
-- (f) The transportation and disposal of the dead:
-- (g) The isolation, disinfection, and treatment of persons suffering from any infectious disease:
-- (h) The isolation or medical observation and surveillance of persons suspected to be suffering from any infectious disease, of persons in charge of or in attendance on persons suffering from any infectious disease, and of other persons who may have been exposed to the infection of any infectious disease:
-- (i) The prevention of the spread of any infectious disease by persons who are **contacts** or **carriers** within the meaning of this Act, and the keeping of such persons under medical surveillance, and the restriction of the movements and the preventive treatment of such persons:
-- (j) With respect to any infectious disease, prescribing the period which shall be deemed to be the period of incubation of that disease for the purposes of this Act:
-- (k) The clinical, chemical, bacteriological, and other examinations and investigations necessary to determine whether any person is suffering from disease or is a carrier of any infectious disease, and whether any person who has been suffering from any infectious disease has ceased to be likely to convey infection:
-- (l) The closing of schools or the regulation or restriction of school attendance to prevent or restrict the spread of any infectious disease:
-- (m) Prescribing the duties of parents or guardians of children who are suffering from, or have recently suffered from or been exposed to the infection of, any infectious disease, and the duties of persons in charge of schools in respect of any such children:
-- (n) Prescribing the accommodation to be provided in connection with boarding schools, orphanages, or other like institutions for the reception of persons in attendance thereat or resident therein who may be suffering from any infectious disease or who may be **contacts** within the meaning of this Act:
-- (o) The regulation or restriction of the attendance of the public, or of any section of the public, at any place of public recreation or amusement or concourse, or the closing of any such places for admission to the public:
-- (p) The regulation, restriction, or prohibition of the convening, holding, or attending of any public gatherings:
-- (q) The regulation or restriction of traffic and the movements of persons within or from any area in which an infectious disease is prevalent:
-- (r) The notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
-- (s) The prohibition or regulation of the importation into New Zealand of any animal or thing likely to introduce or disseminate disease:
-- (t) The destruction of rats, mice, and other vermin, whether on land or on board any ship or any aircraft, the abolition or prevention of conditions favourable to vermin, and the prevention of the migration of rats and mice from ships and aircraft:
-- (u) Securing and maintaining the cleanliness and efficient sanitation of ships and aircraft, and preventing danger to health from overcrowding on any ship within any harbour in New Zealand, and preventing the pollution of the waters of any harbour with offensive matter from any ship:
-- (v) The prevention of the pollution, so as to be injurious to health, of any river, stream, watercourse, or lake, whether used as a source of water supply or not:
-- (w) The protection of food from the infection of any communicable disease on any premises used for the manufacture, preparation, packing, storage, or handling of any article of food for sale, and the prohibition or restriction of the handling, by persons suffering from any communicable disease, of any article of food intended for sale:
-- (x) The organisation of local committees to assist in giving effect to the provisions of this Act in the event of epidemics of disease, and defining the powers of such committees:
-- (y) Prescribing or providing for the fixing of reasonable fees to be paid in respect of registration or in respect of the inspection of premises expressly exempted from registration or in respect of any rights or privileges conferred by this Act or by any regulations under this Act, or in respect of any certificates or documents required thereunder, and the persons or authorities entitled to claim and receive any such fees:
-- (z) Prescribing offences in respect of the contravention of or non-compliance with any regulation made under this Act or any requirement or direction made or given pursuant to any such regulation.
+- (a) the improvement, promotion, and protection of public health:
+- (b) the inspection, cleansing, purifying, disinfection, fumigation, and isolation of ships, aircraft, houses, buildings, yards, conveyances, drains, sewers, and things:
+- (c) the destruction of insanitary things:
+- (d) the vaccination of persons for the prevention of quarantinable diseases and other diseases, and the adoption of any other measures for the prevention and mitigation of disease:
+- (e) the provision of medical aid, transport, accommodation, and curative treatment for the sick:
+- (f) the transportation and disposal of the dead:
+- (g) the isolation, disinfection, and treatment of persons suffering from any infectious disease:
+- (h) the isolation or medical observation and surveillance of persons suspected to be suffering from any infectious disease, of persons in charge of or in attendance on persons suffering from any infectious disease, and of other persons who may have been exposed to the infection of any infectious disease:
+- (i) the prevention of the spread of any infectious disease by persons who are contacts or carriers within the meaning of this Act, and the keeping of such persons under medical surveillance, and the restriction of the movements and the preventive treatment of such persons:
+- (j) with respect to any infectious disease, prescribing the period which shall be deemed to be the period of incubation of that disease for the purposes of this Act:
+- (k) the clinical, chemical, bacteriological, and other examinations and investigations necessary to determine whether any person is suffering from disease or is a carrier of any infectious disease, and whether any person who has been suffering from any infectious disease has ceased to be likely to convey infection:
+- (l) the closing of schools or the regulation or restriction of school attendance to prevent or restrict the spread of any infectious disease:
+- (m) prescribing the duties of parents or guardians of children who are suffering from, or have recently suffered from or been exposed to the infection of, any infectious disease, and the duties of persons in charge of schools in respect of any such children:
+- (n) prescribing the accommodation to be provided in connection with boarding schools, orphanages, or other like institutions for the reception of persons in attendance thereat or resident therein who may be suffering from any infectious disease or who may be contacts within the meaning of this Act:
+- (o) the regulation or restriction of the attendance of the public, or of any section of the public, at any place of public recreation or amusement or concourse, or the closing of any such places for admission to the public:
+- (p) the regulation, restriction, or prohibition of the convening, holding, or attending of any public gatherings:
+- (q) the regulation or restriction of traffic and the movements of persons within or from any area in which an infectious disease is prevalent:
+- (r) the notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
+- (s) the prohibition or regulation of the importation into New Zealand of any animal or thing likely to introduce or disseminate disease:
+- (t) the destruction of rats, mice, and other vermin, whether on land or on board any ship or any aircraft, the abolition or prevention of conditions favourable to vermin, and the prevention of the migration of rats and mice from ships and aircraft:
+- (u) securing and maintaining the cleanliness and efficient sanitation of ships and aircraft, and preventing danger to health from overcrowding on any ship within any harbour in New Zealand, and preventing the pollution of the waters of any harbour with offensive matter from any ship:
+- (v) the prevention of the pollution, so as to be injurious to health, of any river, stream, watercourse, or lake, whether used as a source of water supply or not:
+- (w) the protection of food from the infection of any communicable disease on any premises used for the manufacture, preparation, packing, storage or handling of any article of food for sale, and the prohibition or restriction of the handling, by persons suffering from any communicable disease, of any article of food intended for sale:
+- (x) the organisation of local committees to assist in giving effect to the provisions of this Act in the event of epidemics of disease, and defining the powers of such committees:
+- (y) prescribing or providing for the fixing of reasonable fees to be paid in respect of registration or in respect of the inspection of premises expressly exempted from registration or in respect of any rights or privileges conferred by this Act or by any regulations under this Act, or in respect of any certificates or documents required thereunder, and the persons or authorities entitled to claim and receive any such fees:
+- (z) prescribing offences in respect of the contravention of or non-compliance with any regulation made under this Act or any requirement or direction made or given pursuant to any such regulation.
 
-(1A) Without limiting anything in paragraph [(i)](#DLM307994) of subsection (1) of this section, regulations may be made under that paragraph for all or any of the following purposes:
+(1A) Without limiting anything in paragraph (i) of subsection (1), regulations may be made under that paragraph for all or any of the following purposes:
 
-- (a) Regulating the importation, sale, exchange, supply, use, and disposal of needles and syringes, whether new or used:
-- (b) Empowering or requiring the Director-General to approve kinds of needles and syringes, and the packaging and labelling of needles and syringes, for importation into, or sale, exchange, or supply in New Zealand, and prohibiting the importation, sale, exchange, or supply of needles and syringes of any other kind or packaged or labelled in any other manner:
-- (c) Empowering the Director-General to fix any fee or cost to be charged for the sale, exchange, or supply of any needle or syringe (whether or not including the cost of packaging).
+- (a) regulating the importation, sale, exchange, supply, use, and disposal of needles and syringes, whether new or used:
+- (b) empowering or requiring the Director-General to approve kinds of needles and syringes, and the packaging and labelling of needles and syringes, for importation into, or sale, exchange, or supply in New Zealand, and prohibiting the importation, sale, exchange, or supply of needles and syringes of any other kind or packaged or labelled in any other manner:
+- (c) empowering the Director-General to fix any fee or cost to be charged for the sale, exchange, or supply of any needle or syringe (whether or not including the cost of packaging).
 
 (2) The Governor-General may from time to time by Order in Council make regulations for any matter affecting public health in respect of which any local authority is empowered by this or any other Act to make bylaws.
 
-(3) Where any local authority fails to make bylaws for any such matter as aforesaid, or, having made such bylaws, fails to enforce them effectively, and the Governor-General makes regulations in respect of that matter pursuant to the authority conferred by subsection [(2)](#DLM307994) of this section, such portion of the cost of the administration of those regulations as the Director-General deems just and equitable shall be chargeable to the local authority, and may be recovered as a debt due to the Crown or may be deducted from any money payable to the local authority by the Crown.
+(3) Where any local authority fails to make bylaws for any such matter as aforesaid, or, having made such bylaws, fails to enforce them effectively, and the Governor-General makes regulations in respect of that matter pursuant to the authority conferred by subsection (2), such portion of the cost of the administration of those regulations as the Director-General deems just and equitable shall be chargeable to the local authority, and may be recovered as a debt due to the Crown or may be deducted from any money payable to the local authority by the Crown.
 
-(4) Nothing in any provision of this Part of this Act shall be construed to limit the generality of any other provision of this Part.
+(4) Nothing in any provision of this Part shall be construed to limit the generality of any other provision of this Part.
+
+1920 No 45 s 132(1)(a)–(t), (z), (ac)–(ae), (2), (3); 1940 No 17 s 15(1)(c), (2)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was substituted, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (1)(c) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words “buildings and”.
-- Subsection (1)(r) was amended, as from 3 November 1964, by section [7(a)](../1964/34-health-amendment-act-1964.md#DLM352246) Health Amendment Act 1964 (1964 No 34) by inserting the words “, veterinary surgeons, or persons in charge of laboratories”.
-- Subsection (1)(w) was amended, as from 3 November 1964, by section [7(b)](../1964/34-health-amendment-act-1964.md#DLM352246) Health Amendment Act 1964 (1964 No 34) by inserting the word “storage,”.
-- Subsection (1)(y) was amended, as from 3 November 1964, by section [7(c)](../1964/34-health-amendment-act-1964.md#DLM352246) Health Amendment Act 1964 (1964 No 34) by inserting the words “or providing for the fixing of”.
-- Subsection (1)(y) was amended, as from 20 October 1972, by section 3 Health Amendment Act 1972 (1972 No 65) by inserting the words “in respect of the inspection of premises expressly exempted from registration or in respect”.
-- Subsection (1A) was inserted, as from 13 January 1988, by section 2 Health Amendment Act (No 2) 1987 (1987 No 194).
-- Subsection (2) was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “public health” for the words “the public health”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (3) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the words “Board of Health”.
-- Subsection (3) was amended, as from 1 July 1993, by section [31](../1993/24-health-amendment-act-1993.md#DLM296630) Health Amendment Act 1993 (1993 No 24) by substituting the words “by the Crown” for the words “out of the Public Account”.
+- Section 117(1)(a): replaced, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 117(1)(c): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 117(1)(r): amended, on 3 November 1964, by [section 7(a)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
+- Section 117(1)(w): amended, on 3 November 1964, by [section 7(b)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
+- Section 117(1)(y): amended, on 20 October 1972, by section 3 of the Health Amendment Act 1972 (1972 No 65).
+- Section 117(1)(y): amended, on 3 November 1964, by [section 7(c)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
+- Section 117(1A): inserted, on 13 January 1988, by section 2 of the Health Amendment Act (No 2) 1987 (1987 No 194).
+- Section 117(2): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 117(3): amended, on 1 July 1993, by [section 31](../1993/24-health-amendment-act-1993.md#DLM296630) of the Health Amendment Act 1993 (1993 No 24).
+- Section 117(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 
 </details>
 
@@ -6719,20 +6578,21 @@ Sections [112ZG to 112ZN](#DLM307957) do not affect the application of sections 
 
 Regulations made under this Act may provide for all or any of the following matters:
 
-- (a) The procedure to be adopted in the inspection of ships or aircraft arriving in New Zealand and in the examination of persons on such ships or arriving by such aircraft; the conditions subject to which pratique may be granted; and generally the performance of quarantine:
-- (b) The measures of disinfection, including the disinfection of any things, to be adopted in respect of any ship or aircraft on which any infectious disease exists or is reported to exist:
-- (c) The isolation and treatment of persons arriving in New Zealand who are or are suspected to be suffering from any quarantinable disease or who have or are suspected to have been exposed to the infection of a quarantinable disease or who are otherwise liable to quarantine under section [97](#DLM307464) of this Act:
-- (cc) The payment by any person who has been isolated pursuant to regulations made under this section of the reasonable cost of his treatment and maintenance while in isolation, and the exemption of any person, in whole or in part, from liability to make such payment:
-- (d) The release of persons from quarantine, either unconditionally or subject to conditions as to medical surveillance or otherwise:
-- (e) The exemption of ships, aircraft, persons, or things of any specified classes, or in any specified circumstances or classes of circumstances, from the operation of any of the provisions of Part [4](#DLM307455) of this Act or of any regulations under this Act, either wholly or in part or subject to conditions:
-- (f) The powers, functions, and duties of Medical Officers of Health and other officers in respect of quarantine or of any of the aforesaid matters.
+- (a) the procedure to be adopted in the inspection of ships or aircraft arriving in New Zealand and in the examination of persons on such ships or arriving by such aircraft; the conditions subject to which pratique may be granted; and generally the performance of quarantine:
+- (b) the measures of disinfection, including the disinfection of any things, to be adopted in respect of any ship or aircraft on which any infectious disease exists or is reported to exist:
+- (c) the isolation and treatment of persons arriving in New Zealand who are or are suspected to be suffering from any quarantinable disease or who have or are suspected to have been exposed to the infection of a quarantinable disease or who are otherwise liable to quarantine under [section 97](#DLM307464):
+- (cc) the payment by any person who has been isolated pursuant to regulations made under this section of the reasonable cost of his treatment and maintenance while in isolation, and the exemption of any person, in whole or in part, from liability to make such payment:
+- (d) the release of persons from quarantine, either unconditionally or subject to conditions as to medical surveillance or otherwise:
+- (e) the exemption of ships, aircraft, persons, or things of any specified classes, or in any specified circumstances or classes of circumstances, from the operation of any of the provisions of [Part 4](#DLM307455) or of any regulations under this Act, either wholly or in part or subject to conditions:
+- (f) the powers, functions, and duties of medical officers of health and other officers in respect of quarantine or of any of the aforesaid matters.
 
-1920 No 45 s 132(1)(u)-(w); 1940 No 17 s 11(5)
+1920 No 45 s 132(1)(u)–(w); 1940 No 17 s 11(5)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, and (cc) was inserted, as from 3 November 1964, by section [8](../1964/34-health-amendment-act-1964.md#DLM352247) Health Amendment Act 1964 (1964 No 34).
-- Paragraph (f) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by substituting the words “Medical Officers of Health” for the words “Port Health Officers, Medical Officers of Health,”.
+- Section 118(c): replaced, on 3 November 1964, by [section 8](../1964/34-health-amendment-act-1964.md#DLM352247) of the Health Amendment Act 1964 (1964 No 34).
+- Section 118(cc): inserted, on 3 November 1964, by [section 8](../1964/34-health-amendment-act-1964.md#DLM352247) of the Health Amendment Act 1964 (1964 No 34).
+- Section 118(f): amended, on 1 April 1983, by section 4(2) of the Health Amendment Act 1982 (1982 No 34).
 
 </details>
 
@@ -6742,15 +6602,17 @@ Regulations made under this Act may provide for all or any of the following matt
 
 Regulations made under this Act may provide for all or any of the following matters:
 
-- (a) The regulation of the handling, storage, and disposal of noxious substances or of goods that are or may become injurious to health or dangerous; the precautions to be taken in respect thereof, and the protective clothing to be provided for and used by persons or classes of persons engaged therein; the modification or limitation of the hours of employment, and the medical examination, of any such persons as aforesaid; and the prohibition or restriction of the employment of young persons therein:
-- (b) The prohibition or restriction of the sale, for domestic use, of any apparatus or equipment that is or may be injurious to health or dangerous, or that involves the use of any poisonous or noxious substance in such a manner as to be likely to cause injury to health or danger:
+- (a) the regulation of the handling, storage, and disposal of noxious substances or of goods that are or may become injurious to health or dangerous; the precautions to be taken in respect thereof, and the protective clothing to be provided for and used by persons or classes of persons engaged therein; the modification or limitation of the hours of employment, and the medical examination, of any such persons as aforesaid; and the prohibition or restriction of the employment of young persons therein:
+- (b) the prohibition or restriction of the sale, for domestic use, of any apparatus or equipment that is or may be injurious to health or dangerous, or that involves the use of any poisonous or noxious substance in such a manner as to be likely to cause injury to health or danger:
 - (c) *\[Repealed\]*
-- (d) The prohibition, restriction, or regulation, of the use, sale, or supply of any apparatus or equipment which may emit electromagnetic radiation (other than X-rays or gamma rays), and the licensing or registration of persons, premises, or things in relation to any such use, sale, or supply.
+- (d) the prohibition, restriction, or regulation, of the use, sale, or supply of any apparatus or equipment which may emit electromagnetic radiation (other than X-rays or gamma rays), and the licensing or registration of persons, premises, or things in relation to any such use, sale, or supply.
+
+1920 No 45 ss 67(q), 132(2)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
-- Paragraph (d) was inserted, as from 8 December 1971, by section 3 Health Amendment Act 1971 (1971 No 100).
+- Section 119(c): repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
+- Section 119(d): inserted, on 8 December 1971, by section 3 of the Health Amendment Act 1971 (1971 No 100).
 
 </details>
 
@@ -6761,26 +6623,29 @@ Regulations made under this Act may provide for all or any of the following matt
 (1) Regulations made under this Act may provide for all or any of the following matters:
 
 - (a) *\[Repealed\]*
-- (b) The registration of persons qualified to embalm dead bodies, or to prepare the dead for burial or cremation, or to conduct funerals; and prohibiting, either absolutely or subject to conditions, the undertaking of any such duties by unregistered persons.
+- (b) the registration of persons qualified to embalm dead bodies, or to prepare the dead for burial or cremation, or to conduct funerals; and prohibiting, either absolutely or subject to conditions, the undertaking of any such duties by unregistered persons.
 
 (2) Regulations made under this Act may provide for the registration by local authorities of premises used—
 
-- (a) As lodginghouses:
-- (b) As eatinghouses:
-- (c) For the manufacture, preparation, packing, storage, or handling of any article of food for sale:
-- (d) For the carrying on of any offensive trade:
-- (e) As stock saleyards:
-- (f) As hairdressers' shops or barbers' shops:
-- (g) As funeral directors' premises, that is to say premises in which persons registered under regulations made pursuant to paragraph [(b)](#DLM308411) of subsection (1) of this section regularly embalm dead bodies or prepare the dead for burial or cremation.
+- (a) as lodginghouses:
+- (b) as eatinghouses:
+- (c) for the manufacture, preparation, packing, storage, or handling of any article of food for sale:
+- (d) for the carrying on of any offensive trade:
+- (e) as stock saleyards:
+- (f) as hairdressers' shops or barbers' shops:
+- (g) as funeral directors' premises, that is to say premises in which persons registered under regulations made pursuant to paragraph (b) of subsection (1) regularly embalm dead bodies or prepare the dead for burial or cremation.
 
 (3) Any such regulations may prescribe conditions subject to which registration may be granted or renewed or revoked, and conditions to be complied with in the absence of such registration.
 
+1920 No 45 s 132(1)(aa); 1940 No 17 s 15(1)(a), (b)
+
 <details><summary>Amendment history</summary>
 
-- Paragraph (1)(a) was repealed, as from 1 April 1977, by section [68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69)
-- Subsection (2)(c) was amended, as from 3 November 1964, by section [9(1)](../1964/34-health-amendment-act-1964.md#DLM352248) Health Amendment Act 1964 (1964 No 34) by substituting the words “packing, storage, or handling” for the words “or packing”.
-- Subsection (2)(d) was amended, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31) by omitting the words “or chemical works”.
-- Subsections (2)(f) and (g) were inserted, as from 3 November 1964, by section [9(2)](../1964/34-health-amendment-act-1964.md#DLM352248) Health Amendment Act 1964 (1964 No 34).
+- Section 120(1)(a): repealed, on 1 April 1977, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69).
+- Section 120(2)(c): amended, on 3 November 1964, by [section 9(1)](../1964/34-health-amendment-act-1964.md#DLM352248) of the Health Amendment Act 1964 (1964 No 34).
+- Section 120(2)(d): amended, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 120(2)(f): inserted, on 3 November 1964, by [section 9(2)](../1964/34-health-amendment-act-1964.md#DLM352248) of the Health Amendment Act 1964 (1964 No 34).
+- Section 120(2)(g): inserted, on 3 November 1964, by [section 9(2)](../1964/34-health-amendment-act-1964.md#DLM352248) of the Health Amendment Act 1964 (1964 No 34).
 
 </details>
 
@@ -6788,46 +6653,41 @@ Regulations made under this Act may provide for all or any of the following matt
 
 #### 120A Regulations as to homes and day-care centres for aged persons
 
-(1) Regulations made under this Act may provide for the registration, licensing, and control of homes and day-care centres for aged persons within the meaning of subsections [(4)](#DLM308416) and [(5)](#DLM308416) of this section.
+(1) Regulations made under this Act may provide for the registration, licensing, and control of homes and day-care centres for aged persons within the meaning of subsections (4) and (5).
 
 (2) Any such regulations may—
 
-- (a) Prescribe, either by reference to other enactments or otherwise, minimum standards of staffing to be provided in all such homes and day-care centres or in any class or classes of such homes or day-care centres:
-- (b) Require compliance by the proprietors of all such homes and day-care centres with specified codes of practice or specified standards relating to management of premises and care of persons:
-- (c) Provide for the inspection of all such homes and day-care centres and of premises reasonably believed to be such homes or day-care centres:
-- (d) Prescribe licence fees to be payable by the proprietors of all such homes and day-care centres or any class or classes of such homes or day-care centres:
-- (e) Prescribe conditions to govern, or that may be imposed in respect of, the grant and transfer of licences for such homes and day-care centres and the duties of licensees thereof:
-- (f) Provide for the cancellation of such licences:
-- (g) Exempt or provide for the exemption of any such home or day-care centre or any class or classes of such homes or day-care centres from all or any of the provisions of the regulations:
-- (h) Provide for the granting of temporary licences in respect of homes and day-care centres which do not comply with the minimum standards prescribed:
-- (i) Prescribe the conditions subject to which persons may be accommodated in homes, whether those persons have attained the age of 65 years or not:
-- (j) Prescribe minimum standards of care to be provided for residents in homes and for aged persons in day-care centres:
-- (k) Prescribe activity programmes to be conducted for residents in homes and for aged persons in day-care centres:
-- (l) Prescribe the qualifications required for managers of homes:
-- (m) Prescribe training courses required to be undergone by persons employed in homes and day-care centres.
+- (a) prescribe, either by reference to other enactments or otherwise, minimum standards of staffing to be provided in all such homes and day-care centres or in any class or classes of such homes or day-care centres:
+- (b) require compliance by the proprietors of all such homes and day-care centres with specified codes of practice or specified standards relating to management of premises and care of persons:
+- (c) provide for the inspection of all such homes and day-care centres and of premises reasonably believed to be such homes or day-care centres:
+- (d) prescribe licence fees to be payable by the proprietors of all such homes and day-care centres or any class or classes of such homes or day-care centres:
+- (e) prescribe conditions to govern, or that may be imposed in respect of, the grant and transfer of licences for such homes and day-care centres and the duties of licensees thereof:
+- (f) provide for the cancellation of such licences:
+- (g) exempt or provide for the exemption of any such home or day-care centre or any class or classes of such homes or day-care centres from all or any of the provisions of the regulations:
+- (h) provide for the granting of temporary licences in respect of homes and day-care centres which do not comply with the minimum standards prescribed:
+- (i) prescribe the conditions subject to which persons may be accommodated in homes, whether those persons have attained the age of 65 years or not:
+- (j) prescribe minimum standards of care to be provided for residents in homes and for aged persons in day-care centres:
+- (k) prescribe activity programmes to be conducted for residents in homes and for aged persons in day-care centres:
+- (l) prescribe the qualifications required for managers of homes:
+- (m) prescribe training courses required to be undergone by persons employed in homes and day-care centres.
 
 (3) Every person commits an offence against this Act who holds out, or uses any words which are likely to lead persons to believe, that any home is a licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or that premises which are not registered or licensed under regulations made pursuant to this section are in fact so registered or licensed.
 
-(4) In this section the term **home** means any premises where 3 or more persons who have attained the age of 65 years and are not related by blood or marriage or by or through a civil union or de facto relationship to the house-holder are, or are to be, in residence and paying for their lodging and for one or more meals a day, being any premises that are, or purport to be, conducted principally for aged-frail persons, and not being a licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+(4) In this section the term **home** means any premises where 3 or more persons who have attained the age of 65 years and are not related by blood or marriage or by or through a civil union or de facto relationship to the householder are, or are to be, in residence and paying for their lodging and for 1 or more meals a day, being any premises that are, or purport to be, conducted principally for aged-frail persons, and not being a licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
-(5) In this section the term **day-care centre** means any premises which are or purport to be used regularly, although not necessarily continuously, for the accommodation (for the purposes of care, occupation, recreation, or entertainment), during the day, of 5 or more persons who have attained the age of 65 years, who are not related by blood or marriage or by or through a civil union or de facto relationship to the occupier of the premises, and by whom or on whose behalf payment is made in respect of such accommodation or in respect of one or more meals provided in the course of such accommodation, whether or not the premises are used at the same time for the accommodation of other persons or for other purposes; but does not include—
+(5) In this section the term **day-care centre** means any premises which are or purport to be used regularly, although not necessarily continuously, for the accommodation (for the purposes of care, occupation, recreation, or entertainment), during the day, of 5 or more persons who have attained the age of 65 years, who are not related by blood or marriage or by or through a civil union or de facto relationship to the occupier of the premises, and by whom or on whose behalf payment is made in respect of such accommodation or in respect of 1 or more meals provided in the course of such accommodation, whether or not the premises are used at the same time for the accommodation of other persons or for other purposes; but does not include—
 
-- (a) A home; or
-- (b) Any premises expressly excepted from the definition of **home** in subsection (4) of this section; or
-- (c) Any premises in which such accommodation may be provided by virtue of powers conferred by, or by virtue of a licence issued by a local authority under, any other enactment.
+- (a) a home; or
+- (b) any premises expressly excepted from the definition of home in subsection (4); or
+- (c) any premises in which such accommodation may be provided by virtue of powers conferred by, or by virtue of a licence issued by a local authority under, any other enactment.
 
 <details><summary>Amendment history</summary>
 
-- Section 120A was inserted, as from 2 October 1958, by section 2 Health Amendment Act 1958 (1958 No 68).
-- Subsection (2)(a) and (b) were substituted by section 7(1) Health Amendment Act 1973.
-- Subsection (2)(aa) was inserted, as from 23 March 1987, by section [15(1)](../1987/10-health-amendment-act-1987.md#DLM101392) Health Amendment Act 1987.
-- Subsection (2)(f) was amended by section [10(1)(b)](../1964/34-health-amendment-act-1964.md#DLM352249) Health Amendment Act 1964, by inserting the words “or provide for the exemption of”.
-- Subsection (2)(g) and (h) were inserted by section [10(2)](../1964/34-health-amendment-act-1964.md#DLM352249) Health Amendment Act 1964.
-- Subsection (2)(i) to (l) were inserted by section 6(1) Health Amendment Act 1979.
-- Section 120A was substituted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (3) was amended, as from 1 July 1993, by section [32](../1993/24-health-amendment-act-1993.md#DLM296631) Health Amendment Act 1993 (1993 No 24) by substituting the words “licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992” for the words “licensed private hospital”.
-- Subsection (4) was amended, as from 1 July 1993, by section [32](../1993/24-health-amendment-act-1993.md#DLM296631) Health Amendment Act 1993 (1993 No 24) by substituting the words “and not being a licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992” for the words “and not being a licensed private hospital, an institution under the control of the Department of Health or of an area health board, or a hospital within the meaning of the Mental Health Act 1969”.
-- Subsections (4) and (5) were amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or by or through a civil union or de facto relationship” after the word “marriage”.
+- Section 120A: replaced, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 120A(3): amended, on 1 July 1993, by [section 32(a)](../1993/24-health-amendment-act-1993.md#DLM296631) of the Health Amendment Act 1993 (1993 No 24).
+- Section 120A(4): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 120A(4): amended, on 1 July 1993, by [section 32(b)](../1993/24-health-amendment-act-1993.md#DLM296631) of the Health Amendment Act 1993 (1993 No 24).
+- Section 120A(5): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -6839,24 +6699,24 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (2) Any such regulations may—
 
-- (a) Prescribe, either by reference to other enactments or otherwise, minimum standards of accommodation, equipment, facilities, and amenities to be provided at any such camping grounds, and minimum standards of cleanliness and sanitation to be observed therein:
-- (b) Prescribe the form and manner in which applications for registration and licences under the regulations are to be made, and the information to be supplied in support of any such application:
-- (c) Prescribe, or provide for the fixing by local authorities of, fees for—
-  - (i) Any application under the regulations:
-  - (ii) Registration and the issue of licences under the regulations:
-  - (iii) The renewal of registration and licences under the regulations:
-- (d) Exempt or provide for the exemption of any person or class of persons from liability to pay any such fees:
-- (e) Prescribe conditions to govern, or that may be imposed in respect of, the grant, renewal, and transfer of registration and licences under the regulations:
-- (f) Require persons carrying on camping grounds to keep such descriptive plans, and such records, registers, and other documents as may be specified in the regulations, and prescribe the particulars to be shown on or entered in any such plan, record, register, or other document:
-- (g) Prescribe the duties of persons carrying on any camping ground or any class of camping grounds to which the regulations for the time being apply:
-- (h) Provide for the inspection of any such camping ground or of any class of such camping grounds:
-- (i) Provide for the cancellation of registration and licences under the regulations:
-- (j) Exempt or provide for the exemption of any camping ground or person, or any class of camping grounds or persons, from any of the provisions of the regulations, either unconditionally or on such terms and subject to such conditions as may be prescribed or authorised by the regulations:
-- (k) Prescribe or make provision for such other matters as may be necessary for the due administration of this section and of any such regulations.
+- (a) prescribe, either by reference to other enactments or otherwise, minimum standards of accommodation, equipment, facilities, and amenities to be provided at any such camping grounds, and minimum standards of cleanliness and sanitation to be observed therein:
+- (b) prescribe the form and manner in which applications for registration and licences under the regulations are to be made, and the information to be supplied in support of any such application:
+- (c) prescribe, or provide for the fixing by local authorities of, fees for—
+  - (i) any application under the regulations:
+  - (ii) registration and the issue of licences under the regulations:
+  - (iii) the renewal of registration and licences under the regulations:
+- (d) exempt or provide for the exemption of any person or class of persons from liability to pay any such fees:
+- (e) prescribe conditions to govern, or that may be imposed in respect of, the grant, renewal, and transfer of registration and licences under the regulations:
+- (f) require persons carrying on camping grounds to keep such descriptive plans, and such records, registers, and other documents as may be specified in the regulations, and prescribe the particulars to be shown on or entered in any such plan, record, register, or other document:
+- (g) prescribe the duties of persons carrying on any camping ground or any class of camping grounds to which the regulations for the time being apply:
+- (h) provide for the inspection of any such camping ground or of any class of such camping grounds:
+- (i) provide for the cancellation of registration and licences under the regulations:
+- (j) exempt or provide for the exemption of any camping ground or person, or any class of camping grounds or persons, from any of the provisions of the regulations, either unconditionally or on such terms and subject to such conditions as may be prescribed or authorised by the regulations:
+- (k) prescribe or make provision for such other matters as may be necessary for the due administration of this section and of any such regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 120B was inserted, as from 10 December 1976, by section [2](../1976/91-health-amendment-act-1976.md#DLM439955) Health Amendment Act 1976 (1976 No 91).
+- Section 120B: inserted, on 10 December 1976, by [section 2(1)](../1976/91-health-amendment-act-1976.md#DLM439955) of the Health Amendment Act 1976 (1976 No 91).
 
 </details>
 
@@ -6866,43 +6726,48 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (1) Subject to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), for the purpose of prescribing standards of fitness with which any dwellinghouse, whether erected before or after the commencement of this section, must comply, regulations made under this Act may make provision for or with respect to—
 
-- (a) The construction, condition, and situation of dwellinghouses, and the space about dwellinghouses:
-- (b) The drainage, sanitation, ventilation, lighting, and cleanliness of dwellinghouses and of the land on which dwellinghouses are situated:
-- (c) The repair of dwellinghouses:
-- (d) The provision in respect of dwellinghouses of a proper supply of potable water and hot water, of bathing, laundry, cooking, and food storage facilities, and of sanitary conveniences:
-- (e) The protection of dwellinghouses from damp, excessive noise, and heat loss:
-- (f) The dimensions, cubical content, and height of rooms of dwellinghouses.
+- (a) the construction, condition, and situation of dwellinghouses, and the space about dwellinghouses:
+- (b) the drainage, sanitation, ventilation, lighting, and cleanliness of dwellinghouses and of the land on which dwellinghouses are situated:
+- (c) the repair of dwellinghouses:
+- (d) the provision in respect of dwellinghouses of a proper supply of potable water and hot water, of bathing, laundry, cooking, and food storage facilities, and of sanitary conveniences:
+- (e) the protection of dwellinghouses from damp, excessive noise, and heat loss:
+- (f) the dimensions, cubical content, and height of rooms of dwellinghouses.
 
 (2) Regulations may also be made under this Act for the purpose of preventing overcrowding in dwellinghouses.
 
-(3) Without limiting the general power conferred by subsection [(2)](#DLM308431) of this section, regulations may be made pursuant to that subsection for all or any of the following purposes:
+(3) Without limiting the general power conferred by subsection (2), regulations may be made pursuant to that subsection for all or any of the following purposes:
 
-- (a) Prescribing the number of persons permitted to reside in dwellinghouses, having regard to the number of rooms, the amount of floor space, air space, or ventilation thereof and the amenities provided:
-- (b) Prescribing methods of calculating the number of persons, the number of rooms, and the amount of the floor space, air space, or ventilation thereof:
-- (c) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under that subsection, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500.
+- (a) prescribing the number of persons permitted to reside in dwellinghouses, having regard to the number of rooms, the amount of floor space, air space, or ventilation thereof, and the amenities provided:
+- (b) prescribing methods of calculating the number of persons, the number of rooms, and the amount of the floor space, air space, or ventilation thereof:
+- (c) prescribing offences in respect of the contravention of or non-compliance with any regulations made under that subsection, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
-- Section 120C was inserted, as from 30 November 1979, by section 7(1) Health Amendment Act 1979 (1979 No 64). *See* section 7(2) of that Act as to the continuation in force on the [Housing Improvement Regulations 1947](../../../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md#DLM3504).
-- Subsection (1) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the words “Subject to the Building Act 1991, for”, for the word “For”.
-- Subsection (1) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 120C: inserted, on 30 November 1979, by section 7(1) of the Health Amendment Act 1979 (1979 No 64).
+- Section 120C(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 120C(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 120C(1)(d): amended, on 1 July 2008, by [section 8](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970029) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
 
 <a id="DLM308435"></a>
 
-#### 121 Regulations as to qualifications of Environmental Health Officers appointed by local authorities
+#### 121 Regulations as to qualifications of environmental health officers appointed by local authorities
 
-(1) Regulations made under this Act may prescribe the qualifications to be possessed by persons appointed by local authorities as Environmental Health Officers for the purposes of this Act.
+(1) Regulations made under this Act may prescribe the qualifications to be possessed by persons appointed by local authorities as environmental health officers for the purposes of this Act.
 
-(2) Any such regulations may prescribe the qualifications of fully qualified Environmental Health Officers, and may prescribe different qualifications for persons appointed on probation and undergoing training as Environmental Health Officers.
+(2) Any such regulations may prescribe the qualifications of fully qualified environmental health officers, and may prescribe different qualifications for persons appointed on probation and undergoing training as environmental health officers.
 
-(3) Any such regulations may prescribe conditions subject to which persons who are not fully qualified as Environmental Health Officers may be employed on probation.
+(3) Any such regulations may prescribe conditions subject to which persons who are not fully qualified as environmental health officers may be employed on probation.
+
+1920 No 45 s 132(1)(ab); 1940 No 17 s 5(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 121 was amended, as from 26 July 1988, pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99) by substituting the words “Environmental Health Officers” for the word “Inspectors”.
+- Section 121 heading: amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 121(1): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 121(2): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 121(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -6912,23 +6777,23 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (1) Regulations made under this Act may provide for all or any of the following matters:
 
-- (a) The minimum periods for which health information or specimens, or any class or classes of health information or specimens, must be retained by any person or class or classes of person specified in the regulations:
-- (b) The safeguards to be taken by any holder, or any class or classes of holder, of health information or specimens, to ensure that health information or specimens, or any class or classes of health information or specimens, is protected against all or any of the following:
-  - (i) Loss, damage, or destruction:
-  - (ii) Access, use, modification, or disclosure, except where properly authorised:
-  - (iii) Other misuse:
-- (c) The procedures (including procedures requiring notification to the public, or any section of the public, or to any particular persons) to be followed by any holder, or any class or classes of holder, of health information or specimens, or any class or classes of health information or specimens, before that information or those specimens may be destroyed.
+- (a) the minimum periods for which health information or specimens, or any class or classes of health information or specimens, must be retained by any person or class or classes of person specified in the regulations:
+- (b) the safeguards to be taken by any holder, or any class or classes of holder, of health information or specimens, to ensure that health information or specimens, or any class or classes of health information or specimens, is protected against all or any of the following:
+  - (i) loss, damage, or destruction:
+  - (ii) access, use, modification, or disclosure, except where properly authorised:
+  - (iii) other misuse:
+- (c) the procedures (including procedures requiring notification to the public, or any section of the public, or to any particular persons) to be followed by any holder, or any class or classes of holder, of health information or specimens, or any class or classes of health information or specimens, before that information or those specimens may be destroyed.
 
-(2) In this section, **health information** has the same meaning as in section [22B](#DLM306584) of this Act and specimen means a bodily sample or tissue sample taken from a person.
+(2) In this section, **health information** has the same meaning as in [section 22B](#DLM306584) and **specimen** means a bodily sample or tissue sample taken from a person.
 
 <details><summary>Amendment history</summary>
 
-- Section 121A was inserted, as from 1 July 1993, by section 3 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsection (1)(a) was amended, as from 7 March 2005, by section [5(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3) by substituting the words “health information or specimens” for the words “health information” in both places where they occur. *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (1)(b) was amended, as from 7 March 2005, by section [5(2)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3) by substituting the words “health information or specimens” for the words “health information” wherever they occur. *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (1)(c) was amended, as from 7 March 2005, by section [5(3)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3) by substituting the words “health information or specimens” for the words “health information” in both places where they occur. *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (1)(c) was amended, as from 7 March 2005, by section [5(4)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3) by substituting the words “that information or those specimens” for the words “that information”. *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (2) was amended, as from 7 March 2005, by section [5(5)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3) by inserting the words “and specimen means a bodily sample or tissue sample taken from a person”. *See* sections [6](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238611) and [7](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238618) of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 121A: inserted, on 1 July 1993, by section 3 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 121A(1)(a): amended, on 7 March 2005, by [section 5(1)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 121A(1)(b): amended, on 7 March 2005, by [section 5(2)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 121A(1)(c): amended, on 7 March 2005, by [section 5(3)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 121A(1)(c): amended, on 7 March 2005, by [section 5(4)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 121A(2): amended, on 7 March 2005, by [section 5(5)](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238610) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 </details>
 
@@ -6940,18 +6805,21 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (2) If at any time while any such regulations apply within any specified district or subdivision of a district of any local authority the boundaries of the district or subdivision are altered, the regulations, unless the context thereof or of any such notice as aforesaid otherwise requires, shall thereafter apply within the district or subdivision as so altered.
 
-(3) The operation of any regulations made under this Act may, if so provided in the regulations, be wholly suspended until they are applied by the Minister by notice pursuant to subsection [(1)](#DLM308445) of this section.
+(3) The operation of any regulations made under this Act may, if so provided in the regulations, be wholly suspended until they are applied by the Minister by notice pursuant to subsection (1).
 
 (4) So far as the bylaws of any local authority in force in any locality are inconsistent with or repugnant to any regulations under this Act in force in that locality, the bylaws shall be deemed to be subject to the regulations.
 
 (5) *\[Repealed\]*
 
-(6) The Minister, before recommending the making of any regulations under section [117](#DLM307994) or section [119](#DLM308408) of this Act relating to hazardous substances (as defined in section 2 of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)), shall consult with the Environmental Risk Management Authority established under that Act about the contents of any such regulations, and shall take into account any submissions made by the Authority.
+(6) The Minister, before recommending the making of any regulations under [section 117](#DLM307994) or [section 119](#DLM308408) relating to hazardous substances (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996), must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of any such regulations, and shall take into account any submissions made by the Authority.
+
+1920 No 45 s 133
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
-- Subsection (6) was inserted, as from 2 July 2001, by section [149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) Hazardous Substances and Organisms Act 1996 (1996 No 30). *See* Parts [11 to 16](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385162) of that Act (comprising sections [151 to 259](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385164)) as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (SR 2001/171).
+- Section 122(5): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 122(6): inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 122(6): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -6961,16 +6829,16 @@ Regulations made under this Act may provide for all or any of the following matt
 
 <a id="DLM308449"></a>
 
-#### 123 Powers of Board of Health on default by local authority
+#### 123 Powers of Director-General on default by local authority
 
 (1) Where any local authority that is required to provide, alter, or extend any sanitary works pursuant to this Act—
 
-- (a) Fails to commence or to complete the provision, alteration, or extension of those works within such time as the Director-General, in approving the proposals under section [25](#DLM306699) of this Act, may have fixed; or
-- (b) Has, in the opinion of the Director-General, failed to proceed diligently with the provision, alteration, or extension of those works,—
+- (a) fails to commence or to complete the provision, alteration, or extension of those works within such time as the Director-General, in approving the proposals under [section 25](#DLM306699), may have fixed; or
+- (b) has, in the opinion of the Director-General, failed to proceed diligently with the provision, alteration, or extension of those works,—
 
 the Director-General may, at the direction of the Minister, commence, carry out, and complete the provision, alteration, or extension of those works.
 
-(2) Where any local authority otherwise fails to exercise any power or perform any duty under this Act, the Director-General may himself exercise the power or perform the duty.
+(2) Where any local authority otherwise fails to exercise any power or perform any duty under this Act, the Director-General may himself or herself exercise the power or perform the duty.
 
 (3) For the purposes of this section the Director-General may employ all such officers, employees, contractors, and others as may be necessary.
 
@@ -6980,15 +6848,23 @@ the Director-General may, at the direction of the Minister, commence, carry out,
 
 (6) All public money so paid, together with reasonable costs in respect of administration, shall be recoverable from the local authority as a debt due to the Crown, or may be deducted from any money payable by the Crown to the local authority.
 
-(7) All money recovered from any local authority under this section, or deducted as aforesaid, shall be paid into the Crown Bank Account or a departmental bank account.
+(7) All money recovered from any local authority under this section, or deducted as aforesaid, shall be paid into a Crown Bank Account or a departmental bank account.
+
+1920 No 45 s 143; 1951 No 44 s 7
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by omitting the words “Subject to the provisions of section 26 of this Act,”.
-- Subsection (1) was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the words “Director-General may, at the direction of the Minister,” for the words “Board may itself”.
-- Section 123 was amended, as from 23 March 1987, by section [7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) Health Amendment Act 1987 (1987 No 10) by substituting the word “Director-General” for the word “Board” wherever it occurred. In subsection (2) the word “himself” has been consequentially substituted for the word “itself”
-- Subsections (5) to (7) were substituted, as from 1 April 1978, by section 134 Public Finance Act 1977 (1977 No 65).
-- Subsections (5) to (7) were further substituted, as from 1 July 1993, by section [33](../1993/24-health-amendment-act-1993.md#DLM296632) Health Amendment Act 1993 (1993 No 24).
+- Section 123 heading: amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(1): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(1)(a): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(1)(b): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(2): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(3): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(4): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 123(5): replaced, on 1 July 1993, by [section 33](../1993/24-health-amendment-act-1993.md#DLM296632) of the Health Amendment Act 1993 (1993 No 24).
+- Section 123(6): replaced, on 1 July 1993, by [section 33](../1993/24-health-amendment-act-1993.md#DLM296632) of the Health Amendment Act 1993 (1993 No 24).
+- Section 123(7): replaced, on 1 July 1993, by [section 33](../1993/24-health-amendment-act-1993.md#DLM296632) of the Health Amendment Act 1993 (1993 No 24).
+- Section 123(7): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -7000,40 +6876,42 @@ The Minister may apply to the High Court for a writ of mandamus to compel a loca
 
 <details><summary>Amendment history</summary>
 
-- Section 123A was inserted, as from 3 November 1964, by section [11](../1964/34-health-amendment-act-1964.md#DLM352251) Health Amendment Act 1964 (1964 No 34)
-- Section 123A was amended, as from 1 April 1980, by section [4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) Health Amendment Act 1988 (1988 No 99) by omitting the words “, on the recommendation of the Board of Health”.
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 123A: inserted, on 3 November 1964, by [section 11](../1964/34-health-amendment-act-1964.md#DLM352251) of the Health Amendment Act 1964 (1964 No 34).
+- Section 123A: amended, on 1 October 1988, by [section 4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
+- Section 123A: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
 <a id="DLM308459"></a>
 
-#### 124 Constitution and powers of Boards of Appeal
+#### 124 Constitution and powers of boards of appeal
 
-(1) Every Board of Appeal under this Act shall consist of a District Court Judge, who shall be the Chairman of the Board, and 2 assessors.
+(1) Every board of appeal under this Act shall consist of a District Court Judge, who shall be the chairman of the board, and 2 assessors.
 
 (2) Subject to the provisions of this Act, the assessors shall be appointed by the Minister.
 
 (3) No member or officer of any local authority or of the Ministry shall be appointed to be an assessor.
 
-(4) The Board of Appeal may allow or dismiss any appeal wholly or in part, and may make such modifications in any requisition, determination, decision, or condition appealed against as it thinks fit, and may make or impose any new determination, decision, or condition in substitution for or in addition to the one appealed against.
+(4) The board of appeal may allow or dismiss any appeal wholly or in part, and may make such modifications in any requisition, determination, decision, or condition appealed against as it thinks fit, and may make or impose any new determination, decision, or condition in substitution for or in addition to the one appealed against.
 
-(5) The decision of not less than 2 members of the Board of Appeal (including the Chairman) shall be the decision of that Board, and that decision shall be final.
+(5) The decision of not less than 2 members of the board of appeal (including the chairman) shall be the decision of that board, and that decision shall be final.
 
-(6) The Board of Appeal shall, within the scope of its jurisdiction, be deemed to be a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and, subject to the provisions of this Act, all the provisions of that Act shall apply accordingly.
+(6) The board of appeal shall, within the scope of its jurisdiction, be deemed to be a commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and, subject to the provisions of this Act, all the provisions of that Act shall apply accordingly.
 
-(7) The Chairman of the Board of Appeal may exercise the powers of the Board in respect of summoning witnesses, and may do any other act preliminary or incidental to the hearing or consideration of any matter by the Board.
+(7) The chairman of the board of appeal may exercise the powers of the board in respect of summoning witnesses, and may do any other act preliminary or incidental to the hearing or consideration of any matter by the board.
 
-(8) The Board of Appeal may regulate its own procedure:
+(8) The board of appeal may regulate its own procedure:
 
-Provided that no meeting of the Board shall be held unless all the members of the Board are present.
+provided that no meeting of the board shall be held unless all the members of the board are present.
 
-(9) There shall be paid to the assessors out of money appropriated by Parliament for the purpose remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the assessors were members of a **statutory Board** within the meaning of that Act.
+(9) There shall be paid to the assessors out of money appropriated by Parliament for the purpose remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the assessors were members of a statutory board within the meaning of that Act.
+
+1920 No 45 ss 8, 23(1), (2), (4)–(7), 55(3), (5); 1951 No 44 s 5(2); 1951 No 79 s 10(1)
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court Judge” were substituted for the word “Magistrate”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (3) was substituted, as from 1 July 1993, by section [34](../1993/24-health-amendment-act-1993.md#DLM296633) Health Amendment Act 1993 (1993 No 24).
+- Section 124(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 124(3): replaced, on 1 July 1993, by [section 34(1)](../1993/24-health-amendment-act-1993.md#DLM296633) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -7043,27 +6921,22 @@ Provided that no meeting of the Board shall be held unless all the members of th
 
 (1) In this section—
 
-**Child care centre** has the same meaning as in section 105(3) of the Children and Young Persons Act 1974
+**child care centre** has the same meaning as in section 105(3) of the Children and Young Persons Act 1974
 
-<details><summary>Amendment history</summary>
+**private school** means a school registered under [section 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 and any premises, not being so registered and being neither a child care centre nor a public school, which are or purport to be mainly for the care or training of children, whether for reward or not
 
-- Child care centre: “s 105(3) of the Children and Young Persons Act 1974” has been substituted for section 45A of the repealed Child Welfare Act 1925.
-
-</details>
-
-**Private school** means a school registered under section [186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and any premises, not being so registered and being neither a child care centre nor a public school, which are or purport to be mainly for the care or training of children, whether for reward or not
-
-**Public school** means a school established under Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); and includes a kindergarten or other institution providing pre-school education recognised under regulations made pursuant to section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of that Act.
+**public school** means a school established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964; and includes a kindergarten or other institution providing pre-school education recognised under regulations made pursuant to [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of that Act.
 
 (2) Any medical officer employed in the Ministry or other person authorised by the Minister to exercise the powers conferred by this section on an officer so authorised, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister, may at all reasonable times enter any public school or child care centre and examine the children attending the school or centre, and may notify the parent or guardian of any such child, or any other person whom he reasonably believes to be concerned with the welfare of the child, of any condition which in his opinion is affecting the health or normal development of the child or of any disease or defect from which in his opinion the child may be suffering.
 
-(3) The powers conferred by subsection [(2)](#DLM308462) of this section may be exercised in respect of any private school, and in respect of the children attending there, if application in that behalf is made in writing to the Medical Officer of Health by the controlling authority thereof. Any such application may be revoked in like manner at any time.
+(3) The powers conferred by subsection (2) may be exercised in respect of any private school, and in respect of the children attending there, if application in that behalf is made in writing to the medical officer of health by the controlling authority thereof. Any such application may be revoked in like manner at any time.
 
 <details><summary>Amendment history</summary>
 
-- Section 125 was substituted, as from 23 November 1967, by section 3(1) Health Amendment Act 1967 (1967 No 78).
-- Subsection (2) was amended, as from 30 November 1979, by section 8 Health Amendment Act 1979 (1979 No 64) by inserting the words “, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister”.
-- Subsection (2) was amended, as from 1 July 1993, by section [35](../1993/24-health-amendment-act-1993.md#DLM296634) Health Amendment Act 1993 (1993 No 24) by substituting the words “Ministry or other person” for the words “Department of Health or by an area health board or other officer so employed and”.
+- Section 125: replaced, on 23 November 1967, by section 3(1) of the Health Amendment Act 1967 (1967 No 78).
+- Section 125(1) **child care centre**: amended, on 1 April 1975, pursuant to section 109 of the Children and Young Persons Act 1974 (1974 No 72).
+- Section 125(2): amended, on 1 July 1993, by [section 35](../1993/24-health-amendment-act-1993.md#DLM296634) of the Health Amendment Act 1993 (1993 No 24).
+- Section 125(2): amended, on 30 November 1979, by section 8 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -7071,19 +6944,19 @@ Provided that no meeting of the Board shall be held unless all the members of th
 
 #### 126 Infirm and neglected persons
 
-(1) If any aged, infirm, incurable, or destitute person is found to be living in insanitary conditions or without proper care or attention, a District Court may, on the application of the Medical Officer of Health, make an order for the committal of that person to any appropriate hospital or institution available for the reception of such persons.
+(1) If any aged, infirm, incurable, or destitute person is found to be living in insanitary conditions or without proper care or attention, a District Court may, on the application of the medical officer of health, make an order for the committal of that person to any appropriate hospital or institution available for the reception of such persons.
 
 (2) An order under this section may be made in respect of any such person who habitually lives in any such conditions as aforesaid, notwithstanding that at the time of the application or of the order he may have been temporarily removed from such conditions or such conditions may have been temporarily remedied.
 
-(3) If any person in respect of whom an order is made under this section refuses to comply with that order, any Environmental Health Officer under this Act or any constable may, without further warrant than this section, take that person and place him in the custody of the Medical Superintendent or manager or other person in charge of such hospital or institution as aforesaid, who shall have authority to detain him pursuant to the order of committal.
+(3) If any person in respect of whom an order is made under this section refuses to comply with that order, any environmental health officer under this Act or any constable may, without further warrant than this section, take that person and place him in the custody of the Medical Superintendent or manager or other person in charge of such hospital or institution as aforesaid, who shall have authority to detain him pursuant to the order of committal.
 
 1920 No 45 s 142; 1940 No 17 s 13
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrates' Court”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (1) was amended, as from 1 July 1993, by section [36](../1993/24-health-amendment-act-1993.md#DLM296635) Health Amendment Act 1993 (1993 No 24) by substituting the words “any appropriate hospital or institution” for the words “any hospital or institution under the control of a Hospital Board and”.
-- The words “Environmental Health Officer” were substituted for the word “Inspector”, as from 26 July 1988, pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 126(1): amended, on 1 July 1993, by [section 36](../1993/24-health-amendment-act-1993.md#DLM296635) of the Health Amendment Act 1993 (1993 No 24).
+- Section 126(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 126(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -7093,11 +6966,7 @@ Provided that no meeting of the Board shall be held unless all the members of th
 
 <details><summary>Amendment history</summary>
 
-- Section 126A was inserted, as from 25 October 1960, by section 6 Health Amendment Act 1960.
-- Subsection (1)(a) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134), by inserting the words “or an area health board”.
-- Subsection (8) was amended, by the Decimal Currency Act 1964 (1964 No 27), by substituting the sum “$200” for the sum “£100”.
-- Subsection (9): the Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911.
-- Section 126A was repealed, as from 1 July 1993, by section [37(1)](../1993/24-health-amendment-act-1993.md#DLM296636) Health Amendment Act 1993 (1993 No 24).
+- Section 126A: repealed, on 1 July 1993, by [section 37(1)](../1993/24-health-amendment-act-1993.md#DLM296636) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
 
@@ -7109,10 +6978,7 @@ Provided that no meeting of the Board shall be held unless all the members of th
 
 <details><summary>Amendment history</summary>
 
-- Section 126B was inserted, as from 1 December 1961, by section 2 Health Amendment Act 1961 (1961 No 113).
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (2) was amended, as from 1 January 1971, by section [6](../1970/137-age-of-majority-act-1970.md#DLM396805) Age of Majority Act 1970 by substituting the figures “20” for the figures “21”.
-- Section 126B was repealed, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90).
+- Section 126B: repealed, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
 
@@ -7120,15 +6986,15 @@ Provided that no meeting of the Board shall be held unless all the members of th
 
 <a id="DLM308488"></a>
 
-#### 127 Attendance of Medical Officer of Health at meetings of local authorities
+#### 127 Attendance of medical officer of health at meetings of local authorities
 
-At the request or with the consent of any local authority, the Medical Officer of Health may attend any meeting of the local authority, or of any committee of the local authority, and take part in the discussion of any matter relating to public health or to the powers and duties of the local authority under this Act:
+At the request or with the consent of any local authority, the medical officer of health may attend any meeting of the local authority, or of any committee of the local authority, and take part in the discussion of any matter relating to public health or to the powers and duties of the local authority under this Act:
 
-Provided that he shall not have the right to vote on any question at any such meeting, and shall retire from the meeting whenever he is requested to do so by the Chairman of the meeting.
+provided that he shall not have the right to vote on any question at any such meeting, and shall retire from the meeting whenever he is requested to do so by the chairman of the meeting.
 
 <details><summary>Amendment history</summary>
 
-- Section 127 was amended, as from 22 January 1996, by section [3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) Health and Disability Services Amendment Act 1995 (1995 No 84) by substituting the words “public health” for the words “the public health”. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
+- Section 127: amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
 
@@ -7136,26 +7002,30 @@ Provided that he shall not have the right to vote on any question at any such me
 
 #### 128 Power of entry and inspection
 
-For the purposes of this Act any Medical Officer of Health, or any Health Protection Officer, or any other person authorised in writing in that behalf by the Medical Officer of Health or by any local authority, may at all reasonable times enter any dwellinghouse, building, land, ship, or other premises and inspect the same, and may execute thereon any works authorised under or pursuant to this Act.
+For the purposes of this Act any medical officer of health, or any health protection officer, or any other person authorised in writing in that behalf by the medical officer of health or by any local authority, may at all reasonable times enter any dwellinghouse, building, land, ship, or other premises and inspect the same, and may execute thereon any works authorised under or pursuant to this Act.
+
+1920 No 45 s 134; 1940 No 17 s 18
 
 <details><summary>Amendment history</summary>
 
-- The words “Health Protection Officer” were substituted for the words “Inspector of Health”, as from 26 July 1988, pursuant to section [2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 128: amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
 <a id="DLM308492"></a>
 
-#### 128A [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)
+#### 128A Building Act 2004
 
-(1) Where any person making an inspection in accordance with section [128](#DLM308490) of this Act believes that any building or sitework does not comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), that person shall by notice in writing give to the appropriate territorial authority details of the respects in which the building or sitework is believed not to comply.
+(1) Where any person making an inspection in accordance with [section 128](#DLM308490) believes that any building or sitework does not comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), that person shall by notice in writing give to the appropriate territorial authority details of the respects in which the building or sitework is believed not to comply.
 
 (2) For the purposes of this section, the terms **building**, **sitework**, and **territorial authority** have the meanings ascribed to them by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 <details><summary>Amendment history</summary>
 
-- Section 128A was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Section 128A was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991” wherever they appear. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 128A: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 128A heading: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 128A(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 128A(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
 
@@ -7165,9 +7035,9 @@ For the purposes of this Act any Medical Officer of Health, or any Health Protec
 
 (1) A person who, in pursuance or intended pursuance of any of the provisions of this Act, does any act, or fails or refuses to do any act, shall not be under any civil or criminal liability in respect thereof, whether on the ground of want of jurisdiction, or mistake of law or fact, or on any other ground, unless he has acted, or failed or refused to act, in bad faith or without reasonable care.
 
-(2) No proceedings, civil or criminal, shall be brought against any person in any Court in respect of any act, failure, or refusal, to which subsection [(1)](#DLM308498) of this section applies except by leave of a Judge of the High Court and such leave shall not be granted unless the Judge is satisfied that there is substantial ground for the contention that the person against whom it is sought to bring the proceedings has acted, or failed or refused to act, in bad faith or without reasonable care.
+(2) No proceedings, civil or criminal, shall be brought against any person in any court in respect of any act, failure, or refusal, to which subsection (1) applies except by leave of a Judge of the High Court, and such leave shall not be granted unless the Judge is satisfied that there is substantial ground for the contention that the person against whom it is sought to bring the proceedings has acted, or failed or refused to act, in bad faith or without reasonable care.
 
-(3) Notice of any application under subsection [(2)](#DLM308498) of this section shall be given to the person against whom it is sought to bring the proceedings, and that person shall be entitled to be heard against the application.
+(3) Notice of any application under subsection (2) shall be given to the person against whom it is sought to bring the proceedings, and that person shall be entitled to be heard against the application.
 
 (4) Leave to bring such proceedings shall not be granted unless application for such leave is made within 6 months after the act, failure, or refusal, complained of, or, in the case of a continuance of injury or damage, within 6 months after the ceasing of the injury or damage.
 
@@ -7175,15 +7045,17 @@ For the purposes of this Act any Medical Officer of Health, or any Health Protec
 
 (6) This section does not apply in respect of any person who does or omits to do any act in connection with the performance or exercise of a function or power under [Part 2A](#DLM1409671).
 
+1940 No 17 s 14
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 9 December 1994, by section 3(a) Health Amendment Act (No 3) 1994 (1994 No 137) by substituting the words “, in pursuance or intended pursuance of any of the provisions of this Act, does any act, or fails or refuses to do any act,” for the words “does any act in pursuance or intended pursuance of any of the provisions of this Act”.
-- Subsection (1) was amended, as from 9 December 1994, by section 3(b) Health Amendment Act (No 3) 1994 (1994 No 137) by inserting the words “, or failed or refused to act,”.
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (2) was amended, as from 9 December 1994, by section 3(b) Health Amendment Act (No 3) 1994 (1994 No 137) by inserting the words “, or failed or refused to act,”.
-- Subsection (2) was amended, as from 9 December 1994, by section 3(c) Health Amendment Act (No 3) 1994 (1994 No 137) by substituting the words “act, failure, or refusal, to which subsection (1) of this section applies” for the words “such act”.
-- Subsection (4) was amended, as from 9 December 1994, by section 3(d) Health Amendment Act (No 3) 1994 (1994 No 137) by inserting the words “, failure, or refusal,”.
-- Section 129(6): added, on 1 July 2008, by [section 9](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970030) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 129(1): amended, on 9 December 1994, by section 3(a) of the Health Amendment Act (No 3) 1994 (1994 No 137).
+- Section 129(1): amended, on 9 December 1994, by section 3(b) of the Health Amendment Act (No 3) 1994 (1994 No 137).
+- Section 129(2): amended, on 9 December 1994, by section 3(b) of the Health Amendment Act (No 3) 1994 (1994 No 137).
+- Section 129(2): amended, on 9 December 1994, by section 3(c) of the Health Amendment Act (No 3) 1994 (1994 No 137).
+- Section 129(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 129(4): amended, on 9 December 1994, by section 3(d) of the Health Amendment Act (No 3) 1994 (1994 No 137).
+- Section 129(6): inserted, on 1 July 2008, by [section 9](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970030) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
 
@@ -7197,9 +7069,12 @@ For the purposes of this Act any Medical Officer of Health, or any Health Protec
 
 (3) *\[Repealed\]*
 
+1920 No 45 s 140
+
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were repealed, as from 1 July 2003, by section [138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) Local Government (Rating) Act 2002 (2002 No 6). *See* section [138(2)](../2002/6-local-government-rating-act-2002.md#DLM133501) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 130(2): repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 130(3): repealed, on 1 July 2003, by [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -7213,15 +7088,18 @@ For the purposes of this Act any Medical Officer of Health, or any Health Protec
 
 (3) If the person or his place of abode or business is not known, or if he is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representative, the document may be served in such manner as may be directed by the High Court; or, in the case of a document relating to any land or premises, may be served on the occupier thereof or left with some inmate of his abode or, if there is no occupier, may be put up on some conspicuous part of the land or premises. It shall not be necessary in any such document to specify the name of the owner or occupier of any land or premises to which the document relates, if that name is not known to the person issuing the document.
 
-(3A) In the case of a document relating to any land or premises in which more than 5 persons hold an estate or interest as tenants in common, service of such document on any 5 of those persons shall, without prejudice to the provisions of subsection [(5)](#DLM306972) of section 42 of this Act or to the other provisions of this section, be deemed to be service on all the tenants in common. Every document which is served in accordance with the provisions of this subsection shall notify the persons on whom it is served that it is served upon them as representatives of all the owners of such estate or interest.
+(3A) In the case of a document relating to any land or premises in which more than 5 persons hold an estate or interest as tenants in common, service of such document on any 5 of those persons shall, without prejudice to the provisions of subsection (5) of [section 42](#DLM306972) or to the other provisions of this section, be deemed to be service on all the tenants in common. Every document which is served in accordance with the provisions of this subsection shall notify the persons on whom it is served that it is served upon them as representatives of all the owners of such estate or interest.
 
 (4) Notwithstanding anything in the foregoing provisions of this section, the High Court may in any case make an order directing the manner in which any document is to be served, or dispensing with service thereof.
 
+1920 No 45 s 136
+
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 26 July 1988, by section [8](../1988/99-health-amendment-act-1988.md#DLM132557) Health Amendment Act 1988 (1988 No 99) by omitting the word “registered” in two places.
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (3A) was inserted, as from 3 November 1964, by section [12](../1964/34-health-amendment-act-1964.md#DLM352252) Health Amendment Act 1964 (1964 No 34).
+- Section 131(1): amended, on 26 July 1988, by [section 8](../1988/99-health-amendment-act-1988.md#DLM132557) of the Health Amendment Act 1988 (1988 No 99).
+- Section 131(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 131(3A): inserted, on 3 November 1964, by [section 12](../1964/34-health-amendment-act-1964.md#DLM352252) of the Health Amendment Act 1964 (1964 No 34).
+- Section 131(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -7231,15 +7109,17 @@ For the purposes of this Act any Medical Officer of Health, or any Health Protec
 
 Where by this Act any money is declared to be a charge on any land the following provisions shall apply:
 
-- (a) If any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by a District Court on the application of any interested party, and the Court's decision shall be final:
-- (b) Subject to any decision of the Court, a certificate under the hand of the Medical Officer of Health or of the mayor, chairperson, or chief executive of the local authority is sufficient evidence of the amount of the charge, the land subject to the charge, and the persons liable to pay the amount of the charge:
-- (c) The charge may be registered under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md):
-- (d) Except as hereinafter provided, the charge shall, on registration, have priority over all existing or subsequent mortgages, charges, or encumbrances howsoever created. Notwithstanding anything to the contrary in any other Act, if any land subject to the charge is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by this Act.
+- (a) if any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by a District Court on the application of any interested party, and the court's decision shall be final:
+- (b) subject to any decision of the court, a certificate under the hand of the medical officer of health or of the mayor, chairperson, or chief executive of the local authority is sufficient evidence of the amount of the charge, the land subject to the charge, and the persons liable to pay the amount of the charge:
+- (c) the charge may be registered under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md):
+- (d) except as hereinafter provided, the charge shall, on registration, have priority over all existing or subsequent mortgages, charges, or encumbrances howsoever created. Notwithstanding anything to the contrary in any other Act, if any land subject to the charge is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by this Act.
+
+1920 No 45 s 144
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” in subsection (1) were substituted for the words “Magistrates' Court”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Paragraph (b) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 132(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 132(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -7251,11 +7131,11 @@ Where by this Act any money is declared to be a charge on any land the following
 
 (2) All payments in connection with bursaries so established shall be paid out of money appropriated by Parliament for the purpose.
 
-(3) Without limiting the power to make regulations under section [117](#DLM307994) of this Act, it is hereby declared that regulations may be made under that section prescribing conditions, in addition to or in lieu of the condition referred to in subsection [(4)](#DLM308714) of this section, subject to which such bursaries shall be held and the circumstances in which and the persons by whom such bursaries may be cancelled or suspended.
+(3) Without limiting the power to make regulations under [section 117](#DLM307994), it is hereby declared that regulations may be made under that section prescribing conditions, in addition to or in lieu of the condition referred to in subsection (4), subject to which such bursaries shall be held and the circumstances in which and the persons by whom such bursaries may be cancelled or suspended.
 
-(4) Any person to whom a bursary is awarded under this section (in this section referred to as the bursar) may be required as a condition of receiving that bursary to sign a bond in a form to be determined by the Minister requiring him to pay to the Crown the sum therein specified if he makes default in the performance of any condition of the bond:
+(4) Any person to whom a bursary is awarded under this section (in this section referred to as the **bursar**) may be required as a condition of receiving that bursary to sign a bond in a form to be determined by the Minister requiring him to pay to the Crown the sum therein specified if he makes default in the performance of any condition of the bond:
 
-Provided that, in any case where the bursar is required, as a condition for the discharge of the bond, to render a period or periods of service, the said sum shall be reduced during the currency of the bond by an amount equivalent to the proportion that the service rendered by the bursar in accordance with the condition of the bond bears to the full period of service required for the discharge of the bond.
+provided that, in any case where the bursar is required, as a condition for the discharge of the bond, to render a period or periods of service, the said sum shall be reduced during the currency of the bond by an amount equivalent to the proportion that the service rendered by the bursar in accordance with the condition of the bond bears to the full period of service required for the discharge of the bond.
 
 (5) The Minister may require that such a bond shall also be signed by a parent or guardian, or by some person approved by the Minister, as surety; and in that event the bursar and such surety shall be jointly and severally liable thereunder.
 
@@ -7265,7 +7145,7 @@ Provided that, in any case where the bursar is required, as a condition for the 
 
 <details><summary>Amendment history</summary>
 
-- Section 132A was inserted, as from 3 November 1964, by section [13(1)](../1964/34-health-amendment-act-1964.md#DLM352253) Health Amendment Act 1964 (1964 No 34).
+- Section 132A: inserted, on 1 August 1965, by [section 13(1)](../1964/34-health-amendment-act-1964.md#DLM352253) of the Health Amendment Act 1964 (1964 No 34).
 
 </details>
 
@@ -7273,19 +7153,24 @@ Provided that, in any case where the bursar is required, as a condition for the 
 
 #### 133 Obstruction of officers
 
-Every person commits an offence against this Act who wilfully obstructs, hinders, or resists any person the execution of any powers conferred on him by or pursuant to this Act.
+Every person commits an offence against this Act who wilfully obstructs, hinders, or resists any person in the execution of any powers conferred on him by or pursuant to this Act.
+
+1920 No 45 s 135
 
 <a id="DLM308717"></a>
 
 #### 134 Failure to disclose name of owner or occupier
 
-(1) The occupier, or the agent of the owner, of any premises commits an offence against this Act if he refuses or wilfully fails to disclose or wilfully misstates the name and address of the owner of the premises when requested by the Medical Officer of Health or any Environmental Health Officer to state that name and address.
+(1) The occupier, or the agent of the owner, of any premises commits an offence against this Act if he refuses or wilfully fails to disclose or wilfully misstates the name and address of the owner of the premises when requested by the medical officer of health or any environmental health officer to state that name and address.
 
-(2) The owner of any premises commits an offence against this Act if he refuses or wilfully fails to disclose or wilfully misstates the name of the occupier of the premises when requested by a Medical Officer of Health or any Environmental Health Officer to state that name.
+(2) The owner of any premises commits an offence against this Act if he refuses or wilfully fails to disclose or wilfully misstates the name of the occupier of the premises when requested by a medical officer of health or any environmental health officer to state that name.
+
+1920 No 45 s 137
 
 <details><summary>Amendment history</summary>
 
-- The words “Environmental Health Officer” were substituted, as from 26 July 1988, for the word “Inspector” pursuant to section [2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) Health Amendment Act 1988 (1988 No 99).
+- Section 134(1): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
+- Section 134(2): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -7295,16 +7180,19 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 
 If in the performance of any duty imposed on him by or pursuant to this Act the owner of any premises is obstructed in any way by the occupier, or the occupier by the owner, the one who obstructs or hinders the other commits an offence against this Act.
 
+1920 No 45 s 138
+
 <a id="DLM308720"></a>
 
 #### 136 General penalty for offences
 
 Every person who commits an offence against this Act, or against any regulations made under this Act, for which no penalty is provided elsewhere than in this section is liable to a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued.
 
+1917 No 24 s 11; 1920 No 45 s 145(1)
+
 <details><summary>Amendment history</summary>
 
-- Section 136 was amended, as from 30 November 1964, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the figure “$500” for the figure “$100”.
-- Section 136 was amended, as from 30 November 1964, by section 9 Health Amendment Act 1979 (1979 No 64) by substituting the figure “$50” for the figure “$10”.
+- Section 136: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
 
 </details>
 
@@ -7313,6 +7201,8 @@ Every person who commits an offence against this Act, or against any regulations
 #### 137 Offences punishable on summary conviction
 
 Every offence against this Act or against any regulations or bylaws made under this Act shall be punishable on summary conviction.
+
+1917 No 24 s 11; 1920 No 45 s 145(2)
 
 <a id="DLM1412376"></a>
 
@@ -7483,17 +7373,19 @@ Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 Except so far as may be expressly provided in this Act, nothing in this Act shall be so construed as to limit or affect in any way the provisions of any other Act.
 
+1920 No 45 s 147
+
 <a id="DLM308725"></a>
 
 #### 139 Consequential amendments
 
-(1) The enactments specified in Schedule [6](#DLM308765) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 6](#DLM308765) are hereby amended in the manner indicated in that schedule.
 
-(2) Every reference in any other enactment to a Sanitary Inspector shall be deemed to be a reference to a City Health Inspector or, as the case may require, to a Borough Health Inspector, a Town District Health Inspector, a County Health Inspector, or a District Health Inspector.
+(2) Every reference in any other enactment to a sanitary inspector shall be deemed to be a reference to a city health inspector or, as the case may require, to a borough health inspector, a town district health inspector, a county health inspector, or a district health inspector.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by omitting the word “Road”.
+- Section 139(2): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -7501,19 +7393,20 @@ Except so far as may be expressly provided in this Act, nothing in this Act shal
 
 #### 140 Repeals and savings
 
-(1) The enactments specified in Schedule [7](#DLM308767) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 7](#DLM308767) are hereby repealed.
 
-(2) The regulations and notices specified in Schedule [8](#DLM308769) to this Act are hereby revoked.
+(2) The regulations and notices specified in [Schedule 8](#DLM308769) are hereby revoked.
 
-(3) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
+(3) Without limiting the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
 (4) *\[Repealed\]*
 
-(5) Any regulations made under the Social Hygiene Act 1917 and in force at the commencement of this Act shall be deemed to have been made under this Act and shall continue in force accordingly, except so far as any provision of those regulations is inconsistent with any provision of Part [3](#DLM307082) of this Act.
+(5) Any regulations made under the Social Hygiene Act 1917 and in force at the commencement of this Act shall be deemed to have been made under this Act and shall continue in force accordingly, except so far as any provision of those regulations is inconsistent with any provision of [Part 3](#DLM307082).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was repealed, as from 1 April 1970, by section 129(1) Mental Health Act 1969 (1969 No 16).
+- Section 140(3): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 140(4): repealed, on 1 April 1970, by section 129(1) of the Mental Health Act 1969 (1969 No 16).
 
 </details>
 
@@ -7521,79 +7414,160 @@ Except so far as may be expressly provided in this Act, nothing in this Act shal
 
 ## Schedule 1 Infectious diseases
 
-Section [2](#DLM305845)
+[s 2](#DLM305845)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 26 November 1982, by section 5 of the Health Amendment Act 1982 (1982 No 34).
+
+</details>
 
 <a id="DLM308730"></a>
 
 ### Part 1 Notifiable infectious diseases
 
-<a id="DLM308731"></a>
+<a id="DLM3533500"></a>
 
-###### Section A—Infectious diseases notifiable to Medical Officer of Health and local authority
+#### Section A Infectious diseases notifiable to medical officer of health and local authority
 
-- Acute gastroenteritis.
-- Campylobacteriosis.
-- Cholera.
-- Cryptosporidiosis.
-- Giardiasis.
-- Hepatitis A.
-- Legionellosis.
-- Listeriosis
-- Meningoencephalitis—primary amoebic.
-- Salmonellosis.
-- Shigellosis.
-- Typhoid and paratyphoid fever.
-- Yersiniosis.
+Acute gastroenteritis
 
-<a id="DLM308732"></a>
+Campylobacteriosis
 
-###### Section B—Infectious diseases notifiable to Medical Officer of Health
+Cholera
 
-- Acquired Immune Deficiency Syndrome
-- Anthrax.
-- Arboviral diseases.
-- Brucellosis.
-- Creutzfeldt Jakob Disease and other spongiform encephalopathies.
-- Diphtheria.
-- Enterobacter sakazakii invasive disease
-- Haemophilus influenza b.
-- Hepatitis B.
-- Hepatitis C.
-- Hepatitis (viral) not otherwise specified.
-- Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
-- Hydatid disease.
-- Invasive pneumococcal disease
-- Leprosy.
-- Leptospirosis.
-- Malaria.
-- Measles.
-- Mumps.
-- Non-seasonal influenza (capable of being transmitted between human beings)
-- Neisseria meningitidis invasive disease.
-- Pertussis.
-- Plague.
-- Poliomyelitis.
-- Rabies.
-- Rheumatic fever.
-- Rickettsial diseases.
-- Rubella.
-- Severe Acute Respiratory Syndrome.
-- Tetanus.
-- Viral heamorrhagic fevers.
-- Yellow fever.
+Cryptosporidiosis
+
+Giardiasis
+
+Hepatitis A
+
+Legionellosis
+
+Listeriosis
+
+Meningoencephalitis—primary amoebic
+
+Salmonellosis
+
+Shigellosis
+
+Typhoid and paratyphoid fever
+
+Yersiniosis
 
 <details><summary>Amendment history</summary>
 
-- This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
-- Section A of Part 1 was amended, as from 6 June 1996, by clause [2](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
-- Section B of Part 1 was amended, as from 6 June 1996, by clause [3](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
-- Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words “Acquired Immune Deficiency Syndrome”.
-- Section B of Part 1 was amended, as from 21 July 2005, by clause [3](../../../secondary-legislation/pco-drafted/2005/168-infectious-and-notifiable-disease-enterobacter-sakazakii-invasive-disease-order.md#DLM334341) Infectious and Notifiable Disease (Enterobacter sakazakii Invasive Disease) Order 2005 (SR 2005/168), by inserting the words “Enterobacter sakazakii invasive disease”.
-- Section B of Part 1 was amended, as from 12 February 2004, by clause [3](../../../secondary-legislation/pco-drafted/2004/8-infectious-and-notifiable-disease-highly-pathogenic-avian-influenza-order-2004.md#DLM240437) Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words “Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)”.
-- Schedule 1 Part 1 section B Invasive pneumococcal disease: inserted, on 16 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588106) of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
-- Schedule 1 Part 1 Section B Non-seasonal influenza inserted, at 4 pm on 29 April 2009, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
-- Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words “Rheumatic fever”.
-- Section B of Part 1 was amended, as from 1 April 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md#DLM187799) Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words “Severe Acute Respiratory Syndrome”.
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(c)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(d)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(e)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(f)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(g)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(h)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(i)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(j)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(k)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(l)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(m)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(n)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(o)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(p)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(q)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(r)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(1)(s)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section A: amended, on 6 June 1996, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+</details>
+
+<a id="DLM3533501"></a>
+
+#### Section B Infectious diseases notifiable to medical officer of health
+
+Acquired Immunodeficiency Syndrome
+
+Anthrax
+
+Arboviral diseases
+
+Brucellosis
+
+Creutzfeldt Jakob Disease and other spongiform encephalopathies
+
+Diphtheria
+
+*Enterobacter sakazakii* invasive disease
+
+Haemophilus influenzae b
+
+Hepatitis B
+
+Hepatitis C
+
+Hepatitis (viral) not otherwise specified
+
+Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)
+
+Hydatid disease
+
+Invasive pneumococcal disease
+
+Leprosy
+
+Leptospirosis
+
+Malaria
+
+Measles
+
+Mumps
+
+*Neisseria meningitidis* invasive disease
+
+Non-seasonal influenza (capable of being transmitted between human beings)
+
+Pertussis
+
+Plague
+
+Poliomyelitis
+
+Rabies
+
+Rheumatic fever
+
+Rickettsial diseases
+
+Rubella
+
+Severe Acute Respiratory Syndrome
+
+Tetanus
+
+Viral heamorrhagic fevers
+
+Yellow fever
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 Section B: amended, at 4 pm on 29 April 2009, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+- Schedule 1 Part 1 Section B: amended, on 16 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588106) of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+- Schedule 1 Part 1 Section B: amended, on 21 July 2005, by [clause 3](../../../secondary-legislation/pco-drafted/2005/168-infectious-and-notifiable-disease-enterobacter-sakazakii-invasive-disease-order.md#DLM334341) of the Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168).
+- Schedule 1 Part 1 Section B: amended, on 12 February 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/8-infectious-and-notifiable-disease-highly-pathogenic-avian-influenza-order-2004.md#DLM240437) of the Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8).
+- Schedule 1 Part 1 Section B: amended, on 1 April 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md#DLM187799) of the Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(c)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(d)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(e)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(f)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(g)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(h)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(i)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(j)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(1)(k)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 1 Section B: amended, on 6 June 1996, by [clause 3(2)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 </details>
 
@@ -7601,23 +7575,48 @@ Section [2](#DLM305845)
 
 ### Part 2 Other infectious diseases
 
-- Chancroid.
-- Gonorrhoeal infection.
-- Herpes simplex.
-- Impetigo contagiosa.
-- Influenza.
-- Non-specific urethritis.
-- Pediculosis.
-- Scabies.
-- Streptococcal infection Group A.
-- Syphilis.
-- Varicella-zoster infection.
-- Venereal granuloma.
+Chancroid
+
+Gonorrhoeal infection
+
+Herpes simplex
+
+Impetigo contagiosa
+
+Influenza
+
+Non-specific urethritis
+
+Pediculosis
+
+Scabies
+
+Streptococcal infection group A
+
+Syphilis
+
+Varicella-zoster infection
+
+Venereal granuloma
 
 <details><summary>Amendment history</summary>
 
-- This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
-- Part 2 was amended, as from 6 June 1996, by clause [4](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(c)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(d)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(e)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(f)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(g)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(h)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(i)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(j)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(k)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(l)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(m)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(n)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(o)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(2)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 </details>
 
@@ -7633,46 +7632,78 @@ Section [2](#DLM305845)
 
 <details><summary>Amendment history</summary>
 
-- Part 3 was inserted, as from 19 December 2006, by section [4(3)](../2006/86-health-amendment-act-2006.md#DLM404618) Health Amendment Act 2006 (2006 No 86).
-- Schedule 1 Part 3 non-seasonal influenza: added, at 4 pm on 29 April 2009, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+- Schedule 1 Part 3: inserted, on 19 December 2006, by [section 4(3)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Schedule 1 Part 3: amended, at 4 pm on 29 April 2009, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
 </details>
 
 <a id="DLM308746"></a>
 
-## Schedule 2 Diseases notifiable to Medical Officer of Health (other than notifiable infectious diseases)
+## Schedule 2 Diseases notifiable to medical officer of health (other than notifiable infectious diseases)
 
-Section [2](#DLM305845)
-
-<a id="DLM308747"></a>
-
-###### Section A—Conditions arising from occupation
-
-- Cysticercosis
-- Taeniasis
-- Trichinosis
-- Decompression sickness
-- Lead absorption equal to or in excess of 15μg/dl
-- Poisoning arising from chemical contamination of environment
-
-<a id="DLM308748"></a>
-
-###### Section B—Other conditions
-
-- Cysticercosis
-- Decompression sickness
-- Lead absorption equal to or in excess of 0.48 µmol/l
-- Poisoning arising from chemical contamination of environment.
-- Taeniasis.
-- Trichinosis.
+[s 2](#DLM305845)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was substituted, as from 26 November 1982, by section 6 Health Amendment Act 1982 (1982 No 34).
-- Section A was amended, as from 6 June 1996, by clause [5](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) Infectious and Notifiable Diseases Order 1996 (SR 1996/92) by omitting all the items.
-- Section A was amended by clause [5(2)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) Infectious and Notifiable Diseases Order 1996 (SR 1996/92) by inserting items relating to “Cysticercosis”, “Taeniasis”, “Decompression sickness”, “Lead absorption equal to or in excess of 15μg/dl”, and “Poisoning arising from chemical contamination of environment”.
-- Section B was amended, as from 6 June 1996, by clause [5](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) Infectious and Notifiable Diseases Order 1996 (SR 1996/92) by omitting various items, and inserting items relating to “Decompression sickness” and “Lead absorption equal to or in excess of 15μg/dl”.
-- Section B was amended, as from 3 September 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/202-infectious-and-notifiable-diseases-order-2007.md#DLM443051) Infectious and Notifiable Diseases Order 2007 (SR 2007/202) by substituting “Lead absorption equal to or in excess of 0.48 µmol/l” for “Lead absorption equal to or in excess of 15 µg/dl”.
+- Schedule 2: replaced, on 26 November 1982, by section 6 of the Health Amendment Act 1982 (1982 No 34).
+
+</details>
+
+<a id="DLM3533502"></a>
+
+#### Section A Conditions arising from occupation
+
+Cysticercosis
+
+Decompression sickness
+
+Lead absorption equal to or in excess of 15μg/dl
+
+Poisoning arising from chemical contamination of environment
+
+Taeniasis
+
+Trichinosis
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Section A: amended, on 6 June 1996, by [clause 5(1)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section A: amended, on 6 June 1996, by [clause 5(2)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+</details>
+
+<a id="DLM3533503"></a>
+
+#### Section B Other conditions
+
+Cysticercosis
+
+Decompression sickness
+
+Lead absorption equal to or in excess of 0.48 µmol/ℓ
+
+Poisoning arising from chemical contamination of environment
+
+Taeniasis
+
+Trichinosis
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Section B: amended, on 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/202-infectious-and-notifiable-diseases-order-2007.md#DLM443051) of the Infectious and Notifiable Diseases Order 2007 (SR 2007/202).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(c)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(d)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(e)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(f)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(g)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(h)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(i)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(j)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(k)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(3)(l)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+- Schedule 2 Section B: amended, on 6 June 1996, by [clause 5(4)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209673) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 </details>
 
@@ -7680,32 +7711,51 @@ Section [2](#DLM305845)
 
 ## Schedule 3 Offensive trades
 
-Section [2](#DLM305845)
+[s 2](#DLM305845)
 
-|  |  |
-| --- | --- |
-|  | Gut scraping and treating. |
-| Blood or offal treating. |  |
-| Bone boiling or crushing. | Nightsoil collection and disposal. |
-|  |  |
-| Collection and storage of used bottles for sale. | Refuse collection and disposal. |
-| Dag crushing. | Septic tank desludging and disposal of sludge. |
-| Fellmongering. |  |
-| Fish cleaning. | Slaughtering of animals for any purpose other than human consumption. |
-| Fish curing. |  |
-| Flax pulping. |  |
-| Flock manufacturing, or teasing of textile materials for any purpose. | Storage, drying, or preserving of bones, hides, hoofs, or skins. |
-|  | Tallow melting. |
-| Tanning. | Wood pulping. |
-|  | Wool scouring. |
+Blood or offal treating
+
+Bone boiling or crushing
+
+Collection and storage of used bottles for sale
+
+Dag crushing
+
+Fellmongering
+
+Fish cleaning
+
+Fish curing
+
+Flax pulping
+
+Flock manufacturing, or teasing of textile materials for any purpose
+
+Gut scraping and treating
+
+Nightsoil collection and disposal
+
+Refuse collection and disposal
+
+Septic tank desludging and disposal of sludge
+
+Slaughtering of animals for any purpose other than human consumption
+
+Storage, drying, or preserving of bones, hides, hoofs, or skins
+
+Tallow melting
+
+Tanning
+
+Wood pulping
+
+Wool scouring
 
 <details><summary>Amendment history</summary>
 
-- “Chemical works”: omitted, as from 25 October 1960, by section 5(1) Health Amendment Act 1960 (1960 No 96).
-- “Dag crushing”: inserted, as from 1 June 1959, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) Offensive Trades Order 1959 (SR 1959/79).
-- “Septic tank desludging and disposal of sludge”: inserted, as from 1 June 1959, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) Offensive Trades Order 1959 (SR 1959/79).
-- “Wool scouring”: inserted, as from 1 June 1959, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) Offensive Trades Order 1959 (SR 1959/79).
-- The following items were omitted, as from 1 April 1974, by section 56(1) Clean Air Act 1972 (1972 No 31): “Boiling of linseed oil”; “Glue manufacturing”; “Manure works”; “Refining of fuel oils”; “Refining of lubricating oils”; “Reconditioning of fuel oils”; “Reconditioning of lubricating oils”; “Soap manufacturing”; “Varnish manufacture”.
+- Schedule 3: amended, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Schedule 3: amended, on 25 October 1960, by section 5(1) of the Health Amendment Act 1960 (1960 No 96).
+- Schedule 3: amended, on 1 June 1959, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) of the Offensive Trades Order 1959 (SR 1959/79).
 
 </details>
 
@@ -7713,11 +7763,11 @@ Section [2](#DLM305845)
 
 ## Schedule 4 Chemical works
 
-Section [2](#DLM305845)
+[s 2](#DLM305845)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Schedule 4: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -7725,11 +7775,11 @@ Section [2](#DLM305845)
 
 ## Schedule 5 Noxious or offensive gases
 
-Section [2](#DLM305845)
+[s 2](#DLM305845)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Schedule 5: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
 
 </details>
 
@@ -7737,84 +7787,320 @@ Section [2](#DLM305845)
 
 ## Schedule 6 Enactments amended
 
-Section [139(1)](#DLM308725)
+[s 139](#DLM308725)
 
-<details><summary>Amendment history</summary>
+<a id="DLM4655845"></a>
 
-- Schedule 6 was impliedly repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
+#### Counties Act 1956 (1956 No 64)
 
-</details>
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4655846"></a>
+
+#### Municipal Corporation Act 1954 (1954 No 76)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM308767"></a>
 
 ## Schedule 7 Enactments repealed
 
-Section [140(1)](#DLM308727)
+[s 140(1)](#DLM308727)
 
-- 1911, No 6—The Mental Health Act 1911: Paragraph (a) of subsection (1) of section 41, and subsection (2) of that section, and section 78. (1931 Reprint, Vol V, pp 762, 775.)
-- 1917, No 24—The Social Hygiene Act 1917. (1931 Reprint, Vol VI, p 1125.)
-- 1920, No 45—The Health Act 1920. (1931 Reprint Vol VI, p 1061.)
-- 1921, No 5—The Finance Act 1921: Section 21. (1931 Reprint, Vol VI, p 1117.)
-- 1926, No 18—The Hospitals Act 1926: Section 100. (1931 Reprint, Vol III, p 768).
-- 1938, No 7—The Social Security Act 1938: Subsection (2) of section 77.
-- 1940, No 17—The Health Amendment Act 1940.
-- 1941, No 26—The Statutes Amendment Act 1941: Section 31.
-- 1943, No 20—The [Statutes Amendment Act 1943](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1943/20-statutes-amendment-act-1943.md): Section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1943/20-statutes-amendment-act-1943.md).
-- 1945, No 40—The [Statutes Amendment Act 1945](../1945/40-statutes-amendment-act-1945.md#DLM238797): Section [32](../1945/40-statutes-amendment-act-1945.md#DLM239141).
-- 1947, No 52—The Health Amendment Act 1947.
-- 1949, No 42—The Radioactive Substances Act 1949: Section 24.
-- 1949, No 51—The [Statutes Amendment Act 1949](../1949/51-statutes-amendment-act-1949.md#DLM260009): Section [23](../1949/51-statutes-amendment-act-1949.md#DLM260074).
-- 1951, No 44—The Health Amendment Act 1951.
-- 1951, No 49—The Hospitals Amendment Act 1951: Section 7.
-- 1951, No 79—The [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952): So much of Schedule [2](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM265254) as relates to the Health Act 1920.
-- 1954, No 55—The Health Amendment Act 1954.
+<a id="DLM4655847"></a>
 
-<details><summary>Amendment history</summary>
+#### Cemeteries Act 1908 (1908 No 19)
 
-- Items 1908 No 19 and 1950 No 42 were omitted, as from 1 April 1965, by section [61(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355885) Burial and Cremation Act 1964 (1964 No 75).
+*Amendment(s) incorporated in the Act(s).*
 
-</details>
+<a id="DLM4655848"></a>
+
+#### Cemeteries Amendment Act 1950 (1950 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534000"></a>
+
+#### Fees and Travelling Allowances Act 1951 (1951 No 79)
+
+*Amendment(s) incorporated in the [Act(s)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM265254).*
+
+<a id="DLM3534001"></a>
+
+#### Finance Act 1921 (1921 No 5) (1931 Reprint, Vol VI, p 1117)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534002"></a>
+
+#### Health Act 1920 (1920 No 45) (1931 Reprint, Vol VI, p 1061)
+
+<a id="DLM3534003"></a>
+
+#### Health Amendment Act 1940 (1940 No 17)
+
+<a id="DLM3534004"></a>
+
+#### Health Amendment Act 1947 (1947 No 52)
+
+<a id="DLM3534005"></a>
+
+#### Health Amendment Act 1951 (1951 No 44)
+
+<a id="DLM3534006"></a>
+
+#### Health Amendment Act 1954 (1954 No 55)
+
+<a id="DLM3534007"></a>
+
+#### Hospitals Act 1926 (1926 No 18) (1931 Reprint, Vol III, p 768)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534008"></a>
+
+#### Hospitals Amendment Act 1951 (1951 No 49)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534009"></a>
+
+#### Mental Health Act 1911 (1911 No 6) (1931 Reprint, Vol V, pp 762, 775)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534010"></a>
+
+#### Radioactive Substances Act 1949 (1949 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534011"></a>
+
+#### Social Hygiene Act 1917 (1917 No 24) (1931 Reprint, Vol VI, p 1125)
+
+<a id="DLM3534012"></a>
+
+#### Social Security Act 1938 (1938 No 7) (Reprinted 1948, Vol II, p 1299)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534013"></a>
+
+#### Statutes Amendment Act 1941 (1941 No 26)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3534014"></a>
+
+#### Statutes Amendment Act 1943 (1943 No 20)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1943/20-statutes-amendment-act-1943.md).*
+
+<a id="DLM3534015"></a>
+
+#### Statutes Amendment Act 1945 (1945 No 40)
+
+*Amendment(s) incorporated in the [Act(s)](../1945/40-statutes-amendment-act-1945.md#DLM239141).*
+
+<a id="DLM3534016"></a>
+
+#### Statutes Amendment Act 1949 (1949 No 51)
+
+*Amendment(s) incorporated in the [Act(s)](../1949/51-statutes-amendment-act-1949.md#DLM260074).*
 
 <a id="DLM308769"></a>
 
 ## Schedule 8 Regulations and notices revoked
 
-Section [140(2)](#DLM308727)
+[s 140(2)](#DLM308727)
 
-| Title | *Gazette* Reference or Statutory Regulations Serial Number |
-| --- | --- |
-| Declaration as to Notifiable Infectious Diseases | *Gazette*, 3 March 1921, Vol I, p 620. |
-| Impetigo Contagiosa Declared to be an Infectious Disease | *Gazette*, 3 March 1921, Vol I, p 620. |
-| Regulations under s 48 of the Health Act 1920 | *Gazette*, 25 August 1921, Vol II, p 2188. |
-| Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 | *Gazette*, 1 December 1921, Vol III, p 2851. |
-| Declaring Carpet Beating to be an Offensive Trade Under the Heath Act 1920 | *Gazette*, 13 April 1922, Vol I, p 1066. |
-| Regulations as to Appeals from Closing Orders under the Health Act 1920 | *Gazette*, 27 April 1922, Vol I, p 1206. |
-| Amended Declaration as to Notifiable Infectious Diseases | *Gazette*, 15 June 1922, Vol II, p 1611. |
-| Pediculosis Declared to be an Infectious Disease | *Gazette*, 3 August 1922, Vol II, p 1956. |
-| Eclampsia Declared to be a Notifiable Disease | *Gazette*, 19 April 1923, Vol I, p 1061. |
-| Declaration as to Notifiable Infectious Disease | *Gazette*, 11 September 1924, Vol III, p 2149. |
-| Declaration as to Notifiable Diseases | *Gazette*, 4 December 1924, Vol III, p 2868. |
-| Declaration as to Notifiable Infectious Disease | *Gazette*, 1 April 1926, Vol I, p 868. |
-| Declaration as to Notifiable Infectious Disease | *Gazette*, 6 February 1930, Vol I, p 357. |
-| Amended Declaration as to Notifiable Infectious Disease | *Gazette*, 19 February 1931, Vol I, p 388. |
-| Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 | *Gazette*, 9 November 1933, Vol III, p 2720. |
-| Declaration as to Infectious Disease | *Gazette*, 14 December 1933, Vol III, p 3338. |
-| Declaration as to Notifiable Infectious Disease | *Gazette*, 14 December 1933, Vol III, p 3338. |
-| Declaration as to Infectious Disease | *Gazette*, 13 December 1934, Vol III, p 4178. |
-| Declaration as to Notifiable Infectious Disease | *Gazette*, 13 December 1934, Vol III, p 4178. |
-| Extension of Health Act 1920, Schedule 3 (Offensive Trades) | 1936/92. |
-| The Sanitary Works Regulations 1936 | 1937/103. |
-| The Sanitary Works Regulations 1938 | 1938/129. |
-| The Sanitary Works Regulations 1941 | 1941/16. |
-| The Notifiable Diseases Order 1944 | 1944/79. |
-| The Offensive Trades Notice 1945 | 1945/16. |
-| The Communicable Diseases Notice 1951 | 1951/282. |
-| The Notifiable Infectious Diseases Notice 1952 | 1952/113. |
-| The Notifiable Diseases Notice 1953 | 1953/31. |
-| The Infectious Diseases Notice 1954 | 1954/58. |
-| Revocation of Notifiable Infectious Diseases Notice | 1955/48. |
-| The Infectious Diseases Notice 1955 | 1955/172. |
-| The Notifiable Infectious Diseases Notice 1956 | 1956/41. |
+<a id="DLM3533504"></a>
+
+#### Amended Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1931, p 388)
+
+<a id="DLM3533505"></a>
+
+#### Amended Declaration as to Notifiable Infectious Diseases (*Gazette* Vol II 1922, p 1611)
+
+<a id="DLM3533506"></a>
+
+#### Communicable Diseases Notice 1951 (SR 1951/282)
+
+<a id="DLM3533507"></a>
+
+#### Declaration as to Infectious Disease (*Gazette* Vol III 1933, p 3338)
+
+<a id="DLM3533508"></a>
+
+#### Declaration as to Infectious Disease (*Gazette* Vol III 1934, p 4178)
+
+<a id="DLM3533509"></a>
+
+#### Declaration as to Notifiable Diseases (*Gazette* Vol III 1924, p 2868)
+
+<a id="DLM3533510"></a>
+
+#### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1924, p 2149)
+
+<a id="DLM3533511"></a>
+
+#### Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1926, p 868)
+
+<a id="DLM3533512"></a>
+
+#### Declaration as to Notifiable Infectious Disease (*Gazette* Vol I 1930, p 357)
+
+<a id="DLM3533513"></a>
+
+#### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1933, p 3338)
+
+<a id="DLM3533514"></a>
+
+#### Declaration as to Notifiable Infectious Disease (*Gazette* Vol III 1934, p 4178)
+
+<a id="DLM3533515"></a>
+
+#### Declaration as to Notifiable Infectious Diseases (*Gazette* Vol I 1921, p 620)
+
+<a id="DLM3533516"></a>
+
+#### Declaring Carpet Beating to be an Offensive Trade Under the Heath Act 1920 (*Gazette* Vol I 1922, p 1066)
+
+<a id="DLM3533517"></a>
+
+#### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 (*Gazette* Vol III 1921, p 2851)
+
+<a id="DLM3533518"></a>
+
+#### Declaring Certain Trades to be Offensive Trades Under the Health Act 1920 (*Gazette* Vol III 1933, p 2720)
+
+<a id="DLM3533519"></a>
+
+#### Eclampsia Declared to be a Notifiable Disease (*Gazette* Vol I 1923, p 1061)
+
+<a id="DLM3533520"></a>
+
+#### Extension of Health Act 1920, Schedule 3 (Offensive Trades) (SR 1936/92)
+
+<a id="DLM3533521"></a>
+
+#### Impetigo Contagiosa Declared to be an Infectious Disease (*Gazette* Vol I 1921, p 620)
+
+<a id="DLM3533522"></a>
+
+#### Infectious Diseases Notice 1954 (SR 1954/58)
+
+<a id="DLM3533523"></a>
+
+#### Infectious Diseases Notice 1955 (SR 1955/172)
+
+<a id="DLM3533524"></a>
+
+#### Notifiable Diseases Notice 1953 (SR 1953/31)
+
+<a id="DLM3533525"></a>
+
+#### Notifiable Diseases Order 1944 (SR 1944/79)
+
+<a id="DLM3533526"></a>
+
+#### Notifiable Infectious Diseases Notice 1952 (SR 1952/113)
+
+<a id="DLM3533527"></a>
+
+#### Notifiable Infectious Diseases Notice 1956 (SR 1956/41)
+
+<a id="DLM3533528"></a>
+
+#### Offensive Trades Notice 1945 (SR 1945/16)
+
+<a id="DLM3533529"></a>
+
+#### Pediculosis Declared to be an Infectious Disease (*Gazette* Vol II 1922, p 1956)
+
+<a id="DLM3533530"></a>
+
+#### Regulations as to Appeals from Closing Orders under the Health Act 1920 (*Gazette* Vol I 1922, p 1206)
+
+<a id="DLM3533531"></a>
+
+#### Regulations under section 48 of the Health Act 1920 (*Gazette* Vol II 1921, p 2188)
+
+<a id="DLM3533532"></a>
+
+#### Revocation of Notifiable Infectious Diseases Notice (SR 1955/48)
+
+<a id="DLM3533533"></a>
+
+#### Sanitary Works Regulations 1936 (SR 1937/103)
+
+<a id="DLM3533534"></a>
+
+#### Sanitary Works Regulations 1938 (SR 1938/129)
+
+<a id="DLM3533535"></a>
+
+#### Sanitary Works Regulations 1941 (SR 1941/16)
+
+**Health (National Cervical Screening Programme) Amendment Act 2004**
+
+2004-03-07
+
+see section 2
+
+<a id="DLM4703000"></a>
+
+#### 1 Title
+
+(1) This Act is the [Health (National Cervical Screening Programme) Amendment Act 2004](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238112).
+
+(2) In this Act, the Health Act 1956 is called “the principal Act”.
+
+## Part 1 Preliminary provision
+
+<a id="DLM4703002"></a>
+
+#### 2 Commencement
+
+(1) This section, section 112C of the principal Act (as inserted by section 4 of this Act), and section 6, come into force on 1 July 2004.
+
+(2) The rest of this Act comes into force 12 months after the date on which this Act receives the Royal assent.
+
+## Part 2 Amendments to principal Act and transitional provisions
+
+<a id="DLM4703006"></a>
+
+#### 6 Transitional provision
+
+(1) To avoid doubt, and without limiting their rights and obligations under this Part, every person who, immediately before the commencement of this section, was employed by the Director-General under the State Sector Act 1988 to work in the NCSP continues to be employed under, and governed by, that Act.
+
+(2) The NCSP manager must take reasonable steps to ensure that information about the programme and the effect of this Act is made available to women who have results included on the NCSP register.
+
+(3) Despite section 74A(5) of the principal Act, information on the NCSP register that identifies a woman may be disclosed for the purpose of enabling information to be provided to women under subsection (2).
+
+(4) For the purposes of this section,—
+
+**NCSP** means the programme that, at the date of commencement of this section, is operated by the Ministry of Health and known as the National Cervical Screening Programme
+
+**NCSP manager** means—
+
+- (a) the person appointed under section 112C(3) as the NCSP manager; or,
+- (b) if no person has been appointed as the NCSP manager, the Director-General
+
+**NCSP register** means the register maintained under section 74A of the principal Act.
+
+<a id="DLM4703013"></a>
+
+#### 7 Further transitional provision relating to enrolment in NCSP
+
+(1) The NCSP register is the same register that was maintained under section 74A of the principal Act immediately before the commencement of this section.
+
+(2) Every woman who, immediately before the commencement of this section, had results included on the NCSP register is deemed to have been enrolled in the NCSP in accordance with section 112E.
+
+(3) To avoid doubt, subsection (2) applies to a woman who, before the commencement of this section, requested that 1 or more results that relate to her not be included on the NCSP register, but did not request that all results that relate to her be removed from that register.
+
+(4) If the NCSP manager knows that a woman, before the commencement of this section, requested that all results that relate to her be removed from the NCSP register, the NCSP manager must take reasonable steps to deal with all information held by the NCSP relating to that woman in accordance with section 112H as if that woman had cancelled her enrolment in the NCSP under section 112G(1).
 
 **Health (Drinking Water) Amendment Act 2007**
 
@@ -7826,50 +8112,52 @@ see section 2
 
 #### 1 Title
 
-This Act is the Health (Drinking Water) Amendment Act 2007.
+This Act is the [Health (Drinking Water) Amendment Act 2007](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969834).
 
 <a id="DLM1413101"></a>
 
 #### 2 Commencement
 
-(1) [Section 6](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969844) of this Act comes into force on 1 July 2013.
+(1) Section 6 comes into force on 1 July 2013.
 
 (2) The rest of this Act comes into force on 1 July 2008.
+
+## Part 1 Amendments to principal Act
 
 <a id="DLM1413103"></a>
 
 #### 11 Existing drinking-water register continues
 
-Every person who is entered on the Ministry's register of community drinking-water suppliers in New Zealand immediately before the commencement of this section is deemed to be registered as a drinking-water supplier under [section 69K](#DLM1410267) of the principal Act (as inserted by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of this Act).
+Every person who is entered on the Ministry's register of community drinking-water suppliers in New Zealand immediately before the commencement of this section is deemed to be registered as a drinking-water supplier under section 69K of the principal Act (as inserted by section 7 of this Act).
 
 <a id="DLM1413104"></a>
 
 #### 12 Existing register of recognised laboratories continues
 
-Every laboratory that is entered on the Ministry's register of recognised laboratories immediately before the commencement of this section is deemed to be registered as a recognised laboratory under [section 69ZY(4)](#DLM1410312) of the principal Act (as inserted by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of this Act).
+Every laboratory that is entered on the Ministry's register of recognised laboratories immediately before the commencement of this section is deemed to be registered as a recognised laboratory under section 69ZY(4) of the principal Act (as inserted by section 7 of this Act).
 
 <a id="DLM1413105"></a>
 
 #### 13 Existing register of accredited drinking-water assessors continues
 
-Every person or agency who is entered on the Ministry's register of accredited drinking-water assessors immediately before the commencement of this section is deemed to be registered as an accredited drinking-water assessor under [section 69ZX](#DLM1410310) of the principal Act (as inserted by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of this Act).
+Every person or agency who is entered on the Ministry's register of accredited drinking-water assessors immediately before the commencement of this section is deemed to be registered as an accredited drinking-water assessor under section 69ZX of the principal Act (as inserted by section 7 of this Act).
 
 <a id="DLM1413106"></a>
 
 #### 14 Existing standards deemed to be issued
 
-(1) The Drinking-water Standards for New Zealand 2005, published in September 2005 by the Ministry of Health (the **2005 Standards**), are deemed to have been issued in accordance with [Part 2A](#DLM1409671) of the principal Act (as inserted by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of this Act).
+(1) The *Drinking-water Standards for New Zealand 2005*, published in September 2005 by the Ministry of Health (the **2005 Standards**), are deemed to have been issued in accordance with Part 2A of the principal Act (as inserted by section 7 of this Act).
 
 (2) However,—
 
 - (a) subject to subparagraph (b) any guidelines referred to and incorporated in those standards do not impose any obligation on any person to comply with those guidelines; but
-- (b) those parts of the standards identified as guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water must be taken into account when assessing whether the requirements of [section 69W](#DLM1410281) of the principal Act (as inserted by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of this Act) have been complied with.
+- (b) those parts of the standards identified as guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water must be taken into account when assessing whether the requirements of section 69W of the principal Act (as inserted by section 7 of this Act) have been complied with.
 
-(3) Despite subsections (1) and (2), drinking-water suppliers may elect to comply with the Drinking-Water Standards for New Zealand 2000, published in 2000 (the **2000 Standards**) for all or any part of the specified period (as defined in subsection (6)).
+(3) Despite subsections (1) and (2), drinking-water suppliers may elect to comply with the *Drinking-Water Standards for New Zealand 2000*, published in 2000 (the **2000 Standards**) for all or any part of the specified period (as defined in subsection (6)).
 
 (4) A drinking water supplier may—
 
-- (a) make an election under subsection (3) only in the period before [section 69S](#DLM1410277) begins to apply to that supplier; and
+- (a) make an election under subsection (3) only in the period before section 69S begins to apply to that supplier; and
 - (b) make an election by giving written notice of the election to the Director-General; and
 - (c) at any time revoke an election made under subsection (3), in which case this Part continues to apply as if the election had not been made.
 
@@ -7879,6 +8167,21 @@ Every person or agency who is entered on the Ministry's register of accredited d
 - (b) the other provisions of this Part apply as if the standards in force were the 2000 Standards.
 
 (6) In this section, **specified period** means a period beginning with the commencement of this section and ending on 31 December 2014.
+
+<a id="DLM4683200"></a>
+
+#### 15 Annual report to Parliament on implementation issues
+
+(1) The Minister must, on or before 30 June in 2010, 2011, 2012, 2013, and 2014, report to Parliament on—
+
+- (a) progress in implementing the provisions of the Health (Drinking Water) Amendment Act 2007; and
+- (b) any problems or issues arising out of the provisions of that Act, the drinking-water standards, and the implementation or enforcement of those provisions and standards; and
+- (c) any problems or issues associated with the funding of changes required by those provisions and standards (whether identified in local authority plans or assessments or otherwise).
+
+(2) For the purposes of enabling the Minister to carry out his or her functions under this section, the Minister must appoint an advisory committee whose members collectively—
+
+- (a) have expertise in technical aspects of drinking-water supply and sanitary safety; and
+- (b) are representative of the organisations, groups, or sectors of the economy with a particular interest in the operation of the law relating to the supply of drinking water.
 
 **Human Tissue Act 2008**
 
@@ -7890,15 +8193,15 @@ see section 2
 
 #### 1 Title
 
-This Act is the Human Tissue Act 2008.
+This Act is the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935).
 
 <a id="DLM1704979"></a>
 
 #### 2 Commencement
 
-(1) [Sections 1](#DLM1704978), [2](#DLM1704979), and [89](../2008/28-human-tissue-act-2008.md#DLM1154302) come into force on the day after the date on which this Act receives the Royal assent.
+(1) Sections 1, 2, and 89 come into force on the day after the date on which this Act receives the Royal assent.
 
-(2) [Sections 87](../2008/28-human-tissue-act-2008.md#DLM1154299) and [88](../2008/28-human-tissue-act-2008.md#DLM1154301), and the heading above section 87, come into force as provided by [section 89](../2008/28-human-tissue-act-2008.md#DLM1154302).
+(2) Sections 87 and 88, and the heading above section 87, come into force as provided by section 89.
 
 (3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
@@ -7916,31 +8219,35 @@ This Act is the Human Tissue Act 2008.
 
 #### 94 Exemptions under section 92E(1) of Health Act 1956
 
-(1) This section applies to notices given under [section 92E(1)](#DLM307422) of the Health Act 1956 if those notices were in force immediately before the repeal of [Part 3A](#DLM307296) of that Act.
+(1) This section applies to notices given under section 92E(1) of the Health Act 1956 if those notices were in force immediately before the repeal of Part 3A of that Act.
 
-(2) On and after that repeal, those notices must be treated as if they were given under [section 60](../2008/28-human-tissue-act-2008.md#DLM1154244) (exemptions), and may be revoked, varied, or added to, under that section accordingly.
+(2) On and after that repeal, those notices must be treated as if they were given under section 60 (exemptions), and may be revoked, varied, or added to, under that section accordingly.
 
 <a id="DLM1704965"></a>
 
 #### 95 Entities appointed under Health Act 1956 to collect and distribute blood and controlled human substances
 
-(1) This section applies to appointments under [section 92H](#DLM307436) of the Health Act 1956 if those appointments were in force immediately before the repeal of [Part 3A](#DLM307296) of that Act.
+(1) This section applies to appointments under section 92H of the Health Act 1956 if those appointments were in force immediately before the repeal of Part 3A of that Act.
 
-(2) On and after that repeal, those appointments must be treated as if they were made under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) (appointed entities to collect and distribute blood and controlled human substances), and may be revoked, varied, or added to, under that section accordingly.
+(2) On and after that repeal, those appointments must be treated as if they were made under section 63 (appointed entities to collect and distribute blood and controlled human substances), and may be revoked, varied, or added to, under that section accordingly.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Health Act 1956. The eprint incorporates all the amendments to the Act as at 29 November 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Health Act 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 About this eprint
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Editorial and format changes
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
@@ -7948,12 +8255,148 @@ Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2
 
 [Health (Non-Seasonal Influenza) Order 2009](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008600) (SR 2009/113)
 
+Policing Act 2008 (2008 No 72): [section 116(a)(i), (ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
 [Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588100) (SR 2008/312)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Human Tissue Act 2008 (2008 No 28): [sections 92](../2008/28-human-tissue-act-2008.md#DLM1154311) and [93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312)
+Human Tissue Act 2008 (2008 No 28): [sections 92](../2008/28-human-tissue-act-2008.md#DLM1154311), [93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312)
 
 [Health (Drinking Water) Amendment Act 2007](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969834) (2007 No 92)
 
+[Infectious and Notifiable Diseases Order 2007](../../../secondary-legislation/pco-drafted/2007/202-infectious-and-notifiable-diseases-order-2007.md#DLM443043) (SR 2007/202)
+
 [Health Amendment Act 2006](../2006/86-health-amendment-act-2006.md#DLM404611) (2006 No 86)
+
+Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
+
+Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168)
+
+[Health Amendment Act 2005](../2005/34-health-amendment-act-2005.md#DLM341206) (2005 No 34)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
+
+Local Government Act 1974 Amendment Act 2004 (2004 No 64): [section 21](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304012)
+
+Corrections Act 2004 (2004 No 50):[section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8)
+
+[Health (National Cervical Screening Programme) Amendment Act 2004](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238112) (2004 No 3)
+
+Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
+
+Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
+
+[Health Amendment Act 1998](../1998/86-health-amendment-act-1998.md#DLM428176) (1998 No 86)
+
+Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
+
+Infectious and Notifiable Diseases Order 1996 (SR 1996/92)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160)
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Health and Disability Services Amendment Act 1995 (1995 No 84): [sections 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289), [13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908)
+
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [sections 4(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835), [6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
+
+Health Amendment Act (No 3) 1994 (1994 No 137)
+
+Health Amendment Act (No 2) 1994 (1994 No 133)
+
+Health Amendment Act (No 3) 1993 (1993 No 71)
+
+Health Amendment Act (No 2) 1993 (1993 No 32)
+
+[Health Amendment Act 1993](../1993/24-health-amendment-act-1993.md#DLM295786) (1993 No 24)
+
+Health and Safety in Employment Act 1992 (1992 No 96): [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+Building Act 1991 (1991 No 150): section 92(1)
+
+Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Sale of Liquor Act 1989 (1989 No 63): [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+[Health Amendment Act 1988](../1988/99-health-amendment-act-1988.md#DLM132540) (1988 No 99)
+
+Health Amendment Act (No 2) 1987 (1987 No 194)
+
+[Health Amendment Act 1987](../1987/10-health-amendment-act-1987.md#DLM101365) (1987 No 10)
+
+Health Amendment Act 1982 (1982 No 34)
+
+Clean Air Amendment Act 1982 (1982 No 31): section 27
+
+Summary Offences Act 1981 (1981 No 113): [section 51(3)](../1981/113-summary-offences-act-1981.md#DLM53759)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
+
+District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Health Amendment Act 1979 (1979 No 64)
+
+Local Government Amendment Act 1979 (1979 No 59): [sections 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672), [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673)
+
+Health Amendment Act 1978 (1978 No 96)
+
+Health Amendment Act 1976 (1976 No 91)
+
+Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69): [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+Children and Young Persons Act 1974 (1974 No 72): section 109
+
+Health Amendment Act 1973 (1973 No 111)
+
+Health Amendment Act 1972 (1972 No 65)
+
+Clean Air Act 1972 (1972 No 31): section 56(1), (2), (4)
+
+Health Amendment Act 1971 (1971 No 100)
+
+Mental Health Act 1969 (1969 No 16): section 129(1)
+
+Health Amendment Act 1967 (1967 No 78)
+
+Health Amendment Act 1964 (1964 No 34)
+
+Health Amendment Act 1962 (1962 No 76)
+
+Health Amendment Act 1960 (1960 No 96)
+
+Offensive Trades Order 1959 (SR 1959/79): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md)
+
+Health Act 1956 (1956 No 65): [section 22J](#DLM306676)
