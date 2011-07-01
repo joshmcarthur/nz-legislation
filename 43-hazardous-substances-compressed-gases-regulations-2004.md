@@ -2,6 +2,7 @@
 title: "Hazardous Substances (Compressed Gases) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/43"
 number: "SR 2004/43"
+made: "2004-03-01"
 gazetted: "2004-03-04"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2004-03-04"
 
 # Hazardous Substances (Compressed Gases) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/43/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/43/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry for the Environment.
+**Version as at:** 1 July 2011
 
-Pursuant to section [140(1)(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385106) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with section [141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 1st day of March 2004
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry for the Environment.
+
+Pursuant to [section 140(1)(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385106) of the Hazardous Substances and New Organisms Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with [section 141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
+
+**Regulations**
 
 <a id="DLM244066"></a>
 
@@ -45,49 +62,43 @@ In these regulations, unless the context otherwise requires,—
 
 **AGA** means an Australian Gas Association standard
 
-**AGA 205** means the Australian Gas Association standard on Approved Requirements for Regulators for Use with LP Gases in the Vapour Phase
+**AGA 205** means the Australian Gas Association standard on *Approved Requirements for Regulators for Use with LP Gases in the Vapour Phase*
 
 **ANSI** means the American National Standards Institute
 
-**ANSI/CSA/CGA Standard V-1** means the standard on Compressed Gas Cylinder Valve Outlet and Inlet Connection
+**ANSI/CSA/CGA Standard V-1** means the standard on *Compressed Gas Cylinder Valve Outlet and Inlet Connections*
 
 **approved** means approved by the Authority
 
-**AS 2030.1** means the Australian standard on The verification, filling inspection testing and maintenance of cylinders for the storage and transport of compressed gases. Part 1: Cylinders for compressed gases other than acetylene
+**AS 2030.1** means the Australian standard on *The verification, filling inspection testing and maintenance of cylinders for the storage and transport of compressed gases. Part 1: Cylinders for compressed gases other than acetylene*
 
-AS 2030.2 means the Australian standard on The verification, filling inspection testing and maintenance of cylinders for- the storage and transport of compressed gases. Part 2: Cylinders for dissolved acetylene
+**AS 2030.2** means the Australian standard on *The verification, filling inspection testing and maintenance of cylinders for the storage and transport of compressed gases. Part 2: Cylinders for dissolved acetylene*
 
-**AS 2278** means the Australian standard on Non Refillable metal aerosol dispensers of capacity 50 mL to 1000 mL inclusive
+**AS 2278** means the Australian standard on *Non Refillable metal aerosol dispensers of capacity 50 mL to 1000 mL inclusive*
 
-**AS 2337.1** means the Australian standard on Gas cylinder test stations. Part 1: General requirements, inspections and tests—Gas cylinders
+**AS 2337.1** means the Australian standard on *Gas cylinder test stations. Part 1: General requirements, inspections and tests—Gas cylinders*
 
-<details><summary>Amendment history</summary>
+**AS 2472** means the Australian standard on *Valves for medical gas cylinders (Including pin-indexed outlet)*
 
-- AS 2337.1: this definition was substituted, as from 23 September 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+**AS 2473** means the Australian standard on *Valves for compressed gas cylinders (threaded outlet)*
 
-</details>
+**AS 2474** means the Australian standard on *Valves for compressed gas cylinders (diameter-indexed outlets)*
 
-**AS 2472** means the Australian standard on Valves for medical gas cylinders (Including pin-indexed outlet)
+**AS 3635** means the Australian standard on *Unified (ISO inch) screw threads, associated gauges, and gauging practice*
 
-**AS 2473** means the Australian standard on Valves for compressed gas cylinders (threaded outlet)
+**AS 3840** means the Australian standard on *Pressure regulators for use with medical gases—Pressure regulators and pressure regulators with flow-metering devices*
 
-**AS 2474** means the Australian standard on Valves for compressed gas cylinders (diameter-indexed outlets)
+**AS 4267** means the Australian standard on *Pressure regulators for use with industrial compressed gas cylinders*
 
-**AS 3635** means the Australian standard on Unified (ISO inch) screw threads, associated gauges, and gauging practice
+**AS/NZS** means a Joint Australian and New Zealand Standard
 
-**AS 3840** means the Australian standard on Pressure regulators for use with medical gases—Pressure regulators and pressure regulators with flow-metering devices
+**AS/NZS 1841.1–AS/NZS 1841.8** means Parts 1 to 8 of the standard on *Portable Fire Extinguishers*
 
-**AS 4267** means the Australian standard on Pressure regulators for use with industrial compressed gas cylinders
+**Authority** means the Environmental Protection Authority established by [section 7](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
-AS/NZS means a Joint Australian and New Zealand Standard
+**BS 341** means the British standard on *Transportable gas container valves*
 
-**AS/NZS 1841.1–AS/NZS 1841.8** means Parts 1 to 8 of the standard on Portable Fire Extinguishers
-
-**Authority** means the Environmental Risk Management Authority established under section [14](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383113) of the Act
-
-**BS 341** means the British standard on Transportable gas container valves
-
-**BS 1552** means the British standard on Specification for open bottomed taper plug valves for 1st, 2nd, and 3rd family gases up to 200 mbar
+**BS 1552** means the British standard on *Specification for open bottomed taper plug valves for 1st, 2nd, and 3rd family gases up to 200 mbar*
 
 **BSP** means a British standard pipe
 
@@ -101,12 +112,6 @@ AS/NZS means a Joint Australian and New Zealand Standard
 - (b) dissolved in a liquid solvent at a pressure of greater than 101.3 kPa absolute; or
 - (c) at a sufficient pressure to keep the gas in its liquid or partially liquid form; or
 - (d) at a sufficiently low temperature to keep the gas in its liquid or partially liquid form
-
-<details><summary>Amendment history</summary>
-
-- compressed gas: paragraph (b) of this definition was amended, as from 23 September 2004, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by inserting the words “at a” after the word “solvent”.
-
-</details>
 
 **compressed gas container**—
 
@@ -123,14 +128,8 @@ AS/NZS means a Joint Australian and New Zealand Standard
   - (viii) a non-refillable container with a water capacity of less than 100 millilitres; or
   - (ix) a cylinder with a water capacity of less than 120 millilitres, if the contents are a liquefied gas with flammable properties; or
   - (x) a cylinder with a water capacity of less than 500 millilitres, if the contents are not a liquefied gas with flammable properties; or
-  - (xi) a cylinder with a water capacity of greater than 500 litres, except that this subparagraph does not apply in relation to regulation [7](#DLM244924), Part [8](#DLM245222), or Part [9](#DLM245251); or
+  - (xi) a cylinder with a water capacity of greater than 500 litres, except that this subparagraph does not apply in relation to [regulation 7](#DLM244924), [Part 8](#DLM245222), or [Part 9](#DLM245251); or
   - (xii) carbonated beverages or their containers
-
-<details><summary>Amendment history</summary>
-
-- compressed gas container: paragraph (c)(vii) of this definition was amended, as from 23 September 2004, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the expression “170 millilitres” for the expression “170 kPa”.
-
-</details>
 
 **compressed gas stationary tank** means a tank that is—
 
@@ -151,9 +150,9 @@ AS/NZS means a Joint Australian and New Zealand Standard
 
 **design** means all specifications (including drawings) necessary to describe the attributes of a compressed gas container
 
-**design verifier** means a test certifier approved to issue design verification certificates under regulation [15](#DLM244939)
+**design verifier** means a test certifier approved to issue design verification certificates under [regulation 15](#DLM244939)
 
-**dry gas** means a gas having a dew point of less than -40°C at a pressure of 101.3 kPa absolute
+**dry gas** means a gas having a dew point of less than −40°C at a pressure of 101.3 kPa absolute
 
 **empty weight**, in relation to a cylinder, means the weight of the cylinder complete with its valve and any other fittings or appurtenances that are normally on the cylinder when it is being filled
 
@@ -166,56 +165,50 @@ AS/NZS means a Joint Australian and New Zealand Standard
 - (a) fill or empty the compressed gas container with gas; or
 - (b) seal a connection to a compressed gas container with gas; or
 - (c) connect the compressed gas container directly to another item associated with the use of the gas; or
-- (d) protect the compressed gas container from over pressurising
+- (d) protect the compressed gas container from overpressurising
 
 **gas** means a substance that is—
 
-- (a) a gas as defined in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md); and
+- (a) a gas as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001; and
 - (b) a hazardous substance of any hazard classification
 
-**high pressure liquefiable gas** means a liquefiable gas that has a critical temperature greater than -50°C but not exceeding 65°C
+**high pressure liquefiable gas** means a liquefiable gas that has a critical temperature greater than −50°C but not exceeding 65°C
 
 **IEC** means the International Electrotechnical Commission
 
 **ISO** means the International Standards Organisation
 
-**ISO/IEC Guide 61** means the standard on Requirements for Assessment and Accreditation of Certification/Registration Bodies
+**ISO/IEC Guide 61** means the standard on *Requirements for Assessment and Accreditation of Certification/Registration Bodies*
 
-**ISO/IEC Guide 65** means the standard on General Requirements for bodies Operating Product Certification Systems
+**ISO/IEC Guide 65** means the standard on *General Requirements for bodies Operating Product Certification Systems*
 
 **LC50** means the median lethal concentration, being a statistically derived concentration of a substance that can be expected to cause death in 50% or more of the organisms exposed to the substance for a specified time
 
 **LH** means left hand
 
-**liquefiable gas** means a gas that has a critical temperature exceeding -50°C and a boiling point not exceeding 20°C at 101.3 kPa absolute
+**liquefiable gas** means a gas that has a critical temperature exceeding −50°C and a boiling point not exceeding 20°C at 101.3 kPa absolute
 
 **low pressure liquefiable gas** means a liquefiable gas that has a critical temperature exceeding 65°C
 
-**LPGITA** means the UK LP Gas Association.
+**LPGITA** means the UK LP Gas Association
 
-<details><summary>Amendment history</summary>
-
-- LPGITA: this definition was substituted, as from 23 September 2004, by regulation [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-
-</details>
-
-**maximum developed pressure** means the pressure developed by the contents of a compressed gas container in equilibrium at the reference temperatures specified in regulation [7](#DLM244924)
+**maximum developed pressure** means the pressure developed by the contents of a compressed gas container in equilibrium at the reference temperatures specified in [regulation 7](#DLM244924)
 
 **NGO** means the National Gas Outlet (America)
 
-**periodic tester** means a test certifier approved to issue periodic certificates under regulation [52](#DLM245214)
+**periodic tester** means a test certifier approved to issue periodic certificates under [regulation 52](#DLM245214)
 
-**permanent gas** means a gas with a critical temperature not exceeding -50°C
+**permanent gas** means a gas with a critical temperature not exceeding −50°C
 
-**place** has the meaning given to it by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md)
+**place** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001
 
-**pre-commissioning tester** means a test certifier approved by the Authority to issue pre-commissioning certificates under regulation [22](#DLM244959)
+**pre-commissioning tester** means a test certifier approved by the Authority to issue pre-commissioning certificates under [regulation 22](#DLM244959)
 
 **product certification body** means a body accredited to ISO/IEC Guide 65 by a national or New Zealand joint accreditation agency operating to ISO/IEC Guide 61
 
 **QCC valve** means a quick coupling connection valve
 
-**recognised inspection agency** means a person or organisation recognised by the Authority for the purposes of any of regulations [16](#DLM244942), [17](#DLM244946), [19](#DLM244950), [36](#DLM244979), and [39](#DLM244994)
+**recognised inspection agency** means a person or organisation recognised by the Authority for the purposes of any of [regulations 16](#DLM244942), [17](#DLM244946), [19](#DLM244950), [36](#DLM244979), and [39](#DLM244994)
 
 **reference temperature for filling ratio** means the temperature at which the liquid density is to be evaluated for calculating the filling ratio
 
@@ -223,9 +216,9 @@ AS/NZS means a Joint Australian and New Zealand Standard
 
 **SFS EN** means a joint Finnish Standards Association and European Committee for Standardisation standard
 
-**SFS EN 629.1** means the standard on Transportable gas cylinders. 25E taper thread for connection of valves to gas cylinders. Part 1: Specification
+**SFS EN 629.1** means the standard on *Transportable gas cylinders. 25E taper thread for connection of valves to gas cylinders. Part 1: Specification*
 
-**standard** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md)
+**standard** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988
 
 **tare weight**, in relation to a cylinder, means the weight of the cylinder shell with all removable fittings removed
 
@@ -233,31 +226,41 @@ AS/NZS means a Joint Australian and New Zealand Standard
 
 **UL** means the Underwriters Laboratories Inc
 
-**UL 125** means the standard on Valves for Anhydrous Ammonia and LP-Gas (Other Than Safety Relief)
+**UL 125** means the standard on *Valves for Anhydrous Ammonia and LP-Gas (Other Than Safety Relief)*
 
-**UL 144** means the standard on Pressure Regulating Valves for LP-Gas
+**UL 144** means the standard on *Pressure Regulating Valves for LP-Gas*
 
-**UL 252** means the standard on Compressed Gas Regulators
+**UL 252** means the standard on *Compressed Gas Regulators*
 
-**UL 2061** means the standard on Adapters and Cylinder Connection Devices for Portable LP-Gas Cylinder Assemblies
+**UL 2061** means the standard on *Adapters and Cylinder Connection Devices for Portable LP-Gas Cylinder Assemblies*
 
-**UL 2227** means the standard on Overfilling Prevention Devices
+**UL 2227** means the standard on *Overfilling Prevention Devices*
 
 **volume of gas** means the volume of a gas at 101.3 kPa absolute pressure and 15°C
 
 **water capacity** means the volume of water at 15°C that fills a compressed gas container that is fitted for use with any valve, dip tube, float, or other necessary fittings.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **AS 2337.1**: substituted, on 23 September 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 3 **Authority**: substituted, on 1 July 2011, by [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 3 **compressed gas** paragraph (b): amended, on 23 September 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 3 **compressed gas container** paragraph (c)(vii): amended, on 23 September 2004, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 3 **LPGITA**: substituted, on 23 September 2004, by [regulation 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+
+</details>
+
 <a id="DLM244919"></a>
 
 #### 4 Application of regulations to certain pressure equipment
 
-(1) The provisions of these regulations, other than the provisions applied by subclause [(2)](#DLM244919), do not apply to pressure equipment to which the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) apply.
+(1) The provisions of these regulations, other than the provisions applied by subclause (2), do not apply to pressure equipment to which the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) apply.
 
-(2) Parts [1](#DLM244922), [8](#DLM245222), and [9](#DLM245251) apply, with the necessary modifications, to that pressure equipment.
+(2) [Parts 1](#DLM244922), [8](#DLM245222), and [9](#DLM245251) apply, with the necessary modifications, to that pressure equipment.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4 was substituted, as from 23 September 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 4: substituted, on 23 September 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -275,9 +278,9 @@ All design standards and designs that were, immediately before the commencement 
 
 #### 6 Design to withstand maximum developed pressure
 
-(1) A compressed gas container for the packing, conveyance, or storage of compressed gas that is not intended for use outside New Zealand must be of a design adequate to withstand the maximum developed pressure for the compressed gas container as specified in the standard that applies to the design at the reference temperature for the size and type of compressed gas container specified in regulation [7](#DLM244924).
+(1) A compressed gas container for the packing, conveyance, or storage of compressed gas that is not intended for use outside New Zealand must be of a design adequate to withstand the maximum developed pressure for the compressed gas container as specified in the standard that applies to the design at the reference temperature for the size and type of compressed gas container specified in [regulation 7](#DLM244924).
 
-(2) Subclause [(1)](#DLM244923) applies unless the Authority otherwise directs or approves.
+(2) Subclause (1) applies unless the Authority otherwise directs or approves.
 
 <a id="DLM244924"></a>
 
@@ -287,9 +290,9 @@ The reference temperatures for compressed gas containers are as follows:
 
 | **Type of gas** | **Water capacity of container (litres)** | **Reference temperatures (°C)** |
 | --- | --- | --- |
-| Permanent gas | Any size | 65 |
-| High pressure liquefiable gas | Not exceeding 500 | 55 |
-|  | Exceeding 500 but not exceeding 1 000 | 55 |
+| Permanent gas | Any size | 65.0 |
+| High pressure liquefiable gas | Not exceeding 500 | 55.0 |
+|  | Exceeding 500 but not exceeding 1 000 | 55.0 |
 |  | Exceeding 1 000 but not exceeding 5 000 | 52.5 |
 |  | Exceeding 5 000 | 47.5 |
 | Low pressure liquefiable gas | Not exceeding 250 | 57.5 |
@@ -302,7 +305,7 @@ The reference temperatures for compressed gas containers are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was amended, as from 23 September 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the item relating to low pressure liquefiable gas.
+- Regulation 7 table Low pressure liquefiable gas: substituted, on 23 September 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -314,7 +317,7 @@ The reference temperatures for compressed gas containers are as follows:
 
 (1) All parts of a compressed gas container (including fittings, seals, lubricants, and insulating material) that will or may come into contact with the contents (including any gas, solvent, expellable material, or porous material used) must be compatible with the contents.
 
-(2) In subclause [(1)](#DLM244928), **compatible** means—
+(2) In subclause (1), **compatible** means—
 
 - (a) one of the following:
   - (i) the compressed gas container is chemically inert in relation to its intended contents for the range of operating temperatures and pressures specified in the design:
@@ -347,8 +350,8 @@ The reference temperatures for compressed gas containers are as follows:
 A design for a cylinder, other than a fire extinguisher, must comply with—
 
 - (a) an appropriate standard listed on the Authority's register; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to cylinders that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244934).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to cylinders that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a).
 
 <a id="DLM244935"></a>
 
@@ -357,8 +360,8 @@ A design for a cylinder, other than a fire extinguisher, must comply with—
 A design for a fire extinguisher must comply with—
 
 - (a) AS/NZS 1841.1 to AS/NZS 1841.8; or
-- (b) a existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to fire extinguisher safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244935) or paragraph [(b)](#DLM244935).
+- (b) a existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to fire extinguisher safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 <a id="DLM244936"></a>
 
@@ -372,8 +375,8 @@ The cylinder neck thread of a cylinder must comply with—
   - (ii) ANSI/CSA/CGA Standard V-1; or
   - (iii) SFS EN 629.1; or
   - (iv) Unified Screw Thread (UNF) class 2B of AS 3635; or
-- (c) an existing design standard under regulation [5](#DLM244921); or
-- (d) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve stem thread safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(b)](#DLM244936) or paragraph [(c)](#DLM244936).
+- (c) an existing design standard under [regulation 5](#DLM244921); or
+- (d) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve stem thread safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (b) or paragraph (c).
 
 <a id="DLM244937"></a>
 
@@ -384,7 +387,7 @@ Materials used in the construction of a cylinder must have properties that ensur
 - (a) a low temperature not higher than—
   - (i) the temperature prescribed in the standard to which the cylinder was designed as the low temperature applying to the design of the cylinders; or
   - (ii) for a cryogenic container that is a cylinder, the lowest temperature reached by the compressed gas (liquefied or partially liquefied) that the cylinder is designed to hold:
-- (b) a high temperature not lower than the reference temperatures specified in regulation [7](#DLM244924) for the size and type of cylinder.
+- (b) a high temperature not lower than the reference temperatures specified in [regulation 7](#DLM244924) for the size and type of cylinder.
 
 <a id="DLM244938"></a>
 
@@ -405,7 +408,7 @@ Cylinders intended to contain gas at a cryogenic temperature must be designed to
 (2) The application must—
 
 - (a) include all relevant specifications, including technical drawings and calculations; and
-- (b) refer to a design standard referred to in regulation [10](#DLM244934) or regulation [11](#DLM244935) relating to the design of a cylinder.
+- (b) refer to a design standard referred to in [regulation 10](#DLM244934) or [regulation 11](#DLM244935) relating to the design of a cylinder.
 
 (3) A design verifier may issue a design verification certificate for a design only if the design verifier is satisfied that the design meets the requirements of this Part.
 
@@ -416,14 +419,15 @@ Cylinders intended to contain gas at a cryogenic temperature must be designed to
 - (a) a copy of the design verification certificate and any conditions relating to the certificate; and
 - (b) a copy of the application for the design verification certificate.
 
-(6) On receiving the information required under subclause [(5)](#DLM244939), the Authority must—
+(6) On receiving the information required under subclause (5), the Authority must—
 
 - (a) allocate a register number to the design verification certificate; and
-- (b) enter the details of the design verification certificate on the register kept under regulation [75](#DLM245262).
+- (b) enter the details of the design verification certificate on the register kept under [regulation 75](#DLM245262).
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) were substituted, as from 23 September 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 15(1): substituted, on 23 September 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 15(2): substituted, on 23 September 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -436,18 +440,18 @@ Cylinders intended to contain gas at a cryogenic temperature must be designed to
 A person who manufactures a cylinder must—
 
 - (a) manufacture the cylinder to a design—
-  - (i) for which a design verification certificate has been obtained under regulation [15](#DLM244939); and
-  - (ii) that complies with a design standard referred to in regulation [10](#DLM244934) or regulation [11](#DLM244935) relating to the design of a cylinder; and
+  - (i) for which a design verification certificate has been obtained under [regulation 15](#DLM244939); and
+  - (ii) that complies with a design standard referred to in [regulation 10](#DLM244934) or [regulation 11](#DLM244935) relating to the design of a cylinder; and
 - (b) obtain a manufacturing certificate for each batch of cylinders from a recognised inspection agency stating that the batch of cylinders has been manufactured in accordance with that design and meets the quality assurance requirements specified in the design; and
 - (c) provide copies of the manufacturing certificate to the purchaser of the batch to which the certificate relates; and
-- (d) ensure that the cylinder complies with the requirements of Part [6](#DLM244992); and.
-- (e) not supply cylinders to a retailer unless the manufacturer has provided to the retailer, under paragraph [(c)](#DLM244942), copies of the relevant manufacturing certificate for those cylinders.
+- (d) ensure that the cylinder complies with the requirements of [Part 6](#DLM244992); and
+- (e) not supply cylinders to a retailer unless the manufacturer has provided to the retailer, under paragraph (c), copies of the relevant manufacturing certificate for those cylinders.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 23 September 2004, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Paragraph (d) was amended, as from 23 September 2004, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by inserting the expression “; and”.
-- Paragraph (e) was inserted, as from 23 September 2004, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 16(a): substituted, on 23 September 2004, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 16(d): amended, on 23 September 2004, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 16(e): added, on 23 September 2004, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -466,13 +470,13 @@ A person who repairs a cylinder must—
 
 #### 18 Restrictions on imported cylinders
 
-(1) A person who imports a cylinder or a batch of cylinders into New Zealand must obtain a test certificate under regulation [19](#DLM244950) for each cylinder.
+(1) A person who imports a cylinder or a batch of cylinders into New Zealand must obtain a test certificate under [regulation 19](#DLM244950) for each cylinder.
 
-(2) An importer to whom subclause [(1)](#DLM244948) applies must not supply cylinders to a retailer unless the importer has first obtained the appropriate test certificate.
+(2) An importer to whom subclause (1) applies must not supply cylinders to a retailer unless the importer has first obtained the appropriate test certificate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18 was substituted, as from 23 September 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 18: substituted, on 23 September 2004, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -495,18 +499,18 @@ A person who repairs a cylinder must—
 
 (3) A test certifier may issue a test certificate for the cylinders to which the application relates only if satisfied that—
 
-- (a) the markings on the cylinders comply with Part [6](#DLM244992); and
+- (a) the markings on the cylinders comply with [Part 6](#DLM244992); and
 - (b) any conditions on the cylinder design verification certificate relating to the cylinders have been satisfied; and
-- (c) the cylinders would pass the tests in regulation [22(2)(b)](#DLM244959).
+- (c) the cylinders would pass the tests in [regulation 22(2)(b)](#DLM244959).
 
 (4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 19 was amended, as from 23 September 2004, by regulation [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “Test certificate for” for the words “Clearance of”.
-- Subclause (1) was substituted, as from 23 September 2004, by regulation [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Subclause (3) was substituted, as from 23 September 2004, by regulation [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Subclause (4) was revoked, as from 23 September 2004, by regulation [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 19 heading: amended, on 23 September 2004, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 19(1): substituted, on 23 September 2004, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 19(3): substituted, on 23 September 2004, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 19(4): revoked, on 23 September 2004, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -516,11 +520,11 @@ A person who repairs a cylinder must—
 
 #### 20 Requirement for pre-commissioning certificate
 
-A person must not use or supply an imported or manufactured cylinder of a design that has not been previously imported into, or manufactured in, New Zealand unless the person has first obtained a pre-commissioning certificate under regulation [22](#DLM244959).
+A person must not use or supply an imported or manufactured cylinder of a design that has not been previously imported into, or manufactured in, New Zealand unless the person has first obtained a pre-commissioning certificate under [regulation 22](#DLM244959).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20 was substituted, as from 23 September 2004, by regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 20: substituted, on 23 September 2004, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -528,7 +532,7 @@ A person must not use or supply an imported or manufactured cylinder of a design
 
 #### 21 Waiver of pre-commissioning certificate requirement
 
-(1) The Authority may, in any particular case, waive the requirements of regulation [20](#DLM244956) on an application in the approved form.
+(1) The Authority may, in any particular case, waive the requirements of [regulation 20](#DLM244956) on an application in the approved form.
 
 (2) In considering whether or not to grant a waiver, the Authority must have regard to—
 
@@ -537,10 +541,10 @@ A person must not use or supply an imported or manufactured cylinder of a design
 - (c) the compliance and quality control history of the manufacturer of the cylinders to which the application relates; and
 - (d) the similarity of the design and manufacture of the cylinders to the design and manufacture of other cylinders previously supplied by that manufacturer.
 
-(3) If the Authority waives the requirements of regulation [20](#DLM244956) in relation to a design of a cylinder, the Authority must
+(3) If the Authority waives the requirements of [regulation 20](#DLM244956) in relation to a design of a cylinder, the Authority must—
 
 - (a) allocate a special register number to the design; and
-- (b) enter the details of the special register number on the register kept under regulation [76](#DLM245263).
+- (b) enter the details of the special register number on the register kept under [regulation 76](#DLM245263).
 
 <a id="DLM244959"></a>
 
@@ -550,7 +554,7 @@ A person must not use or supply an imported or manufactured cylinder of a design
 
 (2) A pre-commissioning tester may issue a pre-commissioning certificate for a cylinder design only if he or she is satisfied that—
 
-- (a) the relevant batch of cylinders meets the requirements of regulation [19(3)](#DLM244950); and
+- (a) the relevant batch of cylinders meets the requirements of [regulation 19(3)](#DLM244950); and
 - (b) samples of the cylinders to which the application relates have been taken, inspected, and tested in accordance with the design standard that relates to the cylinders and show—
   - (i) on a visual inspection, that the overall construction, where applicable including valve protection and overpressure protection devices, surface finishing, and any joints shows no external indication of visible corrosion, stress cracking, or weld defects; and
   - (ii) that the dimensions of the neck of the cylinder conform, within any tolerances allowed, to the applicable standard (if any), and that there is no visible internal corrosion or stress cracking; and
@@ -587,9 +591,9 @@ A person must not import, manufacture, or supply an aerosol dispenser unless—
 
 - (a) the aerosol dispenser complies with, at the time of manufacture,—
   - (i) AS 2278; or
-  - (ii) an existing design standard under regulation [5](#DLM244921); or
-  - (iii) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to aerosol dispensers that specifies requirements equivalent to the requirements of the standard referred to in subparagraph [(i)](#DLM244962); and
-- (b) the liquid and solid contents of the aerosol dispenser when charged do not occupy more than 90 percent of the internal volume of the closed aerosol container at 50°C; and
+  - (ii) an existing design standard under [regulation 5](#DLM244921); or
+  - (iii) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to aerosol dispensers that specifies requirements equivalent to the requirements of the standard referred to in subparagraph (i); and
+- (b) the liquid and solid contents of the aerosol dispenser when charged do not occupy more than 90% of the internal volume of the closed aerosol container at 50°C; and
 - (c) the aerosol dispenser has been tested and examined for leakage, deformation or other defect in accordance with the standard.
 
 <a id="DLM244963"></a>
@@ -603,8 +607,8 @@ A person must not import, manufacture, or supply an aerosol dispenser unless—
 A person must not import, manufacture, or supply a non-refillable container unless—
 
 - (a) the non-refillable container complies with, at the time of manufacture,—
-  - (i) an existing design standard under regulation [5](#DLM244921); or
-  - (ii) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to non-refillable containers that specifies requirements equivalent to the requirements specified in sub paragraph [(i)](#DLM244964); and
+  - (i) an existing design standard under [regulation 5](#DLM244921); or
+  - (ii) a code of practice approved by the Authority under section 79 of the Act relating to non-refillable containers that specifies requirements equivalent to the requirements specified in subparagraph (i); and
 - (b) when the non-refillable container is charged with gas, the maximum developed pressure at 50°C is not more than that specified in the design to which the non-refillable container was manufactured; and
 - (c) the filled non-refillable container has been tested and examined for leakage, deformation, or other defect in accordance with the standard to which it was designed.
 
@@ -622,31 +626,31 @@ A person must not import, manufacture, or supply a cylinder fitting unless the f
 
 #### 27 Cylinder valves
 
-(1) A cylinder valve, other than an LPG cylinder valve on a 4.5kg or 9kg LPG cylinder, must be manufactured and tested at the time of manufacture in accordance with—
+(1) A cylinder valve, other than an LPG cylinder valve on a 4.5 kg or 9 kg LPG cylinder, must be manufactured and tested at the time of manufacture in accordance with—
 
 - (a) AS 2472; or
 - (b) AS 2473; or
 - (c) AS 2474; or
 - (d) BS 341; or
 - (da) UL 2061; or
-- (e) an existing design standard under regulation [5](#DLM244921); or
-- (f) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (e)](#DLM244967).
+- (e) an existing design standard under [regulation 5](#DLM244921); or
+- (f) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (e).
 
-(2) A valve on a 4.5kg or 9kg LPG cylinder must be manufactured and tested at the time of manufacture in accordance with—
+(2) A valve on a 4.5 kg or 9 kg LPG cylinder must be manufactured and tested at the time of manufacture in accordance with—
 
 - (a) BS 1552; or
 - (b) UL 125; or
 - (ba) UL 2061; or
 - (c) AS 2473; or
-- (d) an existing design standard under regulation [5](#DLM244921); or
-- (e) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (d)](#DLM244967).
+- (d) an existing design standard under [regulation 5](#DLM244921); or
+- (e) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (d).
 
-(3) Despite subclauses [(1)](#DLM244967) and [(2)](#DLM244967), valve stem threads must comply with the requirements for cylinder neck threads in regulation [12](#DLM244936).
+(3) Despite subclauses (1) and (2), valve stem threads must comply with the requirements for cylinder neck threads in [regulation 12](#DLM244936).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(da) was inserted, as from 23 September 2004, by regulation [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Subclause (2)(ba) was inserted, as from 23 September 2004, by regulation [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 27(1)(da): inserted, on 23 September 2004, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 27(2)(ba): inserted, on 23 September 2004, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -657,32 +661,32 @@ A person must not import, manufacture, or supply a cylinder fitting unless the f
 (1) The outlet connection for a cylinder valve, other than the outlet connection for an LPG cylinder, must comply with—
 
 - (a) section 5.3 of AS 2030.1; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve outlet safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244970) or paragraph [(b)](#DLM244970).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve outlet safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 (2) The outlet connection for an LPG cylinder valve must comply with,—
 
 - (a) for an LPG cylinder of less than 25 litres water capacity,—
   - (i) UL 2061; or
-  - (ii) 14 mm x 1.5 mm RH Internal (14 mm ISO metric); or
+  - (ii) 14 mm × 1.5 mm RH Internal (14 mm ISO metric); or
   - (iii) 3/8 BSP RH Internal; or
   - (iv) 3/8 BSP RH External; or
   - (v) 20 mm clip-on connector; or
-- (b) for an LPG cylinder valve design of any size, 0.885-14 NGO LH Internal; or
-- (c) an existing design standard under regulation [5](#DLM244921); or
-- (d) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to the valve outlet safety for LPG cylinders that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (c)](#DLM244970).
+- (b) for an LPG cylinder valve design of any size, 0.885–14 NGO LH Internal; or
+- (c) an existing design standard under [regulation 5](#DLM244921); or
+- (d) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to the valve outlet safety for LPG cylinders that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (c).
 
-(3) The outlet connection for cylinders that are a part of the motive power of a forklift, but are not permanently attached or integral to the forklift, must comply with
+(3) The outlet connection for cylinders that are a part of the motive power of a forklift, but are not permanently attached or integral to the forklift, must comply with—
 
-- (a) 1-1/4-RH External; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act as being an equivalent level of valve outlet safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244970) or paragraph [(b)](#DLM244970).
+- (a) 1–1/4–RH External; or
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act as being an equivalent level of valve outlet safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 (4) Any new connection into a valve outlet must be compatible with the valve.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a)(v) was substituted, as from 23 September 2004, by regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 28(2)(a)(v): substituted, on 23 September 2004, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -693,15 +697,15 @@ A person must not import, manufacture, or supply a cylinder fitting unless the f
 (1) A valve incorporated in a cylinder for flammable or class 6.1A to 6.1D gases must be protected in accordance with—
 
 - (a) section 5.4 of AS 2030.1; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244972) or paragraph [(b)](#DLM244972).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 (2) The valve incorporated in a cylinder design for gas other than flammable or class 6.1A to 6.1D, must comply with the impact tests in—
 
 - (a) AS 2473 and BS 341; or
 - (b) for fire extinguisher cylinder designs, AS/NZS 1841.1; or
-- (c) an existing design standard under regulation [5](#DLM244921); or
-- (d) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (c)](#DLM244972).
+- (c) an existing design standard under [regulation 5](#DLM244921); or
+- (d) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to valve safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (c).
 
 <a id="DLM244973"></a>
 
@@ -710,14 +714,14 @@ A person must not import, manufacture, or supply a cylinder fitting unless the f
 (1) A cylinder design except for a cylinder designed to contain a class 6.1, 6.1A, 6.1B, or 6.1C toxic substance, must incorporate over-pressure protection that complies with—
 
 - (a) section 5.5 of AS 2030.1; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to over-pressure protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244973) or paragraph [(b)](#DLM244973).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to over-pressure protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 (2) A fire extinguisher cylinder design must, at pressures greater than 19 MPa, comply with—
 
 - (a) section 5.5 of AS 2030.1; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code or practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to over-pressure protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244973) or paragraph [(b)](#DLM244973).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code or practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to over-pressure protection safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 <a id="DLM244974"></a>
 
@@ -727,8 +731,8 @@ A regulator, other than an LPG regulator or an LPG automatic changeover device, 
 
 - (a) AS 3840; or
 - (b) AS 4267; or
-- (c) an existing design standard under regulation [5](#DLM244921); or
-- (d) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to regulator safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (c)](#DLM244974).
+- (c) an existing design standard under [regulation 5](#DLM244921); or
+- (d) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to regulator safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (c).
 
 <a id="DLM244975"></a>
 
@@ -739,8 +743,8 @@ An LPG regulator or LPG automatic changeover device must comply with—
 - (a) UL 144; or
 - (b) UL 252; or
 - (c) AGA 205; or
-- (d) an existing design standard under regulation [5](#DLM244921); or
-- (e) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to LPG regulator or automatic changeover device safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs [(a) to (d)](#DLM244975).
+- (d) an existing design standard under [regulation 5](#DLM244921); or
+- (e) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to LPG regulator or automatic changeover device safety that specifies requirements equivalent to the requirements of a standard referred to in any of paragraphs (a) to (d).
 
 <a id="DLM244976"></a>
 
@@ -749,8 +753,8 @@ An LPG regulator or LPG automatic changeover device must comply with—
 An LPG cylinder that has a nominal capacity greater than 4 kg and less than 11 kg must be fitted with an overfill protection device designed in accordance with—
 
 - (a) UL 2227; or
-- (b) an existing design standard under regulation [5](#DLM244921); or
-- (c) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to overfill protection device safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(a)](#DLM244976) or paragraph [(b)](#DLM244976).
+- (b) an existing design standard under [regulation 5](#DLM244921); or
+- (c) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to overfill protection device safety that specifies requirements equivalent to the requirements of a standard referred to in paragraph (a) or paragraph (b).
 
 <a id="DLM244977"></a>
 
@@ -759,18 +763,18 @@ An LPG cylinder that has a nominal capacity greater than 4 kg and less than 11 k
 (1) If an LPG cylinder valve is fitted with an adaptor on the valve outlet thread, the outlet connection of the adaptor is deemed to be the outlet connection of the valve, if—
 
 - (a) the adaptor is permanently fitted to the valve according to the manufacturer's installation instructions; and
-- (b) the adaptor outlet connection complies with regulation [28](#DLM244970), except that a clip on adaptor is not to be connected to a QCC valve; and
+- (b) the adaptor outlet connection complies with [regulation 28](#DLM244970), except that a clip on adaptor is not to be connected to a QCC valve; and
 - (c) the adaptor complies with—
   - (i) the Department of Labour standard for clip on adaptors based on LPGITA Code of Practice No. 15 Part 1:1992; or
-  - (ii) an existing design standard under regulation [5](#DLM244921); or
-  - (iii) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to adaptor connection system safety that specifies requirements equivalent to the requirements of a standard referred to in subparagraph [(i)](#DLM244977) or subparagraph [(ii)](#DLM244977).
+  - (ii) an existing design standard under [regulation 5](#DLM244921); or
+  - (iii) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to adaptor connection system safety that specifies requirements equivalent to the requirements of a standard referred to in subparagraph (i) or subparagraph (ii).
 
 (2) If an LPG cylinder valve adaptor is designed after the commencement of these regulations, and the pressure and cycling tests are not specified in the standard to which the LPG cylinder was designed, then samples must be taken and inspected and tested—
 
 - (a) as follows:
   - (i) to a pressure test at 1.5 times the design operating pressure; and
   - (ii) if the adaptor is to have moving parts, by cycling tests for a number of cycles at least equivalent to those tests required in the standard for the valve that it is to be attached to; or
-- (b) to a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to adaptor safety.
+- (b) to a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to adaptor safety.
 
 <a id="DLM244978"></a>
 
@@ -778,8 +782,8 @@ An LPG cylinder that has a nominal capacity greater than 4 kg and less than 11 k
 
 A person must not import 1 or more fittings for LPG cylinders of a design that has not previously been imported into New Zealand, or manufactured by a manufacturer that has not previously supplied those fittings for import into New Zealand, unless in relation to the fittings—
 
-- (a) there is in force a clearance under regulation [36](#DLM244979); or
-- (b) the requirement for a clearance has been waived and a special register number issued in accordance with regulation [38](#DLM244991).
+- (a) there is in force a clearance under [regulation 36](#DLM244979); or
+- (b) the requirement for a clearance has been waived and a special register number issued in accordance with [regulation 38](#DLM244991).
 
 <a id="DLM244979"></a>
 
@@ -787,36 +791,36 @@ A person must not import 1 or more fittings for LPG cylinders of a design that h
 
 (1) A person who wishes to import or manufacture fittings for LPG cylinders must apply to a test certifier for a test certificate for the fittings.
 
-(2) An application under subclause [(1)](#DLM244979) must—
+(2) An application under subclause (1) must—
 
-- (a) include a copy of the test report on the fitting from a recognised inspection agency: and
+- (a) include a copy of the test report on the fitting from a recognised inspection agency; and
 - (b) be accompanied by a sample of each batch of the LPG fittings to which the application relates.
 
 (3) The test certifier may give a test certificate for a batch of LPG fittings if satisfied that—
 
-- (a) the information marked on the fittings complies with Part [6](#DLM244992); and
+- (a) the information marked on the fittings complies with [Part 6](#DLM244992); and
 - (b) the test report of the recognised inspection agency shows that the fitting meets the requirements set out in the design to which the fitting was manufactured; and
-- (c) the fittings meet the requirements in regulations [27 to 33](#DLM244967) that apply to that type of fitting.
+- (c) the fittings meet the requirements in [regulations 27 to 33](#DLM244967) that apply to that type of fitting.
 
 (4) If the test certifier gives a test certificate for a batch of fittings, the test certifier must provide to the Authority—
 
 - (a) a copy of the test certificate; and
-- (b) a copy of the test report of the recognised inspection agency supplied under subclause [(3)(b)](#DLM244979) in relation to the fitting:
+- (b) a copy of the test report of the recognised inspection agency supplied under subclause (3)(b) in relation to the fitting.
 
-(5) On receiving the information required under subclause [(4)](#DLM244979), the Authority must—
+(5) On receiving the information required under subclause (4), the Authority must—
 
 - (a) allocate a register number to the cylinder fittings; and
-- (b) enter the details of the cylinder fittings on the register kept under regulation [77](#DLM245264).
+- (b) enter the details of the cylinder fittings on the register kept under [regulation 77](#DLM245264).
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 36 was amended, as from 23 September 2004, by regulation [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “Test certificate for” for the words “Clearance of”.
-- Subclause (1) was substituted, as from 23 September 2004, by regulation [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Subclause (3) was amended, as from 23 September 2004, by regulation [13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “test certifier” for the words “enforcement officer”.
-- Subclause (3) was amended, as from 23 September 2004, by regulation [13(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “a test certificate” for the word “clearance”.
-- Subclause (4) was amended, as from 23 September 2004, by regulation [13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “test certifier” for the words “enforcement officer” in both places they appear.
-- Subclause (4) was amended, as from 23 September 2004, by regulation [13(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “test certificate for” for the words “clearance to”.
-- Subclause (4)(a) was amended, as from 23 September 2004, by regulation [13(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “test certificate” for the word “clearance”.
+- Regulation 36 heading: amended, on 23 September 2004, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(1): substituted, on 23 September 2004, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(3): amended, on 23 September 2004, by [regulation 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(3): amended, on 23 September 2004, by [regulation 13(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(4): amended, on 23 September 2004, by [regulation 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(4): amended, on 23 September 2004, by [regulation 13(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 36(4)(a): amended, on 23 September 2004, by [regulation 13(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -824,7 +828,7 @@ A person must not import 1 or more fittings for LPG cylinders of a design that h
 
 #### 37 Failure to give clearance to imported fitting
 
-If a test certifier fails to give a test certificate under regulation [36](#DLM244979), the test certifier must—
+If a test certifier fails to give a test certificate under [regulation 36](#DLM244979), the test certifier must—
 
 - (a) either—
   - (i) allow all fittings in that batch to be brought into compliance, if the test certifier considers this is possible; or
@@ -835,9 +839,10 @@ If a test certifier fails to give a test certificate under regulation [36](#DLM2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37 was amended, as from 23 September 2004, by regulation [14(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “a test certifier” for the words “an enforcement officer”.
-- Regulation 37 was amended, as from 23 September 2004, by regulation [14(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “test certificate” for the word “clearance”.
-- Regulation 37 was amended, as from 23 September 2004, by regulation [14(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “the test certifier” for the words “the enforcement officer” in both places they appear.
+- Regulation 37: amended, on 23 September 2004, by [regulation 14(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 37: amended, on 23 September 2004, by [regulation 14(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 37: amended, on 23 September 2004, by [regulation 14(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 37(a)(i): amended, on 23 September 2004, by [regulation 14(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -845,7 +850,7 @@ If a test certifier fails to give a test certificate under regulation [36](#DLM2
 
 #### 38 Waiver of clearance of imported fittings
 
-(1) The Authority may, in any particular case, waive the requirements of regulation [36](#DLM244979) on an application made in the approved form.
+(1) The Authority may, in any particular case, waive the requirements of [regulation 36](#DLM244979) on an application made in the approved form.
 
 (2) In considering whether or not to grant a waiver, the Authority must have regard to—
 
@@ -853,10 +858,10 @@ If a test certifier fails to give a test certificate under regulation [36](#DLM2
 - (b) the compliance and quality control history of the manufacturer of the fittings to which the application relates; and
 - (c) the similarity of the design and manufacture of the fittings to the design and manufacture of other fittings previously supplied by that manufacturer.
 
-(3) If the Authority waives the requirements of regulation [36](#DLM244979) in relation to a design of a fitting, the Authority must—
+(3) If the Authority waives the requirements of [regulation 36](#DLM244979) in relation to a design of a fitting, the Authority must—
 
 - (a) allocate a special register number to the design; and
-- (b) enter the details of the special register number on the register kept under regulation [78](#DLM245265).
+- (b) enter the details of the special register number on the register kept under [regulation 78](#DLM245265).
 
 <a id="DLM244992"></a>
 
@@ -882,17 +887,17 @@ If a test certifier fails to give a test certificate under regulation [36](#DLM2
 - (e) the weight of the refillable cylinder when empty, excluding the cylinder's valve and any attachment to the cylinder that is not permanent:
 - (f) if the gas is liquefiable, the weight of the refillable cylinder, including the valve but not the valve cover (if any):
 - (g) the month and year that the refillable cylinder was manufactured:
-- (h) the mark of the recognised inspection agency that issued the manufacturing certificate under regulation [16](#DLM244942) in respect of the refillable cylinder:
-- (i) the month and year of each periodic test conducted in accordance with regulation [52](#DLM245214) (if any):
+- (h) the mark of the recognised inspection agency that issued the manufacturing certificate under [regulation 16](#DLM244942) in respect of the refillable cylinder:
+- (i) the month and year of each periodic test conducted in accordance with [regulation 52](#DLM245214) (if any):
 - (j) the mark of the periodic tester who conducted the periodic test.
 
 (3) A fire extinguisher must be marked with a fire extinguisher registration number issued by a product certification body.
 
-(4) Subclause [(1)(a)](#DLM244994) does not apply to a fire extinguisher unless the fire extinguisher contains a permanent gas or a liquefiable gas.
+(4) Subclause (1)(a) does not apply to a fire extinguisher unless the fire extinguisher contains a permanent gas or a liquefiable gas.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(f) was amended, as from 23 September 2004, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by inserting the words “if the gas is liquefiable,” before the words “the weight”.
+- Regulation 39(2)(f): amended, on 23 September 2004, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -910,9 +915,9 @@ A cylinder that may or will be used to contain a toxic gas of class 6.1A or 6.1B
 
 <a id="DLM244998"></a>
 
-#### 42 Compliance with the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md)
+#### 42 Compliance with the Hazardous Substances (Identification) Regulations 2001
 
-(1) The information marked in accordance with regulations [39 to 41](#DLM244994) must comply with regulation [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
+(1) The information marked in accordance with [regulations 39 to 41](#DLM244994) must comply with [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001.
 
 (2) The information marked on a cylinder must be permanently marked but not so as to weaken the design strength of the cylinder.
 
@@ -951,7 +956,7 @@ A regulator must have the following markings:
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was amended, as from 23 September 2004, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the word “regulator” for the word “regulation”.
+- Regulation 45(e): amended, on 23 September 2004, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -980,8 +985,8 @@ An automatic changeover device must have the following markings:
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, as from 23 September 2004, by regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Paragraph (d) was revoked, as from 23 September 2004, by regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 47(c): substituted, on 23 September 2004, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 47(d): revoked, on 23 September 2004, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -989,7 +994,7 @@ An automatic changeover device must have the following markings:
 
 #### 48 Marking of fittings
 
-(1) The marking of fittings in accordance with regulations [44 to 47](#DLM245201) must comply with regulation [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
+(1) The marking of fittings in accordance with [regulations 44 to 47](#DLM245201) must comply with [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001.
 
 (2) The information marked on a fitting must be permanently marked but not so as to weaken the design strength of the fitting.
 
@@ -1002,7 +1007,7 @@ An automatic changeover device must have the following markings:
 - (a) marked with a batch identifier; and
 - (b) able to be traced (through markings or documentation) to the manufacturer of the empty aerosol dispenser.
 
-(2) An aerosol dispenser must be marked with the following information according to the requirements for comprehensibility, clarity, and durability in regulations [34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md):
+(2) An aerosol dispenser must be marked with the following information according to the requirements for comprehensibility, clarity, and durability in [regulations 34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001:
 
 - (a) a warning that the contents are under pressure:
 - (b) a warning not to expose the aerosol dispenser to heat and not to pierce or burn it, even after use.
@@ -1016,7 +1021,7 @@ An automatic changeover device must have the following markings:
 - (a) marked with a batch identifier; and
 - (b) able to be traced (through markings or documentation) to the manufacturer of the empty non-refillable cylinder.
 
-(2) A filled non-refillable container must be marked with the following information according to the requirements for comprehensibility, clarity, and durability in regulations [34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md):
+(2) A filled non-refillable container must be marked with the following information according to the requirements for comprehensibility, clarity, and durability in [regulations 34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001:
 
 - (a) a warning that the contents are under pressure, except that this paragraph does not apply to non-refillable containers that are fire extinguishers:
 - (b) a warning not to expose the cylinder to heat and not to pierce (other than intended piercing for use) or burn it, even after use.
@@ -1033,7 +1038,7 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51 was substituted, as from 23 September 2004, by regulation [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 51: substituted, on 23 September 2004, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1041,12 +1046,12 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 #### 52 Periodic certificate
 
-(1) A person must not charge a cylinder unless the cylinder has passed the tests in subclause [(3)](#DLM245214) at the intervals following manufacture specified in the following table:
+(1) A person must not charge a cylinder unless the cylinder has passed the tests in subclause (3) at the intervals following manufacture specified in the following table:
 
 | **Type of cylinder** | **Interval (years)** |
 | --- | --- |
 | Cylinder for liquefied petroleum gas | 10 |
-| Cylinder not designed or used for under water use, other than fibre wrapped composite cylinder | 5 |
+| Cylinder not designed or used for underwater use, other than fibre wrapped composite cylinder | 5 |
 | Fibre wrapped composite cylinder | 3 |
 | Fire extinguisher | 5 |
 | Cylinder with shrunk-on foot rings | 2 |
@@ -1057,19 +1062,19 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 | other porous mass (visual inspection) | 1 |
 | All other cylinders | 5 |
 
-(2) The Authority may, by notice in the *Gazette*, alter a testing interval specified in subclause [(1)](#DLM245214) in any particular case if the Authority is satisfied that the testing interval as varied will provide for an equivalent level of safety as the testing intervals for other types of cylinders in the table.
+(2) The Authority may, by notice in the *Gazette*, alter a testing interval specified in subclause (1) in any particular case if the Authority is satisfied that the testing interval as varied will provide for an equivalent level of safety as the testing intervals for other types of cylinders in the table.
 
 (3) A periodic tester must issue a periodic certificate for a cylinder if the cylinder passes the visual inspections and tests specified in—
 
 - (a) the standard to which the cylinder was designed; or
 - (b) AS 2337.1; or
 - (c) for acetylene dissolved in solvent, AS 2030.2; or
-- (d) a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act that specifies requirements equivalent to the requirements of a standard referred to in paragraph [(b)](#DLM245214) or paragraph [(c)](#DLM245214).
+- (d) a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act that specifies requirements equivalent to the requirements of a standard referred to in paragraph (b) or paragraph (c).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 23 September 2004, by regulation [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the item relating to Cylinder for acetylene, Monolithic mass (visual inspection), and Other porous mass (visual inspection).
-- Subclause (2) was amended, as from 23 September 2004, by regulation [19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by omitting the word “other” in the second place where it appears.
+- Regulation 52(1) table Cylinder for acetylene: substituted, on 23 September 2004, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 52(2): amended, on 23 September 2004, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1079,21 +1084,21 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 (1) A periodic tester must—
 
-- (a) keep records for all testing in accordance with the requirements in AS 2337.1 and retain those records for a period of not less than the relevant periodic inspection interval specified in regulation [52(1)](#DLM245214) plus 1 year; and
-- (b) if a cylinder passes the inspections and tests specified in regulation [52(3)](#DLM245214)—
+- (a) keep records for all testing in accordance with the requirements in AS 2337.1 and retain those records for a period of not less than the relevant periodic inspection interval specified in [regulation 52(1)](#DLM245214) plus 1 year; and
+- (b) if a cylinder passes the inspections and tests specified in [regulation 52(3)](#DLM245214)—
   - (i) issue a periodic certificate; and
-  - (ii) mark the cylinder in accordance with Part [6](#DLM244992); and
-- (c) if a cylinder fails any of the inspections or tests specified in regulation [52(3)](#DLM245214),—
+  - (ii) mark the cylinder in accordance with [Part 6](#DLM244992); and
+- (c) if a cylinder fails any of the inspections or tests specified in [regulation 52(3)](#DLM245214),—
   - (i) decline to issue a periodic certificate; and
   - (ii) provide the owner of the cylinder with a copy of the test report stating the reasons for the failure.
 
-(2) If a cylinder fails an inspection or test specified in regulation [52(3)](#DLM245214) due to reasons other than neck thread inserts or re-machining or markings being obliterated, the owner may have the cylinder retested under the supervision of an enforcement officer.
+(2) If a cylinder fails an inspection or test specified in [regulation 52(3)](#DLM245214) due to reasons other than neck thread inserts or re-machining or markings being obliterated, the owner may have the cylinder retested under the supervision of an enforcement officer.
 
-(3) If a cylinder fails an inspection or test specified in regulation [52(3)](#DLM245214) the owner may have the cylinder repaired if repair is provided for in the design to which the cylinder was manufactured and have the cylinder re-tested.
+(3) If a cylinder fails an inspection or test specified in [regulation 52(3)](#DLM245214) the owner may have the cylinder repaired if repair is provided for in the design to which the cylinder was manufactured and have the cylinder retested.
 
-(4) If a cylinder has failed an inspection or test specified in regulation [52(3)](#DLM245214), a periodic tester must not allow a person to remove the cylinder from the periodic tester's premises except with the consent of an enforcement officer.
+(4) If a cylinder has failed an inspection or test specified in [regulation 52(3)](#DLM245214), a periodic tester must not allow a person to remove the cylinder from the periodic tester's premises except with the consent of an enforcement officer.
 
-(5) Subclause [(4)](#DLM245218) does not apply if the periodic tester, with the owner's permission or, if 30 or more days have elapsed since the cylinder fails the inspection or test, without the owner's permission, alters or oversees the alteration of the cylinder so that it is—
+(5) Subclause (4) does not apply if the periodic tester, with the owner's permission or, if 30 or more days have elapsed since the cylinder fails the inspection or test, without the owner's permission, alters or oversees the alteration of the cylinder so that it is—
 
 - (a) not able to contain compressed gas; and
 - (b) not able to be returned to a state in which it could contain compressed gas.
@@ -1107,7 +1112,7 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 - (a) suspend the design verification certificate and register number; and
 - (b) request a test certifier to review the relevant design verification certificate.
 
-(2) If the result of a review under subclause [(1)(b)](#DLM245219) is that the design of the cylinder is not adequate to ensure that cylinders manufactured to it are safe during the expected lifetime of the cylinder, the Authority may—
+(2) If the result of a review under subclause (1)(b) is that the design of the cylinder is not adequate to ensure that cylinders manufactured to it are safe during the expected lifetime of the cylinder, the Authority may—
 
 - (a) cancel the design verification certificate and register number for the design; and
 - (b) recall all cylinders manufactured to that design for destruction.
@@ -1116,7 +1121,7 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 #### 55 Periodic testing of LPG valve and pressure relief device
 
-(1) A person must not charge a compressed gas cylinder with LPG unless the valve and pressure relief device has passed the tests in subclause [(2)](#DLM245220).
+(1) A person must not charge a compressed gas cylinder with LPG unless the valve and pressure relief device has passed the tests in subclause (2).
 
 (2) A periodic test for a LPG valve and pressure relief device must be carried out by a periodic tester who must—
 
@@ -1131,7 +1136,7 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 23 September 2004, by regulation [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by omitting the words “before the first filling after 10 years after manufacture”.
+- Regulation 55(1): amended, on 23 September 2004, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1145,26 +1150,26 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 (1) A person must not charge a cylinder with gas unless the person is satisfied that—
 
-- (a) the cylinder is marked in accordance with Part [6](#DLM244992); and
-- (b) the period since the last periodic inspection specified in regulation [52](#DLM245214) relating to the type of cylinder has not expired; and
+- (a) the cylinder is marked in accordance with [Part 6](#DLM244992); and
+- (b) the period since the last periodic inspection specified in [regulation 52](#DLM245214) relating to the type of cylinder has not expired; and
 - (c) the maximum life specified in the standard to which the cylinder was designed has not expired; and
 - (d) *\[Revoked\]*
 - (e) there is no evidence of damage or corrosion of the cylinder and valve that indicates that the cylinder may fail a periodic test or that the cylinder's associated fittings may leak; and
-- (f) an over-pressure protection device fitted in accordance with regulation [30](#DLM244973) is free of any sign of corrosion, has a clear discharge channel, shows no sign of leakage, and is fitted so that an escape of gas is not obstructed by the cylinder's design.
+- (f) an over-pressure protection device fitted in accordance with [regulation 30](#DLM244973) is free of any sign of corrosion, has a clear discharge channel, shows no sign of leakage, and is fitted so that an escape of gas is not obstructed by the cylinder's design.
 
-(2) Subclause [(1)(a)](#DLM245223) does not apply if—
+(2) Subclause (1)(a) does not apply if—
 
-- (a) the cylinder has been manufactured outside New Zealand and is on a foreign ship (as defined in section [2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)) or on an aircraft that is registered in a country other than New Zealand; and
+- (a) the cylinder has been manufactured outside New Zealand and is on a foreign ship (as defined in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994) or on an aircraft that is registered in a country other than New Zealand; and
 - (b) the cylinder is labelled or marked in compliance with—
-  - (i) Maritime Rule 24A Carriage of Cargoes—Dangerous Goods (made under Part [3](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335654) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)); or
-  - (ii) Civil Aviation Rule 92: Carriage of Dangerous Goods (made under Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)).
+  - (i) Maritime Rule 24A Carriage of Cargoes—Dangerous Goods (made under [Part 3](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335654) of the Maritime Transport Act 1994); or
+  - (ii) Civil Aviation Rule 92: Carriage of Dangerous Goods (made under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was amended, as from 23 September 2004, by regulation [21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by omitting the words “size and”.
-- Subclause (1)(d) was revoked, as from 23 September 2004, by regulation [21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
-- Subclause (2) was amended, as from 23 September 2004, by regulation [21(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the expression “Subclause (1)(a)” for the words “Subclause (1)(a) to (d) and (f)”.
-- Subclause (2)(a) was amended, as from 23 September 2004, by regulation [21(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by inserting the words “and is on a foreign ship (as defined in section 2(1) of the Maritime Transport Act 1994) or on an aircraft that is registered in a country other than New Zealand” after the words “New Zealand”.
+- Regulation 56(1)(b): amended, on 23 September 2004, by [regulation 21(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 56(1)(d): revoked, on 23 September 2004, by [regulation 21(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 56(2): amended, on 23 September 2004, by [regulation 21(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 56(2)(a): amended, on 23 September 2004, by [regulation 21(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1174,7 +1179,7 @@ A person must not use a cylinder beyond the maximum life of the cylinder specifi
 
 (1) A person must not charge an aerosol dispenser with a gas of class 6.1A or 6.1B to an LC50 less than or equal to 200 parts per million.
 
-(2) Subclause [(1)](#DLM245228) does not apply to aerosols with a brimful capacity 100 ml or less and an internal gauge pressure at 20C of less than 170 kPa.
+(2) Subclause (1) does not apply to aerosols with a brimful capacity 100 millilitres or less and an internal gauge pressure at 20C of less than 170 kPa.
 
 <a id="DLM245229"></a>
 
@@ -1188,11 +1193,11 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 
 (1) A person must not charge a compressed gas container with compressed gas unless the person is an approved filler.
 
-(2) Subclause [(1)](#DLM245230) does not apply to a person who fills a portable resuscitation cylinder.
+(2) Subclause (1) does not apply to a person who fills a portable resuscitation cylinder.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 23 September 2004, by regulation [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 59(1): substituted, on 23 September 2004, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1212,10 +1217,10 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
     - (D) gas that may be held at cryogenic temperatures:
   - (ii) the factors that can trigger failure of a compressed gas container:
   - (iii) the potential adverse effects from failure of a container associated with the different forms of compressed gas including asphyxiation:
-  - (iv) the requirements in these regulations, or in a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act, for visual inspection and safe charging of compressed gas into a container; and
+  - (iv) the requirements in these regulations, or in a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act, for visual inspection and safe charging of compressed gas into a container; and
 - (b) can demonstrate the procedures for safe filling of compressed gas containers.
 
-(3) A test certifier must issue a test certificate to an approved filler on receiving a written record that satisfies the certifier as to the matters in subclause [(2)](#DLM245232), which record must—
+(3) A test certifier must issue a test certificate to an approved filler on receiving a written record that satisfies the certifier as to the matters in subclause (2), which record must—
 
 - (a) be signed by the provider of the course of instruction or work supervisor; and
 - (b) describe the method used to assess the knowledge and practical skills of the person wishing to become an approved filler; and
@@ -1227,7 +1232,7 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 
 #### 61 Maximum filling ratio for cylinders and compressed gas stationary tanks
 
-(1) The maximum filling ratio for, a cylinder or a compressed gas stationary tank to be charged with low pressure liquefiable gases must be such that the liquid phase of gas in the cylinder or compressed gas stationary tank—
+(1) The maximum filling ratio for a cylinder or a compressed gas stationary tank to be charged with low pressure liquefiable gases must be such that the liquid phase of gas in the cylinder or compressed gas stationary tank—
 
 - (a) will not exceed 97% of the water capacity of the cylinder or compressed gas stationary tank under temperatures during storage; and
 - (b) will not fill the cylinder or compressed gas stationary tank when the temperature is raised to the following temperatures:
@@ -1245,16 +1250,16 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 
   | **Water capacity of cylinder or compressed gas stationary tank (litres)** | **Temperature of liquid contents (°C)** |
   | --- | --- |
-  | Not exceeding 1 000 | 55 |
+  | Not exceeding 1 000 | 55.0 |
   | Exceeding 1 000 but not exceeding 5 000 | 52.5 |
   | Exceeding 5 000 | 47.5 |
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 23 September 2004, by regulation [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the table.
-- Subclause (2)(b) was amended, as from 23 September 2004, by regulation [23(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by inserting the word “at” after the words “the pressure”.
-- Subclause (2)(b) was amended, as from 23 September 2004, by regulation [23(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by omitting the word “in” in the second place where it appears.
-- Subclause (2)(b) was amended, as from 23 September 2004, by regulation [23(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting in the second column of the table the expression “47.5” for the expression “57.5”.
+- Regulation 61(1) table: substituted, on 23 September 2004, by [regulation 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 61(2)(b): amended, on 23 September 2004, by [regulation 23(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 61(2)(b): amended, on 23 September 2004, by [regulation 23(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 61(2)(b) table Exceeding 5 000: amended, on 23 September 2004, by [regulation 23(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1262,19 +1267,19 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 
 #### 62 Charging cylinders and compressed gas stationary tanks with liquid gases
 
-(1) The extent to which a cylinder or compressed gas stationary tank is charged with compressed gas in a liquid form must be determined by the weight of gas to meet the applicable filling ratio specified in regulation [61](#DLM245233).
+(1) The extent to which a cylinder or compressed gas stationary tank is charged with compressed gas in a liquid form must be determined by the weight of gas to meet the applicable filling ratio specified in [regulation 61](#DLM245233).
 
 (2) The weight of a charged cylinder or compressed gas stationary tank must be checked after disconnecting the cylinder or compressed gas stationary tank from the charging line.
 
-(3) However, subclause [(2)](#DLM245240) does not apply to a compressed gas stationary tank if the compressed gas stationary tank is charged by ullage or contents gauges according to section 6.4.1 of AS 2030.1.
+(3) However, subclause (2) does not apply to a compressed gas stationary tank if the compressed gas stationary tank is charged by ullage or contents gauges according to section 6.4.1 of AS 2030.1.
 
-(4) Subclause [(2)](#DLM245240) does not apply to any of the following cylinders if the cylinder is filled by ullage or contents gauges according to section 6.4.1 of AS 2030.1:
+(4) Subclause (2) does not apply to any of the following cylinders if the cylinder is filled by ullage or contents gauges according to section 6.4.1 of AS 2030.1:
 
 - (a) cylinders permanently mounted on a vehicle, but not used for the vehicle's motive power:
 - (b) cylinders clamped but not permanently mounted on a vehicle, and used for the vehicle's motive power:
-- (c) a cylinder or compressed gas stationary tank operating under a code of practice approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to cylinder filling.
+- (c) a cylinder or compressed gas stationary tank operating under a code of practice approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to cylinder filling.
 
-(5) A cylinder of less than 4 kg (nominal capacity) that is not of a type specified in subclause [(4)](#DLM245240) may be filled by decant pressure differential on scales using a dip tube or ullage tube.
+(5) A cylinder of less than 4 kg (nominal capacity) that is not of a type specified in subclause (4) may be filled by decant pressure differential on scales using a dip tube or ullage tube.
 
 <a id="DLM245241"></a>
 
@@ -1287,7 +1292,7 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 - (a) the liquid contents do not occupy more than 85% of the volume of the container; and
 - (b) the pressure of the contents when the container is closed—
   - (i) does not cause the design limits for the cylinder materials in relation to wall stress, yield stress, or tensile strength to be exceeded; and
-  - (ii) does not exceed 50 percent of the test pressure; and
+  - (ii) does not exceed 50% of the test pressure; and
   - (iii) does not exceed the maximum developed pressure for withdrawal of the gas.
 
 (3) The extent to which a cryogenic container of 500 litres or greater is charged must be determined by volume with a fixed level measuring device.
@@ -1296,7 +1301,7 @@ A person must not charge a non-refillable container with a gas of class 6.1A or 
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was revoked, as from 23 September 2004, by regulation [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 63(1): revoked, on 23 September 2004, by [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1308,7 +1313,7 @@ The pressure developed by a permanent gas in a cylinder or compressed gas statio
 
 <details><summary>Amendment history</summary>
 
-- Regulation 64 was amended, as from 23 September 2004, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the expression “65°C” for the expression “65C”.
+- Regulation 64: amended, on 23 September 2004, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1322,16 +1327,16 @@ Cylinders that are being or have been used for class 6.1 gases with an inhalatio
 
 #### 66 Refilling a cylinder
 
-(1) A person must not charge a cylinder with a gas (the **new gas**) that is different from the gas that the cylinder previously contained (the **original gas**) unless the new gas is provided for in the design to which the cylinder was manufactured, and
+(1) A person must not charge a cylinder with a gas (the **new gas**) that is different from the gas that the cylinder previously contained (the **original gas**) unless the new gas is provided for in the design to which the cylinder was manufactured, and—
 
 - (a) either—
   - (i) the new gas is compatible with the original gas contents; or
   - (ii) the original gas contents are rendered safe or removed from the cylinder by treating the cylinder in the manner described in the applicable design in accordance with—
     - (A) section 7 of AS 2030.1; or
-    - (B) a code of practice for change of gas contents approved by the Authority under section [79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to refilling cylinders that specifies requirements that are equivalent to the requirements of the standard referred to in subsubparagraph (A); and
+    - (B) a code of practice for change of gas contents approved by the Authority under [section 79](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384484) of the Act relating to refilling cylinders that specifies requirements that are equivalent to the requirements of the standard referred to in subsubparagraph (A); and
 - (b) the person makes the necessary consequential changes to identification and testing specific to the new gas.
 
-(2) In subclause [(1)](#DLM245246), **compatible** means that the new gas—
+(2) In subclause (1), **compatible** means that the new gas—
 
 - (a) is chemically inert if brought into contact with—
   - (i) the original gas for the range of temperatures and pressures to which the mixture is exposed during its life cycle; and
@@ -1345,7 +1350,7 @@ Cylinders that are being or have been used for class 6.1 gases with an inhalatio
 
 #### 67 Charging a cylinder or tank with carbon dioxide
 
-A person must not charge carbon dioxide, other than a mixture of carbon dioxide and other gases, into a cylinder or a compressed gas stationary tank unless the carbon dioxide is not less than 99 percent pure (vol/vol).
+A person must not charge carbon dioxide, other than a mixture of carbon dioxide and other gases, into a cylinder or a compressed gas stationary tank unless the carbon dioxide is not less than 99% pure (vol/vol).
 
 <a id="DLM245251"></a>
 
@@ -1362,8 +1367,8 @@ This Part applies to a place if there is held in that place, or is reasonably li
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 23 September 2004, by regulation [26(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by substituting the words “900 m, determined at a pressure of 101.3 kPa absolute and a temperature of 15°C” for the expression “900 m”.
-- Paragraph (b) was amended, as from 23 September 2004, by regulation [26(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255) by omitting the words “, determined at a pressure of 101.3 kPa absolute and a temperature of 15°C”.
+- Regulation 68(a): amended, on 23 September 2004, by [regulation 26(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
+- Regulation 68(b): amended, on 23 September 2004, by [regulation 26(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 (SR 2004/255).
 
 </details>
 
@@ -1391,7 +1396,7 @@ The person in charge of a place to which this Part applies must have an emergenc
   - (iii) help or treat any person injured in the emergency; and
   - (iv) manage the emergency so that its adverse effects are first restricted to the area initially affected, then, as soon as practicable, reduced in severity, then, if reasonably possible, eliminated; and
   - (v) if any of the compressed gas concerned remains, re-establish the controls imposed on it when it was approved; and
-- (b) identify every person with responsibility for undertaking any of the actions described in paragraph [(a)](#DLM245256) (or any part of any of those actions) and give information on—
+- (b) identify every person with responsibility for undertaking any of the actions described in paragraph (a) (or any part of any of those actions) and give information on—
   - (i) how to contact the person; and
   - (ii) any skills the person is required to have; and
   - (iii) any actions that person is expected to take; and
@@ -1416,9 +1421,9 @@ All equipment and materials described in an emergency response plan, and all res
 
 #### 72 Availability of plans
 
-(1) An emergency response plan must be available to every person identified under regulation [70(2)(b)](#DLM245256) as being responsible for executing the plan or a specific part of it, and to every emergency service provider identified in it.
+(1) An emergency response plan must be available to every person identified under [regulation 70(2)(b)](#DLM245256) as being responsible for executing the plan or a specific part of it, and to every emergency service provider identified in it.
 
-(2) The information in an emergency response plan must meet the standards of presentation required by Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
+(2) The information in an emergency response plan must meet the standards of presentation required by [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001.
 
 <a id="DLM245259"></a>
 
@@ -1426,7 +1431,7 @@ All equipment and materials described in an emergency response plan, and all res
 
 (1) An emergency response plan must be tested at least every 12 months.
 
-(2) Tests undertaken under subsection [(1)](#DLM245259) must demonstrate that every procedure or action in the plan is workable and effective.
+(2) Tests undertaken under subsection (1) must demonstrate that every procedure or action in the plan is workable and effective.
 
 (3) If there is a change to the persons, procedures, or actions specified in an emergency response plan, the plan must be tested within 3 months of the change; and the test must demonstrate that—
 
@@ -1454,8 +1459,8 @@ An emergency response plan can be part of other management documentation for an 
 
 (1) The Authority must keep a register of each cylinder design for which there is—
 
-- (a) a current design verification certificate issued in accordance with regulation [15](#DLM244939):
-- (b) an existing design standard under regulation [5](#DLM244921).
+- (a) a current design verification certificate issued in accordance with [regulation 15](#DLM244939):
+- (b) an existing design standard under [regulation 5](#DLM244921).
 
 (2) The Authority must ensure the register is available for public inspection.
 
@@ -1480,7 +1485,7 @@ An emergency response plan can be part of other management documentation for an 
 
 #### 76 Special register for cylinders
 
-(1) The Authority must keep a register of every cylinder design in respect of which a special register number has been allocated under regulation [21](#DLM244958).
+(1) The Authority must keep a register of every cylinder design in respect of which a special register number has been allocated under [regulation 21](#DLM244958).
 
 (2) The Authority must ensure that the register is available for inspection.
 
@@ -1505,7 +1510,7 @@ An emergency response plan can be part of other management documentation for an 
 
 #### 77 Cylinder fittings register
 
-(1) The Authority must keep a register of every cylinder fitting design for which a register number has been allocated under regulation [36](#DLM244979).
+(1) The Authority must keep a register of every cylinder fitting design for which a register number has been allocated under [regulation 36](#DLM244979).
 
 (2) The Authority must ensure that the register is available for public inspection.
 
@@ -1525,7 +1530,7 @@ An emergency response plan can be part of other management documentation for an 
 
 #### 78 Special register for cylinder fittings
 
-(1) The Authority must keep a register of every cylinder fitting for which a register number has been allocated under regulation [38](#DLM244991).
+(1) The Authority must keep a register of every cylinder fitting for which a register number has been allocated under [regulation 38](#DLM244991).
 
 (2) The Authority must ensure that the register is available for public inspection.
 
@@ -1555,18 +1560,57 @@ If the Authority considers that a fitting, aerosol, or non-refillable container 
 
 (2) These specifications and designs must be treated as designs for which verification certifications have been issued under these regulations.
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM245269"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 26 March 2004, set out updated controls to manage compressed gases under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Compressed gases covered by these regulations will no longer be subject to the controls in the Dangerous Goods (Class 2—Gases) Regulations 1980.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 March 2004.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Hazardous Substances (Compressed Gases) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
+
+[Hazardous Substances (Compressed Gases) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) (SR 2004/255)
