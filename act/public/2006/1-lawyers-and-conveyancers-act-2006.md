@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2010-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 20 March 2006
 
@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
   - (iv) in the case of the New Zealand Defence Force, the Chief of Defence Force; and
   - (v) in the case of an Office of Parliament, the head of the office concerned
 
-**community law centre** means a community law centre within the meaning of [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 that is providing community legal services under a contract entered into by the Legal Services Agency pursuant to [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act
+**community law centre** means a community law centre within the meaning of [section 93](../2011/4-legal-services-act-2011.md#DLM3142933) of the Legal Services Act 2011 that is providing community legal services under a contract entered into by the Secretary for Justice pursuant to [section 94](../2011/4-legal-services-act-2011.md#DLM3142935) of that Act
 
 **company** means a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
@@ -425,6 +425,7 @@ whether of New Zealand or any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **community law centre**: substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 6 **employee**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 6 **employer organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -496,7 +497,7 @@ whether of New Zealand or any other country
 - (b) by a partnership comprised entirely of lawyers; or
 - (c) by an incorporated law firm; or
 - (d) by a community law centre; or
-- (e) by the Legal Services Agency; or
+- (e) by the Ministry of Justice; or
 - (f) by Public Trust; or
 - (g) by the Maori Trustee; or
 - (h) by a trustee company; or
@@ -540,6 +541,7 @@ whether of New Zealand or any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(e): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 9(1)(h): amended (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 9(1)(i): added (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 9(1)(j): added (with effect from 1 August 2008), on 4 August 2008, by [section 6(1)](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375418) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -958,9 +960,15 @@ A person who, in contravention of [section 21](#DLM365726), acts as a barrister 
 
 that lawyer is not entitled to practise on his or her own account as a barrister and solicitor or as a barrister until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Law Society in the duties of a barrister and solicitor or of a barrister, as the case may require.
 
-(4) [Section 30](#DLM365739) does not restrict the right of a lawyer who is not entitled to practise on his or her own account, to act in any community law centre whose employing body comprises 1 or more lawyers qualified to practise on his or her own account, under the direct supervision of a lawyer qualified to practise on his or her own account and employed by that community law centre, or with the approval of the Legal Services Agency.
+(4) [Section 30](#DLM365739) does not restrict the right of a lawyer who is not entitled to practise on his or her own account, to act in any community law centre whose employing body comprises 1 or more lawyers qualified to practise on his or her own account, under the direct supervision of a lawyer qualified to practise on his or her own account and employed by that community law centre, or with the approval of the Secretary for Justice.
 
 1982 No 123 [s 55(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 ### Conveyancing services
 
@@ -3075,13 +3083,21 @@ make 1 or more of the determinations described in subsection (2).
 
 #### 154 Reference of complaint or matter to Disciplinary Tribunal
 
-If a Standards Committee makes a determination that the complaint or matter be determined by the Disciplinary Tribunal, the Standards Committee must—
+(1) If a Standards Committee makes a determination that the complaint or matter be determined by the Disciplinary Tribunal, the Standards Committee must—
 
 - (a) frame an appropriate charge and lay it before the Disciplinary Tribunal by submitting it in writing to the chairperson of the Disciplinary Tribunal; and
 - (b) give written notice of that determination and a copy of the charge to the person to whom the charge relates; and
 - (c) if the determination relates to a complaint, give both written notice of that determination and a copy of the charge to the complainant.
 
+(2) If the person who is the subject of the complaint or matter is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Standards Committee must provide a written notice of the determination to the Secretary for Justice.
+
 1995 No 95 s 93(1)(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 154(2): added, on 1 July 2011, by [section 139](../2011/4-legal-services-act-2011.md#DLM3143009) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM366195"></a>
 
@@ -3158,7 +3174,15 @@ If, under [section 154(a)](#DLM366194), a Standards Committee lays before the Di
 - (c) describe the right of review conferred by [section 193](#DLM366740); and
 - (d) state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by [section 198(b)](#DLM366745)).
 
+(3) If the person who is the subject of the determination is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Standards Committee must provide a written notice of the determination to the Secretary for Justice.
+
 1993 No 28 [s 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 158(3): added, on 1 July 2011, by [section 140](../2011/4-legal-services-act-2011.md#DLM3143010) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM366701"></a>
 
@@ -3961,6 +3985,14 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 
 (4) The Legal Complaints Review Officer may not, under [section 211](#DLM366761), decide that a complaint or matter should be considered by the Disciplinary Tribunal unless he or she has given the person who would be the subject of the charge laid before the Disciplinary Tribunal a reasonable opportunity to be heard.
 
+(5) If the Legal Complaints Review Officer decides to lay, or directs a Standards Committee to lay, a charge against a person who is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Legal Complaints Review Officer must give written notice of the decision to the Secretary for Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 212(5): added, on 1 July 2011, by [section 141](../2011/4-legal-services-act-2011.md#DLM3143011) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
+
 <a id="DLM366763"></a>
 
 #### 213 Obligation to report outcomes and recommendations
@@ -3974,6 +4006,14 @@ the Legal Complaints Review Officer may conduct the review on the basis of such 
 - (b) report to the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require, both the outcome at each review and any recommendations made as a result of the review.
 
 (2) The report of the outcome of a review must state the reasons for any decision made, as a result of that review, under [section 205](#DLM366753) or [section 211](#DLM366761).
+
+(3) If the person who is the subject of the review is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the Legal Complaints Review Officer must report both the outcome of the review and any recommendations made as a result of the review to the Secretary for Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 213(3): added, on 1 July 2011, by [section 142](../2011/4-legal-services-act-2011.md#DLM3143012) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM366764"></a>
 
@@ -4670,7 +4710,15 @@ the chairperson of the Disciplinary Tribunal must ensure that the order is filed
 
 (4) An order filed in the High Court under this section may be inspected by any person during office hours without payment of any fee.
 
+(5) If the person who is the subject of the order is a provider under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), the chairperson of the Disciplinary Tribunal must give a copy of the order to the Secretary for Justice.
+
 1982 No 123 [s 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 255(5): added, on 1 July 2011, by [section 143](../2011/4-legal-services-act-2011.md#DLM3143013) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -5299,7 +5347,7 @@ The accounts of the Special Fund must be audited annually by a chartered account
 
 #### 298 Distribution of Special Fund
 
-(1) On the last working day of every month, all money standing to the credit of the Special Fund at the close of the previous day (other than any money required to meet the costs of administering the Special Fund) must be paid to the Legal Services Agency for the purpose of funding community law centres.
+(1) On the last working day of every month, all money standing to the credit of the Special Fund at the close of the previous day (other than any money required to meet the costs of administering the Special Fund) must be paid to the Secretary for Justice for the purpose of funding community law centres.
 
 (2) The Management Committee may pay out of the Special Fund the costs of administering the Special Fund.
 
@@ -5309,6 +5357,12 @@ The accounts of the Special Fund must be audited annually by a chartered account
 - (b) paying any reasonable travelling expenses incurred by members of the Management Committee in connection with the management of the Special Fund.
 
 1982 No 123 [s 91F(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 298(1): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 <a id="DLM367362"></a>
 
@@ -5475,10 +5529,10 @@ In this Part, unless the context otherwise requires,—
 (4) For the purposes of this Part, a lawyer is not to be treated as being a lawyer of the kind described in subsection (1) merely because he or she,—
 
 - (a) in the course of his or her employment by a community law centre, provides to the public—
-  - (i) community services within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
-  - (ii) legal services under a scheme within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
-- (b) acts as an employee of the Legal Services Agency; or
-- (c) provides legal services to the public under a scheme within the meaning of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); or
+  - (i) community legal services within the meaning of [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142733) of the Legal Services Act 2011; or
+  - (ii) legal services within the meaning of [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142733) of the Legal Services Act 2011; or
+- (b) acts as an employee of the Ministry of Justice; or
+- (c) provides to the public legal services within the meaning of the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702); or
 - (d) provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public; or
 - (e) provides, in his or her capacity as an employee of an employer organisation, regulated services to that organisation or to a member of that organisation; or
 - (f) provides, in his or her capacity as an employee of a union, regulated services to that union or to a member of that union.
@@ -5487,6 +5541,9 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 307(4)(a): substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)(b): substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)(c): substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 307(4)(d): amended (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)(e): added (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)(f): added (with effect from 1 August 2008), on 4 August 2008, by [section 9](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375421) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -8052,7 +8109,7 @@ unless the Council or the committee or person has acted in bad faith.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8092,6 +8149,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [sections 139](../2011/4-legal-services-act-2011.md#DLM3143009), [140](../2011/4-legal-services-act-2011.md#DLM3143010), [141](../2011/4-legal-services-act-2011.md#DLM3143011), [142](../2011/4-legal-services-act-2011.md#DLM3143012), [143](../2011/4-legal-services-act-2011.md#DLM3143013), [144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
