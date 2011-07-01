@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -80,6 +80,8 @@ In these regulations, unless the context otherwise requires,—
 
 **controlled substance** means any substance specified in [Schedule 1](#DLM218423)
 
+**EPA** means the Environmental Protection Authority established by [section 7](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
+
 **exportation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and **export** has a corresponding meaning
 
 **fire extinguisher** includes any permanently installed drench system in a building, ship, or aircraft
@@ -97,8 +99,6 @@ In these regulations, unless the context otherwise requires,—
 **methyl bromide** means the substance specified in Part 8 of Schedule 1
 
 **methyl chloroform** means the substance specified in Part 5 of Schedule 1
-
-**Minister** means the Minister of Commerce
 
 **ODP tonnage** means the mass of a substance multiplied by its ozone depletion potential
 
@@ -151,7 +151,8 @@ and **sell** and **sold** have corresponding meanings
 
 - Regulation 2 **bromochloromethane**: inserted, on 16 November 2000, by [regulation 3(1)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 - Regulation 2 **complying country**: substituted, on 16 November 2000, by [regulation 3(2)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
-- Regulation 2 **Minister**: substituted, on 16 November 2000, by [regulation 3(3)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
+- Regulation 2 **EPA**: inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 2 **Minister**: revoked, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 2 **party**: inserted, on 16 November 2000, by [regulation 3(1)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 - Regulation 2 **pre-shipment applications**: substituted, on 16 November 2000, by [regulation 3(4)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 
@@ -193,18 +194,16 @@ Nothing in [regulation 3](#DLM218235) applies to bulk recycled substances.
 
 #### 5 Conditional prohibition on importation of methyl bromide
 
-(1) Subject to subclause (2), the importation into New Zealand of any methyl bromide is hereby prohibited.
+(1) The importation into New Zealand of methyl bromide is prohibited.
 
-(2) Methyl bromide may be imported into New Zealand from a party or a complying country under the authority of either—
+(2) Despite subclause (1), methyl bromide may be imported into New Zealand if it is imported—
 
-- (a) a base year permit under [regulation 6](#DLM218241); or
-- (b) a quarantine and pre-shipment permit under [regulation 7](#DLM218245),—
-
-granted by the Minister.
+- (a) from a party or a complying country; and
+- (b) under the authority of a quarantine and pre-shipment permit granted under [regulation 7](#DLM218245).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(2): amended, on 10 November 2000, by [regulation 5](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11311) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
+- Regulation 5: substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -212,48 +211,40 @@ granted by the Minister.
 
 #### 6 Base year permits for methyl bromide
 
-(1) Any wholesaler who consumed methyl bromide in 1991 may apply in writing to the Minister for a base year permit for methyl bromide.
-
-(2) The application shall specify the amount of ODP tonnage of methyl bromide that the applicant consumed during 1991, identifying the amount used for quarantine and pre-shipment applications.
-
-(3) The amount of methyl bromide which the applicant may import under a base year permit shall be the ODP tonnage of methyl bromide consumed by the applicant during 1991 (excluding any used for quarantine or pre-shipment applications), reduced in accordance with the following reduction timetable:
-
-| **Period** | **Reduction (%)** |
-| --- | --- |
-| 1 January 1996 to 31 December 1996 | 0 |
-| 1 January 1997 to 31 December 1997 | 0 |
-| 1 January 1998 to 31 December 1998 | 25 |
-| 1 January 1999 to 31 December 1999 | 35 |
-| 1 January 2000 to 31 December 2000 | 45 |
-| 1 January 2001 to 31 December 2002 | 60 |
-| 1 January 2003 to 31 December 2004 | 75 |
-| 1 January 2005 | 100 |
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6(3) table: amended, on 1 January 1998, by [regulation 2](../1997/304-ozone-layer-protection-amendment-regulations-1997.md#DLM242277) of the Ozone Layer Protection Amendment Regulations 1997 (SR 1997/304).
-- Regulation 6(3) table: amended, on 1 January 1997, by regulation 2 of the Ozone Layer Protection Regulations 1996, Amendment No 1 (SR 1996/345).
+- Regulation 6: revoked, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM218245"></a>
 
 #### 7 Quarantine and pre-shipment permits
 
-(1) Any wholesaler may apply in writing to the Minister for a permit to import methyl bromide for quarantine or pre-shipment applications.
+(1) A wholesaler may apply to the EPA in the approved form for a permit to import methyl bromide for quarantine or pre-shipment applications.
 
 (2) Any such application shall specify—
 
 - (a) the quantity of methyl bromide that is to be imported; and
-- (b) any other information which the Minister may require to ensure that the methyl bromide is to be used for a legitimate quarantine or pre-shipment application.
+- (b) any other information which the EPA may require to ensure that the methyl bromide is to be used for a legitimate quarantine or pre-shipment application.
 
 (3) Any wholesaler may apply for a permit to import methyl bromide necessary to replace any legally imported methyl bromide which has been used for legitimate quarantine and pre-shipment applications.
 
 (4) Any such application shall specify—
 
 - (a) the amount of methyl bromide that was used for legitimate quarantine and pre-shipment applications; and
-- (b) any other information which the Minister may require to ensure that that methyl bromide was used for those purposes; and
+- (b) any other information which the EPA may require to ensure that that methyl bromide was used for those purposes; and
 - (c) the quantity of methyl bromide that is to be imported.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 7(2)(b): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 7(4)(b): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### HCFCs
 
@@ -261,21 +252,19 @@ granted by the Minister.
 
 #### 8 Conditional prohibition on importation of HCFCs
 
-(1) Subject to subclause (2), the importation into New Zealand of any HCFC is hereby prohibited.
+(1) The importation into New Zealand of HCFCs is prohibited.
 
-(2) HCFCs may be imported into New Zealand from a party or a complying country under the authority of either—
+(2) Despite subclause (1), an HCFC may be imported into New Zealand if it is imported—
 
-- (a) a base year permit under [regulation 9](#DLM218250); or
-- (aa) a special permit under [regulation 9A](#DLM218252); or
-- (b) a conversion permit under [regulation 10](#DLM218257); or
-- (c) a wholesaler permit under [regulation 11](#DLM218260),—
-
-granted by the Minister.
+- (a) from a party or a complying country; and
+- (b) under the authority of—
+  - (i) a base year permit granted under [regulation 9](#DLM218250); or
+  - (ii) a special permit granted under [regulation 9A](#DLM218252); or
+  - (iii) a wholesaler permit granted under [regulation 11](#DLM218260).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(2): amended, on 1 January 2004, by [regulation 6](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11312) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
-- Regulation 8(2)(aa): inserted, on 19 April 2001, by [regulation 3](../2001/40-ozone-layer-protection-amendment-regulations-2001.md#DLM23124) of the Ozone Layer Protection Amendment Regulations 2001 (SR 2001/40).
+- Regulation 8: substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -283,14 +272,14 @@ granted by the Minister.
 
 #### 9 Base year permits for HCFCs
 
-(1) Any person who consumed HCFCs in 1991, 1992, or 1993 may apply in writing to the Minister for a base year permit for HCFCs.
+(1) A person may apply to the EPA on the approved form for a base year permit to import HCFCs.
 
 (2) The application shall specify—
 
 - (a) the base year chosen by the applicant, being one of 1991, 1992, or 1993; and
 - (b) the amount of ODP tonnage of HCFCs that the applicant consumed during that base year.
 
-(3) The amount of HCFCs which the applicant may import under a base year permit shall be the ODP tonnage of HCFCs determined by the Minister to be the ODP tonnage of HCFCs consumed by the applicant during that base year, reduced in accordance with the following reduction timetable:
+(3) The amount of HCFCs which the applicant may import under a base year permit shall be the ODP tonnage of HCFCs determined by the EPA to be the ODP tonnage of HCFCs consumed by the applicant during that base year, reduced in accordance with the following reduction timetable:
 
 | **Period** | **Reduction (%)** |
 | --- | --- |
@@ -299,11 +288,18 @@ granted by the Minister.
 | 1 January 2010 to 31 December 2014 | 75 |
 | 1 January 2015 | 100 |
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 9(3): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM218252"></a>
 
 #### 9A Special permits for HCFCs
 
-(1) Any person may apply in writing to the Minister for a special permit for HCFCs.
+(1) A person may apply to the EPA in the approved form for a special permit to import HCFCs.
 
 (2) The application must specify the following information:
 
@@ -311,7 +307,7 @@ granted by the Minister.
 - (b) evidence of the applicant’s commitment to use, in a timely manner, cost-effective alternatives to HCFCs; and
 - (c) evidence of the applicant’s commitment to obtain, under [regulation 14](#DLM218266), a transfer of entitlement to a permit for HCFCs; and
 - (d) evidence of energy efficiency or other environmental advantages (if any) from granting a special permit for HCFCs to the applicant; and
-- (e) evidence of adverse economic or social impacts (if any) if the Minister does not grant a special permit for HCFCs to the applicant.
+- (e) evidence of adverse economic or social impacts (if any) that may occur if the EPA does not grant a special permit for HCFCs to the applicant.
 
 (3) The amount of HCFCs that an applicant may import under a special permit is the ODP tonnage of HCFCs specified in the permit, reduced in accordance with the following reduction timetable:
 
@@ -324,6 +320,8 @@ granted by the Minister.
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 19 April 2001, by [regulation 4](../2001/40-ozone-layer-protection-amendment-regulations-2001.md#DLM23125) of the Ozone Layer Protection Amendment Regulations 2001 (SR 2001/40).
+- Regulation 9A(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 9A(2)(e): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -343,44 +341,36 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
 
 #### 10 Conversion permits for HCFCs
 
-(1) Any person who was entitled to import CFCs into New Zealand during 1995 under an import permit issued under the Ozone Layer Protection Act 1990 may apply in writing to the Minister for a conversion permit for HCFCs.
+<details><summary>Amendment history</summary>
 
-(2) The application shall specify—
+- Regulation 10: revoked, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
-- (a) the amount of ODP tonnage of CFCs that the applicant was entitled to import into New Zealand during 1995 under that permit (referred to as the **1995 quota**); and
-- (b) the amount of that 1995 quota which the applicant wishes to convert into HCFC import quota; and
-- (c) the applicant’s industry group.
+</details>
 
-(3) The amount of HCFCs which the applicant may import under a conversion permit shall be determined by—
-
-- (a) multiplying the 1995 quota which the applicant wishes to convert by the appropriate industry group figure according to the following table:
-
-  | **Industry group** | **Conversion value (%)** |
-  | --- | --- |
-  | Refrigeration | 10 |
-  | Foam blowing | 2 |
-  | Solvents | 5 |
-  | Dry cleaning solvents | 5 |
-
-  ; and
-
-- (b) reducing that figure in accordance with the following reduction timetable:
-
-  | **Period** | **Reduction (%)** |
-  | --- | --- |
-  | 1 January 1996 to 31 December 1999 | 0 |
-  | 1 January 2000 to 31 December 2005 | 33 |
-  | 1 January 2006 | 100 |
+*\[Revoked\]*
 
 <a id="DLM218260"></a>
 
 #### 11 Wholesaler permits
 
-(1) Any wholesaler who distributes HCFCs nationwide may, no later than 1 December in any year, apply in writing to the Minister for a wholesaler permit for the next year.
+(1) This regulation applies to a wholesaler who distributes HCFCs throughout New Zealand.
 
-(2) The Minister may issue wholesaler permits not exceeding in total 2.5 ODP tonnes of HCFC in any year, divided as far as practicable as the Minister considers equable between applicants for those permits.
+(1A) The wholesaler may apply to the EPA in the approved form for a wholesaler permit to import HCFCs.
+
+(1B) The application must be made no later than 1 December in any year for a permit for the following year.
+
+(2) The EPA may issue wholesaler permits not exceeding a total of 2.5 ODP tonnes of HCFCs in a year, divided as far as practicable as the EPA considers fair among the applicants for the permits.
 
 (3) The Minister shall publish, in the annual report required under the Act, the names of the persons to whom wholesaler permits were granted, and the amount of HCFCs that may be imported in accordance with each permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 11(1A): inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 11(1B): inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 11(2): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Bulk recycled substances
 
@@ -396,7 +386,13 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
   - (iii) such other documentation as an officer may reasonably require in order to ascertain that the substance is a bulk recycled substance; and
 - (b) the officer is satisfied that the substance is a bulk recycled substance.
 
-(2) Every person who imports any bulk recycled substance shall, within 10 working days after the date of importation, notify the Minister, in writing, of the substance imported and the date and amount of the import.
+(2) Every person who imports any bulk recycled substance shall, within 10 working days after the date of importation, notify the EPA, in writing, of the substance imported and the date and amount of the import.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Provisions relating to permits
 
@@ -404,22 +400,27 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
 
 #### 13 Provisions relating to permits
 
-(1) Any permit under these regulations may be granted by the Minister upon or subject to such terms and conditions (if any) as may be imposed by the Minister.
+(1) The EPA may grant a permit subject to terms and conditions.
 
-(2) The Minister may revoke any permit if satisfied that the permit holder has been convicted of any offence against the Act or any other offence involving ozone depleting substances.
+(2) The EPA may revoke any permit if satisfied that the permit holder has been convicted of any offence against the Act or any other offence involving ozone depleting substances.
 
-(2A) The Minister may revoke any special permit granted under [regulation 9A](#DLM218252) if the Minister is satisfied that the information specified in the application is no longer correct.
+(2A) The EPA may revoke any special permit granted under [regulation 9A](#DLM218252) if the EPA is satisfied that the information specified in the application is no longer correct.
 
-(3) The Minister may modify any permit for the purpose of correcting any clerical error.
+(3) The EPA may modify any permit for the purpose of correcting any clerical error.
 
-(4) The Minister may require any applicant for a permit, by notice in writing given to the applicant within 40 working days after the application is made,—
+(4) The EPA may require any applicant for a permit, by notice in writing given to the applicant within 40 working days after the application is made,—
 
 - (a) to verify any statement by statutory declaration:
 - (b) to supply such further information relating to the application as is specified in the notice.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 13(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 13(2A): inserted, on 19 April 2001, by [regulation 5](../2001/40-ozone-layer-protection-amendment-regulations-2001.md#DLM23129) of the Ozone Layer Protection Amendment Regulations 2001 (SR 2001/40).
+- Regulation 13(2A): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 13(3): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 13(4): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -429,14 +430,21 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
 
 (1) Any person who qualifies for an entitlement to a permit under these regulations (other than under [regulation 7](#DLM218245)) may transfer all or any part of the entitlement to any other person.
 
-(2) In order to effect a transfer, the entitlement holder should advise the Minister in writing of—
+(2) In order to effect a transfer, the entitlement holder should advise the EPA in writing of—
 
 - (a) the ODP tonnage to be transferred; and
 - (b) who this is to be transferred to.
 
-(3) The Minister may, by notice in writing, require the transferor to supply such further information relating to the transfer as is required.
+(3) The EPA may, by notice in writing, require the transferor to supply such further information relating to the transfer as is required.
 
 (4) The reduction and phase out timetables shall apply to any entitlement that is transferred.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 14(3): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218267"></a>
 
@@ -458,20 +466,35 @@ Notwithstanding [regulations 14](#DLM218266) and [15](#DLM218267), no person may
 
 #### 17 Reduction of entitlement for non-usage
 
-(1) The Minister may, in his or her discretion, cancel any person’s entitlement to a permit if satisfied that the person—
+(1) The EPA may cancel any person’s entitlement to a permit if satisfied that the person—
 
 - (a) has not applied for an import permit within the last 2 years; or
 - (b) has not, within the last 2 years, imported any bulk controlled substance and has not transferred or attempted to transfer any of that person’s entitlement to any other person.
 
-(2) The Minister may, in his or her discretion, reduce any person’s entitlement to a permit if satisfied that the person has not, within the last 2 years, imported all of that person’s entitlement and has not transferred or attempted to transfer the balance of the entitlement to any other person.
+(2) The EPA may reduce any person’s entitlement to a permit if satisfied that the person has not, within the last 2 years, imported all of that person’s entitlement and has not transferred or attempted to transfer the balance of the entitlement to any other person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 17(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218270"></a>
 
 #### 18 Re-allocation of entitlement
 
-(1) Where any person’s entitlement to a permit is cancelled or reduced pursuant to [regulation 17](#DLM218269), the Minister may, in his or her discretion, reallocate the entitlement to any other person in such manner and on such terms and conditions as the Minister thinks fit.
+(1) This regulation applies if a person's entitlement to a permit is cancelled or reduced under [regulation 17](#DLM218269).
 
-(2) Any person who would like to be considered for the reallocation of entitlement may notify the Minister accordingly.
+(2) The EPA may reallocate the entitlement to another person subject to terms and conditions.
+
+(3) Any person may apply in the approved form for an allocation of the entitlement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Goods containing ozone depleting substances
 
@@ -515,11 +538,12 @@ Nothing in [regulation 19](#DLM218272) shall make it unlawful for any person to 
 
 #### 22 Prohibition on certain exports of bulk controlled substances
 
-The exportation of any bulk CFC, halon, carbon tetrachloride, methyl bromide, HBFC, or bromochloromethane from New Zealand to another country is prohibited, unless the other country is a party or a complying country.
+The exportation of any bulk CFC, halon, carbon tetrachloride, methyl chloroform, HBFC, or bromochloromethane from New Zealand to another country is prohibited, unless the other country is a party or a complying country.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: substituted, on 1 January 2002, by [regulation 8](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11314) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
+- Regulation 22: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -531,7 +555,7 @@ The exportation of any bulk CFC, halon, carbon tetrachloride, methyl bromide, HB
 
 (2) No export permit may be granted for an export that is prohibited under [regulation 22](#DLM218278).
 
-(3) Any person may apply in writing to the Minister for an export permit for the exportation of a bulk controlled substance.
+(3) A person may apply to the EPA in the approved form for an export permit for a bulk controlled substance other than a substance specified in regulation 22.
 
 (4) The application must specify—
 
@@ -541,11 +565,11 @@ The exportation of any bulk CFC, halon, carbon tetrachloride, methyl bromide, HB
 - (d) the purpose of exportation:
 - (e) the date and destination of the export.
 
-(5) An export permit may be granted by the Minister or by an officer upon receiving an application.
+(5) An export permit may be granted by the EPA or by an officer upon receiving an application.
 
 (6) An application for an export permit may be declined only if—
 
-- (a) the Minister or the officer is not satisfied as to the completeness or truthfulness of the information required to be specified in the application; or
+- (a) the EPA or the officer is not satisfied as to the completeness or truthfulness of the information required to be specified in the application; or
 - (b) the application relates to an export that is prohibited under [regulation 22](#DLM218278).
 
 (7) [Regulation 13(2), (3), and (4)(a)](#DLM218264) applies to export permits granted under this regulation; regulations 13(1), 13(4)(b), and [14 to 18](#DLM218266) do not apply.
@@ -553,6 +577,9 @@ The exportation of any bulk CFC, halon, carbon tetrachloride, methyl bromide, HB
 <details><summary>Amendment history</summary>
 
 - Regulation 23: substituted, on 10 February 2000, by [regulation 2](../1999/358-ozone-layer-protection-amendment-regulations-no-2-1999.md#DLM300045) of the Ozone Layer Protection Amendment Regulations (No 2) 1999 (SR 1999/358).
+- Regulation 23(3): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 23(5): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 23(6)(a): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -631,12 +658,13 @@ Nothing in [regulation 25](#DLM218289) shall make it unlawful for any person to 
 
 #### 28 Prohibited substances and goods may be exempted
 
-(1) The prohibitions in [Parts 1 to 4](#DLM218232) do not apply to anything in respect of which the Minister has granted an exemption.
+(1) The prohibitions in [Parts 1 to 4](#DLM218232) do not apply to anything in respect of which the EPA has granted an exemption.
 
 (2) However, no exemption entitles any person to import into New Zealand any bulk CFC, halon, carbon tetrachloride, methyl bromide, HBFC, or bromochloromethane from another country, unless the other country is a party or a complying country.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 28(2): substituted, on 1 January 2002, by [regulation 11](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11320) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 
 </details>
@@ -645,7 +673,7 @@ Nothing in [regulation 25](#DLM218289) shall make it unlawful for any person to 
 
 #### 29 Exemptions for imports of bulk controlled substances
 
-The only exemptions that may be granted by the Minister in respect of the importation of bulk controlled substances are as follows:
+The only exemptions that may be granted by the EPA in respect of the importation of bulk controlled substances are as follows:
 
 - (a) for bulk recycled halon-1301 that is to be used only for refrigeration purposes and only in circumstances where the use of halon-1301 for refrigeration purposes is necessary for human health or safety and halon-1301 cannot be obtained from supplies in New Zealand:
 - (b) for bulk CFC, halon, carbon tetrachloride, methyl chloroform, or HBFC that is to be used in the manufacture of aerosols or fire extinguishers for a use determined by the Parties to the Montreal Protocol to be an essential use and that use is necessary for human health or safety:
@@ -655,6 +683,7 @@ The only exemptions that may be granted by the Minister in respect of the import
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 29(e): amended, on 14 January 2005, by [regulation 3](../2004/434-ozone-layer-protection-amendment-regulations-2004.md#DLM304156) of the Ozone Layer Protection Amendment Regulations 2004 (SR 2004/434).
 
 </details>
@@ -663,20 +692,29 @@ The only exemptions that may be granted by the Minister in respect of the import
 
 #### 30 Exemptions for manufacture of bulk controlled substances
 
-The only exemptions that may be granted by the Minister in respect of the manufacture of any bulk controlled substance are for small quantities of less than 1 kilogram necessary for laboratory and analytical use and where this use is determined by the Parties to the Montreal Protocol to be a legitimate laboratory and analytical use.
+The only exemptions that may be granted by the EPA in respect of the manufacture of any bulk controlled substance are for small quantities of less than 1 kilogram necessary for laboratory and analytical use and where this use is determined by the Parties to the Montreal Protocol to be a legitimate laboratory and analytical use.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218298"></a>
 
 #### 31 Exemptions for goods
 
-(1) The only exemptions that may be granted by the Minister in respect of the importation of any aerosol or fire extinguisher are for those that are to be used only for a use that is necessary for human health or safety.
+(1) The only exemptions that may be granted by the EPA in respect of the importation of any aerosol or fire extinguisher are for those that are to be used only for a use that is necessary for human health or safety.
 
-(2) No exemption shall be granted by the Minister in respect of the importation or manufacture of any dry-cleaning machine which contains or is designed to use a bulk controlled substance as a solvent.
+(2) No exemption shall be granted by the EPA in respect of the importation or manufacture of any dry-cleaning machine which contains or is designed to use a bulk controlled substance as a solvent.
 
-(3) No exemption shall be granted by the Minister in respect of the importation from another country (unless it is a party or a complying country) of any goods specified in [Schedule 3](#DLM218447) that contain any controlled substance other than HCFC or methyl bromide.
+(3) No exemption shall be granted by the EPA in respect of the importation from another country (unless it is a party or a complying country) of any goods specified in [Schedule 3](#DLM218447) that contain any controlled substance other than HCFC or methyl bromide.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 31(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 31(3): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 31(3): amended, on 16 November 2000, by [regulation 12](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11321) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 
 </details>
@@ -691,17 +729,25 @@ Nothing in this Part shall prevent an exemption being granted in respect of the 
 
 #### 33 Application for exemption
 
-(1) Every application for an exemption shall be made in writing to the Minister and shall—
+(1) An application for an exemption must be made to the EPA in the approved form and must—
 
 - (a) specify the substance or goods in respect of which an exemption is sought; and
 - (b) specify the amount of the substance or goods proposed to be imported, exported, manufactured, or sold in accordance with the exemption; and
 - (c) specify the reasons why the exemption is necessary; and
-- (d) state or be accompanied by such other information as the Minister may require for the purpose of determining whether or not to grant the exemption.
+- (d) state or be accompanied by such other information as the EPA may require for the purpose of determining whether or not to grant the exemption.
 
-(2) The Minister may require any applicant for an exemption, by notice in writing given to the applicant within 40 working days after the application is made,—
+(2) The EPA may require any applicant for an exemption, by notice in writing given to the applicant within 40 working days after the application is made,—
 
 - (a) to verify any statement by statutory declaration:
 - (b) to supply such further information relating to the application as is specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 33(1)(d): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 33(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218402"></a>
 
@@ -714,8 +760,14 @@ Nothing in this Part shall prevent an exemption being granted in respect of the 
 
 (2) In any case where a substance is, or goods are, imported into New Zealand before an exemption has been applied for or granted, the New Zealand Customs Service may retain, at the expense of the importer, the substance or goods—
 
-- (a) pending the Minister’s decision whether to grant an exemption or to decline the application; and
+- (a) pending the EPA's decision whether to grant an exemption or to decline the application; and
 - (b) if there is an appeal against any refusal to grant the exemption, pending a final decision on appeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(2)(a): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218403"></a>
 
@@ -727,7 +779,17 @@ Nothing in this Part shall prevent an exemption being granted in respect of the 
 - (b) may be granted with or without conditions as to the use of the substance or goods in New Zealand or as to the export of the substance or goods:
 - (c) shall, in any case where the exemption states that it is granted in relation to the construction of buildings or plant, be valid until the completion of the construction.
 
-(2) The Minister may, at any time, revoke any exemption granted under this Part.
+(2) The EPA may revoke an exemption if it is satisfied that—
+
+- (a) the holder of the exemption has made a false declaration or statement, or provided false or incorrect information, to the EPA in relation to the holder's application for an exemption; or
+- (b) the holder of the exemption has not used the exempted substances or goods for the purpose for which the exemption was given; or
+- (c) the reason for granting the exemption no longer applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218404"></a>
 
@@ -754,7 +816,13 @@ The Minister shall publish, in the annual report required under the Act, a list 
 
 #### 37 Offence to fail to notify importation or exportation of bulk recycled substance
 
-Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000 who knowingly or without lawful justification or excuse fails to notify the Minister of the importation or exportation of any bulk recycled substance.
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000 who knowingly or without lawful justification or excuse fails to notify the EPA of the importation or exportation of any bulk recycled substance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218408"></a>
 
@@ -772,7 +840,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 (3) For the purposes of subclause (1)(a)(ii), the relevant date is whichever is the later of the following dates:
 
 - (a) the date of importation; or
-- (b) where an application for an exemption is made under [Part 5](#DLM218292) within 10 working days after the date of importation, the date on which the application is declined by the Minister; or
+- (b) where an application for an exemption is made under [Part 5](#DLM218292) within 10 working days after the date of importation, the date on which the application is declined by the EPA; or
 - (c) where there is an appeal against any refusal to grant such an exemption, the date on which the appeal is declined.
 
 (4) Nothing in subclause (1) limits any other power of a court to discharge a defendant, with or without conviction.
@@ -780,6 +848,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 <details><summary>Amendment history</summary>
 
 - Regulation 38(1)(a): amended, on 1 January 2002, by [regulation 13](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11322) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
+- Regulation 38(3)(b): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -787,7 +856,13 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 #### 39 Forfeiture to Crown
 
-Where any person has been convicted of an offence against paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 13](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391910) of the Act, the court may, if it thinks fit, order that any substance or goods in relation to which the offence was committed shall be forfeited to the Crown and disposed of as the Minister for the Environment directs.
+Where any person has been convicted of an offence against paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 13](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391910) of the Act, the court may, if it thinks fit, order that any substance or goods in relation to which the offence was committed shall be forfeited to the Crown and disposed of as the Minister directs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Procedure in respect of decision-making and appeals
 
@@ -797,34 +872,48 @@ Where any person has been convicted of an offence against paragraph (a) or parag
 
 (1) In this regulation, unless the context otherwise requires, **adverse decision** means any decision under the Act or these regulations in respect of which there is a right of appeal pursuant to [regulation 41](#DLM218414).
 
-(2) Where the Minister proposes to make an adverse decision in respect of any person, that Minister shall, by notice in writing,—
+(2) Where the EPA proposes to make an adverse decision in respect of any person, that EPA shall, by notice in writing,—
 
 - (a) notify the person directly affected of the proposed decision; and
 - (b) subject to subclause (4), inform that person of the grounds for the proposed decision; and
-- (c) specify a date by which submissions may be made to the Minister in respect of the proposed decision (which date shall not be less than 15 working days after the date on which the notice is given); and
-- (d) where appropriate, specify the date on which the proposed decision will, unless that Minister otherwise determines, take effect, being a date not earlier than 20 working days after the date the notice is given; and
+- (c) specify a date by which submissions may be made to the EPA in respect of the proposed decision (which date shall not be less than 15 working days after the date on which the notice is given); and
+- (d) where appropriate, specify the date on which the proposed decision will, unless that EPA otherwise determines, take effect, being a date not earlier than 20 working days after the date the notice is given; and
 - (e) notify the person of the person’s right of appeal under [regulation 41](#DLM218414), in the event of the proposed decision being proceeded with.
 
 (3) Where any notice is given to any person under this regulation,—
 
-- (a) it shall be the responsibility of that person to ensure that all information that the person wishes to have considered in relation to the proposed adverse decision is received by the Minister within the period specified in the notice pursuant to subclause (2)(c), or within such further period as the Minister may allow in any case:
-- (b) the Minister shall consider any submissions made in accordance with paragraph (a):
-- (c) the Minister may, but shall not be obliged to, consider any other information supplied by the person:
-- (d) the Minister shall not be obliged to hear any person on the matter.
+- (a) it shall be the responsibility of that person to ensure that all information that the person wishes to have considered in relation to the proposed adverse decision is received by the EPA within the period specified in the notice pursuant to subclause (2)(c), or within such further period as the EPA may allow in any case:
+- (b) the EPA shall consider any submissions made in accordance with paragraph (a):
+- (c) the EPA may, but shall not be obliged to, consider any other information supplied by the person:
+- (d) the EPA shall not be obliged to hear any person on the matter.
 
-(4) After considering the matter in accordance with this section, the Minister shall—
+(4) After considering the matter in accordance with this section, the EPA shall—
 
 - (a) finally determine whether or not to make the proposed adverse decision; and
 - (b) as soon as practicable thereafter, notify in writing the person directly affected of—
-  - (i) the Minister’s decision; and
+  - (i) the EPA’s decision; and
   - (ii) where appropriate, the date on which the decision will take effect; and
   - (iii) where appropriate, the right of appeal under [regulation 41](#DLM218414).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(2)(c): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(2)(d): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(3)(a): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(3)(b): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(3)(c): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(3)(d): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(4): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 40(4)(b)(i): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218414"></a>
 
 #### 41 Appeals
 
-(1) In any case where the Minister—
+(1) In any case where the EPA—
 
 - (a) issues a permit that the applicant considers unsatisfactory for any reason; or
 - (b) declines any application for a permit; or
@@ -842,6 +931,12 @@ the person directly affected may appeal against that decision to the High Court.
 - (a) 40 working days after the making of the application; or
 - (b) if relevant, 40 working days after any requirement under [regulation 13(4)](#DLM218264) or [regulation 33(2)](#DLM218401) is satisfied.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM218415"></a>
 
 #### 42 Procedure in respect of appeals
@@ -850,18 +945,32 @@ the person directly affected may appeal against that decision to the High Court.
 
 (2) In dealing with an appeal under these regulations, the court may—
 
-- (a) confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Minister or officer concerned as may be necessary to give effect to the court’s decision; or
-- (b) refer the matter back to the Minister or officer concerned with directions to reconsider the whole or any specified part of the matter.
+- (a) confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the EPA or officer concerned as may be necessary to give effect to the court’s decision; or
+- (b) refer the matter back to the EPA or officer concerned with directions to reconsider the whole or any specified part of the matter.
 
 (3) Subject to [regulation 44](#DLM218417), the decision of the court on any appeal under this Act shall be final.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 42(2)(a): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 42(2)(b): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM218416"></a>
 
-#### 43 Decision of Minister to continue in force pending appeal, etc
+#### 43 Decision of EPA to continue in force pending appeal, etc
 
-(1) Every decision of the Minister appealed against under [regulation 41](#DLM218414) shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of [Parts 1 to 5](#DLM218232) on the ground that any appeal is pending.
+(1) Every decision of the EPA appealed against under [regulation 41](#DLM218414) continues in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of [Parts 1 to 5](#DLM218232) on the ground that any appeal is pending.
 
 (2) The court may, in its discretion, suspend the effect of the revocation of any permit pending the outcome of the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43 heading: amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 43(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM218417"></a>
 
@@ -1598,7 +1707,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 <a id="DLM3128800"></a>
 
-## Schedule A Controlled substances
+## Annex A Controlled substances
 
 | Group | Substance | Ozone-Depleting Potential\* |
 | --- | --- | --- |
@@ -1617,7 +1726,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 <a id="DLM3128802"></a>
 
-## Schedule B Controlled substances
+## Annex B Controlled substances
 
 | Group | Substance | Ozone-Depleting Potential |
 | --- | --- | --- |
@@ -1641,7 +1750,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 <a id="DLM3128804"></a>
 
-## Schedule C Controlled substances
+## Annex C Controlled substances
 
 | Group | Substance | Number of isomers | Ozone-Depleting Potential |
 | --- | --- | --- | --- |
@@ -1730,7 +1839,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 <a id="DLM3128806"></a>
 
-## D\* A list of products\*\* containing controlled substances specified in Annex A
+## Annex D\* A list of products\*\* containing controlled substances specified in Annex A
 
 | Products |  |  | Customs code number |
 | --- | --- | --- | --- |
@@ -1755,7 +1864,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 <a id="DLM3128808"></a>
 
-## Schedule E Controlled substance
+## Annex E Controlled substance
 
 | Group | Substance | Ozone-Depleting Potential |
 | --- | --- | --- |
@@ -1772,7 +1881,7 @@ Date of notification in *Gazette*: 15 August 1996.
 
 ### 1 General
 
-This is a reprint of the Ozone Layer Protection Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ozone Layer Protection Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1812,6 +1921,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(i), (ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
