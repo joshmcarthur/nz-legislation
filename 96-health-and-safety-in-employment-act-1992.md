@@ -9,9 +9,9 @@ assent: "1992-10-27"
 
 # Health and Safety in Employment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2010-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/96-health-and-safety-in-employment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/96/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 27 October 1992
 
@@ -1122,7 +1122,7 @@ the Minister may, by notice in the *Gazette*, approve the statement, amendment, 
 
 (11) Nothing in subsection (10) limits any method of proof of an approved code of practice or an amendment of an approved code of practice.
 
-(12) Subject to subsection (13), an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+(12) Subject to subsection (13), an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011.
 
 (13) The Minister shall not—
 
@@ -1141,6 +1141,7 @@ without the consent of the other Minister (or the the chief executive of the dep
 - Section 20(1)(ac): inserted, on 18 March 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
 - Section 20(1)(ad): inserted, on 5 May 2003, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 20(2): amended, on 18 March 1998, by [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 20(12): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 20(12): amended for all other purposes, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(12): amended for those items relating to new organisms, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(13): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1166,13 +1167,14 @@ without the consent of the other Minister (or the the chief executive of the dep
 
 (2) The Minister shall not recommend the making of any regulations without first consulting all persons and organisations the Minister thinks appropriate, having regard to the regulations' content.
 
-(3) The Minister, before recommending the making of any regulations relating to hazardous substances or new organisms, shall consult with the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) about the contents of such regulations, and shall take into account any submissions made by that Authority.
+(3) The Minister, before recommending the making of any regulations relating to hazardous substances or new organisms, must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of such regulations, and shall take into account any submissions made by that Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(a)(iv): added, on 5 May 2003, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 21(3): brought into force for all other purposes, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) of the Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
 - Section 21(3): added for those items relating to new organisms, on 29 July 1998, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 21(3): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
 
@@ -3431,7 +3433,7 @@ The principal Act continues to apply as if this Act had not been passed in respe
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment Act 1992. The reprint incorporates all the amendments to the Act as at 21 December 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3471,6 +3473,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 [Health and Safety in Employment Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) (2010 No 135)
 
