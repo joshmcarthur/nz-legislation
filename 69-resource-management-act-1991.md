@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 22 July 1991
 
@@ -247,7 +247,7 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 **Environment Court** and **court** means the Environment Court referred to in [section 247](#DLM237638)
 
-**Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established under [section 42B](#DLM2412724)
+**Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **esplanade reserve** means a reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)—
 
@@ -691,7 +691,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **dumping**: substituted, on 17 December 1997, by [section 2(9)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **employee**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **Environment Court** and **court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2(1) **Environmental Protection Authority** or **EPA**: inserted, on 1 October 2009, by [section 4(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **Environmental Protection Authority** or **EPA**: substituted, on 1 July 2011, by [section 4](../2011/19-resource-management-amendment-act-2011.md#DLM3719706) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 2(1) **esplanade reserve**: substituted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **existing use certificate**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -1963,7 +1963,7 @@ The Minister of Conservation shall have the following functions under this Act:
 
 (3) Any delegation or subdelegation made under this section may be revoked in accordance with [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, as the case may be.
 
-(4) The Minister may, in writing, delegate to the Environmental Protection Authority his or her functions, powers, and duties under [Part 6AA](#DLM2418625) and [sections 357B to 357D](#DLM239358) except the following:
+(4) The Minister may, in writing, delegate to the Environmental Protection Authority his or her functions, powers, and duties under [section 24(f)](#DLM232535), [Part 6AA](#DLM2418625), and [sections 357B to 357D](#DLM239358) except the following:
 
 - (a) deciding whether to make a direction under [section 142(2)](#DLM235402) or [147(1)](#DLM235413) in relation to a matter that is or is part of a proposal of national significance:
 - (b) appointing a board of inquiry under [section 149J](#DLM2417778) to consider a matter for which a direction has been made under [section 142(2)](#DLM235402) or [147(1)(a)](#DLM235413):
@@ -1997,7 +1997,20 @@ The Minister of Conservation shall have the following functions under this Act:
 - Section 29(1)(p): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 29(1)(q): added, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(4): amended, on 1 July 2011, by [section 5](../2011/19-resource-management-amendment-act-2011.md#DLM3719712) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 29(5): added, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="DLM3874008"></a>
+
+#### 29A Restriction on Ministerial direction
+
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of the EPA's functions under [section 42C(c)](#DLM2412725).
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 1 July 2011, by [section 6](../2011/19-resource-management-amendment-act-2011.md#DLM3719714) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -3138,13 +3151,13 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 #### 42B Establishment of Environmental Protection Authority
 
-This section establishes the Environmental Protection Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 42B: inserted, on 1 October 2009, by [section 41](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218531) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42B: repealed, on 1 July 2011, by [section 7](../2011/19-resource-management-amendment-act-2011.md#DLM3719715) of the Resource Management Act 2011 (2011 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2412725"></a>
 
@@ -3152,16 +3165,25 @@ This section establishes the Environmental Protection Authority.
 
 The functions of the Environmental Protection Authority are—
 
+- (aa) to make recommendations to the Minister under [section 144A](#DLM3874041) in relation to a matter to which [section 142(1)](#DLM235402) applies:
 - (a) to receive matters lodged under [section 145](#DLM235409):
 - (b) to make recommendations to the Minister under [section 146](#DLM235411) or [149ZB](#DLM2418403) in respect of a matter referred to in paragraph (a):
+- (ba) to receive matters under [section 149B(2)](#DLM235421):
 - (c) to make decisions under [section 139](#DLM235278) on applications for certificates of compliance for proposals or activities that are related to proposals of national significance:
-- (d) to provide secretarial and support services to boards of inquiry appointed under [section 149J](#DLM2417778):
+- (d) to provide secretarial and support services to—
+  - (i) a board of inquiry appointed under [section 149J](#DLM2417778):
+  - (ii) a special tribunal appointed under [section 202](#DLM236756):
+- (da) to provide technical advice to the Minister on the development of a national environmental standard:
 - (e) to exercise any powers or perform any functions or duties delegated to it by the Minister under [section 29(4)](#DLM232556):
 - (f) to exercise any other functions specified in this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 1 October 2009, by [section 41](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218531) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42C(aa): inserted, on 1 July 2011, by [section 8(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719716) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 42C(ba): inserted, on 1 July 2011, by [section 8(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719716) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 42C(d): inserted, on 1 July 2011, by [section 8(3)](../2011/19-resource-management-amendment-act-2011.md#DLM3719716) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 42C(da): inserted, on 1 July 2011, by [section 8(4)](../2011/19-resource-management-amendment-act-2011.md#DLM3719716) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -3169,19 +3191,13 @@ The functions of the Environmental Protection Authority are—
 
 #### 42D Secretary for the Environment to exercise functions of EPA
 
-(1) The Environmental Protection Authority is an office within the Ministry for the Environment.
-
-(2) The Secretary for the Environment has and may exercise all the powers and perform all the functions and duties of the Environmental Protection Authority.
-
-(3) The Secretary for the Environment may delegate any function, duty, or power imposed upon him or her by the operation of subsection (2) to any employee of the Ministry for the Environment.
-
-(4) In this section, **Secretary for the Environment** means the person appointed in accordance with [section 29](../1986/127-environment-act-1986.md#DLM99769) of the Environment Act 1986 as the Secretary for the Environment (being the administrative head of the Ministry for the Environment).
-
 <details><summary>Amendment history</summary>
 
-- Section 42D: inserted, on 1 October 2009, by [section 41](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218531) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42D: repealed, on 1 July 2011, by [section 9](../2011/19-resource-management-amendment-act-2011.md#DLM3719717) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233301"></a>
 
@@ -8210,23 +8226,26 @@ In this Part, unless the context requires another meaning,—
 - (a) refer the matter to a board of inquiry for decision; or
 - (b) refer the matter to the Environment Court for decision.
 
-(3) In deciding whether a matter is or is part of a proposal of national significance, the Minister may have regard to any relevant factor, including whether the matter—
+(3) In deciding whether a matter is, or is part of, a proposal of national significance, the Minister may have regard to—
 
-- (a) has aroused widespread public concern or interest regarding its actual or likely effect on the environment (including the global environment); or
-- (b) involves or is likely to involve significant use of natural and physical resources; or
-- (c) affects or is likely to affect a structure, feature, place, or area of national significance; or
-- (d) affects or is likely to affect or is relevant to New Zealand's international obligations to the global environment; or
-- (e) results or is likely to result in or contribute to significant or irreversible changes to the environment (including the global environment); or
-- (f) involves or is likely to involve technology, processes, or methods that are new to New Zealand and that may affect its environment; or
-- (g) is or is likely to be significant in terms of [section 8](#DLM231915); or
-- (h) will assist the Crown in fulfilling its public health, welfare, security, or safety obligations or functions; or
-- (i) affects or is likely to affect more than 1 region or district; or
-- (j) relates to a network utility operation that extends or is proposed to extend to more than 1 district or region.
+- (a) any relevant factor, including whether the matter—
+  - (i) has aroused widespread public concern or interest regarding its actual or likely effect on the environment (including the global environment); or
+  - (ii) involves or is likely to involve significant use of natural and physical resources; or
+  - (iii) affects or is likely to affect a structure, feature, place, or area of national significance; or
+  - (iv) affects or is likely to affect or is relevant to New Zealand's international obligations to the global environment; or
+  - (v) results or is likely to result in or contribute to significant or irreversible changes to the environment (including the global environment); or
+  - (vi) involves or is likely to involve technology, processes, or methods that are new to New Zealand and that may affect its environment; or
+  - (vii) is or is likely to be significant in terms of [section 8](#DLM231915); or
+  - (viii) will assist the Crown in fulfilling its public health, welfare, security, or safety obligations or functions; or
+  - (ix) affects or is likely to affect more than 1 region or district; or
+  - (x) relates to a network utility operation that extends or is proposed to extend to more than 1 district or region; and
+- (b) any advice provided by the EPA.
 
 (4) In deciding whether to make a direction under subsection (2), the Minister must have regard to—
 
 - (a) the views of the applicant and the local authority; and
-- (b) the capacity of the local authority to process the matter.
+- (b) the capacity of the local authority to process the matter; and
+- (c) the recommendations of the EPA.
 
 (5) A direction made under subsection (2) must—
 
@@ -8235,9 +8254,15 @@ In this Part, unless the context requires another meaning,—
 
 (6) If a local authority or an applicant requests the Minister to call in a matter (by making a direction under subsection (2)) and the Minister decides not to do so, the EPA must give notice of the Minister's decision to the local authority and the applicant.
 
+(7) To avoid doubt, the Minister may make a direction under subsection (2) that differs from the direction recommended by the EPA under [section 144A](#DLM3874041).
+
 <details><summary>Amendment history</summary>
 
 - Section 142: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 142(3): substituted, on 1 July 2011, by [section 10(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(4)(b): amended, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(4)(c): added, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(7): added, on 1 July 2011, by [section 10(3)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -8268,6 +8293,32 @@ The Minister must not call in a matter (by making a direction under [section 142
 <details><summary>Amendment history</summary>
 
 - Section 144: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+
+</details>
+
+<a id="DLM3874041"></a>
+
+#### 144A EPA to advise and make recommendations to Minister in relation to call-in
+
+(1) The Minister may request the EPA to advise him or her on whether a matter is, or is part of, a proposal of national significance.
+
+(2) [Section 142(3)(a)](#DLM235402) applies to the EPA as if the reference to the Minister were a reference to the EPA.
+
+(3) The EPA must provide advice under subsection (1) no later than 20 working days after receiving the Minister's request.
+
+(4) The EPA's advice must include its recommendation that the Minister—
+
+- (a) call the matter in and make a direction to refer it to a board of inquiry for a decision; or
+- (b) call the matter in and make a direction to refer it to the Environment Court for a decision; or
+- (c) not call the matter in.
+
+(5) The EPA must serve a copy of its recommendation on the applicant and the local authority.
+
+(6) The 20-working-day time frame specified in subsection (3) applies subject to [section 149(5) and (6)](#DLM235417).
+
+<details><summary>Amendment history</summary>
+
+- Section 144A: inserted, on 1 July 2011, by [section 11](../2011/19-resource-management-amendment-act-2011.md#DLM3719719) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -8440,13 +8491,13 @@ The Minister must not call in a matter (by making a direction under [section 142
 - (a) set a reasonable time within which the applicant must provide the information; and
 - (b) tell the applicant by written notice the date by which the applicant must provide the information.
 
-(5) If the EPA requests further information under subsection (2)(a) before making its recommendation to the Minister on a matter under [section 146](#DLM235411), the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on,—
+(5) If the EPA requests further information under subsection (2)(a) before making its recommendation to the Minister on a matter under [section 144A](#DLM3874041) or [146](#DLM235411), the time frame referred to in section 144A(3) or 146(1) (being the time within which the EPA must make its recommendation) begins on,—
 
 - (a) if the information is provided in accordance with this section, the day after the day on which the EPA receives the information; or
 - (b) if the EPA receives a notice of refusal under subsection (3)(c), the day after the day on which the EPA receives the notice; or
 - (c) in any other case, the day after the day on which the deadline for providing the information expires.
 
-(6) If the EPA requires a report under subsection (2)(b) before making its recommendation to the Minister on a matter under [section 146](#DLM235411), the time frame referred to in section 146(1) (being the time within which the EPA must make its recommendation) begins on the day after the day on which the EPA receives the report.
+(6) If the EPA requires a report under subsection (2)(b) before making its recommendation to the Minister on a matter under [section 144A](#DLM3874041) or [146](#DLM235411), the time frame referred to in section 144A(3) or 146(1) (being the time within which the EPA must make its recommendation) begins on the day after the day on which the EPA receives the report.
 
 (7) The EPA must make its recommendation even if the applicant—
 
@@ -8456,6 +8507,10 @@ The Minister must not call in a matter (by making a direction under [section 142
 <details><summary>Amendment history</summary>
 
 - Section 149: substituted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149(5): amended, on 1 July 2011, by [section 12(1)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 149(5): amended, on 1 July 2011, by [section 12(1)(b)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 149(6): amended, on 1 July 2011, by [section 12(2)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 149(6): amended, on 1 July 2011, by [section 12(2)(b)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -17305,13 +17360,15 @@ any of those persons may apply to the Environment Court for an order authorising
 There is a right of objection,—
 
 - (a) for a person required by a local authority to pay an additional charge under [section 36(3)](#DLM233023) or costs under [section 149ZD(1)](#DLM2418406), to the local authority in respect of that requirement:
-- (b) for a person required by the Minister to pay costs under [section 149ZD(2) to (4)](#DLM2418406), to the Minister in respect of that requirement.
+- (ab) for a person required by the EPA to pay costs under [section 149ZD(2) or (3)](#DLM2418406), to the EPA in respect of that requirement:
+- (b) for a person required by the Minister to pay costs under [section 149ZD(4)](#DLM2418406), to the Minister in respect of that requirement.
 
 <details><summary>Amendment history</summary>
 
 - Section 357B: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 357B(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 357B(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357B(ab): inserted, on 1 July 2011, by [section 13(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719722) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 357B(b): amended, on 1 July 2011, by [section 13(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719722) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -23423,7 +23480,7 @@ This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
 
 ### 1 General
 
-This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -23463,6 +23520,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Resource Management Amendment Act 2011](../2011/19-resource-management-amendment-act-2011.md#DLM3719702) (2011 No 19)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
 
