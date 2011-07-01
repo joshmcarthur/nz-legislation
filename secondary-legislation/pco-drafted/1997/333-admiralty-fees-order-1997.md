@@ -10,9 +10,9 @@ gazetted: "1997-12-04"
 
 # Admiralty (Fees) Order 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/333/en/2004-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/333/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2004
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,9 +44,9 @@ Pursuant to [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#D
 
 #### 2 Fees of court
 
-(1) The fee payable in respect of the filing of an application under rule 776 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the issue of a warrant of arrest is $920.
+(1) The fee payable in respect of the filing of an application under rule 25.34 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the issue of a warrant of arrest is $1,111.70.
 
-(2) The fee payable in respect of the filing under rule 784 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of a request for a commission for the appraisement and sale of any property is $900.
+(2) The fee payable in respect of the filing under rule 25.51 of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of a request for a commission for the appraisement and sale of any property is $1,087.50.
 
 (3) Except for the fees prescribed by subclauses (1) and (2), the fees payable in respect of proceedings in the High Court in its Admiralty jurisdiction are those prescribed by the [High Court Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md).
 
@@ -54,7 +54,11 @@ Pursuant to [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#D
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1): amended, on 1 July 2011, by [clause 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md) of the Admiralty (Fees) Amendment Order 2011 (SR 2011/156).
+- Clause 2(1): amended, on 1 July 2011, by [clause 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md) of the Admiralty (Fees) Amendment Order 2011 (SR 2011/156).
 - Clause 2(1): amended, on 1 July 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) of the Admiralty (Fees) Amendment Order 2004 (SR 2004/160).
+- Clause 2(2): amended, on 1 July 2011, by [clause 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md) of the Admiralty (Fees) Amendment Order 2011 (SR 2011/156).
+- Clause 2(2): amended, on 1 July 2011, by [clause 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md) of the Admiralty (Fees) Amendment Order 2011 (SR 2011/156).
 - Clause 2(2): amended, on 1 July 2004, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) of the Admiralty (Fees) Amendment Order 2004 (SR 2004/160).
 - Clause 2(3): amended, on 1 July 2004, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) of the Admiralty (Fees) Amendment Order 2004 (SR 2004/160).
 - Clause 2(4): amended, on 1 July 2004, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) of the Admiralty (Fees) Amendment Order 2004 (SR 2004/160).
@@ -83,7 +87,7 @@ Date of notification in *Gazette*: 4 December 1997.
 
 ### 1 General
 
-This is a reprint of the Admiralty (Fees) Order 1997. The reprint incorporates all the amendments to the order as at 1 July 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Admiralty (Fees) Order 1997. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -123,5 +127,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Admiralty (Fees) Amendment Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/156-admiralty-fees-amendment-order-2011.md) (SR 2011/156)
 
 [Admiralty (Fees) Amendment Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/160-admiralty-fees-amendment-order-2004.md) (SR 2004/160)
