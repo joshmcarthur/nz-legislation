@@ -10,7 +10,9 @@ gazetted: "2009-10-22"
 
 # High Court Fees Amendment Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/321/en/2009-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/321-high-court-fees-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/321/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 19th day of October 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -75,7 +83,13 @@ These regulations amend the [High Court Fees Regulations 2001](https://github.co
 
 #### 5 Schedule amended
 
-The [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) of the principal regulations is amended in the manner indicated in the [Schedule](#DLM2439665) of these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: revoked, on 1 July 2011, by [regulation 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/163-high-court-fees-amendment-regulations-2011.md) of the High Court Fees Amendment Regulations 2011 (SR 2011/163).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2439665"></a>
 
@@ -83,68 +97,61 @@ The [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seconda
 
 [r 5](#DLM2439664)
 
-<a id="DLM2439666"></a>
+<details><summary>Amendment history</summary>
 
-#### Item 1: paragraph (e)
+- Schedule: revoked, on 1 July 2011, by [regulation 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/163-high-court-fees-amendment-regulations-2011.md) of the High Court Fees Amendment Regulations 2011 (SR 2011/163).
 
-Omit “Part 4 or Part 4A” and substitute “Part 18 or 19”.
-
-<a id="DLM2439667"></a>
-
-#### Item 2
-
-Omit and substitute:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | 2 | Filing an interlocutory application (other than an application for summary judgment)— |  |
-> |  | - (a) if made in a concession rate proceeding: | 200 |
-> |  | - (b) if made under [rule 5.41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules: | no fee |
-> |  | - (c) if made in relation to an application for, or grant of, probate or letters of administration or if made under the [Wills Act 2007](../../../act/imperial/1837/26-wills-act-1837-uk.md#DLM11561): | 75 |
-> |  | - (d) if made in any other proceeding: | 600 |
-
-<a id="DLM2439669"></a>
-
-#### Item 5
-
-Omit “rule 141” and substitute “rule 12.9”.
-
-<a id="DLM2439670"></a>
-
-#### Items 19 to 21
-
-Omit and substitute:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | 19 | Searching or inspecting the formal court record kept in a registry of the court ([rule 3.7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules)— |  |
-> |  | for each search and inspection: | 25 |
-> | 20 | Searching or inspecting a document or court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant ([rule 3.7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules)— |  |
-> |  | for each file searched or inspected: | 40 |
-> |  | On payment of the fee under this item in respect of any file, no fee is payable for obtaining a copy of any document on that file or for searching or inspecting the formal court record. |  |
-> | 21 | Request for access to a document under [rule 3.9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules or application, under [rule 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, for permission to access documents, court file, or formal court record, but no fee is payable if a fee has been paid under item 19 in respect of the same matter: | 25 |
-> | 22 | Appointment of Commissioner to take affidavits: | 265 |
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM2439673"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 20 November 2009, amend the [High Court Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md).
-
-The regulations prescribe new fees for requests and applications to access court documents, provided for in amendments to the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that came into force on 12 June 2009. The fee for requesting documents is $25, and the fee for application for the court's permission to access court documents is also $25.
-
-The regulations also—
-
-- (a) exempt from any fee applications for orders declaring that a solicitor has ceased to be the solicitor on the record:
-- (b) reduce the fee for interlocutory applications made in connection with probate or letters of administration, or under the [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md#DLM413272), from $600 to $75:
-- (c) make consequential changes required by changes to the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 October 2009.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the High Court Fees Amendment Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+High Court Fees Amendment Regulations 2011 (SR 2011/163): [regulation 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/163-high-court-fees-amendment-regulations-2011.md)
