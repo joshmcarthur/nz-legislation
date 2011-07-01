@@ -10,9 +10,9 @@ gazetted: "1997-12-04"
 
 # Trustee Companies (Fees) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/329/en/1997-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/329/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 1997
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -44,9 +44,16 @@ Pursuant to [section 41](../../../act/public/1967/35-trustee-companies-act-1967.
 
 #### 2 Fees payable in respect of elections to administer
 
-(1) The fee payable to a Registrar of the High Court for the filing of an election under [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967 is $10.
+(1) The fee payable to a Registrar of the High Court for the filing of an election under [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967 is $12.10.
 
-(2) The sealing fee payable in respect of a copy of any such election is $10.
+(2) The sealing fee payable in respect of a copy of any such election is $12.10.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/172-trustee-companies-fees-amendment-regulations-2011.md) of the Trustee Companies (Fees) Amendment Regulations 2011 (SR 2011/172).
+- Regulation 2(2): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/172-trustee-companies-fees-amendment-regulations-2011.md) of the Trustee Companies (Fees) Amendment Regulations 2011 (SR 2011/172).
+
+</details>
 
 <a id="DLM242699"></a>
 
@@ -62,14 +69,6 @@ The Trustee Companies (Fees) Regulations 1992 (SR 1992/131) are consequentially 
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
-<a id="DLM243303"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into effect on 1 January 1998, increase from $7 to $10 the filing fee for an election to administer an estate under [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967. The sealing fee for a copy of any such election is increased from $7 to $10. The fees prescribed are inclusive of goods and services tax.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 December 1997.
@@ -78,7 +77,7 @@ Date of notification in *Gazette*: 4 December 1997.
 
 ### 1 General
 
-This is a reprint of the Trustee Companies (Fees) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 5 December 1997, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Companies (Fees) Regulations 1997. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -90,7 +89,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -118,3 +117,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trustee Companies (Fees) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/172-trustee-companies-fees-amendment-regulations-2011.md) (SR 2011/172)
