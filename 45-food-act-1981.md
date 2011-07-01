@@ -9,9 +9,17 @@ assent: "1981-10-14"
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 **Assent:** 14 October 1981
+
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Agriculture and Forestry.
 
@@ -24,6 +32,12 @@ An Act to consolidate and amend the law relating to the sale of food
 (1) This Act may be cited as the Food Act 1981.
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council, and different dates may be so appointed in respect of different provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, on 1 August 1984, by the Food Act Commencement Order 1984 (SR 1984/178).
+
+</details>
 
 <a id="DLM48692"></a>
 
@@ -43,21 +57,21 @@ used or appearing to be used to promote the sale of any food or appliance; and i
 
 **agent**, in relation to any food, includes any person who, not being the owner of the food, or a person appointed or employed as the agent or employee of the owner, is, with the consent or acquiescence of the owner, for the time being in possession or control of the food
 
-**analyst** means a person appointed to be an analyst under [section 7](#DLM49907) of this Act
+**analyst** means a person appointed to be an analyst under [section 7](#DLM49907)
 
-**appliance** includes the whole or any part of any utensil, machinery, instrument, apparatus, or article used or represented for use in or for the preparing, processing, manufacturing, packing, storing, carrying, delivering, or selling of any food; and includes any utensil, container, vessel, machinery, instrument, apparatus, or article used or capable of being used in the cleaning of any such appliance
+**appliance** includes the whole or any part of any utensil, container, vessel, machinery, instrument, apparatus, or article used or represented for use in or for the preparing, processing, manufacturing, packing, storing, carrying, delivering, or selling of any food; and includes any utensil, container, vessel, machinery, instrument, apparatus, or article used or capable of being used in the cleaning of any such appliance
 
-**approved auditor** means a person for the time being approved under [section 8ZV](#DLM50141) of this Act to carry out periodic audits of food safety programmes adopted by persons who hold exemptions
+**approved auditor** means a person for the time being approved under [section 8ZV](#DLM50141) to carry out periodic audits of food safety programmes adopted by persons who hold exemptions
 
-**Australia - New Zealand Joint Food Standards Agreement** means the Agreement Between the Government of New Zealand and the Government of Australia Establishing a System for the Development of Joint Food Standards, done at Wellington on the 5th day of December 1995
+**Australia - New Zealand Joint Food Standards Agreement** means the Agreement Between the Government of New Zealand and the Government of Australia Establishing a System for the Development of Joint Food Standards, done at Wellington on 5 December 1995
 
 **bulk cargo container** means an article of transport equipment, being a lift van, movable tank, or other similar structure,—
 
 - (a) of a permanent character and accordingly strong enough to be suitable for repeated use; and
-- (b) specially designed to facilitate the carriage of goods by one or more modes of transport, without immediate repacking; and
+- (b) specially designed to facilitate the carriage of goods by 1 or more modes of transport, without immediate repacking; and
 - (c) fitted with devices permitting its ready handling and its transfer from one mode of transport to another; and
 - (d) so designed as to be easy to fill and empty; and
-- (e) having an internal volume of one cubic metre or more;—
+- (e) having an internal volume of 1 cubic metre or more;—
 
 and includes the normal accessories and equipment of the container, when imported with the container and used exclusively with it; but does not include any vehicle, or any ordinary packing case, crate, box, or other similar article used for packing
 
@@ -65,36 +79,36 @@ and includes the normal accessories and equipment of the container, when importe
 
 **description** includes any pictorial representation; and **described** has a corresponding meaning
 
-**designated officer**, in any provision of this Act, means an officer for the time being designated by the Director-General for the purposes of that provision, or any provision or provisions of which it forms part; and includes the Director.
+**designated officer**, in any provision of this Act, means an officer for the time being designated by the Director-General for the purposes of that provision, or any provision or provisions of which it forms part; and includes the Director
 
-**Director** means the person for the time being designated as Director under [section 7A](#DLM49913) of this Act
+**Director** means the person for the time being designated as Director under [section 7A](#DLM49913)
 
 **Director-General** means the chief executive of the Ministry
 
 **district** means the district of a territorial authority
 
-**enforcement authority**, in [Part 1A](#DLM49922) of this Act, means,—
+**enforcement authority**, in [Part 1A](#DLM49922), means,—
 
 - (a) in relation to an exemption granted by the Director-General, the Director-General:
-- (b) in relation to an exemption granted by a territorial authority, that territorial authority:
+- (b) in relation to an exemption granted by a territorial authority, that territorial authority
 
 **entertainment** includes any social gathering, amusement, exhibition, performance, game, sport, or trial of skill
 
 **examine** includes weigh, count, and measure; but does not include take or analyse samples
 
-**exemption** means an exemption granted under [section 8F](#DLM49945) or [section 8N](#DLM49962) of this Act
+**exemption** means an exemption granted under [section 8F](#DLM49945) or [section 8N](#DLM49962)
 
 **food** means anything that is used or represented for use as food or drink for human beings; and includes—
 
 - (a) any ingredient or nutrient or other constituent of any food or drink, whether that ingredient or nutrient or other constituent is consumed or represented for consumption by human beings by itself or when used in the preparation of or mixed with or added to any food or drink; and
 - (b) anything that is or is intended to be mixed with or added to any food or drink; and
-- (c) chewing gum, and any ingredient of chewing gum, and anything that is or is intended to be mixed with or added to chewing gum:
+- (c) chewing gum, and any ingredient of chewing gum, and anything that is or is intended to be mixed with or added to chewing gum
 
-**food safety programme** has the meaning given to it in [section 4A](#DLM49901) of this Act
+**food safety programme** has the meaning given to it in [section 4A](#DLM49901)
 
-**food standard** means a food standard issued under [section 11C](#DLM50188) of this Act and for the time being in force
+**food standard** means a food standard issued under [section 11C](#DLM50188) and for the time being in force
 
-**guideline** means a guideline issued pursuant to [section 8ZK](#DLM50114) of this Act and for the time being in force
+**guideline** means a guideline issued pursuant to [section 8ZK](#DLM50114) and for the time being in force
 
 **importer** means any person by or for whom any goods are imported; and includes the consignee of any goods; and also includes any person who is or becomes—
 
@@ -123,7 +137,7 @@ and **labelled** has a corresponding meaning
 
 **officer** means an officer for the time being appointed under [section 7](#DLM49907)
 
-**package** includes anything in or by which goods for carriage or for sale may be cased, covered, enclosed, contained, or packed; and, in the case of goods sold or carried or intended for sale or carriage in more than one package, includes every such package
+**package** includes anything in or by which goods for carriage or for sale may be cased, covered, enclosed, contained, or packed; and, in the case of goods sold or carried or intended for sale or carriage in more than 1 package, includes every such package
 
 **port** means either a Customs port or a Customs airport designated as such under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -135,7 +149,7 @@ and **labelled** has a corresponding meaning
 - (b) send to any person through the Post Office or otherwise; or
 - (c) deliver to any person or leave upon premises in the occupation of any person; or
 - (d) broadcast within the meaning of the Broadcasting Act 1976; or
-- (e) bring to the notice of the public in New Zealand in any other manner:
+- (e) bring to the notice of the public in New Zealand in any other manner
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -148,7 +162,7 @@ and **labelled** has a corresponding meaning
 - Section 2 **appliance**: amended, on 18 June 2002, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 2 **approved auditor**: inserted, on 1 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
 - Section 2 **Australia - New Zealand Joint Food Standards Agreement**: inserted, on 1 July 1996, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 2 **Customs or the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2 **designated officer**: inserted, on 1 July 2002, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 2 **Director**: substituted, on 23 March 1987, by [section 6](../1987/10-health-amendment-act-1987.md#DLM101379) of the Health Amendment Act 1987 (1987 No 10).
 - Section 2 **Director-General**: substituted, on 1 July 2002, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
@@ -184,7 +198,7 @@ This Act shall bind the Crown.
 
 <a id="DLM49796"></a>
 
-#### 4 What constitutes **sale**
+#### 4 What constitutes sale
 
 (1) In this Act, unless the context otherwise requires, **sell** means sell for human consumption or use; and includes—
 
@@ -215,7 +229,7 @@ and **sale** and **sold** have corresponding meanings.
 
 <a id="DLM49901"></a>
 
-#### 4A Meaning of **food safety programme**
+#### 4A Meaning of food safety programme
 
 (1) In this Act, unless the context otherwise requires, **food safety programme** means a programme designed to identify and control food safety risk factors in order to establish and maintain food safety.
 
@@ -250,7 +264,7 @@ and **sale** and **sold** have corresponding meanings.
 
 (1) The Minister may from time to time appoint such advisory or technical committees as he thinks fit to advise him for any of the purposes of this Act, and may from time to time determine the functions of any such committee.
 
-(2) There may be paid out of money appropriated by Parliament for the purpose to the members of any committee appointed under this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the committee were a statutory Board within the meaning of that Act.
+(2) There may be paid out of money appropriated by Parliament for the purpose to the members of any committee appointed under this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the committee were a statutory board within the meaning of that Act.
 
 (3) Subject to the provisions of this Act and of any regulations made under this Act, every such committee may regulate its own procedure.
 
@@ -269,21 +283,21 @@ and **sale** and **sold** have corresponding meanings.
 - (a) individually; or
 - (b) as members of a stated class.
 
-(3) Any appointment under subsection (2) of this section may be made either generally for the purposes of this Act or for any specified purpose, or for the exercise of any specified power or function of an analyst or officer under this Act, or for any specified period; and may be made in respect of New Zealand generally or in respect of any specified district or districts.
+(3) Any appointment under subsection (2) may be made either generally for the purposes of this Act or for any specified purpose, or for the exercise of any specified power or function of an analyst or officer under this Act, or for any specified period; and may be made in respect of New Zealand generally or in respect of any specified district or districts.
 
-(4) There may be paid out of money appropriated by Parliament for the purpose to any person appointed under subsection (2) of this section such remuneration as may be fixed by the Director-General.
+(4) There may be paid out of money appropriated by Parliament for the purpose to any person appointed under subsection (2) such remuneration as may be fixed by the Director-General.
 
-(5) No person appointed as an analyst or officer under subsection (2) of this section shall be deemed by reason of that appointment to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(5) No person appointed as an analyst or officer under subsection (2) shall be deemed by reason of that appointment to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 1969 No 7 s 19; 1979 No 27 s 9
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 1 April 1988, by [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 7(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 7(2): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Section 7(2A): inserted, on 1 July 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 7(4): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 7(5): amended, on 1 April 1988, by [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 7(5): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -333,11 +347,19 @@ The Director-General must from time to time designate an employee as Director fo
 
 </details>
 
+### Purpose
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+</details>
+
 <a id="DLM49924"></a>
 
 #### 8A Purpose
 
-The purpose of this Part of this Act is to facilitate a voluntary transition from compliance with the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) (SR 1974/169) to the adoption, by the food industry, of food safety programmes.
+The purpose of this Part is to facilitate a voluntary transition from compliance with the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) (SR 1974/169) to the adoption, by the food industry, of food safety programmes.
 
 <details><summary>Amendment history</summary>
 
@@ -366,7 +388,7 @@ The purpose of this Part of this Act is to facilitate a voluntary transition fro
 
 <details><summary>Amendment history</summary>
 
-- Section 8AA: inserted, on 8 September 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 8AA: inserted, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 8AA(1)(ba): inserted, on 1 June 2005, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
@@ -375,7 +397,7 @@ The purpose of this Part of this Act is to facilitate a voluntary transition fro
 
 #### 8AB Relationship between this Part and Wine Act 2003
 
-The following persons are exempt from the requirements of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), and therefore from the application of this Part, in respect of any operations earned out under a wine standards management plan registered under subpart 1 of [Part 2](../2003/114-wine-act-2003.md#DLM222940) of the Wine Act 2003:
+The following persons are exempt from the requirements of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), and therefore from the application of this Part, in respect of any operations carried out under a wine standards management plan registered under subpart 1 of [Part 2](../2003/114-wine-act-2003.md#DLM222940) of the Wine Act 2003:
 
 - (a) winemakers (as defined in [section 4](../2003/114-wine-act-2003.md#DLM222454) of that Act):
 - (b) makers of wine products (as defined in [section 4](../2003/114-wine-act-2003.md#DLM222454) of that Act):
@@ -399,7 +421,7 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 
 #### 8B Applications for exemption
 
-(1) Subject to [section 8C](#DLM49936) of this Act, any person may apply to the Director-General or the relevant territorial authority for an exemption from the provisions of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) in respect of any premises of the applicant, or any vehicle of the applicant, or both.
+(1) Subject to [section 8C](#DLM49936), any person may apply to the Director-General or the relevant territorial authority for an exemption from the provisions of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) in respect of any premises of the applicant, or any vehicle of the applicant, or both.
 
 (2) Every application for an exemption shall—
 
@@ -409,8 +431,8 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 
 (3) For the purposes of this section, the **relevant territorial authority**, in relation to an application made under this section, is,—
 
-- (a) where the application relates to any premises, the territorial authority that, under this Part of this Act, has the function of granting exemptions in respect of the district in which those premises are situated:
-- (b) where the application relates to a vehicle, any territorial authority that, under this Part of this Act, has the function of granting exemptions in respect of a district in which that vehicle operates.
+- (a) where the application relates to any premises, the territorial authority that, under this Part, has the function of granting exemptions in respect of the district in which those premises are situated:
+- (b) where the application relates to a vehicle, any territorial authority that, under this Part, has the function of granting exemptions in respect of a district in which that vehicle operates.
 
 <details><summary>Amendment history</summary>
 
@@ -422,9 +444,9 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 
 #### 8C Limitations on further applications
 
-(1) Subject to subsection (2) of this section, where an application for an exemption is made under [section 8B](#DLM49934) of this Act, and the exemption is refused, no further application that is the same or substantially the same as the first application may be made (whether to the same person or body or a different person or body) within the period of 6 months after the date of that refusal.
+(1) Subject to subsection (2), where an application for an exemption is made under [section 8B](#DLM49934), and the exemption is refused, no further application that is the same or substantially the same as the first application may be made (whether to the same person or body or a different person or body) within the period of 6 months after the date of that refusal.
 
-(2) A further application may be made within the period specified in subsection (1) of this section if the Director-General or, as the case requires, the territorial authority to which the application is made is satisfied that there are special circumstances justifying the making of the further application within that period.
+(2) A further application may be made within the period specified in subsection (1) if the Director-General or, as the case requires, the territorial authority to which the application is made is satisfied that there are special circumstances justifying the making of the further application within that period.
 
 <details><summary>Amendment history</summary>
 
@@ -433,6 +455,12 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 </details>
 
 ### Effect of exemption
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+</details>
 
 <a id="DLM49939"></a>
 
@@ -453,13 +481,13 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 
 #### 8E Duties of territorial authorities to enforce Food Hygiene Regulations 1974 not affected
 
-(1) Subject to [section 8D(1)](#DLM49939) of this Act, nothing in this Part of this Act affects the duty of a territorial authority to enforce the provisions of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) within its own district.
+(1) Subject to [section 8D(1)](#DLM49939), nothing in this Part affects the duty of a territorial authority to enforce the provisions of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) within its own district.
 
-(2) For the purpose of fulfilling the duty referred to in subsection (1) of this section, every territorial authority shall take all reasonable steps—
+(2) For the purpose of fulfilling the duty referred to in subsection (1), every territorial authority shall take all reasonable steps—
 
 - (a) to inform itself as to whether or not the premises and vehicles in respect of which its duty applies—
   - (i) are registered in accordance with the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md); or
-  - (ii) are exempt from compliance with those regulations by virtue of an exemption granted under this Part of this Act; and
+  - (ii) are exempt from compliance with those regulations by virtue of an exemption granted under this Part; and
 - (b) to keep that information up to date.
 
 <details><summary>Amendment history</summary>
@@ -470,11 +498,17 @@ The following persons are exempt from the requirements of the [Food Hygiene Regu
 
 ### Powers of Director-General to grant exemptions
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/97-food-amendment-act-no-2-1996.md) of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+</details>
+
 <a id="DLM49945"></a>
 
 #### 8F Procedure where application made to Director-General
 
-On receiving an application made under [section 8B](#DLM49934) of this Act, the Director-General, if he or she is satisfied—
+On receiving an application made under [section 8B](#DLM49934), the Director-General, if he or she is satisfied—
 
 - (a) that the applicant has adopted an appropriate food safety programme; and
 - (b) that the applicant will take all reasonable steps to comply with all relevant provisions of this Act, all relevant provisions of regulations made under this Act (other than the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md)), and with all applicable food standards; and
@@ -492,7 +526,7 @@ may exempt the applicant from the provisions of the [Food Hygiene Regulations 19
 
 #### 8G Definition of appropriate food safety programme
 
-A food safety programme is not appropriate, for the purposes of [section 8F](#DLM49945) or [section 8O](#DLM49964) of this Act, unless it complies, at a minimum, with the following requirements:
+A food safety programme is not appropriate, for the purposes of [section 8F](#DLM49945) or [section 8O](#DLM49964), unless it complies, at a minimum, with the following requirements:
 
 - (a) the programme must be based on the principles of Hazard Analysis Critical Control Point (HACCP), as set out in the current edition of the *Codex Alimentarius*:
 - (b) the programme must be in writing:
@@ -535,15 +569,15 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8I Terms of exemption
 
-(1) Every exemption granted under [section 8F](#DLM49945) of this Act by the Director-General shall specify the terms of the exemption.
+(1) Every exemption granted under [section 8F](#DLM49945) by the Director-General shall specify the terms of the exemption.
 
-(2) Subject to subsection (5) of this section, the Director-General may from time to time vary the terms of an exemption granted under [section 8F](#DLM49945) of this Act, by endorsement on the exemption or otherwise in writing.
+(2) Subject to subsection (5), the Director-General may from time to time vary the terms of an exemption granted under [section 8F](#DLM49945), by endorsement on the exemption or otherwise in writing.
 
 (3) An exemption may be unconditional or subject to such conditions as the Director-General thinks fit and specifies in the exemption.
 
-(4) Subject to subsection (5) of this section, the Director-General may at any time, by written notice to the holder of an exemption, revoke, amend, or add to any conditions imposed pursuant to subsection (3) of this section.
+(4) Subject to subsection (5), the Director-General may at any time, by written notice to the holder of an exemption, revoke, amend, or add to any conditions imposed pursuant to subsection (3).
 
-(5) Except where the terms or conditions of an exemption are varied, pursuant to subsection (2) or subsection (4) of this section, on the application of the holder of the exemption and in accordance with the terms of that application, the Director-General shall not vary the terms or conditions of any exemption under this section without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
+(5) Except where the terms or conditions of an exemption are varied, pursuant to subsection (2) or subsection (4), on the application of the holder of the exemption and in accordance with the terms of that application, the Director-General shall not vary the terms or conditions of any exemption under this section without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
@@ -555,15 +589,15 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8J Duration of exemption
 
-(1) The Director-General may specify in any exemption granted under [section 8F](#DLM49945) of this Act that the exemption is to have effect indefinitely or for a stated period.
+(1) The Director-General may specify in any exemption granted under [section 8F](#DLM49945)  that the exemption is to have effect indefinitely or for a stated period.
 
-(2) Every exemption granted under [section 8F](#DLM49945) of this Act—
+(2) Every exemption granted under [section 8F](#DLM49945)—
 
 - (a) shall come into force on the date of its issue; and
 - (b) shall continue in force until,—
-  - (i) it is revoked pursuant to [section 8K](#DLM49955) of this Act; or
+  - (i) it is revoked pursuant to [section 8K](#DLM49955); or
   - (ii) in the case of an exemption granted for a stated period, the expiry of that period; or
-  - (iii) it is surrendered pursuant to [section 8L](#DLM49957) of this Act.
+  - (iii) it is surrendered pursuant to [section 8L](#DLM49957).
 
 <details><summary>Amendment history</summary>
 
@@ -575,9 +609,9 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8K Revocation of exemption
 
-(1) Subject to subsection (3) of this section, the Director-General may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted under [section 8F](#DLM49945) of this Act.
+(1) Subject to subsection (3), the Director-General may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted under [section 8F](#DLM49945).
 
-(2) Without limiting the generality of subsection (1) of this section, the Director-General may revoke an exemption if the Director-General is satisfied—
+(2) Without limiting the generality of subsection (1), the Director-General may revoke an exemption if the Director-General is satisfied—
 
 - (a) that the holder of the exemption has failed to comply with any condition of the exemption; or
 - (b) that the holder of the exemption has contravened, or failed to comply with, any provision of—
@@ -597,7 +631,7 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8L Surrender of exemption
 
-(1) Subject to this section, the holder of an exemption granted under [section 8F](#DLM49945) of this Act may at any time surrender that exemption by notice in writing to that effect sent to the Director-General.
+(1) Subject to this section, the holder of an exemption granted under [section 8F](#DLM49945) may at any time surrender that exemption by notice in writing to that effect sent to the Director-General.
 
 (2) The surrender shall take effect on the expiry of 3 months after the date of the receipt of the notice by the Director-General, or on such earlier date as the Director-General may approve.
 
@@ -613,9 +647,9 @@ If the Director-General proposes to refuse to grant an exemption, the Director-G
 
 #### 8M Substituted exemption
 
-Notwithstanding anything in this Part of this Act, the Director-General may, if he or she thinks fit, cancel an existing exemption granted under [section 8F](#DLM49945) of this Act and issue a new exemption in substitution for it,—
+Notwithstanding anything in this Part, the Director-General may, if he or she thinks fit, cancel an existing exemption granted under [section 8F](#DLM49945) and issue a new exemption in substitution for it,—
 
-- (a) where the terms or conditions of the existing exemption are to be or have been varied under [section 8I](#DLM49951) of this Act:
+- (a) where the terms or conditions of the existing exemption are to be or have been varied under [section 8I](#DLM49951):
 - (b) where the existing exemption has become disfigured or dilapidated, or contains a mistake, or where the Director-General is satisfied that the existing exemption has been lost or destroyed.
 
 <details><summary>Amendment history</summary>
@@ -636,7 +670,7 @@ Notwithstanding anything in this Part of this Act, the Director-General may, if 
 
 #### 8N Procedure where application made to territorial authority
 
-(1) On receiving an application made under [section 8B](#DLM49934) of this Act, the territorial authority, if it is satisfied—
+(1) On receiving an application made under [section 8B](#DLM49934), the territorial authority, if it is satisfied—
 
 - (a) that the applicant has adopted a food safety programme; and
 - (b) that guidelines are in force that set standard criteria which that food safety programme must satisfy; and
@@ -646,15 +680,15 @@ Notwithstanding anything in this Part of this Act, the Director-General may, if 
 
 may exempt the applicant from the provisions of the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) in respect of any premises of the applicant, or any vehicle of the applicant, or both.
 
-(2) On receiving an application made under [section 8B](#DLM49934) of this Act, the territorial authority, if it is satisfied—
+(2) On receiving an application made under [section 8B](#DLM49934), the territorial authority, if it is satisfied—
 
 - (a) that the applicant has adopted a food safety programme; but
 - (b) that no guidelines are in force that set standard criteria which that food safety programme must satisfy; and
-- (c) that the application otherwise satisfies the requirements of paragraphs (d) and (e) of subsection (1) of this section,—
+- (c) that the application otherwise satisfies the requirements of paragraphs (d) and (e) of subsection (1),—
 
-shall refer the application to the Director-General for determination pursuant to [section 8O](#DLM49964) of this Act.
+shall refer the application to the Director-General for determination pursuant to [section 8O](#DLM49964).
 
-(3) Where, pursuant to [section 8O(3)](#DLM49964) or [section 8X(1)(b)](#DLM49983) of this Act, the Director-General directs a territorial authority to grant an exemption, the territorial authority shall, in accordance with that direction, grant the exemption accordingly.
+(3) Where, pursuant to [section 8O(3)](#DLM49964) or [section 8X(1)(b)](#DLM49983), the Director-General directs a territorial authority to grant an exemption, the territorial authority shall, in accordance with that direction, grant the exemption accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -666,9 +700,9 @@ shall refer the application to the Director-General for determination pursuant t
 
 #### 8O Applications referred to Director-General
 
-(1) Where, pursuant to [section 8N(2)](#DLM49962) of this Act, an application is referred to the Director-General, the Director-General shall decide whether or not the food safety programme adopted by the applicant is appropriate.
+(1) Where, pursuant to [section 8N(2)](#DLM49962), an application is referred to the Director-General, the Director-General shall decide whether or not the food safety programme adopted by the applicant is appropriate.
 
-(2) [Section 8G](#DLM49947) of this Act shall apply for the purposes of deciding, pursuant to this section, whether or not a food safety programme is appropriate.
+(2) [Section 8G](#DLM49947) shall apply for the purposes of deciding, pursuant to this section, whether or not a food safety programme is appropriate.
 
 (3) If the Director-General, after considering an application in accordance with this section, decides that the food safety programme adopted by the applicant is appropriate,—
 
@@ -678,9 +712,9 @@ shall refer the application to the Director-General for determination pursuant t
   - (ii) the conditions (if any) to which the exemption is to be subject; and
   - (iii) unless the exemption is to have effect indefinitely, the term of the exemption.
 
-(4) Subject to subsection (5) of this section, if the Director-General, after considering an application in accordance with this section, is not satisfied that the food safety programme adopted by the applicant is appropriate, the Director-General shall direct the relevant territorial authority to refuse to grant an exemption to the applicant, and the territorial authority shall refuse to grant the exemption accordingly.
+(4) Subject to subsection (5), if the Director-General, after considering an application in accordance with this section, is not satisfied that the food safety programme adopted by the applicant is appropriate, the Director-General shall direct the relevant territorial authority to refuse to grant an exemption to the applicant, and the territorial authority shall refuse to grant the exemption accordingly.
 
-(5) If the Director-General proposes to give a direction pursuant to subsection (4) of this section, the Director-General shall give the applicant—
+(5) If the Director-General proposes to give a direction pursuant to subsection (4), the Director-General shall give the applicant—
 
 - (a) a notice containing such particulars as will clearly inform the applicant of the substance of the grounds on which the Director-General proposes to give the direction; and
 - (b) a copy of any information on which the Director-General relies in proposing to give the direction; and
@@ -702,9 +736,9 @@ shall refer the application to the Director-General for determination pursuant t
 - (b) a copy of any information on which the territorial authority relies in proposing to refuse to grant the exemption; and
 - (c) a reasonable opportunity to make written submissions in respect of the matter.
 
-(2) Where a territorial authority refuses to grant an exemption, the territorial authority shall give written notice of its decision to the applicant, and shall inform the applicant of the applicant's right of appeal under [section 8V](#DLM49979) of this Act.
+(2) Where a territorial authority refuses to grant an exemption, the territorial authority shall give written notice of its decision to the applicant, and shall inform the applicant of the applicant's right of appeal under [section 8V](#DLM49979).
 
-(3) Nothing in this section applies where a territorial authority is directed, pursuant to [section 8O(4)](#DLM49964) of this Act, to refuse to grant an exemption.
+(3) Nothing in this section applies where a territorial authority is directed, pursuant to [section 8O(4)](#DLM49964), to refuse to grant an exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -716,27 +750,27 @@ shall refer the application to the Director-General for determination pursuant t
 
 #### 8Q Terms of exemption
 
-(1) Every exemption granted under [section 8N](#DLM49962) of this Act by a territorial authority shall specify the terms of the exemption.
+(1) Every exemption granted under [section 8N](#DLM49962) by a territorial authority shall specify the terms of the exemption.
 
-(2) Subject to subsections (5) and (6) of this section, the territorial authority may from time to time vary the terms of an exemption granted under [section 8N](#DLM49962) of this Act, by endorsement on the exemption or otherwise in writing.
+(2) Subject to subsections (5) and (6), the territorial authority may from time to time vary the terms of an exemption granted under [section 8N](#DLM49962), by endorsement on the exemption or otherwise in writing.
 
 (3) An exemption may be unconditional or subject to such conditions as the territorial authority thinks fit and specifies in the exemption.
 
-(4) Subject to subsections (5) and (6) of this section, the territorial authority may at any time, by written notice to the holder of an exemption, revoke, amend, or add to any conditions imposed pursuant to subsection (3) of this section.
+(4) Subject to subsections (5) and (6), the territorial authority may at any time, by written notice to the holder of an exemption, revoke, amend, or add to any conditions imposed pursuant to subsection (3).
 
 (5) Except where the terms or conditions of an exemption are varied,—
 
-- (a) pursuant to subsection (2) or subsection (4) of this section, on the application of the holder of the exemption and in accordance with the terms of that application; or
-- (b) at the direction of the Director-General given under subsection (6)(b) of this section,—
+- (a) pursuant to subsection (2) or subsection (4), on the application of the holder of the exemption and in accordance with the terms of that application; or
+- (b) at the direction of the Director-General given under subsection (6)(b),—
 
 the territorial authority shall not vary the terms or conditions of any exemption under this section without first giving the holder of the exemption a reasonable opportunity to make written submissions to the territorial authority in relation to the matter.
 
-(6) Where a territorial authority grants an exemption on the direction of the Director-General given under [section 8O(3)](#DLM49964) of this Act,—
+(6) Where a territorial authority grants an exemption on the direction of the Director-General given under [section 8O(3)](#DLM49964),—
 
 - (a) the territorial authority shall not vary the terms or conditions of that exemption under this section except with the agreement of the Director-General:
 - (b) the territorial authority shall, if directed to do so by the Director-General, vary the terms or conditions of that exemption under this section in accordance with that direction.
 
-(7) The Director-General shall not give a direction pursuant to subsection (6)(b) of this section in relation to an exemption without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
+(7) The Director-General shall not give a direction pursuant to subsection (6)(b) in relation to an exemption without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
@@ -748,15 +782,15 @@ the territorial authority shall not vary the terms or conditions of any exemptio
 
 #### 8R Duration of exemption
 
-(1) A territorial authority may specify in any exemption granted by it under [section 8N](#DLM49962) of this Act that the exemption is to have effect indefinitely or for a stated period.
+(1) A territorial authority may specify in any exemption granted by it under [section 8N](#DLM49962) that the exemption is to have effect indefinitely or for a stated period.
 
-(2) Every exemption granted under [section 8N](#DLM49962) of this Act—
+(2) Every exemption granted under [section 8N](#DLM49962)—
 
 - (a) shall come into force on the date of its issue; and
 - (b) shall continue in force until,—
-  - (i) it is revoked pursuant to [section 8S](#DLM49972) of this Act; or
+  - (i) it is revoked pursuant to [section 8S](#DLM49972); or
   - (ii) in the case of an exemption granted for a stated period, the expiry of that period; or
-  - (iii) it is surrendered pursuant to [section 8T](#DLM49974) of this Act.
+  - (iii) it is surrendered pursuant to [section 8T](#DLM49974).
 
 <details><summary>Amendment history</summary>
 
@@ -768,9 +802,9 @@ the territorial authority shall not vary the terms or conditions of any exemptio
 
 #### 8S Revocation of exemption
 
-(1) Subject to subsection (3) of this section, a territorial authority may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted by that territorial authority under [section 8N](#DLM49962) of this Act.
+(1) Subject to subsection (3), a territorial authority may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted by that territorial authority under [section 8N](#DLM49962).
 
-(2) Without limiting the generality of subsection (1) of this section, a territorial authority may revoke an exemption if the territorial authority is satisfied—
+(2) Without limiting the generality of subsection (1), a territorial authority may revoke an exemption if the territorial authority is satisfied—
 
 - (a) that the holder of the exemption has failed to comply with any condition of the exemption; or
 - (b) that the holder of the exemption has contravened, or failed to comply with, any provision of—
@@ -790,7 +824,7 @@ the territorial authority shall not vary the terms or conditions of any exemptio
 
 #### 8T Surrender of exemption
 
-(1) Subject to this section, the holder of an exemption granted by a territorial authority under [section 8N](#DLM49962) of this Act may at any time surrender that exemption by notice in writing to that effect sent to that territorial authority.
+(1) Subject to this section, the holder of an exemption granted by a territorial authority under [section 8N](#DLM49962) may at any time surrender that exemption by notice in writing to that effect sent to that territorial authority.
 
 (2) The surrender shall take effect on the expiry of 3 months after the date of the receipt of the notice by the territorial authority, or on such earlier date as the territorial authority may approve.
 
@@ -806,9 +840,9 @@ the territorial authority shall not vary the terms or conditions of any exemptio
 
 #### 8U Substituted exemption
 
-Notwithstanding anything in this Part of this Act, a territorial authority may, if it thinks fit, cancel an existing exemption granted by that territorial authority under [section 8N](#DLM49962) of this Act and issue a new exemption in substitution for that exemption,—
+Notwithstanding anything in this Part, a territorial authority may, if it thinks fit, cancel an existing exemption granted by that territorial authority under [section 8N](#DLM49962) and issue a new exemption in substitution for that exemption,—
 
-- (a) where the terms or conditions of the existing exemption are to be or have been varied under [section 8Q](#DLM49968) of this Act:
+- (a) where the terms or conditions of the existing exemption are to be or have been varied under [section 8Q](#DLM49968):
 - (b) where the existing exemption has become disfigured or dilapidated, or contains a mistake, or where the territorial authority is satisfied that the existing exemption has been lost or destroyed.
 
 <details><summary>Amendment history</summary>
@@ -829,14 +863,14 @@ Notwithstanding anything in this Part of this Act, a territorial authority may, 
 
 #### 8V Rights of appeal
 
-(1) Subject to subsection (2) of this section, any person whose application under [section 8B](#DLM49934) of this Act to a territorial authority for an exemption is refused may appeal against that decision to the Director-General.
+(1) Subject to subsection (2), any person whose application under [section 8B](#DLM49934) to a territorial authority for an exemption is refused may appeal against that decision to the Director-General.
 
 (2) No appeal shall lie under this section in any of the following cases:
 
-- (a) where the decision of the territorial authority to refuse to grant an exemption is made at the direction of the Director-General given under [section 8O(4)](#DLM49964) of this Act:
+- (a) where the decision of the territorial authority to refuse to grant an exemption is made at the direction of the Director-General given under [section 8O(4)](#DLM49964):
 - (b) where the decision to refuse to grant the exemption is made by the Director-General—
-  - (i) by virtue of the transfer to the Director-General of a territorial authority's functions, duties, and powers under [section 8ZA](#DLM49990) of this Act; or
-  - (ii) by virtue of an appointment made under [section 8ZG](#DLM50104) of this Act.
+  - (i) by virtue of the transfer to the Director-General of a territorial authority's functions, duties, and powers under [section 8ZA](#DLM49990); or
+  - (ii) by virtue of an appointment made under [section 8ZG](#DLM50104).
 
 (3) Every appeal under this section shall be commenced by way of notice of appeal lodged with the Director-General within 20 working days after notice of the refusal is communicated to the appellant.
 
@@ -858,21 +892,21 @@ Notwithstanding anything in this Part of this Act, a territorial authority may, 
 
 #### 8W Procedure on appeal
 
-(1) Every appeal under [section 8V](#DLM49979) of this Act shall be determined as soon as reasonably practicable after the appeal is lodged.
+(1) Every appeal under [section 8V](#DLM49979) shall be determined as soon as reasonably practicable after the appeal is lodged.
 
-(2) On an appeal under [section 8V](#DLM49979) of this Act,—
+(2) On an appeal under [section 8V](#DLM49979),—
 
 - (a) the Director-General shall not be bound to follow any formal procedure; and
 - (b) it shall not be necessary for the Director-General to hold any hearing, and no person shall be entitled as of right to be heard by the Director-General; but
 - (c) the Director-General shall observe the rules of natural justice; and
 - (d) the Director-General shall consider all submissions made by or on behalf of the appellant or the territorial authority whose decision is appealed against.
 
-(3) On an appeal under [section 8V](#DLM49979) of this Act, the Director-General—
+(3) On an appeal under [section 8V](#DLM49979), the Director-General—
 
 - (a) may make, or cause to be made, such inquiry into the matter as the Director-General thinks fit; and
 - (b) may receive in evidence any statement, document, information, or matter that may in his or her opinion assist in dealing effectively with the appeal, whether or not the statement, document, information, or matter would otherwise be admissible in a court of law.
 
-(4) Subject to this section and to any regulations made under this Act, the Director-General may determine the procedure relating to any appeal under [section 8V](#DLM49979) of this Act.
+(4) Subject to this section and to any regulations made under this Act, the Director-General may determine the procedure relating to any appeal under [section 8V](#DLM49979).
 
 <details><summary>Amendment history</summary>
 
@@ -884,12 +918,12 @@ Notwithstanding anything in this Part of this Act, a territorial authority may, 
 
 #### 8X Determination of appeal
 
-(1) On an appeal under [section 8V](#DLM49979) of this Act against a decision of a territorial authority, the Director-General may—
+(1) On an appeal under [section 8V](#DLM49979) against a decision of a territorial authority, the Director-General may—
 
 - (a) confirm the decision of the territorial authority; or
 - (b) reverse the decision appealed against, and direct the territorial authority to grant an exemption to the appellant on such terms and conditions as the Director-General considers appropriate.
 
-(2) On determining an appeal under [section 8V](#DLM49979) of this Act, the Director-General shall cause the parties to be notified, in writing, of the Director-General's decision, and of the reasons for the Director-General's decision.
+(2) On determining an appeal under [section 8V](#DLM49979), the Director-General shall cause the parties to be notified, in writing, of the Director-General's decision, and of the reasons for the Director-General's decision.
 
 <details><summary>Amendment history</summary>
 
@@ -901,7 +935,7 @@ Notwithstanding anything in this Part of this Act, a territorial authority may, 
 
 #### 8Y Decision of Director-General to be final
 
-The decision of the Director-General on any appeal under [section 8V](#DLM49979) of this Act shall be final.
+The decision of the Director-General on any appeal under [section 8V](#DLM49979) shall be final.
 
 <details><summary>Amendment history</summary>
 
@@ -913,7 +947,7 @@ The decision of the Director-General on any appeal under [section 8V](#DLM49979)
 
 #### 8Z Costs
 
-On any appeal under [section 8V](#DLM49979) of this Act, the Director-General may make an order for the payment by any party to the appeal of all or part of the costs incurred in respect of the appeal by any other party to the appeal, and in any such case the costs so awarded shall be recoverable as a debt due by the party against whom they have been awarded to the party in whose favour they have been awarded.
+On any appeal under [section 8V](#DLM49979), the Director-General may make an order for the payment by any party to the appeal of all or part of the costs incurred in respect of the appeal by any other party to the appeal, and in any such case the costs so awarded shall be recoverable as a debt due by the party against whom they have been awarded to the party in whose favour they have been awarded.
 
 <details><summary>Amendment history</summary>
 
@@ -933,11 +967,11 @@ On any appeal under [section 8V](#DLM49979) of this Act, the Director-General ma
 
 #### 8ZA Transfer of functions
 
-(1) Subject to subsections (2) and (3) of this section, a territorial authority that has functions, powers, and duties under this Part of this Act may, in accordance with this section, transfer those functions, powers, and duties to another territorial authority or to the Director-General.
+(1) Subject to subsections (2) and (3), a territorial authority that has functions, powers, and duties under this Part may, in accordance with this section, transfer those functions, powers, and duties to another territorial authority or to the Director-General.
 
 (2) A territorial authority may not transfer—
 
-- (a) the duty conferred by [section 8E(2)](#DLM49942) of this Act; or
+- (a) the duty conferred by [section 8E(2)](#DLM49942); or
 - (b) the power of transfer conferred by this section.
 
 (3) A territorial authority shall not transfer its functions, powers, and duties under this section unless—
@@ -959,7 +993,7 @@ On any appeal under [section 8V](#DLM49979) of this Act, the Director-General ma
 
 #### 8ZB Transfer agreement
 
-A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) of this Act shall be made—
+A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) shall be made—
 
 - (a) by agreement between the territorial authorities concerned or, as the case requires, between the territorial authority concerned and the Director-General; and
 - (b) on such terms and conditions as are agreed.
@@ -974,14 +1008,14 @@ A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) of th
 
 #### 8ZC Effect of transfer
 
-(1) Where a territorial authority transfers its functions, powers, and duties under [section 8ZA](#DLM49990) of this Act, that territorial authority shall cease to be responsible for the exercise or performance of those functions, powers, and duties.
+(1) Where a territorial authority transfers its functions, powers, and duties under [section 8ZA](#DLM49990), that territorial authority shall cease to be responsible for the exercise or performance of those functions, powers, and duties.
 
-(2) Where functions, powers, and duties are transferred under [section 8ZA](#DLM49990) of this Act to a territorial authority,—
+(2) Where functions, powers, and duties are transferred under [section 8ZA](#DLM49990) to a territorial authority,—
 
 - (a) that territorial authority shall be responsible for the exercise or performance of those functions, powers, and duties; and
 - (b) its functions, powers, and duties shall be deemed to be extended in such manner as may be necessary to enable it to undertake, exercise, and perform the functions, powers, and duties so transferred to it.
 
-(3) Where functions, powers, and duties are transferred under [section 8ZA](#DLM49990) of this Act to the Director-General,—
+(3) Where functions, powers, and duties are transferred under [section 8ZA](#DLM49990) to the Director-General,—
 
 - (a) the Director-General shall be responsible for the exercise or performance of those functions, powers, and duties; and
 - (b) the functions, powers, and duties of the Director-General shall be deemed to be extended in such manner as may be necessary to enable the Director-General to undertake, exercise, and perform the functions, powers, and duties so transferred.
@@ -996,12 +1030,12 @@ A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) of th
 
 #### 8ZD Change, revocation, or relinquishment of transfer
 
-(1) A territorial authority which has transferred its functions, powers, and duties under [section 8ZA](#DLM49990) of this Act may,—
+(1) A territorial authority which has transferred its functions, powers, and duties under [section 8ZA](#DLM49990) may,—
 
 - (a) with the agreement of the transferee, change the transfer at any time:
 - (b) revoke the transfer at any time by notice to the transferee.
 
-(2) A transferee to which functions, powers, and duties have been transferred under [section 8ZA](#DLM49990) of this Act may relinquish the transfer in accordance with the transfer agreement.
+(2) A transferee to which functions, powers, and duties have been transferred under [section 8ZA](#DLM49990) may relinquish the transfer in accordance with the transfer agreement.
 
 <details><summary>Amendment history</summary>
 
@@ -1021,15 +1055,15 @@ A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) of th
 
 #### 8ZE Minister may issue performance standards
 
-(1) For the purposes of this Part of this Act, the Minister may from time to time, by notice in the *Gazette*,—
+(1) For the purposes of this Part, the Minister may from time to time, by notice in the *Gazette*,—
 
-- (a) issue performance standards in relation to the exercise or performance, by territorial authorities, of functions, powers, and duties under this Part of this Act:
+- (a) issue performance standards in relation to the exercise or performance, by territorial authorities, of functions, powers, and duties under this Part:
 - (b) amend or revoke any such performance standards.
 
-(2) Without limiting the generality of subsection (1) of this section, performance standards issued under this section may—
+(2) Without limiting the generality of subsection (1), performance standards issued under this section may—
 
-- (a) prescribe standards of technical competence, experience, and qualifications relating to the persons employed or engaged by a territorial authority for the purposes of exercising or performing its functions, powers, and duties under this Part of this Act:
-- (b) prescribe measures by which the performance of territorial authorities is to be judged with respect to the exercise or performance of functions, powers, and duties under this Part of this Act.
+- (a) prescribe standards of technical competence, experience, and qualifications relating to the persons employed or engaged by a territorial authority for the purposes of exercising or performing its functions, powers, and duties under this Part:
+- (b) prescribe measures by which the performance of territorial authorities is to be judged with respect to the exercise or performance of functions, powers, and duties under this Part.
 
 (3) The Minister shall not issue any performance standards under this section, or amend or revoke any such performance standards, unless the Minister is satisfied that appropriate consultation has been carried out with respect to the performance standards or, as the case may be, the amendment or revocation, including (without limitation)—
 
@@ -1047,7 +1081,7 @@ A transfer of functions, powers, and duties under [section 8ZA](#DLM49990) of th
 
 #### 8ZF Territorial authorities to meet performance standards
 
-Every territorial authority shall take all reasonable steps to ensure that it complies with the requirements of any performance standards for the time being in force under [section 8ZE](#DLM50100) of this Act.
+Every territorial authority shall take all reasonable steps to ensure that it complies with the requirements of any performance standards for the time being in force under [section 8ZE](#DLM50100).
 
 <details><summary>Amendment history</summary>
 
@@ -1059,18 +1093,18 @@ Every territorial authority shall take all reasonable steps to ensure that it co
 
 #### 8ZG Non-performance by territorial authority
 
-(1) If the Minister considers that any territorial authority is not exercising or performing any of its functions, powers, or duties under this Part of this Act to the extent that the Minister considers necessary to achieve the purposes of this Part of this Act, the Minister may appoint, on such terms and conditions as the Minister thinks fit,—
+(1) If the Minister considers that any territorial authority is not exercising or performing any of its functions, powers, or duties under this Part to the extent that the Minister considers necessary to achieve the purposes of this Part, the Minister may appoint, on such terms and conditions as the Minister thinks fit,—
 
 - (a) another territorial authority; or
 - (b) the Director-General—
 
 to exercise or perform all or any of those functions, powers, or duties in place of the territorial authority.
 
-(2) Before making any appointment under subsection (1) of this section, the Minister shall give the territorial authority at least 20 days' notice in writing of the Minister's intention to do so.
+(2) Before making any appointment under subsection (1), the Minister shall give the territorial authority at least 20 days' notice in writing of the Minister's intention to do so.
 
-(3) Any territorial authority appointed under subsection (1) of this section to exercise or perform the functions, powers, or duties of a territorial authority under this Part of this Act may do so as if the territorial authority so appointed were the other territorial authority; and the provisions of this Act shall apply accordingly.
+(3) Any territorial authority appointed under subsection (1) to exercise or perform the functions, powers, or duties of a territorial authority under this Part may do so as if the territorial authority so appointed were the other territorial authority; and the provisions of this Act shall apply accordingly.
 
-(4) Where the Director-General is appointed under subsection (1) of this section to exercise or perform the functions, powers, or duties of a territorial authority, the Director-General may do so as if the functions, powers, or duties were conferred on the Director-General directly by this Part of this Act; and the provisions of this Act shall apply accordingly.
+(4) Where the Director-General is appointed under subsection (1) to exercise or perform the functions, powers, or duties of a territorial authority, the Director-General may do so as if the functions, powers, or duties were conferred on the Director-General directly by this Part; and the provisions of this Act shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -1082,7 +1116,7 @@ to exercise or perform all or any of those functions, powers, or duties in place
 
 #### 8ZH Costs, charges, and expenses incurred by Minister
 
-All costs, charges, and expenses incurred by the Minister for the purposes of [section 8ZG](#DLM50104) of this Act, or by a territorial authority appointed under that section, or by the Director-General in the case where he or she is appointed under that section, in exercising or performing any functions, powers, or duties of a territorial authority, shall be recoverable from the territorial authority as a debt due to the Crown or may be deducted from any money payable to the territorial authority by the Crown.
+All costs, charges, and expenses incurred by the Minister for the purposes of [section 8ZG](#DLM50104), or by a territorial authority appointed under that section, or by the Director-General in the case where he or she is appointed under that section, in exercising or performing any functions, powers, or duties of a territorial authority, shall be recoverable from the territorial authority as a debt due to the Crown or may be deducted from any money payable to the territorial authority by the Crown.
 
 <details><summary>Amendment history</summary>
 
@@ -1094,9 +1128,9 @@ All costs, charges, and expenses incurred by the Minister for the purposes of [s
 
 #### 8ZI Duration of appointment
 
-(1) In making an appointment under [section 8ZG](#DLM50104) of this Act, the Minister shall specify the period for which the appointment is made, and it may from time to time be renewed.
+(1) In making an appointment under [section 8ZG](#DLM50104), the Minister shall specify the period for which the appointment is made, and it may from time to time be renewed.
 
-(2) In determining whether any appointment under [section 8ZG](#DLM50104) of this Act should be renewed or whether a new appointment should be made, the Minister shall consider whether the territorial authority is capable of exercising its functions, powers, and duties under this Part of this Act, and, if the Minister considers the territorial authority is so capable, the territorial authority shall be directed by the Minister to resume those functions, powers, and duties.
+(2) In determining whether any appointment under [section 8ZG](#DLM50104) should be renewed or whether a new appointment should be made, the Minister shall consider whether the territorial authority is capable of exercising its functions, powers, and duties under this Part, and, if the Minister considers the territorial authority is so capable, the territorial authority shall be directed by the Minister to resume those functions, powers, and duties.
 
 <details><summary>Amendment history</summary>
 
@@ -1116,9 +1150,9 @@ All costs, charges, and expenses incurred by the Minister for the purposes of [s
 
 #### 8ZJ Duty to monitor compliance with exemption
 
-(1) Where the Director-General grants an exemption under this Part of this Act, the Director-General shall have the function of monitoring compliance with that exemption.
+(1) Where the Director-General grants an exemption under this Part, the Director-General shall have the function of monitoring compliance with that exemption.
 
-(2) Where a territorial authority grants an exemption under this Part of this Act, that territorial authority shall have the function of monitoring compliance with that exemption.
+(2) Where a territorial authority grants an exemption under this Part, that territorial authority shall have the function of monitoring compliance with that exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -1138,16 +1172,16 @@ All costs, charges, and expenses incurred by the Minister for the purposes of [s
 
 #### 8ZK Director-General may issue guidelines
 
-(1) For the purposes of this Part of this Act, the Director-General may from time to time issue guidelines to territorial authorities concerning—
+(1) For the purposes of this Part, the Director-General may from time to time issue guidelines to territorial authorities concerning—
 
-- (a) the general administration of this Part of this Act:
-- (b) the policies to be followed by territorial authorities in carrying out their functions under this Part of this Act.
+- (a) the general administration of this Part:
+- (b) the policies to be followed by territorial authorities in carrying out their functions under this Part.
 
-(2) Without limiting the generality of subsection (1) of this section, guidelines issued under this section may—
+(2) Without limiting the generality of subsection (1), guidelines issued under this section may—
 
-- (a) specify standard criteria for food safety programmes in accordance with [section 8ZN](#DLM50120) of this Act:
-- (b) specify terms or conditions, or both, that must be included in an exemption granted pursuant to [section 8N(1)](#DLM49962) of this Act:
-- (c) specify the period for which an exemption granted pursuant to [section 8N(1)](#DLM49962) of this Act is to have effect.
+- (a) specify standard criteria for food safety programmes in accordance with [section 8ZN](#DLM50120):
+- (b) specify terms or conditions, or both, that must be included in an exemption granted pursuant to [section 8N(1)](#DLM49962):
+- (c) specify the period for which an exemption granted pursuant to [section 8N(1)](#DLM49962) is to have effect.
 
 (3) The Director-General may from time to time amend or revoke any guidelines issued pursuant to this section.
 
@@ -1196,11 +1230,11 @@ Every territorial authority shall observe every guideline, so far as the guideli
 - (a) a particular part of the food industry:
 - (b) a particular person or group of persons within the food industry.
 
-(3) Without limiting the generality of this section, guidelines may set standard criteria for a food safety programme in such manner as the Director-General thinks fit, including (without limitation) in any one or more of the following ways:
+(3) Without limiting the generality of this section, guidelines may set standard criteria for a food safety programme in such manner as the Director-General thinks fit, including (without limitation) in any 1 or more of the following ways:
 
 - (a) by specifying those criteria in the guidelines:
 - (b) by setting out the criteria in the form of model provisions:
-- (c) by incorporating material by reference in accordance with [section 8ZO](#DLM50122) of this Act.
+- (c) by incorporating material by reference in accordance with [section 8ZO](#DLM50122).
 
 (4) For the purposes of this section, an application for an exemption is based on a particular food safety programme if the application relies on the adoption, by the applicant, of that food safety programme.
 
@@ -1224,11 +1258,11 @@ Every territorial authority shall observe every guideline, so far as the guideli
 
 (2) Any such material may be so incorporated in guidelines either in whole or in part, and either unmodified or with such additions or variations as are specified in the guidelines.
 
-(3) Subject to subsection (4) of this section, any material incorporated in guidelines by reference under subsection (1) of this section (as it existed on the date of the inclusion but with such additions or variations (if any) as are specified in the guidelines) shall be deemed for all purposes to form part of the guidelines.
+(3) Subject to subsection (4), any material incorporated in guidelines by reference under subsection (1) (as it existed on the date of the inclusion but with such additions or variations (if any) as are specified in the guidelines) shall be deemed for all purposes to form part of the guidelines.
 
 (4) Every reference in any guidelines to the current edition of any specified standard work of reference (such as the *Codex Alimentarius*) shall be construed at any particular time as the latest edition of that work available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
 
-(5) The Director-General shall make available for inspection free of charge or for purchase at a reasonable price, at such place or places as he or she shall from time to time appoint, copies of all material incorporated in guidelines by reference under subsection (1) of this section.
+(5) The Director-General shall make available for inspection free of charge or for purchase at a reasonable price, at such place or places as he or she shall from time to time appoint, copies of all material incorporated in guidelines by reference under subsection (1).
 
 <details><summary>Amendment history</summary>
 
@@ -1256,9 +1290,9 @@ Every territorial authority shall observe every guideline, so far as the guideli
 
 (3) All guidelines issued under this Act shall come into force on the 28th day after the date of their notification in the *Gazette* or on such later day as may be specified for that purpose in the guidelines.
 
-(4) Subject to subsection (5) of this section, the provisions of this section apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines.
+(4) Subject to subsection (5), the provisions of this section apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines.
 
-(5) Nothing in subsection (3) of this section applies in respect of any amendment to any guidelines to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
+(5) Nothing in subsection (3) applies in respect of any amendment to any guidelines to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
 
 <details><summary>Amendment history</summary>
 
@@ -1280,16 +1314,16 @@ Every territorial authority shall observe every guideline, so far as the guideli
 
 (1) Every person commits an offence against this Act who, being the holder of an exemption, acts in contravention of, or fails or refuses to comply with, any condition of that exemption, in any case where that action, failure, or refusal may create, directly or indirectly, a risk to human health.
 
-(2) Every individual who commits an offence against subsection (1) of this section is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(3) Every body corporate who commits an offence against subsection (1) of this section is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
@@ -1326,16 +1360,16 @@ in writing, of the name of the approved auditor engaged by the exemption holder 
 
 in writing, of that change, and of the name of the new approved auditor.
 
-(3) Every person commits an offence against this Act who, being the holder of an exemption, fails to comply with the requirements of subsection (1) or subsection (2) of this section.
+(3) Every person commits an offence against this Act who, being the holder of an exemption, fails to comply with the requirements of subsection (1) or subsection (2).
 
-(4) Every individual who commits an offence against subsection (3) of this section is liable,—
+(4) Every individual who commits an offence against subsection (3) is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
 - (b) in any other case, to a fine not exceeding $1,000.
 
-(5) Every body corporate who commits an offence against subsection (3) of this section is liable,—
+(5) Every body corporate who commits an offence against subsection (3) is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
@@ -1356,7 +1390,7 @@ in writing, of that change, and of the name of the new approved auditor.
 
 #### 8ZS Director-General to maintain register of exemptions
 
-(1) The Director-General shall cause to be kept and maintained a register in which is recorded, in respect of every exemption granted under this Part of this Act, the following particulars:
+(1) The Director-General shall cause to be kept and maintained a register in which is recorded, in respect of every exemption granted under this Part, the following particulars:
 
 - (a) the name of the person to whom the exemption was granted:
 - (b) the date on which the exemption was granted:
@@ -1394,12 +1428,12 @@ in writing, of that change, and of the name of the new approved auditor.
 
 Where a territorial authority—
 
-- (a) grants an exemption under this Part of this Act; or
-- (b) varies the terms or conditions of an exemption under this Part of this Act; or
-- (c) revokes an exemption under this Part of this Act; or
-- (d) receives any notification under [section 8ZR](#DLM50130) of this Act,—
+- (a) grants an exemption under this Part; or
+- (b) varies the terms or conditions of an exemption under this Part; or
+- (c) revokes an exemption under this Part; or
+- (d) receives any notification under [section 8ZR](#DLM50130),—
 
-the territorial authority shall, as soon as practicable, forward to the Director-General such information as is reasonably necessary to enable the Director-General to comply with the requirements of [section 8ZS](#DLM50133) of this Act in relation to that exemption.
+the territorial authority shall, as soon as practicable, forward to the Director-General such information as is reasonably necessary to enable the Director-General to comply with the requirements of [section 8ZS](#DLM50133) in relation to that exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -1413,8 +1447,8 @@ the territorial authority shall, as soon as practicable, forward to the Director
 
 Where the Director-General—
 
-- (a) grants an exemption under this Part of this Act; or
-- (b) revokes an exemption under this Part of this Act,—
+- (a) grants an exemption under this Part; or
+- (b) revokes an exemption under this Part,—
 
 the Director-General shall, as soon as practicable, inform the relevant territorial authority of the grant or revocation of that exemption.
 
@@ -1465,7 +1499,7 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZW Integrity of audit process
 
-(1) Without limiting subsection (3) of [section 8ZV](#DLM50141) of this Act, in determining whether or not to grant an approval under that section, the Director-General shall take into account the need to ensure the integrity of the audit process, and, in particular, the need to ensure that—
+(1) Without limiting subsection (3) of [section 8ZV](#DLM50141), in determining whether or not to grant an approval under that section, the Director-General shall take into account the need to ensure the integrity of the audit process, and, in particular, the need to ensure that—
 
 - (a) an approved auditor maintains an appropriate degree of impartiality and independence in carrying out the auditor's duties; and
 - (b) the judgement of an approved auditor, in carrying out the auditor's duties, is not impaired by reason of—
@@ -1473,7 +1507,7 @@ the Director-General shall, as soon as practicable, inform the relevant territor
   - (ii) any regulatory function conferred or imposed on the approved auditor or any person by whom the approved auditor is employed; or
   - (iii) any involvement, by the auditor, in the design or implementation of any food safety programme, other than involvement arising in the normal course of auditing a food safety programme.
 
-(2) Without limiting [section 8ZX](#DLM50145) of this Act, it shall be a condition of every approval granted under [section 8ZV](#DLM50141) of this Act that the approved auditor must—
+(2) Without limiting [section 8ZX](#DLM50145), it shall be a condition of every approval granted under [section 8ZV](#DLM50141) that the approved auditor must—
 
 - (a) maintain an appropriate degree of impartiality and independence in carrying out the auditor's duties; and
 - (b) take all reasonable steps to ensure that the judgement of the auditor, in carrying out the auditor's duties, is not impaired by reason of—
@@ -1491,11 +1525,11 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZX Conditions of approval
 
-(1) Subject to [section 8ZW](#DLM50143) of this Act, an approval granted under [section 8ZV](#DLM50141) of this Act may be subject to such conditions as the Director-General thinks fit and specifies in the approval.
+(1) Subject to [section 8ZW](#DLM50143), an approval granted under [section 8ZV](#DLM50141) may be subject to such conditions as the Director-General thinks fit and specifies in the approval.
 
-(2) Subject to subsection (3) of this section, the Director-General may at any time, by written notice to the holder of an approval, revoke, amend, or add to any conditions imposed pursuant to subsection (1) of this section.
+(2) Subject to subsection (3), the Director-General may at any time, by written notice to the holder of an approval, revoke, amend, or add to any conditions imposed pursuant to subsection (1).
 
-(3) Except where any variation to any approval is made, pursuant to subsection (2) of this section, on the application of the holder of the approval and in accordance with the terms of that application, the Director-General shall not vary any approval under this section without first giving the holder of the approval a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
+(3) Except where any variation to any approval is made, pursuant to subsection (2), on the application of the holder of the approval and in accordance with the terms of that application, the Director-General shall not vary any approval under this section without first giving the holder of the approval a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
 
 <details><summary>Amendment history</summary>
 
@@ -1507,15 +1541,15 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZY Duration of approval
 
-(1) The Director-General may specify in any approval granted under [section 8ZV](#DLM50141) of this Act that the approval is to have effect indefinitely or for a stated period.
+(1) The Director-General may specify in any approval granted under [section 8ZV](#DLM50141) that the approval is to have effect indefinitely or for a stated period.
 
 (2) Every such approval—
 
 - (a) shall come into force on the date of its issue; and
 - (b) shall continue in force until,—
-  - (i) it is revoked pursuant to [section 8ZZ](#DLM50149) of this Act; or
+  - (i) it is revoked pursuant to [section 8ZZ](#DLM50149); or
   - (ii) in the case of an approval granted for a stated period, the expiry of that period; or
-  - (iii) it is surrendered pursuant to [section 8ZZA](#DLM50151) of this Act.
+  - (iii) it is surrendered pursuant to [section 8ZZA](#DLM50151).
 
 <details><summary>Amendment history</summary>
 
@@ -1527,7 +1561,7 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZZ Revocation of approval
 
-(1) Subject to subsection (2) of this section, the Director-General may at any time, by notice in writing to the holder of an approval granted under [section 8ZV](#DLM50141) of this Act, revoke that approval if the Director-General is satisfied—
+(1) Subject to subsection (2), the Director-General may at any time, by notice in writing to the holder of an approval granted under [section 8ZV](#DLM50141), revoke that approval if the Director-General is satisfied—
 
 - (a) that the holder of the approval is not a fit and proper person to carry out audits of food safety programmes adopted by persons who hold exemptions; or
 - (b) that the holder of the approval has failed to comply with any condition of the approval; or
@@ -1547,7 +1581,7 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZZA Surrender of approval
 
-(1) Subject to this section, the holder of an approval granted under [section 8ZV](#DLM50141) of this Act may at any time surrender that approval by notice in writing to that effect sent to the Director-General.
+(1) Subject to this section, the holder of an approval granted under [section 8ZV](#DLM50141) may at any time surrender that approval by notice in writing to that effect sent to the Director-General.
 
 (2) The surrender shall take effect on the expiry of 3 months after the date of the receipt of the notice by the Director-General, or on such earlier date as the Director-General may approve.
 
@@ -1563,7 +1597,7 @@ the Director-General shall, as soon as practicable, inform the relevant territor
 
 #### 8ZZB Director-General to notify territorial authority of revocation or surrender of approval
 
-Where an approval granted under [section 8ZV](#DLM50141) of this Act is revoked or surrendered, the Director-General shall, as soon as practicable, notify that fact to every territorial authority.
+Where an approval granted under [section 8ZV](#DLM50141) is revoked or surrendered, the Director-General shall, as soon as practicable, notify that fact to every territorial authority.
 
 <details><summary>Amendment history</summary>
 
@@ -1575,9 +1609,9 @@ Where an approval granted under [section 8ZV](#DLM50141) of this Act is revoked 
 
 #### 8ZZC Substituted approval
 
-Notwithstanding anything in this Part of this Act, the Director-General may, if he or she thinks fit, cancel an existing approval granted under [section 8ZV](#DLM50141) of this Act and issue a new approval in substitution for it,—
+Notwithstanding anything in this Part, the Director-General may, if he or she thinks fit, cancel an existing approval granted under [section 8ZV](#DLM50141) and issue a new approval in substitution for it,—
 
-- (a) where the conditions of the approval are to be or have been varied under [section 8ZX](#DLM50145) of this Act:
+- (a) where the conditions of the approval are to be or have been varied under [section 8ZX](#DLM50145):
 - (b) where the existing approval has become disfigured or dilapidated, or contains a mistake, or where the Director-General is satisfied that the existing approval has been lost or destroyed.
 
 <details><summary>Amendment history</summary>
@@ -1607,16 +1641,16 @@ that person shall, within 14 days of so ceasing to be the approved auditor in re
 
 #### 8ZZE Offence
 
-(1) Every person commits an offence against this Act who fails to comply with the requirements of [section 8ZZ(3)](#DLM50149) or [section 8ZZD](#DLM50157) of this Act.
+(1) Every person commits an offence against this Act who fails to comply with the requirements of [section 8ZZ(3)](#DLM50149) or [section 8ZZD](#DLM50157).
 
-(2) Every individual who commits an offence against subsection (1) of this section is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
 - (b) in any other case, to a fine not exceeding $1,000.
 
-(3) Every body corporate who commits an offence against subsection (1) of this section is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
 - (b) in any other case, to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
@@ -1629,11 +1663,11 @@ that person shall, within 14 days of so ceasing to be the approved auditor in re
 
 #### 8ZZF Director-General to keep list of approved auditors
 
-(1) The Director-General shall cause to be kept and maintained a list of every holder of an approval granted under [section 8ZV](#DLM50141) of this Act.
+(1) The Director-General shall cause to be kept and maintained a list of every holder of an approval granted under [section 8ZV](#DLM50141).
 
 (2) The Director-General—
 
-- (a) shall make the list maintained pursuant to subsection (1) of this section available for public inspection, without fee, during ordinary office hours at the head office of the Ministry at Wellington; and
+- (a) shall make the list maintained pursuant to subsection (1) available for public inspection, without fee, during ordinary office hours at the head office of the Ministry at Wellington; and
 - (b) shall supply to any person, on request and without fee, a copy of that list.
 
 (3) The list may be kept in such manner as the Director-General thinks fit, including, either wholly or partly, by means of a device or facility—
@@ -1663,7 +1697,7 @@ that person shall, within 14 days of so ceasing to be the approved auditor in re
 
 #### 8ZZG Other exemption powers not affected
 
-Nothing in this Part of this Act limits [section 42(1)(z)](#DLM51340) of this Act or any regulations made pursuant to that provision.
+Nothing in this Part limits [section 42(1)(z)](#DLM51340) or any regulations made pursuant to that provision.
 
 <details><summary>Amendment history</summary>
 
@@ -1686,7 +1720,7 @@ Nothing in this Part of this Act limits [section 42(1)(z)](#DLM51340) of this Ac
 
 no person shall sell any article under such a name or description as to lead an intending purchaser to believe that the intending purchaser is purchasing that kind of food unless the article complies with the standard.
 
-(2) If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed by or under regulations made under this Act or by any food standard, the first-mentioned person shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) of this section unless that person clearly notifies the purchaser at the time of sale that the article is not of that kind.
+(2) If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed by or under regulations made under this Act or by any food standard, the first-mentioned person shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) unless that person clearly notifies the purchaser at the time of sale that the article is not of that kind.
 
 (3) Notwithstanding that a food otherwise complies with the standard prescribed for that kind of food by or under regulations made under this Act or by any food standard, it shall be deemed not to comply with that standard if anything has been added to it—
 
@@ -1706,12 +1740,12 @@ no person shall sell any article under such a name or description as to lead an 
 
 (5) Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
 (6) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
@@ -1727,16 +1761,16 @@ no person shall sell any article under such a name or description as to lead an 
 (1) No person shall sell any food or appliance—
 
 - (a) that bears or has attached to it, or is contained in a package that bears or has attached to it, any false or misleading statement, word, brand, picture, label, or mark purporting to indicate the nature, suitability, quantity, quality, strength, purity, composition, weight, origin, age, effects, or proportion of the food or appliance, or of the food or appliance contained in the package, as the case may require, or of any ingredient or nutrient or other constituent of the food or any component of the appliance; or
-- (b) that has been packaged, processed, or treated in a manner that is false or misleading in relation to any of the matters mentioned in paragraph (a) of this subsection.
+- (b) that has been packaged, processed, or treated in a manner that is false or misleading in relation to any of the matters mentioned in paragraph (a).
 
 (2) Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
 (3) Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
 
 1969 No 7 ss 7, 39(1)
@@ -1744,7 +1778,7 @@ no person shall sell any article under such a name or description as to lead an 
 <details><summary>Amendment history</summary>
 
 - Section 10(2): substituted, on 1 July 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 10(3): inserted, on 1 July 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 10(3): added, on 1 July 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 
 </details>
 
@@ -1761,16 +1795,16 @@ no person shall sell any article under such a name or description as to lead an 
 - (e) makes any statement prohibited, by any regulations made under this Act or by any food standard, to be made in an advertisement relating to any food of that description, kind, or class; or
 - (f) is false, or is likely to deceive a purchaser, with regard to the nature, quality, strength, purity, composition, origin, age, or effects of the food or of any ingredient or nutrient or other constituent of the food.
 
-(2) For the purposes of subsection (1) of this section, any words, the inclusion of which in an advertisement are necessary in order to avoid a contravention of that subsection, shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
+(2) For the purposes of subsection (1), any words, the inclusion of which in an advertisement are necessary in order to avoid a contravention of that subsection, shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
 
-(3) Every individual who contravenes any of the provisions of subsection (1) of this section commits an offence and is liable,—
+(3) Every individual who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000.
 
-(4) Every body corporate who contravenes any of the provisions of subsection (1) of this section commits an offence and is liable,—
+(4) Every body corporate who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000.
 
 1969 No 7 s 8
@@ -1779,7 +1813,7 @@ no person shall sell any article under such a name or description as to lead an 
 
 - Section 11(1): substituted, on 1 July 1996, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 11(3): substituted, on 1 July 1996, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 11(4): inserted, on 1 July 1996, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11(4): added, on 1 July 1996, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 
 </details>
 
@@ -1789,7 +1823,7 @@ no person shall sell any article under such a name or description as to lead an 
 
 (1) Every person commits an offence against this Act who wilfully acts in contravention of, or fails or refuses to comply with any provision of, this Act or any regulations made under this Act or any food standard, knowing that the action, failure, or refusal may create, directly or indirectly, a risk to human health.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on conviction on indictment to imprisonment for a term not exceeding 12 months or a fine not exceeding $100,000, and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 12 months or a fine not exceeding $100,000, and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
 
 <details><summary>Amendment history</summary>
 
@@ -1801,14 +1835,14 @@ no person shall sell any article under such a name or description as to lead an 
 
 #### 11A Restriction on selling raw milk
 
-(1) Except as provided in subsections (2) and (3) of this section, no person shall sell, resell, or buy any raw milk.
+(1) Except as provided in subsections (2) and (3), no person shall sell, resell, or buy any raw milk.
 
 (2) A milk producer may sell raw milk to any person if—
 
 - (a) it is sold—
   - (i) at the producer's dairy premises; and
   - (ii) in a quantity not exceeding 5 litres at any one time; and
-- (b) The person intends the milk for consumption by the person or the person's family;—
+- (b) the person intends the milk for consumption by the person or the person's family;—
 
 and the person may buy it accordingly.
 
@@ -1827,7 +1861,7 @@ and the person may buy it accordingly.
 - Section 11A: inserted, on 1 April 1988, by section 27(1) of the Milk Act 1988 (1988 No 13).
 - Section 11A(1): amended, on 1 June 2005, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Section 11A(3): substituted, on 1 June 2005, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 11A(4): inserted, on 1 June 2005, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 11A(4): added, on 1 June 2005, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 
 </details>
 
@@ -1853,14 +1887,14 @@ and the person may buy it accordingly.
 
 #### 11B Purposes of this Part
 
-The purposes of this Part of this Act are—
+The purposes of this Part are—
 
 - (a) to provide for greater flexibility in the regulatory arrangements relating to food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand, having due regard to the following matters:
   - (i) the need to protect public health:
   - (ii) the desirability of avoiding unnecessary restrictions on trade:
   - (iii) the desirability of maintaining consistency between New Zealand's food standards and those applying internationally:
   - (iv) the need to give effect to New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol; and
-- (b) in particular, to give effect to the Australia-New Zealand Joint Food Standards Agreement.
+- (b) in particular, to give effect to the Australia - New Zealand Joint Food Standards Agreement.
 
 <details><summary>Amendment history</summary>
 
@@ -1882,7 +1916,7 @@ The purposes of this Part of this Act are—
 
 (1) The Minister may from time to time issue standards in respect of food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand.
 
-(2) Without limiting the generality of subsection (1) of this section, standards may be issued under that subsection for the purposes of, or in relation to, all or any of the following:
+(2) Without limiting the generality of subsection (1), standards may be issued under that subsection for the purposes of, or in relation to, all or any of the following:
 
 - (a) food safety:
 - (b) the composition of food, including (without limitation)—
@@ -1911,9 +1945,9 @@ The purposes of this Part of this Act are—
 
 #### 11D Prescribed foods
 
-(1) Without limiting the generality of [section 11C](#DLM50188) of this Act, food standards may be issued under that section—
+(1) Without limiting the generality of [section 11C](#DLM50188), food standards may be issued under that section—
 
-- (a) declaring a food to be a prescribed food for the purposes of [section 11P](#DLM50718) of this Act; and
+- (a) declaring a food to be a prescribed food for the purposes of [section 11P](#DLM50718); and
 - (b) specifying the circumstances and conditions in which that food is to be or not to be a prescribed food.
 
 (2) The Minister shall not declare a food to be a prescribed food unless the Minister is satisfied that, because of—
@@ -1921,7 +1955,7 @@ The purposes of this Part of this Act are—
 - (a) the food's nature; or
 - (b) particular circumstances in which the food is dealt with,—
 
-it is necessary or desirable that the provisions of [section 11P](#DLM50718) of this Act apply in respect of the food in order to minimise the risk of illness or injury posed by the food.
+it is necessary or desirable that the provisions of [section 11P](#DLM50718) apply in respect of the food in order to minimise the risk of illness or injury posed by the food.
 
 <details><summary>Amendment history</summary>
 
@@ -1938,7 +1972,7 @@ it is necessary or desirable that the provisions of [section 11P](#DLM50718) of 
 - (a) the need to protect public health:
 - (b) the desirability of avoiding unnecessary restrictions on trade:
 - (c) the desirability of maintaining consistency between New Zealand's food standards and those applying internationally:
-- (d) New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol, and, in particular, under the Australia-New Zealand Joint Food Standards Agreement:
+- (d) New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol, and, in particular, under the Australia - New Zealand Joint Food Standards Agreement:
 - (e) such other matters as the Minister considers appropriate.
 
 (2) The Minister shall not issue any food standard unless the Minister is satisfied that appropriate consultation has been carried out with respect to the food standard, including (without limitation)—
@@ -1975,11 +2009,11 @@ it is necessary or desirable that the provisions of [section 11P](#DLM50718) of 
 
 (2) Any such material may be so incorporated in a food standard either in whole or in part, and either unmodified or with such additions or variations as are specified in the food standard.
 
-(3) Subject to subsection (4) of this section, any material incorporated in a food standard by reference under subsection (1) of this section (as it existed on the date of the inclusion but with such additions or variations (if any) as are specified in the food standard) shall be deemed for all purposes to form part of the food standard.
+(3) Subject to subsection (4), any material incorporated in a food standard by reference under subsection (1) (as it existed on the date of the inclusion but with such additions or variations (if any) as are specified in the food standard) shall be deemed for all purposes to form part of the food standard.
 
-(4) Every reference in any food standard to the current edition of any specified standard work of reference (such as the Food Chemicals Codex or the Pharmaceutical Codex) shall be construed at any particular time as the latest edition of that work available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
+(4) Every reference in any food standard to the current edition of any specified standard work of reference (such as the *Food Chemicals Codex* or the *Pharmaceutical Codex*) shall be construed at any particular time as the latest edition of that work available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
 
-(5) The Director-General shall make available for inspection free of charge or for purchase at a reasonable price, at such place or places as he or she shall from time to time appoint, copies of all material incorporated in a food standard by reference under subsection (1) of this section.
+(5) The Director-General shall make available for inspection free of charge or for purchase at a reasonable price, at such place or places as he or she shall from time to time appoint, copies of all material incorporated in a food standard by reference under subsection (1).
 
 1994 No 104 [s 452](../1994/104-maritime-transport-act-1994.md#DLM338874)
 
@@ -2029,20 +2063,20 @@ it is necessary or desirable that the provisions of [section 11P](#DLM50718) of 
 
 #### 11H Further general provisions relating to food standards
 
-(1) Any food standard may apply generally or in relation to any one or more of the following:
+(1) Any food standard may apply generally or in relation to any 1 or more of the following:
 
 - (a) any specified food, person, activity, or matter:
 - (b) any specified class or classes of food, person, activity, or matter:
 - (c) the same class of food, person, activity, or matter in different circumstances.
 
-(2) Without limiting the generality of subsection (1)(b) of this section, a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
+(2) Without limiting the generality of subsection (1)(b), a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
 
 (3) No food standard shall be invalid because it—
 
 - (a) confers any discretion upon, or allows any matter to be determined or approved by, the Minister or any other person; or
 - (b) allows the Minister, the Director-General, or any other person to impose requirements as to the performance of any activities.
 
-(4) Subject to [section 11G(3)](#DLM50198) of this Act, the commencement of any food standard may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+(4) Subject to [section 11G(3)](#DLM50198), the commencement of any food standard may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
 
 1994 No 104 [s 451(1), (3), (4)](../1994/104-maritime-transport-act-1994.md#DLM338870)
 
@@ -2084,13 +2118,13 @@ Notwithstanding anything in [section 28](https://github.com/joshmcarthur/nz-legi
 
 #### 11K Proof of food standards
 
-(1) Without affecting any other method of proof, the production in any proceedings of a copy of any food standard purporting to have been issued by the Minister shall, in the absence of evidence to the contrary, be sufficient evidence that it has been issued under the authority of [section 11C](#DLM50188) of this Act, on the date shown on it as the date of issue.
+(1) Without affecting any other method of proof, the production in any proceedings of a copy of any food standard purporting to have been issued by the Minister shall, in the absence of evidence to the contrary, be sufficient evidence that it has been issued under the authority of [section 11C](#DLM50188), on the date shown on it as the date of issue.
 
-(2) Without affecting any other method of proof, the production in any proceedings of a copy of an emergency food standard purporting to have been issued by the Director-General shall, in the absence of evidence to the contrary, be sufficient evidence that it has been issued under the authority of [section 11M](#DLM50711) of this Act, on the date shown on it as the date of issue.
+(2) Without affecting any other method of proof, the production in any proceedings of a copy of an emergency food standard purporting to have been issued by the Director-General shall, in the absence of evidence to the contrary, be sufficient evidence that it has been issued under the authority of [section 11M](#DLM50711), on the date shown on it as the date of issue.
 
 (3) In any proceedings, and without affecting any other method of proof,—
 
-- (a) any material incorporated in a food standard by reference under [section 11F(1)](#DLM50195) of this Act may be proved by the production of a copy of that material certified to be correct by the Director-General; and
+- (a) any material incorporated in a food standard by reference under [section 11F(1)](#DLM50195) may be proved by the production of a copy of that material certified to be correct by the Director-General; and
 - (b) judicial notice shall be taken of the signature of the Director-General.
 
 1992 No 122 [s 42](../1992/122-electricity-act-1992.md#DLM282800)
@@ -2107,9 +2141,9 @@ Notwithstanding anything in [section 28](https://github.com/joshmcarthur/nz-legi
 
 (1) The Minister may at any time amend or revoke any food standard.
 
-(2) Subject to subsection (3) of this section, the provisions of [sections 11E to 11K](#DLM50192) of this Act shall apply in respect of any amendment or revocation of any food standard.
+(2) Subject to subsection (3), the provisions of [sections 11E to 11K](#DLM50192) shall apply in respect of any amendment or revocation of any food standard.
 
-(3) Nothing in [section 11E(2)](#DLM50192) of this Act applies in respect of any amendment to any food standard to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
+(3) Nothing in [section 11E(2)](#DLM50192) applies in respect of any amendment to any food standard to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
 
 <details><summary>Amendment history</summary>
 
@@ -2129,7 +2163,7 @@ Notwithstanding anything in [section 28](https://github.com/joshmcarthur/nz-legi
 
 #### 11M Emergency food standards
 
-(1) The Director-General may from time to time exercise the powers conferred on the Minister by [section 11C](#DLM50188) or [section 11L](#DLM50708) of this Act to issue food standards or amend food standards, or both, if the Director-General considers that—
+(1) The Director-General may from time to time exercise the powers conferred on the Minister by [section 11C](#DLM50188) or [section 11L](#DLM50708) to issue food standards or amend food standards, or both, if the Director-General considers that—
 
 - (a) the issue or amendment of a food standard is necessary to alleviate or minimise any risk of the death of, or serious harm to, any person; and
 - (b) it is not practicable in the circumstances of the particular case for the Minister to issue or amend a food standard to effectively alleviate or minimise that risk.
@@ -2140,19 +2174,19 @@ Notwithstanding anything in [section 28](https://github.com/joshmcarthur/nz-legi
 - (b) be signed by the Director-General; and
 - (c) show the date on which it is issued.
 
-(3) Notwithstanding anything in [section 11E](#DLM50192) or [section 11G](#DLM50198) of this Act,—
+(3) Notwithstanding anything in [section 11E](#DLM50192) or [section 11G](#DLM50198),—
 
-- (a) before issuing any emergency food standard under this section, the Director-General shall consult with such persons, representative groups within the food industry or elsewhere, Government departments, Crown entities, and local authorities as the Director-General in each case considers appropriate, but no other consultation shall be required with respect to the issuing of an emergency food standard:
-- (b) subject to paragraph (a) of this subsection, it shall not be necessary for the Director-General to give notice to any person of the Director-General's intention to issue any emergency food standard:
+- (a) before issuing any emergency food standard under this section, the Director-General shall consult with such persons, representative groups within the food industry or elsewhere, government departments, Crown entities, and local authorities as the Director-General in each case considers appropriate, but no other consultation shall be required with respect to the issuing of an emergency food standard:
+- (b) subject to paragraph (a), it shall not be necessary for the Director-General to give notice to any person of the Director-General's intention to issue any emergency food standard:
 - (c) every emergency food standard shall be notified in the *Gazette*:
-- (d) subject to paragraph (e) of this subsection, an emergency food standard shall come into force immediately upon its being notified in the *Gazette*:
+- (d) subject to paragraph (e), an emergency food standard shall come into force immediately upon its being notified in the *Gazette*:
 - (e) the Director-General may give notice of an emergency food standard to such person or persons as he or she considers appropriate or necessary in the circumstances, and in any such case—
   - (i) service of such notification may be effected by facsimile transmission, telephone, or in such other manner as the Director-General considers appropriate or necessary in the circumstances; and
   - (ii) the emergency food standard shall come into force immediately upon service of such notification on the person or persons, but only in respect of that person or those persons:
 - (f) unless sooner revoked, every emergency food standard shall be in force for such period (not exceeding 6 months) as is specified for that purpose in the standard:
 - (g) so far as any emergency food standard is inconsistent with or repugnant to any other food standard, the emergency food standard shall prevail.
 
-(4) Except as provided by subsection (3) of this section, all the provisions of this Act shall apply, with all necessary modifications, in relation to the issuing of emergency food standards under this section, and with respect to emergency food standards so issued, as they apply in relation to food standards that are not emergency food standards.
+(4) Except as provided by subsection (3), all the provisions of this Act shall apply, with all necessary modifications, in relation to the issuing of emergency food standards under this section, and with respect to emergency food standards so issued, as they apply in relation to food standards that are not emergency food standards.
 
 (5) The Minister may revoke any emergency food standard, and the revocation shall be notified as if it were an emergency food standard.
 
@@ -2166,7 +2200,7 @@ Notwithstanding anything in [section 28](https://github.com/joshmcarthur/nz-legi
 
 #### 11N Director-General not to delegate power to issue emergency food standards
 
-(1) Notwithstanding anything in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director-General shall not delegate to any other person the power conferred on the Director-General by [section 11M](#DLM50711) of this Act.
+(1) Notwithstanding anything in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director-General shall not delegate to any other person the power conferred on the Director-General by [section 11M](#DLM50711).
 
 (2) Nothing in this section limits [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
@@ -2227,10 +2261,10 @@ will comply in all respects with—
 - (d) all relevant provisions of any regulations made pursuant to this Act; and
 - (e) all applicable food standards.
 
-(3) Without limiting subsections (1) and (2) of this section, where,—
+(3) Without limiting subsections (1) and (2), where,—
 
 - (a) in order to satisfy the requirements of either of those subsections, a person would normally be required to satisfy an officer with respect to compliance with the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md); and
-- (b) by virtue of an exemption granted to that person under [Part 1A](#DLM49922) of this Act, that person is exempt from compliance with those regulations,—
+- (b) by virtue of an exemption granted to that person under [Part 1A](#DLM49922), that person is exempt from compliance with those regulations,—
 
 that person shall, in addition to satisfying that officer with respect to the other requirements of that subsection, also satisfy that officer, by the production of such evidence as the officer may reasonably require, that the person will comply in all respects with all relevant conditions of that exemption.
 
@@ -2245,16 +2279,16 @@ that person shall, in addition to satisfying that officer with respect to the ot
 
 #### 11Q Offences and penalties
 
-(1) Every individual who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) of this Act commits an offence and is liable,—
+(1) Every individual who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(2) Every body corporate who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) of this Act commits an offence and is liable,—
+(2) Every body corporate who contravenes any of the provisions of [section 11O](#DLM50716) or [section 11P](#DLM50718) commits an offence and is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $1,000, for every day or part of a day during which the offence continues.
@@ -2277,15 +2311,15 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
 #### 11R Definitions
 
-In this section and [sections 11S to 11ZE](#DLM50737) of this Act, unless the context otherwise requires,—
+In this section and [sections 11S to 11ZE](#DLM50737), unless the context otherwise requires,—
 
-**alternative food standards** means food standards that are identified, pursuant to [section 11T](#DLM50739) of this Act, as food standards compliance with which is an alternative to compliance with one or more specified provisions of the Food Regulations 1984
+**alternative food standards** means food standards that are identified, pursuant to [section 11T](#DLM50739), as food standards compliance with which is an alternative to compliance with 1 or more specified provisions of the Food Regulations 1984
 
-**election** means an election made pursuant to [section 11U](#DLM50741) of this Act; and **to elect** has a corresponding meaning
+**election** means an election made pursuant to [section 11U](#DLM50741); and **to elect** has a corresponding meaning
 
-**mandatory food standard** means a food standard in respect of which a declaration under [section 11Z](#DLM50751) of this Act is for the time being in force
+**mandatory food standard** means a food standard in respect of which a declaration under [section 11Z](#DLM50751) is for the time being in force
 
-**superseded food regulation** means a provision of the Food Regulations 1984 in respect of which food standards are identified, pursuant to [section 11T](#DLM50739) of this Act, as alternative food standards
+**superseded food regulation** means a provision of the Food Regulations 1984 in respect of which food standards are identified, pursuant to [section 11T](#DLM50739), as alternative food standards
 
 **transition period** means the period beginning with the commencement of this section and ending with the close of such date as is specified for the purpose by the Governor-General by Order in Council.
 
@@ -2299,11 +2333,11 @@ In this section and [sections 11S to 11ZE](#DLM50737) of this Act, unless the co
 
 #### 11S Application of food standards and food regulations during transition period
 
-Except as provided in [section 11W](#DLM50745) or [section 11Y](#DLM50749) or [section 11ZA](#DLM50753) of this Act, during the transition period,—
+Except as provided in [section 11W](#DLM50745) or [section 11Y](#DLM50749) or [section 11ZA](#DLM50753), during the transition period,—
 
 - (a) no food standard shall apply in respect of any person or any food, and—
   - (i) no person shall be liable to be prosecuted for, or convicted of, any offence relating to any food standard; and
-  - (ii) no power or duty conferred or imposed by any of [sections 12](#DLM50764), [13](#DLM50768), [14](#DLM50772), [15A](#DLM50779), [17](#DLM50783), or [20](#DLM50791) of this Act in relation to the enforcement of, or any breach or alleged breach of, any food standard shall be exercised or performed in respect of any person or any food; and
+  - (ii) no power or duty conferred or imposed by any of [sections 12](#DLM50764), [13](#DLM50768), [14](#DLM50772), [15A](#DLM50779), [17](#DLM50783), or [20](#DLM50791) in relation to the enforcement of, or any breach or alleged breach of, any food standard shall be exercised or performed in respect of any person or any food; and
 - (b) every provision of the Food Regulations 1984 shall apply in the normal way as if there were no food standards in force under this Act.
 
 <details><summary>Amendment history</summary>
@@ -2319,9 +2353,9 @@ Except as provided in [section 11W](#DLM50745) or [section 11Y](#DLM50749) or [s
 (1) Where—
 
 - (a) any food standards are issued under this Act; and
-- (b) it is intended that compliance with those food standards, during the transition period, is to be an alternative to compliance with one or more particular provisions of the Food Regulations 1984,—
+- (b) it is intended that compliance with those food standards, during the transition period, is to be an alternative to compliance with 1 or more particular provisions of the Food Regulations 1984,—
 
-those food standards shall contain a provision (in this section referred to as a declaring provision) stating that compliance with those food standards is to be an alternative to compliance with such provisions of the Food Regulations 1984 as are specified in the declaring provision.
+those food standards shall contain a provision (in this section referred to as a **declaring provision**) stating that compliance with those food standards is to be an alternative to compliance with such provisions of the Food Regulations 1984 as are specified in the declaring provision.
 
 (2) It shall not be necessary, for the purposes of this section, for a declaring provision to identify, in respect of each and every provision of any food standards, which provision of the Food Regulations 1984 is a superseded food regulation, as long as the declaring provision contains sufficient detail to enable a reasonable person to ascertain which provisions of the Food Regulations 1984 need not be complied with if those food standards are complied with.
 
@@ -2347,7 +2381,7 @@ those food standards shall contain a provision (in this section referred to as a
 
 (3) Any person who wishes to make an election shall record an entry in a register kept by that person for the purpose.
 
-(4) Every such entry made pursuant to subsection (3) of this section—
+(4) Every such entry made pursuant to subsection (3)—
 
 - (a) shall be in the prescribed form (if any); and
 - (b) shall specify the following particulars:
@@ -2366,7 +2400,7 @@ those food standards shall contain a provision (in this section referred to as a
 
 (1) Any person who makes an election may at any time revoke that election by recording an entry to that effect in the register in which the election is recorded.
 
-(2) Every such entry made pursuant to subsection (1) of this section—
+(2) Every such entry made pursuant to subsection (1)—
 
 - (a) shall be in the prescribed form (if any); and
 - (b) shall specify the following particulars:
@@ -2383,7 +2417,7 @@ those food standards shall contain a provision (in this section referred to as a
 
 #### 11W Application of alternative food standards adopted during transition period
 
-(1) Notwithstanding [section 11S](#DLM50737) of this Act, where a person elects that alternative food standards are to apply, during the transition period, in respect of a particular food dealt with by that person, then, while that election has effect,—
+(1) Notwithstanding [section 11S](#DLM50737), where a person elects that alternative food standards are to apply, during the transition period, in respect of a particular food dealt with by that person, then, while that election has effect,—
 
 - (a) those food standards shall apply, in accordance with the terms of the election, in respect of—
   - (i) any dealings by that person with food in respect of which that election applies; and
@@ -2391,7 +2425,7 @@ those food standards shall contain a provision (in this section referred to as a
 - (b) no provision of the Food Regulations 1984 that, in relation to those alternative food standards, is a superseded food regulation shall apply in respect of that person's dealings with such food or in respect of any such food dealt with by that person; and
 - (c) this Act shall apply accordingly.
 
-(2) Nothing in subsection (1) of this section limits or affects the liability of that person for any offence committed before that election takes effect.
+(2) Nothing in subsection (1) limits or affects the liability of that person for any offence committed before that election takes effect.
 
 <details><summary>Amendment history</summary>
 
@@ -2403,7 +2437,7 @@ those food standards shall contain a provision (in this section referred to as a
 
 #### 11X Effect of adoption of alternative food standards on persons subsequently selling food
 
-The fact that, by virtue of an election made by any person, any food standards apply, in accordance with [section 11W](#DLM50745) of this Act, during the transition period, in respect of any food dealt with by that person does not require any other person (in this subsection referred to as the seller) who sells that food to comply with those food standards, if—
+The fact that, by virtue of an election made by any person, any food standards apply, in accordance with [section 11W](#DLM50745), during the transition period, in respect of any food dealt with by that person does not require any other person (in this subsection referred to as the **seller**) who sells that food to comply with those food standards, if—
 
 - (a) the first-mentioned person disposed of that food in a package; and
 - (b) the seller obtained that food (whether from the first-mentioned person or from any other person) in that same package; and
@@ -2422,7 +2456,7 @@ The fact that, by virtue of an election made by any person, any food standards a
 
 Where—
 
-- (a) any person deals with any food in any manner (other than in the manner permitted by [section 11X](#DLM50747) of this Act); and
+- (a) any person deals with any food in any manner (other than in the manner permitted by [section 11X](#DLM50747)); and
 - (b) that person can lawfully deal with that food under this Act in that manner only by complying with the provisions of alternative food standards (whether or not that person must also comply with any provision of the Food Regulations 1984 or any mandatory food standards),—
 
 then that person shall not deal with that food in that manner unless that person has elected that those alternative food standards are to apply in respect of that food.
@@ -2439,7 +2473,7 @@ then that person shall not deal with that food in that manner unless that person
 
 (1) The Minister may from time to time during the transition period, by notice published in the *Gazette*, declare, in respect of any food standards specified in the notice, that compliance with those food standards, during the transition period, is mandatory.
 
-(2) A provision contained in any food standards and declaring that compliance with one or more provisions of those food standards, during the transition period, is mandatory, shall be deemed to be a declaration made under subsection (1) of this section.
+(2) A provision contained in any food standards and declaring that compliance with 1 or more provisions of those food standards, during the transition period, is mandatory, shall be deemed to be a declaration made under subsection (1).
 
 (3) The Minister may at any time, in like manner, amend or revoke any declaration made under this section.
 
@@ -2453,7 +2487,7 @@ then that person shall not deal with that food in that manner unless that person
 
 #### 11ZA Application of mandatory food standard during transition period
 
-Notwithstanding [section 11S](#DLM50737) of this Act, where a mandatory food standard applies in respect of any food, then, during the transition period,—
+Notwithstanding [section 11S](#DLM50737), where a mandatory food standard applies in respect of any food, then, during the transition period,—
 
 - (a) that food standard shall apply, in accordance with the terms of that food standard, in respect of—
   - (i) that food; and
@@ -2515,9 +2549,9 @@ that person shall, on request by any other person, promptly tell the other perso
 
 - (a) provide the officer with access to the register so kept by that person; and
 - (b) permit the officer to examine the register; and
-- (c) permit the officer to produce or make a print-out or copy of the register or any part of the register.
+- (c) permit the officer to produce or make a printout or copy of the register or any part of the register.
 
-(4) [Section 12(3)](#DLM50764) of this Act applies, with all necessary modifications, in respect of the exercise by an officer of any powers under subsection (3) of this section.
+(4) [Section 12(3)](#DLM50764) applies, with all necessary modifications, in respect of the exercise by an officer of any powers under subsection (3).
 
 <details><summary>Amendment history</summary>
 
@@ -2529,18 +2563,18 @@ that person shall, on request by any other person, promptly tell the other perso
 
 #### 11ZE Offences
 
-(1) Every person commits an offence against this Act who fails to comply with the requirements of [section 11ZC](#DLM50757) or [section 11ZD](#DLM50759) of this Act.
+(1) Every person commits an offence against this Act who fails to comply with the requirements of [section 11ZC](#DLM50757) or [section 11ZD](#DLM50759).
 
-(2) Every individual who commits an offence against subsection (1) of this section is liable,—
+(2) Every individual who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+- (a) in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 - (b) in any other case, to a fine not exceeding $3,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $500 for every day or part of a day during which the offence continues.
 
-(3) Every body corporate who commits an offence against subsection (1) of this section is liable,—
+(3) Every body corporate who commits an offence against subsection (1) is liable,—
 
-- (a) in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+- (a) in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 - (b) in any other case, to a fine not exceeding $5,000,—
 
 and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
@@ -2574,7 +2608,7 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
   - (ii) the purchase or receipt of any food or appliance for such preparation, processing, manufacture, packing, storage, carriage, delivery, or sale:
 - (c) open and examine any appliance, receptacle, or package that the officer reasonably believes contains any article to which this section applies:
 - (d) examine any article to which this section applies:
-- (e) subject to [sections 20](#DLM50791) and [21](#DLM50792) of this Act, purchase or take samples of—
+- (e) subject to [sections 20](#DLM50791) and [21](#DLM50792), purchase or take samples of—
   - (i) any food that the officer reasonably believes to be intended for sale or to have been sold; or
   - (ii) any appliance that the officer reasonably believes to be intended for sale or to have been sold for use in the preparation, processing, manufacture, packing, storage, carriage, delivery, or sale of food:
 - (f) purchase or take—
@@ -2587,7 +2621,7 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
   and direct the owner of the plant, machinery, equipment, or other article to refrain from using it and to detain it for such time as may be necessary to obtain results of analysis or (where analysis is not appropriate) to take any necessary remedial action, but in no case longer than 14 days:
 
-- (i) seize and detain any article to which this section applies, not being an article of a kind referred to in paragraph (h)(i) of this subsection, by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed:
+- (i) seize and detain any article to which this section applies, not being an article of a kind referred to in paragraph (h)(i), by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed:
 - (j) seize and detain any advertising material or labelling material that contravenes or does not comply with the requirements of this Act or any regulations or food standards made under this Act relating to advertisements or labels:
 - (k) take photographs of any premises or vehicle, or any article to which this section applies, or any other thing, where or by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed.
 
@@ -2595,7 +2629,7 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
 (4) *\[Repealed\]*
 
-1969 No 7 s 21(1), (2), (4); 1979 No 27 s 47(1)-(6)
+1969 No 7 s 21(1), (2), (4); 1979 No 27 s 47(1)–(6)
 
 <details><summary>Amendment history</summary>
 
@@ -2611,13 +2645,13 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
 (1) A local authority inspector, and any other person assisting him and acting under his direct supervision, may at any reasonable time, within any district in which the inspector is employed,—
 
-- (a) enter and inspect any premises (not being a dwellinghouse) or vehicle (including any fixtures, fittings, or appliances in the premises or vehicle) where the inspector reasonably believes that any article to which [section 12](#DLM50764) of this Act applies is, for the purposes of sale, prepared, processed, manufactured, packed, stored, carried, or delivered, or is sold:
+- (a) enter and inspect any premises (not being a dwellinghouse) or vehicle (including any fixtures, fittings, or appliances in the premises or vehicle) where the inspector reasonably believes that any article to which [section 12](#DLM50764) applies is, for the purposes of sale, prepared, processed, manufactured, packed, stored, carried, or delivered, or is sold:
 - (b) open and examine any receptacle or package that the inspector reasonably believes contains any food or appliance:
-- (c) examine any article to which [section 12](#DLM50764) of this Act applies:
-- (d) seize and detain any food or appliance by means of or in relation to which the inspector reasonably believes an offence against any of paragraphs (a) to (d) of [section 9(4)](#DLM50168) of this Act or against [section 11Q](#DLM50721) of this Act or against any regulations made under this Act has been committed:
-- (e) take photographs of any premises or vehicle, or any article to which [section 12](#DLM50764) of this Act applies, or any other thing, where or by means of or in relation to which the inspector reasonably believes any such offence has been committed.
+- (c) examine any article to which [section 12](#DLM50764) applies:
+- (d) seize and detain any food or appliance by means of or in relation to which the inspector reasonably believes an offence against any of paragraphs (a) to (d) of [section 9(4)](#DLM50168) or against [section 11Q](#DLM50721) or against any regulations made under this Act has been committed:
+- (e) take photographs of any premises or vehicle, or any article to which [section 12](#DLM50764) applies, or any other thing, where or by means of or in relation to which the inspector reasonably believes any such offence has been committed.
 
-(2) [Section 12(3)](#DLM50764) of this Act, with all necessary modifications, shall apply in respect of the exercise by a local authority inspector of any powers under this section.
+(2) [Section 12(3)](#DLM50764), with all necessary modifications, shall apply in respect of the exercise by a local authority inspector of any powers under this section.
 
 (3) Every local authority—
 
@@ -2638,22 +2672,22 @@ and, where the offence is a continuing one, to a further fine not exceeding $1,0
 
 #### 14 Further provisions relating to seizure and detention of articles
 
-(1) If any officer or local authority inspector seizes any article under [section 12](#DLM50764) or [section 13](#DLM50768) of this Act in any premises or vehicle that is not in the occupation or use of the owner of the article, he shall forthwith give notice in writing of the seizure to the owner, or to the consignor or consignee, or to the agent of the owner, of the article, if his name and address are on or attached to the article or are otherwise known to the officer or inspector, and the address is that of a place in New Zealand.
+(1) If any officer or local authority inspector seizes any article under [section 12](#DLM50764) or [section 13](#DLM50768) in any premises or vehicle that is not in the occupation or use of the owner of the article, he shall forthwith give notice in writing of the seizure to the owner, or to the consignor or consignee, or to the agent of the owner, of the article, if his name and address are on or attached to the article or are otherwise known to the officer or inspector, and the address is that of a place in New Zealand.
 
-(2) Subject to subsection (3) of this section, where any article is—
+(2) Subject to subsection (3), where any article is—
 
-- (a) ordered to be detained under paragraph (h) of subsection (2) of [section 12](#DLM50764) of this Act; or
+- (a) ordered to be detained under paragraph (h) of subsection (2) of [section 12](#DLM50764); or
 - (b) seized under paragraph (i) or paragraph (j) of that subsection; or
-- (c) seized under [section 13(1)(d)](#DLM50768) of this Act,—
+- (c) seized under [section 13(1)(d)](#DLM50768),—
 
 it may, at the option of the officer or local authority inspector concerned, be detained in the premises or vehicle where it was ordered to be detained or seized, or removed to another place and detained there, at the expense of the owner at the time of the order or seizure.
 
-(3) An officer or local authority inspector shall release any article seized or ordered by him to be detained under [section 12](#DLM50764) or [section 13](#DLM50768) of this Act when he is satisfied—
+(3) An officer or local authority inspector shall release any article seized or ordered by him to be detained under [section 12](#DLM50764) or [section 13](#DLM50768) when he is satisfied—
 
 - (a) that all the provisions of this Act and of any regulations and food standards made under this Act, to the extent that they are material, have been complied with in respect of the article; and
 - (b) that the article is fit for the purpose for which it is intended to be sold or used.
 
-(4) If, within the time limited by [section 16(1)](#DLM50781) of this Act, the seized article has not been released and no application for disallowance of that seizure has been made under that section or any such application has been dismissed, the article shall,—
+(4) If, within the time limited by [section 16(1)](#DLM50781), the seized article has not been released and no application for disallowance of that seizure has been made under that section or any such application has been dismissed, the article shall,—
 
 - (a) in the case of a seizure by an officer employed by the Ministry, become the property of the Crown; or
 - (aa) *\[Repealed\]*
@@ -2661,16 +2695,16 @@ it may, at the option of the officer or local authority inspector concerned, be 
 
 and, in either case, the owner of the article at the time of the seizure shall be liable for any costs or expenses incurred in the disposition of that article.
 
-(5) Without prejudice to the owner's liability under subsections (2) and (4) of this section, where the article was, at the time of the seizure, in the possession of a person who was not the owner and the identity of the owner is not known to the officer or local authority inspector, the person in whose possession the article was at that time shall be liable for any costs and expenses incurred in the detention, removal, or disposition of that article.
+(5) Without prejudice to the owner's liability under subsections (2) and (4), where the article was, at the time of the seizure, in the possession of a person who was not the owner and the identity of the owner is not known to the officer or local authority inspector, the person in whose possession the article was at that time shall be liable for any costs and expenses incurred in the detention, removal, or disposition of that article.
 
-(6) If any article seized under [section 12](#DLM50764) or [section 13](#DLM50768) of this Act is not destroyed or otherwise disposed of under this section, it shall be returned to the person from whom it was seized when the officer or local authority inspector concerned is satisfied of the matters referred to in subsection (3) of this section.
+(6) If any article seized under [section 12](#DLM50764) or [section 13](#DLM50768) is not destroyed or otherwise disposed of under this section, it shall be returned to the person from whom it was seized when the officer or local authority inspector concerned is satisfied of the matters referred to in subsection (3).
 
-1969 No 7 s 21(5)-(8)
+1969 No 7 s 21(5)–(8)
 
 <details><summary>Amendment history</summary>
 
 - Section 14(3)(a): amended, on 1 July 1996, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 14(4)(a): amended, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26),
+- Section 14(4)(a): amended, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 14(4)(a): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Section 14(4)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
@@ -2680,7 +2714,7 @@ and, in either case, the owner of the article at the time of the seizure shall b
 
 #### 15 Seizure and destruction of decayed or putrified food
 
-Notwithstanding [sections 12 to 14](#DLM50764) of this Act, an officer or a local authority inspector may at any time seize and destroy any food that is decayed or putrified.
+Notwithstanding [sections 12 to 14](#DLM50764), an officer or a local authority inspector may at any time seize and destroy any food that is decayed or putrified.
 
 1969 No 7 s 21(9)
 
@@ -2688,7 +2722,7 @@ Notwithstanding [sections 12 to 14](#DLM50764) of this Act, an officer or a loca
 
 #### 15A Power to issue search warrant even though offence not imprisonable
 
-A search warrant may be issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in respect of an offence which has been or is suspected to have been committed against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11](#DLM50172) or [section 11Q](#DLM50721) or [section 11ZE](#DLM50761) of this Act or which is believed to be intended to be so committed, even though the offence is not punishable by imprisonment.
+A search warrant may be issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in respect of an offence which has been or is suspected to have been committed against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11](#DLM50172) or [section 11Q](#DLM50721) or [section 11ZE](#DLM50761) or which is believed to be intended to be so committed, even though the offence is not punishable by imprisonment.
 
 <details><summary>Amendment history</summary>
 
@@ -2700,32 +2734,32 @@ A search warrant may be issued under [section 198](../1957/87-summary-proceeding
 
 #### 16 District Court may order return of property or compensation
 
-(1) Any person claiming any interest in any article seized or ordered to be detained under [section 12](#DLM50764) or [section 13](#DLM50768) of this Act, may, within 3 days thereafter, apply to a District Court for an order—
+(1) Any person claiming any interest in any article seized or ordered to be detained under [section 12](#DLM50764) or [section 13](#DLM50768), may, within 3 days thereafter, apply to a District Court for an order—
 
 - (a) that the seizure or the order for detention be disallowed and that the article be returned or otherwise made available to him:
-- (b) that the Crown or the local authority, as the case may be, shall pay to him such sum by way of compensation for any depreciation in the value of the article resulting from its seizure, detention, or removal, and any transport and storage costs, as the Court thinks fit.
+- (b) that the Crown or the local authority, as the case may be, shall pay to him such sum by way of compensation for any depreciation in the value of the article resulting from its seizure, detention, or removal, and any transport and storage costs, as the court thinks fit.
 
-(2) On any such application, the Court may dismiss it, or, subject to subsections (3) and (4) of this section, order—
+(2) On any such application, the court may dismiss it, or, subject to subsections (3) and (4), order—
 
 - (a) that the seizure be disallowed in whole or in part; or
 - (b) that the detention of the article be terminated in whole or in part; or
 - (c) that compensation be paid by the Crown or the local authority for any depreciation in the value of the article resulting from its seizure, detention, or removal, and any transport and storage costs;—
 
-and any such order may be made upon and subject to such terms and conditions as the Court thinks fit.
+and any such order may be made upon and subject to such terms and conditions as the court thinks fit.
 
-(3) No order that the seizure of the article be disallowed or that the detention of the article be terminated in whole or in part shall be made if the Court is of the opinion that the purpose to which that article or that part is intended to be put will probably involve the commission of an offence against this Act, or any regulations made under this Act, or that the continued detention of that article or that part is expedient for the purposes of its production in any pending proceedings under this Act.
+(3) No order that the seizure of the article be disallowed or that the detention of the article be terminated in whole or in part shall be made if the court is of the opinion that the purpose to which that article or that part is intended to be put will probably involve the commission of an offence against this Act, or any regulations made under this Act, or that the continued detention of that article or that part is expedient for the purposes of its production in any pending proceedings under this Act.
 
-(4) No order for the payment of compensation shall be made except in respect of an article or part that, in the opinion of the Court, ought not to have been seized or continued to be detained, as the case may be, and except to the extent that the Court disallows the seizure or terminates the detention.
+(4) No order for the payment of compensation shall be made except in respect of an article or part that, in the opinion of the court, ought not to have been seized or continued to be detained, as the case may be, and except to the extent that the court disallows the seizure or terminates the detention.
 
-(5) Where the Court makes an order for the payment of any sum by way of compensation to any person under this section, the sum so awarded shall be recoverable by that person as a debt due from the Crown or the local authority, as the case may be.
+(5) Where the court makes an order for the payment of any sum by way of compensation to any person under this section, the sum so awarded shall be recoverable by that person as a debt due from the Crown or the local authority, as the case may be.
 
-(6) Every application to the Court under this section shall be made and dealt with by way of originating application filed in the office of the Court nearest to the place where the article in dispute was seized or ordered to be detained.
+(6) Every application to the court under this section shall be made and dealt with by way of originating application filed in the office of the court nearest to the place where the article in dispute was seized or ordered to be detained.
 
-(7) The applicant shall serve notice of his application on the respondent on or before the date on which he files it in the Court.
+(7) The applicant shall serve notice of his application on the respondent on or before the date on which he files it in the court.
 
-(8) Except as modified by subsections (6) and (7) of this section, the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) shall apply with respect to every application to the Court under this section.
+(8) Except as modified by subsections (6) and (7), the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) shall apply with respect to every application to the court under this section.
 
-(9) Every order made by the Court under this section shall be final and binding on all parties.
+(9) Every order made by the court under this section shall be final and binding on all parties.
 
 (10) Nothing in this section shall limit or affect the Customs Act 1966 or any other enactment.
 
@@ -2741,9 +2775,9 @@ and any such order may be made upon and subject to such terms and conditions as 
 
 <a id="DLM50783"></a>
 
-#### 17 Power of Medical Officer of Health or the Director to require information
+#### 17 Power of Medical Officer of Health to require information
 
-(1) Without limiting [section 12](#DLM50764) of this Act, where the Medical Officer of Health or the Director reasonably suspects that any person is in possession—
+(1) Without limiting [section 12](#DLM50764), where the Medical Officer of Health or the Director reasonably suspects that any person is in possession—
 
 - (a) of any food for the purpose of sale; or
 - (b) of any substance, appliance, or article for the purpose of the manufacture, preparation, or sale of any food; or
@@ -2763,10 +2797,10 @@ in breach of this Act or of any regulations or food standards made under this Ac
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended, on 1 July 1996, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 17(1): amended, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
+- Section 17(1): amended, on 1 July 1996, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 17(2): amended, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Section 17(4): repealed, on 1 April 1987, by [section 6](../1987/8-official-information-amendment-act-1987.md#DLM101330) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 17(4): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -2776,7 +2810,7 @@ in breach of this Act or of any regulations or food standards made under this Ac
 
 (1) Any officer acting in the exercise of any of his powers under this Act may require any person who is in possession of any food for sale, or for delivery upon sale, to state correctly his name and address and, so far as he is aware of them, the name and address of the person from whom he obtained the food.
 
-(2) Every person commits an offence against this Act who fails, without reasonable excuse, to comply with any requirement of an officer under subsection (1) of this section.
+(2) Every person commits an offence against this Act who fails, without reasonable excuse, to comply with any requirement of an officer under subsection (1).
 
 (3) In this section the term **officer** includes a local authority inspector.
 
@@ -2802,18 +2836,18 @@ in breach of this Act or of any regulations or food standards made under this Ac
 
 - (a) pay or tender the current market value of the sample or appliance to the owner or the person from whom it is obtained:
 - (b) before or forthwith after obtaining the sample or appliance, inform the owner or the person from whom it is obtained of his intention to submit it to an analyst:
-- (c) thereafter, in the case of a sample, deal with the sample in the manner set out in [section 21](#DLM50792) of this Act.
+- (c) thereafter, in the case of a sample, deal with the sample in the manner set out in [section 21](#DLM50792).
 
-(3) For the purposes of subsection (2) of this section, an officer may require the person in possession of a food, or his employee or agent, to show and permit the inspection of any package containing the food and to take therefrom the sample demanded.
+(3) For the purposes of subsection (2), an officer may require the person in possession of a food, or his employee or agent, to show and permit the inspection of any package containing the food and to take therefrom the sample demanded.
 
 (4) Where any food is kept for retail sale in an unopened package, no person shall be required by any officer to sell less than the whole of the contents of the package.
 
-(5) Nothing in this section or in [section 21](#DLM50792) of this Act shall apply to the procuring of a sample of a food from a vending machine if the officer obtains the sample by properly making payment for it and no person present admits to being in charge of the machine.
+(5) Nothing in this section or in [section 21](#DLM50792) shall apply to the procuring of a sample of a food from a vending machine if the officer obtains the sample by properly making payment for it and no person present admits to being in charge of the machine.
 
-(6) Notwithstanding anything in this section or in [section 21](#DLM50792) of this Act,—
+(6) Notwithstanding anything in this section or in [section 21](#DLM50792),—
 
 - (a) an officer shall not be obliged to submit to an analyst any sample or appliance that he has obtained:
-- (b) an officer may inspect, select, and take or purchase any sample, or appliance, for the purposes of analysis without complying with those sections, but in that event no regard shall be had to the results of any such analysis in any proceedings before any Court in respect of an offence against this Act or against any regulations made under this Act.
+- (b) an officer may inspect, select, and take or purchase any sample, or appliance, for the purposes of analysis without complying with those sections, but in that event no regard shall be had to the results of any such analysis in any proceedings before any court in respect of an offence against this Act or against any regulations made under this Act.
 
 (7) Every person commits an offence against this Act who refuses or fails to comply with any demand or requirement made by an officer under this section.
 
@@ -2825,7 +2859,7 @@ in breach of this Act or of any regulations or food standards made under this Ac
 
 #### 21 How samples to be dealt with
 
-(1) Subject to the succeeding provisions of this section, where an officer has procured a sample of a food under [section 20](#DLM50791) (except subsection (8)) of this Act, he shall—
+(1) Subject to the succeeding provisions of this section, where an officer has procured a sample of a food under [section 20](#DLM50791) (except subsection (8)), he shall—
 
 - (a) divide the sample into 3 parts; and
 - (b) mark and seal or fasten up each part in such manner as its nature will permit; and
@@ -2843,9 +2877,9 @@ in breach of this Act or of any regulations or food standards made under this Ac
 
 the officer may submit the whole sample to the analyst instead of dividing it into parts, unless the owner of the food from which the sample was taken or the person from whom the sample was procured requires him to leave a part with such owner or person, in which case it shall be sufficient compliance with that requirement if the officer selects, marks, and seals 2 packages that purport to contain similar food under the same brand or label, as the case may require, and leaves 1 of them.
 
-(5) Subject to subsection (6) of this section, if the officer reasonably believes that the food of which he seeks to procure a sample is of such a nature or so packed that there is a risk of its quality being affected in the course and by reason of the procedure prescribed in subsection (1) of this section, or there is a danger of the portions not being representative of the bulk of the sample, the officer may submit the whole sample to the analyst instead of dividing it into 3 parts.
+(5) Subject to subsection (6), if the officer reasonably believes that the food of which he seeks to procure a sample is of such a nature or so packed that there is a risk of its quality being affected in the course and by reason of the procedure prescribed in subsection (1), or there is a danger of the portions not being representative of the bulk of the sample, the officer may submit the whole sample to the analyst instead of dividing it into 3 parts.
 
-(6) In any case to which subsection (5) of this section applies, if the owner of the food or the person from whom the sample was procured so requires, the officer shall select, mark, and seal another package that purports to contain a similar food under the same brand or label, as the case may require, and leave it with that owner or person.
+(6) In any case to which subsection (5) applies, if the owner of the food or the person from whom the sample was procured so requires, the officer shall select, mark, and seal another package that purports to contain a similar food under the same brand or label, as the case may require, and leave it with that owner or person.
 
 1969 No 7 s 24; 1979 No 27 s 54
 
@@ -2869,7 +2903,7 @@ the officer may submit the whole sample to the analyst instead of dividing it in
 
 <details><summary>Amendment history</summary>
 
-- Section 22(5): repealed, on 1 April 1987, by [section 6](../1987/8-official-information-amendment-act-1987.md#DLM101330) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 22(5): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -2877,14 +2911,14 @@ the officer may submit the whole sample to the analyst instead of dividing it in
 
 #### 23 Evidence of analysis
 
-(1) Subject to subsections (2) and (3) of this section, in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst in the prescribed form shall, in the absence of evidence to the contrary, be sufficient evidence of the authority of the person who signed the certificate and of the facts stated in the certificate.
+(1) Subject to subsections (2) and (3), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst in the prescribed form shall, in the absence of evidence to the contrary, be sufficient evidence of the authority of the person who signed the certificate and of the facts stated in the certificate.
 
-(2) A certificate referred to in subsection (1) of this section shall be admissible in evidence only if—
+(2) A certificate referred to in subsection (1) shall be admissible in evidence only if—
 
-- (a) at least 14 clear days before the hearing at which the certificate is tendered, a copy of that certificate (in addition to the copy required by [section 27A(1)](#DLM51310) of this Act to be served with the summons) is served, by or on behalf of the prosecutor, on the defendant, and the defendant is, at the same time, informed in writing that the prosecutor does not propose to call the analyst as a witness at the hearing; and
+- (a) at least 14 clear days before the hearing at which the certificate is tendered, a copy of that certificate (in addition to the copy required by [section 27A(1)](#DLM51310) to be served with the summons) is served, by or on behalf of the prosecutor, on the defendant, and the defendant is, at the same time, informed in writing that the prosecutor does not propose to call the analyst as a witness at the hearing; and
 - (b) the defendant does not, by notice in writing given to the prosecutor at least 7 clear days before the hearing, require the analyst to be called by the prosecutor as a witness at the hearing.
 
-(3) No certificate referred to in subsection (1) of this section shall be admissible in evidence if the Court, of its own motion, directs that the result of the analysis shall be disregarded unless that result is proved by the oral evidence of the analyst.
+(3) No certificate referred to in subsection (1) shall be admissible in evidence if the court, of its own motion, directs that the result of the analysis shall be disregarded unless that result is proved by the oral evidence of the analyst.
 
 (4) No certificate of an analyst and no other evidence of an analysis under this Act shall be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or food standards made under this Act relating to the taking or analysing of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
@@ -2901,22 +2935,22 @@ the officer may submit the whole sample to the analyst instead of dividing it in
 
 #### 24 Special provisions relating to imported consignments
 
-(1) Where, in any port, any officer takes any sample under [section 20](#DLM50791) of this Act from any imported consignment of any substance reasonably believed by him to be food, or takes any appliance under [section 12(2)(e)(ii)](#DLM50764) or section 20 of this Act, from any imported consignment the following provisions shall apply:
+(1) Where, in any port, any officer takes any sample under [section 20](#DLM50791) from any imported consignment of any substance reasonably believed by him to be food, or takes any appliance under [section 12(2)(e)(ii)](#DLM50764) or section 20, from any imported consignment the following provisions shall apply:
 
 - (a) the officer shall forthwith notify the importer that he has taken the sample or appliance:
-- (b) subject to paragraphs (c) and (d) of this subsection, an officer shall direct the Customs to detain the remainder of the consignment in the port under the control of the Customs, at the expense of the importer, until the analysis or examination has been completed:
+- (b) subject to paragraphs (c) and (d), an officer shall direct the Customs to detain the remainder of the consignment in the port under the control of the Customs, at the expense of the importer, until the analysis or examination has been completed:
 - (c) any such consignment may, with the approval of an officer, be removed at the expense of the importer from the port to a specified place if the importer undertakes in writing, in a form approved by the officer, that he will detain the consignment for such time as may be necessary to obtain results of analysis or to complete an examination:
-- (d) where any such consignment is in a bulk cargo container, the officer may, in accordance with paragraph (c) of this subsection, approve the removal of that container to a specified place at which a sample can be taken or an examination undertaken:
-- (e) where any consignment is to be removed to a specified place under paragraph (c) or paragraph (d) of this subsection, an officer shall mark it:
+- (d) where any such consignment is in a bulk cargo container, the officer may, in accordance with paragraph (c), approve the removal of that container to a specified place at which a sample can be taken or an examination undertaken:
+- (e) where any consignment is to be removed to a specified place under paragraph (c) or paragraph (d), an officer shall mark it:
 - (f) if, as a result of the analysis or examination, an officer reasonably believes that the consignment does not comply with any of the provisions of this Act or any regulations or food standards made under this Act, he may—
   - (i) seize and detain the goods; or
   - (ii) order the goods returned by the importer to their place of origin, or some other place outside New Zealand, at the expense of the importer; or
   - (iii) permit the goods to be released subject to such conditions as he may specify, including a condition that a new label be substituted for any label on each or any package comprising part of the consignment:
-- (g) nothing in paragraph (c) or paragraph (d) or paragraph (f)(iii) of this subsection shall limit or affect the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (g) nothing in paragraph (c) or paragraph (d) or paragraph (f)(iii) shall limit or affect the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
 (2) Where an officer seizes any goods under this section, he shall serve notice of his action on the importer of the goods; and, if the goods are still under the control of the Customs, he shall also serve a copy of the notice on the Customs who shall ensure that the goods are not delivered from the control of the Customs without the written consent of the officer.
 
-(3) Where any goods are seized under this section, [section 16](#DLM50781) of this Act shall apply with all necessary modifications.
+(3) Where any goods are seized under this section, [section 16](#DLM50781) shall apply with all necessary modifications.
 
 (4) It shall be the duty of all officers of the Customs to assist in carrying out the provisions of this section, and to prevent the introduction into New Zealand of anything contrary to this Act; and for that purpose they may, in respect of anything so introduced or attempted to be introduced, exercise all the powers conferred by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in the case of uncustomed or prohibited goods.
 
@@ -2946,11 +2980,11 @@ In any prosecution for an offence against this Act or against any regulations ma
 
 (1) Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any officer in the execution of any powers conferred on that officer by or under this Act.
 
-(2) Without limiting subsection (1) of this section, every person shall be deemed to have obstructed an officer if—
+(2) Without limiting subsection (1), every person shall be deemed to have obstructed an officer if—
 
-- (a) except with the authority of an officer or under an order of a Court, he removes, alters, or interferes in any way with any article seized or detained under this Act; or
-- (b) except with the authority of an officer or of an analyst or under an order of a Court, he erases, alters, opens, breaks, or removes any mark, seal, or fastening placed by an officer under this Act on any sample or part of a sample procured under this Act, other than a part of a sample or a bottle or package left with the owner of the food from which the sample was taken or the person from whom the sample was procured; or
-- (c) he refuses to sell to an officer, or to allow an officer to take, in the quantity that the officer reasonably requires as a sample, any food that appears to the officer to be intended for sale or to have been sold, or any advertising material or labelling material that appears to the officer to be intended for use in connection with the sale of any article to which [section 12](#DLM50764) of this Act applies or to have been so used; or
+- (a) except with the authority of an officer or under an order of a court, he removes, alters, or interferes in any way with any article seized or detained under this Act; or
+- (b) except with the authority of an officer or of an analyst or under an order of a court, he erases, alters, opens, breaks, or removes any mark, seal, or fastening placed by an officer under this Act on any sample or part of a sample procured under this Act, other than a part of a sample or a bottle or package left with the owner of the food from which the sample was taken or the person from whom the sample was procured; or
+- (c) he refuses to sell to an officer, or to allow an officer to take, in the quantity that the officer reasonably requires as a sample, any food that appears to the officer to be intended for sale or to have been sold, or any advertising material or labelling material that appears to the officer to be intended for use in connection with the sale of any article to which [section 12](#DLM50764) applies or to have been so used; or
 - (d) he refuses or fails to give to an officer any assistance that that officer may reasonably require him to give, or to give to an officer any information, or to produce or permit an officer to examine and make copies of and extracts from any books, documents, or other records, that that officer is expressly authorised by this Act to require to be given or produced or to examine or make, or may reasonably require to be given or produced or to examine or make, or when required to give any such information or to produce any such books, documents, or other records, knowingly makes any false statement in respect thereof.
 
 (3) In this section the term **officer** includes a local authority inspector.
@@ -2961,7 +2995,7 @@ In any prosecution for an offence against this Act or against any regulations ma
 
 #### 27 Jurisdiction of District Courts
 
-(1) Subject to [section 11AA](#DLM50175) of this Act, every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+(1) Subject to [section 11AA](#DLM50175), every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
 
 (2) Notwithstanding anything in [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 1 year after the time when the matter of the information arose.
 
@@ -2987,10 +3021,10 @@ In any prosecution for an offence against this Act or against any regulations ma
 
 (1) Where proceedings are brought for an offence against this Act or against any regulations made under this Act, there shall be served with the summons in any such proceedings a copy of the analyst's certificate or report (if any) relating to the prosecution.
 
-(2) In any such proceedings, the Court shall, on the request of either party to the proceedings, and may if it thinks fit without such request, order that the part of the sample retained by the officer under [section 21](#DLM50792) of this Act be submitted, for analysis and report, to—
+(2) In any such proceedings, the court shall, on the request of either party to the proceedings, and may if it thinks fit without such request, order that the part of the sample retained by the officer under [section 21](#DLM50792) be submitted, for analysis and report, to—
 
-- (a) an analyst named by the Court; or
-- (b) two analysts together, of whom 1 shall be nominated by the defendant and the other shall be either the analyst whose certificate or report is before the Court or some other analyst appointed under this Act.
+- (a) an analyst named by the court; or
+- (b) 2 analysts together, of whom 1 shall be nominated by the defendant and the other shall be either the analyst whose certificate or report is before the court or some other analyst appointed under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -3019,9 +3053,9 @@ Every person who commits any offence against this Act for which no penalty is pr
 
 (1) Where an offence is committed against this Act or against any regulations made under this Act by any person acting as the agent or employee of another person, that other person shall, without prejudice to the liability of the first-mentioned person, be liable under this Act in the same manner and to the same extent as if he had personally committed the offence.
 
-(2) Notwithstanding anything in subsection (1) of this section, where any proceedings are brought by virtue of that subsection—
+(2) Notwithstanding anything in subsection (1), where any proceedings are brought by virtue of that subsection—
 
-- (a) for an offence against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11AA](#DLM50175) or [section 11Q](#DLM50721) of this Act, knowledge shall not, for the purposes of [section 9(5)](#DLM50168) or section 9(6) or [section 10(2)](#DLM50170) or section 10(3) or [section 11AA(1)](#DLM50175) or [section 11Q(1)](#DLM50721) or section 11Q(2) of this Act, be imputed to the defendant by reason only of the knowledge of the agent or employee; or
+- (a) for an offence against [section 9](#DLM50168) or [section 10](#DLM50170) or [section 11AA](#DLM50175) or [section 11Q](#DLM50721), knowledge shall not, for the purposes of [section 9(5)](#DLM50168) or section 9(6) or [section 10(2)](#DLM50170) or section 10(3) or [section 11AA(1)](#DLM50175) or [section 11Q(1)](#DLM50721) or section 11Q(2), be imputed to the defendant by reason only of the knowledge of the agent or employee; or
 - (b) for any other offence against this Act, it shall be a good defence to the charge if the defendant proves that the offence was committed without his knowledge and that he took all reasonable steps to prevent the commission of the offence.
 
 (3) Where any body corporate is convicted of an offence against this Act or against any regulations made under this Act, every director and every person concerned in the management of the body corporate shall be guilty of a like offence if it is proved that the act that constituted the offence took place with his authority, permission, or consent, or that he knew the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
@@ -3040,21 +3074,21 @@ Every person who commits any offence against this Act for which no penalty is pr
 
 (1) In any prosecution for selling a food contrary to any provision of this Act or of any regulations or food standards made under this Act it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
 
-(2) Subject to subsection (3) of this section, it shall be a good defence in any such prosecution if the defendant proves—
+(2) Subject to subsection (3), it shall be a good defence in any such prosecution if the defendant proves—
 
 - (a) that he did not intend to commit an offence against this Act or any regulations made under this Act; and
 - (b) that—
   - (i) in any case where it is alleged that anything required by this Act or any regulations or food standards made under this Act to be done to or with or in relation to the food was not done, he took all reasonable steps to ensure that it was done; or
   - (ii) in any case where it is alleged that anything prohibited by this Act or any regulations or food standards made under this Act was done to or with or in relation to the food, that he took all reasonable steps to ensure that it was not done.
 
-(3) Except as provided in subsection (4) of this section, subsection (2) of this section shall not apply unless, within 7 days after the service of the summons, or within such further time as the Court may allow, the defendant has delivered to the prosecutor a written notice—
+(3) Except as provided in subsection (4), subsection (2) shall not apply unless, within 7 days after the service of the summons, or within such further time as the court may allow, the defendant has delivered to the prosecutor a written notice—
 
-- (a) stating that he intends to rely on subsection (2) of this section; and
+- (a) stating that he intends to rely on subsection (2); and
 - (b) specifying the reasonable steps that he will claim to have taken.
 
-(4) In any such prosecution, evidence that the defendant took a step not specified in the written notice required by subsection (3) of this section shall not, except with the leave of the Court, be admissible for the purpose of supporting a defence under subsection (2) of this section.
+(4) In any such prosecution, evidence that the defendant took a step not specified in the written notice required by subsection (3) shall not, except with the leave of the court, be admissible for the purpose of supporting a defence under subsection (2).
 
-(5) Nothing in this section applies in respect of an offence against [section 11AA](#DLM50175) of this Act.
+(5) Nothing in this section applies in respect of an offence against [section 11AA](#DLM50175).
 
 1969 No 7 s 31
 
@@ -3063,7 +3097,7 @@ Every person who commits any offence against this Act for which no penalty is pr
 - Section 30(1): amended, on 1 July 1996, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 30(2)(b)(i): amended, on 1 July 1996, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 30(2)(b)(ii): amended, on 1 July 1996, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 30(5): inserted, on 1 July 1996, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41)
+- Section 30(5): added, on 1 July 1996, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 
 </details>
 
@@ -3071,7 +3105,7 @@ Every person who commits any offence against this Act for which no penalty is pr
 
 #### 31 Further defences
 
-(1) Subject to subsections (2) and (4) of this section, it shall be a good defence in a prosecution for selling any food contrary to any provision of this Act or any regulations or food standards made under this Act if the defendant proves—
+(1) Subject to subsections (2) and (4), it shall be a good defence in a prosecution for selling any food contrary to any provision of this Act or any regulations or food standards made under this Act if the defendant proves—
 
 - (a) that he purchased the article sold by him in reliance on a written warranty or other written statement as to the nature of the article purchased, signed by or on behalf of the person from whom the defendant purchased the article; and
 - (b) that if the article had truly conformed to the warranty or statement, the sale of the article by the defendant would not have constituted the offence charged against him; and
@@ -3084,12 +3118,12 @@ Every person who commits any offence against this Act for which no penalty is pr
 - (b) the signature to the warranty or statement is written by hand; and
 - (c) the defendant proves that at the time he received the warranty or statement he took reasonable steps to ascertain, and did in fact believe, that the signature was that of the person from whom he purchased the article, or, as the case may be, of some person purporting to sign on behalf of the person from whom the defendant purchased the article.
 
-(3) Subject to subsection (4) of this section, it shall be a good defence in a prosecution for selling any food contrary to any provision of this Act or of any regulations or food standards made under this Act if the defendant proves—
+(3) Subject to subsection (4), it shall be a good defence in a prosecution for selling any food contrary to any provision of this Act or of any regulations or food standards made under this Act if the defendant proves—
 
 - (a) that he purchased the article sold by him in a package and sold it in the same package and in the same condition as the article was in at the time when he purchased it; and
 - (b) that he could not with reasonable diligence have ascertained that the sale of the article would constitute the offence charged against him.
 
-(4) Neither subsection (1) nor subsection (3) of this section shall apply unless, within 7 days after the service of the summons, or within such further time as the Court may allow, the defendant has delivered to the prosecutor a copy of the warranty or statement, if any, and a written notice to the effect that he intends to rely on it or on subsection (3) of this section, as the case may require, and specifying the name and address of the person from whom he received the warranty or statement or package, and has also, within the same time, sent by post a like notice of his intention to that person.
+(4) Neither subsection (1) nor subsection (3) shall apply unless, within 7 days after the service of the summons, or within such further time as the court may allow, the defendant has delivered to the prosecutor a copy of the warranty or statement, if any, and a written notice to the effect that he intends to rely on it or on subsection (3), as the case may require, and specifying the name and address of the person from whom he received the warranty or statement or package, and has also, within the same time, sent by post a like notice of his intention to that person.
 
 (5) Where the defendant is an agent or employee of the person who purchased the article under such a warranty or statement or in such a package, he shall be entitled to the benefit of this section in the same manner and to the same extent as his principal or employer would have been if he had been the defendant.
 
@@ -3098,7 +3132,7 @@ Every person who commits any offence against this Act for which no penalty is pr
 <details><summary>Amendment history</summary>
 
 - Section 31(1): amended, on 1 July 1996, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
-- Section 31(3): amended, on 1 July 1996, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 31(3): amended, on 1 July 1996, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 
 </details>
 
@@ -3114,15 +3148,15 @@ Every person who commits any offence against this Act for which no penalty is pr
 
 shall, unless he proves the contrary, be deemed to have so manufactured, imported, prepared, or enclosed the food or, as the case may require, to be the agent of such a person, and shall be liable in the same manner and to the same extent as if he had actually sold the food at the time and place at which the sale was made, and, if that sale involved the commission of an offence against this Act, he shall be deemed to be a party to that offence.
 
-(2) Subject to subsection (3) of this section, it shall be a good defence in a prosecution under subsection (1) of this section if the defendant proves—
+(2) Subject to subsection (3), it shall be a good defence in a prosecution under subsection (1) if the defendant proves—
 
 - (a) in the case of a prosecution relating to the condition of a food, that when the package left his possession, the food was in such a condition that its sale then would not have involved the commission of the offence with which he is charged; or
 - (b) in the case of a prosecution relating to the condition of a food, that when or before the food left his possession, he gave notice to the person to whom he consigned or delivered the food that it was not intended for human consumption; or
 - (c) in the case of a prosecution relating to packing or labelling, that the offence with which he is charged arises from an alteration made to the package or labelling since the package left his possession.
 
-(3) Subsection (2) of this section shall not apply unless, within 7 days after the service of the summons, or within such further time as the Court may allow, the defendant has delivered to the prosecutor a written notice—
+(3) Subsection (2) shall not apply unless, within 7 days after the service of the summons, or within such further time as the court may allow, the defendant has delivered to the prosecutor a written notice—
 
-- (a) stating that he intends to rely on subsection (2) of this section; and
+- (a) stating that he intends to rely on subsection (2); and
 - (b) identifying the person to whom the defendant consigned or delivered the food or explaining why he is unable to identify that person.
 
 1969 No 7 s 33
@@ -3131,7 +3165,7 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 #### 33 Payment of expenses of analysis on conviction
 
-(1) Where any person is convicted of an offence against this Act or any regulations made under this Act, the Court may order that all fees and other expenses incidental to any analysis of the food in respect of which the conviction is entered (including any analysis under [section 27A(2)](#DLM51310) of this Act) shall be paid by the defendant.
+(1) Where any person is convicted of an offence against this Act or any regulations made under this Act, the court may order that all fees and other expenses incidental to any analysis of the food in respect of which the conviction is entered (including any analysis under [section 27A(2)](#DLM51310)) shall be paid by the defendant.
 
 (2) All such fees and expenses shall be deemed to be part of the costs attending the conviction, and shall be recoverable accordingly.
 
@@ -3147,7 +3181,7 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 #### 34 Forfeiture on conviction
 
-(1) Where any person is convicted of an offence against this Act or any regulations made under this Act, the Court may order that all articles (if any) in respect of which the offence was committed and in the possession of that person, and any similar articles found on the premises of the defendant or in his possession at the time of the commission of the offence, shall be forfeited to the Crown
+(1) Where any person is convicted of an offence against this Act or any regulations made under this Act, the court may order that all articles (if any) in respect of which the offence was committed and in the possession of that person, and any similar articles found on the premises of the defendant or in his possession at the time of the commission of the offence, shall be forfeited to the Crown.
 
 (2) Every article so forfeited shall be disposed of as the Crown directs.
 
@@ -3164,18 +3198,18 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 #### 35 Courts may order withdrawal of goods from circulation
 
-(1) If any person who manufactures, packs, or imports foods of any description, or appliances of any kind, is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182) of this Act in respect of food of that description, or appliances of that kind, the Court may in its discretion order that person to withdraw from sale all food of that description, or appliances of that kind, until the matter in relation to which the offence was committed has been remedied.
+(1) If any person who manufactures, packs, or imports foods of any description, or appliances of any kind, is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182)  in respect of food of that description, or appliances of that kind, the court may in its discretion order that person to withdraw from sale all food of that description, or appliances of that kind, until the matter in relation to which the offence was committed has been remedied.
 
-(2) If the Court makes an order under subsection (1) of this section, the Director-General shall cause particulars of the order and of the offence in relation to which the order was made to be published in the *Gazette*; and thereupon every distributor, wholesaler, or retailer who has possession of any food of the same description, or appliances of the same kind, that are packed and labelled in the same way as the food or appliances in relation to which the offence was committed shall withdraw them from sale, and may—
+(2) If the court makes an order under subsection (1), the Director-General shall cause particulars of the order and of the offence in relation to which the order was made to be published in the *Gazette*; and thereupon every distributor, wholesaler, or retailer who has possession of any food of the same description, or appliances of the same kind, that are packed and labelled in the same way as the food or appliances in relation to which the offence was committed shall withdraw them from sale, and may—
 
 - (a) return them to the person who supplied them; or
 - (b) remedy the matter in relation to which the offence was committed.
 
-(3) Every distributor, wholesaler, or retailer who takes action in accordance with paragraph (a) or paragraph (b) of subsection (2) of this section may recover all the costs and expenses incurred in so acting (including, if action is taken under the said paragraph (a), the purchase price of the food, or appliances) from the person who supplied them as a debt due by that person to the distributor, wholesaler, or retailer.
+(3) Every distributor, wholesaler, or retailer who takes action in accordance with paragraph (a) or paragraph (b) of subsection (2) may recover all the costs and expenses incurred in so acting (including, if action is taken under the said paragraph (a), the purchase price of the food, or appliances) from the person who supplied them as a debt due by that person to the distributor, wholesaler, or retailer.
 
-(4) Without limiting subsection (1) of this section, if any person referred to in that subsection is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182) of this Act in respect of any package, or of any advertising material or labelling material, the Court may in its discretion order that person to withdraw from use all packages or material of the same description until the matter in relation to which the offence was committed has been remedied; and in any such case subsections (2) and (3) of this section shall apply with any necessary modifications.
+(4) Without limiting subsection (1), if any person referred to in that subsection is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182) in respect of any package, or of any advertising material or labelling material, the court may in its discretion order that person to withdraw from use all packages or material of the same description until the matter in relation to which the offence was committed has been remedied; and in any such case subsections (2) and (3) shall apply with any necessary modifications.
 
-(5) Where any person referred to in subsection (1) of this section is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182) of this Act, the Director-General may cause particulars of the offence and a description of the food or appliances in relation to which the offence was committed to be published in the *Gazette*.
+(5) Where any person referred to in subsection (1) is convicted of an offence against any of the provisions of [Part 2](#DLM50167) or [Part 2A](#DLM50182), the Director-General may cause particulars of the offence and a description of the food or appliances in relation to which the offence was committed to be published in the *Gazette*.
 
 1969 No 7 s 35
 
@@ -3197,7 +3231,7 @@ shall, unless he proves the contrary, be deemed to have so manufactured, importe
 
 (1) Where any person, other than the manufacturer of the food or any agent or employee of the manufacturer, requests any officer in writing to procure a sample of any food that is for sale and submit it for analysis for any purpose specified by that person, the officer, on payment by that person of the prescribed fee together with the cost of the sample, shall procure or arrange for another officer to procure a sample of the food and submit it for analysis for the specified purpose, unless he reasonably believes that the request is frivolous or vexatious.
 
-(2) [Sections 20 to 22](#DLM50791) of this Act shall, so far as they are applicable and with the necessary modifications, apply with respect to the procuring and analysis of the sample.
+(2) [Sections 20 to 22](#DLM50791) shall, so far as they are applicable and with the necessary modifications, apply with respect to the procuring and analysis of the sample.
 
 1969 No 7 s 26
 
@@ -3278,7 +3312,7 @@ No person who does any act in pursuance or intended pursuance of any of the func
 - (k) requiring any labelling material or any class of labelling material to be submitted before use to the Director for his approval, and prohibiting the use of any such material without such approval:
 - (l) prescribing the mode of labelling of packages containing any substance or preparation used or intended for use or held or kept for use in the manufacture or preparation of, or as an ingredient or nutrient or other constituent of, any food:
 - (m) prescribing the mode of labelling of any food sold in a package, and requiring any matter to be printed, embossed, impressed, branded, stamped, or otherwise marked on any food, or on any package containing any food, in such manner as may be prescribed:
-- (n) prescribing the matter to be contained or not to be contained in any label for any of the purposes mentioned in paragraphs (j) to (m) of this subsection, and the nature and appearance of any package containing a particular kind of food:
+- (n) prescribing the matter to be contained or not to be contained in any label for any of the purposes mentioned in paragraphs (j) to (m), and the nature and appearance of any package containing a particular kind of food:
 - (o) prescribing the matters to be contained or not to be contained in any advertisement, or otherwise regulating the contents of any such advertisements, relating to any food or appliance, or any class of food or appliances:
 - (p) requiring, where the label on any package that contains food bears any statement to the effect that the package contains any number of portions or servings of food, that the label shall also bear a statement giving particulars of the quantity of each purported portion or serving, by weight or volume, when ready for consumption:
 - (q) requiring, in the case of any specified class or classes of food or appliances imported into New Zealand, all articles belonging to any such class, or the packages containing such articles, to be branded, stamped, or marked so as to indicate the fact of their importation and the country of origin:
@@ -3297,13 +3331,13 @@ No person who does any act in pursuance or intended pursuance of any of the func
 - (zb) *\[Repealed\]*
 - (zc) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be,—
   - (i) in the case of an individual,—
-    - (A) in any case where the Court is satisfied that the individual intended to commit the offence, an amount not exceeding $5,000:
+    - (A) in any case where the court is satisfied that the individual intended to commit the offence, an amount not exceeding $5,000:
     - (B) in any other case, an amount not exceeding $3,000,—
 
     and, where the offence is a continuing one, a further amount not exceeding $500 for every day or part of a day during which the offence continues:
 
   - (ii) in the case of a body corporate,—
-    - (A) in any case where the Court is satisfied that the body corporate intended to commit the offence, an amount not exceeding $20,000:
+    - (A) in any case where the court is satisfied that the body corporate intended to commit the offence, an amount not exceeding $20,000:
     - (B) in any other case, an amount not exceeding $5,000,—
 
     and, where the offence is a continuing one, a further amount not exceeding $1,000, for every day or part of a day during which the offence continues:
@@ -3312,13 +3346,13 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 (2) The Minister may, by notice in the *Gazette*, vary for such period (not exceeding 12 months) as may be specified in the notice, any requirement imposed by any such regulations on any specified thing that may be contained in any food, or may, in like manner, permit the addition of a specified thing, or of a specified thing in any quantity or proportion to a food, or may vary any labelling requirement.
 
-(2A) The Minister, before recommending the making of any regulation under subsection (1) of this section or before giving notice in the Gazette in accordance with subsection (2) of this section, shall consult with the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) about the contents of any such regulations or notice relating to the appearance in food of any substance with toxic properties.
+(2A) The Minister, before recommending the making of any regulation under subsection (1) or before giving notice in the *Gazette* in accordance with subsection (2), must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of any such regulations or notice relating to the appearance in food of any substance with toxic properties.
 
 (3) Any regulations under this section may be made applicable either to foods generally or to specified foods only.
 
 (4) Notwithstanding anything contained in any regulations made under this section, it shall be lawful for any person, at any time within 12 months after the date of the commencement of the regulations, to sell any food of which the sale is otherwise lawful, if he proves that at the said date the food was part of the existing stock-in-trade in New Zealand of any person carrying on business there, and that since the said date no act has been done whereby the food fails to conform to the regulations.
 
-(5) For the purposes of subsection (4) of this section, any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
+(5) For the purposes of subsection (4), any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
 
 (6) Every reference in any regulations made under this section to the current edition of any specified publication shall be construed at any particular time as the latest edition of that publication available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
 
@@ -3331,14 +3365,15 @@ No person who does any act in pursuance or intended pursuance of any of the func
 - Section 42(1)(f): amended, on 18 June 2002, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(g): amended, on 18 June 2002, by [section 16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(i): substituted, on 1 July 2002, by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(j): amended, on 18 June 2002, by [section 16(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)(j): amended, on 18 June 2002, by [section 16(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(q): amended, on 18 June 2002, by [section 16(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(u): substituted, on 18 June 2002, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(y): amended, on 1 July 1996, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(1)(zb): repealed, on 1 July 1996, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(1)(zc): substituted, on 1 July 1996, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(2A): inserted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 42(6): inserted, on 8 March 1985, by section 2 of the Food Amendment Act 1985 (1985 No 18).
+- Section 42(2A): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 42(6): added, on 8 March 1985, by section 2 of the Food Amendment Act 1985 (1985 No 18).
 
 </details>
 
@@ -3361,7 +3396,7 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 (1B) Subsection (1) does not limit the power to make regulations conferred by [section 42](#DLM51340).
 
-(2) Any regulations made under subsection (1) of this section may—
+(2) Any regulations made under subsection (1) may—
 
 - (a) prescribe the matters in respect of which fees or charges, or both, are payable, which may include (without limitation)—
   - (i) additional fees or charges, or both, for services or work provided or carried out outside normal working hours, at weekends, or on statutory holidays:
@@ -3373,7 +3408,7 @@ No person who does any act in pursuance or intended pursuance of any of the func
 - (f) provide a discount for early payment of any fee or charge or a penalty for late payment, or both:
 - (g) prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
 
-(3) Any regulations made under subsection (1) of this section may—
+(3) Any regulations made under subsection (1) may—
 
 - (a) prescribe different rates of fees or charges, or both; or
 - (b) prescribe different methods by which fees or charges, or both, are to be assessed—
@@ -3388,3 +3423,82 @@ in respect of different classes of persons, foods, or other matters.
 - Section 42A(1B): inserted, on 1 July 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Food Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
+
+Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md)
+
+Wine Act 2003 (2003 No 114): [section 125](../2003/114-wine-act-2003.md#DLM223293)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Food Amendment Act 2002 (2002 No 26)
+
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
+
+Food Amendment Act (No 2) 1996 (1996 No 97)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160)
+
+Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+Food Amendment Act 1996 (1996 No 41)
+
+Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+
+State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Milk Act 1988 (1988 No 13): section 27(1)
+
+Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
+
+Health Amendment Act 1987 (1987 No 10): [section 6](../1987/10-health-amendment-act-1987.md#DLM101379)
+
+Food Amendment Act 1985 (1985 No 18)
+
+Food Act Commencement Order 1984 (SR 1984/178)
