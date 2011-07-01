@@ -10,9 +10,9 @@ gazetted: "1999-11-25"
 
 # Biosecurity (Ruminant Protein) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/410/en/2004-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/410/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 2004
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -54,6 +54,8 @@ In these regulations, unless the context otherwise requires,—
 
 **by-product** means anything not intended, or capable of being used, for human consumption that is derived in whole or in substantial or known quantities from food for human consumption
 
+**dedicated equipment**, in relation to the feed production process, means equipment used to produce feed that is free from contact with ruminant protein
+
 **feed**—
 
 - (a) means any matter produced as, or as part of, food for animals in premises that produce, render, or utilise ruminant protein; but
@@ -65,6 +67,16 @@ In these regulations, unless the context otherwise requires,—
   - (v) peptides with a molecular weight of less than 10 000 dalton:
   - (vi) amino acids:
   - (vii) pet food packaged for retail sale and labelled for feeding to dogs or cats
+
+**feed production process**—
+
+- (a) means all of the stages involved in producing feed; and
+- (b) includes—
+  - (i) the arrival of ingredients at the premises where the feed is produced; and
+  - (ii) the manufacture of the feed; and
+  - (iii) the packaging of the feed; and
+  - (iv) the storage of the feed (whether packaged or not); and
+  - (v) the transportation of the feed (whether packaged or not) within the premises where the feed is produced
 
 **feed supplier**—
 
@@ -82,28 +94,48 @@ In these regulations, unless the context otherwise requires,—
     - (B) when used in the preparation of or mixed with or added to any food; and
   - (ii) anything that is or is intended to be mixed or added to any food
 
-**operator** means the occupier of premises where ruminant protein is rendered, used, or stored and where—
+**mobile feed manufacturer** means a person who uses mobile equipment to—
 
-- (a) non-ruminant mammalian, avian, or fish tissue is rendered for feeding to ruminants; or
-- (b) feed intended for ruminants is produced
+- (a) produce feed intended for ruminants; and
+- (b) produce, mix, or handle feed intended for non-ruminants
+
+**operator**—
+
+- (a) means the occupier of premises where ruminant protein is rendered, used, or stored and where—
+  - (i) non-ruminant mammalian, avian, or fish tissue is rendered for feeding to ruminants; or
+  - (ii) feed intended for ruminants is produced; and
+- (b) includes a mobile feed manufacturer
 
 **registered programme** means a ruminant protein control programme (as amended, if amended) registered by the Director-General under [regulation 9](#DLM1719) or [10](#DLM1720)
 
 **rumen** means the first stomach of a ruminant
 
-**ruminant** means an animal of the order *Artiodactyla* that chews the cud regurgitated from its rumen, for example, cattle, sheep, deer, alpacas, and goats
+**ruminant** means an animal of the suborder *Ruminantia* that chews the cud regurgitated from its rumen, for example, cattle, sheep, deer, and goats
 
-**ruminant protein** means protein derived from the tissue of a ruminant, except dairy produce; and for this purpose—
+**ruminant protein**—
 
-- (a) **tissue** includes blood; and
-- (b) **dairy produce** has the same meaning as in section 2 of the Dairy Industry Act 1952.
+- (a) means protein derived from the tissue (including blood) of a ruminant; but
+- (b) does not include—
+  - (i) milk, cream, butter, or cheese, or any other product of milk or cream:
+  - (ii) tallow if the maximum level of insoluble impurities does not exceed 0.15% by weight:
+  - (iii) any derivative of the tallow described in subparagraph (ii):
+  - (iv) rennet:
+  - (v) dicalcium phosphate if it contains no trace of protein or fat:
+  - (vi) peptides with a molecular weight of less than 10 000 daltons:
+  - (vii) amino acids.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **by-product**: inserted, on 7 October 2004, by [regulation 3(1)](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286486) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 2 **dedicated equipment**: inserted, on 1 July 2011, by [regulation 4(1)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 - Regulation 2 **feed**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286486) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 2 **feed production process**: inserted, on 1 July 2011, by [regulation 4(1)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 - Regulation 2 **feed supplier**: substituted, on 7 October 2004, by [regulation 3(3)](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286486) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
 - Regulation 2 **food for human consumption**: inserted, on 7 October 2004, by [regulation 3(1)](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286486) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 2 **mobile feed manufacturer**: inserted, on 1 July 2011, by [regulation 4(1)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 2 **operator**: substituted, on 1 July 2011, by [regulation 4(2)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 2 **ruminant**: substituted, on 1 July 2011, by [regulation 4(3)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 2 **ruminant protein**: substituted, on 1 July 2011, by [regulation 4(3)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000834) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 
 </details>
 
@@ -177,15 +209,37 @@ The purposes of these regulations are—
 A ruminant protein control programme must—
 
 - (a) specify how the operator will ensure that it does not commit an offence under these regulations; and
-- (b) specify how the operator will manage and minimise the risk of contamination of feed intended for ruminants, by ruminant protein; and
+- (b) specify how the operator will manage and minimise the risk of contamination of feed intended for ruminants, by ruminant protein, including specifying how the operator will ensure that feed intended for ruminants is produced during the feed production process using only dedicated equipment; and
 - (c) specify how the operator will ensure that feed is labelled correctly; and
 - (d) provide for, and specify the components of, regular internal reviews of the programme designed to identify programme features that could be improved; and
-- (e) name an auditor, who is external to and independent of the operator, who agrees to undertake annual verification audits of the programme and to give a copy of each such audit to the Director-General; and
-- (f) require the operator to notify the Director-General, in advance if possible, of any change in the auditor’s independence; and
+- (e) *\[Revoked\]*
+- (f) *\[Revoked\]*
 - (g) state that the operator will co-operate with inspectors and authorised persons exercising their duties and powers, including their powers to—
   - (i) inspect the records of the operator; and
   - (ii) enter and inspect the premises of the operator; and
 - (h) require the operator to notify the Director-General of any change in circumstance that would prevent or substantially hinder the operator from satisfying a requirement of the programme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(b): amended, on 1 July 2011, by [regulation 5(1)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000850) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 7(e): revoked, on 1 July 2011, by [regulation 5(2)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000850) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 7(f): revoked, on 1 July 2011, by [regulation 5(2)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000850) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+
+</details>
+
+<a id="DLM3858814"></a>
+
+#### 7A Ruminant protein control programme to be audited
+
+(1) An operator must submit a ruminant protein control programme prepared under [regulation 5](#DLM1713) to an inspector or authorised person appointed under [section 103](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for an annual verification audit.
+
+(2) An operator must pay the costs of the audit carried out under subclause (1) in accordance with [item 22 of the Schedule](../2010/135-biosecurity-costs-regulations-2010.md#DLM3000565) of the Biosecurity (Costs) Regulations 2010.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 July 2011, by [regulation 6](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000851) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+
+</details>
 
 <a id="DLM1718"></a>
 
@@ -260,7 +314,7 @@ A ruminant protein control programme must—
 
 <a id="DLM1723"></a>
 
-#### 12A Registration costs payable in accordance with Biosecurity (Costs) Regulations 2003
+#### 12A Registration costs payable in accordance with Biosecurity (Costs) Regulations 2010
 
 (1) This regulation applies to an operator or person who intends to become an operator (as the case may be) who submits to the Director-General for registration—
 
@@ -271,12 +325,35 @@ A ruminant protein control programme must—
 
 (2) A person to whom this regulation applies must pay the processing costs for registration of the relevant programme—
 
-- (a) in accordance with regulations 4, 5, 6(1), and 37, and item 19(d) of Schedule 2 of the Biosecurity (Costs) Regulations 2003; and
-- (b) as if the person who processes the programme were a biosecurity adviser as defined in section 3 of the Biosecurity (Costs) Regulations 2003.
+- (a) in accordance with item 23 of the [Schedule](../2010/135-biosecurity-costs-regulations-2010.md#DLM3000565) of the Biosecurity (Costs) Regulations 2010; and
+- (b) as if the person who processes the programme were a biosecurity adviser as defined in section 3 of the Biosecurity (Costs) Regulations 2010.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12A: inserted, on 7 October 2004, by [regulation 5](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286496) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 12A heading: amended, on 1 July 2011, by [regulation 7(1)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000853) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 12A(2)(a): substituted, on 1 July 2011, by [regulation 7(2)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000853) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+- Regulation 12A(2)(b): amended, on 1 July 2011, by [regulation 7(3)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000853) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+
+</details>
+
+### Dedicated equipment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2011, by [regulation 8](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000854) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+
+</details>
+
+<a id="DLM3858827"></a>
+
+#### 12B Obligation to use dedicated equipment
+
+A feed supplier who produces feed that may be fed lawfully to ruminants must, at all stages during the feed production process, produce the feed using only dedicated equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12B: inserted, on 1 July 2011, by [regulation 8](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000854) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 
 </details>
 
@@ -286,37 +363,21 @@ A ruminant protein control programme must—
 
 #### 13 Obligation to label
 
-(1) A feed supplier must ensure that feed that may be fed lawfully to ruminants is labelled so as to include the most appropriate of the following notices:
+(1) A feed supplier must ensure that any product that contains or may contain ruminant protein is labelled with the following notice:
 
-Notice: suitable for feeding to \[*insert ruminant species or type*\]
+Notice: Do not feed to sheep, cattle, deer, goats, buffaloes, or other ruminant animals. This product contains or may contain ruminant protein.
 
-:
+(2) A person who produces, trades in, or distributes fertiliser containing ruminant protein must label that fertiliser in the way specified in subclause (1).
 
-Notice: suitable for inclusion in feed intended for ruminant animals
+(3) A feed supplier and a person referred to in subclause (2) commit an offence if the feed supplier or person fails to label, or mislabels, any feed or fertiliser under this regulation or fails to comply with [regulation 14](#DLM1728).
 
-.
+(4) A person commits an offence if the person, without reasonable excuse, defaces, removes, obscures, or alters a label affixed to feed or fertiliser under these regulations.
 
-(2) A feed supplier must ensure that feed that may not be fed lawfully to ruminants is labelled as follows:
-
-Notice: not to be fed to sheep, cattle, deer, alpacas, goats, or other ruminant animals
-
-.
-
-(3) A person who produces, trades in, or distributes fertiliser containing ruminant protein must label that fertiliser in the way specified in subclause (2).
-
-(4) The persons to whom the obligations in subclauses (1) to (3) apply must satisfy the obligations in those subclauses by 1 May 2000.
-
-(5) A feed supplier and a person referred to in subclause (3) commit an offence if that feed supplier or person fail to label, or mislabel, any feed or fertiliser under this regulation or fail to comply with [regulation 14](#DLM1728).
-
-(6) A person commits an offence if the person, without reasonable excuse, defaces, removes, obscures, or alters a label affixed to feed or fertiliser under these regulations.
-
-(7) A person who commits an offence under subclause (5) or (6) is liable to the penalty specified in [regulation 18](#DLM1741).
-
-(8) *\[Revoked\]*
+(5) A person who commits an offence under subclause (3) or (4) is liable to the penalty specified in [regulation 18](#DLM1741).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(8): revoked, on 7 October 2004, by [regulation 6](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286498) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 13: substituted, on 1 July 2011, by [regulation 9](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000857) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 
 </details>
 
@@ -324,14 +385,26 @@ Notice: not to be fed to sheep, cattle, deer, alpacas, goats, or other ruminant 
 
 #### 14 Labelling details
 
-Every label required by [regulation 13](#DLM1726) must—
+A label required by [regulation 13](#DLM1726) must—
 
 - (a) be conspicuous and easily legible; and
-- (b) occupy at least 5% of the total area covered by all labelling of the feed or fertiliser; and
-- (c) be permanently stamped, affixed, or marked on—
-  - (i) the package or container for the feed or fertiliser; or
-  - (ii) the invoice, waybill, or similar document for feed or fertiliser supplied in bulk quantity; and
-- (d) be of such a nature and material that it will not fade or become detached under normal conditions.
+- (b) comply with either subparagraph (i) or (ii) as the case may be, depending on which results in the smallest label as follows:
+  - (i) the label must occupy a minimum of 2.5% of the total area of—
+    - (A) the outside of the flattened package relating to the feed or fertiliser as circumscribed by the stitch lines or folds of the package:
+    - (B) the printed side of the invoice, waybill, or similar document for feed or fertiliser supplied in bulk quantity:
+    - (C) the container (excluding the top and bottom of the container) that contains the feed or fertiliser; or
+  - (ii) the text on the label must be printed in letters that are at least 20 mm high; and
+- (c) be permanently stamped on, affixed to, or marked on—
+  - (i) the front of the package for the feed or fertiliser immediately below the top stitch line or fold of the package; or
+  - (ii) the front of the invoice, waybill, or similar document for feed or fertiliser supplied in bulk quantity; or
+  - (iii) the container (excluding the top and bottom of the container) that contains the feed or fertiliser; and
+- (d) be of such a nature and material that it will last for the lifetime of the packaged feed or fertiliser while the feed or fertiliser is being stored or used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: substituted, on 1 July 2011, by [regulation 9](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000857) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
+
+</details>
 
 ### Records
 
@@ -433,7 +506,7 @@ Every label required by [regulation 13](#DLM1726) must—
 
 #### 18AA Strict liability offences
 
-(1) This regulation applies to the offences in [regulations 5(6)](#DLM1713), [13(5)](#DLM1726), and [17A(4) and (5)](#DLM1736).
+(1) This regulation applies to the offences in [regulations 5(6)](#DLM1713), [13(3)](#DLM1726), and [17A(4) and (5)](#DLM1736).
 
 (2) In any proceedings for an offence, it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
 
@@ -452,6 +525,7 @@ Every label required by [regulation 13](#DLM1726) must—
 <details><summary>Amendment history</summary>
 
 - Regulation 18AA: inserted, on 7 October 2004, by [regulation 8](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286802) of the Biosecurity (Ruminant Protein) Amendment Regulations 2004 (SR 2004/301).
+- Regulation 18AA(1): amended, on 1 July 2011, by [regulation 10](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000860) of the Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136).
 
 </details>
 
@@ -478,9 +552,9 @@ Date of notification in *Gazette*: 25 November 1999.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Ruminant Protein) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 7 October 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (Ruminant Protein) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -490,7 +564,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -518,5 +592,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Biosecurity (Ruminant Protein) Amendment Regulations 2010 (SR 2010/136)](../2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md#DLM3000827)(SR 2010/136)
 
 [Biosecurity (Ruminant Protein) Amendment Regulations 2004](../2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md#DLM286479) (SR 2004/301)
