@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -190,7 +190,7 @@ For the purpose of paragraph (b) of the definition of assets in [clause 4](https
   - (ii) the spouse or partner of the person being means assessed:
   - (iii) the person being means assessed and that person's spouse or partner jointly; and
 - (b) have a total value—
-  - (i) not exceeding $5,500 each year (the **gifting amount**); or
+  - (i) not exceeding $6,000 each year (the **gifting amount**); or
   - (ii) exceeding the gifting amount but which may be offset as prescribed in subclause (2).
 
 (2) If during any year of the gifting period the person being means assessed makes gifts of real or personal property that have a total value exceeding the gifting amount, then the difference in value between the total value of the gifts gifted in that year and the gifting amount may be offset against the balance of the gifting amount in each of the remaining subsequent years of the gifting period, if any.
@@ -201,7 +201,7 @@ For the purpose of paragraph (b) of the definition of assets in [clause 4](https
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1)(b)(i): amended, on 31 July 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/206-social-security-long-term-residential-care-amendment-regulations-no-3-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2009 (SR 2009/206).
+- Regulation 9(1)(b)(i): amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011 (SR 2011/180).
 
 </details>
 
@@ -209,7 +209,7 @@ For the purpose of paragraph (b) of the definition of assets in [clause 4](https
 
 #### 9A Gift in recognition of care
 
-(1) If all allowable gifts gifted during the gifting period have a total value less than $27,500, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
+(1) If all allowable gifts gifted during the gifting period have a total value less than $30,000, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
 
 (2) The criteria for a gift in recognition of care are that the gift—
 
@@ -223,17 +223,17 @@ For the purpose of paragraph (b) of the definition of assets in [clause 4](https
     - (A) lived in the same household as the person being means assessed; and
     - (B) provided to the person being means assessed a high level of care that enabled the person being means assessed to remain in the community without receipt of home-based disability support services (as defined in [section 69FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); and
   - (ii) is not the spouse, partner, or dependent child of the person being means assessed; and
-- (d) is of an amount up to $5,500 for each 12-month period of care provided; and
-- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $27,500 and the total value of all gifts allowable under [regulation 9](#DLM336063).
+- (d) is of an amount up to $6,000 for each 12-month period of care provided; and
+- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $30,000 and the total value of all gifts allowable under [regulation 9](#DLM336063).
 
 (3) If the person being means assessed and that person's spouse or partner are both in long-term residential care, then the value of any gift in recognition of care gifted jointly by that person and that person's spouse or partner in respect of the care they both received from the same person may be apportioned equally between the person being means assessed and that person's spouse or partner.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 19 September 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/265-social-security-long-term-residential-care-amendment-regulations-2005.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2005 (SR 2005/265).
-- Regulation 9A(1): amended, on 31 July 2009, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/206-social-security-long-term-residential-care-amendment-regulations-no-3-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2009 (SR 2009/206).
-- Regulation 9A(2)(d): amended, on 31 July 2009, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/206-social-security-long-term-residential-care-amendment-regulations-no-3-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2009 (SR 2009/206).
-- Regulation 9A(2)(e): amended, on 31 July 2009, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/206-social-security-long-term-residential-care-amendment-regulations-no-3-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2009 (SR 2009/206).
+- Regulation 9A(1): amended, on 1 July 2011, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011 (SR 2011/180).
+- Regulation 9A(2)(d): amended, on 1 July 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011 (SR 2011/180).
+- Regulation 9A(2)(e): amended, on 1 July 2011, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011 (SR 2011/180).
 
 </details>
 
@@ -587,7 +587,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Long-term Residential Care) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -628,6 +628,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/180-social-security-long-term-residential-care-amendment-regulations-no-3-2011.md) (SR 2011/180)
+
 [Social Security (Long-term Residential Care) Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/9-social-security-long-term-residential-care-amendment-regulations-2011.md) (SR 2011/9)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/447-social-security-long-term-residential-care-amendment-regulations-no-4-2010.md) (SR 2010/447)
@@ -639,8 +641,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) (SR 2010/23)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) (SR 2009/403)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/206-social-security-long-term-residential-care-amendment-regulations-no-3-2009.md) (SR 2009/206)
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/24-social-security-long-term-residential-care-amendment-regulations-2009.md) (SR 2009/24)
 
