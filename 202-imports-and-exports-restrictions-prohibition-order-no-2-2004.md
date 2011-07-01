@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2004-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2004
+**Version as at:** 1 July 2011
 
 Dame Sian Elias, Administrator of the Government
 
@@ -60,6 +60,8 @@ This order comes into force on the 28th day after the date of its notification i
 
 In this order, unless the context otherwise requires,—
 
+**Act** means the [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md#DLM137587)
+
 **annual certification** means a certificate provided annually to New Zealand by an importing State that—
 
 - (a) specifies the intended use of the chemicals; and
@@ -87,11 +89,6 @@ In this order, unless the context otherwise requires,—
 
 **importation** means the arrival in New Zealand in any manner, whether lawfully or unlawfully, from a point outside New Zealand, and **import** and **imported** have corresponding meanings
 
-**Minister** means,—
-
-- (a) in [clauses 7](#DLM271754), [9](#DLM271756), and [10](#DLM271757), the Minister for the Environment; and
-- (b) in [clauses 11](#DLM271758) and [13](#DLM271762), the Minister of Commerce
-
 **Rotterdam chemical** means a chemical to which the Rotterdam Convention applies and which is listed in [Schedule 2](#DLM271764)
 
 **Rotterdam Convention** means the Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade, done at Rotterdam on 10 September 1998; and includes the Annexes to the Convention, and any amendments to, or substitutions of, those documents that are or will become binding on New Zealand
@@ -118,6 +115,13 @@ In this order, unless the context otherwise requires,—
 - (a) intended to be disposed of by any of the methods specified in Part 4 of Schedule 3; or
 - (b) required, by any law of New Zealand, to be disposed of by any of the methods specified in Part 4 of Schedule 3.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4 **Act**: inserted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 4 **Minister**: revoked, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 ### Exportation of chemicals and wastes
 
 <a id="DLM271749"></a>
@@ -140,18 +144,24 @@ The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, s
 
 <a id="DLM271754"></a>
 
-#### 7 When Stockholm chemical may be exported
+#### 7 When Stockholm chemical other than waste may be exported
 
-(1) A Stockholm chemical may be exported from New Zealand if the Minister has consented to the exportation.
+(1) A person may export a Stockholm chemical (other than waste) from New Zealand if the EPA grants the person a permit authorising the export of the chemical.
 
-(2) Subject to subclause (3), the Minister may consent to the exportation of a Stockholm chemical if—
+(2) The EPA must grant a permit authorising the exportation of the Stockholm chemical if—
 
-- (a) it is exported to—
-  - (i) a State that is a Stockholm Party and that is permitted to use that chemical under Annex A or Annex B of the Stockholm Convention; or
+- (a) the chemical is exported to—
+  - (i) a State that is a Stockholm Party and that is permitted to use the chemical under Annex A or B of the Stockholm Convention; or
   - (ii) a State that is not a Stockholm Party and that has provided an annual certification to New Zealand; and
-- (b) it is exported otherwise in conformity with New Zealand’s obligations under the Stockholm Convention.
+- (b) the chemical is exported in accordance with New Zealand's obligations under the Stockholm Convention.
 
-(3) A Stockholm chemical that is a waste may only be exported in accordance with consent given under [clause 11(3)](#DLM271758).
+(3) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: substituted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM271755"></a>
 
@@ -166,17 +176,17 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 #### 9 When Rotterdam chemical may be exported
 
-(1) A Rotterdam chemical may be exported to a Rotterdam Party that has given notification of a final or interim decision to consent to import the chemical, if the Minister has consented to its exportation.
+(1) A Rotterdam chemical may be exported to a Rotterdam Party that has given notification of a final or interim decision to consent to import the chemical, if the EPA grants a permit authorising its exportation.
 
-(2) The Minister may consent to the exportation of a chemical referred to in subclause (1) if—
+(2) The EPA must consent to the exportation of a chemical referred to in subclause (1) if—
 
 - (a) the exporter has complied with any conditions imposed by the importing party; and
 - (b) the chemical has been labelled with information that advises of the risks or hazards that the chemical poses to human health or the environment or states where information about those risks or hazards can be obtained; and
 - (c) the export is otherwise in conformity with New Zealand’s obligations under the Rotterdam Convention.
 
-(3) A Rotterdam chemical may be exported to a Rotterdam Party that has not given notification of a final or interim decision concerning the importation of the chemical if the Minister has consented to the exportation.
+(3) A Rotterdam chemical may be exported to a Rotterdam Party that has not given notification of a final or interim decision concerning the importation of the chemical if the EPA grants a permit authorising the exportation.
 
-(4) The Minister may consent to the exportation of a chemical referred to in subclause (3) if—
+(4) The EPA must consent to the exportation of a chemical referred to in subclause (3) if—
 
 - (a) any of the following applies:
   - (i) the chemical, at the time of importation, is registered as a chemical in the importing Rotterdam Party; or
@@ -185,26 +195,48 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 - (b) the chemical has been labelled with information that advises of the risks or hazards that the chemical poses to human health or the environment or states where information about those risks or hazards can be obtained; and
 - (c) the export is otherwise in conformity with New Zealand’s obligations under the Rotterdam Convention.
 
+(5) Despite subclauses (2) and (4), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(1): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 9(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 9(3): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 9(4): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 9(5): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM271757"></a>
 
 #### 10 When banned chemical or severely restricted chemical may be exported
 
-(1) A banned chemical or severely restricted chemical may be exported to a Rotterdam Party if the Minister has consented to the exportation.
+(1) A banned chemical or severely restricted chemical may be exported to a Rotterdam Party if the EPA grants a permit authorising the exportation.
 
-(2) The Minister may consent to the exportation of a chemical referred to in subclause (1) if—
+(2) The EPA must consent to the exportation of a chemical referred to in subclause (1) if—
 
 - (a) an export notification for that chemical has been provided to, and acknowledged by, the importing Rotterdam Party in accordance with Article 12 of the Rotterdam Convention; and
 - (b) the exporter has provided all information necessary for New Zealand to comply with the information requirements for export notification under Article 12 and Annexes I and V of the Rotterdam Convention; and
 - (c) the chemical has been labelled with information that advises of the risks or hazards that the chemical poses to human health or the environment or states where information about those risks or hazards can be obtained; and
 - (d) the export is otherwise in conformity with New Zealand’s obligations under the Rotterdam Convention.
 
+(3) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(1): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 10(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 10(3): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 <a id="DLM271758"></a>
 
 #### 11 When waste may be exported
 
-(1) A hazardous waste or household waste may be exported if the Minister has consented to the exportation.
+(1) A person may export hazardous waste or household waste (including waste that is, or contains, a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the export of the waste.
 
-(2) Subject to subclause (3), the Minister may consent to the exportation of any hazardous waste or household waste if—
+(2) Subject to subclause (3), the EPA must grant the permit if—
 
 - (a) the waste will be exported to a qualifying destination; and
 - (b) any of the following applies:
@@ -214,7 +246,7 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 - (c) the waste can be disposed of or managed in an environmentally sound and efficient manner in the importing State; and
 - (d) exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
 
-(3) The Minister may consent to the exportation of any hazardous waste or household waste that comprises or contains a Stockholm chemical if—
+(3) The EPA must grant a permit authorising the exportation of any hazardous waste or household waste that comprises or contains a Stockholm chemical if—
 
 - (a) the requirements set out in subclause (2) are met; and
 - (b) the exportation is in accordance with Article 6(1)(d) of the Stockholm Convention.
@@ -223,6 +255,17 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 - (a) has not prohibited the importation of the waste; and
 - (b) has consented in writing to the specific import in question.
+
+(5) Despite subclauses (2) and (3), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(1): substituted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 11(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 11(3): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 11(5): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 ### Importation of wastes
 
@@ -236,15 +279,25 @@ The importation of wastes is prohibited, except as provided in [clause 13](#DLM2
 
 #### 13 When waste may be imported
 
-(1) A hazardous waste or household waste may be imported if the Minister has consented to the importation.
+(1) A person may import hazardous waste or household waste if the EPA grants a permit authorising the importation.
 
-(2) The Minister may consent to the importation of a hazardous waste or household waste if—
+(2) The EPA must grant a permit authorising the importation of a hazardous waste or household waste if—
 
 - (a) the waste—
   - (i) is imported from a Basel Party or a Waigani Party that does not have the technical capacity and the necessary facilities, capacity, or suitable disposal sites to dispose of the waste in an environmentally sound and efficient manner; or
   - (ii) is required as a raw material for any recycling or recovery industry in New Zealand; or
   - (iii) is imported in accordance with any criteria decided by the Basel Parties; and
 - (b) the importation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
+
+(3) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(1): substituted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 13(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 13(3): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM271763"></a>
 
@@ -671,30 +724,6 @@ Methods of disposal that may lead to resource recovery, recycling, reclamation, 
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM272506"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on the 28th day after the date of its notification in the *Gazette*. Broadly, the order—
-
-- subsumes the [Import and Exports (Restrictions) Prohibition Order 2004](../../../act/public/1988/157-import-control-act-1988.md#DLM137587) (the **first 2004 order**), which it revokes; and
-- subsumes a part (clause 7 and Schedule 1 of the Customs Export Prohibition Order 2002) (the **2002 customs order**), and revokes that part of that order; and
-- subsumes the Import Control (Wastes) Conditional Prohibition Order 1994 (the **1994 wastes order**), which it revokes; and
-- creates new provisions for controlling the export of 12 pesticides and industrial chemicals characterised as Persistent Organic Pollutants (**POPs**).
-
-The outcome of these changes is that in this single order there are now assembled the following controls over the movement of certain chemicals and wastes that New Zealand is obliged to impose in fulfilment of its obligations under a number of international conventions:
-
-- controls over the export of POPs (in acordance with the 2001 Stockholm Convention on Persistent Organic Pollutants):
-- controls over the export of certain hazardous chemicals (in accordance with the 1998 Rotterdam Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade). These provisions are carried over from the first 2004 order:
-- controls over the export and import of certain wastes (in accordance with the 1989 Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and Their Disposal). These provisions are carried over, with changes, from the 1994 wastes order in relation to the import of wastes, and from the 2002 customs order in relation to the export of wastes.
-
-Copies of the conventions mentioned above are available for inspection free of charge at the head offices, and on or though the websites, of the following departments:
-
-- Ministry of Economic Development (www.med.govt.nz):
-- Ministry for the Environment (www.mfe.govt.nz).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 July 2004.
@@ -703,9 +732,9 @@ Date of notification in *Gazette*: 1 July 2004.
 
 ### 1 General
 
-This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004. The reprint incorporates all the amendments to the order as at 2 July 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -715,7 +744,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -743,3 +772,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290)
