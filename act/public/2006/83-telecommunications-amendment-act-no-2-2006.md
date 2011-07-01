@@ -9,9 +9,17 @@ assent: "2006-12-18"
 
 # Telecommunications Amendment Act (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/83/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 **Assent:** 18 December 2006
+
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -36,6 +44,10 @@ This Act is the Telecommunications Amendment Act (No 2) 2006.
 #### 3 Principal Act amended
 
 This Act amends the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960).
+
+OIC
+
+[Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960)
 
 <a id="DLM401950"></a>
 
@@ -1955,9 +1967,10 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > (1) The Minister may recommend the making of an Order in Council under section 156S(1) only if the Minister is satisfied, at the time of making the recommendation, that—
 >
 > - (a) a reasonable period of time has elapsed since the commencement of the Telecommunications Amendment Act 2006 to enable the telecommunications industry to establish its own complaints resolution system; and
-> - (b) either of the following applies:
+> - (b) any of the following applies:
 >   - (i) no industry-based complaints resolution system has been established during that period; or
->   - (ii) an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X.
+>   - (ii) an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X; or
+>   - (iii) the provisions are necessary to implement Government policy.
 >
 > (2) The Minister may not recommend the making of an Order in Council under section 156S(1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
 >
@@ -1971,13 +1984,23 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > - (b) provides for the appointment of a consumer complaints adjudicator; and
 > - (c) imposes a consumer complaints levy on applicable service providers to fund the costs of the consumer complaints adjudicator.
 >
+> #### 156UA Appointment of consumer complaints system
+>
+> (1) The Minister may, by notice in the *Gazette*,—
+>
+> - (a) appoint a system to be a consumer complaints system under this Part (with or without conditions) for a term specified by the Minister; and
+> - (b) set rules for the system; and
+> - (c) set rules about the funding of the system.
+>
+> (2) To avoid doubt, this Part does not preclude the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part.
+>
 > #### 156V Interpretation
 >
 > In this Part, unless the context otherwise requires,—
 >
 > **applicable service provider** means a service provider to whom a consumer complaints system applies
 >
-> **consumer** means a person who is an end-user of a telecommunications service
+> **consumer** means a person who is an end-user of a telecommunications service, and includes an owner or occupier for the purposes of complaints under subpart 3 of Part 4
 >
 > **consumer complaints adjudicator** means the person or entity appointed under section 156Z
 >
@@ -1995,13 +2018,21 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 >
 > #### 156X Objectives of consumer complaints system
 >
-> A consumer complaints system has the following objectives:
+> (1) When considering appointing a system under this Part, the Minister must have regard to the following considerations in light of the principles listed in subsection (2):
 >
-> - (a) to ensure that complaints by consumers against applicable service providers are investigated in a fair, timely, and effective manner:
-> - (b) to ensure that, if possible in the circumstances, complaints are dealt with reasonably promptly:
-> - (c) to ensure that all reasonable steps are taken to investigate complaints:
-> - (d) to ensure that complainants are advised of the progress in investigating their complaints:
-> - (e) to ensure that complaints are resolved satisfactorily and any remedies or sanctions imposed on the applicable service provider concerned are appropriate in the circumstances.
+> - (a) whether the system has an appropriate purpose:
+> - (b) whether the applicant has undertaken reasonable consultation on the system with members or potential members of the system, and persons (or their representatives) likely to be substantially affected by the system:
+> - (c) whether the applicant's directors and senior managers are competent to manage a consumer complaints system:
+> - (d) whether the rules about the system are adequate and comply with the principles listed in subsection (2).
+>
+> (2) The principles are as follows:
+>
+> - (a) accessibility:
+> - (b) independence:
+> - (c) fairness:
+> - (d) accountability:
+> - (e) efficiency:
+> - (f) effectiveness.
 >
 > #### 156Y Requirements for consumer complaints system
 >
@@ -2013,6 +2044,33 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > - (d) comply with any other requirements prescribed by regulations made under this Act.
 >
 > (2) A consumer complaints system may provide for the development of codes of practice relating to consumer complaints.
+>
+> (3) Any codes of practice must be available for inspection by the public, free of charge,—
+>
+> - (a) at the system's head office (during ordinary office hours); and
+> - (b) on an Internet site in an electronic form that is publicly available at all reasonable times.
+>
+> #### 156YA Obligation to publish rules
+>
+> The person responsible for an appointed consumer complaints system must make copies of the rules about the system available for inspection by the public, free of charge,—
+>
+> - (a) at the system's head office (during ordinary office hours); and
+> - (b) on an Internet site in an electronic form that is publicly available (at all reasonable times).
+>
+> #### 156YB Duty to notify change to rules
+>
+> The person responsible for an appointed consumer complaints system must notify the Minister if the person wishes to change the rules about the system.
+>
+> #### 156YC Minister's consideration of change of rules
+>
+> (1) After receiving a notification under section 156YB, the Minister may notify the person responsible for a system that the Minister—
+>
+> - (a) approves the change; or
+> - (b) considers the proposed change is not adequate and does not comply with the principles listed in section 156X(2).
+>
+> (2) If subsection (1)(b) applies, the rule change must not be made.
+>
+> (3) If the Minister does not notify the person responsible for the system in accordance with subsection (1) within 45 working days of the notification of the change of rules, the change is treated as having been approved by the Minister.
 >
 > ### Subpart 2 Consumer complaints adjudicator
 >
@@ -2097,6 +2155,8 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 >
 > (1) A complainant or an applicable service provider may appeal to a District Court if the complainant or applicable service provider is dissatisfied with the consumer complaints adjudicator's final determination of a complaint.
 >
+> (1A) For the avoidance of doubt, an appeal under subsection (1) cannot be made by either party after a binding settlement has been agreed to.
+>
 > (2) An appeal under subsection (1) must be brought within 20 working days after the date of the final determination.
 >
 > (3) In determining an appeal under subsection (1), the District Court has all the powers, duties, and functions the consumer complaints adjudicator had in relation to the matter concerned; and may—
@@ -2161,6 +2221,12 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > - (c) adequate and appropriate consideration of submissions.
 >
 > (4) A failure to comply with this section does not affect the validity of any Order in Council or regulations made.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: amended, on 1 July 2011, by [section 26(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27)
+
+</details>
 
 <a id="DLM403331"></a>
 
@@ -3034,12 +3100,18 @@ s [59](#DLM403335)
 >
 > (3) Before determining the application, the commission must give the access provider who made the application a reasonable opportunity to amend it in light of any submissions received by the Commission under this clause.
 
-**Legislative history**
+**Notes**
 
-24 June 2006 Introduction (Bill 62-1)
+### 1 General
 
-29 June 2006 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Telecommunications Amendment Act (No 2) 2006. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
-28 November 2006 Reported from Finance and Expenditure Committee (Bill 62-2)
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
-12 December 2006 Second reading, committee of the whole House, third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27): [section 26(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142)
