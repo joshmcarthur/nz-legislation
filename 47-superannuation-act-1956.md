@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 25 October 1956
 
@@ -1177,7 +1177,7 @@ The following must from time to time be paid out of the Fund:
 (3) For the purposes of this Act, an entity is controlled by the Fund if—
 
 - (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant approved financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
+- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
 - (c) the Fund can control directly or indirectly the composition of the Board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
 (4) This section limits [section 15B(5)(b)](#DLM446287), but does not limit [section 15B(5)(a)](#DLM446287) or [(c)](#DLM446287).
@@ -1187,6 +1187,7 @@ The following must from time to time be paid out of the Fund:
 <details><summary>Amendment history</summary>
 
 - Sections 15A to 15O were inserted, as from 2 October 2001, by [section 7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* [section 2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* [section 28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) of that Act, which allows the Minister to enter into transitional agreements. *See* [Part 2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
+- Section 15K(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 </details>
 
@@ -9721,7 +9722,7 @@ The board may delegate any of the functions or powers of the board or the Author
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Act 1956. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Government Superannuation Fund Act 1956. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9730,6 +9731,8 @@ Relevant provisions of any amending enactments that contain transitional, saving
 This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
