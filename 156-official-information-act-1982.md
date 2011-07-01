@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 17 December 1982
 
@@ -1469,8 +1469,6 @@ As from the close of 30 June 1988—
 
 Abortion Supervisory Committee
 
-Accounting Standards Review Board
-
 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
 
 Airways Corporation of New Zealand Limited
@@ -1498,6 +1496,8 @@ Education Authorities (as defined in [section 2(1)](https://github.com/joshmcart
 Electricity Corporation of New Zealand Limited
 
 Energy Efficiency and Conservation Authority
+
+External Reporting Board
 
 Financial Markets Authority
 
@@ -1605,7 +1605,7 @@ Winston Churchill Memorial Trust Board
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Accounting Standards Review Board: inserted, on 28 September 1993, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (1993 No 106).
+- Schedule 1 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Air New Zealand Limited: repealed, on 12 May 1989, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966): repealed, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section 6 of the Local Government Act 2002): inserted, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
@@ -1635,6 +1635,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Early Childhood Development Unit Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Emergency Protection Authorities appointed for the purposes of the Industries Development Commission Act 1961: repealed, on 13 June 1987, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) of the Temporary Safeguard Authorities Act 1987 (1987 No 88).
 - Schedule 1 Energy Efficiency and Conservation Authority: inserted, on 1 July 2000, by [section 41](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55735) of the Energy Efficiency and Conservation Act 2000 (2000 No 14).
+- Schedule 1 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Fibre Testing Laboratories Limited: repealed, on 26 June 1989, by section 27(2) of the Wool Testing Authority Dissolution Act 1988 (1988 No 166).
 - Schedule 1 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Fiordland Marine Guardians: inserted, on 21 April 2005, by [section 29](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341276) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005 (2005 No 36).
@@ -1844,7 +1845,7 @@ Winston Churchill Memorial Trust Board
 
 ### 1 General
 
-This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Official Information Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1884,6 +1885,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
