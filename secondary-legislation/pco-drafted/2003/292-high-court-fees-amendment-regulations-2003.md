@@ -2,6 +2,7 @@
 title: "High Court Fees Amendment Regulations 2003"
 work: "secondary-legislation/pco-drafted/2003/292"
 number: "SR 2003/292"
+made: "2003-10-20"
 gazetted: "2003-10-23"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2003-10-23"
 
 # High Court Fees Amendment Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/292/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/292/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
 
@@ -89,43 +96,34 @@ Regulation [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 #### 6 Schedule amended
 
-The Schedule of the principal regulations is amended by revoking items 5 and 6, and substituting the following items:
+<details><summary>Amendment history</summary>
 
-> |  |  |  |  |
-> | --- | --- | --- | --- |
-> | 5 | Determination of setting down date for a proceeding on the standard track— |  |  |
-> |  | (a) | in the case of a public law proceeding | 650 |
-> |  | (b) | in the case of any other proceeding on the standard track | 2,200 |
-> | 6 | Determination of hearing date for appeal— |  |  |
-> |  | (a) | if appeal arises out of a public law proceeding | 470 |
-> |  | (b) | if appeal arises out of any other proceeding | 1,900. |
+- Regulation 6: revoked, on 1 July 2011, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/163-high-court-fees-amendment-regulations-2011.md) of the High Court Fees Amendment Regulations 2011 (SR 2011/163).
+
+</details>
+
+*\[Revoked\]*
 
 Diane Morcom,
 
 Clerk of the Executive Council.
 
-<a id="DLM220666"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 24 November 2003, amend the [High Court Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md). The amendments do not change the amounts of the fees payable in the High Court, but align the principal regulations with the [High Court Amendment Rules 2003](280-high-court-amendment-rules-2003.md#DLM216867), which come into force on the same date.
-
-The [High Court Amendment Rules 2003](280-high-court-amendment-rules-2003.md#DLM216867) discontinue the filing of a certain notice (a praecipe) by which a party sets a proceeding down for hearing. At present, the party who files a praecipe has to pay a setting down fee. On the commencement of these regulations, the existing setting down fee will be payable by reference to the determination of the hearing date in the case of an appeal, and by reference to the determination of the setting down date in the case of a proceeding on the standard track. The standard track covers all proceedings other than—
-
-- • applications for summary judgment; and
-- • originating applications; and
-- • applications concerning company liquidations; and
-- • bankruptcy petitions; and
-- • appeals under Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
-
-The fee must be paid by the tenth working day after the setting down date or, in the case of appeals, by the tenth day after the hearing date is determined, and, in both cases, no later than the working day before the commencement of the hearing.
-
-However, the fee is not payable if, before the due date, the Registrar is notified that the proceeding or the appeal has been settled, discontinued, or abandoned.
-
-The party who files a praecipe is, under the existing regulations, also responsible for the payment of hearing fees. That responsibility is now expressly allocated to plaintiffs, applicants, or appellants.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in Gazette: 23 October 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the High Court Fees Amendment Regulations 2003. The eprint incorporates all the amendments to the regulations as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+High Court Fees Amendment Regulations 2011 (SR 2011/163): [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/163-high-court-fees-amendment-regulations-2011.md)
