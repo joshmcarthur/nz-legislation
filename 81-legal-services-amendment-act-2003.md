@@ -9,9 +9,23 @@ assent: "2003-10-21"
 
 # Legal Services Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/81/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/81-legal-services-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/81/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2011
 
 **Assent:** 21 October 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Legal Services Amendment Act 2003: repealed, on 1 July 2011, pursuant to [section 145](../2011/4-legal-services-act-2011.md#DLM3143017) of the Legal Services Act 2011 (2011 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -123,6 +137,18 @@ The principal Act is amended by inserting, after section [117A](https://github.c
 >
 > (3) All assets and liabilities of a District Legal Aid Committee, and all records of the Committee, vest in the Agency at the close of the day before the date on which the Legal Services Amendment Act 2003 comes into force.
 
-**Legislative history**
+**Notes**
 
-16 October 2003 Divided from Statutes Amendment Bill (No 3), third reading
+### 1 General
+
+This is an eprint of the Legal Services Amendment Act 2003. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Legal Services Act 2011 (2011 No 4): [section 145](../2011/4-legal-services-act-2011.md#DLM3143017)
