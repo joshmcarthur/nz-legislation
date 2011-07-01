@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 26 June 1975
 
@@ -910,8 +910,6 @@ The Ministry of Education.
 
 The Ministry for the Environment.
 
-The Ministry of Fisheries.
-
 The Ministry of Foreign Affairs and Trade.
 
 The Ministry of Health.
@@ -948,6 +946,7 @@ The Treasury.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md#DLM3698300) of the Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011 (SR 2011/137).
 - Schedule 1 Part 1: amended, on 29 March 2011, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
 - Schedule 1 Part 1: amended, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Schedule 1 Part 1: amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
@@ -1053,8 +1052,6 @@ The Treasury.
 
 The Accident Compensation Corporation.
 
-Accounting Standards Review Board
-
 The Agricultural Pests Destruction Council.
 
 Airways Corporation of New Zealand Limited.
@@ -1105,6 +1102,8 @@ Crown Health Financing Agency
 
 Crown Research Institutes
 
+Dispute Resolution Services Limited
+
 District Health Boards
 
 District Health Boards New Zealand Incorporated
@@ -1123,7 +1122,9 @@ The Electricity Corporation of New Zealand
 
 Energy Efficiency and Conservation Authority
 
-The Environmental Risk Management Authority
+The Environmental Protection Authority
+
+External Reporting Board
 
 Families Commission
 
@@ -1166,8 +1167,6 @@ Law Commission
 Learning Media Limited
 
 Learning State Limited
-
-The Legal Services Agency
 
 The Maori Heritage Council
 
@@ -1327,7 +1326,11 @@ Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823306) of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
+- Schedule 1 Part 2: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Schedule 1 Part 2: amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 1 Part 2: amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Schedule 1 Part 2: amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 - Schedule 1 Part 2: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 2: amended, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
@@ -1924,7 +1927,7 @@ The Wellington Regional Water Board.
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Ombudsmen Act 1975. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1934,7 +1937,17 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823300) (SR 2011/229)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
+
+[Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011](../../../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md#DLM3698300) (SR 2011/137)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
+
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
+
+Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
 
 [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) (SR 2011/66)
 
