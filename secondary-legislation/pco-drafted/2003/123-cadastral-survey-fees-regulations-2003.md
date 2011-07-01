@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Cadastral Survey (Fees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2010-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2010
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -94,7 +94,7 @@ These regulations come into force on 1 July 2003.
 The chief executive may authorise the refund or waiver of a fee, or part of a fee, payable under these regulations—
 
 - (a) if the fee is payable during, and in relation to, the introduction of a new system or change to the system for processing matters in respect of which fees are payable under these regulations; or
-- (b) if the cost of the work involved in a particular case is substantially lower than the fee payable in that case.
+- (b) if the cost of the work involved in a particular case is substantially lower than the fee payable in that case; or
 - (c) to encourage the lodgement of digital cadastral survey datasets; or
 - (d) to recognise any over-recovery of fees in previous financial years.
 
@@ -126,7 +126,7 @@ The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2010, by [regulation 6](../2010/109-cadastral-survey-fees-amendment-regulations-2010.md#DLM2931309) of the Cadastral Survey (Fees) Amendment Regulations 2010 (SR 2010/109).
+- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/184-cadastral-survey-fees-amendment-regulations-2011.md#DLM3721705) of the Cadastral Survey (Fees) Amendment Regulations 2011 (SR 2011/184).
 
 </details>
 
@@ -134,18 +134,18 @@ The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 
 ### Part 1 Determining compliance with standards and integrating new cadastral surveys into cadastre
 
-| **For determining compliance with standards and for integration into cadastre under section 9(a) and (d) of Act** |  | **Fee** <br>**($)** |
+| **For determining compliance with standards and for integration into cadastre under section 9(a) and (d) of Act** |  | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 243 |
-| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 144 |
-| 3 | Cadastral survey dataset without survey information for a unit title development that creates 1 or more parcels | 109 |
-| 4 | Cadastral survey dataset for a cross-lease | 128 |
-| 5 | Cadastral survey dataset that places a boundary mark and does not create a parcel | 46 |
+| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 492 |
+| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 223 |
+| 3 | Cadastral survey dataset without survey information for a unit title development that creates 1 or more parcels | 197 |
+| 4 | Cadastral survey dataset for a cross-lease | 156 |
+| 5 | Cadastral survey dataset that places a boundary mark and does not create a parcel | 72 |
 | 6 | Cadastral survey dataset of survey information that does not place a boundary mark or create a parcel | No fee |
-| 7 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 40 |
-| 8 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a lease); and<br>- (b) not defined by permanent structure boundaries | 19 |
-| 9 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a cross-lease); and<br>- (b) defined by permanent structure boundaries | 24 |
-| 10 | Cadastral survey dataset that is resubmitted after being requisitioned | 101 |
+| 7 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 82 |
+| 8 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a lease); and<br>- (b) not defined by permanent structure boundaries | 36 |
+| 9 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a cross-lease); and<br>- (b) defined by permanent structure boundaries | 51 |
+| 10 | Cadastral survey dataset that is resubmitted after being requisitioned | 119 |
 
 <a id="DLM3075216"></a>
 
@@ -153,7 +153,7 @@ The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 
 |  |  |
 | --- | --- |
-|  | **Fee** <br>**($)** |
+|  | **Fee ($)** |
 | For subsequent auditing (under [section 7(1)(j)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142449) of the Act) of compliance with standards set under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Act after an initial audit has found non-compliance | 130 per hour or part of an hour |
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
@@ -166,7 +166,7 @@ Date of notification in *Gazette*: 29 May 2003.
 
 ### 1 General
 
-This is a reprint of the Cadastral Survey (Fees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cadastral Survey (Fees) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -178,7 +178,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -206,6 +206,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Cadastral Survey (Fees) Amendment Regulations 2011](../2011/184-cadastral-survey-fees-amendment-regulations-2011.md#DLM3721711) (SR 2011/184)
 
 [Cadastral Survey (Fees) Amendment Regulations 2010](../2010/109-cadastral-survey-fees-amendment-regulations-2010.md#DLM2931314) (SR 2010/109)
 
