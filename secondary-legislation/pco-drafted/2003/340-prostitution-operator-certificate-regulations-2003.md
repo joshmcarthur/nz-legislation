@@ -10,9 +10,9 @@ gazetted: "2003-12-04"
 
 # Prostitution (Operator Certificate) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/340/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -307,8 +307,15 @@ The certificate that I am applying for is the certificate that must be held by e
 
 | **$** |  |  |
 | --- | --- | --- |
-| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 205 |
-| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 25 |
+| 1 | On an application, under [section 35](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197891) of the Act, for the issue of an operator certificate | 247.70 |
+| 2 | On an application, under [section 38(4)](../../../act/public/2003/28-prostitution-reform-act-2003.md#DLM197895) of the Act, for the issue of a replacement certificate | 30.20 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 1: amended, on 1 July 2011, by [regulation 4(1)](../2011/167-prostitution-operator-certificate-fees-amendment-regulations-2011.md#DLM3743513) of the Prostitution (Operator Certificate) (Fees) Amendment Regulations 2011 (SR 2011/167).
+- Schedule 2 item 2: amended, on 1 July 2011, by [regulation 4(2)](../2011/167-prostitution-operator-certificate-fees-amendment-regulations-2011.md#DLM3743513) of the Prostitution (Operator Certificate) (Fees) Amendment Regulations 2011 (SR 2011/167).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -320,7 +327,7 @@ Date of notification in *Gazette*: 4 December 2003.
 
 ### 1 General
 
-This is a reprint of the Prostitution (Operator Certificate) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Prostitution (Operator Certificate) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -360,5 +367,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Prostitution (Operator Certificate) (Fees) Amendment Regulations 2011](../2011/167-prostitution-operator-certificate-fees-amendment-regulations-2011.md#DLM3743506) (SR 2011/167)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
