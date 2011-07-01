@@ -10,9 +10,9 @@ gazetted: "1998-07-28"
 
 # Hazardous Substances and New Organisms (Methodology) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/217/en/1998-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/217/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 1998
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This order is administered by the Ministry for the Environment.
 
-Pursuant to [section 9(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382998) of the Hazardous Substances and New Organisms Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
+Pursuant to [section 9(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382998) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -76,7 +76,14 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 
 ##### Role of Authority
 
-- 1 The Authority, or any committee appointed under [clause 43](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386543) of Schedule 1 of the Act and responsible for making decisions under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Act, must consistently apply this methodology when making decisions.
+- 1 The Authority, or any committee appointed by the Authority and responsible for making decisions under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Act, must consistently apply this methodology when making decisions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: amended, on 1 July 2011, by [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
+
 - 2(1) The Authority must ensure that its chief executive and staff provide administrative, scientific, and technical support to the Authority in its functions, including the application of controls under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Act.
 - (2) In relation to applications and decision-making, the Authority—
   - (a) must inform applicants (as far as practicable) of the provisions of the Act and this methodology and, where relevant, of the need to obtain approvals under other enactments:
@@ -106,7 +113,14 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 
 ##### Role of advisory committees
 
-- 6 The Authority may appoint advisory committees in accordance with [clause 42](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386541) of Schedule 1 of the Act to advise it on any matter relating to its responsibilities under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Act and, in particular, the Authority may appoint a committee to be known as Nga Kaihautu Tikanga Taiao to advise it on issues that may arise in taking into account the matters referred to in [sections 6(d) and 8](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382993) of the Act.
+- 6(1) The Authority may appoint a committee under [clause 14 of Schedule 5](../../../act/public/2004/115-crown-entities-act-2004.md#DLM331147) of the Crown Entities Act 2004 to advise it on any matter relating to its responsibilities under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Act.
+- (2) The Authority may seek the advice of the Māori Advisory Committee established by [section 18](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366865) of the Environmental Protection Authority Act 2011 on issues that may arise in taking into account the matters referred to in [sections 6(d)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382993) and [8](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382997) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6: substituted, on 1 July 2011, by [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM2877204"></a>
 
@@ -154,7 +168,7 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 
 <a id="DLM2877206"></a>
 
-##### Evaluation of risks costs and benefits
+##### Evaluation of risks, costs, and benefits
 
 - 12 When evaluating assessment of risks associated with the substance or organism in an application, the Authority must take into account—
   - (a) the nature of the adverse effects; and
@@ -180,7 +194,7 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 ##### Experts
 
 - 17 The chief executive of the Authority or the Authority may appoint experts to review the information contained in applications, including the risk assessments and proposals for risk management.
-- 18(1) The applicant must be informed of the Authority's intention to appoint an expert (but not the name of the intended expert) before the release of any information contained in the application to that expert and the Authority must take into account any comments by the applicant before proceeding to appoint an expert and release information.
+- 18(1) The applicant must be informed of the Authority's intention to appoint an expert (but not the name of the intended expert) before the release of any information contained in the application to that expert, and the Authority must take into account any comments by the applicant before proceeding to appoint an expert and release information.
 - (2) The applicant may withdraw the application at any time.
 - 19 Any expert appointed under clause 17 may be required by the Authority to appear at a hearing of the application concerned, to present any material provided by them, and be questioned on that material.
 
@@ -197,7 +211,7 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 ##### Decision-making
 
 - 21 Decisions by the Authority must be in accordance with the specific requirements of the Act and the regulations made under the Act.
-- 22(1) The Authority must evaluate risks, costs, and, where applicable, benefits taking into account—
+- 22(1) The Authority must evaluate risks, costs, and, where applicable, benefits, taking into account—
   - (a) the nature and characteristics of the substance or organism; and
   - (b) the applicant's assessments and, where applicable, proposals for the management of the risks concerned; and
   - (c) any submissions received; and
@@ -237,11 +251,11 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 
 <a id="DLM2877212"></a>
 
-##### Aggregation and comparison of risks costs and benefits
+##### Aggregation and comparison of risks, costs, and benefits
 
-- 34 When evaluating the combined impact of risks, costs, and benefits the Authority must, as far as possible,—
-  - (a) combine groups of risks, costs, and benefits using common units of measurement, including, where applicable, monetary valuations; and
-  - (b) use other techniques where common units are not possible, including, the identification of dominant risks (being risks that may have a deciding influence), and the ranking of risks in order of significance.
+- 34 When evaluating the combined impact of risks, costs, and benefits, the Authority must, as far as possible,—
+  - (a) combine groups of risks, costs, and benefits using common units of measurement, including where applicable, monetary valuations; and
+  - (b) use other techniques where common units are not possible, including the identification of dominant risks (being risks that may have a deciding influence), and the ranking of risks in order of significance.
 
 <a id="DLM2877213"></a>
 
@@ -267,14 +281,6 @@ The methodology set out in the [Schedule](#DLM254576) is the methodology to be u
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM255828"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 29 July 1998, establishes the methodology to be used by the Environmental Risk Management Authority in making decisions under [Part 5](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383157) of the Hazardous Substances and New Organisms Act 1996.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 July 1998.
@@ -283,9 +289,9 @@ Date of notification in *Gazette*: 28 July 1998.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms (Methodology) Order 1998. The reprint incorporates all the amendments to the order as at 29 July 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances and New Organisms (Methodology) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -295,7 +301,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -323,3 +329,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
