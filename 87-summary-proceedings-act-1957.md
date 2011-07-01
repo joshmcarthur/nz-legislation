@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 July 2011
 
 **Assent:** 24 October 1957
 
@@ -8748,6 +8748,8 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 |  |  | 127(4) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | 131A(1) |  | Offences relating to possession of objectionable publications and involving knowledge. |
 | Finance Act 1915 |  | 65 |  | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
+| [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) |  | 137E |  | Contravening banning order |
+|  |  | 137J |  | Breaching orders |
 | [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) |  | 41 |  | False statements. |
 | Fisheries Act 1996 |  | 231(1) and (2) |  | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
 |  |  | 233(1) |  | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
@@ -8871,6 +8873,7 @@ The enactments specified in [Schedule 3](#DLM314549) are hereby amended in the m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2011, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Schedule 1 Part 2: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 2: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -9756,7 +9759,7 @@ Section 5 does not apply to the following legal proceedings:
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 10 May 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -9783,6 +9786,8 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722)
 
 [Summary Proceedings Amendment Act 2010](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044500) (2010 No 87)
+
+Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
