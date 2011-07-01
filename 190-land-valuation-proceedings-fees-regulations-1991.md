@@ -10,9 +10,9 @@ gazetted: "1991-09-05"
 
 # Land Valuation Proceedings Fees Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/190/en/1991-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/190/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 1991
+**Version as at:** 1 July 2011
 
 Catherine A Tizard, Governor-General
 
@@ -68,31 +68,26 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 [r 2](#DLM148839)
 
-|  |  |  | **($)** |
+|  |  |  | **$** |
 | --- | --- | --- | --- |
-| 1 | Filing application for consent to a transaction to which Part 2 or Part 2A of the Land Settlement Promotion and Land Acquisition Act 1952 applies, or any application under that Act for an order declaring whether or not any land is farm land within the meaning of that Act |  | 200 |
-| 2 | Hearing application for consent to a transaction to which Part 2 or Part 2A of the Land Settlement Promotion and Land Acquisition Act 1952 applies |  | 750 |
+| 1 | Filing application for consent to a transaction to which Part 2 or Part 2A of the Land Settlement Promotion and Land Acquisition Act 1952 applies, or any application under that Act for an order declaring whether or not any land is farm land within the meaning of that Act |  | 241.70 |
+| 2 | Hearing application for consent to a transaction to which Part 2 or Part 2A of the Land Settlement Promotion and Land Acquisition Act 1952 applies |  | 906.30 |
 | 3 | Hearing— |  |  |
 |  | (a) | any objection included in a list of objections filed under section 21 of the Valuation of Land Act 1951 (including any such objection made pursuant to [section 94(2)](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM387441) of the Estate and Gifts Duties Act 1968 or to [section 43(2)](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md#DLM400356) of the Stamp and Cheque Duties Act 1971): |  |
-|  |  | for each such objection | 22 |
+|  |  | for each such objection | 26.60 |
 |  | (b) | any other claim, objection, application (not being an application described in clause 1 or clause 2 of this schedule), or other proceedings filed under [section 21](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948: |  |
-|  |  | for each such claim, objection, application, or other proceeding | 22 |
+|  |  | for each such claim, objection, application, or other proceeding | 26.60 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule item 1: amended, on 1 July 2011, by [regulation 4(1)](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736895) of the Land Valuation Proceedings Fees Amendment Regulations 2011 (SR 2011/164).
+- Schedule item 2: amended, on 1 July 2011, by [regulation 4(2)](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736895) of the Land Valuation Proceedings Fees Amendment Regulations 2011 (SR 2011/164).
+- Schedule item 3(a): amended, on 1 July 2011, by [regulation 4(3)](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736895) of the Land Valuation Proceedings Fees Amendment Regulations 2011 (SR 2011/164).
+- Schedule item 3(b): amended, on 1 July 2011, by [regulation 4(3)](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736895) of the Land Valuation Proceedings Fees Amendment Regulations 2011 (SR 2011/164).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
-
-<a id="DLM3624550"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 8 October 1991, prescribe the fees payable in respect of proceedings before Land Valuation Tribunals.
-
-The hearing fee payable in respect of an application for consent to a transaction to which Part 2 or Part 2A of the Land Settlement Promotion and Land Acquisition Act 1952 applies is increased from $400 to $750.
-
-The hearing fee payable in respect of any claim or objection and any other application or proceeding is increased from $20 to $22.
-
-All of the fees prescribed by these regulations are inclusive of goods and services tax.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -102,7 +97,7 @@ Date of notification in *Gazette*: 5 September 1991.
 
 ### 1 General
 
-This is a reprint of the Land Valuation Proceedings Fees Regulations 1991. The reprint incorporates all the amendments to the regulations as at 6 September 1991, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Valuation Proceedings Fees Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -142,3 +137,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Land Valuation Proceedings Fees Amendment Regulations 2011](../2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md#DLM3736888) (SR 2011/164)
