@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2010-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 26 August 1993
 
@@ -55,7 +55,7 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 
 **authorised person** means a person for the time being appointed an authorised person under [section 103](#DLM316059)
 
-**Authority** means the Environmental Risk Management Authority established under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+**Authority** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **biosecurity clearance** means a clearance under [section 26](#DLM315292) for the entry of goods into New Zealand
 
@@ -273,7 +273,7 @@ and includes an acting chief executive
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **Authority**: inserted, on 29 July 1998, by [section 128(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417045) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **Authority**: substituted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) **biosecurity control area**: substituted, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **border infringement offence**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) **confine**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -6220,7 +6220,7 @@ Despite section 8, no biosecurity clearance may be given under section 26 of the
 
 ### 1 General
 
-This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6260,6 +6260,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
