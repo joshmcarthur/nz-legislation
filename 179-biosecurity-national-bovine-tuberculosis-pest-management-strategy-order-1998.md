@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2011-05-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 May 2011
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -80,6 +80,8 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **herd of origin** means the herd with which a cattle beast or a deer is, for the time being, grazing
 
+**identification system** has the meaning given to it in the [Biosecurity (Animal Identification Systems) Regulations 1999](../1999/125-biosecurity-animal-identification-systems-regulations-1999.md#DLM284288)
+
 **infected herd** means a herd that includes, or has included, 1 or more animals—
 
 - (a) that has reacted positively to an approved test for bovine tuberculosis; or
@@ -120,6 +122,7 @@ and, in respect of that herd, the information available from the subsequent test
 - Clause 2(1) **cattle**: amended, on 26 May 2011, by [clause 4](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696907) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011 (SR 2011/151).
 - Clause 2(1) **herd**: substituted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **herd of origin**: inserted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **identification system**: inserted, on 1 July 2011, by [clause 4](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765120) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 2(1) **person in charge**: inserted, on 30 September 2004, by [clause 3(3)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **test**: inserted, on 30 September 2004, by [clause 3(4)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
 - Clause 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
@@ -142,17 +145,22 @@ The organism *Mycobacterium bovis*, the cause of the disease of bovine tuberculo
 
 #### 5 Objectives of strategy
 
-(1) The primary objective of the strategy is to reduce, by 30 June 2013, the tuberculosis annual period prevalence rate to 0.2% or less (no more than 2 infected herds to every 1 000 uninfected herds).
+(1) The strategy's primary objective is to establish the feasibility of eradicating endemic bovine tuberculosis from vectors across a representative range of New Zealand terrains by achieving the following during the strategy's term:
 
-(2) The progress objectives of the strategy are to—
+- (a) the eradication of bovine tuberculosis from vectors over at least 2.5 million hectares of tuberculosis vector risk areas, including 2 extensive forest areas representing relatively difficult operational terrain:
+- (b) continued freedom from the infection of vectors with bovine tuberculosis in areas where bovine tuberculosis is considered to have been eradicated from vectors:
+- (c) eradication of, and continued freedom from, bovine tuberculosis enabling the classification of the areas described in paragraphs (a) and (b) as tuberculosis vector free areas:
+- (d) the prevention of bovine tuberculosis being established in possums in tuberculosis vector free areas.
 
-- (a) prevent, from 1 July 2004, the establishment of infected vector populations within tuberculosis vector free areas:
-- (b) increase, by 30 June 2006, the area in which the annual period prevalence rate of infected herds is 0.2% or less (no more than 2 infected herds to every 1 000 uninfected herds) to at least 226 000 sq km:
-- (c) reduce, by 30 June 2009, the mean annual number of infected vector-related breakdowns in tuberculosis vector risk areas to a rate of 1.2% or less (no more than 12 breakdowns to every 1 000 uninfected herds).
+(2) The strategy's secondary objective, to be achieved while achieving the primary objective, is to keep at the lowest possible level, and at no greater than 0.4% throughout the term of the strategy, the national annual bovine tuberculosis infected herd period prevalence calculated as follows:
+
+- (a) add the number of infected herds at the start of a financial year to the number of infected herds coming to notice during the financial year; and
+- (b) divide the sum by the total number of herds; and
+- (c) express the quotient as a percentage.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5: substituted, on 30 September 2004, by [clause 4](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283072) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 5: substituted, on 1 July 2011, by [clause 5](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765124) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 
 </details>
 
@@ -183,11 +191,12 @@ The management agency responsible for implementing the strategy is the Animal He
 
 #### 7 Term of strategy
 
-The strategy remains in force until 30 June 2013.
+The strategy remains in force until 30 June 2026.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7: substituted, on 30 September 2004, by [clause 6](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283076) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 7: amended, on 1 July 2011, by [clause 6](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765125) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 
 </details>
 
@@ -519,7 +528,7 @@ The strategy remains in force until 30 June 2013.
 
 #### 16 Obligation to supply information
 
-(1) This clause applies to—
+(1) Subclause (2) applies to—
 
 - (a) a veterinarian:
 - (b) a person who owns or occupies land on which a herd is farmed or kept:
@@ -540,14 +549,27 @@ The strategy remains in force until 30 June 2013.
 - (b) changes in the composition of a herd; or
 - (c) the location of cattle or deer.
 
+(2A) Subclauses (2B) and (2C) apply to the operator of—
+
+- (a) an identification system for cattle or deer; or
+- (b) a system for identifying cattle or deer established by or under an enactment other than the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
+
+(2B) The Board may require the operator to provide it with information to enable it to monitor the distribution of bovine tuberculosis and the location and movement of cattle or deer.
+
+(2C) The operator must provide the Board with the information that the Board specifies.
+
 (3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 16(1): amended, on 1 July 2011, by [clause 8(1)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 - Clause 16(1)(j): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 16(1)(k): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 16(1)(l): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 16(2): substituted, on 30 September 2004, by [clause 15](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283606) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 16(2A): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 16(2B): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
+- Clause 16(2C): inserted, on 1 July 2011, by [clause 8(2)](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765133) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011 (SR 2011/150).
 
 </details>
 
@@ -661,7 +683,7 @@ Date of notification in the *Gazette*: 30 June 1998.
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 26 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -703,6 +725,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order (No 2) 2011](../2011/151-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3696900) (SR 2011/151)
+
+[Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2011](../2011/150-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM3765113) (SR 2011/150)
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675)
 
