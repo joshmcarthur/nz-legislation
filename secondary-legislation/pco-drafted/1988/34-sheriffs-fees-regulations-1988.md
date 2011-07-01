@@ -10,9 +10,9 @@ gazetted: "1988-03-10"
 
 # Sheriffs' Fees Regulations 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/34/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/34/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2005
+**Version as at:** 1 July 2011
 
 Paul Reeves, Governor-General
 
@@ -182,11 +182,11 @@ The fee specified in clause 1 of the Schedule is inclusive of goods and services
 
 #### 1
 
-For every warrant on writ of sale, writ of arrest, attachment, or other process, including the application, execution, and return: $920.
+For every warrant on writ of sale, writ of arrest, attachment, or other process, including the application, execution, and return: $1,111.70.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 1: amended, on 1 January 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/321-sheriffs-fees-amendment-regulations-1997.md) of the Sheriffs' Fees Amendment Regulations 1997 (SR 1997/321).
+- Schedule clause 1: amended, on 1 July 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/171-sheriffs-fees-amendment-regulations-2011.md) of the Sheriffs' Fees Amendment Regulations 2011 (SR 2011/171).
 
 </details>
 
@@ -220,7 +220,7 @@ Date of notification in *Gazette*: 10 March 1988.
 
 ### 1 General
 
-This is a reprint of the Sheriffs' Fees Regulations 1988. The reprint incorporates all the amendments to the regulations as at 21 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sheriffs' Fees Regulations 1988. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -261,8 +261,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Sheriffs' Fees Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/171-sheriffs-fees-amendment-regulations-2011.md) (SR 2011/171)
+
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
 [Sheriffs' Fees Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/168-sheriffs-fees-amendment-regulations-2004.md) (SR 2004/168)
-
-[Sheriffs' Fees Amendment Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/321-sheriffs-fees-amendment-regulations-1997.md) (SR 1997/321)
