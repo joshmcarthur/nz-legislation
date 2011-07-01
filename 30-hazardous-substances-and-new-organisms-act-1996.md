@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2010-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 10 June 1996
 
@@ -55,9 +55,9 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
-**approved form** means a form approved by the Authority under [section 11(fa)](#DLM383104)
+**approved form** means a form approved by the Authority under [section 11(1)(fa)](#DLM383104)
 
-**Authority** means the Environmental Risk Management Authority established under [section 14](#DLM383113)
+**Authority** or **EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **bioaccumulation** means accumulation within the tissues of living organisms
 
@@ -375,6 +375,8 @@ and **explosion** has a corresponding meaning
 
 - Section 2(1) **aerodrome**: repealed, on 20 April 2010, by [section 4(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852881) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) **approved form**: inserted, on 31 December 2000, by [section 3(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 2(1) **approved form**: amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 2(1) **Authority** or **EPA**: substituted, on 1 July 2011, by [section 4](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719008) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) **building**: amended, on 31 March 2005, pursuant to [section 415(1)](../2004/72-building-act-2004.md#DLM309091) of the Building Act 2004 (2004 No 72).
 - Section 2(1) **conditional release approval**: substituted, on 20 April 2010, by [section 4(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852881) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) **conditionally released new organism**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -645,7 +647,7 @@ and the Minister shall have regard to those submissions and comments.
 - (fa) approve forms for applications under [Part 5](#DLM383157):
 - (fb) give directions as to the disposal of persistent organic pollutants:
 - (fc) approve standards for containment facilities:
-- (g) carry out any powers, functions, and duties conferred on it by or under this Act or any other enactment.
+- (g) carry out any powers, functions, and duties conferred on it by or under this Act.
 
 (2) The Authority must, before exercising the function specified in subsection (1)(fc), consult the persons whom the Authority considers are representative of the classes of person who are likely to have an interest in the standards.
 
@@ -657,6 +659,7 @@ and the Minister shall have regard to those submissions and comments.
 - Section 11(1)(fb): inserted, on 23 December 2004, by [section 5](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198999) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 11(1)(fc): inserted, as section 11(1)(fb), on 30 October 2003, by [section 7(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 11(1)(fc) paragraph number: substituted, on 20 September 2007, by [section 4(1)](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968315) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 11(1)(g): amended, on 1 July 2011, by [section 5](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719013) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 11(2): added, on 30 October 2003, by [section 7(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 11(2): amended, on 20 April 2010, by [section 6](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852887) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 11(3): added, as section 11(2), on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -690,78 +693,121 @@ Any enforcement officer may, in relation to the powers, functions, and duties sp
 
 <a id="DLM383112"></a>
 
-## Part 4 Environmental Risk Management Authority
+## Part 4 Administrative provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: substituted, on 1 July 2011, by [section 6](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719014) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
 
 <a id="DLM383113"></a>
 
 #### 14 Establishment of Authority
 
-(1) There is hereby established an Authority to be called the Environmental Risk Management Authority.
-
-(2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 14(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 14(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14: repealed, on 1 July 2011, by [section 7](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719016) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383115"></a>
 
 #### 15 Membership of Authority
 
-(1) The Authority must have no fewer than 6, and no more than 8, members.
-
-(2) Members of the Authority are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-(3) Members of the Authority hold office for 5 years or any shorter period stated in the notice of appointment.
-
-(4) Subsection (3) applies despite [section 32(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329959) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15: repealed, on 1 July 2011, by [section 7](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719016) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383117"></a>
 
 #### 16 Eligibility for appointment as member of Authority
 
-(1) When considering whether a person is suitable to be appointed as a member of the Authority, the Minister shall ensure that the membership includes a balanced mix of knowledge and experience in matters likely to come before the Authority.
-
-(2) In subsection (1), **matters** includes matters relating to the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and tikanga Māori.
-
-(3) Subsection (1) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 16(2): added, on 30 October 2003, by [section 8](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214997) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 16(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 16: repealed, on 1 July 2011, by [section 7](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719016) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383121"></a>
 
 #### 17 Restriction on Ministerial direction
 
-The Minister may not give a direction under [section 104](../2004/115-crown-entities-act-2004.md#DLM330352) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Authority under [Part 5](#DLM383157) or [Part 6A](#DLM384633) of this Act.
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Authority under [Part 5](#DLM383157) or [Part 6A](#DLM384633) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 17: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 17: amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 17: amended, on 22 December 2005, by [section 5](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363414) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 </details>
 
 <a id="DLM383124"></a>
 
-#### 18 Further provisions applying in respect of Authority
+#### 18 EPA may appoint committees
 
-The provisions set out in [Schedule 1](#DLM386047) shall apply in respect of the Authority.
+(1) A committee must include at least 1 member of the EPA.
+
+(2) A person must not be appointed as a member of a committee unless the Minister has approved the appointment.
+
+(3) [Clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004 applies to the EPA subject to subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 1 July 2011, by [section 8](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719017) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
+
+<a id="DLM3872114"></a>
+
+#### 18A Committee may appoint and delegate functions to subcommittee
+
+(1) A committee appointed by the EPA under [clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004 may appoint a subcommittee to hear and decide an application to which [section 19(2)(b)](#DLM383125) applies.
+
+(2) For the purpose of subsection (1), the committee may delegate a power delegated to the committee under [section 19(2)(b)](#DLM383125) to the subcommittee.
+
+(3) A subcommittee is a committee for the purposes of [clause 15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 1 July 2011, by [section 8](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719017) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
+
+<a id="DLM3872115"></a>
+
+#### 18B Composition of subcommittee
+
+(1) The majority of members of a subcommittee appointed under [section 18A](#DLM3872114) must be members of the committee that appointed the subcommittee.
+
+(2) The subcommittee need not include a member of the EPA.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 1 July 2011, by [section 8](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719017) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
+
+<a id="DLM3872116"></a>
+
+#### 18C Qualification for appointment to committee or subcommittee
+
+A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM383125) must consist of persons who collectively have particular knowledge of, and expertise in, the subject matter of the application before the committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 1 July 2011, by [section 8](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719017) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
 
 <a id="DLM383125"></a>
 
@@ -776,14 +822,12 @@ The provisions set out in [Schedule 1](#DLM386047) shall apply in respect of the
 (2) The Authority may delegate in writing, on such terms and conditions as the Authority thinks fit,—
 
 - (a) the power to conduct a rapid assessment under any of [sections 35](#DLM383526), [38BA](#DLM2914227), [42](#DLM383571), [42A](#DLM383572), [42B](#DLM383574), or [42C](#DLM2914239) to any person, whether or not that person is a member of the Authority:
-- (b) the power to hear and decide any other application made under [Part 5](#DLM383157) or [Part 6A](#DLM384633) to any committee appointed for that purpose in accordance with [Schedule 1](#DLM386047):
+- (b) the power to hear and decide any other application made under [Part 5](#DLM383157) or [Part 6A](#DLM384633) to any committee appointed for that purpose in accordance with the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
 - (ba) the power to assess and approve an application under [section 38I(1)](#DLM383553) for the release of a qualifying organism to the responsible chief executive:
 - (bb) the power to determine whether a medicine or veterinary medicine is a qualifying medicine or qualifying veterinary medicine to the responsible chief executive:
 - (bc) the power to review and amend controls under [section 38L](#DLM383559) in relation to qualifying medicines and qualifying veterinary medicines to the responsible chief executive:
 - (bd) the power to impose controls under [section 45(2)](#DLM383582) in relation to a genetically modified human cell to which [section 55](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215827) of the Hazardous Substances and New Organisms Amendment Act 2003 applies:
-- (c) the power to decide any application for permission or other matter under [Parts 11 to 16](#DLM385162) to—
-  - (i) any employee of the Ministry of Agriculture and Forestry, or of any person specified in [section 97](#DLM384649), with relevant experience in the subject matter of the application; or
-  - (ii) if there is no employee with that relevant experience, any other person with that relevant experience, whether or not that person is a member of the Authority:
+- (c) *\[Repealed\]*
 - (ca) the power to grant an extension of an exemption under [section 25C(2)](#DLM383175) to—
   - (i) any employee of a person specified in [section 97](#DLM384649) with relevant experience; or
   - (ii) if there is no employee with relevant experience, any other person with relevant experience, whether or not that person is a member of the Authority:
@@ -811,7 +855,7 @@ The provisions set out in [Schedule 1](#DLM386047) shall apply in respect of the
 
 (6) Every delegation under subsection (2) must be available for public inspection at the office of the Authority during ordinary office hours.
 
-(7) [Sections 73 to 76](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 do not apply to the Authority.
+(7) [Sections 73 to 76](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 do not apply to the Authority's functions, powers, or duties under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -820,12 +864,13 @@ The provisions set out in [Schedule 1](#DLM386047) shall apply in respect of the
 - Section 19(2): amended, on 20 April 2010, by [section 7(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)(a): amended, on 20 April 2010, by [section 7(4)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)(a): amended, on 30 October 2003, by [section 9(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214999) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)(b): amended, on 1 July 2011, by [section 9(1)](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719022) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 19(2)(b): amended, on 22 December 2005, by [section 6(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363415) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 19(2)(ba): inserted, on 30 October 2003, by [section 9(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214999) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 19(2)(bb): inserted, on 30 October 2003, by [section 9(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214999) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 19(2)(bc): inserted, on 30 October 2003, by [section 9(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214999) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 19(2)(bd): inserted, on 30 October 2003, by [section 9(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214999) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(c): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)(c): repealed, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 19(2)(ca): inserted, on 23 December 2004, by [section 6](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199400) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 19(2)(cb): inserted, on 20 April 2010, by [section 7(5)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)(d): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
@@ -840,6 +885,7 @@ The provisions set out in [Schedule 1](#DLM386047) shall apply in respect of the
 - Section 19(5A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(6): added, on 31 December 2000, by [section 6(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(7): amended, on 1 July 2011, by [section 9(2)](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719022) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
 
@@ -955,7 +1001,7 @@ The Authority may from time to time request any person who in the Authority's op
 
 <details><summary>Amendment history</summary>
 
-- Part 4A: inserted, on 30 October 2003, by [section 11](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215401) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Part 4A: repealed, on 1 July 2011, by [section 10](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719023) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
 
@@ -963,55 +1009,49 @@ The Authority may from time to time request any person who in the Authority's op
 
 #### 24A Establishment of Nga Kaihautu Tikanga Taiao
 
-This section establishes a committee to be called Nga Kaihautu Tikanga Taiao.
-
 <details><summary>Amendment history</summary>
 
-- Section 24A: inserted, on 30 October 2003, by [section 11](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215401) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24A: repealed, on 1 July 2011, by [section 10](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719023) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383151"></a>
 
 #### 24B Function of Nga Kaihautu Tikanga Taiao
 
-(1) The function of Nga Kaihautu Tikanga Taiao is to provide advice and assistance to the Authority as sought by the Authority on matters relating to policy, process, and applications.
-
-(2) The advice and assistance must be given from the Māori perspective and come within terms of reference set by the Authority for Nga Kaihautu Tikanga Taiao.
-
 <details><summary>Amendment history</summary>
 
-- Section 24B: inserted, on 30 October 2003, by [section 11](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215401) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24B: repealed, on 1 July 2011, by [section 10](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719023) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383153"></a>
 
 #### 24C Appointment and remuneration of members and chair
 
-(1) The Authority must appoint not fewer than 4 and not more than 8 members of Nga Kaihautu Tikanga Taiao.
-
-(2) The Authority must appoint one of the members to be the chairperson of Nga Kaihautu Tikanga Taiao.
-
-(3) The members of Nga Kaihautu Tikanga Taiao are entitled to be paid remuneration at a rate set by the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 24C: inserted, on 30 October 2003, by [section 11](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215401) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24C: repealed, on 1 July 2011, by [section 10](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719023) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383155"></a>
 
 #### 24D Review of terms of reference
 
-The Authority must, at intervals of not more than 3 years, review the terms of reference set by it for Nga Kaihautu Tikanga Taiao.
-
 <details><summary>Amendment history</summary>
 
-- Section 24D: inserted, on 30 October 2003, by [section 11](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215401) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24D: repealed, on 1 July 2011, by [section 10](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719023) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM383157"></a>
 
@@ -2033,12 +2073,14 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 The Authority, when making a decision under [section 45](#DLM383582), must have regard to,—
 
-- (a) in the case of an application made under [section 40(1)(b)](#DLM383566) to genetically modify an organism, the matters specified in regulations made under [section 41](#DLM383570); and
-- (b) in the case of all applications made under [section 40(1)(b)](#DLM383566), the matters specified in [section 37](#DLM383528).
+- (a) in the case of an application made under [section 40](#DLM383566) to genetically modify an organism in containment, the matters specified in regulations made under [section 41](#DLM383570); and
+- (b) in the case of all applications made under [section 40](#DLM383566) to develop a new organism in containment, the matters specified in [section 37](#DLM383528).
 
 <details><summary>Amendment history</summary>
 
 - Section 43: substituted, on 30 October 2003, by [section 24](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215441) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 43(a): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 43(b): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
 
@@ -2046,10 +2088,16 @@ The Authority, when making a decision under [section 45](#DLM383582), must have 
 
 #### 44 Additional matters to be considered on applications for importing and field testing of organisms
 
-The Authority, when making a decision under [section 45](#DLM383582), on an application made under [section 40(1)(a) or (c)](#DLM383566), shall have regard to—
+The Authority, when making a decision under [section 45](#DLM383582), on an application made under [section 40](#DLM383566) to import a new organism into, or field test a new organism in, containment, must have regard to—
 
 - (a) the matters in [section 37](#DLM383528); and
 - (b) the ability of the organism to escape from containment.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+</details>
 
 <a id="DLM383579"></a>
 
@@ -2087,7 +2135,7 @@ The Authority, when making a decision under [section 45](#DLM383582), on an appl
 
 - (a) approve the application if—
   - (i) the application is for one of the purposes specified in [section 39(1)](#DLM383562); and
-  - (ii) after taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in [section 43](#DLM383576) (for applications made under [section 40(1)(b)](#DLM383566)) or the matters in [section 44](#DLM383578) (for applications made under section 40(1)(a) or (c)), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
+  - (ii) after taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in [section 43](#DLM383576) (for application to develop a new organism in containment) or the matters in [section 44](#DLM383578) (for applications to import a new organism into, or field test a new organism in, containment), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
   - (iii) the Authority is satisfied that the organism can be adequately contained; or
 - (b) decline the application in any other case.
 
@@ -2107,7 +2155,7 @@ The Authority, when making a decision under [section 45](#DLM383582), on an appl
 <details><summary>Amendment history</summary>
 
 - Section 45(1): amended, on 20 April 2010, by [section 13](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852896) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 45(1)(a)(ii): amended, on 30 October 2003, by [section 26(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215444) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 45(1)(a)(ii): substituted, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 45(2): substituted, on 31 December 2000, by [section 17](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79533) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 45(4): added, on 30 October 2003, by [section 26(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215444) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 
@@ -2900,7 +2948,7 @@ A hearing of any application need not be held unless—
 - (a) any person; or
 - (b) the chief executive of the Authority—
 
-may at any time request the Authority to decide whether there are grounds for reassessing any new organism in containment, any conditionally released new organism, any qualifying organism released with controls, or any hazardous substance where that organism or substance has previously been assessed by the Authority or where [Parts 11 to 16](#DLM385162) apply to that substance or organism.
+may at any time request the Authority to decide whether there are grounds for reassessing any new organism in containment, any conditionally released new organism, any qualifying organism released with controls, or any hazardous substance where that organism or substance has previously been assessed by the Authority.
 
 (2) Where any request has been made under subsection (1), the Authority may decide that grounds exist to reassess that substance or organism after taking into account that—
 
@@ -2914,6 +2962,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 <details><summary>Amendment history</summary>
 
+- Section 62(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 62(1): amended, on 30 October 2003, by [section 37(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215482) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 62(4): amended, on 20 April 2010, by [section 16(a)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 62(4): amended, on 20 April 2010, by [section 16(b)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
@@ -2928,7 +2977,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 #### 63 Reassessment
 
-(1) Any person or the chief executive of the Authority may request the Authority to proceed with a reassessment following a decision under [section 62(3)](#DLM384404).
+(1) Any person or the chief executive of the Authority may request the Authority to proceed with a reassessment following a decision under [section 62(2)](#DLM384404).
 
 (2) A reassessment under this section shall be deemed to be an application and shall be publicly notified in accordance with [section 53](#DLM384054) and—
 
@@ -2943,6 +2992,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 <details><summary>Amendment history</summary>
 
+- Section 63(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 63(2)(a): amended, on 2 July 2001, by [section 25](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79542) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 63(2)(c): amended, on 20 April 2010, by [section 17](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853400) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 63(2)(ca): inserted, on 30 October 2003, by [section 38(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215483) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -4192,13 +4242,13 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - (c) the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (d) the Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (e) the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft:
-- (f) the Director of Maritime Transport shall ensure that the provisions of this Act are enforced in or on any ship:
+- (f) the Director of Maritime New Zealand shall ensure that the provisions of this Act are enforced in or on any ship:
 - (g) the chief executive of the Ministry of Health shall ensure that the provisions of this Act are enforced where it is necessary to protect public health:
 - (h) the chief executive of any territorial authority—
   - (i) shall ensure that the provisions of this Act are enforced in or on any premises situated in the district of the territorial authority other than those premises specified in paragraphs (a) to (g):
   - (ii) may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-  - (iii) shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with [section 98](#DLM384669):
-  - (iv) shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g) in respect of any substances to which [Part 14](#DLM385633) applies.
+  - (iii) shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with [section 98](#DLM384669).
+  - (iv) *\[Repealed\]*
 
 (2) The chief executive of a regional council may—
 
@@ -4213,8 +4263,9 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - Section 97(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(d): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(e): amended, on 20 April 2010, by [section 24](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853409) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 97(1)(f): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 97(1)(f): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(1)(h)(iii): amended, on 22 December 2005, by [section 27(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97(1)(h)(iv): repealed, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by [section 27(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 </details>
@@ -5558,7 +5609,7 @@ The Governor-General may, by Order in Council,—
 
 #### 141 Procedure for making Orders in Council
 
-(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [section 55(7)](#DLM384069), [section 140(1)(i), (j), (m), or (n),](#DLM385106) or [section 140A](#DLM385115), or [section 160(1)(b), (c), or (d)](#DLM385194)), the Minister shall—
+(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [section 55(7)](#DLM384069), [section 140(1)(i), (j), (m), or (n),](#DLM385106) or [section 140A](#DLM385115)), the Minister shall—
 
 - (a) request the Authority to—
   - (i) do everything reasonably practicable on its part to advise all persons, who or which in its opinion may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
@@ -5574,6 +5625,7 @@ and the Minister shall have regard to those submissions and comments received in
 
 <details><summary>Amendment history</summary>
 
+- Section 141(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 141(1): amended, on 23 December 2004, by [section 16](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199418) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 141(1): amended, on 7 May 1999, by [section 15(1)(g)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 
@@ -8140,497 +8192,9 @@ An evaluation should be undertaken regarding possible control measures for chemi
 
 [s 18](#DLM383124)
 
-<a id="DLM3152967"></a>
-
-##### Membership
-
-*\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (1)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (2)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (3)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (4)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (5)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (6)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (7)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (8)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152968"></a>
-
-##### Remuneration and expenses of Authority members
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (9)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152969"></a>
-
-##### Meetings
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (10)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (11)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (12)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (13)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (14)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (15)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (16)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152970"></a>
-
-##### Disclosure of interest
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (17)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (18)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (19)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (20)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (21)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (22)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (23)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152971"></a>
-
-##### Execution of documents
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (24)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (25)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (26)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 26: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152972"></a>
-
-##### Powers to borrow, etc
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (27)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152974"></a>
-
-##### Chief executive
-
-- (28) The Authority shall appoint a chief executive, who shall not be a member of the Authority, to be responsible for the efficient and effective administration of the affairs of the Authority.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 28: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (29) [Section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004 applies to the appointment of a chief executive under clause 28.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 29: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152975"></a>
-
-##### Appointment of staff
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (30)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (31)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 31: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (32)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152976"></a>
-
-##### Liability of members and employees
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (33)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 33: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152977"></a>
-
-##### Personnel policy
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (34)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 34: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (35)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 35: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (36)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 36: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152978"></a>
-
-##### Superannuation or retiring allowances
-
-- (37)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 37: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (38) Notwithstanding anything in this Act, a person who, immediately before becoming an employee of the Authority, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall, for the purposes of that Act, be deemed to be employed in the Government service so long as that person continues to be an employee of the Authority; and that Act shall apply to that person in all respects as if that person's service as an employee of the Authority is Government service.
-- (39) Nothing in clause 38 entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
-- (40) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with clause 38, to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that employee, means the Authority.
-- (41)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 41: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152979"></a>
-
-##### Consultants, agents, etc
-
-- (42)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (43(1) The Authority may, from time to time, appoint a committee to hear and determine any application delegated to the committee under [section 19](#DLM383125).
-- (2) Any committee appointed under this clause may consist of—
-  - (a) members of the Authority and other persons with particular knowledge and expertise on the subject matter of the application; or
-  - (b) members of the Authority.
-- (3) The majority of members of a committee appointed in accordance with subclause (2)(a) shall be members of the Authority.
-- (4) Subclause (3) applies despite [clause 14(1)(b)](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004.
-- (5) For the avoidance of doubt, except as provided in subclause (4), [clauses 14](../2004/115-crown-entities-act-2004.md#DLM331147) and [15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004 apply to a committee appointed for the purposes of this section.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 43(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 1 clause 43(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (44)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 44: repealed, on 25 January 2005, by[section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-<a id="DLM3152980"></a>
-
-##### Funding
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (45)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 45: repealed, on 25 January 2005, by[section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (46)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 46: repealed, on 25 January 2005, by[section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-- (47)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 47: repealed, on 25 January 2005, by[section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1: repealed, on 1 July 2011, by [section 11](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719024) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
 </details>
 
@@ -9448,7 +9012,7 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 20 April 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances and New Organisms Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -9489,6 +9053,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Hazardous Substances and New Organisms Amendment Act 2011](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719003) (2011 No 16)
+
 [Hazardous Substances and New Organisms Amendment Act 2010](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852876) (2010 No 18)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
@@ -9506,8 +9072,6 @@ Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
 
 Building Act 2004 (2004 No 72): [sections 414](../2004/72-building-act-2004.md#DLM309090), [415(1)](../2004/72-building-act-2004.md#DLM309091)
 
