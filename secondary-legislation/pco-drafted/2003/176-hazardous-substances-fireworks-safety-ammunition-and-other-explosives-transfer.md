@@ -10,9 +10,9 @@ gazetted: "2003-07-31"
 
 # Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/176/en/2003-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/176/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2003
+**Version as at:** 1 July 2011
 
 Silvia Cartwright, Governor-General
 
@@ -52,11 +52,17 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
-**Authority** means the Environmental Risk Management Authority established under [section 14](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383113) of the Act
+**Authority** means the Environmental Protection Authority established by [section 7](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
 **criteria**, in relation to a subclass, means the criteria set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001
 
 **firework** has the same meaning as in [section 2(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Authority**: substituted, on 1 July 2011, by [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+</details>
 
 <a id="DLM198696"></a>
 
@@ -113,8 +119,8 @@ The substances described in [Schedules 1 to 3](#DLM198699) (fireworks, safety am
 
 | **UN Number** | **Description** | **Hazard classification** |
 | --- | --- | --- |
-| 0335 | Bouquets, coloured fires and lights, fountains, gerbs, lances, mines, port fires, roman candles, saxons, scintilettes, serpents, squibs (without reports), wheels, and other fireworks, that are within both of the following:<br>- (a) the criteria for subclass 1.3 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category G as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.3G |
-| 0336 | Bouquets, coloured fires and lights, fountains, gerbs, lances, mines, port fires, roman candles, saxons, scintilettes, serpents, squibs (without reports), wheels, and other fireworks, including amorces, ring caps, snaps for bonbon crackers, and crackshots, that are within both of the following:<br>- (a) paragraph (a) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category G as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4G |
+| 0335 | Bouquets, coloured fires and lights, fountains, gerbs, lances, mines, port fires, roman candles, saxons, scintilettes, serpents, squibs (without reports), wheels, and other fireworks that are within both of the following:<br>- (a) the criteria for subclass 1.3 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category G as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.3G |
+| 0336 | Bouquets, coloured fires and lights, fountains, gerbs, lances, mines, port fires, roman candles, saxons, scintilettes, serpents, squibs (without reports), wheels, and other fireworks, including amorces, ring caps, snaps for bonbon crackers, and crackshots that are within both of the following:<br>- (a) paragraph (a) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category G as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4G |
 | 0337 | Bouquets, coloured fires and lights, fountains, gerbs, lances, mines, port fires, roman candles, saxons, scintilettes, serpents, squibs (without reports), wheels, and other fireworks (including handblasters, streamer bombs, party poppers, and sparklers) that are within both of the following:<br>- (a) paragraph (b) or paragraph (c) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category S as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4S |
 
 <a id="DLM199201"></a>
@@ -125,7 +131,7 @@ The substances described in [Schedules 1 to 3](#DLM198699) (fireworks, safety am
 
 | **UN Number** | **Description** | **Hazard classification** |
 | --- | --- | --- |
-| 0012 | Ammunition consisting of a cartridge case fitted with a centre or rim fire primer, and containing both a propelling charge and a solid projectile, that is within both of the following:<br>- (a) paragraph (b) or paragraph (c) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category S as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4S |
+| 0012 | Ammunition consisting of a cartridge case fitted with a centre or rim fire primer, and containing both a propelling charge and a solid projectile that is within both of the following:<br>- (a) paragraph (b) or paragraph (c) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category S as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4S |
 |  | These articles are designed to be fired in weapons of calibre not larger than 19.1 mm. Shotgun cartridges of any calibre are included in this description. |  |
 | 0014 | Articles consisting of a cartridge case with a centre or rim fire primer, and a confined charge of smokeless or black powder (but not projectiles) used for training, saluting, or in starter pistols, or the like that are within both of the following:<br>- (a) paragraph (b) or paragraph (c) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category S as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4S |
 | 0044 | Articles consisting of a metal or plastics cap containing a small amount of primary explosive mixture that is readily ignited by impact, and that are within both of the following:<br>- (a) paragraph (b) or paragraph (c) of the criteria for subclass 1.4 as set out in the table in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001; and<br>- (b) the criteria for category S as set out in the table in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of Schedule 1 of the Hazardous Substances (Classification) Regulations 2001. | 1.4S |
@@ -356,7 +362,7 @@ The substances described in [Schedules 1 to 3](#DLM198699) (fireworks, safety am
 | Regulation 21 | The regulations apply as if regulation 21 were omitted and the following substituted: |
 |  | - 21 **Secondary identifiers for fireworks**<br>- In addition to any information required by regulations 10 and 18, a firework must be identified by the following information:<br>- (a) a description of the principal effect of the firework; and<br>- (b) a warning related to use. |
 | Regulation 52 | The regulations apply as if regulation 52 were omitted and the following substituted: |
-|  | - 52 **Signage requirements**<br>- (1) If fireworks are located in a building (but not in a particular room or compartment within it), there must be positioned at primary points of vehicular and pedestrian access to the building, and at primary points of vehicular and pedestrian access to land where the building is located, signage—<br>- (a) stating that fireworks are present; and<br>- (b) stating the general type of hazard; and<br>- (c) describing the general type of classification. |
+|  | - 52 **Signage requirements**<br>- If fireworks are located in a building (but not in a particular room or compartment within it), there must be positioned at primary points of vehicular and pedestrian access to the building, and at primary points of vehicular and pedestrian access to land where the building is located, signage—<br>- (a) stating that fireworks are present; and<br>- (b) stating the general type of hazard; and<br>- (c) describing the general type of classification. |
 
 | **Control—[Hazardous Substances (Disposal) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/119-hazardous-substances-disposal-regulations-2001.md) (SR 2001/119)** | **Changes to controls** |
 | --- | --- |
@@ -410,14 +416,6 @@ The substances described in [Schedules 1 to 3](#DLM198699) (fireworks, safety am
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM199214"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, provide for the transfer of existing fireworks, safety ammunition, and other explosives into the hazardous substances and new organisms (HSNO) regime. The substances themselves are described in [Schedules 1 to 3](#DLM198699). The controls that apply are specified in *[regulation 6](#DLM198698)* and some of the controls apply with changes (as set out in [Schedules 4 to 6](#DLM199205)).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 July 2003.
@@ -426,9 +424,9 @@ Date of notification in *Gazette*: 31 July 2003.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 August 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -438,7 +436,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -466,3 +464,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Environmental Protection Authority Act 2011 (2011 No 14): [section 53(3)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
