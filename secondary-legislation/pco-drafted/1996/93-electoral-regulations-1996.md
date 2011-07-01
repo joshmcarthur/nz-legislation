@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 July 2011
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Electoral Regulations 1996 are administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -232,18 +232,24 @@ Every request, under [section 83D(3)](../../../act/public/1993/87-electoral-act-
 
 (1) Every person is entitled to a copy of a printed main roll with its supplements, as one roll, on payment of a fee of—
 
-- (a) $25; or
-- (b) in any case where the Registrar of Electors is satisfied that the copy is required for a purpose that relates to an election or to the conduct of a poll that is required by or under an Act, $9.
+- (a) $30.20; or
+- (b) in any case where the Registrar of Electors is satisfied that the copy is required for a purpose that relates to an election or to the conduct of a poll that is required by or under an Act, $10.90.
 
-(2) The fee payable on each request for information, under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act, to be supplied on a computer-compiled list is $377 plus $2 for every 1 000 lines on the list.
+(2) The fee payable on each request for information, under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act, to be supplied on a computer-compiled list is $455.50 plus $2.40 for every 1 000 lines on the list.
 
-(3) The fee payable on each request for the supply of information, under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act, to be supplied on an electronic storage medium is $377 plus $35 for each such medium.
+(3) The fee payable on each request for the supply of information, under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act, to be supplied on an electronic storage medium is $455.50 plus $42.30 for each such medium.
 
 (4) Requests under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act must be processed in the order in which they are received, and their processing must not take priority over electoral roll maintenance work.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: substituted, on 18 March 2002, by [regulation 6](../2002/56-electoral-amendment-regulations-2002.md#DLM114787) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 13(1)(a): amended, on 1 July 2011, by [regulation 4(1)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(1)(b): amended, on 1 July 2011, by [regulation 4(2)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(2): amended, on 1 July 2011, by [regulation 4(3)(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(2): amended, on 1 July 2011, by [regulation 4(3)(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(3): amended, on 1 July 2011, by [regulation 4(4)(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(3): amended, on 1 July 2011, by [regulation 4(4)(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
 
 </details>
 
@@ -253,11 +259,13 @@ Every request, under [section 83D(3)](../../../act/public/1993/87-electoral-act-
 
 (1) When electoral information is to be supplied, in accordance with [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Act, on any electronic storage medium, the fee specified in subclause (2) is payable if the information is not required for the conduct of an election or a by-election, or the conduct of any poll that is required by or under an Act.
 
-(2) The fee referred to in subclause (1) is $377 plus $35 for each electronic storage medium.
+(2) The fee referred to in subclause (1) is $455.50 plus $42.30 for each electronic storage medium.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14: substituted, on 18 March 2002, by [regulation 6](../2002/56-electoral-amendment-regulations-2002.md#DLM114787) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 14(2): amended, on 1 July 2011, by [regulation 5(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739651) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 14(2): amended, on 1 July 2011, by [regulation 5(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739651) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
 
 </details>
 
@@ -265,9 +273,16 @@ Every request, under [section 83D(3)](../../../act/public/1993/87-electoral-act-
 
 #### 15 Purchase of habitation indexes
 
-The fee payable for a copy of a habitation index compiled under [section 108](../../../act/public/1993/87-electoral-act-1993.md#DLM309144) of the Act shall be $100:
+The fee payable for a copy of a habitation index compiled under [section 108](../../../act/public/1993/87-electoral-act-1993.md#DLM309144) of the Act shall be $120.80:
 
-provided that the fee shall be reduced to $30 if the Registrar of Electors is satisfied that the copy is required for any purpose relating to an election or poll that is required by or under any Act.
+provided that the fee shall be reduced to $36.30 if the Registrar of Electors is satisfied that the copy is required for any purpose relating to an election or poll that is required by or under any Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 1 July 2011, by [regulation 6(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739652) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 15 proviso: amended, on 1 July 2011, by [regulation 6(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739652) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+
+</details>
 
 <a id="DLM210035"></a>
 
@@ -2089,7 +2104,7 @@ Date of notification in *Gazette*: 9 May 1996.
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2101,7 +2116,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2129,6 +2144,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Electoral (Fees) Amendment Regulations 2011](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739643) (SR 2011/161)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [section 42](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461)
 
