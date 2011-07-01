@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 July 2011
 
 **Assent:** 27 May 1989
 
@@ -76,8 +76,6 @@ An Act—
 - (a) developed and issued under [section 21(1)(f)](#DLM157457); or
 - (b) approved for the purposes of this Act under [section 21(1)(g)](#DLM157457)
 
-**approved financial reporting standard** has the meaning given to that term by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
-
 **Authority** means the Broadcasting Standards Authority established by [section 20](#DLM157455)
 
 **broadcaster** means, subject to subsection (2), a person who broadcasts programmes
@@ -123,7 +121,7 @@ An Act—
 - (a) means 2 or more related sequential programmes; but
 - (b) does not include any news or current affairs programme
 
-**total revenue** means all income classified as revenue by the applicable financial reporting standard approved under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
+**total revenue** means all income classified as revenue by the applicable financial reporting standard issued under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **transmit on demand** means the transmission of content, by any means, made on the demand of a particular person for reception by that person
 
@@ -144,7 +142,7 @@ An Act—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **advertising programme**: substituted, on 8 July 1993, by [section 2](../1993/69-broadcasting-amendment-act-1993.md#DLM303777) of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 2(1) **approved financial reporting standard**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 2(1) **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **broadcaster**: substituted, on 28 August 1990, by [section 3(1)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 - Section 2(1) **content**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **election programme**: inserted, on 20 December 2007, by [section 4](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093328) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
@@ -154,6 +152,7 @@ An Act—
 - Section 2(1) **series**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) **total revenue**: inserted, on 20 September 2007, by [section 4(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 2(1) **total revenue**: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **transmit on demand**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(2): added, on 28 August 1990, by [section 3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
@@ -3108,7 +3107,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 ### 1 General
 
-This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3148,6 +3147,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
 Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
