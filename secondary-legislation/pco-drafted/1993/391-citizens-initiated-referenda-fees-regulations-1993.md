@@ -10,9 +10,9 @@ gazetted: "1993-12-16"
 
 # Citizens Initiated Referenda (Fees) Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/391/en/1993-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/391/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 1993
+**Version as at:** 1 July 2011
 
 Catherine A Tizard, Governor-General
 
@@ -44,7 +44,13 @@ Pursuant to [section 58](../../../act/public/1993/101-citizens-initiated-referen
 
 #### 2 Fee
 
-The fee that, under [section 6(2)(b)](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md#DLM318462) of the Citizens Initiated Referenda Act 1993, is required to accompany a proposal shall be $500.
+The fee that, under [section 6(2)(b)](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md#DLM318462) of the Citizens Initiated Referenda Act 1993, is required to accompany a proposal shall be $604.10.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: amended, on 1 July 2011, by [regulation 4](../2011/157-citizens-initiated-referenda-fees-amendment-regulations-2011.md#DLM3739619) of the Citizens Initiated Referenda (Fees) Amendment Regulations 2011 (SR 2011/157).
+
+</details>
 
 <a id="DLM184857"></a>
 
@@ -54,16 +60,6 @@ The fee prescribed by [regulation 2](#DLM184856) is inclusive of goods and servi
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-<a id="DLM184859"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 February 1994, prescribe the fee that is required to accompany every proposal for the promotion of an indicative referendum petition.
-
-The fee prescribed, which is payable on the submission of the proposal to the Clerk of the House of Representatives and which is inclusive of goods and services tax, is $500.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 16 December 1993.
@@ -72,7 +68,7 @@ Date of notification in *Gazette*: 16 December 1993.
 
 ### 1 General
 
-This is a reprint of the Citizens Initiated Referenda (Fees) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 17 December 1993, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizens Initiated Referenda (Fees) Regulations 1993. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -112,3 +108,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Citizens Initiated Referenda (Fees) Amendment Regulations 2011](../2011/157-citizens-initiated-referenda-fees-amendment-regulations-2011.md#DLM3739612) (SR 2011/157)
