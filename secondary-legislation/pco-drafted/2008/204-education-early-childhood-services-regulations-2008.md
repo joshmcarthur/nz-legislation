@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2009-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2009
+**Version as at:** 1 July 2011
 
 Anand Satyanand, Governor-General
 
@@ -99,11 +99,11 @@ In these regulations, unless the context otherwise requires,—
 **person responsible** means,—
 
 - (a) in relation to a licensed centre, 1 or more persons nominated for the purpose by the service provider; being persons who are directly involved in, and primarily responsible for, the day-to-day education and care, comfort, and health and safety of the children; and
-- (b) in relation to a licensed hospital-based education and care service, the person who—
-  - (i) has primary responsibility for—
+- (b) in relation to a licensed hospital-based education and care service, the person or persons who—
+  - (i) have primary responsibility for—
     - (A) the education of children participating in the service; and
     - (B) ensuring supervision of children in the activity room used as part of the service; and
-  - (ii) supports the health and safety and care of the children; and
+  - (ii) support the health and safety and care of the children; and
 - (c) in relation to a licensed home-based education and care service, the co-ordinator who has primary responsibility for—
   - (i) overseeing the education and care, comfort, and health and safety of the children; and
   - (ii) without limiting subparagraph (i), providing professional leadership and support to educators within the service
@@ -125,6 +125,9 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **limited attendance conditions**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 3 **limited attendance conditions licence**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 3 **person responsible** paragraph (a): amended, on 1 February 2009, by [regulation 4(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 3 **person responsible** paragraph (b): amended, on 1 July 2011, by [regulation 4(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 3 **person responsible** paragraph (b)(i): amended, on 1 July 2011, by [regulation 4(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 3 **person responsible** paragraph (b)(ii): amended, on 1 July 2011, by [regulation 4(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **supervisor**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -217,7 +220,7 @@ For the purpose of determining whether the individual who is the applicant and e
 (1) Every application for a licence to operate a centre must also be accompanied by—
 
 - (a) a floor plan of the buildings concerned and a site plan of the premises concerned, showing dimensions and clearly indicating the uses to which each part of the buildings and the entire premises (whether indoor or outdoor) will be put; and
-- (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618) and is suitable for use as a centre; and
+- (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618), and the requirements of [regulation 20A](#DLM3902707) (which relates to premises), and is suitable for use as a centre; and
 - (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
 - (d) evidence that the premises comply with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) in respect of their use as a centre; and
 - (e) if the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) applies, evidence that the premises comply with that Act in respect of their use as a centre and, if applicable, a copy of—
@@ -232,10 +235,23 @@ For the purpose of determining whether the individual who is the applicant and e
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1)(b): amended, on 1 July 2011, by [regulation 5](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773553) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 9(1)(b): amended, on 1 February 2009, by [regulation 5(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(e): substituted, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(f): revoked, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(2)(a): amended, on 1 February 2009, by [regulation 5(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+
+</details>
+
+<a id="DLM3902705"></a>
+
+#### 9A Additional requirement where application relates to hospital-based education and care service
+
+Every application for a licence to operate a hospital-based education and care service must be accompanied by evidence satisfactory to the Secretary that the hospital-based education and care service complies with the requirements of [regulation 20A](#DLM3902707) (which relates to premises).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 1 July 2011, by [regulation 6](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773554) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 
 </details>
 
@@ -423,6 +439,34 @@ A transitional licence referred to in [section 319K](https://github.com/joshmcar
 
 The Secretary must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
 
+<a id="DLM3902707"></a>
+
+#### 20A Requirements for premises of centre and hospital-based education and care service
+
+(1) Before granting any licence for a centre or hospital-based education and care service, the Secretary must be satisfied that the premises comply with this regulation.
+
+(2) The premises must—
+
+- (a) be situated on a single site; and
+- (b) be for the exclusive use of the centre or the hospital-based education and care service.
+
+(3) If the premises comprise 2 or more components,—
+
+- (a) each component must be immediately adjacent and connected to at least 1 other component; and
+- (b) children must have safe access to each component.
+
+(4) In this regulation,—
+
+**component** means any land or building that forms part of the premises
+
+**premises** means the premises from which the centre will operate, or from which the hospital-based education and care service will be provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 1 July 2011, by [regulation 7](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773540) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+
+</details>
+
 <a id="DLM1412582"></a>
 
 #### 21 Kinds of licence
@@ -464,12 +508,37 @@ Every licence must be—
 
 - (a) that are designed to ensure that the service provider complies with any relevant requirements or conditions imposed by or under any other enactment:
 - (b) limiting the numbers of children, or of children of particular ages, that may attend or participate in the service during all or any specified times:
-- (c) imposing additional requirements about the supervision to be provided to children attending or participating in the service.
+- (c) imposing additional requirements about the supervision to be provided to children attending or participating in the service:
+- (d) limiting the use of a defined activity space to a specified number of children while maintaining the minimum space requirements set out in [Schedule 4](#DLM1412645) for each child.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22(2)(d): revoked, on 1 February 2009, by [regulation 11(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 22(3): amended, on 1 February 2009, by [regulation 11(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808314) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 22(5)(d): added, on 1 July 2011, by [regulation 8](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773538) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+
+</details>
+
+<a id="DLM3902717"></a>
+
+#### 22A Limitations for centres and hospital-based services providing services for children under 2 years
+
+(1) This regulation applies in respect of—
+
+- (a) early childhood education and care centres; and
+- (b) hospital-based education and care services.
+
+(2) No more than 25 children under 2 years may attend any centre or hospital-based education and care service at the same time without the Secretary's approval (which may be given under subclause (3)).
+
+(3) The Secretary may approve up to 75 children under 2 years to attend any centre or hospital-based education and care service at the same time if—
+
+- (a) the centre or hospital-based education and care service is providing or intends to provide its services exclusively for children under 2 years; and
+- (b) the Secretary is satisfied that all the children will be adequately cared for; and
+- (c) the Secretary is satisfied that the centre or hospital-based education and care service is able to maintain a ratio of 1 adult to every 5 children (as indicated in [Schedule 2](#DLM1412637)) with the increased number of children.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22A: inserted, on 1 July 2011, by [regulation 9](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773532) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 
 </details>
 
@@ -482,17 +551,25 @@ Every licence must be—
 - (a) early childhood education and care centres; and
 - (b) hospital-based education and care services.
 
-(2) If children aged under 2 years and 2 years or over attend the same centre or participate in the same hospital-based education and care service, no more than 25 children may attend at the same time without the Secretary’s approval.
+(2) If children aged under 2 years and 2 years or over attend the same centre or participate in the same hospital-based education and care service, no more than 50 children may attend at the same time without the Secretary’s approval.
 
-(3) The Secretary may not approve, for any centre or hospital-based education and care service intending to have a mixture of children aged under 2 years and 2 years or over, a maximum roll over 25, unless satisfied that the service is or will be so organised that all children will be adequately cared for.
+(3) The Secretary may approve, for any centre or hospital-based education and care service intending to have a mixture of children aged under 2 years and 2 years or over, a maximum roll of 150 if—
 
-(4) The Secretary may at any time, by notice in writing to the service provider, withdraw or amend an approval given under subclause (2) if satisfied that it is necessary to do so to ensure that all children will be adequately cared for.
+- (a) the number of children under 2 years who will be attending does not exceed 75; and
+- (b) the Secretary is satisfied that the service will be organised in a way that—
+  - (i) ensures all the children will be adequately cared for; and
+  - (ii) reflects the different needs of the children attending.
+
+(4) The Secretary may at any time, by notice in writing to the service provider, withdraw or amend an approval given under subclause (3) if satisfied that it is necessary to do so to ensure that all children will be adequately cared for.
 
 (5) A notice issued under subclause (4) comes into force on a date specified in the notice (being a date that is at least 21 days after the notice is given).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23(1)(a): amended, on 1 February 2009, by [regulation 12](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808315) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 23(2): amended, on 1 July 2011, by [regulation 10(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 23(3): substituted, on 1 July 2011, by [regulation 10(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Regulation 23(4): amended, on 1 July 2011, by [regulation 10(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773535) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 
 </details>
 
@@ -547,12 +624,10 @@ Every licence must be—
 - (a) whether the licence authorises the provision of education and care that is teacher led or parent led or a mixture of both:
 - (b) whether it is an all-day licence, sessional licence, or mixed licence:
 - (c) the premises for which the licence is granted:
-- (d) the maximum number of children who may attend the centre at any one time, which,—
-  - (i) in the case of a centre, may not exceed—
-    - (A) 50 children, if all the children who may attend the centre at any one time are 2 years or over:
-    - (B) 25 children, if all the children who may attend the centre at any one time are under 2 years:
-    - (C) 25 children, if children of mixed ages may attend the centre at any one time, unless a higher maximum number (not exceeding 50 children) is authorised by the Secretary under [regulation 23(2)](#DLM1412584); and
-  - (ii) *\[Revoked\]*
+- (d) the maximum number of children who may attend the centre at any one time, which may not exceed—
+  - (i) 150, if all the children who may attend the centre at any one time are 2 years or over:
+  - (ii) 25, if all the children who may attend the centre at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Secretary under [regulation 22A(3)](#DLM3902717):
+  - (iii) 50, if children of mixed ages may attend the centre at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Secretary under [regulation 23(3)](#DLM1412584):
 - (e) that—
   - (i) no children under 2 years may attend the centre; or
   - (ii) no children 2 years or over may attend the centre; or
@@ -572,8 +647,7 @@ Every licence must be—
 
 - Regulation 26(1)(a): amended, on 1 February 2009, by [regulation 14(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 26(1)(b): amended, on 1 February 2009, by [regulation 14(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Regulation 26(1)(d)(i): amended, on 1 February 2009, by [regulation 14(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Regulation 26(1)(d)(ii): revoked, on 1 February 2009, by [regulation 14(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808317) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 26(1)(d): substituted, on 1 July 2011, by [regulation 11](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773528) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 
 </details>
 
@@ -587,9 +661,9 @@ Every licence must be—
 - (b) the hours and days of intended operation:
 - (c) whether it is an all-day, sessional, or mixed licence:
 - (d) the maximum number of children who may attend the service at any one time, which may not exceed—
-  - (i) 50 children, if all the children who may attend the service at any one time are 2 years or over:
-  - (ii) 25 children, if all the children who may attend the service at any one time are under 2 years:
-  - (iii) 25 children, if children of mixed ages may attend the service at any one time, unless a higher maximum number (not exceeding 50 children) is authorised by the Secretary under [regulation 23(2)](#DLM1412584):
+  - (i) 150, if all the children who may attend the service at any one time are 2 years or over:
+  - (ii) 25, if all the children who may attend the service at any one time are under 2 years, unless a higher maximum number (not exceeding 75) is authorised by the Secretary under [regulation 22A(3)](#DLM3902717):
+  - (iii) 50, if children of mixed ages may attend the service at any one time, unless a higher maximum number (not exceeding 150) is authorised by the Secretary under [regulation 23(3)](#DLM1412584):
 - (e) that—
   - (i) no children under 2 years may attend the service; or
   - (ii) no children 2 years or over may attend the service; or
@@ -603,6 +677,12 @@ Every licence must be—
 
 - (a) the maximum numbers stated in the services’s licence under subclause (1)(d) and (e); and
 - (b) any relevant special conditions attached to the licence under [regulation 22(5)](#DLM1412583).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1)(d): substituted, on 1 July 2011, by [regulation 12](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773530) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+
+</details>
 
 <a id="DLM1412589"></a>
 
@@ -897,7 +977,9 @@ This subpart applies to each licensed service provider.
 - (a) to comply with the applicable requirements of [Schedule 1](#DLM1412635) (which relates to qualification requirements for adults); and
 - (b) to comply with the applicable requirements of [Schedule 2](#DLM1412637) (which relates to adult-to-child ratios); and
 - (c) to comply with the applicable requirements of [Schedule 3](#DLM1412642) (which relate to service-sizes); and
-- (d) to ensure that, at all times while children attend the service, those children, and the adults providing education and care who supervise them, are supervised by a person responsible.
+- (d) to ensure that, at all times while children attend the service,—
+  - (i) those children, and the adults providing education and care who supervise them, are supervised by a person responsible; and
+  - (ii) there is 1 person responsible for every 50 children.
 
 (2) Each licensed service provider to whom this regulation applies must comply with the qualifications, ratios, and service-size standard: general.
 
@@ -924,6 +1006,7 @@ This subpart applies to each licensed service provider.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 44(1)(d): substituted, on 1 July 2011, by [regulation 13](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773542) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 44(4) **excluded service** paragraph (b): revoked, on 1 February 2009, by [regulation 22](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808325) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1200,15 +1283,21 @@ The service provider for a licensed hospital-based education and care service mu
 
 </details>
 
-<a id="DLM1412637"></a>
+<a id="DLM3902730"></a>
 
 ## Schedule 2 Adult-to-child ratios (minimum)
 
 [r 44(1)(b)](#DLM1412611)
 
-| **Early childhood education and care centres hospital-based education and care services** | **Age of children attending** | **Number of children attending** | **Minimum staffing** |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 1 July 2011, by [regulation 14](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773525) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+
+</details>
+
+| **Early childhood education and care centres and hospital-based education and care services** | **Age of children attending** | **Number of children attending** | **Minimum staffing** |
 | --- | --- | --- | --- |
-| All-day centres | Under 2 years old | 1–5 | 1 |
+| All-day | Under 2 years old | 1–5 | 1 |
 |  |  | 6–10 | 2 |
 |  |  | 11–15 | 3 |
 |  |  | 16–20 | 4 |
@@ -1219,8 +1308,18 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  | 21–30 | 3 |
 |  |  | 31–40 | 4 |
 |  |  | 41–50 | 5 |
+|  |  | 51–60 | 6 |
+|  |  | 61–70 | 7 |
+|  |  | 71–80 | 8 |
+|  |  | 81–90 | 9 |
+|  |  | 91–100 | 10 |
+|  |  | 101–110 | 11 |
+|  |  | 111–120 | 12 |
+|  |  | 121–130 | 13 |
+|  |  | 131–140 | 14 |
+|  |  | 141–150 | 15 |
 |  |  |  |  |
-| Sessional centres | Under 2 years old | 1–5 | 1 |
+| Sessional | Under 2 years old | 1–5 | 1 |
 |  |  | 6–10 | 2 |
 |  |  | 11–15 | 3 |
 |  |  | 16–20 | 4 |
@@ -1229,45 +1328,41 @@ The service provider for a licensed hospital-based education and care service mu
 |  | 2 years old and older | 1–8 | 1 |
 |  |  | 9–30 | 2 |
 |  |  | 31–45 | 3 |
-|  |  | 46–50 | 4 |
+|  |  | 46–60 | 4 |
+|  |  | 61–75 | 5 |
+|  |  | 76–90 | 6 |
+|  |  | 91–105 | 7 |
+|  |  | 106–120 | 8 |
+|  |  | 121–135 | 9 |
+|  |  | 136–150 | 10 |
 |  |  |  |  |
-| Centres (all-day or sessional) licensed for both age groups |  | up to 3 children of mixed ages | 1 |
+| All-day or sessional | Both age groups | Up to 3 children of mixed ages | 1 |
 |  |  |  |  |
-|  |  | more than 3 children of mixed ages | sum of minimum staffing requirement for relevant number of children under 2 years old (*as set out above*) and minimum staffing requirement for relevant number of children of or over 2 years old (*as set out above*) |
+|  |  | More than 3 children of mixed ages | Sum of minimum staffing requirement for relevant number of children under 2 years old (*as set out above*) and minimum staffing requirement for relevant number of children of or over 2 years old (*as set out above*) |
 
-| **Service type** | **Ages of children attending** | **Number of children attending** | **Number of adults required (minimum)** |
-| --- | --- | --- | --- |
-| Home-based education and care service | *Under 2* | 1–2 | 1 |
-|  |  |  |  |
-|  | *2 or over* | 1–4 | 1 |
-|  |  |  |  |
-|  | *Mixed* | 1–4 | 1 |
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Service type** |  | **Ages of children attending** | **Number of children attending** |  | **Number of adults required (minimum)** |
+| Home-based education and care service |  | Under 2 years old | 1–2 |  | 1 |
+|  | 2 years old or over | 1–4 |  | 1 |  |
+|  |  | Mixed | 1–4 |  | 1 |
 
 |  |  |
 | --- | --- |
 | **Who counts as adult or child when applying ratios** |  |
 | 1 | For every service, a person must be 17 years or older and involved in duties other than food preparation and serving, administrative duties, and maintenance to count as an adult. |
-| 2 | However, in every service (except a home-based education and care service), a person does not count as an adult, while at lunch, or while having a break, or during non-contact times. |
+| 2 | However, in every service (except a home-based education and care service), a person does not count as an adult while at lunch, or while having a break, or during non-contact times. |
 | 3 | For every service (except a home-based education and care service), a person present aged under 6 years counts as a child. |
 | 4 | For a home-based education and care service, a person present aged under 6 years counts as a child unless the person is enrolled at school and is the child of an educator providing education and care at the home. |
-| 5 | In the case of a centre, every child present (including the child of the service provider or person responsible or supervisor or staff member) of any age also counts as a child. |
+| 5 | In the case of a centre or hospital-based education and care service, every child present (including the child of the service provider or person responsible or supervisor or staff member) of any age also counts as a child. |
 |  |  |
 | **Adult-to-child ratios are subject to exceptions** |  |
-| The adult-to-child ratios described in this schedule are subject to special rules about siblings set out in regulation 54(4). |  |
+| The adult-to-child ratios described in this schedule are subject to— |  |
+| (a) | special rules about siblings set out in [regulation 54(4)](#DLM1412629); and |
+| (b) | any increase authorised by the Secretary under [regulation 22A(3)](#DLM3902717) or [23(3)](#DLM1412584) relating to the maximum number of children who may attend. |
 |  |  |
 | **Spare capacity for children under 2 can be set off against number of children 2 or over in some circumstances** |  |
-| Regulation 44A allows some mixed-age early childhood education and care centres and hospital-based services to take spare capacity for children under 2 into account in determining the staffing required for children aged 2 or over. |  |
-|  |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 heading: amended, on 1 February 2009, by [regulation 27(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2: amended, on 24 September 2009, by [regulation 6(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284414) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
-- Schedule 2: amended, on 24 September 2009, by [regulation 6(2)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284414) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
-- Schedule 2: amended, on 1 February 2009, by [regulation 27(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2: amended, on 1 February 2009, by [regulation 27(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-
-</details>
+| [Regulation 44A](#DLM2384504) allows some mixed-age early childhood education and care centres and hospital-based education and care services to take spare capacity for children under 2 into account in determining the staffing required for children aged 2 or over. |  |
 
 <a id="DLM1412642"></a>
 
@@ -1278,9 +1373,9 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  |
 | --- | --- |
 | **Service** | **Number of children attending** |
-| Early childhood education and care centre and hospital-based education and care service | No more than 50 children attending at any one time |
-|  | No more than 25 children under 2 years attending at any one time |
-|  | No more than 25 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under regulation 23(3) |
+| Early childhood education and care centre and hospital-based education and care service | No more than 150 children aged 2 years and over attending at any one time |
+|  | No more than 25 children under 2 years attending at any one time unless otherwise approved by the Secretary under [regulation 22A(3)](#DLM3902717) |
+|  | No more than 50 children attending at any one time if children are a mixture of those under 2 years and those 2 years and over, unless otherwise approved by the Secretary under regulation 23(3) |
 | Early childhood education and care centre | No more than 16 children attending overnight |
 | Home-based education and care service | No more than 80 children attending at any one time |
 
@@ -1293,13 +1388,18 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  |
 | **Schedule to be read in conjunction with other requirements** |  |
 | The service-size rules in this schedule must be read in conjunction with the more detailed rules set out in— |  |
-| • | regulation 23 (which deals with children of mixed ages in the same centre or hospital-based education and care service); and |
-| • | regulations 26(1)(d) and (e) and 27(1)(d) and (e) (which deal with licensing requirements for centres and hospital-based education and care services in relation to children under 2 years and children 2 years and over). |
+| • | [regulation 22A](#DLM3902717) (which deals with centres and hospital-based education and care services that provide services for children under 2 years); and |
+| • | [regulation 23](#DLM1412584) (which deals with children of mixed ages in the same centre or hospital-based education and care service); and |
+| • | [regulations 26(1)(d) and (e)](#DLM1412587) and [27(1)(d) and (e)](#DLM1412588) (which deal with licensing requirements for centres and hospital-based education and care services in relation to children under 2 years and children 2 years and over). |
 |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 February 2009, by [regulation 28(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 3: amended, on 1 July 2011, by [regulation 15(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Schedule 3: amended, on 1 July 2011, by [regulation 15(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Schedule 3: amended, on 1 July 2011, by [regulation 15(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
+- Schedule 3: amended, on 1 July 2011, by [regulation 15(4)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773562) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Schedule 3: amended, on 1 February 2009, by [regulation 28(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Schedule 3: amended, on 1 February 2009, by [regulation 28(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Schedule 3: amended, on 1 February 2009, by [regulation 28(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
@@ -1387,9 +1487,9 @@ Date of notification in *Gazette*: 29 January 2009.
 
 ### 1 General
 
-This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 24 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -1399,7 +1499,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1427,6 +1527,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (Early Childhood Services) Amendment Regulations 2011](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773545) (SR 2011/198)
 
 [Education (Early Childhood Services) Amendment Regulations (No 2) 2009](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284419) (SR 2009/231)
 
