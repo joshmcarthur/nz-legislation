@@ -10,13 +10,19 @@ gazetted: "2010-06-24"
 
 # Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/179/en/2011-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/179-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/179/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2011
+**Version as at:** 1 July 2011
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010: expired, on 1 July 2011, by [clause 3](#DLM3050506)
+
+</details>
 
 Pursuant to [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009, [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, and the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -637,7 +643,7 @@ Date of notification in *Gazette*: 24 June 2010.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010. The reprint incorporates all the amendments to the determination as at 3 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010. The reprint incorporates all the amendments to the determination as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -679,3 +685,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010 Amendment Determination 2011](../2011/204-local-government-elected-members-2010-11-auckland-council-and-local-boards.md#DLM3783600) (SR 2011/204)
+
+Local Government Elected Members (2010/11) (Auckland Council and Local Boards) Determination 2010 (SR 2010/179): [clause 3](#DLM3050506)
